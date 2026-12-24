@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 97"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_97
 ---
 
 # AuthScreen()
@@ -20,7 +20,7 @@ tags:
 - [[DotTitle()]] - `calls` [EXTRACTED]
 - [[FlowTop()]] - `calls` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[WelcomeFrame()]] - `calls` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[guest()]] - `contains` [EXTRACTED]
 - [[login()]] - `contains` [EXTRACTED]
 - [[mainButton()]] - `contains` [EXTRACTED]
-- [[pick()_10]] - `contains` [EXTRACTED]
+- [[pick()_9]] - `contains` [EXTRACTED]
 - [[quickSignIn()]] - `contains` [EXTRACTED]
 - [[resend()]] - `contains` [EXTRACTED]
 - [[resendReset()]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 - [[verify()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_97

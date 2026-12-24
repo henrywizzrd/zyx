@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
 community: "Community 32"
-location: "L198"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,15 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[isReaction()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[notify()]] - `calls` [EXTRACTED]
-- [[roomEnded()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
-- [[setActive()]] - `calls` [EXTRACTED]
-- [[toMessage()]] - `indirect_call` [INFERRED]
-- [[toRoom()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

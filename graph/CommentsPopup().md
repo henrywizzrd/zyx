@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 70"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_70
 ---
 
 # CommentsPopup()
@@ -19,19 +19,19 @@ tags:
 - [[PostCard()]] - `calls` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[SquareBox()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[close()_3]] - `contains` [EXTRACTED]
+- [[close()_6]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[load()_2]] - `contains` [EXTRACTED]
+- [[load()_3]] - `contains` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 - [[remove()]] - `contains` [EXTRACTED]
-- [[send()_1]] - `contains` [EXTRACTED]
+- [[send()_4]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_70

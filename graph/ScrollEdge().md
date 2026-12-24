@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 5"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_5
 ---
 
 # ScrollEdge()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[MaskedView_8]] - `calls` [EXTRACTED]
+- [[MaskedView_6]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `contains` [EXTRACTED]
 - [[solidChrome()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_5

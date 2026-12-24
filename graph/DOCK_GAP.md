@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 4"
+community: "Community 73"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_73
 ---
 
 # DOCK_GAP
 
 ## Connections
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `contains` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_73

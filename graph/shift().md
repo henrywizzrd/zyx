@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 17"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_17
 ---
 
 # shift()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LogCalendar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_17

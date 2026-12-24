@@ -1,24 +1,24 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 20"
+community: "Community 44"
 location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_44
 ---
 
 # setPlaylistCover()
 
 ## Connections
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[changeCover()]] - `calls` [EXTRACTED]
 - [[changed()_1]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
-- [[importShared()]] - `calls` [EXTRACTED]
+- [[importJob.ts]] - `imports` [EXTRACTED]
 - [[removeCover()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
+- [[startImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_44

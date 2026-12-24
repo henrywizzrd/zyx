@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 107"
-location: "L173"
+community: "Community 10"
+location: "L1511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_10

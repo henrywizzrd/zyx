@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 65"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_58
 ---
 
 # ProfileHeroCard.tsx
@@ -35,7 +35,7 @@ tags:
 - [[ProfileRound]] - `contains` [EXTRACTED]
 - [[ProfileStat]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_58

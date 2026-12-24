@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 102
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_9]] - code - src/screens/onboarding/GenresStep.tsx
-- [[toggle()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[Dot()]] - code - src/screens/AdminScreen.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[Status]] - code - src/screens/AdminScreen.tsx
+- [[ago()]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[sb()]] - code - src/screens/AdminScreen.tsx
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_12]] - code - src/screens/AdminScreen.tsx
+- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
+- [[useSession()]] - code - src/data/auth.ts
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +34,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 14 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[GenresStep.tsx]] - degree 24, connects to 5 communities
-- [[GenresStep()]] - degree 15, connects to 2 communities
-- [[toggle()]] - degree 3, connects to 1 community
-- [[Pill()]] - degree 3, connects to 1 community
+- [[AdminScreen.tsx]] - degree 42, connects to 11 communities
+- [[useSession()]] - degree 13, connects to 8 communities
+- [[AdminScreen()]] - degree 16, connects to 4 communities
+- [[AdminDeviceScreen()]] - degree 15, connects to 4 communities
+- [[sb()]] - degree 7, connects to 1 community

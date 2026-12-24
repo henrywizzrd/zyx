@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 25"
-location: "L315"
+community: "Community 26"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_26
 ---
 
 # ThemeProvider()
@@ -20,6 +20,7 @@ tags:
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[isSkin()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
+- [[lookKey()]] - `calls` [EXTRACTED]
 - [[markBackupDirty()]] - `calls` [EXTRACTED]
 - [[merge()]] - `calls` [EXTRACTED]
 - [[migrate()]] - `calls` [EXTRACTED]
@@ -35,6 +36,7 @@ tags:
 - [[skinPalette()]] - `calls` [EXTRACTED]
 - [[systemPreset()]] - `calls` [EXTRACTED]
 - [[themeUsesCover()]] - `calls` [EXTRACTED]
+- [[themeWith()]] - `calls` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[toonSeed()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
@@ -42,4 +44,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[withCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_26

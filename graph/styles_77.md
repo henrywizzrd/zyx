@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/FollowRow.tsx"
+source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 62"
-location: "L166"
+community: "Community 55"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_55
 ---
 
 # styles
 
 ## Connections
-- [[FollowRow.tsx]] - `contains` [EXTRACTED]
+- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_55

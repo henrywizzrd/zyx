@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_6
 ---
 
 # SectionScreen.tsx
 
 ## Connections
 - [[ArtistRef]] - `imports` [EXTRACTED]
-- [[Btn]] - `contains` [EXTRACTED]
+- [[Btn_1]] - `contains` [EXTRACTED]
 - [[Card]] - `imports` [EXTRACTED]
 - [[CardDeck()]] - `imports` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[RangeChips()]] - `contains` [EXTRACTED]
 - [[RegionButton()]] - `contains` [EXTRACTED]
 - [[RegionPicker()]] - `imports` [EXTRACTED]
-- [[RoundGlass()]] - `contains` [EXTRACTED]
+- [[RoundGlass()_1]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionKind]] - `imports` [EXTRACTED]
 - [[SectionPage]] - `imports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -56,6 +56,7 @@ tags:
 - [[TrendingRange]] - `imports` [EXTRACTED]
 - [[artistRefKey()]] - `imports` [EXTRACTED]
 - [[cacheGet()]] - `imports` [EXTRACTED]
+- [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
 - [[coverEdge()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
@@ -69,7 +70,6 @@ tags:
 - [[isMat()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
 - [[landDockStrip()]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadTrending()]] - `imports` [EXTRACTED]
 - [[matChip()]] - `imports` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[setSaved()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[songItem()]] - `contains` [EXTRACTED]
-- [[styles_1]] - `contains` [EXTRACTED]
+- [[styles_85]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -114,4 +114,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_6

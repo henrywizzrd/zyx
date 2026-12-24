@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 82"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_82
 ---
 
 # beforeGlass()
 
 ## Connections
 - [[GlassWarning.tsx]] - `contains` [EXTRACTED]
-- [[ThemeShelf()]] - `calls` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[shouldWarn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_82

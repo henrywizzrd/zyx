@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 12"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_12
 ---
 
 # canCopy()
@@ -18,5 +18,6 @@ tags:
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
+- [[pasteText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_12

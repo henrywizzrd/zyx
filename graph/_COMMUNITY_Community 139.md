@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[entry()]] - code - scripts/ci/app-source.js
+- [[fs_8]] - code - scripts/ci/app-source.js
+- [[path_5]] - code - scripts/ci/app-source.js
+- [[ref_path]] - concept
+- [[source()]] - code - scripts/ci/app-source.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[ref_path]] - degree 6, connects to 5 communities
+- [[app-source.js]] - degree 8, connects to 2 communities
+- [[source()]] - degree 3, connects to 1 community

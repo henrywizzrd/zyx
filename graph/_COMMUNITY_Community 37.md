@@ -1,55 +1,53 @@
 ---
 type: community
-members: 42
+members: 40
 ---
 
 # Community 37
 
-**Members:** 42 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[KeptKind]] - code - src/data/keptCollections.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[fillKept()]] - code - src/data/keptCollections.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[getKept()]] - code - src/data/keptCollections.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[ids]] - code - src/data/keptCollections.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[inflight_1]] - code - src/music/genreCache.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keep()_1]] - code - src/data/keptCollections.ts
-- [[keptCollections.ts]] - code - src/data/keptCollections.ts
-- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
-- [[key()_2]] - code - src/music/genreCache.ts
-- [[keyOf()]] - code - src/data/keptCollections.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[mem_1]] - code - src/data/keptCollections.ts
-- [[mem_2]] - code - src/music/genreCache.ts
-- [[onDisk]] - code - src/data/keptCollections.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[quietFor()]] - code - src/data/backup.ts
-- [[remember()_1]] - code - src/data/keptCollections.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_7]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
+- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
+- [[BeachScene]] - code - src/screens/beachFlat.ts
+- [[Letter()]] - code - src/screens/BeachPlayer.tsx
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[Row()_6]] - code - src/screens/BeachPlayer.tsx
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
+- [[Star()]] - code - src/screens/BeachPlayer.tsx
+- [[Word()]] - code - src/screens/BeachPlayer.tsx
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[band()]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[lay()]] - code - src/screens/beachFlat.ts
+- [[line()]] - code - src/screens/BeachPlayer.tsx
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()_1]] - code - src/screens/beachFlat.ts
+- [[ref_shopify_react_native_skia]] - concept
+- [[rgb()]] - code - src/screens/BeachPlayer.tsx
+- [[rng()]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
+- [[starPath()]] - code - src/screens/beachFlat.ts
+- [[styles_59]] - code - src/screens/BeachPlayer.tsx
+- [[swellPhase()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
+- [[tone()]] - code - src/screens/BeachPlayer.tsx
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,33 +57,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 39]]
-- 16 edges to [[_COMMUNITY_Community 20]]
-- 16 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[cacheGet()]] - degree 36, connects to 11 communities
-- [[cacheSet()]] - degree 28, connects to 9 communities
-- [[keptCollections.ts]] - degree 27, connects to 8 communities
-- [[genreCache.ts]] - degree 19, connects to 7 communities
-- [[backup.ts]] - degree 28, connects to 6 communities
+- [[BeachPlayer.tsx]] - degree 60, connects to 21 communities
+- [[ref_shopify_react_native_skia]] - degree 28, connects to 15 communities
+- [[BeachNowPlaying()]] - degree 34, connects to 10 communities
+- [[Letter()]] - degree 4, connects to 1 community
+- [[useFontsReady()]] - degree 3, connects to 1 community

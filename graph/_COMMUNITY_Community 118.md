@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[Rgb]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[cache_1]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[f()]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[toHsl()]] - code - src/theme/coverGradient.ts
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 17, connects to 5 communities
-- [[CoverGradient]] - degree 4, connects to 3 communities
-- [[useCoverGradient()]] - degree 6, connects to 2 communities
-- [[coverGradient()]] - degree 5, connects to 2 communities
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

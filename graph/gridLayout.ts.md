@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/gridLayout.ts"
 type: "code"
-community: "Community 87"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_18
 ---
 
 # gridLayout.ts
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Geometry]] - `contains` [EXTRACTED]
 - [[GridResult]] - `contains` [EXTRACTED]
-- [[Rect_3]] - `contains` [EXTRACTED]
+- [[Rect]] - `contains` [EXTRACTED]
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[computeSlots()]] - `contains` [EXTRACTED]
 - [[moveId()]] - `contains` [EXTRACTED]
 - [[slotIndexAt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_18

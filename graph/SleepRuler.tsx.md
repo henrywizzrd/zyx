@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_21
 ---
 
 # SleepRuler.tsx
@@ -15,7 +15,7 @@ tags:
 - [[PIECES]] - `contains` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
 - [[PopLook]] - `imports` [EXTRACTED]
-- [[PopRow()_1]] - `imports` [EXTRACTED]
+- [[PopRow()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[Ruler]] - `contains` [EXTRACTED]
 - [[SleepBody()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_21

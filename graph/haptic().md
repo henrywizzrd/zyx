@@ -1,21 +1,21 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 14"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_14
 ---
 
 # haptic()
 
 ## Connections
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `contains` [EXTRACTED]
 - [[hapticPress()]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_14

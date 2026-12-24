@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[DirCache]] - `contains` [EXTRACTED]
-- [[cache]] - `contains` [EXTRACTED]
+- [[cache_1]] - `contains` [EXTRACTED]
 - [[dir]] - `contains` [EXTRACTED]
 - [[ref_node_fs]] - `imports_from` [EXTRACTED]
 - [[ref_node_module]] - `imports_from` [EXTRACTED]

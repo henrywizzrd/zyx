@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_1
 ---
 
 # Tap.tsx
@@ -38,6 +38,7 @@ tags:
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
@@ -59,6 +60,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[LookStep.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
@@ -71,6 +73,7 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -95,21 +98,22 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_SINK]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `contains` [EXTRACTED]
 - [[TapHaptic]] - `contains` [EXTRACTED]
 - [[TapKind]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[WideButton.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[colourful()]] - `contains` [EXTRACTED]
 - [[haptic()]] - `contains` [EXTRACTED]
@@ -133,4 +137,4 @@ tags:
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_1

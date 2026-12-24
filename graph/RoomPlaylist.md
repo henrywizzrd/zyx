@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 74"
+community: "Community 12"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_12
 ---
 
 # RoomPlaylist
@@ -17,4 +17,4 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_12

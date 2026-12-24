@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 16"
+community: "Community 22"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_22
 ---
 
 # localUri()
@@ -17,7 +17,7 @@ tags:
 - [[cachedUrl()]] - `calls` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[fs()_2]] - `calls` [EXTRACTED]
-- [[known()_1]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
 - [[resolveUrl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 11"
-location: "L447"
+community: "Community 111"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_111
 ---
 
 # styles
 
 ## Connections
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_111

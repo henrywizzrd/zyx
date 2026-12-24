@@ -8,31 +8,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[look()_2]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[LibraryEntry]] - code - src/data/library.ts
+- [[LibraryKind]] - code - src/data/library.ts
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[create()]] - code - src/screens/HomeScreen.tsx
+- [[createPlaylist()]] - code - src/data/db.ts
+- [[dbVersion()]] - code - src/data/db.ts
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[getSaved()]] - code - src/data/db.ts
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[newId()]] - code - src/data/db.ts
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_93]] - code - src/components/RoomCoverPicker.tsx
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[useLibrary()]] - code - src/data/library.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,18 +42,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 25 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 8 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 2 communities
-- [[look()_2]] - degree 4, connects to 2 communities
-- [[SpotifyTrack]] - degree 3, connects to 2 communities
+- [[RoomCoverPicker.tsx]] - degree 39, connects to 15 communities
+- [[getPlaylists()]] - degree 28, connects to 9 communities
+- [[renderBody()]] - degree 17, connects to 6 communities
+- [[library.ts]] - degree 16, connects to 6 communities
+- [[createPlaylist()]] - degree 13, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 11"
+community: "Community 7"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_7
 ---
 
 # Card
@@ -21,4 +21,4 @@ tags:
 - [[alexBrain.ts]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_7

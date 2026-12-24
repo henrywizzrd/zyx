@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 15"
-location: "L343"
+community: "Community 14"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_14

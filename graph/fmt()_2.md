@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L54"
+community: "Community 5"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_5
 ---
 
 # fmt()
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
-- [[TimeText]] - `calls` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_5

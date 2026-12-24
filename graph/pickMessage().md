@@ -1,21 +1,21 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 39"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_39
 ---
 
 # pickMessage()
 
 ## Connections
 - [[AlexMessage.tsx]] - `contains` [EXTRACTED]
-- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[dayKey()]] - `calls` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_39

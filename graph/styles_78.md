@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileFeed.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 62"
-location: "L181"
+community: "Community 56"
+location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_56

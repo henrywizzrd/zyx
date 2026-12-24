@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 43"
+community: "Community 150"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_150
 ---
 
 # useGrayCover()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
 - [[grayCover.ts]] - `contains` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_150

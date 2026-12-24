@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 24"
-location: "L176"
+community: "Community 29"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_29
 ---
 
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_40
 ---
 
 # Room.tsx
 
 ## Connections
 - [[AG_1]] - `contains` [EXTRACTED]
-- [[APath_2]] - `contains` [EXTRACTED]
+- [[APath]] - `contains` [EXTRACTED]
 - [[DeckLook]] - `imports` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[RoomPage()]] - `contains` [EXTRACTED]
 - [[Wall]] - `contains` [EXTRACTED]
 - [[Word()_1]] - `imports` [EXTRACTED]
-- [[back()_1]] - `contains` [EXTRACTED]
+- [[back()_2]] - `contains` [EXTRACTED]
 - [[floor()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -43,13 +43,13 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[rgb()_2]] - `contains` [EXTRACTED]
+- [[rgb()_1]] - `contains` [EXTRACTED]
 - [[roomName()]] - `contains` [EXTRACTED]
 - [[roomSeconds()]] - `imports` [EXTRACTED]
 - [[setRoomSize()]] - `imports` [EXTRACTED]
-- [[styles_98]] - `contains` [EXTRACTED]
+- [[styles_62]] - `contains` [EXTRACTED]
 - [[useReverb()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[wall()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_40

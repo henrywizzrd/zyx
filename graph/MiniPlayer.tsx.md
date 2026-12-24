@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 115"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_115
 ---
 
 # MiniPlayer.tsx
@@ -22,8 +22,8 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[clampV()]] - `contains` [EXTRACTED]
+- [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[playerOrigin]] - `imports` [EXTRACTED]
 - [[prewarmPlayer()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
-- [[styles_58]] - `contains` [EXTRACTED]
+- [[styles_16]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable()]] - `imports` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_115

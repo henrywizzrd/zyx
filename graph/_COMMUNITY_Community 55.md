@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 55
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_2]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()]] - code - src/debug/perfFlags.ts
-- [[save()_3]] - code - src/debug/perfFlags.ts
-- [[set()_5]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_2]] - code - src/debug/bench.ts
-- [[styles_69]] - code - src/debug/FpsMeter.tsx
-- [[subs_20]] - code - src/debug/bench.ts
-- [[subs_21]] - code - src/debug/perfFlags.ts
-- [[sweep()_1]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_2]] - code - src/screens/onboarding/InsideStep.tsx
+- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
+- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
+- [[DotPal]] - code - src/screens/onboarding/kit.tsx
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[HAND_FONT]] - code - src/theme/fonts.ts
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
+- [[ref_expo_font]] - concept
+- [[styles_75]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_76]] - code - src/screens/onboarding/kit.tsx
+- [[styles_77]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,27 +49,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 28 edges to [[_COMMUNITY_Community 14]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 11 communities
-- [[usePerfFlags()]] - degree 13, connects to 6 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 5 communities
-- [[bench.ts]] - degree 26, connects to 4 communities
-- [[runBench()]] - degree 8, connects to 2 communities
+- [[EASE_OUT]] - degree 21, connects to 16 communities
+- [[fonts.ts]] - degree 31, connects to 14 communities
+- [[kit.tsx]] - degree 39, connects to 9 communities
+- [[InsideStep.tsx]] - degree 33, connects to 7 communities
+- [[NeedleStep.tsx]] - degree 21, connects to 6 communities

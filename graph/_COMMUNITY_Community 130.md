@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 130
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[browse()]] - code - src/music/ytmusic.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[Btn()]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_1]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_25]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,22 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
-- [[browse()]] - degree 6, connects to 4 communities
-- [[getAudioOnce()]] - degree 7, connects to 3 communities
-- [[getAudio()]] - degree 5, connects to 3 communities
-- [[withTimeout()]] - degree 5, connects to 2 communities
+- [[GlassLab.tsx]] - degree 19, connects to 8 communities
+- [[GlassLab()]] - degree 9, connects to 3 communities
+- [[Btn()]] - degree 4, connects to 2 communities
+- [[Card()_1]] - degree 4, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community

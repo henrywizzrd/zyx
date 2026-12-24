@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 97"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_97
 ---
 
 # mainButton()
@@ -15,4 +15,4 @@ tags:
 - [[AuthScreen()]] - `contains` [EXTRACTED]
 - [[Cta()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_97

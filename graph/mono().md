@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 75"
+community: "Community 1"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_1
 ---
 
 # mono()
@@ -22,7 +22,7 @@ tags:
 - [[ClosedSign()]] - `calls` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
@@ -45,7 +45,7 @@ tags:
 - [[MomentsSection()]] - `calls` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Piece()_1]] - `calls` [EXTRACTED]
+- [[Piece()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
 - [[PopFace()]] - `calls` [EXTRACTED]
@@ -66,18 +66,16 @@ tags:
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
-- [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
-- [[SupportCard()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[row()_7]] - `calls` [EXTRACTED]
-- [[row()_6]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
+- [[row()_1]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_1

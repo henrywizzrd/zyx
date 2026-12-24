@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 71"
+community: "Community 69"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_69
 ---
 
 # CUTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soundcloudImport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_69

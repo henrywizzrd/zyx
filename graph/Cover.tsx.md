@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_31
 ---
 
 # Cover.tsx
@@ -20,8 +20,9 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_1]] - `contains` [EXTRACTED]
+- [[Cover()_2]] - `contains` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -34,6 +35,7 @@ tags:
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
+- [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
@@ -83,4 +85,4 @@ tags:
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_31

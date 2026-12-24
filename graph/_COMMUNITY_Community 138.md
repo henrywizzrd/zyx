@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 138
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_2]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchOnce()]] - degree 7, connects to 1 community
-- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

@@ -1,33 +1,34 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 88
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[Pulse()_3]] - code - src/components/Skeleton.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
-- [[cover()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
-- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_12]] - code - src/components/MomentsSection.tsx
-- [[open()_13]] - code - src/screens/LiveTabScreen.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_103]] - code - src/screens/LiveTabScreen.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[hashOf()]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_10]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,44 +38,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 100]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[LiveTabScreen.tsx]] - degree 60, connects to 26 communities
-- [[MomentsSection()]] - degree 22, connects to 11 communities
-- [[LiveTabScreen()]] - degree 23, connects to 9 communities
-- [[Skeleton.tsx]] - degree 13, connects to 7 communities
-- [[Room]] - degree 6, connects to 5 communities
+- [[cacheGet()]] - degree 36, connects to 13 communities
+- [[backup.ts]] - degree 28, connects to 7 communities
+- [[upload()]] - degree 12, connects to 3 communities
+- [[startBackup()]] - degree 7, connects to 2 communities
+- [[markBackupDirty()]] - degree 6, connects to 2 communities

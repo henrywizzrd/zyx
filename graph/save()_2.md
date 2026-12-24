@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
 community: "Community 52"
-location: "L55"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # save()
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[noteBlurMotion()]] - `calls` [EXTRACTED]
-- [[setBlurPick()]] - `calls` [EXTRACTED]
+- [[EditProfileScreen()]] - `contains` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[updateProfile()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

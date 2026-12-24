@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 36"
-location: "L253"
+community: "Community 34"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
+- [[PostCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_34

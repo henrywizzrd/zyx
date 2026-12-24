@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 14"
+community: "Community 3"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_3
 ---
 
 # ytmusic()
@@ -21,7 +21,6 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[ListPopup()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider()]] - `calls` [EXTRACTED]
@@ -36,6 +35,7 @@ tags:
 - [[explore()]] - `calls` [EXTRACTED]
 - [[fillKept()]] - `calls` [EXTRACTED]
 - [[findArtist()]] - `calls` [EXTRACTED]
+- [[findClosest()]] - `calls` [EXTRACTED]
 - [[genreCache.ts]] - `imports` [EXTRACTED]
 - [[genreSongs()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[goArtist()]] - `calls` [EXTRACTED]
 - [[homeData.ts]] - `imports` [EXTRACTED]
 - [[homeFeed()]] - `calls` [EXTRACTED]
-- [[importYouTube()]] - `calls` [EXTRACTED]
+- [[importJob.ts]] - `imports` [EXTRACTED]
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `contains` [EXTRACTED]
 - [[loadGenre()]] - `calls` [EXTRACTED]
@@ -52,13 +52,14 @@ tags:
 - [[look()_2]] - `calls` [EXTRACTED]
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
-- [[play()]] - `calls` [EXTRACTED]
+- [[play()_1]] - `calls` [EXTRACTED]
 - [[playGenre()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[resolveUrl()]] - `calls` [EXTRACTED]
 - [[runSearch()]] - `calls` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports` [EXTRACTED]
+- [[startImport()]] - `calls` [EXTRACTED]
 - [[startMix()]] - `calls` [EXTRACTED]
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
 - [[useGenres()]] - `calls` [EXTRACTED]
@@ -66,4 +67,4 @@ tags:
 - [[warmUp()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_3

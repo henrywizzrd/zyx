@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/RecentCard.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 10"
-location: "L48"
+community: "Community 1"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[RecentCard.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_1

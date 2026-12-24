@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 19"
+community: "Community 13"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_13
 ---
 
 # write()
@@ -19,4 +19,4 @@ tags:
 - [[removeFromCollection()]] - `calls` [EXTRACTED]
 - [[swapPlaces()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_13

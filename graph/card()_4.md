@@ -1,23 +1,19 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 88"
-location: "L127"
+community: "Community 53"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_53
 ---
 
 # card()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
-- [[LiveTabScreen()]] - `contains` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[cover()_3]] - `calls` [EXTRACTED]
-- [[fmt()_5]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[mini()]] - `calls` [EXTRACTED]
+- [[tile()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_53

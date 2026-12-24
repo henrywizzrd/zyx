@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 65
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-onPress()_6]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[Flake()_2]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_1]] - code - src/components/CardFrame.tsx
-- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()_1]] - code - src/components/kit/notch.ts
-- [[styles_81]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ArtistPage_1]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_3]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,32 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 11 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 16 edges to [[_COMMUNITY_Community 105]]
+- 12 edges to [[_COMMUNITY_Community 127]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 133]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 52, connects to 20 communities
-- [[CardFrame.tsx]] - degree 32, connects to 7 communities
-- [[FrameId]] - degree 5, connects to 3 communities
-- [[CardFrameOverlay()]] - degree 10, connects to 2 communities
-- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[ytmusic.ts]] - degree 88, connects to 17 communities
+- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[SuggestItem]] - degree 2, connects to 1 community
+- [[SearchResults]] - degree 2, connects to 1 community

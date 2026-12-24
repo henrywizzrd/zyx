@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_33
 ---
 
 # SwipeBack.tsx
@@ -24,6 +24,7 @@ tags:
 - [[FadeLayer()]] - `contains` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MotionCache()]] - `imports` [EXTRACTED]
@@ -37,13 +38,13 @@ tags:
 - [[SLIDE]] - `contains` [EXTRACTED]
 - [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetShade()]] - `contains` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack()]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[beginMotion()]] - `imports` [EXTRACTED]
@@ -60,7 +61,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[setSliding()]] - `imports` [EXTRACTED]
-- [[styles_55]] - `contains` [EXTRACTED]
+- [[styles_53]] - `contains` [EXTRACTED]
 - [[swipeLog()]] - `contains` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useAnimatedBack()]] - `contains` [EXTRACTED]
@@ -71,4 +72,4 @@ tags:
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[whenHandsOff()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_33

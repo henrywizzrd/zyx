@@ -1,67 +1,68 @@
 ---
 type: community
-members: 54
+members: 55
 ---
 
 # Community 19
 
-**Members:** 54 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step]] - code - src/components/RoomCoverPicker.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
-- [[add()_1]] - code - src/components/PostComposer.tsx
-- [[add()_2]] - code - src/components/RoomCoverPicker.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[create()_1]] - code - src/screens/HomeScreen.tsx
-- [[dbVersion()]] - code - src/data/db.ts
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getLikedTracks()]] - code - src/data/db.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
-- [[myTracks()]] - code - src/components/PostComposer.tsx
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[section()_1]] - code - src/components/PostComposer.tsx
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[songOf()]] - code - src/data/collection.ts
-- [[styles_30]] - code - src/components/PostComposer.tsx
-- [[styles_31]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_32]] - code - src/screens/MyCollectionScreen.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[useLibrary()]] - code - src/data/library.ts
-- [[windowUp()]] - code - src/components/touchWatch.ts
-- [[write()]] - code - src/data/collection.ts
+- [[dot-body()]] - code - src/components/ActionSheet.tsx
+- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
+- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
+- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Box]] - code - src/components/LibraryView.tsx
+- [[Cell()_2]] - code - src/components/LibraryView.tsx
+- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[Input]] - code - src/components/ActionSheet.tsx
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
+- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[PopLook]] - code - src/components/kit/Popup.tsx
+- [[PopSwitch()]] - code - src/components/kit/Popup.tsx
+- [[PopWords()]] - code - src/components/kit/Popup.tsx
+- [[SPRING_3]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[Sort]] - code - src/components/LibraryView.tsx
+- [[StringKey]] - code - src/i18n/strings.ts
+- [[TABLES]] - code - src/i18n/index.ts
+- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
+- [[ViewItem]] - code - src/components/LibraryView.tsx
+- [[WordsRow()]] - code - src/components/ActionSheet.tsx
+- [[en]] - code - src/i18n/strings.ts
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[i18nindex.ts]] - code - src/i18n/index.ts
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()]] - code - src/components/ActionSheet.tsx
+- [[place()]] - code - src/components/LibraryView.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[styles_34]] - code - src/components/ActionSheet.tsx
+- [[styles_35]] - code - src/components/LibraryView.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,74 +72,80 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 20]]
-- 20 edges to [[_COMMUNITY_Community 93]]
-- 18 edges to [[_COMMUNITY_Community 1]]
-- 16 edges to [[_COMMUNITY_Community 30]]
-- 14 edges to [[_COMMUNITY_Community 10]]
-- 13 edges to [[_COMMUNITY_Community 116]]
-- 13 edges to [[_COMMUNITY_Community 62]]
-- 13 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 10 edges to [[_COMMUNITY_Community 74]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 92]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 61]]
+- 22 edges to [[_COMMUNITY_Community 21]]
+- 20 edges to [[_COMMUNITY_Community 3]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 12]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 71]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 - 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[MyCollectionScreen.tsx]] - degree 83, connects to 32 communities
-- [[PostComposer.tsx]] - degree 59, connects to 25 communities
-- [[TextInput()]] - degree 46, connects to 22 communities
-- [[Modal.tsx]] - degree 25, connects to 19 communities
-- [[Modal()]] - degree 43, connects to 18 communities
+- [[i18nindex.ts]] - degree 110, connects to 54 communities
+- [[ActionSheet.tsx]] - degree 118, connects to 36 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 11 communities
+- [[StringKey]] - degree 17, connects to 11 communities
+- [[toastBridge.ts]] - degree 17, connects to 11 communities

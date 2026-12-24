@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 0"
+community: "Community 2"
 location: "L1368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_2
 ---
 
 # rampDuck()
 
 ## Connections
-- [[audio()]] - `calls` [EXTRACTED]
+- [[audio()_1]] - `calls` [EXTRACTED]
 - [[cancelDip()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[transition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_2

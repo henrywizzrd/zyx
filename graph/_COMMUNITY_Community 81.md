@@ -1,33 +1,34 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 81
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
 - [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
 - [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
 - [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
 - [[FRAME_SWINGS]] - code - src/data/frames.ts
 - [[FrameFx()]] - code - src/components/AvatarFrame.tsx
 - [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
 - [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
 - [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
 - [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
 - [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_1]] - code - src/components/AvatarFrame.tsx
 - [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
 - [[Twinkle()]] - code - src/components/AvatarFrame.tsx
 - [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
 - [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[run()_4]] - code - src/components/fxClock.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
 - [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
@@ -38,22 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 65]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 14 edges to [[_COMMUNITY_Community 58]]
+- 10 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
 - [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
-- [[useFxClock()]] - degree 10, connects to 3 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
-- [[LayeredFrameView()]] - degree 5, connects to 1 community
+- [[AvatarFrame()]] - degree 10, connects to 4 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FrameFx()]] - degree 9, connects to 1 community

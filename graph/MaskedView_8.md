@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 38"
-location: "L27"
+community: "Community 68"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_68
 ---
 
 # MaskedView
 
 ## Connections
-- [[ScrollEdge()]] - `calls` [EXTRACTED]
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[LyricsViewInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_68

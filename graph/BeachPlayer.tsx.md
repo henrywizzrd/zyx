@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_37
 ---
 
 # BeachPlayer.tsx
@@ -22,7 +22,7 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_3]] - `contains` [EXTRACTED]
+- [[Row()_6]] - `contains` [EXTRACTED]
 - [[SURGE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
@@ -31,11 +31,11 @@ tags:
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Star()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
 - [[buildBeach()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_37]] - `contains` [EXTRACTED]
+- [[styles_59]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_37

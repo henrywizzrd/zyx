@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 87"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_87
 ---
 
 # ReactButton()
 
 ## Connections
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[ReactButton.tsx]] - `contains` [EXTRACTED]
 - [[ReactMenu()]] - `calls` [EXTRACTED]
 - [[ReactionIcon()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[popIcon()]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_87

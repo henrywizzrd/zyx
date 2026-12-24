@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 9"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_9
 ---
 
 # ACircle
@@ -15,4 +15,4 @@ tags:
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Ring]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_9

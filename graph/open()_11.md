@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 58"
-location: "L49"
+community: "Community 74"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_74
 ---
 
 # open()
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[notificationAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_74

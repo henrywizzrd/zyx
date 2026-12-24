@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L424"
+community: "Community 3"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_3
 ---
 
 # chipSkin()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_3

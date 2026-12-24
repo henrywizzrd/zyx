@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 99"
+community: "Community 21"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_21
 ---
 
 # PopupSheet()
@@ -18,6 +18,8 @@ tags:
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[EndLivePopup()]] - `calls` [EXTRACTED]
+- [[FindSongSheet()]] - `calls` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports` [EXTRACTED]
 - [[GlassWarning.tsx]] - `imports` [EXTRACTED]
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
@@ -28,8 +30,10 @@ tags:
 - [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[close()_7]] - `contains` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
+- [[close()_1]] - `contains` [EXTRACTED]
 - [[gone()]] - `contains` [EXTRACTED]
 - [[leave()]] - `contains` [EXTRACTED]
 - [[swiped()]] - `contains` [EXTRACTED]
@@ -37,4 +41,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_21

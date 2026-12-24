@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 37"
+community: "Community 3"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_3
 ---
 
 # warmGenres()
@@ -18,4 +18,4 @@ tags:
 - [[loadGenre()]] - `calls` [EXTRACTED]
 - [[useGenres()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_3

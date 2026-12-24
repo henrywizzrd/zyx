@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 42"
+community: "Community 98"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_98
 ---
 
 # setFollow()
@@ -18,15 +18,15 @@ tags:
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()]] - `calls` [EXTRACTED]
-- [[add()_3]] - `calls` [EXTRACTED]
+- [[add()_4]] - `calls` [EXTRACTED]
+- [[add()_5]] - `calls` [EXTRACTED]
 - [[alexReact()]] - `calls` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[followBack()]] - `calls` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
-- [[toggle()_2]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
+- [[toggle()_4]] - `calls` [EXTRACTED]
 - [[toggleFollow()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_98

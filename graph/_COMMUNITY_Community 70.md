@@ -8,31 +8,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[ENDS]] - code - src/screens/RoomScreen.tsx
-- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[Pane]] - code - src/screens/RoomScreen.tsx
-- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
-- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
-- [[Skin_1]] - code - src/screens/RoomScreen.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[landDockStrip()]] - code - src/components/layout.ts
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[send()_3]] - code - src/screens/RoomScreen.tsx
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[styles_87]] - code - src/screens/RoomScreen.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[BlurView()]] - code - src/components/kit/Blur.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[MaskedView_10]] - code - src/components/QueueSheet.tsx
+- [[Modal()]] - code - src/components/kit/Modal.tsx
+- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
+- [[Sheet()_3]] - code - src/components/QueueSheet.tsx
+- [[close()_6]] - code - src/components/CommentsPopup.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[dayOf()_1]] - code - src/components/QueueSheet.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[load()_3]] - code - src/components/CommentsPopup.tsx
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_3]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_3]] - code - src/components/QueueSheet.tsx
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[send()_4]] - code - src/components/CommentsPopup.tsx
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[subs_27]] - code - src/components/AudioModeSheet.tsx
+- [[timeAgo()]] - code - src/data/social.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[windowUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,52 +42,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 32]]
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 100]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 3]]
+- 13 edges to [[_COMMUNITY_Community 12]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 9]]
 - 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 98]]
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 103]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[RoomScreen.tsx]] - degree 98, connects to 40 communities
-- [[RoomScreen()]] - degree 38, connects to 17 communities
-- [[HostQueue()]] - degree 9, connects to 6 communities
-- [[landDockStrip()]] - degree 9, connects to 5 communities
-- [[ListenerPlaylist()]] - degree 7, connects to 4 communities
+- [[Modal()]] - degree 43, connects to 19 communities
+- [[Modal.tsx]] - degree 25, connects to 19 communities
+- [[BlurView()]] - degree 25, connects to 13 communities
+- [[Sheet()_3]] - degree 25, connects to 11 communities
+- [[CommentsPopup()]] - degree 21, connects to 10 communities

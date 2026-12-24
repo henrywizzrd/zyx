@@ -1,32 +1,31 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 32"
-location: "L15"
+community: "Community 41"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_41
 ---
 
 # sb()
 
 ## Connections
-- [[createRoom()]] - `calls` [EXTRACTED]
-- [[endLive()]] - `calls` [EXTRACTED]
-- [[joinRoomByCode()]] - `calls` [EXTRACTED]
-- [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
-- [[open()_6]] - `calls` [EXTRACTED]
-- [[publishNowPlaying()]] - `calls` [EXTRACTED]
-- [[release()_1]] - `calls` [EXTRACTED]
-- [[reserveRoomCode()]] - `calls` [EXTRACTED]
-- [[roomPlaylistTracks()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sendMessage()]] - `calls` [EXTRACTED]
-- [[setRoomCover()]] - `calls` [EXTRACTED]
+- [[auth.ts]] - `contains` [EXTRACTED]
+- [[callReset()]] - `calls` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[finishOAuth()]] - `calls` [EXTRACTED]
+- [[resendCode()]] - `calls` [EXTRACTED]
+- [[signIn()]] - `calls` [EXTRACTED]
+- [[signInEmail()]] - `calls` [EXTRACTED]
+- [[signInWithGoogle()]] - `calls` [EXTRACTED]
+- [[signOut()]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[uploadTracks()]] - `calls` [EXTRACTED]
+- [[syncSession()]] - `calls` [EXTRACTED]
+- [[usernameExists()]] - `calls` [EXTRACTED]
+- [[verifyCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_41

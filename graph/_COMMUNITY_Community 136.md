@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 136
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_5]] - code - scripts/ci/lab-prune.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[ref_supabase_supabase_js]] - concept
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
+- [[Ctx]] - code - src/theme/ThemeTransition.tsx
+- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
+- [[Point_1]] - code - src/theme/ThemeTransition.tsx
+- [[Shot]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
+- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
+- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[lab-prune.js]] - degree 7, connects to 1 community
-- [[manifest()]] - degree 2, connects to 1 community
+- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
+- [[useThemeTransition()]] - degree 3, connects to 2 communities
+- [[ThemeEffect]] - degree 2, connects to 1 community

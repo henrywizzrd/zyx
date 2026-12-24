@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CreateRoomPopup.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
 community: "Community 74"
-location: "L63"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # toggle()
 
 ## Connections
-- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
 - [[selectionAsync()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

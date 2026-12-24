@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 134
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_7]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_4]] - code - scripts/ci/android-signing.js
+- [[rel_1]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[android-signing.js]] - degree 10, connects to 2 communities

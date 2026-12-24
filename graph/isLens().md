@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 41"
+community: "Community 26"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_26
 ---
 
 # isLens()
@@ -22,4 +22,4 @@ tags:
 - [[materials.ts]] - `contains` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_26

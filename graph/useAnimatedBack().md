@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 1"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_1
 ---
 
 # useAnimatedBack()
@@ -28,6 +28,8 @@ tags:
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
+- [[ImportMissingScreen()]] - `calls` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[LogScreen()]] - `calls` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[MuseumScreen()]] - `calls` [EXTRACTED]
@@ -38,14 +40,14 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `contains` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_1

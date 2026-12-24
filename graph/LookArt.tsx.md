@@ -1,0 +1,45 @@
+---
+source_file: "src/components/LookArt.tsx"
+type: "code"
+community: "Community 11"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_11
+---
+
+# LookArt.tsx
+
+## Connections
+- [[HomeArt]] - `contains` [EXTRACTED]
+- [[LINE]] - `contains` [EXTRACTED]
+- [[Look_2]] - `imports` [EXTRACTED]
+- [[POP_SHADOW_OFFSET]] - `imports` [EXTRACTED]
+- [[PlayerArt]] - `contains` [EXTRACTED]
+- [[PlayerLook]] - `imports` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SCENES]] - `contains` [EXTRACTED]
+- [[SearchArt]] - `contains` [EXTRACTED]
+- [[SearchLayout]] - `imports` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
+- [[Theme]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[accents.ts]] - `imports_from` [EXTRACTED]
+- [[isLightBg()]] - `imports` [EXTRACTED]
+- [[paint()]] - `contains` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_night_light_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
+- [[searchlayout.ts]] - `imports_from` [EXTRACTED]
+- [[themeWith()]] - `imports` [EXTRACTED]
+- [[types.ts]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_11

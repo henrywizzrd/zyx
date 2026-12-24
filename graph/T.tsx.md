@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_30
 ---
 
 # T.tsx
@@ -41,6 +41,7 @@ tags:
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
@@ -58,6 +59,7 @@ tags:
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[InsideStep.tsx]] - `imports_from` [EXTRACTED]
@@ -82,6 +84,7 @@ tags:
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -102,6 +105,7 @@ tags:
 - [[Scale.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -111,20 +115,23 @@ tags:
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `contains` [EXTRACTED]
 - [[TextInput()]] - `contains` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[WideButton.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[face()_1]] - `contains` [EXTRACTED]
+- [[face()]] - `contains` [EXTRACTED]
 - [[fontEpoch]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fontsLoaded()]] - `imports` [EXTRACTED]
@@ -136,4 +143,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_30

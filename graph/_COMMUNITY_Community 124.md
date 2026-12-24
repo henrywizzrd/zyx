@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 124
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +28,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 13 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 12, connects to 3 communities
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community
+- [[RoomSync.tsx]] - degree 18, connects to 8 communities
+- [[useActiveRoom()]] - degree 12, connects to 4 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 4 communities
+- [[useRoom()]] - degree 7, connects to 3 communities
+- [[Sync()]] - degree 10, connects to 2 communities

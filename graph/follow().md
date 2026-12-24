@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 98"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_98
 ---
 
 # follow()
@@ -16,4 +16,4 @@ tags:
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_98

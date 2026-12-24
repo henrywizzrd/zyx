@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 24"
-location: "L97"
+community: "Community 49"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_49
 ---
 
 # Chevron()
@@ -14,10 +14,14 @@ tags:
 ## Connections
 - [[ImportScreen()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[SupportRow()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_49

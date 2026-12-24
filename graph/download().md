@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 63"
+community: "Community 42"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_42
 ---
 
 # download()
@@ -16,13 +16,13 @@ tags:
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[emit()_1]] - `calls` [EXTRACTED]
 - [[fs()_2]] - `calls` [EXTRACTED]
-- [[known()_1]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[quick()]] - `calls` [EXTRACTED]
 - [[rangeDownload()]] - `calls` [EXTRACTED]
 - [[saveCover()]] - `calls` [EXTRACTED]
 - [[setDownload()]] - `calls` [EXTRACTED]
-- [[worker()_1]] - `calls` [EXTRACTED]
+- [[worker()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_42

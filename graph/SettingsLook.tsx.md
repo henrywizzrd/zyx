@@ -1,64 +1,58 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_49
 ---
 
 # SettingsLook.tsx
 
 ## Connections
 - [[APP_ICONS]] - `imports` [EXTRACTED]
-- [[DockPreview()]] - `contains` [EXTRACTED]
+- [[Chevron()]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
-- [[Glass.tsx]] - `imports_from` [EXTRACTED]
-- [[GlassFill()]] - `imports` [EXTRACTED]
-- [[IconPreview()]] - `contains` [EXTRACTED]
+- [[HomeArt]] - `imports` [EXTRACTED]
 - [[LOOK_NAME]] - `imports` [EXTRACTED]
-- [[LookTiles()]] - `contains` [EXTRACTED]
-- [[Mini()]] - `contains` [EXTRACTED]
+- [[LookArt.tsx]] - `imports_from` [EXTRACTED]
+- [[LookCard()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
-- [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
-- [[PlayerPreview()]] - `contains` [EXTRACTED]
 - [[ProfileHero()]] - `contains` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SEASONAL_ICONS]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SupportCard()]] - `contains` [EXTRACTED]
+- [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
+- [[SupportRow()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[ThemePreview()]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeT]] - `contains` [EXTRACTED]
-- [[ToonBadge()]] - `imports` [EXTRACTED]
-- [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[WORD_PREVIEWS]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 - [[appIconsAvailable()]] - `imports` [EXTRACTED]
 - [[currentAppIcon()]] - `imports` [EXTRACTED]
-- [[glassShadow()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lookOf()]] - `imports` [EXTRACTED]
+- [[lookOfTheme()]] - `imports` [EXTRACTED]
 - [[lookSkin()]] - `contains` [EXTRACTED]
 - [[looks.ts]] - `imports_from` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
 - [[parseWordIcon()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_43]] - `contains` [EXTRACTED]
+- [[styles_68]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_49

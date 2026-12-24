@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 92
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[QueueItem]] - code - src/player/PlayerProvider.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[SPRING_6]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[ref_react_native_safe_area_context]] - concept
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[styles_107]] - code - src/components/QueueSheet.tsx
-- [[subs_26]] - code - src/components/AudioModeSheet.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[AttachKind]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_2]] - code - src/data/social.ts
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_11]] - code - src/data/social.ts
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[social.ts]] - code - src/data/social.ts
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[userLink()]] - code - src/data/shareLink.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,59 +37,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 122]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 31]]
+- 16 edges to [[_COMMUNITY_Community 34]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 12 edges to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[QueueSheet.tsx]] - degree 62, connects to 29 communities
-- [[ref_react_native_safe_area_context]] - degree 35, connects to 25 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 12 communities
-- [[AudioModeSheet.tsx]] - degree 17, connects to 7 communities
-- [[useHeavyReady()]] - degree 5, connects to 4 communities
+- [[currentAccount()]] - degree 81, connects to 22 communities
+- [[social.ts]] - degree 41, connects to 13 communities
+- [[userLink()]] - degree 9, connects to 4 communities
+- [[useMyPosts()]] - degree 5, connects to 3 communities
+- [[deletePost()]] - degree 8, connects to 2 communities

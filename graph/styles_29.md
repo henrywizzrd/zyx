@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 18"
-location: "L339"
+community: "Community 17"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_17
 ---
 
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[LogOverview.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_17

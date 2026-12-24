@@ -1,42 +1,40 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 26"
-location: "L109"
+community: "Community 49"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_49
 ---
 
 # SettingsScreen()
 
 ## Connections
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[IconTile()_1]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
-- [[LookTiles()]] - `calls` [EXTRACTED]
+- [[LookCard()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
-- [[Seg()_2]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[SplitPane()]] - `calls` [EXTRACTED]
-- [[SupportCard()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[SupportRow()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Toggle()_1]] - `calls` [EXTRACTED]
+- [[askInstaller()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
 - [[confirmReset()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `calls` [EXTRACTED]
-- [[lookOf()]] - `calls` [EXTRACTED]
+- [[installerName()]] - `calls` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[solidShadow()]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
 - [[usd()]] - `contains` [EXTRACTED]
@@ -48,6 +46,7 @@ tags:
 - [[useFunding()]] - `calls` [EXTRACTED]
 - [[useHaptics()]] - `calls` [EXTRACTED]
 - [[useHistoryPaused()]] - `calls` [EXTRACTED]
+- [[useInstaller()]] - `calls` [EXTRACTED]
 - [[useIsAdmin()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
@@ -60,6 +59,6 @@ tags:
 - [[useStreak()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
-- [[useVersionText()]] - `calls` [EXTRACTED]
+- [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_49

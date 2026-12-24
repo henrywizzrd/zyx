@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/data/db.ts"
 type: "code"
-community: "Community 13"
-location: "L311"
+community: "Community 23"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_23
 ---
 
 # open()
 
 ## Connections
-- [[LibraryScreen()]] - `contains` [EXTRACTED]
+- [[db.ts]] - `contains` [EXTRACTED]
+- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_23

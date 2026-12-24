@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L917"
+community: "Community 7"
+location: "L986"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_7
 ---
 
 # Pulse()
@@ -16,4 +16,4 @@ tags:
 - [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 - [[useStill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,19 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Onboarding.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 39"
-location: "L49"
+community: "Community 53"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_53
 ---
 
 # finish()
 
 ## Connections
-- [[Onboarding()]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_53

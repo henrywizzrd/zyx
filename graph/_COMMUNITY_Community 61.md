@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 61
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[Count()_1]] - code - src/components/Count.tsx
-- [[Count.tsx]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[ImageSlot]] - code - src/data/profile.ts
-- [[PickedImage]] - code - src/data/profile.ts
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[rise()]] - code - src/components/Count.tsx
-- [[styles_74]] - code - src/components/StreakAvatar.tsx
-- [[styles_75]] - code - src/screens/BordersScreen.tsx
-- [[styles_76]] - code - src/screens/EditProfileScreen.tsx
-- [[useFrame()]] - code - src/components/layout.ts
-- [[useFrame()_1]] - code - src/data/frames.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[Airplay]] - code - src/components/deck/OutputChip.tsx
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[Route]] - code - src/components/deck/OutputChip.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[bar()_3]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_4]] - code - src/components/deck/look.ts
+- [[hsl()_1]] - code - src/components/deck/look.ts
+- [[hueOf()_1]] - code - src/components/deck/look.ts
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[ref_react_airplay]] - concept
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_86]] - code - src/components/deck/Cassette.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,52 +46,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 49]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 10]]
-- 12 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 35]]
-- 12 edges to [[_COMMUNITY_Community 75]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[EditProfileScreen.tsx]] - degree 67, connects to 31 communities
-- [[BordersScreen.tsx]] - degree 45, connects to 22 communities
-- [[StreakAvatar.tsx]] - degree 44, connects to 21 communities
-- [[EditProfileScreen()]] - degree 30, connects to 15 communities
-- [[BordersScreen()]] - degree 19, connects to 8 communities
+- [[look.ts]] - degree 21, connects to 9 communities
+- [[OutputChip.tsx]] - degree 16, connects to 7 communities
+- [[Cassette.tsx]] - degree 22, connects to 6 communities
+- [[DeckLook]] - degree 8, connects to 5 communities
+- [[TapePage()]] - degree 6, connects to 5 communities

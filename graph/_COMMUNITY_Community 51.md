@@ -1,46 +1,47 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 51
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[ref_expo_audio]] - concept
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[startFade()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +51,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 23 edges to [[_COMMUNITY_Community 106]]
+- 10 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 34, connects to 3 communities
+- [[Ambient.tsx]] - degree 76, connects to 16 communities
+- [[SmokeSky()]] - degree 9, connects to 5 communities
+- [[Canvas]] - degree 7, connects to 2 communities
+- [[StarrySky()]] - degree 5, connects to 2 communities
+- [[SvgScene()]] - degree 5, connects to 2 communities

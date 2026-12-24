@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 0"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_2
 ---
 
 # fxEngine.ts
@@ -57,7 +57,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
-- [[fs()]] - `contains` [EXTRACTED]
+- [[fs()_1]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
@@ -155,7 +155,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()]] - `contains` [EXTRACTED]
+- [[sync()_1]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -166,4 +166,4 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_2

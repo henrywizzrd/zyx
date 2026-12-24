@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 79"
-location: "L58"
+community: "Community 70"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_70
 ---
 
 # close()
 
 ## Connections
-- [[ReactMenu()]] - `contains` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_70

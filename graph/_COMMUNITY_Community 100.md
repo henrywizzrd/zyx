@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 100
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Avatar()]] - code - src/components/PopKit.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()]] - code - src/components/RoomsPanel.tsx
-- [[styles_8]] - code - src/components/RoomsPanel.tsx
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[inflight]] - code - src/data/alexBrain.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[pickFor()]] - code - src/data/alexBrain.ts
+- [[queryFor()]] - code - src/data/country.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[start()]] - code - src/data/alexBrain.ts
+- [[subs_1]] - code - src/data/alexBrain.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[tick()]] - code - src/data/alexBrain.ts
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,43 +35,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 64]]
-- 10 edges to [[_COMMUNITY_Community 75]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 70]]
-- 8 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 70, connects to 28 communities
-- [[RoomsPanel()]] - degree 31, connects to 13 communities
-- [[Avatar()]] - degree 16, connects to 7 communities
-- [[HostChip()]] - degree 12, connects to 7 communities
-- [[getFollowingIds()]] - degree 10, connects to 5 communities
+- [[alexBrain.ts]] - degree 38, connects to 16 communities
+- [[pickFor()]] - degree 10, connects to 5 communities
+- [[useAlexSay()]] - degree 8, connects to 4 communities
+- [[searchPlaylists()]] - degree 7, connects to 4 communities
+- [[queryFor()]] - degree 6, connects to 2 communities

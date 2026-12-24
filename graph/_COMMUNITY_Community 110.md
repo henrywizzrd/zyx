@@ -20,7 +20,7 @@ members: 15
 - [[reportListening()]] - code - src/data/presence.ts
 - [[sb()_1]] - code - src/data/presence.ts
 - [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_1]] - code - src/data/presence.ts
+- [[subs_2]] - code - src/data/presence.ts
 - [[useListening()]] - code - src/data/presence.ts
 - [[useShowListening()]] - code - src/data/presence.ts
 
@@ -32,22 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
 - [[presence.ts]] - degree 24, connects to 9 communities
 - [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
 - [[useShowListening()]] - degree 8, connects to 2 communities
 - [[getMyFollowingCount()]] - degree 5, connects to 2 communities
-- [[getMutuals()]] - degree 4, connects to 2 communities
+- [[setShowListening()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 87"
+community: "Community 18"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_18
 ---
 
 # MOVE_SPRING
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_18

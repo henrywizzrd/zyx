@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 131
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_3]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_1]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[Flags]] - code - src/debug/vinylFlags.ts
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[flags_2]] - code - src/debug/vinylFlags.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[subs_5]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[vinylFlags.ts]] - degree 19, connects to 9 communities
+- [[setVinylFlag()]] - degree 5, connects to 3 communities
+- [[resetVinylFlags()]] - degree 4, connects to 3 communities
+- [[safeGet()]] - degree 2, connects to 1 community
+- [[VINYL_FLAGS]] - degree 2, connects to 1 community

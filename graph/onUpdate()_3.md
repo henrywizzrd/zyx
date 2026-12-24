@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 36"
-location: "L142"
+community: "Community 70"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_70
 ---
 
 # onUpdate()
 
 ## Connections
-- [[SwipeBack()]] - `contains` [EXTRACTED]
+- [[Sheet()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_70

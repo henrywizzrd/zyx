@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 75"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_1
 ---
 
 # ref_expo_vector_icons
@@ -31,6 +31,7 @@ tags:
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
@@ -94,4 +95,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_75
+#graphify/concept #graphify/EXTRACTED #community/Community_1

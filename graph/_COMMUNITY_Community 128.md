@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()]] - code - src/components/ZyxDock.tsx
-- [[squish()]] - code - src/components/ZyxDock.tsx
-- [[widthOf()]] - code - src/components/ZyxDock.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[ZyxDock()]] - degree 26, connects to 11 communities
-- [[onBubbleHold()]] - degree 2, connects to 1 community
+- [[loadFonts()]] - degree 12, connects to 3 communities
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community

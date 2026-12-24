@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DropPreview.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_72
 ---
 
 # DropPreview.tsx
@@ -17,9 +17,9 @@ tags:
 - [[Position]] - `imports` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[computeLayout()]] - `imports` [EXTRACTED]
 - [[dockSize()]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[useDrag()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_72

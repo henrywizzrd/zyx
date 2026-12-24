@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 24"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_24
 ---
 
 # DotPill()
@@ -19,4 +19,4 @@ tags:
 - [[kit.tsx]] - `contains` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_24

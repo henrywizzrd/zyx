@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 54"
+community: "Community 100"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_100
 ---
 
 # alexBrain.ts
@@ -23,12 +23,12 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[baseFor()]] - `contains` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
-- [[dayKey()_1]] - `imports` [EXTRACTED]
+- [[dayKey()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[getCountry()]] - `imports` [EXTRACTED]
 - [[getPlayCountSince()]] - `imports` [EXTRACTED]
 - [[getTopArtists()]] - `imports` [EXTRACTED]
-- [[inflight_2]] - `contains` [EXTRACTED]
+- [[inflight]] - `contains` [EXTRACTED]
 - [[isStudent()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
@@ -36,14 +36,14 @@ tags:
 - [[moodAt()]] - `contains` [EXTRACTED]
 - [[now]] - `contains` [EXTRACTED]
 - [[phaseAt()]] - `contains` [EXTRACTED]
-- [[pickFor()_1]] - `contains` [EXTRACTED]
+- [[pickFor()]] - `contains` [EXTRACTED]
 - [[queryFor()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[searchPlaylists()]] - `imports` [EXTRACTED]
-- [[start()_2]] - `contains` [EXTRACTED]
+- [[start()]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[subs_19]] - `contains` [EXTRACTED]
+- [[subs_1]] - `contains` [EXTRACTED]
 - [[taste()]] - `contains` [EXTRACTED]
 - [[tick()]] - `contains` [EXTRACTED]
 - [[useAlexNow()]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_100

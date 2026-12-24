@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 31"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_31
 ---
 
 # shelvesEl()
@@ -18,7 +18,7 @@ tags:
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[VideoCard()]] - `calls` [EXTRACTED]
-- [[openCard()]] - `calls` [EXTRACTED]
+- [[openCard()_1]] - `calls` [EXTRACTED]
 - [[shelfKind()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_31

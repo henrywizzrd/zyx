@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # MyPlaylists()
@@ -16,16 +16,16 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[cover()]] - `contains` [EXTRACTED]
-- [[create()_1]] - `contains` [EXTRACTED]
+- [[create()]] - `contains` [EXTRACTED]
 - [[getLikedIds()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[iconCover()]] - `contains` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[openLibraryPlaylists()]] - `indirect_call` [INFERRED]
-- [[tile()_3]] - `contains` [EXTRACTED]
+- [[tile()]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

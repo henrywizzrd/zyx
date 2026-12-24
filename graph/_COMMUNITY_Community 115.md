@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 115
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point_1]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_3]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[ring()]] - code - src/components/Glass.tsx
+- [[styles_16]] - code - src/components/MiniPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,21 +31,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 8 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[loadSkiaImage()]] - degree 4, connects to 2 communities
-- [[useThemeTransition()]] - degree 3, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[MiniPlayer.tsx]] - degree 30, connects to 13 communities
+- [[MiniPlayer()]] - degree 12, connects to 5 communities
+- [[prewarmPlayer()]] - degree 9, connects to 5 communities
+- [[ArtSlab()]] - degree 10, connects to 4 communities
+- [[playerOrigin]] - degree 6, connects to 4 communities

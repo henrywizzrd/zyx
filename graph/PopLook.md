@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 121"
+community: "Community 19"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_19
 ---
 
 # PopLook
@@ -17,5 +17,6 @@ tags:
 - [[LibraryView.tsx]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_19

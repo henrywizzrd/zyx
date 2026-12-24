@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 82
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AG_1]] - code - src/components/deck/Room.tsx
-- [[APath_2]] - code - src/components/deck/Room.tsx
-- [[Mic]] - code - src/components/deck/Room.tsx
-- [[PICKS_1]] - code - src/components/deck/Room.tsx
-- [[RIBS]] - code - src/components/deck/Room.tsx
-- [[Room.tsx]] - code - src/components/deck/Room.tsx
-- [[RoomPage()]] - code - src/components/deck/Room.tsx
-- [[Wall]] - code - src/components/deck/Room.tsx
-- [[back()_1]] - code - src/components/deck/Room.tsx
-- [[floor()]] - code - src/components/deck/Room.tsx
-- [[go()_4]] - code - src/components/deck/Room.tsx
-- [[hear()]] - code - src/components/deck/Room.tsx
-- [[isHex()]] - code - src/components/deck/Room.tsx
-- [[mix()_1]] - code - src/components/deck/Room.tsx
-- [[n1()]] - code - src/components/deck/Room.tsx
-- [[rgb()_2]] - code - src/components/deck/Room.tsx
-- [[roomName()]] - code - src/components/deck/Room.tsx
-- [[roomSeconds()]] - code - src/player/fxEngine.ts
-- [[setRoomSize()]] - code - src/player/fxEngine.ts
-- [[styles_98]] - code - src/components/deck/Room.tsx
-- [[wall()]] - code - src/components/deck/Room.tsx
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Label()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
+- [[box()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[deleteAppFile()_1]] - code - src/data/files.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[nameOf()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,19 +39,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 15 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[Room.tsx]] - degree 39, connects to 9 communities
-- [[RoomPage()]] - degree 18, connects to 3 communities
-- [[roomSeconds()]] - degree 7, connects to 2 communities
-- [[setRoomSize()]] - degree 7, connects to 1 community
-- [[roomName()]] - degree 4, connects to 1 community
+- [[ThemeStudioScreen()]] - degree 27, connects to 14 communities
+- [[GlassPane()]] - degree 23, connects to 8 communities
+- [[CartoonPane()]] - degree 12, connects to 7 communities
+- [[files.ts]] - degree 8, connects to 5 communities
+- [[Accents()]] - degree 7, connects to 5 communities

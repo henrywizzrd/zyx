@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 146
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-body()]] - code - src/components/ActionSheet.tsx
-- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
-- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
-- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 
 ## Top bridge nodes
-- [[Confirm]] - degree 4, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

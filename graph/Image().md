@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 1"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_1
 ---
 
 # Image()
@@ -17,8 +17,8 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
@@ -57,7 +57,6 @@ tags:
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
-- [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports` [EXTRACTED]
@@ -67,13 +66,14 @@ tags:
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
+- [[SongRow()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
-- [[cover()_2]] - `calls` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
-- [[row()_7]] - `calls` [EXTRACTED]
-- [[row()_6]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
+- [[row()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_1

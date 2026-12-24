@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 18"
-location: "L98"
+community: "Community 0"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_0
 ---
 
 # drop()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
-- [[clean()]] - `calls` [EXTRACTED]
+- [[EditHome()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_0

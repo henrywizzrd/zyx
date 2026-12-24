@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_21
 ---
 
 # CountryPicker.tsx
@@ -17,7 +17,7 @@ tags:
 - [[CountryPicker()]] - `contains` [EXTRACTED]
 - [[Picker()]] - `contains` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
-- [[PopRow()_1]] - `imports` [EXTRACTED]
+- [[PopRow()]] - `imports` [EXTRACTED]
 - [[PopTitle()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PopupSheet()]] - `imports` [EXTRACTED]
@@ -27,16 +27,16 @@ tags:
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
 - [[countryPicked()]] - `imports` [EXTRACTED]
-- [[fold()_2]] - `contains` [EXTRACTED]
+- [[fold()_1]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[setCountry()]] - `imports` [EXTRACTED]
-- [[styles_70]] - `contains` [EXTRACTED]
+- [[styles_36]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_21

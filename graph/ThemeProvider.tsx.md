@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_26
 ---
 
 # ThemeProvider.tsx
@@ -61,11 +61,13 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSection]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGS]] - `contains` [EXTRACTED]
 - [[LIBRARY_LAYOUTS]] - `contains` [EXTRACTED]
 - [[LOOKS]] - `contains` [EXTRACTED]
+- [[LOOK_FIELDS]] - `contains` [EXTRACTED]
 - [[LensMaterial]] - `imports` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -73,6 +75,8 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Look_2]] - `contains` [EXTRACTED]
+- [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniAnchor]] - `imports` [EXTRACTED]
@@ -96,6 +100,7 @@ tags:
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLook]] - `imports` [EXTRACTED]
 - [[PlayerLookScope()]] - `contains` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
@@ -123,6 +128,7 @@ tags:
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -133,10 +139,11 @@ tags:
 - [[SmokeTone]] - `imports` [EXTRACTED]
 - [[SplitPane.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
@@ -146,13 +153,15 @@ tags:
 - [[ThemeContextValue]] - `contains` [EXTRACTED]
 - [[ThemePresetId]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `contains` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
 - [[TrendingRange]] - `imports` [EXTRACTED]
 - [[TrendingRegion]] - `imports` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[WideButton.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
@@ -182,6 +191,8 @@ tags:
 - [[isPlainObject()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
+- [[lookKey()]] - `contains` [EXTRACTED]
+- [[lookOfTheme()]] - `contains` [EXTRACTED]
 - [[markBackupDirty()]] - `imports` [EXTRACTED]
 - [[materials.ts]] - `imports_from` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
@@ -189,6 +200,7 @@ tags:
 - [[migrateMaterial()]] - `imports` [EXTRACTED]
 - [[noteOrientation()]] - `imports` [EXTRACTED]
 - [[orient()]] - `contains` [EXTRACTED]
+- [[pickLook()]] - `contains` [EXTRACTED]
 - [[playerFor()]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popSystemTheme()]] - `imports` [EXTRACTED]
@@ -212,6 +224,7 @@ tags:
 - [[systemPreset()]] - `contains` [EXTRACTED]
 - [[themeBridge]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `contains` [EXTRACTED]
+- [[themeWith()]] - `contains` [EXTRACTED]
 - [[toonDark()]] - `imports` [EXTRACTED]
 - [[toonSeed()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
@@ -222,4 +235,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_26

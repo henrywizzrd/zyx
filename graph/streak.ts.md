@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 49"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_39
 ---
 
 # streak.ts
@@ -28,14 +28,14 @@ tags:
 - [[alexBrain.ts]] - `imports_from` [EXTRACTED]
 - [[bump()]] - `contains` [EXTRACTED]
 - [[compute()]] - `contains` [EXTRACTED]
-- [[dayKey()_1]] - `contains` [EXTRACTED]
+- [[dayKey()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[dbVersion()]] - `imports` [EXTRACTED]
 - [[getPlayDays()]] - `imports` [EXTRACTED]
 - [[getStreak()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[later()]] - `contains` [EXTRACTED]
+- [[later()_1]] - `contains` [EXTRACTED]
 - [[markUnlockSeen()]] - `contains` [EXTRACTED]
 - [[playDays()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[wearBorder()]] - `contains` [EXTRACTED]
 - [[weekOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_39

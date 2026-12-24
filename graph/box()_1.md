@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L571"
+community: "Community 82"
+location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_82
 ---
 
 # box()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToonMini()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_82

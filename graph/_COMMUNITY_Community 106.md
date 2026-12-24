@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 106
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
+- [[Layer()]] - code - src/theme/effects/Ambient.tsx
+- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
+- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
+- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
+- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
+- [[rnd()]] - code - src/theme/effects/Ambient.tsx
+- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
+- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 23 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[LeafCanvas()]] - degree 12, connects to 4 communities
+- [[SnowCanvas()]] - degree 11, connects to 3 communities
+- [[StarryDrift()]] - degree 9, connects to 3 communities
+- [[CoffeeBeans()]] - degree 10, connects to 2 communities
+- [[SakuraPetals()]] - degree 10, connects to 2 communities

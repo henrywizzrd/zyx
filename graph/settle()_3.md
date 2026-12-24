@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 18"
-location: "L164"
+community: "Community 6"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_6
 ---
 
 # settle()
 
 ## Connections
-- [[Row()_2]] - `contains` [EXTRACTED]
+- [[Deck()]] - `contains` [EXTRACTED]
+- [[goTo()]] - `calls` [EXTRACTED]
+- [[mod()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_6

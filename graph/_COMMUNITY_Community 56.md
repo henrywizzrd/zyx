@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[dot-onPress()_5]] - code - src/components/kit/Popup.tsx
-- [[dot-run()_3]] - code - src/components/CenterMenu.tsx
-- [[Btn_1]] - code - src/components/kit/Popup.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[SPRING_5]] - code - src/components/kit/Popup.tsx
-- [[Tick()_1]] - code - src/components/kit/Popup.tsx
-- [[clear()_2]] - code - src/components/kit/Popup.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[fold()_2]] - code - src/components/CountryPicker.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[one()]] - code - src/components/kit/Popup.tsx
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[styles_70]] - code - src/components/CountryPicker.tsx
-- [[styles_71]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect_1]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_5]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
+- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[ref_react_native_view_shot]] - concept
+- [[styles_78]] - code - src/components/PlayerTransition.tsx
+- [[vinylArt]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,40 +49,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 99]]
-- 16 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 62, connects to 24 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 13 communities
-- [[CenterMenu.tsx]] - degree 19, connects to 9 communities
-- [[PopButtons()]] - degree 19, connects to 7 communities
-- [[usePopLook()]] - degree 17, connects to 7 communities
+- [[PlayerTransition.tsx]] - degree 71, connects to 23 communities
+- [[PlayerTransition()]] - degree 20, connects to 9 communities
+- [[lightOpen.ts]] - degree 9, connects to 6 communities
+- [[ThemeTransition()]] - degree 8, connects to 4 communities
+- [[LIGHT_OPEN]] - degree 5, connects to 3 communities

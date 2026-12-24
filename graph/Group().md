@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 24"
-location: "L22"
+community: "Community 30"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_30
 ---
 
 # Group()
@@ -20,18 +20,24 @@ tags:
 - [[DockSettingsScreen()]] - `calls` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
+- [[GlassPane()]] - `calls` [EXTRACTED]
+- [[ImportMissingScreen()]] - `calls` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportScreen()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_30

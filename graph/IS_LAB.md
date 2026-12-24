@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/variant.ts"
 type: "code"
-community: "Community 26"
+community: "Community 49"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_49
 ---
 
 # IS_LAB
@@ -15,8 +15,9 @@ tags:
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `imports` [EXTRACTED]
 - [[looks.ts]] - `imports` [EXTRACTED]
 - [[variant.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_49

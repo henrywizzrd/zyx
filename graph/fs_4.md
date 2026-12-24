@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/android-release-tuning.js"
+source_file: "scripts/ci/set-channel.js"
 type: "code"
-community: "Community 134"
-location: "L8"
+community: "Community 112"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_112
 ---
 
 # fs
 
 ## Connections
-- [[android-release-tuning.js]] - `contains` [EXTRACTED]
+- [[set-channel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_112

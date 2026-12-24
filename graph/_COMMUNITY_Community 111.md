@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 111
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Point]] - code - src/components/touchWatch.ts
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[changed()]] - code - src/components/touchWatch.ts
-- [[down_1]] - code - src/components/touchWatch.ts
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchPressed()]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[Ask_1]] - code - src/components/GlassWarning.tsx
+- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
+- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
+- [[PICKS]] - code - src/components/GlassWarning.tsx
+- [[memoryGb()]] - code - src/components/GlassWarning.tsx
+- [[open()_3]] - code - src/components/GlassWarning.tsx
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_minimal_dark_webp]] - concept
+- [[ref_assets_themes_minimal_light_webp]] - concept
+- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
+- [[styles_14]] - code - src/components/GlassWarning.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +31,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 22, connects to 6 communities
-- [[whenHandsOff()]] - degree 5, connects to 1 community
-- [[touchPressed()]] - degree 3, connects to 1 community
-- [[look()_1]] - degree 3, connects to 1 community
-- [[look()]] - degree 2, connects to 1 community
+- [[GlassWarning.tsx]] - degree 38, connects to 18 communities
+- [[shouldWarn()]] - degree 6, connects to 3 communities
+- [[GlassWarningHost()]] - degree 4, connects to 2 communities
+- [[memoryGb()]] - degree 3, connects to 1 community
+- [[open()_3]] - degree 2, connects to 1 community

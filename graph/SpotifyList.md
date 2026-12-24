@@ -12,7 +12,7 @@ tags:
 # SpotifyList
 
 ## Connections
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
+- [[importJob.ts]] - `imports` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 

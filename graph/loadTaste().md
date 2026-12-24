@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 15"
-location: "L44"
+community: "Community 7"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_7
 ---
 
 # loadTaste()
@@ -16,8 +16,9 @@ tags:
 - [[getRecent()]] - `calls` [EXTRACTED]
 - [[getTopArtists()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports_from` [EXTRACTED]
+- [[showMore()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_7

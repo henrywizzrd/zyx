@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 3"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_3
 ---
 
 # WrapPill()
@@ -18,11 +18,11 @@ tags:
 - [[Star()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WrapPill.tsx]] - `contains` [EXTRACTED]
-- [[open()_10]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
 - [[runLoop()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useStill()]] - `calls` [EXTRACTED]
 - [[wrapReady()]] - `calls` [EXTRACTED]
 - [[wrapYear()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_3

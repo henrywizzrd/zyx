@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 44
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[MissingList]] - code - src/data/importMissing.ts
+- [[MissingSong]] - code - src/data/importMissing.ts
 - [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[T]] - code - src/data/importJob.ts
+- [[afterFound()]] - code - src/data/importMissing.ts
+- [[all()]] - code - src/data/importMissing.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[end()_1]] - code - src/data/importJob.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[forgetMissing()]] - code - src/data/importMissing.ts
 - [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_2]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[getMissing()]] - code - src/data/importMissing.ts
+- [[gone()_1]] - code - src/data/importJob.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[importMissing.ts]] - code - src/data/importMissing.ts
+- [[keepMissing()]] - code - src/data/importMissing.ts
+- [[leaveOut()]] - code - src/data/importMissing.ts
 - [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[placeFor()]] - code - src/data/importMissing.ts
+- [[put()_3]] - code - src/data/importJob.ts
+- [[putFound()]] - code - src/data/importMissing.ts
 - [[report()_1]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_1]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[subs_19]] - code - src/data/importJob.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[watchImport()]] - code - src/data/importJob.ts
+- [[worker()_1]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,20 +53,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 16 edges to [[_COMMUNITY_Community 30]]
+- 15 edges to [[_COMMUNITY_Community 23]]
+- 14 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 10 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
-- [[clientToken()]] - degree 6, connects to 3 communities
-- [[webInfo()]] - degree 6, connects to 3 communities
-- [[WebInfo]] - degree 4, connects to 3 communities
+- [[importJob.ts]] - degree 46, connects to 13 communities
+- [[importMissing.ts]] - degree 26, connects to 9 communities
+- [[startImport()]] - degree 24, connects to 8 communities
+- [[putFound()]] - degree 10, connects to 3 communities
+- [[getMissing()]] - degree 9, connects to 3 communities

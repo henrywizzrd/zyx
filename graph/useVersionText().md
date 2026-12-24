@@ -1,21 +1,21 @@
 ---
-source_file: "src/screens/SettingsScreen.tsx"
+source_file: "src/screens/UpdatesScreen.tsx"
 type: "code"
-community: "Community 26"
-location: "L71"
+community: "Community 17"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_17
 ---
 
 # useVersionText()
 
 ## Connections
-- [[SettingsScreen()]] - `calls` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `contains` [EXTRACTED]
 - [[deviceInfo()]] - `calls` [EXTRACTED]
 - [[ref_expo_constants]] - `imports_from` [EXTRACTED]
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_17

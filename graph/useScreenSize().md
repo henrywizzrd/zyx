@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 35"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_35
 ---
 
 # useScreenSize()
@@ -36,12 +36,15 @@ tags:
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[GlassBackdropProvider()]] - `calls` [EXTRACTED]
+- [[GlassPane()]] - `calls` [EXTRACTED]
 - [[GlassWarning.tsx]] - `imports` [EXTRACTED]
 - [[Globe]] - `calls` [EXTRACTED]
 - [[Globe.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LeafCanvas()]] - `calls` [EXTRACTED]
+- [[LookShelf()]] - `calls` [EXTRACTED]
+- [[LookShelf.tsx]] - `imports` [EXTRACTED]
 - [[MeteorShower()]] - `calls` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
@@ -53,9 +56,10 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[OceanCanvas()]] - `calls` [EXTRACTED]
 - [[Picker()]] - `calls` [EXTRACTED]
+- [[PlayerLookScreen()]] - `calls` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
-- [[PopPane()]] - `calls` [EXTRACTED]
 - [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
@@ -66,11 +70,13 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[SakuraPetals()]] - `calls` [EXTRACTED]
 - [[ScreenSize.tsx]] - `contains` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[SmokeSky()]] - `calls` [EXTRACTED]
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[StarryDrift()]] - `calls` [EXTRACTED]
@@ -80,8 +86,6 @@ tags:
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeShelf()]] - `calls` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
@@ -90,7 +94,7 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports` [EXTRACTED]
+- [[componentslayout.ts]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_35

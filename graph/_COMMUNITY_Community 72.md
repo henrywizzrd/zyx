@@ -8,31 +8,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_7]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_2]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[place()_1]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,18 +42,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 13 edges to [[_COMMUNITY_Community 73]]
 - 7 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 133]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[makeLeafPaths()]] - degree 5, connects to 3 communities
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[componentslayout.ts]] - degree 47, connects to 14 communities
+- [[DropPreview.tsx]] - degree 14, connects to 7 communities
+- [[Position]] - degree 7, connects to 4 communities
+- [[dockSize()]] - degree 6, connects to 2 communities
+- [[useDrag()]] - degree 5, connects to 2 communities

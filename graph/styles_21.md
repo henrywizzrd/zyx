@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LibraryView.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 121"
-location: "L96"
+community: "Community 12"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_12
 ---
 
 # styles
 
 ## Connections
-- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_12

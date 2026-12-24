@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/logShare.ts"
 type: "code"
-community: "Community 8"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_17
 ---
 
 # logShare.ts
@@ -17,7 +17,7 @@ tags:
 - [[LogLine]] - `imports` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SendResult]] - `contains` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[blackbox.ts]] - `imports_from` [EXTRACTED]
 - [[copyDay()]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[sendDayFile()]] - `contains` [EXTRACTED]
 - [[sendDayToDeveloper()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 24"
-location: "L188"
+community: "Community 30"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_30
 ---
 
 # PageHeader()
@@ -23,21 +23,31 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports` [EXTRACTED]
+- [[ImportMissingScreen()]] - `calls` [EXTRACTED]
+- [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportScreen()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLookScreen()]] - `calls` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
+- [[SearchSongsScreen()]] - `calls` [EXTRACTED]
+- [[SearchSongsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_30

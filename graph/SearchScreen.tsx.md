@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_7
 ---
 
 # SearchScreen.tsx
@@ -29,12 +29,14 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[HEADER_GAP]] - `imports` [EXTRACTED]
 - [[HEADER_H]] - `imports` [EXTRACTED]
+- [[HeaderCircle()]] - `imports` [EXTRACTED]
 - [[Image()]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KINDS]] - `contains` [EXTRACTED]
+- [[LAYOUT_ICON_1]] - `contains` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
-- [[MaskedView_6]] - `contains` [EXTRACTED]
+- [[MaskedView_9]] - `contains` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -58,7 +60,8 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[TabWords()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -71,6 +74,7 @@ tags:
 - [[cached()]] - `contains` [EXTRACTED]
 - [[checkNetwork()]] - `imports` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
+- [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[fmtLong()]] - `contains` [EXTRACTED]
@@ -87,7 +91,6 @@ tags:
 - [[isMat()]] - `imports` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
 - [[matChip()]] - `imports` [EXTRACTED]
@@ -98,7 +101,7 @@ tags:
 - [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
-- [[norm()_1]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `contains` [EXTRACTED]
 - [[onSearchFocusRequest()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popEdge()]] - `imports` [EXTRACTED]
@@ -109,16 +112,19 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_masked_view_masked_view]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[removeHistory()]] - `contains` [EXTRACTED]
-- [[rgbOf()]] - `contains` [EXTRACTED]
+- [[rgbOf()_1]] - `contains` [EXTRACTED]
 - [[rotateEnter.ts]] - `imports_from` [EXTRACTED]
+- [[searchlayout.ts]] - `imports_from` [EXTRACTED]
 - [[searchCache]] - `contains` [EXTRACTED]
 - [[searchFocus.ts]] - `imports_from` [EXTRACTED]
 - [[searchUsers()]] - `imports` [EXTRACTED]
+- [[shelfCard()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_25]] - `contains` [EXTRACTED]
+- [[styles_92]] - `contains` [EXTRACTED]
 - [[suggestCache]] - `contains` [EXTRACTED]
 - [[takePeopleRequest()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -137,6 +143,7 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `imports` [EXTRACTED]
 - [[useRotateEnter()]] - `imports` [EXTRACTED]
+- [[useSearchLayout()]] - `imports` [EXTRACTED]
 - [[useSongMenu()]] - `imports` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 - [[useStill()]] - `imports` [EXTRACTED]
@@ -147,4 +154,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_7

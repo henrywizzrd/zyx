@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 31"
-location: "L83"
+community: "Community 21"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_21
 ---
 
 # close()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
+- [[PopupSheet()]] - `contains` [EXTRACTED]
+- [[leave()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_21

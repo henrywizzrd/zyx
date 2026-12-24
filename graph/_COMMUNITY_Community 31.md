@@ -1,57 +1,55 @@
 ---
 type: community
-members: 44
+members: 42
 ---
 
 # Community 31
 
-**Members:** 44 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[BUBBLES]] - code - src/components/deck/Sea.tsx
-- [[Bubble()]] - code - src/components/deck/Sea.tsx
-- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
-- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
-- [[EightPage()]] - code - src/components/deck/pages.tsx
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[FADE]] - code - src/components/deck/DeckSheet.tsx
-- [[FADE_MAX]] - code - src/player/crossfade.ts
-- [[FADE_STEP]] - code - src/player/crossfade.ts
-- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
-- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED_MAX]] - code - src/player/fxEngine.ts
-- [[SPEED_MIN]] - code - src/player/fxEngine.ts
-- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
-- [[SPEED_STEP]] - code - src/player/fxEngine.ts
-- [[SWELLS]] - code - src/components/deck/Sea.tsx
-- [[Sea]] - code - src/components/deck/Sea.tsx
-- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
-- [[SideButton()]] - code - src/components/deck/DeckSheet.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[Swell]] - code - src/components/deck/Sea.tsx
-- [[Swelling]] - code - src/components/deck/Sea.tsx
-- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
-- [[Word()_1]] - code - src/components/deck/pages.tsx
-- [[apply()_2]] - code - src/player/crossfade.ts
-- [[audio()_1]] - code - src/player/crossfade.ts
-- [[clean()_1]] - code - src/player/crossfade.ts
-- [[close()_1]] - code - src/components/deck/DeckSheet.tsx
-- [[crest()]] - code - src/components/deck/Sea.tsx
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[listeners_4]] - code - src/player/crossfade.ts
-- [[press()]] - code - src/components/deck/DeckSheet.tsx
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[setDepth()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[show()]] - code - src/components/deck/DeckSheet.tsx
-- [[solo()]] - code - src/components/deck/DeckSheet.tsx
-- [[styles_51]] - code - src/components/deck/DeckSheet.tsx
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useDepth()]] - code - src/player/fxEngine.ts
+- [[dot-onPress()_1]] - code - src/components/kit/HeroPager.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[Cover()_2]] - code - src/components/Cover.tsx
+- [[Cover.tsx]] - code - src/components/Cover.tsx
+- [[Grey()]] - code - src/components/kit/Img.tsx
+- [[GreyBox()]] - code - src/components/kit/Img.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[Img.tsx]] - code - src/components/kit/Img.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[SmartImage()]] - code - src/components/Cover.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[greyOn()]] - code - src/components/kit/Img.tsx
+- [[greyTile()]] - code - src/theme/skin.ts
+- [[head()]] - code - src/screens/ImportScreen.tsx
+- [[isMinimal()]] - code - src/theme/skin.ts
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[ref_expo_blur]] - concept
+- [[row()_4]] - code - src/components/QueueSheet.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[styles_47]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_48]] - code - src/components/kit/HeroPager.tsx
+- [[styles_49]] - code - src/components/kit/Img.tsx
+- [[styles_50]] - code - src/components/kit/MediaCard.tsx
+- [[styles_51]] - code - src/components/kit/PickCard.tsx
+- [[styles_52]] - code - src/components/kit/RecentCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,33 +59,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 18]]
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 50]]
-- 15 edges to [[_COMMUNITY_Community 86]]
-- 13 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 82]]
-- 9 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 51 edges to [[_COMMUNITY_Community 6]]
+- 33 edges to [[_COMMUNITY_Community 0]]
+- 29 edges to [[_COMMUNITY_Community 1]]
+- 29 edges to [[_COMMUNITY_Community 3]]
+- 27 edges to [[_COMMUNITY_Community 12]]
+- 18 edges to [[_COMMUNITY_Community 30]]
+- 18 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 84]]
+- 8 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[DeckSheet.tsx]] - degree 88, connects to 17 communities
-- [[DeckSheet()]] - degree 46, connects to 12 communities
-- [[Sea.tsx]] - degree 25, connects to 5 communities
-- [[crossfade.ts]] - degree 15, connects to 5 communities
-- [[Word()_1]] - degree 10, connects to 5 communities
+- [[Cover.tsx]] - degree 72, connects to 34 communities
+- [[SmartImage()]] - degree 117, connects to 31 communities
+- [[Img.tsx]] - degree 36, connects to 16 communities
+- [[ArtistCard.tsx]] - degree 24, connects to 10 communities
+- [[pill.ts]] - degree 24, connects to 9 communities

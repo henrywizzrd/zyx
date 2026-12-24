@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/ThemeShelf.tsx"
+source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 58"
-location: "L34"
+community: "Community 109"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_109
 ---
 
 # Card
 
 ## Connections
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[ThemeShelf()]] - `calls` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `contains` [EXTRACTED]
+- [[LookShelf()]] - `calls` [EXTRACTED]
+- [[LookShelf.tsx]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_109

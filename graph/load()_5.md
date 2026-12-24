@@ -1,19 +1,22 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 62"
-location: "L65"
+community: "Community 90"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_90
 ---
 
 # load()
 
 ## Connections
-- [[UserScreen()]] - `contains` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[kvGet()]] - `calls` [EXTRACTED]
+- [[noteBlurMotion()]] - `calls` [EXTRACTED]
+- [[setBlurPick()]] - `calls` [EXTRACTED]
+- [[useBlurLevel()]] - `calls` [EXTRACTED]
+- [[useBlurPick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_90

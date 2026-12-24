@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[AText]] - code - src/components/T.tsx
-- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomPrivacy]] - code - src/data/rooms.ts
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
-- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
-- [[label()]] - code - src/components/CreateRoomPopup.tsx
-- [[label()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[ref_expo_clipboard]] - concept
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
+- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
+- [[apply()_2]] - code - src/components/vibrate.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[go()_4]] - code - src/screens/NowPlayingScreen.tsx
+- [[go()_5]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[listeners_6]] - code - src/components/vibrate.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_11]] - code - src/components/RoomsPanel.tsx
+- [[open()_12]] - code - src/screens/LiveTabScreen.tsx
+- [[pick()_5]] - code - src/components/HomeSwitcher.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ref_expo_haptics]] - concept
+- [[run()_3]] - code - src/components/vibrate.ts
 - [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[styles_89]] - code - src/screens/CreateRoomScreen.tsx
-- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
+- [[setHaptics()]] - code - src/components/vibrate.ts
+- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[vibrate.ts]] - code - src/components/vibrate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,52 +41,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 64]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 75]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 100]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 101]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 116]]
+- 15 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[CreateRoomScreen.tsx]] - degree 69, connects to 30 communities
-- [[CreateRoomPopup.tsx]] - degree 48, connects to 25 communities
-- [[CreateRoomScreen()]] - degree 29, connects to 14 communities
-- [[CreateRoomPopup()]] - degree 27, connects to 12 communities
-- [[selectionAsync()]] - degree 15, connects to 9 communities
+- [[vibrate.ts]] - degree 32, connects to 16 communities
+- [[impactAsync()]] - degree 19, connects to 8 communities
+- [[goLive()_1]] - degree 9, connects to 7 communities
+- [[selectionAsync()]] - degree 15, connects to 6 communities
+- [[join()_1]] - degree 6, connects to 2 communities

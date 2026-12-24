@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[norm()]] - code - src/music/zing.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[zing.ts]] - degree 13, connects to 3 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[LyricLine]] - degree 2, connects to 1 community

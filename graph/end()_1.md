@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 18"
-location: "L146"
+community: "Community 44"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_44
 ---
 
 # end()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
+- [[gone()_1]] - `calls` [EXTRACTED]
+- [[put()_3]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[startImport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_44

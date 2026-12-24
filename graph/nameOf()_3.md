@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ThemeShelf.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 58"
-location: "L113"
+community: "Community 82"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_82
 ---
 
 # nameOf()
 
 ## Connections
-- [[ThemeShelf()]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_82

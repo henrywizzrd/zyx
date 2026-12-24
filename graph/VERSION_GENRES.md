@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 16"
+community: "Community 22"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_22
 ---
 
 # VERSION_GENRES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[recommend.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L153"
+community: "Community 7"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_7
 ---
 
 # SearchScreen()
@@ -17,8 +17,9 @@ tags:
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GenreTile()]] - `calls` [EXTRACTED]
+- [[HeaderCircle()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
-- [[MaskedView_6]] - `calls` [EXTRACTED]
+- [[MaskedView_9]] - `calls` [EXTRACTED]
 - [[Pulse()]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -28,11 +29,12 @@ tags:
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[TabWords()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[blurSearch()]] - `contains` [EXTRACTED]
-- [[clear()]] - `contains` [EXTRACTED]
+- [[clear()_2]] - `contains` [EXTRACTED]
 - [[fmtLong()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
 - [[getSuggest()]] - `calls` [EXTRACTED]
@@ -52,6 +54,7 @@ tags:
 - [[renderTop()]] - `contains` [EXTRACTED]
 - [[runSearch()]] - `contains` [EXTRACTED]
 - [[runUsers()]] - `contains` [EXTRACTED]
+- [[shelfCard()]] - `calls` [EXTRACTED]
 - [[takePeopleRequest()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 - [[useBackOnline()]] - `calls` [EXTRACTED]
@@ -69,9 +72,10 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useRenderProbe()]] - `calls` [EXTRACTED]
 - [[useRotateEnter()]] - `calls` [EXTRACTED]
+- [[useSearchLayout()]] - `calls` [EXTRACTED]
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_7

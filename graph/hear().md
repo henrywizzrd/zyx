@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 40"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_40
 ---
 
 # hear()
@@ -16,4 +16,4 @@ tags:
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[setRoomSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_40

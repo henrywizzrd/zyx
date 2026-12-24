@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 87"
-location: "L293"
+community: "Community 5"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_5
 ---
 
 # begin()
 
 ## Connections
-- [[Reorderable()]] - `contains` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_5

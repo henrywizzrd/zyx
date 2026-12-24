@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 4"
+community: "Community 72"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_72
 ---
 
 # MiniRect
 
 ## Connections
-- [[layout.ts]] - `contains` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_72

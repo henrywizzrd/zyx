@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_111
 ---
 
 # GlassWarning.tsx
 
 ## Connections
-- [[Ask]] - `contains` [EXTRACTED]
+- [[Ask_1]] - `contains` [EXTRACTED]
 - [[GlassWarningHost()]] - `contains` [EXTRACTED]
 - [[PICKS]] - `contains` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
@@ -20,13 +20,13 @@ tags:
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PopupSheet()]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Sheet()_2]] - `contains` [EXTRACTED]
+- [[Sheet()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[beforeGlass()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[memoryGb()]] - `contains` [EXTRACTED]
-- [[open()_11]] - `contains` [EXTRACTED]
+- [[open()_3]] - `contains` [EXTRACTED]
 - [[ref_assets_themes_dot_dark_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_dot_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_material_dark_webp]] - `imports_from` [EXTRACTED]
@@ -45,10 +45,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shouldWarn()]] - `contains` [EXTRACTED]
-- [[styles_72]] - `contains` [EXTRACTED]
+- [[styles_14]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_111

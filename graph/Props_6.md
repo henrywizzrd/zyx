@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReorderableScrollView.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 18"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_18
 ---
 
 # Props
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ReorderableScrollView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 51"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_51
 ---
 
 # Ambient.tsx
 
 ## Connections
 - [[AURORA_BANDS]] - `contains` [EXTRACTED]
-- [[AmbientEffect()_1]] - `contains` [EXTRACTED]
+- [[AmbientEffect()]] - `contains` [EXTRACTED]
 - [[AmbientLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[AuroraRibbons()]] - `contains` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[rgb01()]] - `contains` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
 - [[scaled()]] - `contains` [EXTRACTED]
 - [[scenes.ts]] - `imports_from` [EXTRACTED]
 - [[sharedClock]] - `contains` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[whitePaint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_51

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 7"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_11
 ---
 
 # types.ts
@@ -35,6 +35,7 @@ tags:
 - [[LibraryLayout]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
+- [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricLook]] - `contains` [EXTRACTED]
 - [[MiniAnchor]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -52,7 +53,6 @@ tags:
 - [[Theme]] - `contains` [EXTRACTED]
 - [[ThemePresetId]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TrendingRange]] - `contains` [EXTRACTED]
 - [[TrendingRegion]] - `contains` [EXTRACTED]
@@ -60,10 +60,10 @@ tags:
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[_DockModeNote]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
+- [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[defaultTheme.ts]] - `imports_from` [EXTRACTED]
 - [[deviceRegion.ts]] - `imports_from` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
-- [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[looks.ts]] - `imports_from` [EXTRACTED]
 - [[materials.ts]] - `imports_from` [EXTRACTED]
@@ -74,4 +74,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_11

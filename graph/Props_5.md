@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Blur.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 52"
-location: "L17"
+community: "Community 18"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_18
 ---
 
 # Props
 
 ## Connections
-- [[Blur.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_18

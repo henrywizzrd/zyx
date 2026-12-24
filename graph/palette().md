@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 118"
+community: "Community 89"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_89
 ---
 
 # palette()
@@ -15,6 +15,6 @@ tags:
 - [[coverGradient.ts]] - `contains` [EXTRACTED]
 - [[fromHsl()]] - `calls` [EXTRACTED]
 - [[gradientOf()]] - `calls` [EXTRACTED]
-- [[toHsl()]] - `calls` [EXTRACTED]
+- [[toHsl()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_89

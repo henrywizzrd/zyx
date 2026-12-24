@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 4"
+community: "Community 73"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_73
 ---
 
 # dockCell()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[FloatingDock()]] - `calls` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
 - [[dockSize()]] - `calls` [EXTRACTED]
-- [[layout.ts]] - `contains` [EXTRACTED]
 - [[mergeSlot()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_73

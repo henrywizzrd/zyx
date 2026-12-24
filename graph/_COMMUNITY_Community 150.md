@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 150
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_3]] - code - src/theme/grayCover.ts
+- [[cache_4]] - code - src/theme/grayCover.ts
+- [[draw()]] - code - src/theme/grayCover.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community
+- [[grayCover.ts]] - degree 12, connects to 7 communities
+- [[useGrayCover()]] - degree 5, connects to 2 communities
+- [[draw()]] - degree 4, connects to 2 communities

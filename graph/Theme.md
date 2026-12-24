@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 7"
+community: "Community 11"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_11
 ---
 
 # Theme
@@ -18,16 +18,17 @@ tags:
 - [[GlassMaterial]] - `references` [EXTRACTED]
 - [[Language]] - `references` [EXTRACTED]
 - [[LensMaterial]] - `references` [EXTRACTED]
+- [[LookArt.tsx]] - `imports` [EXTRACTED]
 - [[Palette]] - `references` [EXTRACTED]
 - [[PopSettings]] - `references` [EXTRACTED]
 - [[SmokeTone]] - `references` [EXTRACTED]
 - [[ThemeContextValue]] - `references` [EXTRACTED]
 - [[ThemePresetId]] - `references` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[componentslayout.ts]] - `imports` [EXTRACTED]
 - [[defaultTheme.ts]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports` [EXTRACTED]
 - [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_11

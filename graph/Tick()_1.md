@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 21"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_21
 ---
 
 # Tick()
 
 ## Connections
-- [[PopRow()_1]] - `calls` [EXTRACTED]
+- [[PopRow()]] - `calls` [EXTRACTED]
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_21

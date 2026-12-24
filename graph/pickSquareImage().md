@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/images.ts"
 type: "code"
-community: "Community 78"
+community: "Community 62"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_62
 ---
 
 # pickSquareImage()
@@ -21,4 +21,4 @@ tags:
 - [[pickSquareImageInner()]] - `calls` [EXTRACTED]
 - [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_62

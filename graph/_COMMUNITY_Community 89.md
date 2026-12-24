@@ -1,33 +1,34 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 89
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[Rgb_1]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[at()_2]] - code - src/screens/FramePlayer.tsx
+- [[cache_7]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/screens/FramePlayer.tsx
+- [[css()_1]] - code - src/theme/coverGradient.ts
+- [[f()_6]] - code - src/screens/FramePlayer.tsx
+- [[f()_7]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[lum()_3]] - code - src/screens/FramePlayer.tsx
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_2]] - code - src/theme/coverGradient.ts
+- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[searchPlaylists()]] - degree 7, connects to 3 communities
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 2 communities
-- [[listCard()]] - degree 5, connects to 2 communities
+- [[coverGradient.ts]] - degree 17, connects to 6 communities
+- [[CoverGradient]] - degree 4, connects to 3 communities
+- [[useCoverGradient()]] - degree 6, connects to 2 communities
+- [[coverGradient()]] - degree 5, connects to 2 communities
+- [[sceneOf()]] - degree 6, connects to 1 community

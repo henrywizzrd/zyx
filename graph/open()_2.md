@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
 community: "Community 1"
-location: "L704"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[usePicksModel()]] - `contains` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
+- [[join()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

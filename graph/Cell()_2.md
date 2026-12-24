@@ -1,19 +1,20 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 87"
-location: "L102"
+community: "Community 19"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_19
 ---
 
 # Cell()
 
 ## Connections
-- [[Reorderable.tsx]] - `contains` [EXTRACTED]
-- [[cell()_3]] - `calls` [EXTRACTED]
-- [[useReorderContext()]] - `calls` [EXTRACTED]
+- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[LibraryViewBody()]] - `calls` [EXTRACTED]
+- [[Piece()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 94"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_94
 ---
 
 # openMore()
@@ -15,4 +15,4 @@ tags:
 - [[ArtistScreen()]] - `contains` [EXTRACTED]
 - [[openComposer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_94

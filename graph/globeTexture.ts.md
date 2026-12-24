@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 66"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_13
 ---
 
 # globeTexture.ts
@@ -24,12 +24,12 @@ tags:
 - [[SURF_W]] - `imports` [EXTRACTED]
 - [[TEX_SCALE]] - `contains` [EXTRACTED]
 - [[collection.ts]] - `imports_from` [EXTRACTED]
-- [[hsl()_2]] - `contains` [EXTRACTED]
-- [[hueOf()_1]] - `contains` [EXTRACTED]
+- [[hsl()]] - `contains` [EXTRACTED]
+- [[hueOf()]] - `contains` [EXTRACTED]
 - [[itemKey()]] - `imports` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[text()_1]] - `contains` [EXTRACTED]
 - [[thumbCandidates()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_13

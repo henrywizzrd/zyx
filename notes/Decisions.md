@@ -2,6 +2,9 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-25: Search has four layouts the user picks from; Shelf stays the default. Lists show ten songs first and grow only when scrolled.
+- 2026-12-25: a theme's options show while swiping and are applied together with Use.
+- 2026-12-25: updates come from GitHub Releases: Android downloads and hands over to the system installer, iPhone opens the app that signed ZYX.
 - 2026-12-23 — Bug fixing comes first; the fixes may ship together as v1.5.0 on 2026-12-24 instead of a separate v1.4.1.
 - 2026-12-23 — Pages and dock tabs slide side by side like the account panel, the way back is the same move reversed, and the dock stays still. Home's All playlists goes to Library.
 - 2026-12-23 — The Frame player is the default for new installs. Android opens the player in two steps and has no turning background in the classic player.

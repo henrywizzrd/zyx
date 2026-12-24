@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 52"
+community: "Community 90"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_90
 ---
 
 # nextBlur()
@@ -15,4 +15,4 @@ tags:
 - [[blurLevel.ts]] - `contains` [EXTRACTED]
 - [[noteBlurMotion()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_90

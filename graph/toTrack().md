@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 11"
+community: "Community 3"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_3
 ---
 
 # toTrack()
@@ -20,7 +20,6 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[ListPopup()]] - `indirect_call` [INFERRED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider()]] - `calls` [EXTRACTED]
@@ -32,8 +31,9 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[fillKept()]] - `indirect_call` [INFERRED]
+- [[findClosest()]] - `indirect_call` [INFERRED]
 - [[homeData.ts]] - `imports` [EXTRACTED]
-- [[importYouTube()]] - `calls` [EXTRACTED]
+- [[importJob.ts]] - `imports` [EXTRACTED]
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `contains` [EXTRACTED]
 - [[loadTaste()]] - `calls` [EXTRACTED]
@@ -41,16 +41,17 @@ tags:
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[matchUpload()]] - `calls` [EXTRACTED]
 - [[onSuggestItem()]] - `calls` [EXTRACTED]
-- [[openCard()]] - `calls` [EXTRACTED]
 - [[openCard()_1]] - `calls` [EXTRACTED]
+- [[openCard()]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
-- [[play()]] - `indirect_call` [INFERRED]
+- [[play()_1]] - `indirect_call` [INFERRED]
 - [[playGenre()]] - `indirect_call` [INFERRED]
 - [[renderTop()]] - `calls` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports` [EXTRACTED]
+- [[startImport()]] - `calls` [EXTRACTED]
 - [[startMix()]] - `indirect_call` [INFERRED]
 - [[useForYouModel()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_3

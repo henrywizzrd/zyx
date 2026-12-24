@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[Ask]] - code - src/components/GlassWarning.tsx
-- [[Card_1]] - code - src/components/ThemeShelf.tsx
-- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
-- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
-- [[PICKS]] - code - src/components/GlassWarning.tsx
-- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
-- [[Sheet()_2]] - code - src/components/GlassWarning.tsx
-- [[Style]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[memoryGb()]] - code - src/components/GlassWarning.tsx
-- [[nameOf()_2]] - code - src/components/GlassWarning.tsx
-- [[nameOf()_3]] - code - src/components/ThemeShelf.tsx
-- [[open()_11]] - code - src/components/GlassWarning.tsx
-- [[ref_assets_themes_cartoon_dark_webp]] - concept
-- [[ref_assets_themes_cartoon_light_webp]] - concept
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_glass_dark_webp]] - concept
-- [[ref_assets_themes_glass_light_webp]] - concept
-- [[ref_assets_themes_haze_dark_webp]] - concept
-- [[ref_assets_themes_haze_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[ref_assets_themes_pop_dark_webp]] - concept
-- [[ref_assets_themes_pop_light_webp]] - concept
-- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
-- [[styles_72]] - code - src/components/GlassWarning.tsx
+- [[dot-onPress()_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[styles_81]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,29 +48,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 56]]
+- 14 edges to [[_COMMUNITY_Community 81]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 36]]
 - 6 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[GlassWarning.tsx]] - degree 38, connects to 17 communities
-- [[ThemeShelf.tsx]] - degree 41, connects to 12 communities
-- [[ThemeShelf()]] - degree 13, connects to 8 communities
-- [[Sheet()_2]] - degree 12, connects to 7 communities
-- [[shouldWarn()]] - degree 6, connects to 2 communities
+- [[ProfileHeroCard.tsx]] - degree 52, connects to 17 communities
+- [[CardFrame.tsx]] - degree 32, connects to 7 communities
+- [[fxClock.ts]] - degree 10, connects to 6 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities
+- [[FrameId]] - degree 5, connects to 3 communities

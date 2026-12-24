@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 2"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_15
 ---
 
 # appIcons.ts
@@ -19,7 +19,6 @@ tags:
 - [[PARTNER_ICONS]] - `contains` [EXTRACTED]
 - [[SEASONAL_ICONS]] - `contains` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[WORD_COLORS]] - `contains` [EXTRACTED]
 - [[WORD_PREVIEWS]] - `contains` [EXTRACTED]
@@ -96,4 +95,4 @@ tags:
 - [[strings.ts]] - `imports_from` [EXTRACTED]
 - [[wordIconId()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[CoverTone]] - code - src/data/profile.ts
-- [[CropRect_1]] - code - src/data/profile.ts
-- [[PENDING()]] - code - src/data/profile.ts
-- [[PickResult]] - code - src/data/profile.ts
-- [[Profile]] - code - src/data/profile.ts
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SYNC_ERR()]] - code - src/data/profile.ts
-- [[TEXT_REGION]] - code - src/data/profile.ts
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[deleteFile()]] - code - src/data/profile.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[ensureCoverTone()]] - code - src/data/profile.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[fs()_1]] - code - src/data/rangeDownload.ts
-- [[getProfile()]] - code - src/data/profile.ts
-- [[key()_1]] - code - src/data/profile.ts
-- [[measureCoverTone()]] - code - src/data/profile.ts
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[profile_1]] - code - src/data/mock.ts
-- [[profile.ts]] - code - src/data/profile.ts
-- [[pushProfile()]] - code - src/data/profile.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[ref_expo_file_system]] - concept
-- [[ref_expo_image_manipulator]] - concept
-- [[removeProfileImage()]] - code - src/data/profile.ts
-- [[removeRemote()]] - code - src/data/profile.ts
-- [[save()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[saveCroppedCover()]] - code - src/data/profile.ts
-- [[saveImage()]] - code - src/data/profile.ts
-- [[sb()_6]] - code - src/data/profile.ts
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[syncProfile()]] - code - src/data/profile.ts
-- [[toRow()]] - code - src/data/profile.ts
-- [[updateProfile()]] - code - src/data/profile.ts
-- [[uploadImage()]] - code - src/data/profile.ts
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[writeLocal()]] - code - src/data/profile.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[TIMER]] - code - src/components/jsTimers.ts
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_3]] - code - src/nav/SwipeBack.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[jsTimers.ts]] - code - src/components/jsTimers.ts
+- [[justResumed()]] - code - src/data/applog.ts
+- [[lastTick]] - code - src/components/jsTimers.ts
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_1]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_1]] - code - src/nav/SwipeBack.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[release()_1]] - code - src/components/AppleDock.tsx
+- [[report()]] - code - src/components/JankMonitor.tsx
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[styles_53]] - code - src/nav/SwipeBack.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[timerTick()]] - code - src/components/jsTimers.ts
+- [[wakeTimers()]] - code - src/components/jsTimers.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,47 +59,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 12 edges to [[_COMMUNITY_Community 13]]
-- 12 edges to [[_COMMUNITY_Community 42]]
-- 10 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 78]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 103]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 - 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[profile.ts]] - degree 62, connects to 22 communities
-- [[ref_expo_file_system]] - degree 19, connects to 11 communities
-- [[updateProfile()]] - degree 15, connects to 5 communities
-- [[syncProfile()]] - degree 13, connects to 4 communities
-- [[pushProfile()]] - degree 11, connects to 4 communities
+- [[SwipeBack.tsx]] - degree 59, connects to 21 communities
+- [[JankMonitor.tsx]] - degree 45, connects to 16 communities
+- [[endMotion()]] - degree 16, connects to 5 communities
+- [[SwipeBack()]] - degree 15, connects to 5 communities
+- [[FadeLayer()]] - degree 7, connects to 4 communities

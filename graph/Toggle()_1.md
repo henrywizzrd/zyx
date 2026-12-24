@@ -1,26 +1,28 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 24"
-location: "L162"
+community: "Community 30"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_30
 ---
 
 # Toggle()
 
 ## Connections
-- [[CartoonPane()]] - `calls` [EXTRACTED]
 - [[DockSettingsScreen()]] - `calls` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
+- [[GlassPane()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `contains` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_30

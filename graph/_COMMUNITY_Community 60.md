@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[Airplay]] - code - src/components/deck/OutputChip.tsx
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
-- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Route]] - code - src/components/deck/OutputChip.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[bar()_2]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_6]] - code - src/components/deck/look.ts
-- [[hsl()_1]] - code - src/components/deck/look.ts
-- [[hueOf()]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[phone()]] - code - src/components/deck/OutputChip.tsx
-- [[ref_react_airplay]] - concept
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_73]] - code - src/components/deck/Cassette.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item_3]] - code - src/data/mock.ts
+- [[KeptCollection]] - code - src/data/keptCollections.ts
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[Room]] - code - src/data/rooms.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres_1]] - code - src/data/mock.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[ids]] - code - src/data/keptCollections.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keep()_1]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mem_2]] - code - src/data/keptCollections.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remember()_1]] - code - src/data/keptCollections.ts
+- [[tracks]] - code - src/data/mock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,27 +48,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 24 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[OutputChip.tsx]] - degree 16, connects to 9 communities
-- [[look.ts]] - degree 21, connects to 8 communities
-- [[Cassette.tsx]] - degree 22, connects to 7 communities
-- [[DeckLook]] - degree 8, connects to 4 communities
-- [[OutputChip()]] - degree 8, connects to 4 communities
+- [[mock.ts]] - degree 48, connects to 26 communities
+- [[Track]] - degree 49, connects to 24 communities
+- [[keptCollections.ts]] - degree 27, connects to 8 communities
+- [[Room]] - degree 6, connects to 4 communities
+- [[isDownloaded()]] - degree 8, connects to 3 communities

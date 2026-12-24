@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 6"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_6
 ---
 
 # Deck()
@@ -20,7 +20,7 @@ tags:
 - [[goTo()]] - `contains` [EXTRACTED]
 - [[isHaze()]] - `calls` [EXTRACTED]
 - [[mod()]] - `calls` [EXTRACTED]
-- [[settle()]] - `contains` [EXTRACTED]
+- [[settle()_3]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_6

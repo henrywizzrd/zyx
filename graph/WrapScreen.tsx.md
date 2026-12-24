@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # WrapScreen.tsx
@@ -28,7 +28,7 @@ tags:
 - [[Field()]] - `contains` [EXTRACTED]
 - [[FlyLetter()]] - `contains` [EXTRACTED]
 - [[Flyover()]] - `indirect_call` [INFERRED]
-- [[Gap()_1]] - `contains` [EXTRACTED]
+- [[Gap()]] - `contains` [EXTRACTED]
 - [[In()]] - `contains` [EXTRACTED]
 - [[Lab()]] - `contains` [EXTRACTED]
 - [[LandCtx]] - `contains` [EXTRACTED]
@@ -38,15 +38,15 @@ tags:
 - [[MONTHS]] - `contains` [EXTRACTED]
 - [[MONTH_NAMES]] - `contains` [EXTRACTED]
 - [[MostFlown()]] - `contains` [EXTRACTED]
-- [[Origin_1]] - `contains` [EXTRACTED]
+- [[Origin]] - `contains` [EXTRACTED]
 - [[P_DOTS]] - `contains` [EXTRACTED]
 - [[P_GLASS]] - `contains` [EXTRACTED]
 - [[P_LOGO]] - `contains` [EXTRACTED]
 - [[P_TAIL_END]] - `contains` [EXTRACTED]
 - [[P_WINS]] - `contains` [EXTRACTED]
-- [[Pal_2]] - `contains` [EXTRACTED]
+- [[Pal]] - `contains` [EXTRACTED]
 - [[PalCtx]] - `contains` [EXTRACTED]
-- [[Pic()_2]] - `contains` [EXTRACTED]
+- [[Pic()_1]] - `contains` [EXTRACTED]
 - [[PlaneArt]] - `contains` [EXTRACTED]
 - [[Puff()]] - `contains` [EXTRACTED]
 - [[Route()]] - `contains` [EXTRACTED]
@@ -100,12 +100,12 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[seg()_3]] - `contains` [EXTRACTED]
+- [[seg()_2]] - `contains` [EXTRACTED]
 - [[setState()]] - `contains` [EXTRACTED]
 - [[shortDate()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[state_1]] - `contains` [EXTRACTED]
+- [[state_2]] - `contains` [EXTRACTED]
 - [[subs_17]] - `contains` [EXTRACTED]
 - [[useLand()]] - `contains` [EXTRACTED]
 - [[usePal()_1]] - `contains` [EXTRACTED]
@@ -115,4 +115,4 @@ tags:
 - [[useWrapState()]] - `contains` [EXTRACTED]
 - [[wrapYear()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 98
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_7]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_3]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()_1]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[add()_4]] - code - src/components/QrScanner.tsx
+- [[add()_5]] - code - src/components/QrSheet.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[follow()]] - code - src/components/RoomsPanel.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[set()_7]] - code - src/components/QrScanner.tsx
+- [[setFollow()]] - code - src/data/community.ts
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_107]] - code - src/components/QrScanner.tsx
+- [[subs_30]] - code - src/components/QrScanner.tsx
+- [[toggle()_4]] - code - src/components/RoomPopups.tsx
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[useOpen()_1]] - code - src/components/QrScanner.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +35,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[QrScanner.tsx]] - degree 39, connects to 16 communities
+- [[setFollow()]] - degree 16, connects to 5 communities
+- [[NeedAccount]] - degree 10, connects to 5 communities
+- [[QrScannerHost()]] - degree 4, connects to 2 communities
+- [[toggle()_4]] - degree 3, connects to 2 communities

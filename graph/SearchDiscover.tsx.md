@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_7
 ---
 
 # SearchDiscover.tsx
 
 ## Connections
+- [[Browse()_1]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Discover]] - `contains` [EXTRACTED]
 - [[DiscoverGrid()]] - `contains` [EXTRACTED]
@@ -20,22 +21,34 @@ tags:
 - [[Image()]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[Item]] - `contains` [EXTRACTED]
+- [[MoreSongs()]] - `contains` [EXTRACTED]
+- [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[NoSongs()]] - `contains` [EXTRACTED]
+- [[PAGE_1]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RAIL_W]] - `imports` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
+- [[Rows()_1]] - `contains` [EXTRACTED]
 - [[SearchDiscover()]] - `contains` [EXTRACTED]
 - [[SearchRail()]] - `imports` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchSongsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchTab]] - `imports` [EXTRACTED]
+- [[Shelf()]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
+- [[SongRow()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS]] - `contains` [EXTRACTED]
-- [[Tab]] - `contains` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[TABS_1]] - `contains` [EXTRACTED]
+- [[Tab_3]] - `contains` [EXTRACTED]
+- [[TabWords()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
+- [[Wall()_1]] - `contains` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[getRecent()]] - `imports` [EXTRACTED]
 - [[getTopArtists()]] - `imports` [EXTRACTED]
@@ -44,27 +57,34 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadTaste()]] - `contains` [EXTRACTED]
 - [[loadTrending()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
+- [[opened]] - `contains` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[searchlayout.ts]] - `imports_from` [EXTRACTED]
+- [[shelfCard()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_26]] - `contains` [EXTRACTED]
+- [[styles_90]] - `contains` [EXTRACTED]
+- [[tasteJob]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
 - [[useDiscover()]] - `contains` [EXTRACTED]
+- [[useNav()]] - `imports` [EXTRACTED]
 - [[useOpenContext()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[useSearchLayout()]] - `imports` [EXTRACTED]
 - [[useSongMenu()]] - `imports` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_7

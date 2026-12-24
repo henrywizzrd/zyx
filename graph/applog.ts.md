@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 39"
+community: "Community 25"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_25
 ---
 
 # applog.ts
@@ -19,13 +19,13 @@ tags:
 - [[AppUpdater.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DayMeta]] - `contains` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
 - [[GenresStep.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassWarning.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KEEP_DAYS]] - `contains` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -37,9 +37,11 @@ tags:
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomSync.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -51,6 +53,7 @@ tags:
 - [[alexBrain.ts]] - `imports_from` [EXTRACTED]
 - [[appGate.ts]] - `imports_from` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
+- [[appUpdate.ts]] - `imports_from` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[backup.ts]] - `imports_from` [EXTRACTED]
 - [[bench.ts]] - `imports_from` [EXTRACTED]
@@ -70,7 +73,7 @@ tags:
 - [[crumb()]] - `contains` [EXTRACTED]
 - [[crumbs]] - `contains` [EXTRACTED]
 - [[crumbsWithin()]] - `contains` [EXTRACTED]
-- [[dayOf()_1]] - `contains` [EXTRACTED]
+- [[dayOf()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[deviceReport.ts]] - `imports_from` [EXTRACTED]
 - [[discImage.ts]] - `imports_from` [EXTRACTED]
@@ -84,6 +87,8 @@ tags:
 - [[getLogContext()]] - `contains` [EXTRACTED]
 - [[getUpNext()]] - `imports_from` [EXTRACTED]
 - [[grayCover.ts]] - `imports_from` [EXTRACTED]
+- [[importJob.ts]] - `imports_from` [EXTRACTED]
+- [[importMissing.ts]] - `imports_from` [EXTRACTED]
 - [[initSentry()]] - `imports_from` [EXTRACTED]
 - [[installAppLog()]] - `contains` [EXTRACTED]
 - [[jsTimers.ts]] - `imports_from` [EXTRACTED]
@@ -91,7 +96,7 @@ tags:
 - [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[listLogDays()]] - `contains` [EXTRACTED]
-- [[load()_1]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[loadDays()]] - `contains` [EXTRACTED]
 - [[log()]] - `contains` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
@@ -100,12 +105,13 @@ tags:
 - [[markCrash()]] - `contains` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
-- [[notify()_1]] - `contains` [EXTRACTED]
+- [[notify()]] - `contains` [EXTRACTED]
 - [[p2()]] - `contains` [EXTRACTED]
 - [[pad()]] - `contains` [EXTRACTED]
-- [[pending_2]] - `contains` [EXTRACTED]
+- [[pending_1]] - `contains` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[persistPending()]] - `contains` [EXTRACTED]
+- [[previewPlayer.ts]] - `imports_from` [EXTRACTED]
 - [[previousSession]] - `contains` [EXTRACTED]
 - [[pruneDays()]] - `contains` [EXTRACTED]
 - [[rafAt]] - `contains` [EXTRACTED]
@@ -117,11 +123,12 @@ tags:
 - [[requestSearchFocus()]] - `imports_from` [EXTRACTED]
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[safeJson()]] - `contains` [EXTRACTED]
+- [[searchlayout.ts]] - `imports_from` [EXTRACTED]
 - [[setLogContext()]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_9]] - `contains` [EXTRACTED]
+- [[subs_12]] - `contains` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
@@ -129,4 +136,4 @@ tags:
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_25

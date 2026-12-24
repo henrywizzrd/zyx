@@ -1,9 +1,12 @@
 # Progress
 
-## Where it stands (2026-12-24, 00:45)
+## Where it stands (2026-12-25, 06:10)
 
-- v1.5.0 is built from `211531cd` (branch `release-1.5.0`, run 51390563979, Android and iOS) and waits as a **draft** release with three files. The owner publishes it himself on the Releases page. `main` is already at `f2210548`, the same code.
-- `lab` is at `8f968d60`. It does not have these yet: Import from ZYX links, the bigger three dots, the Library memory, the audio library patch of `dd78de5d` (needs a Lab build).
+- v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
+- `lab` is at `7e4036a9`: all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51682053767, Android and iOS both succeeded. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.
+- Not checked on a phone yet: downloading and installing the APK, opening ESign / SideStore / AltStore, installing over an older version, the song previews of the find popup.
+- Before v1.5.1 goes out: version and `runtimeVersion` in `app.json`, `apps.json` on `main` (its address is fixed: people's phones keep it), and a hidden `<!-- app-notes en: … vi: … -->` block in the release text.
+- Sentry has been over its quota since 2026-12-22.
 - Stable gets no over-the-air updates: Expo answers 429, the free quota of monthly updating users is used up. A fix for v1.5.0 needs a new build until the quota resets or updates move elsewhere. Lab has its own update server and is not affected.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
@@ -22,6 +25,14 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-25: v1.5.1 work, on Lab
+- Settings on one page with one Appearance card; Player and Theme pages with drawings; options of a theme are set before Use (`SettingsScreen`, `PlayerLookScreen`, `ThemeStudioScreen`, `LookArt`, `LookShelf`).
+- Updates from inside the app: `src/data/appUpdate.ts`, `src/components/UpdatePopup.tsx`, `src/screens/UpdatesScreen.tsx`; iPhone source `apps.json`, written by `scripts/ci/app-source.js` after a release is published.
+- Search: Shelf, Wall, List, Browse (`src/components/search/layout.ts`, `SearchDiscover.tsx`, `SearchLayoutScreen.tsx`). Ten songs at a time, ten more only when the page is scrolled down to its end; a tab that is not opened loads nothing. Sideways keeps its own layout.
+- Import: the work is in `src/data/importJob.ts` and goes on when the page is left. Songs not found stay with the playlist on this phone (`src/data/importMissing.ts`; not part of the account backup) and go back to their own place.
+- Tests: `node --test scripts/test/*.test.js`.
+- Feed redesign waits for the owner. Next idea from him: lyrics typed like code in an editor, mock first.
 
 ### 2026-12-24: v1.5.0
 - `ef556e33`: a push with `[build]` on a branch named `release-<version>` builds with the production channel and makes a draft release; an older draft of the same version is replaced.

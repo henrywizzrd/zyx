@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 4"
+community: "Community 115"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_115
 ---
 
 # MP_THICKNESS
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
-- [[layout.ts]] - `contains` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_115

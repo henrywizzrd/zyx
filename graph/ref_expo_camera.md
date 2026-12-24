@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 107"
+community: "Community 98"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_98
 ---
 
 # ref_expo_camera
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[cam()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_107
+#graphify/concept #graphify/EXTRACTED #community/Community_98

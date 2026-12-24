@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 52"
+community: "Community 30"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_30
 ---
 
 # skinMode
@@ -30,6 +30,7 @@ tags:
 - [[HazeFill.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
+- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
@@ -39,22 +40,26 @@ tags:
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
+- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
 - [[SkinFill.tsx]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports` [EXTRACTED]
+- [[StickyButton.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports` [EXTRACTED]
+- [[WideButton.tsx]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports` [EXTRACTED]
@@ -63,4 +68,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,28 +1,24 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_49
 ---
 
 # SettingsScreen.tsx
 
 ## Connections
+- [[APP_VERSION]] - `imports` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Chevron()]] - `imports` [EXTRACTED]
-- [[DeviceInfo]] - `imports` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
-- [[FrostFill()]] - `imports` [EXTRACTED]
-- [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Funding]] - `imports` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
-- [[Glass.tsx]] - `imports_from` [EXTRACTED]
-- [[GlassFill()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[IS_LAB]] - `imports` [EXTRACTED]
@@ -31,50 +27,43 @@ tags:
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
-- [[LookTiles()]] - `imports` [EXTRACTED]
+- [[LookCard()]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
-- [[PLAYER_LOOKS]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_2]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SplitPane()]] - `imports` [EXTRACTED]
 - [[SplitPane.tsx]] - `imports_from` [EXTRACTED]
-- [[SupportCard()]] - `imports` [EXTRACTED]
+- [[SupportRow()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
-- [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Toggle()_1]] - `imports` [EXTRACTED]
-- [[appIcons.ts]] - `imports_from` [EXTRACTED]
-- [[appIconsAvailable()]] - `imports` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
+- [[appUpdate.ts]] - `imports_from` [EXTRACTED]
+- [[askInstaller()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[checkNameTag()]] - `imports` [EXTRACTED]
 - [[crashReports.ts]] - `imports_from` [EXTRACTED]
-- [[deviceInfo()]] - `imports` [EXTRACTED]
 - [[donations.ts]] - `imports_from` [EXTRACTED]
 - [[fetchFunding()]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[fxLogText()]] - `imports` [EXTRACTED]
-- [[glassShadow()]] - `imports` [EXTRACTED]
 - [[historyPause.ts]] - `imports_from` [EXTRACTED]
 - [[homeEvents.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[logShare.ts]] - `imports_from` [EXTRACTED]
-- [[lookOf()]] - `imports` [EXTRACTED]
-- [[looks.ts]] - `imports_from` [EXTRACTED]
+- [[installerName()]] - `imports` [EXTRACTED]
 - [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -95,9 +84,8 @@ tags:
 - [[signOut()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[solidShadow()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_44]] - `contains` [EXTRACTED]
+- [[styles_69]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -108,6 +96,7 @@ tags:
 - [[useFunding()]] - `contains` [EXTRACTED]
 - [[useHaptics()]] - `imports` [EXTRACTED]
 - [[useHistoryPaused()]] - `imports` [EXTRACTED]
+- [[useInstaller()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
@@ -120,8 +109,8 @@ tags:
 - [[useStreak()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
-- [[useVersionText()]] - `contains` [EXTRACTED]
+- [[useUpdate()]] - `imports` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_49

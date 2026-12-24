@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 145
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[f()_3]] - code - src/theme/effects/scenes.ts
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 125]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[scenes.ts]] - degree 8, connects to 2 communities
+- [[auroraSkySvg()]] - degree 5, connects to 2 communities
+- [[meteorSkySvg()]] - degree 5, connects to 2 communities
+- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
+- [[PETAL_PATH]] - degree 2, connects to 1 community

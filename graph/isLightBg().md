@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 25"
-location: "L23"
+community: "Community 30"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_30
 ---
 
 # isLightBg()
@@ -16,16 +16,26 @@ tags:
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports` [EXTRACTED]
+- [[GlassPane()]] - `calls` [EXTRACTED]
+- [[HomeArt]] - `calls` [EXTRACTED]
+- [[ImportScreen()]] - `calls` [EXTRACTED]
+- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
+- [[LookArt.tsx]] - `imports` [EXTRACTED]
+- [[PlayerArt]] - `calls` [EXTRACTED]
+- [[SearchArt]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
+- [[StickyButton()]] - `calls` [EXTRACTED]
+- [[StickyButton.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeShelf()]] - `calls` [EXTRACTED]
-- [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
+- [[WideButton()]] - `calls` [EXTRACTED]
+- [[WideButton.tsx]] - `imports` [EXTRACTED]
 - [[accents.ts]] - `contains` [EXTRACTED]
 - [[derive()]] - `calls` [EXTRACTED]
 - [[hazeDark()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_30

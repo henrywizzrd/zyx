@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 41"
+community: "Community 114"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_114
 ---
 
 # useGlassA11y()
@@ -24,4 +24,4 @@ tags:
 - [[subscribe()_1]] - `indirect_call` [INFERRED]
 - [[useBubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_114

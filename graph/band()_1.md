@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/beachFlat.ts"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 22"
-location: "L100"
+community: "Community 5"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_5
 ---
 
 # band()
 
 ## Connections
-- [[buildBeach()]] - `contains` [EXTRACTED]
-- [[lobes()]] - `calls` [EXTRACTED]
-- [[same()]] - `indirect_call` [INFERRED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_5

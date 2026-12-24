@@ -1,35 +1,36 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 78
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[apply()_3]] - code - src/nav/upright.ts
-- [[held]] - code - src/nav/upright.ts
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[keepUpright()]] - code - src/nav/upright.ts
-- [[letTurn()]] - code - src/nav/upright.ts
-- [[pick()_7]] - code - src/screens/EditProfileScreen.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickProfileImage()]] - code - src/data/profile.ts
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[ref_expo_screen_orientation]] - concept
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[run()_3]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[upright.ts]] - code - src/nav/upright.ts
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[LENS_1]] - code - src/components/AppleDock.tsx
+- [[MiniLine()]] - code - src/components/AppleDock.tsx
+- [[SNAP_2]] - code - src/components/AppleDock.tsx
+- [[SQUISH_3]] - code - src/components/AppleDock.tsx
+- [[Tab_4]] - code - src/components/AppleDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_2]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[pick()_6]] - code - src/components/AppleDock.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[styles_97]] - code - src/components/AppleDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,22 +40,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 74]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 12 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[images.ts]] - degree 15, connects to 6 communities
-- [[setBgPick()]] - degree 7, connects to 4 communities
-- [[pickProfileImage()]] - degree 9, connects to 3 communities
-- [[pickRoomFile()]] - degree 5, connects to 3 communities
-- [[pickRoomPhoto()]] - degree 5, connects to 3 communities
+- [[AppleDock.tsx]] - degree 72, connects to 24 communities
+- [[AppleDock()]] - degree 34, connects to 14 communities
+- [[setDockCollapsed()]] - degree 9, connects to 3 communities
+- [[beginMotionAny()]] - degree 7, connects to 2 communities
+- [[amBottom()]] - degree 5, connects to 2 communities

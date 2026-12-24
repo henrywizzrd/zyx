@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[CandleFlame()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
-- [[drop()_2]] - `contains` [EXTRACTED]
+- [[drop()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

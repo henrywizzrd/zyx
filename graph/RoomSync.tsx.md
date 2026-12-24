@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomSync.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 124"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_124
 ---
 
 # RoomSync.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomSync()]] - `contains` [EXTRACTED]
-- [[Sync()_1]] - `contains` [EXTRACTED]
+- [[Sync()]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useRoom()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_124

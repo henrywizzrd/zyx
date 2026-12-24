@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 21"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_21
 ---
 
 # SleepBody()
 
 ## Connections
 - [[PopButtons()]] - `calls` [EXTRACTED]
-- [[PopRow()_1]] - `calls` [EXTRACTED]
+- [[PopRow()]] - `calls` [EXTRACTED]
 - [[Ruler]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[useSleepTimerSheet()]] - `indirect_call` [INFERRED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_21

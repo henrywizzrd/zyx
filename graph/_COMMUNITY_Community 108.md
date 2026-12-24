@@ -12,7 +12,7 @@ members: 15
 - [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
 - [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
 - [[DirCache]] - code - scripts/ci/player-cache.mjs
-- [[cache]] - code - scripts/ci/player-cache.mjs
+- [[cache_1]] - code - scripts/ci/player-cache.mjs
 - [[dir]] - code - scripts/ci/player-cache.mjs
 - [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
 - [[ref_node_fs]] - concept
@@ -32,8 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
 - [[ref_youtubei_js]] - degree 3, connects to 2 communities

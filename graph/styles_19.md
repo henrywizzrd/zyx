@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
 community: "Community 12"
-location: "L1511"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

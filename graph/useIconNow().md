@@ -1,21 +1,21 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 26"
-location: "L70"
+community: "Community 143"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_143
 ---
 
 # useIconNow()
 
 ## Connections
-- [[LookTiles()]] - `calls` [EXTRACTED]
+- [[LookCard()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 - [[currentAppIcon()]] - `calls` [EXTRACTED]
 - [[parseWordIcon()]] - `calls` [EXTRACTED]
 - [[useNavStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_143

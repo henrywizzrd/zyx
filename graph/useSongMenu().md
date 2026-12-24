@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useSongMenu.ts"
 type: "code"
-community: "Community 11"
+community: "Community 3"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_3
 ---
 
 # useSongMenu()
@@ -25,7 +25,6 @@ tags:
 - [[MoreDots.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerDots()]] - `calls` [EXTRACTED]
-- [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
@@ -34,4 +33,4 @@ tags:
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useSongMenu.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_3

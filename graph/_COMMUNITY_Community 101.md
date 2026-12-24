@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 101
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
-- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
-- [[apply()]] - code - src/components/vibrate.ts
-- [[create()]] - code - src/components/CreateRoomPopup.tsx
-- [[follow()]] - code - src/components/RoomsPanel.tsx
-- [[go()]] - code - src/screens/onboarding/Flow.tsx
-- [[impactAsync()]] - code - src/components/vibrate.ts
-- [[listeners]] - code - src/components/vibrate.ts
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[notificationAsync()]] - code - src/components/vibrate.ts
-- [[open()_3]] - code - src/components/RoomsPanel.tsx
-- [[ref_expo_haptics]] - concept
-- [[run()_1]] - code - src/components/vibrate.ts
-- [[send()]] - code - src/components/RoomPopups.tsx
-- [[setHaptics()]] - code - src/components/vibrate.ts
-- [[vibrate.ts]] - code - src/components/vibrate.ts
+- [[MIME]] - code - scripts/ci/lab-publish.js
+- [[asset()]] - code - scripts/ci/lab-publish.js
+- [[b64url()]] - code - scripts/ci/lab-publish.js
+- [[crypto]] - code - scripts/ci/lab-publish.js
+- [[current()]] - code - scripts/ci/lab-publish.js
+- [[db_1]] - code - scripts/ci/lab-publish.js
+- [[expoClient]] - code - scripts/ci/lab-publish.js
+- [[fs]] - code - scripts/ci/lab-publish.js
+- [[keysOf()]] - code - scripts/ci/lab-publish.js
+- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
+- [[meta]] - code - scripts/ci/lab-publish.js
+- [[path_1]] - code - scripts/ci/lab-publish.js
+- [[publicUrl()]] - code - scripts/ci/lab-publish.js
+- [[put()]] - code - scripts/ci/lab-publish.js
+- [[ref_crypto]] - concept
+- [[unchanged()]] - code - scripts/ci/lab-publish.js
+- [[{ createClient }]] - code - scripts/ci/lab-publish.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,29 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 
 ## Top bridge nodes
-- [[vibrate.ts]] - degree 32, connects to 18 communities
-- [[impactAsync()]] - degree 19, connects to 9 communities
-- [[notificationAsync()]] - degree 5, connects to 2 communities
-- [[open()_3]] - degree 4, connects to 2 communities
-- [[create()]] - degree 3, connects to 2 communities
+- [[lab-publish.js]] - degree 19, connects to 3 communities

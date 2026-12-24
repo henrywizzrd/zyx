@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 55"
+community: "Community 50"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_50
 ---
 
 # bench.ts
@@ -19,7 +19,7 @@ tags:
 - [[PERF_FLAGS]] - `imports` [EXTRACTED]
 - [[PerfFlag]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[Target_1]] - `contains` [EXTRACTED]
+- [[Target]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[clearBench()]] - `contains` [EXTRACTED]
 - [[getPerfFlags()]] - `imports` [EXTRACTED]
@@ -33,10 +33,10 @@ tags:
 - [[set()_5]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `imports` [EXTRACTED]
 - [[sleep()]] - `contains` [EXTRACTED]
-- [[state_2]] - `contains` [EXTRACTED]
+- [[state_3]] - `contains` [EXTRACTED]
 - [[subs_20]] - `contains` [EXTRACTED]
-- [[sweep()_1]] - `contains` [EXTRACTED]
+- [[sweep()]] - `contains` [EXTRACTED]
 - [[targets]] - `contains` [EXTRACTED]
 - [[useBench()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,50 +1,47 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # Community 47
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[GREY_DARK]] - code - src/components/WrapPill.tsx
-- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[Stage_1]] - code - src/components/playerStage.ts
-- [[Star()_1]] - code - src/components/WrapPill.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[listeners_6]] - code - src/components/playerStage.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[open()_10]] - code - src/components/WrapPill.tsx
-- [[openWrap()]] - code - src/screens/WrapScreen.tsx
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[styles_63]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_64]] - code - src/components/WrapPill.tsx
-- [[subs_14]] - code - src/nav/motion.tsx
-- [[subscribe()_2]] - code - src/components/playerStage.ts
-- [[subscribe()_3]] - code - src/nav/motion.tsx
-- [[toon]] - code - src/components/WrapPill.tsx
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
-- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[SNAP]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_1]] - code - src/components/ZyxDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_2]] - code - src/components/ZyxDock.tsx
+- [[Tab_1]] - code - src/components/AppleDockLand.tsx
+- [[Tab_2]] - code - src/components/ZyxDock.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[circle()_1]] - code - src/components/TabIcon.tsx
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[styles_65]] - code - src/components/AppleDockLand.tsx
+- [[styles_66]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,34 +51,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 9 edges to [[_COMMUNITY_Community 59]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 57]]
+- 12 edges to [[_COMMUNITY_Community 78]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
-- [[WrapPill.tsx]] - degree 31, connects to 13 communities
-- [[motion.tsx]] - degree 23, connects to 7 communities
-- [[WrapPill()]] - degree 12, connects to 5 communities
-- [[useStill()]] - degree 12, connects to 4 communities
+- [[ZyxDock.tsx]] - degree 60, connects to 21 communities
+- [[AppleDockLand.tsx]] - degree 47, connects to 20 communities
+- [[DockIcons.tsx]] - degree 25, connects to 12 communities
+- [[TabIcon.tsx]] - degree 13, connects to 6 communities
+- [[hasLiquidGlass]] - degree 7, connects to 5 communities

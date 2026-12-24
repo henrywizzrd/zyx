@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 58"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_58
 ---
 
 # SwingPart()
@@ -17,4 +17,4 @@ tags:
 - [[CardFrameOverlay()]] - `calls` [EXTRACTED]
 - [[FrameSwings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_58

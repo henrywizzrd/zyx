@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_21
 ---
 
 # Popup.tsx
@@ -14,11 +14,12 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Btn_1]] - `contains` [EXTRACTED]
+- [[Btn]] - `contains` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_SHEET]] - `imports` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassWarning.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
@@ -26,14 +27,14 @@ tags:
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PATCH_1]] - `contains` [EXTRACTED]
-- [[Piece()_1]] - `contains` [EXTRACTED]
+- [[Piece()]] - `contains` [EXTRACTED]
 - [[PopButtons()]] - `contains` [EXTRACTED]
 - [[PopCovers()]] - `contains` [EXTRACTED]
 - [[PopFace()]] - `contains` [EXTRACTED]
 - [[PopGrab()]] - `contains` [EXTRACTED]
 - [[PopHero()]] - `contains` [EXTRACTED]
 - [[PopLook]] - `contains` [EXTRACTED]
-- [[PopRow()_1]] - `contains` [EXTRACTED]
+- [[PopRow()]] - `contains` [EXTRACTED]
 - [[PopSwitch()]] - `contains` [EXTRACTED]
 - [[PopTitle()]] - `contains` [EXTRACTED]
 - [[PopWords()]] - `contains` [EXTRACTED]
@@ -41,17 +42,18 @@ tags:
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_5]] - `contains` [EXTRACTED]
+- [[SPRING_4]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Tick()_1]] - `contains` [EXTRACTED]
-- [[clear()_2]] - `contains` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
+- [[clear()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[middle()]] - `contains` [EXTRACTED]
@@ -69,10 +71,10 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_71]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_21

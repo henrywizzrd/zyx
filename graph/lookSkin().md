@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 26"
-location: "L23"
+community: "Community 49"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_49
 ---
 
 # lookSkin()
 
 ## Connections
-- [[LookTiles()]] - `calls` [EXTRACTED]
-- [[ProfileHero()]] - `calls` [EXTRACTED]
+- [[LookCard()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
-- [[SupportCard()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen()]] - `calls` [EXTRACTED]
+- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_49

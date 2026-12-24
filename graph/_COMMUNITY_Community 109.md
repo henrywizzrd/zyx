@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
-- [[SPRING]] - code - src/components/kit/CardDeck.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[settle()]] - code - src/components/kit/CardDeck.tsx
-- [[styles_12]] - code - src/components/kit/CardDeck.tsx
+- [[dot-go()]] - code - src/components/LookShelf.tsx
+- [[Card_1]] - code - src/components/LookShelf.tsx
+- [[LOOK_NAME]] - code - src/player/looks.ts
+- [[LookShelf()]] - code - src/components/LookShelf.tsx
+- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
+- [[PLAYER_LOOKS]] - code - src/player/looks.ts
+- [[PlayerArt]] - code - src/components/LookArt.tsx
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PlayerLookScreen()]] - code - src/screens/PlayerLookScreen.tsx
+- [[PlayerLookScreen.tsx]] - code - src/screens/PlayerLookScreen.tsx
+- [[SIDEWAYS]] - code - src/player/looks.ts
+- [[ShelfHandle]] - code - src/components/LookShelf.tsx
+- [[StickyButton()]] - code - src/components/StickyButton.tsx
+- [[lookOf()]] - code - src/player/looks.ts
+- [[looks.ts]] - code - src/player/looks.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,34 +32,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 10]]
+- 16 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 49]]
 - 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[CardDeck.tsx]] - degree 33, connects to 14 communities
-- [[BlurView()]] - degree 25, connects to 12 communities
-- [[Deck()]] - degree 10, connects to 3 communities
-- [[DeckCard()]] - degree 6, connects to 3 communities
-- [[DeckItem]] - degree 3, connects to 2 communities
+- [[PlayerLookScreen.tsx]] - degree 32, connects to 15 communities
+- [[LookShelf.tsx]] - degree 16, connects to 8 communities
+- [[PlayerLookScreen()]] - degree 13, connects to 7 communities
+- [[StickyButton()]] - degree 12, connects to 6 communities
+- [[LookShelf()]] - degree 10, connects to 5 communities

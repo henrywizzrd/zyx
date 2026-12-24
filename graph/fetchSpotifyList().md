@@ -1,26 +1,26 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 44"
+community: "Community 32"
 location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_32
 ---
 
 # fetchSpotifyList()
 
 ## Connections
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[cachedList()]] - `calls` [EXTRACTED]
 - [[fetchByPathfinder()]] - `calls` [EXTRACTED]
 - [[fetchEmbed()]] - `calls` [EXTRACTED]
 - [[fetchRest()]] - `calls` [EXTRACTED]
+- [[importJob.ts]] - `imports` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[resolveLink()]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[startImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_32
