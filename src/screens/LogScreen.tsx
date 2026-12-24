@@ -87,7 +87,7 @@ export function LogScreen({ day = null }: { day?: string | null }) {
     if (d === today) return t('log.today');
     if (d === dayOf(Date.now() - 86400000)) return t('log.yesterday');
     const [y, m, dd] = d.split('-').map(Number);
-    return new Date(y, m - 1, dd).toLocaleDateString(theme.language === 'vi' ? 'vi-VN' : 'en-US', { weekday: 'long', month: 'short', day: 'numeric' });
+    return new Date(y, m - 1, dd).toLocaleDateString(theme.language === 'vi' ? 'vi-VN' : theme.language === 'ja' ? 'ja-JP' : 'en-US', { weekday: 'long', month: 'short', day: 'numeric' });
   };
   // Copy / Send file / Send to developer for one day
   const openSend = (m: DayMeta) =>
