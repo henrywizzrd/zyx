@@ -113,6 +113,9 @@ const BordersScreen = lazyScreen(() => (require('./src/screens/BordersScreen') a
 const EditProfileScreen = lazyScreen(() => (require('./src/screens/EditProfileScreen') as typeof import('./src/screens/EditProfileScreen')).EditProfileScreen);
 const DockSettingsScreen = lazyScreen(() => (require('./src/screens/DockSettingsScreen') as typeof import('./src/screens/DockSettingsScreen')).DockSettingsScreen);
 const PlayerLookScreen = lazyScreen(() => (require('./src/screens/PlayerLookScreen') as typeof import('./src/screens/PlayerLookScreen')).PlayerLookScreen);
+const SearchLayoutScreen = lazyScreen(() => (require('./src/screens/SearchLayoutScreen') as typeof import('./src/screens/SearchLayoutScreen')).SearchLayoutScreen);
+const SearchSongsScreen = lazyScreen(() => (require('./src/screens/SearchSongsScreen') as typeof import('./src/screens/SearchSongsScreen')).SearchSongsScreen);
+const ImportMissingScreen = lazyScreen(() => (require('./src/screens/ImportMissingScreen') as typeof import('./src/screens/ImportMissingScreen')).ImportMissingScreen);
 const UpdatesScreen = lazyScreen(() => (require('./src/screens/UpdatesScreen') as typeof import('./src/screens/UpdatesScreen')).UpdatesScreen);
 const RoomScreen = lazyScreen(() => (require('./src/screens/RoomScreen') as typeof import('./src/screens/RoomScreen')).RoomScreen);
 
@@ -486,6 +489,12 @@ const PageBody = React.memo(function PageBody({ pg }: { pg: Page }) {
         <DockSettingsScreen />
       ) : pg.type === 'playerLook' ? (
         <PlayerLookScreen />
+      ) : pg.type === 'searchLayout' ? (
+        <SearchLayoutScreen />
+      ) : pg.type === 'searchSongs' ? (
+        <SearchSongsScreen />
+      ) : pg.type === 'importMissing' ? (
+        <ImportMissingScreen id={pg.id} />
       ) : pg.type === 'updates' ? (
         <UpdatesScreen />
       ) : pg.type === 'appIcon' ? (

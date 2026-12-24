@@ -1,248 +1,136 @@
-// Import from Spotify (28/11) or SoundCloud (16/12): paste a public playlist / album link, ZYX looks up every song in
-// its own catalogue and builds a new playlist in the same order. Songs it can't find are listed so the user can look
-// for them by hand. A YouTube Music link is copied as it is (its songs are ZYX's own catalogue), and so is a link
-// shared from ZYX (23/12): someone's public playlist, or a YouTube Music playlist / album.
-// Opened from the + button on the profile (Library) and from Settings
-import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Keyboard, ScrollView, View } from 'react-native';
-import { Text, TextInput } from '../components/T';
+// Import (28/11 Spotify, 05/12 YouTube Music, 16/12 SoundCloud, 23/12 ZYX links). Drawn again 25/12 (Tyson; approved
+// prototype "ZYX Search và Import"): one field with Paste in it, then the playlist itself with its progress, then the
+// result. The work is in data/importJob.ts and goes on when this page is left.
+// Opened from the + button on the profile (Library), the account drawer and Settings
+import React, { useEffect, useState } from 'react';
+import { ActivityIndicator, ScrollView, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { useTheme } from '../theme/ThemeProvider';
+import { SmartImage } from '../components/Cover';
 import { useContentInsets } from '../components/FloatingDock';
+import { pasteText } from '../components/PopKit';
+import { Chevron, Group, GROUP_COLORS, PageHeader, Row } from '../components/SettingsUI';
+import { Text, TextInput } from '../components/T';
+import { Tap } from '../components/Tap';
+import { WideButton } from '../components/WideButton';
+import { showToast } from '../components/toastBridge';
+import { getPlaylistTracks, useDbVersion } from '../data/db';
+import { cancelImport, clearImport, startImport, useImport, watchImport, type ImportFrom } from '../data/importJob';
+import { getMissing } from '../data/importMissing';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
-import { Chevron, Group, GROUP_COLORS, PageHeader, Row } from '../components/SettingsUI';
-import { log } from '../data/applog';
-import { fetchSharedPlaylist } from '../data/community';
-import { addToPlaylist, createPlaylist, setPlaylistCover, setPlaylistDescription } from '../data/db';
-import { zyxListIn } from '../data/shareLink';
-import { fetchSpotifyList, matchAll, type SpotifyList, type SpotifyTrack } from '../music/spotifyImport';
-import { fetchSoundCloudList, isSoundCloudLink, matchUpload } from '../music/soundcloudImport';
-import { musicSupported, toTrack, ytmusic } from '../music/lazy';
-import { Tap } from '../components/Tap';
+import { useTheme } from '../theme/ThemeProvider';
+import { isLightBg } from '../theme/accents';
+import { skinMode } from '../theme/skin';
 
-// music.youtube.com / youtube.com links: playlist?list=ID (playlists and album playlists OLAK5uy_…), browse/MPREb_… (albums)
-function parseYouTubeList(text: string): { kind: 'playlist' | 'album'; id: string } | null {
-  const s = text.trim();
-  if (!/(?:music\.)?youtube\.com|youtu\.be/i.test(s)) return null;
-  const album = s.match(/\/browse\/(MPREb_[A-Za-z0-9_-]+)/);
-  if (album) return { kind: 'album', id: album[1] };
-  const list = s.match(/[?&]list=([A-Za-z0-9_-]{10,})/);
-  if (list && !list[1].startsWith('RD')) return { kind: 'playlist', id: list[1] }; // RD… = auto mixes, not a real list
-  return null;
-}
-
-type Step =
-  | { s: 'idle' }
-  | { s: 'reading' }
-  | { s: 'matching'; list: SpotifyList; done: number; found: number }
-  // added = every match, repeats included; repeats = a ZYX song that was already added earlier in this list
-  | { s: 'done'; list: SpotifyList; playlistId: string; added: number; repeats: { from: SpotifyTrack; same: string }[]; missing: SpotifyTrack[] }
-  | { s: 'error'; msg: string };
+const NAMES: Record<ImportFrom, string> = { zyx: 'ZYX', youtube: 'YouTube Music', spotify: 'Spotify', soundcloud: 'SoundCloud' };
+const ORDER: ImportFrom[] = ['zyx', 'youtube', 'spotify', 'soundcloud'];
 
 export function ImportScreen() {
   const { theme } = useTheme();
   const t = useT();
   const pad = useContentInsets();
   const { push } = useNav();
-  const { text, textSecondary, accent, onAccent, border, surface } = theme.colors;
+  const { text, textSecondary, border, bg, card } = theme.colors;
   const pop = theme.style === 'pop';
+  const light = isLightBg(bg);
+  const step = useImport();
+  useDbVersion(); // a song found on the next page changes the count here
   const [link, setLink] = useState('');
-  const [step, setStep] = useState<Step>({ s: 'idle' });
-  const gone = useRef(false);
-  useEffect(() => {
-    // Keyboard and page lifetime go to the log too: the Library felt frozen after leaving this page (28/11)
-    const a = Keyboard.addListener('keyboardDidShow', () => log('ui', 'import: bàn phím hiện'));
-    const b = Keyboard.addListener('keyboardDidHide', () => log('ui', 'import: bàn phím ẩn'));
-    return () => {
-      gone.current = true;
-      a.remove();
-      b.remove();
-      log('ui', `import: đóng trang (bàn phím ${Keyboard.isVisible() ? 'còn hiện' : 'đã ẩn'})`);
-    };
-  }, []);
-  const busy = step.s === 'reading' || step.s === 'matching';
+  useEffect(() => watchImport(), []);
+  const paper = /^#[0-9a-f]{6}$/i.test(card) ? card : skinMode.id ? skinMode.look.up : light ? '#FFFFFF' : '#1E1F24';
 
-  const start = async () => {
-    if (busy || !link.trim()) return;
-    const zyx = zyxListIn(link); // first: the title in front of the link may name another service
-    if (zyx?.source === 'shared') {
-      setStep({ s: 'reading' });
-      return importShared(zyx.id);
-    }
-    if (!musicSupported) return setStep({ s: 'error', msg: t('import.unsupported') });
-    setStep({ s: 'reading' });
-    const yt = zyx ?? parseYouTubeList(link);
-    if (yt) return importYouTube(yt);
-    const sc = isSoundCloudLink(link);
-    const src = sc ? 'soundcloud' : 'spotify';
-    let list: SpotifyList | null = null;
-    try {
-      list = sc ? await fetchSoundCloudList(link) : await fetchSpotifyList(link);
-    } catch (e) {
-      log('error', `${src} import: ${String(e)}`);
-    }
-    if (gone.current) return;
-    if (!list) return setStep({ s: 'error', msg: t('import.badLink') });
-    if (!list.tracks.length) return setStep({ s: 'error', msg: t('import.empty') });
-    setStep({ s: 'matching', list, done: 0, found: 0 });
-    const t0 = Date.now();
-    const got = await matchAll(list.tracks, (done, found) => !gone.current && setStep({ s: 'matching', list: list!, done, found }), () => gone.current, sc ? matchUpload : undefined);
-    if (gone.current) return;
-    const id = createPlaylist(list.name);
-    setPlaylistDescription(id, t(sc ? 'import.descSC' : 'import.desc'));
-    // Keep the playlist exactly as on Spotify / SoundCloud: a song that shows up again (a real repeat, or another version that
-    // matched the same ZYX song) is added again too, and listed so the user knows (29/11)
-    const missing: SpotifyTrack[] = [];
-    const repeats: { from: SpotifyTrack; same: string }[] = [];
-    const seen = new Map<string, string>();
-    let added = 0;
-    got.forEach((tr, i) => {
-      if (!tr) return void missing.push(list!.tracks[i]);
-      const first = seen.get(tr.id);
-      if (first) repeats.push({ from: list!.tracks[i], same: first });
-      else seen.set(tr.id, tr.title);
-      addToPlaylist(id, tr);
-      added++;
-    });
-    log('music', `${src} import: "${list.name}" added ${added}/${got.length} (${added - repeats.length} new, ${repeats.length} repeats, ${missing.length} not found)${list.cut ? ` · Spotify stopped at ${list.cut.at}, wait ${list.cut.waitSec ?? '?'}s` : ''} in ${Math.round((Date.now() - t0) / 1000)}s`);
-    setStep({ s: 'done', list, playlistId: id, added, repeats, missing });
+  const paste = async () => {
+    const got = await pasteText();
+    if (!got) return showToast('import.nothingToPaste');
+    setLink(got);
+    void startImport(got, t);
   };
+  const reading = step.s === 'reading';
+  const missing = step.s === 'done' ? (getMissing(step.playlistId)?.songs.length ?? 0) : 0;
+  const added = step.s === 'done' ? getPlaylistTracks(step.playlistId).length : 0; // grows with the songs found by hand
 
-  // YouTube Music (05/12): the songs are already in ZYX's catalogue, so no matching: copy them in order (up to 1000)
-  const importYouTube = async (ref: { kind: 'playlist' | 'album'; id: string }) => {
-    const t0 = Date.now();
-    let col: Awaited<ReturnType<ReturnType<typeof ytmusic>['getCollection']>> | null = null;
-    try {
-      col = await ytmusic().getCollection(ref.kind, ref.id, 1000);
-    } catch (e) {
-      log('error', `youtube import: ${String(e)}`);
-    }
-    if (gone.current) return;
-    if (!col) return setStep({ s: 'error', msg: t('import.badLink') });
-    if (!col.songs.length) return setStep({ s: 'error', msg: t('import.empty') });
-    const name = col.title || 'YouTube Music';
-    const id = createPlaylist(name);
-    setPlaylistDescription(id, t('import.descYT'));
-    col.songs.forEach((s) => addToPlaylist(id, toTrack(s)));
-    log('music', `youtube import: ${ref.kind} "${name}" added ${col.songs.length} in ${Math.round((Date.now() - t0) / 1000)}s`);
-    // The result screen is shared with Spotify: a list without tracks to match, nothing missing
-    const list: SpotifyList = { kind: ref.kind, id: ref.id, name, cover: col.thumb, tracks: [], total: col.songs.length };
-    setStep({ s: 'done', list, playlistId: id, added: col.songs.length, repeats: [], missing: [] });
-  };
-
-  // Someone's public ZYX playlist: the server holds its songs, so they are copied in order with the name, the
-  // description and the cover. A copy of its own: later changes by the owner do not reach it
-  const importShared = async (id: string) => {
-    const t0 = Date.now();
-    let p: Awaited<ReturnType<typeof fetchSharedPlaylist>> = null;
-    try {
-      p = await fetchSharedPlaylist(id);
-    } catch (e) {
-      log('error', `zyx import: ${String((e as Error)?.message ?? e)} · src/screens/ImportScreen.tsx`);
-      if (!gone.current) setStep({ s: 'error', msg: t('import.zyxServer') });
-      return;
-    }
-    if (gone.current) return;
-    if (!p) return setStep({ s: 'error', msg: t('import.zyxGone') });
-    const songs = (p.tracks ?? []).filter((s) => s && typeof s.id === 'string' && typeof s.title === 'string');
-    if (!songs.length) return setStep({ s: 'error', msg: t('import.empty') });
-    const local = createPlaylist(p.title);
-    setPlaylistDescription(local, p.description || t('import.descZYX'));
-    if (p.cover?.startsWith('http') && p.cover !== songs[0].thumb) setPlaylistCover(local, p.cover);
-    songs.forEach((s) => addToPlaylist(local, s));
-    log('music', `zyx import: added ${songs.length} songs in ${Math.round((Date.now() - t0) / 1000)}s · src/screens/ImportScreen.tsx`);
-    setStep({ s: 'done', list: { kind: 'playlist', id, name: p.title, cover: p.cover, tracks: [], total: songs.length }, playlistId: local, added: songs.length, repeats: [], missing: [] });
-  };
-
-  const openPlaylist = () => step.s === 'done' && push({ type: 'collection', source: 'local', kind: 'playlist', id: step.playlistId, title: step.list.name });
+  const head = (name: string, line: string, cover?: string) => (
+    <View style={{ alignItems: 'center', marginTop: 18 }}>
+      <View style={{ width: 164, height: 164, borderRadius: 22, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: theme.colors.skeleton, alignItems: 'center', justifyContent: 'center' }}>
+        {cover ? <SmartImage url={cover} size={420} style={StyleSheet.absoluteFill} /> : <Ionicons name="musical-notes" size={44} color={textSecondary} />}
+      </View>
+      <Text accessibilityRole="header" numberOfLines={2} style={{ color: text, fontSize: 20, lineHeight: 26, fontWeight: '600', textAlign: 'center', marginTop: 14 }}>{name}</Text>
+      <Text style={{ color: textSecondary, fontSize: 15, lineHeight: 21, textAlign: 'center', marginTop: 2 }}>{line}</Text>
+    </View>
+  );
+  const note = (s: string) => <Text style={{ color: textSecondary, fontSize: 14, lineHeight: 20, textAlign: 'center', marginTop: 12, paddingHorizontal: 12 }}>{s}</Text>;
 
   return (
-    <View style={{ flex: 1 }}>
-      <ScrollView
-        keyboardShouldPersistTaps="handled"
-        showsVerticalScrollIndicator={false}
-        contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16, width: '100%', maxWidth: 560, alignSelf: 'center' }}
-      >
-        <PageHeader title={t('import.title')} />
-        <Text style={{ color: text, fontSize: 15, lineHeight: 22, marginTop: 10 }}>{t('import.body')}</Text>
-
-        <Group label={t('import.link')} color={GROUP_COLORS.lime}>
-          <View style={{ padding: 14, gap: 12 }}>
+    <ScrollView
+      keyboardShouldPersistTaps="handled"
+      showsVerticalScrollIndicator={false}
+      contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16, width: '100%', maxWidth: 560, alignSelf: 'center' }}
+    >
+      <PageHeader title={t('import.short')} />
+      {step.s === 'matching' ? (
+        <>
+          {head(step.name, t('import.listLine', { from: NAMES[step.from], n: step.total }), step.cover)}
+          <View accessibilityRole="progressbar" accessibilityValue={{ min: 0, max: step.total, now: step.done }} style={{ height: 6, borderRadius: 3, backgroundColor: border, marginTop: 20, overflow: 'hidden' }}>
+            <View style={{ width: `${(step.done / Math.max(1, step.total)) * 100}%`, height: 6, borderRadius: 3, backgroundColor: text }} />
+          </View>
+          <Text style={{ color: textSecondary, fontSize: 15, textAlign: 'center', marginTop: 10, fontVariant: ['tabular-nums'] }}>{t('import.checked', { done: step.done, total: step.total })}</Text>
+          {note(t('import.mayLeave'))}
+          <WideButton quiet label={t('common.cancel')} onPress={cancelImport} style={{ marginTop: 18 }} />
+        </>
+      ) : step.s === 'done' ? (
+        <>
+          {head(step.name, t('import.added', { added, total: step.total }), step.cover)}
+          <WideButton label={t('import.open')} onPress={() => push({ type: 'collection', source: 'local', kind: 'playlist', id: step.playlistId, title: step.name })} style={{ marginTop: 20 }} />
+          {missing > 0 && (
+            <Group label="" color={GROUP_COLORS.pink} bare style={{ marginTop: 14 }}>
+              <Row first title={t('import.nMissing', { n: missing })} hint={t('import.missingHint')} onPress={() => push({ type: 'importMissing', id: step.playlistId })} right={<Chevron />} />
+            </Group>
+          )}
+          {step.repeats > 0 && note(t('import.repeats', { n: step.repeats }))}
+          {step.cut
+            ? note(step.cut.waitSec ? t('import.cutWait', { got: step.cut.at, h: Math.max(1, Math.round(step.cut.waitSec / 3600)) }) : t('import.cut', { got: step.cut.at }))
+            : step.listTotal > step.total && note(t(step.from === 'soundcloud' ? 'import.partialSC' : 'import.partial', { got: step.total, total: step.listTotal }))}
+          <WideButton quiet label={t('import.another')} onPress={() => { setLink(''); clearImport(); }} style={{ marginTop: 14 }} />
+        </>
+      ) : (
+        <>
+          <View style={[{ flexDirection: 'row', alignItems: 'center', height: 56, borderRadius: pop ? 16 : 28, borderCurve: 'continuous', backgroundColor: paper, paddingLeft: 18, paddingRight: 6, gap: 8, marginTop: 18 }, pop && { borderWidth: 2, borderColor: border }]}>
             <TextInput
               value={link}
               onChangeText={setLink}
-              editable={!busy}
-              placeholder="https://…"
+              editable={!reading}
+              placeholder={t('import.field')}
               placeholderTextColor={textSecondary}
+              accessibilityLabel={t('import.field')}
               autoCapitalize="none"
               autoCorrect={false}
               keyboardType="url"
               returnKeyType="go"
-              onSubmitEditing={start}
-              style={{ color: text, fontSize: 15, paddingHorizontal: 12, paddingVertical: 12, borderRadius: 12, borderWidth: pop ? 2 : 1, borderColor: pop ? '#111111' : border, backgroundColor: surface }}
+              onSubmitEditing={() => startImport(link, t)}
+              style={{ flex: 1, minWidth: 0, color: text, fontSize: 16, height: 48, paddingVertical: 0 }}
             />
             <Tap
               kind="button"
-              radius={14}
-              onPress={start}
-              disabled={busy || !link.trim()}
-              style={[
-                { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingVertical: 12, borderRadius: 14, borderCurve: 'continuous', backgroundColor: accent, opacity: busy || !link.trim() ? 0.5 : 1 },
-                pop && { borderWidth: 2.5, borderColor: '#111111' },
-              ]}
+              radius={pop ? 11 : 22}
+              haptic="light"
+              disabled={reading}
+              onPress={() => (link.trim() ? startImport(link, t) : paste())}
+              accessibilityLabel={t(link.trim() ? 'import.go' : 'import.paste')}
+              style={{ height: 44, minWidth: 84, borderRadius: pop ? 11 : 22, borderCurve: 'continuous', paddingHorizontal: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: text }}
             >
-              {busy ? <ActivityIndicator color={onAccent} /> : <Ionicons name="download-outline" size={18} color={onAccent} />}
-              <Text style={{ color: onAccent, fontWeight: '800', fontSize: 15 }}>{t('import.go')}</Text>
+              {reading ? <ActivityIndicator color={light ? '#FFFFFF' : '#111111'} /> : <Text numberOfLines={1} style={{ color: light ? '#FFFFFF' : '#111111', fontSize: 15, fontWeight: '600' }}>{t(link.trim() ? 'import.short' : 'import.paste')}</Text>}
             </Tap>
           </View>
-        </Group>
-
-        {step.s === 'reading' && <Text style={{ color: textSecondary, marginTop: 16 }}>{t('import.reading')}</Text>}
-        {step.s === 'error' && <Text style={{ color: '#E5484D', marginTop: 16, lineHeight: 20 }}>{step.msg}</Text>}
-
-        {step.s === 'matching' && (
-          <View style={{ marginTop: 18 }}>
-            <Text style={{ color: text, fontWeight: '800', fontSize: 16 }} numberOfLines={1}>{step.list.name}</Text>
-            <Text style={{ color: textSecondary, marginTop: 4 }}>{t('import.progress', { done: step.done, total: step.list.tracks.length, found: step.found })}</Text>
-            <View style={{ height: 8, borderRadius: 4, backgroundColor: border, marginTop: 10, overflow: 'hidden' }}>
-              <View style={{ width: `${(step.done / Math.max(1, step.list.tracks.length)) * 100}%`, height: '100%', backgroundColor: accent }} />
-            </View>
-          </View>
-        )}
-
-        {step.s === 'done' && (
-          <>
-            <Group label={t('import.result')} color={GROUP_COLORS.sky}>
-              <Row first title={step.list.name} hint={t('import.summary', { added: step.added, total: step.list.tracks.length || step.added })} onPress={openPlaylist} right={<Chevron />} />
-              <Row title={t('import.new', { n: step.added - step.repeats.length })} />
-              <Row title={t('import.repeats', { n: step.repeats.length })} />
-              <Row title={t('import.notFound', { n: step.missing.length })} />
-              {step.list.cut ? (
-                <Row
-                  title={step.list.cut.waitSec ? t('import.cutWait', { got: step.list.cut.at, h: Math.max(1, Math.round(step.list.cut.waitSec / 3600)) }) : t('import.cut', { got: step.list.cut.at })}
-                />
-              ) : (
-                step.list.tracks.length > 0 && step.list.total > step.list.tracks.length && <Row title={t(step.list.from === 'soundcloud' ? 'import.partialSC' : 'import.partial', { got: step.list.tracks.length, total: step.list.total })} />
-              )}
-            </Group>
-            {step.repeats.length > 0 && (
-              <Group label={t('import.repeatList', { n: step.repeats.length })} color={GROUP_COLORS.yellow}>
-                {step.repeats.map((r, i) => (
-                  <Row key={i} first={i === 0} title={r.from.title} hint={t('import.sameAs', { title: r.same })} />
-                ))}
-              </Group>
-            )}
-            {step.missing.length > 0 && (
-              <Group label={t('import.missing', { n: step.missing.length })} color={GROUP_COLORS.pink}>
-                {step.missing.map((tr, i) => (
-                  <Row key={i} first={i === 0} title={tr.title} hint={tr.artists.join(', ')} />
-                ))}
-              </Group>
-            )}
-          </>
-        )}
-      </ScrollView>
-    </View>
+          <Text accessibilityLiveRegion="polite" style={{ color: step.s === 'error' ? (light ? '#C62F38' : '#FF7A74') : textSecondary, fontSize: 14, lineHeight: 20, marginTop: 10, paddingHorizontal: 18 }}>
+            {step.s === 'error' ? t(step.msg) : t(reading ? 'import.reading' : 'import.fieldHint')}
+          </Text>
+          <Group label={t('import.works')} color={GROUP_COLORS.lime} foot={t('import.worksHint')}>
+            {ORDER.map((f, i) => (
+              <Row key={f} first={!i} title={NAMES[f]} right={<Text style={{ color: textSecondary, fontSize: 15 }}>{t(i < 2 ? 'import.same' : 'import.closest')}</Text>} />
+            ))}
+          </Group>
+        </>
+      )}
+    </ScrollView>
   );
 }

@@ -56,6 +56,16 @@ export async function copyText(text: string): Promise<boolean> {
   }
 }
 
+export async function pasteText(): Promise<string> {
+  if (!canCopy()) return '';
+  try {
+    const Clipboard = require('expo-clipboard') as typeof import('expo-clipboard');
+    return (await Clipboard.getStringAsync()).trim();
+  } catch {
+    return '';
+  }
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Button. square (icon only, size × size, radius = squareRadius) or a label button of the same height.
 // fill: Pop colour. In glass the colour becomes a soft tint over the glass.

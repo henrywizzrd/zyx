@@ -4,19 +4,21 @@ import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
 import { EASE_OUT } from '../theme/motion';
 import { SplitPane } from '../components/SplitPane';
-import { HEADER_GAP, HEADER_H, TabHeader } from '../components/TabHeader';
+import { HEADER_GAP, HEADER_H, HeaderCircle, TabHeader } from '../components/TabHeader';
 import { useRotateEnter } from '../components/rotateEnter';
 import { onSearchFocusRequest, takePeopleRequest } from './searchFocus';
 import { useRenderProbe } from '../components/JankMonitor';
 import { RowDots } from '../components/MoreDots';
 import { Tap } from '../components/Tap';
 import { Stagger } from '../components/Stagger';
-import { DiscoverGrid, DiscoverSide, SearchDiscover, useDiscover } from '../components/search/SearchDiscover';
+import { DiscoverGrid, DiscoverSide, SearchDiscover, shelfCard, TabWords, useDiscover } from '../components/search/SearchDiscover';
+import { useSearchLayout } from '../components/search/layout';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { SearchFocus } from '../components/search/SearchFocus';
 import { SearchRail } from '../components/search/SearchRail';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Keyboard, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { scheduleOnRN } from 'react-native-worklets';
+import { ActivityIndicator, Keyboard, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Image } from '../components/kit/Img';
 import { Text, TextInput } from '../components/T';
 import RAnimated, { cancelAnimation, Easing as REasing, FadeInDown, FadeInUp, FadeOutDown, FadeOutUp, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue as useRShared, withRepeat, withTiming } from 'react-native-reanimated';
@@ -59,6 +61,8 @@ import { popEdge } from '../theme/pop';
 
 const H_PAD = 16;
 const GAP = 12;
+const END_ROOM = 260; // the next ten songs are asked for this far above the page's end (the dock covers most of it)
+const LAYOUT_ICON = { shelf: 'albums-outline', wall: 'grid-outline', list: 'list-outline', browse: 'apps-outline' } as const;
 const SUGGEST_DELAY = 120; // ms sau lần gõ cuối thì lấy gợi ý
 const PREFETCH_DELAY = 450; // ms ngừng gõ thì tải sẵn kết quả đầy đủ, để bấm Search là hiện ngay
 const CACHE_MAX = 60;
@@ -164,12 +168,31 @@ export function SearchScreen() {
   );
   // dock Apple Music: cuộn xuống thì thu dock, cuộn lên thì mở lại
   const searchY = useRShared(0);
+  const atEnd = useRShared(false);
+  const moreRef = useRef<() => void>(() => {});
+  const askMore = useCallback(() => moreRef.current(), []);
   const dockScroll = useAnimatedScrollHandler((e) => {
+    const down = e.contentOffset.y > searchY.value; // a shorter list moves the page up by itself: that asks for nothing
     searchY.value = e.contentOffset.y;
+    // the last song comes into view: ask for the next ten, once per time it gets there
+    const end = e.contentOffset.y > 24 && e.contentOffset.y + e.layoutMeasurement.height > e.contentSize.height - END_ROOM;
+    if (!end) atEnd.value = false;
+    else if (down && !atEnd.value) {
+      atEnd.value = true;
+      scheduleOnRN(askMore);
+    }
   });
   useDockCollapse(searchY);
   const { theme, landscape } = useTheme();
-  const disc = useDiscover(landscape); // sideways: the discover block is split over the two columns
+  const layout = useSearchLayout();
+  // Browse has lists of its own. Sideways the discover block fills two columns, so it starts with twice as many
+  const disc = useDiscover(landscape || layout.kind !== 'browse', layout.tab, landscape ? 20 : undefined);
+  const { setTab: openTab } = disc;
+  useEffect(() => openTab(layout.tab), [layout.kind, layout.tab]); // eslint-disable-line react-hooks/exhaustive-deps
+  // another list, or ten more in it: its end has not been reached yet, wherever the page stands now
+  useEffect(() => atEnd.set(false), [disc.tab, disc.items.length, layout.kind]); // eslint-disable-line react-hooks/exhaustive-deps
+  const barOn = !landscape && layout.kind !== 'browse';
+  const [allGenres, setAllGenres] = useState(false);
   const rotEnter = useRotateEnter();
   useEffect(() => {
     const id = setTimeout(warmUp, 250); // để màn hình Tìm kiếm hiện ra trước rồi mới làm
@@ -181,6 +204,7 @@ export function SearchScreen() {
   const { push } = useNav();
   const pad = useContentInsets();
   const { width } = useFrame();
+  const { width: winW, height: winH } = useWindowDimensions();
   const genreList = useGenres();
 
   const [query, setQuery] = useState('');
@@ -485,6 +509,27 @@ export function SearchScreen() {
 
     </>
   );
+  // Browse layout: the first six genres; the word beside the title opens the rest
+  const tilesOf = (genreList.groups ?? []).flatMap((g) => g.items);
+  const genreBlock = (
+    <View>
+      <View style={{ flexDirection: 'row', alignItems: 'center', height: 44, marginTop: 16, marginBottom: 4 }}>
+        <Text accessibilityRole="header" style={{ color: text, fontSize: 18, fontWeight: '600', flex: 1 }}>{tr('search.genres')}</Text>
+        {tilesOf.length > 6 && (
+          <Tap kind="button" radius={12} onPress={() => setAllGenres((v) => !v)} style={{ height: 44, justifyContent: 'center', paddingLeft: 12 }}>
+            <Text style={{ color: textSecondary, fontSize: 15, fontWeight: '500' }}>{tr(allGenres ? 'search.less' : 'search.all')}</Text>
+          </Tap>
+        )}
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP }}>
+        {genreList.groups
+          ? tilesOf.slice(0, allGenres ? undefined : 6).map((g, i) => <GenreTile key={`${g.params}:${i}`} title={g.title} color={g.color} width={tileW} height={tileH} onPress={() => push({ type: 'genre', title: g.title, params: g.params, color: g.color })} />)
+          : genreList.failed
+            ? genres.slice(0, 6).map((g) => <GenreTile key={g.id} title={g.title} color={g.color} width={tileW} height={tileH} onPress={() => runSearch(g.title)} />)
+            : <ActivityIndicator color={textSecondary} style={{ marginTop: 12 }} />}
+      </View>
+    </View>
+  );
   const browse = (
     <>
           <>
@@ -643,6 +688,22 @@ export function SearchScreen() {
   // Field focused and still empty (11/12): recent searches in a recessed tray, trending and the user's artists beside it
   const historyList = <SearchFocus history={history} onPick={(q) => runSearch(q)} onRemove={removeHistory} onClear={() => kvSet(HISTORY, [])} />;
   const showHistory = focused && !searching;
+  const discovering = !searching && !showHistory;
+  moreRef.current = () => {
+    if (discovering && barOn) void disc.showMore();
+  };
+  // the tabs scrolled out of sight: they stand at the top of the screen instead (TabWords below the page)
+  const barAt = pad.top + HEADER_GAP + HEADER_H + 62 + (layout.kind === 'shelf' && layout.rail === 'side' ? shelfCard(winW, winH, false).h + 18 : 54);
+  const barSt = useAnimatedStyle(() => {
+    const on = searchY.value > barAt - pad.top;
+    return { opacity: on ? 1 : 0, transform: [{ translateY: on ? 0 : -200 }] };
+  });
+  // another tab: from the top of its list, unless the page is above it already
+  const page = useRef<React.ComponentRef<typeof RAnimated.ScrollView>>(null);
+  const barTabs = { ...disc, setTab: (v: typeof disc.tab) => {
+    disc.setTab(v);
+    page.current?.scrollTo({ y: Math.max(0, barAt - pad.top - 60), animated: false });
+  } };
   // Chạm ô tìm kiếm (hoặc nút Tìm kiếm trên dock): mục "Duyệt tất cả" trượt xuống biến mất, lịch sử trượt xuống từ ô tìm kiếm.
   // Chạm chỗ trống: lịch sử trượt ngược lên chui vào ô tìm kiếm, "Duyệt tất cả" trượt lên lại.
   // Chỉ bật hiệu ứng sau lần chạm ô tìm kiếm đầu tiên (không chạy lúc trang vừa dựng)
@@ -849,7 +910,9 @@ export function SearchScreen() {
   }
 
   return (
+    <View style={{ flex: 1 }}>
     <RAnimated.ScrollView
+      ref={page}
       onScroll={dockScroll}
       scrollEventThrottle={16}
       showsVerticalScrollIndicator={false}
@@ -861,7 +924,7 @@ export function SearchScreen() {
       <RAnimated.View entering={rotEnter(0, 'up')} style={{ width: '100%', paddingHorizontal: H_PAD }}>
         {/* 08/12 header: Alex left, the title centred (it scrolls with the page here, the search box sits right under it) */}
         <View style={{ marginTop: pad.top + HEADER_GAP, height: HEADER_H, marginHorizontal: -H_PAD }}>
-          <TabHeader top={0} title={tr('search.title')} right={<View />} />
+          <TabHeader top={0} title={tr('search.title')} right={discovering ? <HeaderCircle icon={LAYOUT_ICON[layout.kind]} label={tr('search.layout')} onPress={() => push({ type: 'searchLayout' })} /> : <View />} />
         </View>
 
         {searchBox}
@@ -883,7 +946,7 @@ export function SearchScreen() {
             exiting={FadeOutDown.duration(200).easing(EASE_IN_OUT)}
           >
             {/* 08/12: the side-rail discover view (For you / Hot / Recent) replaces the genre tiles */}
-            <SearchDiscover />
+            <SearchDiscover d={disc} genres={genreBlock} />
           </RAnimated.View>
         ) : !showResults ? suggestions : (
           // 08/12: the filters are the vertical rail on the left; results fill the column beside it
@@ -910,6 +973,12 @@ export function SearchScreen() {
         </Pressable>
       </RAnimated.View>
     </RAnimated.ScrollView>
+    {barOn && discovering && (
+      <RAnimated.View style={[{ position: 'absolute', left: 0, right: 0, top: 0, paddingTop: pad.top, backgroundColor: theme.colors.bg, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border }, barSt]}>
+        <TabWords d={barTabs} style={{ marginTop: 0, marginLeft: 10 }} />
+      </RAnimated.View>
+    )}
+    </View>
   );
 }
 

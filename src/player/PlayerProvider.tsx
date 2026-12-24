@@ -25,7 +25,7 @@ import { makeT } from '../i18n';
 const URL_TTL = 3 * 60 * 60 * 1000; // link YouTube hết hạn sau ~6 tiếng, giữ 3 tiếng cho chắc
 const urlCache = new Map<string, { url: string; at: number }>();
 const urlPending = new Map<string, Promise<string>>();
-function resolveUrl(id: string): Promise<string> {
+export function resolveUrl(id: string): Promise<string> {
   const local = localUri(id); // bài đã tải về máy: phát thẳng từ file
   if (local) return Promise.resolve(local);
   const c = urlCache.get(id);

@@ -1,3 +1,4 @@
+import { getMissing } from '../data/importMissing';
 import { ToonFill } from '../components/kit/ToonTile';
 import { SnowLayer } from '../components/kit/ToonSnow';
 import { TOON_PLAIN, useToonFace } from '../theme/toonCover';
@@ -244,6 +245,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   );
 
   const local = page.source === 'local';
+  const missing = useMemo(() => (page.source === 'local' ? (getMissing(page.id)?.songs.length ?? 0) : 0), [page, dbv]); // eslint-disable-line react-hooks/exhaustive-deps
   // pages with no picture of their own: a colour and an icon
   const tint: [string, string] | null = page.source === 'liked' || page.source === 'downloads' ? (isMinimal() ? [skinMode.look.tonal, skinMode.look.tonal] : page.source === 'liked' ? ['#5B3CC4', '#8E6CF0'] : ['#1F7A5C', '#3FA883']) : null;
   const tintIcon = page.source === 'downloads' ? 'arrow-down' : 'heart';
@@ -411,6 +413,14 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           </Tap>
         )}
       </View>
+      {/* 25/12: songs an import could not find wait here until each is found or left out */}
+      {missing > 0 && (
+        <Tap kind="card" radius={18} onPress={() => push({ type: 'importMissing', id: page.source === 'local' ? page.id : '' })} accessibilityLabel={`${t('import.nMissing', { n: missing })}, ${t('import.find')}`} style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'stretch', height: 52, marginTop: 16, paddingHorizontal: 16, borderRadius: 18 }}>
+          <FrostFill radius={18} />
+          <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 15, fontWeight: '500' }}>{t('import.nMissing', { n: missing })}</Text>
+          <Text style={{ color: text, fontSize: 15, fontWeight: '600' }}>{t('import.find')}</Text>
+        </Tap>
+      )}
 
     </>
   );

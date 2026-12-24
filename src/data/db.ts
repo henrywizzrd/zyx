@@ -517,6 +517,7 @@ export function deletePlaylist(id: string) {
       d.runSync('DELETE FROM playlists WHERE id = ?', [id]);
     })
   );
+  (require('./importMissing') as typeof import('./importMissing')).forgetMissing(id);
   changed();
 }
 
@@ -527,6 +528,24 @@ export function addToPlaylist(id: string, t: Track) {
       saveTrack(d, t);
       const next = d.getFirstSync<{ n: number }>('SELECT COALESCE(MAX(position), -1) + 1 AS n FROM playlist_tracks WHERE playlist_id = ?', [id])?.n ?? 0;
       d.runSync('INSERT INTO playlist_tracks (playlist_id, track_id, position, added_at) VALUES (?, ?, ?, ?)', [id, t.id, next, Date.now()]);
+      d.runSync('UPDATE playlists SET updated_at = ? WHERE id = ?', [Date.now(), id]);
+    })
+  );
+  changed();
+}
+
+// The same at a place of its own (row number from 0): the songs from there on move down by one. Rows are first moved out of
+// the way because (playlist_id, position) is the primary key
+export function addToPlaylistAt(id: string, t: Track, index: number) {
+  const rows = getPlaylistTracks(id);
+  if (index >= rows.length) return addToPlaylist(id, t);
+  const at = rows[Math.max(0, index)].position;
+  safe(undefined, (d) =>
+    d.withTransactionSync(() => {
+      saveTrack(d, t);
+      d.runSync('UPDATE playlist_tracks SET position = position + 1000000 WHERE playlist_id = ? AND position >= ?', [id, at]);
+      d.runSync('UPDATE playlist_tracks SET position = position - 999999 WHERE playlist_id = ? AND position >= 1000000', [id]);
+      d.runSync('INSERT INTO playlist_tracks (playlist_id, track_id, position, added_at) VALUES (?, ?, ?, ?)', [id, t.id, at, Date.now()]);
       d.runSync('UPDATE playlists SET updated_at = ? WHERE id = ?', [Date.now(), id]);
     })
   );

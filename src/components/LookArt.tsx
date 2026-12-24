@@ -4,6 +4,7 @@
 //   HomeArt    a page in one style: cover, two lines, two cards, the mini player and the dock
 //   PlayerArt  one player look
 import React from 'react';
+import type { SearchLayout } from './search/layout';
 import { Image, View } from 'react-native';
 import Svg, { Circle, ClipPath, Defs, G, Path, Rect } from 'react-native-svg';
 import { themeWith, type Look } from '../theme/ThemeProvider';
@@ -163,6 +164,55 @@ export const PlayerArt = React.memo(function PlayerArt({ look, width, ink, paper
   return (
     <View style={{ width, height, borderRadius: radius, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: paper }}>
       <Svg width={width} height={height} viewBox="0 0 100 216">{art[look]()}</Svg>
+    </View>
+  );
+});
+
+// The Search page's layouts (25/12), drawn with the options picked for them
+export const SearchArt = React.memo(function SearchArt({ look, width, height, ink, paper }: { look: SearchLayout; width: number; height: number; ink: string; paper: string }) {
+  const light = isLightBg(paper);
+  const pic = light ? '#C9CAD1' : '#4A4B53';
+  const low = light ? '#E6E7EB' : '#33343A';
+  const tile = light ? '#8F909B' : '#6A6B74';
+  let k = 0;
+  const box = (x: number, y: number, w: number, h: number, r = 4, c = pic) => <Rect key={k++} x={x} y={y} width={w} height={h} rx={r} fill={c} />;
+  const many = <T,>(n: number, f: (i: number) => T) => Array.from({ length: n }, (_, i) => f(i));
+  const tabs = () => [box(9, 26, 13, 3, 1.5, ink), box(26, 26, 9, 3, 1.5), box(39, 26, 13, 3, 1.5)];
+  const draw = {
+    shelf: () => {
+      const side = look.rail === 'side';
+      return [
+        ...(side ? many(3, (i) => box(7, 30 + i * 17, 3, 11, 1.5, i ? pic : ink)) : tabs()),
+        box(side ? 15 : 9, side ? 28 : 34, 40, 48, 7), box(side ? 59 : 53, side ? 32 : 38, 22, 40, 6),
+        ...many(2, (i) => [box(9, 90 + i * 16, 11, 11, 3), box(25, 93 + i * 16, 30, 4, 2)]),
+      ];
+    },
+    wall: () => {
+      const n = look.names;
+      if (look.cols === 2) return [...tabs(), ...many(6, (i) => [box(9 + (i % 2) * 29.5, 34 + (i >> 1) * (n ? 33 : 30), 26.5, 26.5, 5), n && box(9 + (i % 2) * 29.5, 63 + (i >> 1) * 33, 16, 2.5, 1.2)])];
+      const h = n ? 14 : 17;
+      const g = n ? 22 : 19.5;
+      return [
+        ...tabs(), box(9, 34, 36.5, 36.5, 5),
+        ...many(2, (i) => [box(48, 34 + i * g, 17, h), n && box(48, 34 + i * g + 15.5, 12, 2.5, 1.2)]),
+        ...many(9, (i) => [box(9 + (i % 3) * 19.5, 34 + (2 + Math.floor(i / 3)) * g, 17, h), n && box(9 + (i % 3) * 19.5, 34 + (2 + Math.floor(i / 3)) * g + 15.5, 12, 2.5, 1.2)]),
+      ];
+    },
+    list: () => {
+      const g = look.compact ? 11.5 : 15.5;
+      const z = look.compact ? 8 : 11;
+      const x = look.numbers ? 16 : 9;
+      return [...tabs(), ...many(look.compact ? 8 : 6, (i) => [look.numbers && box(9, 36 + i * g, 3, z - 3, 1.5, ink), box(x, 34 + i * g, z, z, 2.5), box(x + z + 4, 32 + i * g + z / 2, 28, 4, 2)])];
+    },
+    browse: () => {
+      const songs = (y: number) => many(3, (i) => box(9 + i * 29, y, 26, 26, 5));
+      const tiles = (y: number) => many(4, (i) => box(9 + (i % 2) * 30, y + (i >> 1) * 18, 26.5, 15, 5, tile));
+      return [...(look.first === 'songs' ? [...songs(28), ...tiles(62)] : [...tiles(28), ...songs(70)]), ...many(2, (i) => [box(9, 104 + i * 14, 10, 10, 3), box(24, 107 + i * 14, 30, 4, 2)])];
+    },
+  };
+  return (
+    <View style={{ width, height, backgroundColor: paper, borderRadius: Math.round(width * 0.15), borderCurve: 'continuous', overflow: 'hidden' }}>
+      <Svg width={width} height={height} viewBox="0 0 74 124" preserveAspectRatio="xMidYMin slice">{box(9, 12, 56, 8, 4, low)}{draw[look.kind]()}</Svg>
     </View>
   );
 });

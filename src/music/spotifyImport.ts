@@ -450,6 +450,22 @@ function score(want: SpotifyTrack, got: Song): number {
   return title * 0.5 + artist * 0.3 + length * 0.2 + version;
 }
 
+// The songs closest to one that was not matched, best first, for the user to choose from. text: what they typed instead
+export async function findClosest(want: SpotifyTrack, text?: string): Promise<Track[]> {
+  const line = text?.trim() || searchLine(want);
+  const r = await ytmusic().searchMusic(line, 'song').catch((e) => {
+    if ((e as { noResults?: boolean })?.noResults) return null;
+    throw e;
+  });
+  if (!r) return [];
+  const list = [...r.songs.slice(0, 8), ...r.videos.slice(0, 8)].filter((s, i, a) => a.findIndex((x) => x.id === s.id) === i);
+  // words of their own: the search's order is the answer to them
+  const sorted = text?.trim() ? list : list.map((s) => ({ s, n: score(want, s) })).sort((a, b) => b.n - a.n).map((x) => x.s);
+  return sorted.slice(0, 6).map(toTrack);
+}
+// A SoundCloud title is often "artist - title [free download]", so its uploader's name would only confuse the search
+export const searchLine = (want: SpotifyTrack) => `${want.title} ${/\s[-–—]\s/.test(want.title) ? '' : (want.artists[0] ?? '')}`.trim().slice(0, 110);
+
 export const MATCH_MIN = 0.55;
 
 export async function matchTrack(want: SpotifyTrack): Promise<Track | null> {
