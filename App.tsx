@@ -86,6 +86,7 @@ import { AppUpdater } from './src/components/AppUpdater';
 import { AppGateLock } from './src/components/AppGateLock';
 import { UpdateNotice } from './src/components/UpdateNotice';
 import { GlassWarningHost } from './src/components/GlassWarning';
+import { UpdateHost } from './src/components/UpdatePopup';
 import { StatusVeil } from './src/components/TabHeader';
 import { AuthGate } from './src/screens/AuthGate';
 import { AdminDeviceScreen, AdminScreen } from './src/screens/AdminScreen';
@@ -111,6 +112,8 @@ const MyCollectionScreen = lazyScreen(() => (require('./src/screens/MyCollection
 const BordersScreen = lazyScreen(() => (require('./src/screens/BordersScreen') as typeof import('./src/screens/BordersScreen')).BordersScreen);
 const EditProfileScreen = lazyScreen(() => (require('./src/screens/EditProfileScreen') as typeof import('./src/screens/EditProfileScreen')).EditProfileScreen);
 const DockSettingsScreen = lazyScreen(() => (require('./src/screens/DockSettingsScreen') as typeof import('./src/screens/DockSettingsScreen')).DockSettingsScreen);
+const PlayerLookScreen = lazyScreen(() => (require('./src/screens/PlayerLookScreen') as typeof import('./src/screens/PlayerLookScreen')).PlayerLookScreen);
+const UpdatesScreen = lazyScreen(() => (require('./src/screens/UpdatesScreen') as typeof import('./src/screens/UpdatesScreen')).UpdatesScreen);
 const RoomScreen = lazyScreen(() => (require('./src/screens/RoomScreen') as typeof import('./src/screens/RoomScreen')).RoomScreen);
 
 loadFonts();
@@ -481,6 +484,10 @@ const PageBody = React.memo(function PageBody({ pg }: { pg: Page }) {
         <HomeEditScreen />
       ) : pg.type === 'dock' ? (
         <DockSettingsScreen />
+      ) : pg.type === 'playerLook' ? (
+        <PlayerLookScreen />
+      ) : pg.type === 'updates' ? (
+        <UpdatesScreen />
       ) : pg.type === 'appIcon' ? (
         <AppIconScreen />
       ) : pg.type === 'support' ? (
@@ -560,6 +567,7 @@ const StillHosts = React.memo(function StillHosts() {
       <RoomSync />
       <UpdateNotice />
       <GlassWarningHost />
+      <UpdateHost />
       <AudioModeHost />
       <AccountDrawer />
       <AlexMessageHost />

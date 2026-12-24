@@ -55,7 +55,7 @@ ZYX isn't on the App Store yet, so you sign the app yourself:
 1. Download `Zyx-unsigned.ipa`.
 2. Sign and install it with ESign, [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io).
 
-After the first install, updates arrive inside the app — close and reopen it to apply them.
+From v1.5.1 the app tells you when a new version is out. On Android it downloads it and you confirm the install. On iPhone it opens ESign, SideStore or AltStore: sign the new version with the same certificate and install it over the old one, so your music stays.
 
 > Used a test build before v1.1.0? Uninstall it first, then install the new version.
 

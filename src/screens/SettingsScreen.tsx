@@ -1,7 +1,6 @@
 import { skinMode, mono } from '../theme/skin';
 import { useEntered } from '../nav/SwipeBack';
 import { SplitPane } from '../components/SplitPane';
-import { PLAYER_LOOKS, lookOf } from '../player/looks';
 import { IS_LAB } from '../data/variant';
 import { useScreenSize } from '../components/ScreenSize';
 import { GlassScroll } from '../components/glass/scrollContext';
@@ -10,7 +9,7 @@ import { ProfileEditSheet } from '../components/ProfileEditSheet';
 import { fxLogText } from '../player/fxEngine';
 import { setShowListening, useShowListening } from '../data/presence';
 import React from 'react';
-import { Alert, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Alert, Platform, Share, StyleSheet, View } from 'react-native';
 import { Image } from '../components/kit/Img';
 import { useActionSheet } from '../components/ActionSheet';
 import { Text } from '../components/T';
@@ -23,19 +22,15 @@ import { useNav } from '../nav/Nav';
 import { signOut, useSession } from '../data/auth';
 import { setHistoryPaused, useHistoryPaused } from '../data/historyPause';
 import { setCrashReports, useCrashReports } from '../data/crashReports';
-import { FrostFill } from '../components/kit/FrostFill';
-import { GlassFill, glassShadow, solidShadow } from '../components/Glass';
 import { useRenderProbe } from '../components/JankMonitor';
 import { useDisplayFont } from '../theme/fonts';
 import { Chevron, Group, GROUP_COLORS, PageHeader, Row, Seg, Toggle } from '../components/SettingsUI';
-import { POP_THEME_NAMES } from '../theme/pop';
 import { useIsAdmin } from './AdminScreen';
-import { deviceInfo } from '../data/logShare';
-import { appIconsAvailable } from '../data/appIcons';
 import { setHaptics, useHaptics } from '../components/vibrate';
-import { Tap } from '../components/Tap';
 import { Ionicons } from '@expo/vector-icons';
-import { LookTiles, ProfileHero, SupportCard } from '../components/SettingsLook';
+import { LookCard, ProfileHero, SupportRow } from '../components/SettingsLook';
+import { askInstaller, installerName } from '../components/UpdatePopup';
+import { APP_VERSION, useInstaller, useUpdate } from '../data/appUpdate';
 import { useStreak } from '../data/streak';
 import { fetchFunding, readFundingCache, type Funding } from '../data/donations';
 import { requestTab } from '../nav/homeEvents';
@@ -67,49 +62,15 @@ function useFunding(): Funding | null {
   return f;
 }
 
-// "1.2.0 · production · update 01a223b6 · 29/11 02:51 · installed 1.1.0": which app version and which over-the-air update this phone runs (29/11)
-function useVersionText(): string {
-  const [text, setText] = React.useState('');
-  React.useEffect(() => {
-    let alive = true;
-    deviceInfo().then((info) => {
-      let channel = '';
-      let at = '';
-      try {
-        const U = require('expo-updates') as typeof import('expo-updates');
-        channel = U.channel ?? '';
-        if (U.createdAt && !U.isEmbeddedLaunch) {
-          const d = U.createdAt;
-          const p = (n: number) => String(n).padStart(2, '0');
-          at = `${p(d.getDate())}/${p(d.getMonth() + 1)} ${p(d.getHours())}:${p(d.getMinutes())}`;
-        }
-      } catch {}
-      const update = info.updateId && info.updateId !== 'embedded' ? `update ${info.updateId.slice(0, 8)}` : 'built-in';
-      // The code's own version (app.json of the running update) first: a phone installed from 1.1.0 runs 1.2.0 code
-      // through updates, and showing only the installed 1.1.0 looked like it never updated (29/11)
-      let code = '';
-      try {
-        const C = (require('expo-constants') as typeof import('expo-constants')).default;
-        code = C.expoConfig?.version ?? '';
-      } catch {}
-      const installed = info.appVersion && code && info.appVersion !== code ? `installed ${info.appVersion}` : '';
-      if (alive) setText([code || info.appVersion || '?', channel, update, at, installed].filter(Boolean).join(' · '));
-    });
-    return () => {
-      alive = false;
-    };
-  }, []);
-  return text;
-}
-
-// Settings, grouped like the approved 27/11 mockup: Appearance / Playback / Account / Help.
+// Settings (25/12, Tyson; approved mock "zyx-settings"): Appearance / General / Privacy / Updates / the rest. A row is one
+// line; what the privacy switches do stands in one paragraph under their card.
 // Dock options moved to their own page (DockSettingsScreen); Glass vs Pop is chosen in Theme Studio.
 // asPage (08/12): opened from the account drawer as a page — it slides in, has a back button, and a swipe from the
 // left edge goes back (like every page)
 export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const entered = useEntered(); // always true for the tab
   const df = useDisplayFont();
-  const { theme, landscape, resetTheme, setLanguage, setPlayerLook } = useTheme();
+  const { theme, landscape, resetTheme, setLanguage } = useTheme();
   const t = useT();
   const { push } = useNav();
   // the list offset, for the refracting glass of the rows (glass/scrollContext.tsx)
@@ -129,6 +90,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const enter = useRotateEnter();
   useRenderProbe('Cài đặt', { theme, landscape, t, push, pad, session, profile, syncErr });
   const pop = theme.style === 'pop';
+  const gap = pop || theme.style === 'cartoon' ? 24 : 14;
   const { text, textSecondary } = theme.colors;
 
   const sheet = useActionSheet();
@@ -181,108 +143,89 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </>
   );
 
-  // 2. Support ZYX: a plain card like the others (the pink–violet gradient is gone), thin bar toward the next milestone
-  const supportCard = (
-    <SupportCard
-      hint={next ? t('settings.supportNext', { name: theme.language === 'vi' ? next.titleVi : next.titleEn }) : t('settings.supportHint')}
-      pct={next ? pct : null}
-      amount={next ? `${usd(total)} / ${usd(next.amountUsd)}` : ''}
-      onPress={() => push({ type: 'support' })}
-    />
-  );
-
-  // Appearance (design B): four live previews (theme, player, dock, icon), then Language as a plain row
+  // Appearance: one drawing of the app as it is, and its four settings
   const appearance = (
-    <View style={{ marginTop: pop ? 30 : 26 }}>
+    <View style={{ marginTop: pop ? 30 : 22 }}>
       {pop ? (
         <View style={[styles.popTag, { backgroundColor: GROUP_COLORS.yellow, borderWidth: Math.min(popMode.line, 2.5) }]}>
           <Text style={styles.popTagText}>{t('settings.group.appearance')}</Text>
         </View>
       ) : (
-        <Text style={[styles.groupLabel, { color: textSecondary }, skinMode.id === 'cartoon' && { marginBottom: 12 }]}>{t('settings.group.appearance')}</Text>
+        <Text style={[styles.groupLabel, { color: textSecondary }, skinMode.id === 'cartoon' && { marginBottom: 14 }]}>{t('settings.group.appearance')}</Text>
       )}
-      <LookTiles
+      <LookCard
         onTheme={() => push({ type: 'themeStudio' })}
-        onPlayer={() => setPlayerLook(PLAYER_LOOKS[(PLAYER_LOOKS.indexOf(lookOf(theme.player.look)) + 1) % PLAYER_LOOKS.length])}
+        onPlayer={() => push({ type: 'playerLook' })}
         onDock={() => push({ type: 'dock' })}
         onIcon={() => push({ type: 'appIcon' })}
       />
-      {/* Language names are always written in their own language, so everyone can find theirs */}
-      <Group label="" color={GROUP_COLORS.yellow} style={{ marginTop: theme.style === 'cartoon' ? 28 : 8 }} bare>
-        <Row
-          first
-          left={<IconTile name="language" />}
-          title={t('settings.language')}
-          right={<Seg options={LANGUAGES.map((l) => l.id)} value={theme.language} onSelect={setLanguage} labels={Object.fromEntries(LANGUAGES.map((l) => [l.id, l.label]))} />}
-        />
-      </Group>
     </View>
   );
 
   const haptics = useHaptics();
-  // Listening: listening history (museum), Spotify import
-  const playback = (
-    <Group label={t('settings.group.playback')} color={GROUP_COLORS.sky}>
+  const general = (
+    <Group label={t('settings.group.general')} color={GROUP_COLORS.sky}>
+      {/* Language names are always written in their own language, so everyone can find theirs */}
+      <Row
+        first
+        left={<IconTile name="language" />}
+        title={t('settings.language')}
+        right={<Seg options={LANGUAGES.map((l) => l.id)} value={theme.language} onSelect={setLanguage} labels={Object.fromEntries(LANGUAGES.map((l) => [l.id, l.label]))} />}
+      />
       {/* Crossfade moved to the Audio mode sheet (23/12) */}
-      <Row first left={<IconTile name="phone-portrait" />} title={t('settings.haptics')} hint={t('settings.hapticsHint')} right={<Toggle value={haptics} onChange={setHaptics} />} />
-      <Row left={<IconTile name="eye-off" />} title={t('settings.historyPause')} hint={t('settings.historyPauseHint')} right={<Toggle value={historyOff} onChange={setHistoryPaused} />} />
-      <Row left={<IconTile name="time" />} title={t('museum.rowTitle')} right={<Chevron />} onPress={() => push({ type: 'stats' })} />
+      <Row left={<IconTile name="phone-portrait" />} title={t('settings.haptics')} right={<Toggle label={t('settings.haptics')} value={haptics} onChange={setHaptics} />} />
       {/* Import playlists from other apps (28/11): Spotify first */}
-      <Row left={<IconTile name="download" />} title={t('settings.importSpotify')} right={<Chevron />} onPress={() => push({ type: 'import' })} />
+      <Row left={<IconTile name="download" />} title={t('settings.importShort')} right={<Chevron />} onPress={() => push({ type: 'import' })} />
+      <Row left={<IconTile name="time" />} title={t('museum.rowTitle')} right={<Chevron />} onPress={() => push({ type: 'stats' })} />
     </Group>
   );
 
   const showListening = useShowListening();
   const privacy = (
-    <Group label={t('settings.group.privacy')} color={GROUP_COLORS.lime}>
+    <Group label={t('settings.group.privacy')} color={GROUP_COLORS.lime} foot={t('settings.privacyFoot')}>
+      <Row first left={<IconTile name="eye-off" />} title={t('settings.historyPause')} right={<Toggle label={t('settings.historyPause')} value={historyOff} onChange={setHistoryPaused} />} />
       {/* Profile: let others see the song I'm playing (on by default) */}
-      <Row first left={<IconTile name="radio" />} title={t('settings.showListening')} hint={t('settings.showListeningHint')} right={<Toggle value={showListening} onChange={setShowListening} />} />
+      <Row left={<IconTile name="radio" />} title={t('settings.showListening')} right={<Toggle label={t('settings.showListening')} value={showListening} onChange={setShowListening} />} />
       {/* Crash reports (on by default): crash + black-box log go to the developer automatically */}
-      <Row left={<IconTile name="bug" />} title={t('settings.crashReports')} hint={t('settings.crashReportsHint')} right={<Toggle value={crashReports} onChange={setCrashReports} />} />
+      <Row left={<IconTile name="bug" />} title={t('settings.crashReports')} right={<Toggle label={t('settings.crashReports')} value={crashReports} onChange={setCrashReports} />} />
     </Group>
   );
 
-  const versionText = useVersionText();
-  const help = (
-    <Group label={t('settings.group.help')} color={GROUP_COLORS.pink}>
+  const update = useUpdate();
+  const installer = useInstaller();
+  const updates = (
+    <Group label={t('upd.title')} color={GROUP_COLORS.mint}>
+      <Row
+        first
+        left={<IconTile name="arrow-up-circle" />}
+        title={update.fresh ? t('upd.to', { v: update.fresh.version }) : t('upd.check')}
+        right={<Chevron value={update.fresh ? t('upd.have', { v: APP_VERSION }) : APP_VERSION} />}
+        onPress={() => push({ type: 'updates' })}
+      />
+      {/* iPhone: a new build goes through the app that signed this one */}
+      {Platform.OS === 'ios' && <Row left={<IconTile name="cube" />} title={t('upd.installedWith')} right={<Chevron value={installer ? installerName(installer, t) : t('upd.notSet')} />} onPress={() => askInstaller()} />}
+    </Group>
+  );
+
+  const more = (
+    <Group label="" color={GROUP_COLORS.pink} bare style={{ marginTop: gap }}>
+      <SupportRow first pct={next ? pct : null} amount={next ? t('settings.supportOf', { a: usd(total), b: usd(next.amountUsd) }) : ''} onPress={() => push({ type: 'support' })} />
       {/* 12/12 (Tyson): the Log and the Audio log show only in ZYX Lab (the closed beta); the stable app reports errors
           by itself (Sentry), so these two rows are not offered there */}
-      {IS_LAB && <Row first left={<IconTile name="document-text" />} title={t('settings.log')} hint={t('settings.logHint')} onPress={() => push({ type: 'log' })} right={<Chevron />} />}
+      {IS_LAB && <Row left={<IconTile name="document-text" />} title={t('settings.log')} onPress={() => push({ type: 'log' })} right={<Chevron />} />}
       {/* Audio mode's log: shares the 8D / speed engine log */}
       {IS_LAB && <Row left={<IconTile name="pulse" />} title={t('am.logTitle')} onPress={() => Share.share({ message: fxLogText() || '(empty)' }).catch(() => {})} right={<Ionicons name="share-outline" size={18} color={textSecondary} />} />}
       {/* Only the admin account sees this (the server also refuses everyone else) */}
-      {isAdmin && <Row first={!IS_LAB} left={<IconTile name="shield-checkmark" />} title="Admin" hint="Devices, health, logs" onPress={() => push({ type: 'admin' })} right={<Chevron />} />}
-      {/* Tap to share / copy it (handy when reporting a bug) */}
-      <Row first={!IS_LAB && !isAdmin} left={<IconTile name="information-circle" />} title={t('settings.version')} hint={versionText || '…'} onPress={() => versionText && Share.share({ message: `ZYX ${versionText}` }).catch(() => {})} />
+      {isAdmin && <Row left={<IconTile name="shield-checkmark" />} title="Admin" onPress={() => push({ type: 'admin' })} right={<Chevron />} />}
     </Group>
   );
 
-  // Reset on its own at the bottom, in red
-  const reset = (
-    <Group label={t('settings.group.account')} color={GROUP_COLORS.coral}>
-      <Row first danger left={<IconTile name="refresh" danger />} title={t('settings.reset')} hint={t('settings.resetHint')} onPress={confirmReset} />
+  // Only Sign out is red: a reset touches nothing but the look, and it asks first
+  const last = (
+    <Group label="" color={GROUP_COLORS.coral} bare style={{ marginTop: gap }}>
+      <Row first left={<IconTile name="refresh" />} title={t('settings.resetLook')} onPress={confirmReset} />
+      <Row danger left={<IconTile name="log-out" danger />} title={t('settings.signOut')} onPress={signOut} />
     </Group>
-  );
-
-  const signOutButton = (
-    <Tap
-      kind="button"
-      radius={14}
-      shadow="self"
-      onPress={signOut}
-      style={[
-        styles.signOut,
-        pop ? solidShadow(1) : null, // 11/12 (Tyson): a light frost, no shadow
-        pop ? { backgroundColor: GROUP_COLORS.coral } : null,
-      ]}
-    >
-      {pop ? (
-        <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 14, borderWidth: 2.5, borderColor: '#111111' }]} />
-      ) : (
-        <FrostFill radius={14} />
-      )}
-      <Text style={{ color: pop ? '#111111' : '#E5484D', fontWeight: '700', fontSize: 15 }}>{t('settings.signOut')}</Text>
-    </Tap>
   );
 
   const title = asPage ? (
@@ -297,7 +240,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </>
   );
 
-  // Landscape (design B): left = profile + Appearance, right = Support, Playback, Privacy, Help. Each side scrolls on its own
+  // Landscape (design B): left = profile + Appearance, right = everything else. Each side scrolls on its own
   if (landscape) {
     return (
       <SplitPane
@@ -312,12 +255,11 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         }
         right={
           <>
-            {supportCard}
-            {playback}
+            {general}
             {privacy}
-            {help}
-            {reset}
-            {signOutButton}
+            {updates}
+            {more}
+            {last}
           </>
         }
       />
@@ -343,13 +285,12 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         {accountCard}
         {syncRow}
         {appearance}
-        {supportCard}
-        {playback}
+        {general}
         {/* below the first screen: built once the page has slid in, so it starts to move sooner (23/12) */}
         {entered && privacy}
-        {entered && help}
-        {entered && reset}
-        {entered && signOutButton}
+        {entered && updates}
+        {entered && more}
+        {entered && last}
       </Animated.View>
     </Animated.ScrollView>
     </GlassScroll>
@@ -357,12 +298,10 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
 }
 
 const styles = StyleSheet.create({
-  card: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 20, borderCurve: 'continuous' },
   tile: { width: 24, height: 24, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 30, fontWeight: '700' },
-  avatar: { width: 56, height: 56, borderRadius: 28 },
-  groupLabel: { fontSize: 13, fontWeight: '600', marginBottom: 8, marginLeft: 4 },
+  avatar: { width: 52, height: 52, borderRadius: 26 },
+  groupLabel: { fontSize: 14, fontWeight: '500', marginBottom: 8, marginLeft: 14 },
   popTag: { alignSelf: 'flex-start', marginLeft: 12, marginBottom: 8, borderRadius: 9, borderColor: '#111111', paddingHorizontal: 10, paddingVertical: 2 },
   popTagText: { color: '#111111', fontWeight: '900', fontSize: 13 },
-  signOut: { marginTop: 26, paddingVertical: 16, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center' },
 });

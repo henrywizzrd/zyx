@@ -256,6 +256,38 @@ function sanitize(t: Theme): Theme {
   });
 }
 
+// ---- trying a look on before using it (Appearance, 25/12)
+// Everything a style lets you pick. Appearance changes a copy of these, draws its small picture from that copy, and hands
+// it over in one go when "Use" is pressed: until then the app does not change.
+export type Look = Pick<Theme, 'preset' | 'followSystem' | 'accent' | 'background' | 'pop' | 'material' | 'dot' | 'minimal' | 'cartoon' | 'glass' | 'buttonShape' | 'effects'>;
+const LOOK_FIELDS: Record<Theme['style'], (keyof Look)[]> = {
+  haze: ['preset', 'followSystem', 'accent'],
+  glass: ['preset', 'followSystem', 'accent', 'background', 'glass', 'buttonShape', 'effects'],
+  pop: ['pop'],
+  dot: ['dot'],
+  minimal: ['minimal'],
+  material: ['material'],
+  cartoon: ['cartoon', 'background'],
+};
+export const lookOfTheme = (t: Theme): Look => ({
+  preset: t.preset, followSystem: t.followSystem, accent: t.accent, background: t.background, pop: t.pop, material: t.material,
+  dot: t.dot, minimal: t.minimal, cartoon: t.cartoon, glass: t.glass, buttonShape: t.buttonShape, effects: t.effects,
+});
+// only what belongs to this style: options tried on another one are not carried along
+export function pickLook(style: Theme['style'], look: Look): Partial<Look> {
+  return Object.fromEntries(LOOK_FIELDS[style].map((k) => [k, look[k]])) as Partial<Look>;
+}
+// Two looks are the same when nothing the user can pick differs (the page colour is worked out, and a style that
+// follows the phone changes its preset by itself)
+export function lookKey(style: Theme['style'], look: Look): string {
+  const p = pickLook(style, look);
+  if (p.background) p.background = { ...p.background, color: '' };
+  if (p.followSystem) delete p.preset;
+  if (p.pop?.followSystem) p.pop = { ...p.pop, theme: 'paper' };
+  return JSON.stringify(p);
+}
+export const themeWith = (t: Theme, style: Theme['style'], look: Look): Theme => derive({ ...t, ...pickLook(style, look), style });
+
 interface ThemeContextValue {
   theme: Theme;
   landscape: boolean; // màn hình đang nằm ngang
@@ -286,6 +318,7 @@ interface ThemeContextValue {
   setButtonShape: (s: 'square' | 'round') => void;
   setGlassNeon: (c: string) => void; // màu đèn neon ('' = màu nhấn theme)
   setStyle: (s: Theme['style']) => void; // Glass or Pop
+  applyLook: (s: Theme['style'], look: Look) => void; // a style together with what was picked for it
   setPop: (patch: Partial<PopSettings>) => void; // Pop theme / look options
   setDotDark: (dark: boolean) => void; // Dot: light or dark
   setMinimalDark: (dark: boolean) => void;
@@ -491,6 +524,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setStyle: (style) => {
         appLog('ui', `style → ${style}`);
         setThemeState((t) => derive({ ...t, style, player: playerFor(t, style) }));
+      },
+      applyLook: (style, look) => {
+        appLog('ui', `look → ${style} ${lookKey(style, look).slice(0, 300)} · src/theme/ThemeProvider.tsx (applyLook)`);
+        setThemeState((t) => ({ ...themeWith(t, style, look), player: playerFor(t, style) }));
       },
       setAmbient: (preset, on) =>
         setThemeState((t) => ({ ...t, effects: { ...t.effects, ambient: { ...t.effects.ambient, [preset]: on } } })),

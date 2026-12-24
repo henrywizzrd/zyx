@@ -1,0 +1,33 @@
+{
+  "name": "ZYX",
+  "identifier": "com.henrywizzrd.zyx.source",
+  "sourceURL": "https://raw.githubusercontent.com/henrywizzrd/zyx/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/henrywizzrd/zyx/main/assets/icon.png",
+  "website": "https://github.com/henrywizzrd/zyx",
+  "apps": [
+    {
+      "name": "ZYX",
+      "bundleIdentifier": "com.henrywizzrd.zyx",
+      "developerName": "Henry Wizzrd",
+      "subtitle": "Free music app",
+      "localizedDescription": "Free music app for iPhone and Android.",
+      "iconURL": "https://raw.githubusercontent.com/henrywizzrd/zyx/main/assets/icon.png",
+      "version": "1.5.0",
+      "versionDate": "2026-12-24T02:21:21Z",
+      "versionDescription": "ZYX 1.5.0",
+      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+      "size": 46669852,
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-24T02:21:21Z",
+          "localizedDescription": "ZYX 1.5.0",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+          "size": 46669852,
+          "minOSVersion": "16.4"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

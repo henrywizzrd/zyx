@@ -1,9 +1,9 @@
 import { skinMode } from '../theme/skin';
 import { EASE_OUT as SEG_EASE } from '../theme/motion';
 import React from 'react';
-import { StyleSheet, Switch, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { Text } from './T';
-import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../theme/pop';
@@ -19,7 +19,8 @@ export const GROUP_COLORS = POP_ACCENTS;
 
 // bare: the card alone, without its label (a row that continues the group above it, like Language under the
 // Appearance tiles in Settings)
-export function Group({ label, color, children, style, bare }: { label: string; color: string; children: React.ReactNode; style?: object; bare?: boolean }) {
+// foot: what the rows mean, in one small paragraph under the card, so the rows themselves stay one line each (25/12)
+export function Group({ label, color, children, style, bare, foot }: { label: string; color: string; children: React.ReactNode; style?: object; bare?: boolean; foot?: string }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
   const gs = glassShadow(0.8, theme.colors.glassTint !== 'dark');
@@ -42,6 +43,7 @@ export function Group({ label, color, children, style, bare }: { label: string; 
           <View style={{ paddingTop: pop && !bare ? 8 : skinMode.id === 'cartoon' ? 10 : 0 }}>{children}</View>
         </View>
       )}
+      {foot ? <Text style={{ color: theme.colors.textSecondary, fontSize: 13, lineHeight: 18, marginTop: pop ? 12 : 8, marginHorizontal: 14 }}>{foot}</Text> : null}
     </View>
   );
 }
@@ -54,6 +56,7 @@ export function Row({
   onPress,
   first,
   danger,
+  under,
 }: {
   title: string;
   hint?: string;
@@ -62,6 +65,7 @@ export function Row({
   onPress?: () => void;
   first?: boolean;
   danger?: boolean;
+  under?: React.ReactNode; // something thin under the title (Support's bar)
 }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
@@ -73,8 +77,9 @@ export function Row({
       {/* with an icon square on the left (Settings, 07/12) the title only keeps ~76 pt, so a 2-option switch still fits
           beside it; without one it keeps 45% as before */}
       <View style={{ flex: 1, minWidth: left ? 76 : '45%' }}>
-        <Text style={{ color: danger ? '#E5484D' : theme.colors.text, fontSize: 15.5, fontWeight: pop ? '700' : '500' }}>{title}</Text>
+        <Text style={{ color: danger ? '#E5484D' : theme.colors.text, fontSize: 16, fontWeight: pop ? '700' : '500' }}>{title}</Text>
         {!!hint && <Text style={{ color: theme.colors.textSecondary, fontSize: 13, marginTop: 2, lineHeight: 17 }}>{hint}</Text>}
+        {under}
       </View>
       {right}
     </>
@@ -99,29 +104,35 @@ export function Chevron({ value }: { value?: string }) {
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, maxWidth: '50%' }}>
       {!!value && (
-        <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 13.5, flexShrink: 1 }}>
+        <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 15, flexShrink: 1 }}>
           {value}
         </Text>
       )}
-      <Ionicons name="chevron-forward" size={18} color={theme.colors.textSecondary} />
+      <Ionicons name="chevron-forward" size={16} color={theme.colors.textSecondary} style={{ opacity: 0.6 }} />
     </View>
   );
 }
 
-// Segmented choice (2–4 short options). The chosen fill slides to the tapped option (200 ms, strong ease-out;
-// 07/12, it used to jump). Options have their own widths, so each one's place is measured.
-export function Seg<T extends string>({ options, value, onSelect, labels }: { options: readonly T[]; value: T; onSelect: (v: T) => void; labels?: Partial<Record<T, string>> }) {
+// Segmented choice (2–4 short options): a quiet track with the chosen option on a raised knob that slides to the tapped
+// one (200 ms, strong ease-out). 25/12: it was an outlined pill filled with the accent; Pop keeps its outline and accent.
+// Options have their own widths, so each one's place is measured. wide: fills the row, every option the same width.
+// value null: nothing chosen (a photo stands behind the page instead of light or dark)
+export function Seg<T extends string>({ options, value, onSelect, labels, wide }: { options: readonly T[]; value: T | null; onSelect: (v: T) => void; labels?: Partial<Record<T, string>>; wide?: boolean }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
   const reduced = useReducedMotion();
-  const { accent, onAccent, text, border } = theme.colors;
-  const line = pop ? Math.min(popMode.line, 2.5) : StyleSheet.hairlineWidth;
+  const { accent, onAccent, text, textSecondary, border } = theme.colors;
+  const dark = theme.colors.glassTint === 'dark';
+  const line = pop ? Math.min(popMode.line, 2.5) : 0;
   const [spots, setSpots] = React.useState<Record<string, { x: number; w: number }>>({});
   const x = useSharedValue(-1);
   const w = useSharedValue(0);
-  const spot = spots[value];
+  const spot = value == null ? undefined : spots[value];
   React.useEffect(() => {
-    if (!spot) return;
+    if (!spot) {
+      x.set(-1);
+      return;
+    }
     if (x.get() < 0 || reduced) {
       x.set(spot.x); // first layout: no slide
       w.set(spot.w);
@@ -131,27 +142,39 @@ export function Seg<T extends string>({ options, value, onSelect, labels }: { op
     }
   }, [spot?.x, spot?.w]); // eslint-disable-line react-hooks/exhaustive-deps
   const fill = useAnimatedStyle(() => ({ opacity: x.get() < 0 ? 0 : 1, transform: [{ translateX: Math.max(0, x.get()) }], width: w.get() }));
+  const r = wide ? 16 : 12;
   return (
-    <View style={[styles.seg, { borderWidth: line, borderColor: pop ? border : theme.colors.border, borderRadius: pop ? 11 : 16 }]}>
-      {/* the sliding fill (absolute, no children: animating its width is cheap) */}
-      <Animated.View pointerEvents="none" style={[styles.segFill, { backgroundColor: accent }, fill]} />
+    <View accessibilityRole="radiogroup" style={[styles.seg, pop ? { borderWidth: line, borderColor: border, borderRadius: 11, overflow: 'hidden', backgroundColor: theme.colors.surface } : { padding: wide ? 4 : 3, borderRadius: r }, wide && { alignSelf: 'stretch' }]}>
+      {pop ? null : <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r, borderCurve: 'continuous', backgroundColor: text, opacity: dark ? 0.12 : 0.07 }]} />}
+      {/* the sliding knob (absolute, no children: animating its width is cheap) */}
+      <Animated.View
+        pointerEvents="none"
+        style={[
+          styles.segFill,
+          pop ? { top: 0, bottom: 0, backgroundColor: accent } : { top: wide ? 4 : 3, bottom: wide ? 4 : 3, borderRadius: wide ? 12 : 9, borderCurve: 'continuous', backgroundColor: dark ? 'rgba(255,255,255,0.2)' : '#FFFFFF' },
+          !pop && !dark && { boxShadow: '0px 1px 3px rgba(0,0,0,0.14)' },
+          fill,
+        ]}
+      />
       {options.map((o, i) => {
         const on = o === value;
         return (
           <Tap
             kind="button"
-            radius={14}
+            radius={12}
             haptic="select"
             key={o}
             onPress={() => onSelect(o)}
             hitSlop={{ top: 8, bottom: 8 }}
+            accessibilityRole="radio"
+            accessibilityState={{ selected: on }}
             onLayout={(e: { nativeEvent: { layout: { x: number; width: number } } }) => {
               const { x: lx, width } = e.nativeEvent.layout;
               setSpots((p) => (p[o]?.x === lx && p[o]?.w === width ? p : { ...p, [o]: { x: lx, w: width } }));
             }}
-            style={[styles.segItem, i > 0 && { borderLeftWidth: line, borderLeftColor: pop ? border : theme.colors.border }]}
+            style={[styles.segItem, wide && { flex: 1, height: 38, paddingHorizontal: 4 }, pop && i > 0 && { borderLeftWidth: line, borderLeftColor: border }]}
           >
-            <Text style={{ color: on ? onAccent : text, fontWeight: '800', fontSize: 13 }}>{labels?.[o] ?? o}</Text>
+            <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={{ color: on ? (pop ? onAccent : text) : pop ? text : textSecondary, fontWeight: on || pop ? '600' : '500', fontSize: wide ? 15 : 14 }}>{labels?.[o] ?? o}</Text>
           </Tap>
         );
       })}
@@ -159,29 +182,39 @@ export function Seg<T extends string>({ options, value, onSelect, labels }: { op
   );
 }
 
-export function Toggle({ value, onChange }: { value: boolean; onChange: (v: boolean) => void }) {
+// 25/12: drawn by the app instead of the system switch, which became a wide pill on iOS 26 and looks different on Android
+export function Toggle({ value, onChange, label }: { value: boolean; onChange: (v: boolean) => void; label?: string }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
+  const reduced = useReducedMotion();
+  const at = useSharedValue(value ? 1 : 0);
+  React.useEffect(() => {
+    at.set(reduced ? (value ? 1 : 0) : withTiming(value ? 1 : 0, { duration: 180, easing: SEG_EASE }));
+  }, [value, reduced, at]);
+  const on = pop ? POP_ACCENTS.mint : theme.colors.accent;
+  const off = theme.colors.switchOff;
+  const track = useAnimatedStyle(() => ({ opacity: at.get() }));
+  const knob = useAnimatedStyle(() => ({ transform: [{ translateX: at.get() * 18 }] }));
   return (
-    <Switch
-      value={value}
-      onValueChange={onChange}
-      trackColor={{ true: pop ? POP_ACCENTS.mint : theme.colors.accent, false: theme.colors.switchOff }}
-      thumbColor={pop ? '#111111' : undefined}
-      ios_backgroundColor={theme.colors.switchOff}
-    />
+    <Tap kind="button" radius={14} haptic="select" hitSlop={10} onPress={() => onChange(!value)} accessibilityRole="switch" accessibilityState={{ checked: value }} accessibilityLabel={label} style={{ width: 46, height: 28 }}>
+      <View style={{ width: 46, height: 28, borderRadius: 14, overflow: 'hidden', backgroundColor: off }}>
+        <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: on }, track]} />
+        {pop ? <View style={[StyleSheet.absoluteFill, { borderRadius: 14, borderWidth: 2, borderColor: theme.colors.border }]} /> : null}
+        <Animated.View style={[{ position: 'absolute', left: 3, top: 3, width: 22, height: 22, borderRadius: 11, backgroundColor: pop ? '#111111' : value ? theme.colors.onAccent : '#FFFFFF' }, !pop && { boxShadow: '0px 1px 3px rgba(0,0,0,0.22)' }, knob]} />
+      </View>
+    </Tap>
   );
 }
 
 const styles = StyleSheet.create({
   tag: { position: 'absolute', top: -13, left: 12, zIndex: 2, borderRadius: 9, paddingHorizontal: 10, paddingVertical: 2 },
   tagText: { color: '#111111', fontWeight: '900', fontSize: 13 },
-  glassLabel: { fontSize: 13, fontWeight: '600', marginBottom: 8, marginLeft: 4 },
+  glassLabel: { fontSize: 14, fontWeight: '500', marginBottom: 8, marginLeft: 14 },
   card: { borderRadius: 20, borderCurve: 'continuous', paddingHorizontal: 14, paddingVertical: 2 },
   row: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: 12, paddingVertical: 12, minHeight: 52 },
-  seg: { flexDirection: 'row', overflow: 'hidden' },
-  segItem: { paddingHorizontal: 12, paddingVertical: 6 },
-  segFill: { position: 'absolute', top: 0, bottom: 0, left: 0 },
+  seg: { flexDirection: 'row', borderCurve: 'continuous' },
+  segItem: { paddingHorizontal: 11, height: 30, alignItems: 'center', justifyContent: 'center' },
+  segFill: { position: 'absolute', left: 0 },
 });
 
 // Back button + big title for pages opened from Settings (Theme Studio, Dock)
@@ -209,7 +242,7 @@ export function PageHeader({ title, right }: { title: string; right?: React.Reac
         {pop ? <GlassFill radius={12} /> : <FrostFill radius={21} />}
         <Ionicons name="chevron-back" size={24} color={theme.colors.text} />
       </Tap>
-      <Text numberOfLines={1} style={[{ flex: 1, color: theme.colors.text, fontSize: 28, fontWeight: '800' }, df]}>{title}</Text>
+      <Text numberOfLines={1} style={[{ flex: 1, color: theme.colors.text, fontSize: 26, fontWeight: '600' }, df]}>{title}</Text>
       {right}
     </View>
   );
