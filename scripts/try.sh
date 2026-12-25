@@ -35,6 +35,10 @@ adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2; at 41 
 at 63 94; sleep 3; at 70 21; sleep 2; shot settings
 at 35 86; sleep 5; shot minimal
 at 17 93; sleep 1; shot minimal_move; sleep 12; shot minimal_lyrics
+at 69 79; sleep 14; shot next_lyrics
+adb shell input swipe $((W / 2)) $((H * 55 / 100)) $((W / 2)) $((H * 35 / 100)) 300; sleep 4; shot next_lyrics2
+adb shell cmd uimode night yes; sleep 6; shot dark_player
+adb shell input keyevent 4; sleep 3; at 17 94; sleep 3; shot dark_home; at 65 8; sleep 5; shot dark_feed
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
 adb shell pidof $PKG && echo "== still running"
