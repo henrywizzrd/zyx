@@ -8,7 +8,9 @@ val run = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
 
 android {
     namespace = "com.henrywizzrd.zyx.android"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
     defaultConfig {
         applicationId = "com.henrywizzrd.zyx.android"
         minSdk = 26
