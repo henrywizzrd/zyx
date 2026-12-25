@@ -51,6 +51,7 @@ import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Found
+import com.henrywizzrd.zyx.android.link.Hot
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.link.Typing
 import com.henrywizzrd.zyx.android.link.picture
@@ -105,7 +106,7 @@ fun SearchPage() {
         if (s.shelf != Shelf.Hot || s.hot != null) return@LaunchedEffect
         s.hotFailed = false
         try {
-            s.hot = Engine.hot(Locale.getDefault().country.ifEmpty { "VN" })
+            s.hot = Hot.load(Locale.getDefault().country.ifEmpty { "VN" })
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -186,6 +187,7 @@ fun SearchPage() {
                     when {
                         s.hotFailed -> item("failed", "note") { Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { s.turn++ } }
                         hot == null -> waiting()
+                        hot.isEmpty() -> item("none", "note") { Note(say("Chưa có bảng nhạc hot", "No chart yet")) { s.hot = null; s.turn++ } }
                         else -> rows("h", hot, true) { list, i -> Now.play(list, i) }
                     }
                 } else if (Kept.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }

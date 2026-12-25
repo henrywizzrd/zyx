@@ -100,16 +100,6 @@ object Engine {
         Typing((0 until (words?.length() ?: 0)).mapNotNull { words?.optString(it) }, songs.distinctBy { it.id })
     }
 
-    suspend fun hot(country: String): List<Song> = withContext(Dispatchers.Default) {
-        val shelves = JSONArray(call("charts", country))
-        val songs = ArrayList<Song>()
-        for (i in 0 until shelves.length()) {
-            val cards = shelves.optJSONObject(i)?.optJSONArray("cards") ?: continue
-            for (k in 0 until cards.length()) cards.optJSONObject(k)?.optJSONObject("song")?.let(::songOf)?.let(songs::add)
-        }
-        songs.distinctBy { it.id }.take(100)
-    }
-
     suspend fun upNext(id: String): List<Song> = withContext(Dispatchers.Default) { songsOf(JSONArray(call("upNext", id))) }
 
     suspend fun audio(id: String): String = JSONObject(call("audio", id)).getString("url")

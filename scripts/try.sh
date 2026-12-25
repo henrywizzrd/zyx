@@ -24,8 +24,12 @@ sleep 30; shot playing
 adb shell input tap $((W * 35 / 100)) $((H * 86 / 100))
 sleep 6; shot player
 sleep 8; shot later
+adb shell dumpsys media_session | grep -A6 "$PKG" | grep -E "state=PlaybackState|description=" | head -3
 adb shell input swipe $((W / 2)) $((H * 30 / 100)) $((W / 2)) $((H * 90 / 100)) 250
 sleep 3; shot closed
+# and a search, typed
+adb shell input tap $((W / 2)) $((H * 16 / 100)); sleep 2; adb shell input text "lofi%schill"; sleep 1; adb shell input keyevent 66
+sleep 12; shot found
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
-echo "== playback"; adb shell dumpsys media_session | grep -E "package=|state=PlaybackState|metadata" | head -8
+echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
 adb shell pidof $PKG && echo "== still running"

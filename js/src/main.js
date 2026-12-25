@@ -11,7 +11,6 @@ const calls = {
   audio: (id) => music.getAudio(id, line),
   upNext: (id) => music.getUpNext(id),
   collection: (kind, id) => music.getCollection(kind, id),
-  charts: (country) => music.getChartShelves(country),
   home: () => music.getHomeShelves(),
   warm: () => music.warmSessionIfReady(),
 };
