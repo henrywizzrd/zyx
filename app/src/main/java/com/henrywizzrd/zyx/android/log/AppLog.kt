@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.log
 
+import android.util.Log
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -11,6 +12,7 @@ object AppLog {
     private val clock = SimpleDateFormat("HH:mm:ss.SSS", Locale.US)
 
     fun add(tag: String, text: String) {
+        Log.i("zyx", "[$tag] $text")
         synchronized(lines) {
             lines.addLast("${clock.format(Date())} [$tag] $text")
             while (lines.size > KEEP) lines.removeFirst()
