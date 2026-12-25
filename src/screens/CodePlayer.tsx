@@ -2,7 +2,7 @@
 //  - on top the open files: this song with its cover as the file's icon, the songs around it in the queue beside it (tap =
 //    play it); under them the path: artist › song › the part being sung
 //  - the lyrics type themselves as code on a curved old television (components/codePlayer). A song without timed lyrics
-//    shows what the app knows about it instead; lyrics without times are listed as text
+//    shows what the app knows about it, then music notes; so does any stretch without singing; lyrics without times are listed as text
 //  - a tap brings up a terminal like the one in a code editor: the controls and the time as commands, the queue and the
 //    audio modes as tabs. It leaves by itself while a song plays
 //  - pull down on the television to close; sideways the terminal stands on the right
@@ -52,9 +52,9 @@ export function CodeNowPlaying({ onClose }: { onClose: () => void }) {
   const plain = lines && !lines.synced ? lines.lines : null;
   const rows = useMemo(() => {
     if (lyr.status !== 'done' && !idle) return [];
-    const sung = lines?.synced ? writeCode(title, lines.lines).rows : [];
-    return sung.length ? sung : writeInfo({ title, artist, album: track.album, duration }, t('np.noTimedLyrics'));
-  }, [lyr.status, lines, idle, title, artist, track.album, duration, t]);
+    const sung = lines?.synced ? writeCode(title, lines.lines, duration).rows : [];
+    return sung.length ? sung : writeInfo({ title, artist, album: track.album, duration });
+  }, [lyr.status, lines, idle, title, artist, track.album, duration]);
   const [part, setPart] = useState('');
   const onRow = useCallback((i: number) => setPart(partAt(rows, i)), [rows]);
 
@@ -145,7 +145,7 @@ export function CodeNowPlaying({ onClose }: { onClose: () => void }) {
         importantForAccessibility={up ? 'auto' : 'no-hide-descendants'}
         style={[styles.panel, land ? { right: 0, top, bottom: 0, width: size, paddingRight: insets.right, borderLeftWidth: 1 } : { left: 0, right: 0, bottom: 0, height: size, paddingBottom: insets.bottom, borderTopWidth: 1 }, slide]}
       >
-        <Terminal tab={tab} setTab={setTab} wake={wake} hide={hide} held={held} accent={accent} />
+        <Terminal tab={tab} setTab={setTab} wake={wake} hide={hide} held={held} />
       </Animated.View>
     </View>
   );
@@ -211,7 +211,7 @@ const Prompt = ({ children }: { children?: React.ReactNode }) => (
   </Mono>
 );
 
-function Terminal({ tab, setTab, wake, hide, held, accent }: { tab: TabId; setTab: (t: TabId) => void; wake: () => void; hide: () => void; held: React.RefObject<boolean>; accent: SharedValue<string> }) {
+function Terminal({ tab, setTab, wake, hide, held }: { tab: TabId; setTab: (t: TabId) => void; wake: () => void; hide: () => void; held: React.RefObject<boolean> }) {
   const t = useT();
   const { track, isPlaying, togglePlay, next, prev, shuffle, repeat, toggleShuffle, cycleRepeat, liked, toggleLike, queue, index, jumpTo, seekTo, duration } = usePlayerPick(
     'track', 'isPlaying', 'togglePlay', 'next', 'prev', 'shuffle', 'repeat', 'toggleShuffle', 'cycleRepeat', 'liked', 'toggleLike', 'queue', 'index', 'jumpTo', 'seekTo', 'duration'
@@ -264,7 +264,7 @@ function Terminal({ tab, setTab, wake, hide, held, accent }: { tab: TabId; setTa
         <View style={styles.body}>
           <View style={[styles.line, { height: 26 }]}><Prompt>play <Text style={{ color: Y }}>&quot;{track.title}&quot;</Text></Prompt></View>
           <View style={[styles.line, { height: 24 }]}><Mono color={D} lines={1}>{isPlaying ? 'playing' : 'paused'}  {track.artist}{fx !== 'off' ? `  audio=${FX_NAME[fx]}` : ''}</Mono></View>
-          <TimeBar duration={duration} seekTo={seekTo} wake={wake} held={held} accent={accent} />
+          <TimeBar duration={duration} seekTo={seekTo} wake={wake} held={held} />
           <View style={styles.line}>
             {cmd('prev', 'prev', Y, prev)}
             {cmd(isPlaying ? 'pause' : 'play ', isPlaying ? 'pause' : 'play', W, togglePlay)}
@@ -324,15 +324,17 @@ function Caret() {
 }
 
 const BLOCKS = 30;
-function TimeBar({ duration, seekTo, wake, held, accent }: { duration: number; seekTo: (s: number) => void; wake: () => void; held: React.RefObject<boolean>; accent: SharedValue<string> }) {
+// two colours only: what has played and what is left. They are plain styles: with an animated one a block kept its old colour
+// after a seek back (26/12)
+function TimeBar({ duration, seekTo, wake, held }: { duration: number; seekTo: (s: number) => void; wake: () => void; held: React.RefObject<boolean> }) {
   const now = useProgress();
   const [w, setW] = useState(0);
   const [drag, setDrag] = useState<number | null>(null);
   const at = drag ?? (duration > 0 ? Math.min(1, now / duration) : 0);
   const x0 = useRef(0);
+  const letGo = useRef<ReturnType<typeof setTimeout>>(undefined);
   const read = (e: GestureResponderEvent) => Math.max(0, Math.min(1, (e.nativeEvent.pageX - x0.current) / Math.max(1, w)));
   const n = Math.round(at * BLOCKS);
-  const fill = useAnimatedStyle(() => ({ backgroundColor: accent.value }));
   return (
     <View style={styles.line}>
       <Mono>{mm(at * duration)}</Mono>
@@ -343,6 +345,7 @@ function TimeBar({ duration, seekTo, wake, held, accent }: { duration: number; s
         onResponderTerminationRequest={() => false}
         onResponderGrant={(e) => {
           x0.current = e.nativeEvent.pageX - e.nativeEvent.locationX;
+          clearTimeout(letGo.current); // a second seek right after the first keeps its place
           held.current = true;
           setDrag(read(e));
         }}
@@ -351,7 +354,7 @@ function TimeBar({ duration, seekTo, wake, held, accent }: { duration: number; s
           held.current = false;
           seekTo(read(e) * duration);
           wake();
-          setTimeout(() => setDrag(null), 350); // until the player reports the new time
+          letGo.current = setTimeout(() => setDrag(null), 350); // until the player reports the new time
         }}
         onResponderTerminate={() => {
           held.current = false;
@@ -360,7 +363,7 @@ function TimeBar({ duration, seekTo, wake, held, accent }: { duration: number; s
         style={{ flex: 1, height: 44, marginHorizontal: 12, flexDirection: 'row', alignItems: 'center', gap: 2 }}
       >
         {Array.from({ length: BLOCKS }, (_, i) => (
-          <Animated.View key={i} pointerEvents="none" style={[{ flex: 1, height: 14, backgroundColor: '#1E2331' }, i < n && fill]} />
+          <View key={i} pointerEvents="none" style={{ flex: 1, height: 14, backgroundColor: i < n ? '#FFD84A' : '#1E2331' }} />
         ))}
       </View>
       <Mono color={D}>{mm(duration)}</Mono>

@@ -8,8 +8,9 @@
 // ---- pure
 export type Token = [text: string, color: string];
 // t: when its first letter is typed, d: how long the typing takes, lv: how deep it is indented, w: letters (cells) wide,
-// top: the row its part starts on, sung: a line of the song (the others are the brackets around it)
-export type CodeRow = { lv: number; tokens: Token[]; sung: boolean; t: number; d: number; w: number; top: number };
+// top: the row its part starts on, sung: a line of the song (the others are the brackets around it),
+// fly: only music follows this row, notes rise from its end between these two times
+export type CodeRow = { lv: number; tokens: Token[]; sung: boolean; t: number; d: number; w: number; top: number; fly?: [from: number, to: number] };
 type Line = { t: number; text: string };
 
 const C = ['#38D39F', '#4DB5FF', '#FFB13D', '#FF6B5E', '#9FE8F5'];
@@ -18,6 +19,7 @@ const BR = ['#FFD84A', '#D98BFF', '#5CC8FF'];
 const IF = /^(nếu|if|si|wenn|se|jika|kung|если)$/i;
 const PART_MAX = 8; // lines in one function
 const BREAK = 6; // seconds without singing that end a part
+const MUSIC = 5; // seconds without singing that are shown as music
 
 // how many letters wide a character is: Chinese, Japanese and Korean ones take a good one and a half
 const cell = (ch: string) => (/[\u1100-\u11ff\u2e80-\u9fff\uac00-\ud7af\uf900-\ufaff\uff00-\uff60]/.test(ch) ? 1.667 : 1);
@@ -97,7 +99,7 @@ function call(q: string[], k: number, lv: number, chained = false): [Token[], st
   return [out, b];
 }
 
-export function writeCode(title: string, src: { t: number | null; text: string }[]): { name: string; rows: CodeRow[] } {
+export function writeCode(title: string, src: { t: number | null; text: string }[], duration = 0): { name: string; rows: CodeRow[] } {
   const name = nameOf(title);
   const lines = src.filter((l): l is Line => l.t != null && !!l.text.trim());
   const parts = split(lines);
@@ -155,12 +157,12 @@ export function writeCode(title: string, src: { t: number | null; text: string }
   rows[rows.length - 1].top = rows[rows.length - 2].top;
   rows[0].top = 0;
   if (rows[1]) for (let i = 1; i < rows.length && rows[i].top === 1; i++) rows[i].top = 0; // the first part is seen with the line above it
-  time(rows);
+  time(rows, duration);
   return { name, rows: rows.map(({ closes: _, ...r }) => r) };
 }
 
 // A song without timed lyrics: what the app knows about it, typed as the player opens
-export function writeInfo(x: { title: string; artist: string; album?: string; duration: number }, note: string): CodeRow[] {
+export function writeInfo(x: { title: string; artist: string; album?: string; duration: number }): CodeRow[] {
   const rows: CodeRow[] = [];
   let t = 0.2;
   const row = (lv: number, tokens: Token[]) => {
@@ -179,9 +181,13 @@ export function writeInfo(x: { title: string; artist: string; album?: string; du
   row(0, [['}', BR[0]], [';', DOT]]);
   row(0, [[' ', DOT]]);
   row(0, [['export function ', KEY], [nameOf(x.title), C[1]], ['()', BR[0]], [' {', BR[0]]]);
-  row(1, [[`// ${note}`, '#7C8296']]);
   row(1, [['while ', KEY], ['(', BR[1]], ['song', C[4]], ['.', DOT], ['isPlaying', C[3]], [')', BR[1]], [' {', BR[1]]]);
   row(2, [['listen', C[1]], ['(', BR[2]], ['song', C[4]], [')', BR[2]], [';', DOT]]);
+  // the song itself: notes until it ends, then the brackets close
+  const last = rows[rows.length - 1];
+  const from = last.t + last.d + 0.5;
+  t = Math.max(from + 0.5, x.duration > 0 ? x.duration - 0.6 : 1e7);
+  last.fly = [from, t - 1.6];
   row(1, [['}', BR[1]]]);
   row(0, [['}', BR[0]]]);
   return rows;
@@ -192,9 +198,10 @@ export function partAt(rows: CodeRow[], i: number): string {
   return '';
 }
 
-// The brackets have no time of their own: they are typed in the pause between two sung lines, the closing ones right
-// after the line before, the opening ones right before the next. In a short pause they share what there is
-function time(rows: (CodeRow & { closes: boolean })[]) {
+// The brackets have no time of their own: they are typed right before the next sung line, so that a pause is spent on the
+// line that was just sung (26/12). In a short pause they share what there is. The song's own first row is typed as it
+// starts, its last brackets as it ends
+function time(rows: (CodeRow & { closes: boolean })[], duration: number) {
   let i = 0;
   while (i < rows.length) {
     if (rows[i].sung) {
@@ -204,16 +211,18 @@ function time(rows: (CodeRow & { closes: boolean })[]) {
     let j = i;
     while (j < rows.length && !rows[j].sung) j++;
     const from = i ? rows[i - 1].t + rows[i - 1].d : 0;
-    const to = rows[j]?.t ?? from + 60;
-    const room = Math.max(0, to - from);
-    const each = Math.min(0.45, room / (j - i + 1));
-    const closing = i ? rows.slice(i, j).filter((r) => r.closes).length : j - i; // the first two lines of all: typed as the song starts
+    const to = rows[j]?.t ?? Math.max(from + 0.75 + (j - i) * 0.3, duration - 0.3);
+    const each = Math.min(0.3, Math.max(0, to - from) / (j - i + 1));
     for (let m = i; m < j; m++) {
-      const a = m - i;
-      rows[m].t = a < closing ? from + each * (a + 0.4) : to - each * (j - m);
+      rows[m].t = m ? to - each * (j - m) : each * 0.4;
       rows[m].d = Math.max(0.001, Math.min(each * 0.85, 0.02 * rows[m].w + 0.06));
     }
     i = j;
   }
+  rows.forEach((r, k) => {
+    const end = r.t + r.d;
+    const next = rows[k + 1]?.t ?? end;
+    if ((r.sung || !k) && next - end >= MUSIC) r.fly = [end + 0.5, next - 1.6];
+  });
 }
 // ---- end

@@ -65,7 +65,7 @@ test('names and empty songs', () => {
 });
 
 test('a song without timed lyrics shows what is known about it', () => {
-  const rows = writeInfo({ title: "Don't Stop", artist: 'A', duration: 0 }, 'No timed lyrics');
+  const rows = writeInfo({ title: "Don't Stop", artist: 'A', duration: 0 });
   assert.match(show(rows), /title: 'Don’t Stop',\n  artist: 'A',\n};/);
   assert.ok(!/duration|album/.test(show(rows)));
   rows.forEach((r, i) => assert.ok(r.d > 0 && (!i || r.t > rows[i - 1].t)));
@@ -73,4 +73,19 @@ test('a song without timed lyrics shows what is known about it', () => {
   const sung = writeCode('x', song([...VERSE])).rows;
   assert.equal(partAt(sung, 0), '');
   assert.equal(partAt(sung, 4), 'verse1()');
+});
+
+test('music: notes over a long pause, brackets only right before the next line', () => {
+  const list = [...song(VERSE, 3, 9), { t: 33, text: 'một câu nữa' }];
+  const { rows } = writeCode('x', list, 60);
+  const fly = rows.filter((r) => r.fly);
+  assert.equal(fly.length, 3); // before the first line, in the middle, after the last one
+  assert.equal(fly[0], rows[0]);
+  fly.forEach((r) => assert.ok(r.fly[0] < r.fly[1] && r.fly[1] < rows[rows.indexOf(r) + 1].t));
+  const next = rows.findIndex((r) => r.sung && r.t === 33);
+  assert.ok(rows[next - 1].t > 31 && rows[next - 2].t > 31);
+  assert.ok(rows.at(-1).t > 58 && rows.at(-1).t < 60);
+  const info = writeInfo({ title: 'a', artist: 'b', duration: 200 });
+  assert.ok(info.at(-3).fly[1] > 190);
+  assert.equal(writeCode('x', song(VERSE, 3, 1), 0).rows.filter((r) => r.fly).length, 0);
 });

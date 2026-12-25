@@ -6,13 +6,14 @@
 // the typing run on the UI thread; React draws again only when a new row starts.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { PixelRatio, Platform, StyleSheet } from 'react-native';
-import { BlurMask, Canvas, Group, Image as SkImage, LinearGradient, Paint, Rect, RuntimeShader, Skia, vec, type SkImage as Img, type SkTypefaceFontProvider } from '@shopify/react-native-skia';
+import { BlurMask, BlurStyle, Canvas, Group, Image as SkImage, LinearGradient, Paint, Rect, RuntimeShader, Skia, vec, type SkImage as Img, type SkTypefaceFontProvider } from '@shopify/react-native-skia';
 import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { log } from '../../data/applog';
 import { getLiveRate } from '../../player/fxEngine';
 import { playClock } from '../../player/PlayerProvider';
 import { crtShader, SPREAD } from './crt';
+import { EVERY, LIFE, SLOTS } from './notes';
 import { type CodeRow, type Token } from './write';
 
 export const CODE_FONT = 'ZyxCode';
@@ -27,7 +28,7 @@ const CURSOR = ['#FFD84A', '#FF9C8A', '#F4F7FF', '#7CF5B4', '#8FD3FF'];
 const RAD = Math.PI / 180;
 
 type RowImage = { plain: Img; glow: Img; w: number; code: number; xs: number[] }; // code: where the code starts in the picture, xs: where each letter ends
-type Data = { t: number[]; d: number[]; lv: number[]; w: number[]; sung: boolean[]; top: number[] };
+type Data = { t: number[]; d: number[]; lv: number[]; w: number[]; stay: boolean[]; card: boolean; top: number[] }; // stay: the camera rests on this row, card: a song without lyrics
 type Clock = { t: number; at: number; playing: boolean; rate: number };
 
 function drawTokens(fonts: SkTypefaceFontProvider, tokens: Token[], size: number, glow: boolean) {
@@ -52,6 +53,23 @@ function picture(w: number, h: number, paint: (c: ReturnType<NonNullable<ReturnT
   const img = s.makeImageSnapshot();
   s.dispose();
   return img;
+}
+// one note with its glow, twice as large as it is shown at its smallest so it stays sharp close up
+const NOTE = 64;
+function noteImage(shape: string[], color: string): Img | null {
+  const paths = shape.map((d) => Skia.Path.MakeFromSVGString(d)).filter((p) => !!p);
+  return picture(NOTE * 1.6, NOTE * 1.6, (c) => {
+    c.scale(1.6, 1.6);
+    c.translate(NOTE / 2, NOTE / 2);
+    const paint = Skia.Paint();
+    paint.setAntiAlias(true);
+    paint.setColor(Skia.Color(color));
+    const glow = paint.copy();
+    glow.setAlphaf(0.55);
+    glow.setMaskFilter(Skia.MaskFilter.MakeBlur(BlurStyle.Normal, 5, true));
+    paths.forEach((p) => c.drawPath(p, glow));
+    paths.forEach((p) => c.drawPath(p, paint));
+  });
 }
 function rowImage(fonts: SkTypefaceFontProvider, row: CodeRow, i: number): RowImage | null {
   const p = drawTokens(fonts, row.tokens, SIZE, false);
@@ -85,7 +103,7 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
 }) {
   const reduced = useReducedMotion();
   const data = useMemo<Data>(() => ({
-    t: rows.map((r) => r.t), d: rows.map((r) => r.d), lv: rows.map((r) => r.lv), w: rows.map((r) => r.w), sung: rows.map((r) => r.sung), top: rows.map((r) => r.top),
+    t: rows.map((r) => r.t), d: rows.map((r) => r.d), lv: rows.map((r) => r.lv), w: rows.map((r) => r.w), stay: rows.map((r) => r.sung || !!r.fly), card: !rows.some((r) => r.sung), top: rows.map((r) => r.top),
   }), [rows]);
   const d = useSharedValue<Data>(data);
   const xs = useSharedValue<Record<number, number[]>>({});
@@ -147,31 +165,43 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
     const left = D.lv[i] * 2 * CELL;
     head.value = [left + typed, i * H, p >= 1 && b.playing && (t * 2) % 1 > 0.55 ? 0 : 1];
 
-    // the camera: on the letters while they are sung, on the whole function whenever nothing is
+    // the camera: on the letters while they are typed. After a line it stays there and sways until the next one is near
+    // (26/12, Tyson: no zooming out in a pause). Only the card of a song without lyrics is seen whole
     const W = area.w.value, HH = area.h.value;
-    let wide = 0;
-    for (let j = D.top[i]; j <= i; j++) wide = Math.max(wide, D.lv[j] * 2 + D.w[j]);
-    wide += 1;
-    const from = D.top[i];
-    const z1 = W / (CELL * 19);
-    let u = 1;
-    let fx = (wide / 2 - 1.6) * CELL, fy = ((from + i + 1) / 2) * H;
-    let fz = Math.max(0.42, Math.min(1.1, (W - 40) / ((wide + 3.4) * CELL), (HH * 0.74) / ((i - from + 1) * H)));
-    if (fz * (i - from + 1) * H > HH * 0.8) fy = i * H - (HH * 0.2) / fz; // a long function: its end
-    if (D.sung[i]) {
-      u = Math.max(0, Math.min(1, (t - D.t[i] - D.d[i]) / 0.35));
-      u = u * u * (3 - 2 * u);
-      fx = left + (D.w[i] / 2 - 1) * CELL;
-      fy = (i - 0.4) * H;
-      fz = Math.max(0.6, Math.min(1.15, (W - 44) / ((D.w[i] + 4) * CELL)));
+    const z1 = Math.min(W / (CELL * 19), HH / (H * 4));
+    let go: number[];
+    if (D.card && !D.stay[i] && !(i > 0 && D.stay[i - 1]) && i < n - 1) {
+      let wide = 0;
+      for (let j = D.top[i]; j <= i; j++) wide = Math.max(wide, D.lv[j] * 2 + D.w[j]);
+      wide += 1;
+      const tall = (i - D.top[i] + 1) * H;
+      go = [(wide / 2 - 1.6) * CELL, D.top[i] * H + tall / 2, Math.max(0.42, Math.min(1.1, (W - 40) / ((wide + 3.4) * CELL), (HH * 0.74) / tall)), Math.sin(t * 0.7), 0];
+    } else {
+      let m = i, x = left + at(p), rest = 0;
+      if (D.stay[i]) rest = Math.max(0, Math.min(1, (t - D.t[i] - D.d[i]) / 0.7));
+      else if (i > 0) {
+        // brackets: on the way to the next line already; behind the last one the camera stays where it was
+        m = i + 1;
+        while (m < n && !D.stay[m]) m++;
+        if (m < n) x = D.lv[m] * 2 * CELL;
+        else {
+          m = i - 1;
+          while (m > 0 && !D.stay[m]) m--;
+          const E = xs.value[m];
+          x = D.lv[m] * 2 * CELL + (E ? E[E.length - 1] : D.w[m] * CELL);
+          rest = 1;
+        }
+      }
+      rest = rest * rest * (3 - 2 * rest);
+      const roll = (m % 2 ? 6 : -6) * (1 - rest) + Math.sin(t * 0.95 + 1) * 4.5 * rest;
+      const turn = (m === i ? (p - 0.5) * -20 : 10) * (1 - rest) + Math.sin(t * 0.7) * 9 * rest;
+      go = [x - CELL * 3.5 - 2.6 * CELL * rest, m * H + H / 2, z1, roll, turn];
+      if (!reduced) {
+        go[0] += Math.sin(t * 0.85) * 1.5 * CELL * rest;
+        go[1] += Math.sin(t * 1.25) * 7 * rest;
+      }
     }
-    const go = [
-      (left + at(p) - CELL * 3.5) * (1 - u) + fx * u,
-      (i * H + H / 2) * (1 - u) + fy * u,
-      z1 * (1 - u) + fz * u,
-      reduced ? 0 : (i % 2 ? 6 : -6) * (1 - u) + Math.sin(t * 0.7) * (1 - u * 0.6),
-      reduced ? 0 : (p - 0.5) * -20 * (1 - u),
-    ];
+    if (reduced) go[3] = go[4] = 0;
     if (jumped) {
       cam.value = go;
       vel.value = [0, 0, 0, 0, 0];
@@ -240,6 +270,15 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
   }, [shown, at, xs]);
   useEffect(() => () => drop([...made.current.values()]), []);
 
+  // the notes over a stretch of music: drawn once each, then only moved
+  const fly = useMemo(() => {
+    for (let i = at; i >= 0; i--) if (rows[i]?.fly) return i;
+    return -1;
+  }, [rows, at]);
+  const wantNotes = fly >= 0;
+  const notes = useMemo(() => (wantNotes ? SLOTS.map((s) => noteImage(s.shape, s.color)) : []), [wantNotes]);
+  useEffect(() => () => void setTimeout(() => notes.forEach((m) => m?.dispose()), 1500), [notes]);
+
   // ---- what moves every frame
   const page = useDerivedValue(() => {
     const c = cam.value;
@@ -290,6 +329,9 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
           <BlurMask blur={8} style="solid" respectCTM />
         </Rect>
       </Group>
+      {fly >= 0 && rows[fly]
+        ? notes.map((m, j) => (m ? <Flying key={j} slot={j} image={m} row={fly} lv={rows[fly].lv} w={rows[fly].w} from={rows[fly].fly![0]} to={rows[fly].fly![1]} xs={xs} time={time} still={reduced} /> : null))
+        : null}
     </Group>
   );
   return (
@@ -330,6 +372,38 @@ function Typed({ i, m, t, d, until, time, dim }: { i: number; m: RowImage; t: nu
     <Group clip={clip} opacity={op}>
       <SkImage image={m.glow} x={x} y={y} width={w} height={H + PADY * 2} fit="fill" opacity={glow} />
       <SkImage image={m.plain} x={x} y={y} width={w} height={H + PADY * 2} fit="fill" />
+    </Group>
+  );
+}
+
+// One of the notes that rise from the end of a line while only music plays. Where it is follows from the song's time alone,
+// so it stops when the song is paused and is right after a seek
+function Flying({ slot, image, row, lv, w, from, to, xs, time, still }: {
+  slot: number; image: Img; row: number; lv: number; w: number; from: number; to: number; xs: SharedValue<Record<number, number[]>>; time: SharedValue<number>; still: boolean;
+}) {
+  const { x, size } = SLOTS[slot];
+  const count = SLOTS.length;
+  const age = useDerivedValue(() => {
+    const n = Math.floor((time.value - from) / EVERY);
+    const q = n - ((((n - slot) % count) + count) % count);
+    const born = from + q * EVERY;
+    return q < 0 || born > to ? -1 : time.value - born;
+  });
+  const opacity = useDerivedValue(() => (age.value < 0 || age.value > LIFE ? 0 : Math.min(1, age.value * 5) * Math.min(1, (LIFE - age.value) / 1.2)));
+  const transform = useDerivedValue(() => {
+    const a = Math.max(0, age.value);
+    const E = xs.value[row];
+    const end = lv * 2 * CELL + (E ? E[E.length - 1] : w * CELL);
+    return [
+      { translateX: end + x + (still ? 0 : Math.sin(a * 2 + slot) * 9) },
+      { translateY: row * H + 4 - (still ? 50 : a * 58) },
+      { rotate: still ? 0 : Math.sin(a * 1.6 + slot * 2) * 0.16 },
+      { scale: size * (0.55 + 0.45 * Math.min(1, a * 3)) },
+    ];
+  });
+  return (
+    <Group transform={transform} opacity={opacity}>
+      <SkImage image={image} x={-NOTE / 2} y={-NOTE / 2} width={NOTE} height={NOTE} fit="fill" />
     </Group>
   );
 }
