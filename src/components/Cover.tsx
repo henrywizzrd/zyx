@@ -5,6 +5,7 @@ import { Image } from 'expo-image';
 import type { Track } from '../data/mock';
 import { Grey, GreyBox, greyOn } from './kit/Img';
 import { localCover } from '../data/downloads';
+import { getOffline } from '../data/net';
 
 // Ảnh video YouTube: i.ytimg.com/vi/<id>/<tên>.jpg (default, mqdefault, hqdefault, sddefault...)
 const YT_VIDEO = /^(https?:\/\/i\d?\.ytimg\.com\/vi(?:_webp)?\/[^/]+)\/[^/?]+\.(?:jpg|webp)(?:\?.*)?$/;
@@ -40,12 +41,15 @@ export function prefetchThumbs(urls: (string | undefined)[], size: number) {
 // giải mã ảnh ở luồng nền, và hiện mờ dần thay vì bật ra
 export function SmartImage({ url, size, style, blurRadius, fit = 'cover' }: { url: string; size: number; style?: any; blurRadius?: number; fit?: 'cover' | 'contain' }) {
   // 13/12: a downloaded song keeps its cover as a file. Big pictures (the players) use it first, so they show with no
-  // network; small ones keep their light network size and only fall back to the file
+  // network; small ones keep their light network size and only fall back to the file.
+  // 25/12: with no network the file comes first for small ones too, instead of waiting for each address to fail
   const local = localCover(url);
   const net = thumbCandidates(url, size);
-  const list = !local ? net : size >= 300 ? [local, ...net] : [...net, local];
-  const [state, setState] = useState({ url, i: 0 });
-  const i = state.url === url ? state.i : 0; // đổi bài thì bắt đầu lại từ link tốt nhất
+  const fileFirst = !!local && (size >= 300 || getOffline());
+  const list = !local ? net : fileFirst ? [local, ...net] : [...net, local];
+  const id = fileFirst ? `file ${url}` : url; // another order starts again from its first address
+  const [state, setState] = useState({ url: id, i: 0 });
+  const i = state.url === id ? state.i : 0; // đổi bài thì bắt đầu lại từ link tốt nhất
   const grey = greyOn(); // Minimal: the picture loses its colour (kit/Img.tsx)
   const pic = (
     <Image
@@ -56,7 +60,7 @@ export function SmartImage({ url, size, style, blurRadius, fit = 'cover' }: { ur
       recyclingKey={url}
       blurRadius={blurRadius}
       style={grey ? StyleSheet.absoluteFill : style}
-      onError={() => i < list.length - 1 && setState({ url, i: i + 1 })}
+      onError={() => i < list.length - 1 && setState({ url: id, i: i + 1 })}
     />
   );
   return grey ? <GreyBox style={style}>{pic}</GreyBox> : pic;

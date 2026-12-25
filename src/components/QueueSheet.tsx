@@ -245,7 +245,7 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
   // tile under it; rounder covers, the "why" of a suggested song as a pill, × as a small round button
   const row = (q: QueueItem, current: boolean) => (
     <View style={[styles.row, current && { paddingVertical: 0 }, skinMode.id === 'material' && !current ? { backgroundColor: 'rgba(255,255,255,0.07)', borderRadius: 14, paddingHorizontal: 8, marginVertical: 1.5 } : null]}>
-      <Cover track={q} style={[{ width: current ? 58 : 46, height: current ? 58 : 46, borderRadius: current ? 18 : 12 }, POP && { borderWidth: 2, borderColor: theme.colors.border }]}>
+      <Cover track={q} size={180} style={[{ width: current ? 58 : 46, height: current ? 58 : 46, borderRadius: current ? 18 : 12 }, POP && { borderWidth: 2, borderColor: theme.colors.border }]}>
         <Ionicons name="musical-notes" size={18} color="rgba(255,255,255,0.8)" />
       </Cover>
       <View style={{ flex: 1 }}>

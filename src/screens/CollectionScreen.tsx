@@ -868,7 +868,8 @@ const SongRow = React.memo(function SongRow({
       {/* Album: các bài cùng ảnh bìa nên bỏ ảnh đi (giống Spotify); playlist thì giữ ảnh từng bài */}
       {showThumb &&
         (item.thumb ? (
-          <Image source={{ uri: item.thumb }} style={[styles.thumb, { backgroundColor: colors.surface }, popThumb()]} />
+          // SmartImage: with no network it falls back to the cover saved beside a downloaded song
+          <SmartImage url={item.thumb} size={144} style={[styles.thumb, { backgroundColor: colors.surface }, popThumb()]} />
         ) : (
           <View style={[styles.thumb, { backgroundColor: colors.surface }, popThumb()]} />
         ))}

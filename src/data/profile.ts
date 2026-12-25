@@ -4,6 +4,7 @@ import { kvGet, kvSet, useDbVersion } from './db';
 import { profile as mockProfile } from './mock';
 import { currentAccount } from './auth';
 import { rebaseAppFile } from './files';
+import { log } from './applog';
 
 // Hồ sơ RIÊNG của từng tài khoản (trước đây cả máy dùng chung một hồ sơ → 3 tài khoản cùng tên, cùng ảnh):
 //  - Khách: lưu trong máy như cũ
@@ -146,12 +147,43 @@ export async function syncProfile() {
       patch.coverTone = (data.cover_tone as CoverTone | null) ?? undefined;
     }
     if (Object.keys(patch).length) writeLocal(patch);
+    // the server has another picture now: the old file is not needed
+    if ('avatar' in patch && cur.avatar) deleteFile(cur.avatar);
+    if ('cover' in patch && cur.cover) deleteFile(cur.cover);
+    keepImage('avatar');
+    keepImage('cover');
     // Ảnh chọn trong máy mà chưa tải lên được (vd. lúc đó server chưa có kho ảnh, hoặc mất mạng): tải lại
     const now = getProfile();
     if (now.avatar?.startsWith('file:') && !now.avatarRemote) uploadImage('avatar', now.avatar);
     if (now.cover?.startsWith('file:') && !now.coverRemote) uploadImage('cover', now.cover);
   } catch (e) {
     console.warn('[profile] sync', e);
+  }
+}
+
+// A picture that came from the server (signed in on another phone, app installed again) is kept as a file in the app, like
+// one picked on this phone: before 25/12 only its address was kept, so with no network the avatar and cover were blank
+const keeping = new Set<ImageSlot>();
+async function keepImage(slot: ImageSlot) {
+  const acc = currentAccount();
+  const url = getProfile()[slot];
+  if (!acc || Platform.OS === 'web' || !url?.startsWith('http') || keeping.has(slot)) return;
+  keeping.add(slot);
+  try {
+    const { Directory, File, Paths } = require('expo-file-system') as typeof import('expo-file-system');
+    const dir = new Directory(Paths.document, 'profile');
+    if (!dir.exists) dir.create({ intermediates: true });
+    const ext = url.split('?')[0].match(/\.(jpe?g|png|webp|gif|heic)$/i)?.[1].toLowerCase() ?? 'jpg';
+    const file = new File(dir, `${slot}-${Date.now()}.${ext}`);
+    await File.downloadFileAsync(url, file);
+    // the picture or the account changed meanwhile, or the answer was not a picture: throw the file away
+    if (!file.exists || (file.size ?? 0) < 500 || currentAccount()?.id !== acc.id || getProfile()[slot] !== url) return deleteFile(file.uri);
+    writeLocal({ [slot]: file.uri });
+    log('ui', `profile ${slot} saved on the phone for offline · src/data/profile.ts (keepImage)`);
+  } catch (e) {
+    console.warn('[profile] keep', e);
+  } finally {
+    keeping.delete(slot);
   }
 }
 
