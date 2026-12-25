@@ -90,7 +90,7 @@ def('queueMicrotask', (fn) => { Promise.resolve().then(fn); });
 def('performance', { now: () => Date.now() });
 def('Intl', { DateTimeFormat: function () { return { resolvedOptions: () => ({ timeZone: H.zone(), locale: 'en-US' }) }; } });
 def('structuredClone', (v) => JSON.parse(JSON.stringify(v)));
-const print = (level) => (...a) => H.log(level, a.map((x) => (x instanceof Error ? `${x.message}` : typeof x === 'string' ? x : safe(x))).join(' ').slice(0, 600));
+const print = (level) => (...a) => H.log(level, a.map((x) => (x instanceof Error ? `${x.message}` : typeof x === 'string' ? x : safe(x))).join(' ').split('\n')[0].slice(0, 300));
 const safe = (x) => { try { return JSON.stringify(x) ?? String(x); } catch { return String(x); } };
 g.console = { log: print('info'), info: print('info'), debug() {}, warn: print('warn'), error: print('error') };
 

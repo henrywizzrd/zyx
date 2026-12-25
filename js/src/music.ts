@@ -785,10 +785,13 @@ function listCard(n: any): Card | null {
   return { kind, id: n.id, title, subtitle, thumb };
 }
 
+// Not in ZYX Lab yet: an artist without a page of their own is plain text, "Artist • Album • 3:12"
+const plainArtist = (n: any): string => str(n.flex_columns?.[1]?.title).split(' • ').filter((x) => !/^(song|video|bài hát)$/i.test(x) && !/^[\d:]+$/.test(x))[0] ?? '';
+
 const toSong = (n: any): Song => ({
   id: n.id,
   title: str(n.title) || '—',
-  artist: artistsOf(n),
+  artist: artistsOf(n) || plainArtist(n),
   album: n.album?.name,
   duration: n.duration?.seconds,
   thumb: lastThumb(n.thumbnails),

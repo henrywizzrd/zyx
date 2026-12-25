@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.ui
 
+import android.app.Activity
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
@@ -38,11 +39,13 @@ import androidx.compose.ui.input.pointer.util.addPointerInputChange
 import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.boundsInRoot
 import androidx.compose.ui.layout.layout
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.core.view.WindowCompat
 import com.henrywizzrd.zyx.android.log.Stutter
 import com.henrywizzrd.zyx.android.play.Now
 import kotlinx.coroutines.launch
@@ -96,6 +99,16 @@ fun PlayerSheet() {
     val edge = remember { Path() }
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
+
+    // the clock and battery of the phone: white over the player, as the theme says elsewhere
+    val view = LocalView.current
+    val dark = LocalColors.current.dark
+    LaunchedEffect(Sheet.up, dark) {
+        (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
+            isAppearanceLightStatusBars = !Sheet.up && !dark
+            isAppearanceLightNavigationBars = !Sheet.up && !dark
+        }
+    }
 
     Box(
         Modifier

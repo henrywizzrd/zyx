@@ -14,12 +14,15 @@ import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
+import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
+import androidx.media3.exoplayer.upstream.LoadErrorHandlingPolicy
 import androidx.media3.session.MediaSession
 import androidx.media3.session.MediaSessionService
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.henrywizzrd.zyx.android.MainActivity
 import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.LinkError
 import com.henrywizzrd.zyx.android.link.Links
 import com.henrywizzrd.zyx.android.log.AppLog
 import kotlinx.coroutines.CoroutineScope
@@ -58,7 +61,7 @@ class PlaybackService : MediaSessionService() {
             spec.withUri(Uri.parse(url))
         }
         val player = ExoPlayer.Builder(this)
-            .setMediaSourceFactory(DefaultMediaSourceFactory(source))
+            .setMediaSourceFactory(DefaultMediaSourceFactory(source).setLoadErrorHandlingPolicy(Patience))
             .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true)
             .setHandleAudioBecomingNoisy(true)
             .setWakeMode(C.WAKE_MODE_NETWORK)
@@ -86,6 +89,12 @@ class PlaybackService : MediaSessionService() {
             Futures.immediateFuture(mediaItems.map(::playable))
     }
 
+    /** YouTube's "no" is final: the link code has already tried every way with a new session. Only a bad network is tried again. */
+    private object Patience : DefaultLoadErrorHandlingPolicy() {
+        override fun getRetryDelayMsFor(info: LoadErrorHandlingPolicy.LoadErrorInfo): Long =
+            if (refusal(info.exception) != null) C.TIME_UNSET else super.getRetryDelayMsFor(info)
+    }
+
     private inner class Watch(private val player: ExoPlayer) : Player.Listener {
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             val id = mediaItem?.mediaId ?: return
@@ -104,12 +113,22 @@ class PlaybackService : MediaSessionService() {
             val id = player.currentMediaItem?.mediaId ?: return
             AppLog.add("music", "song $id failed: ${error.errorCodeName} ${error.cause?.message?.take(300)} · play/PlaybackService.kt")
             Links.forget(id)
+            val no = refusal(error)
+            if (no != null) {
+                // gone from YouTube: go on with the next song. Any other refusal would meet the next song too
+                if (no.unavailable && player.hasNextMediaItem()) {
+                    player.seekToNextMediaItem()
+                    player.prepare()
+                }
+                return
+            }
             if (again == id) return
             again = id
             player.prepare() // once more, with a new link
         }
 
         private fun ahead() {
+            if (player.playbackState != Player.STATE_READY) return // one song at a time while links are hard to get
             val next = player.nextMediaItemIndex
             if (next != C.INDEX_UNSET) Links.ahead(player.getMediaItemAt(next).mediaId)
         }
@@ -134,6 +153,7 @@ class PlaybackService : MediaSessionService() {
 
     companion object {
         const val SCHEME = "zyx"
+        private fun refusal(e: Throwable?): LinkError? = generateSequence(e) { it.cause }.filterIsInstance<LinkError>().firstOrNull()
         private fun playable(item: MediaItem): MediaItem = item.buildUpon().setUri("$SCHEME://song/${item.mediaId}").build()
     }
 }

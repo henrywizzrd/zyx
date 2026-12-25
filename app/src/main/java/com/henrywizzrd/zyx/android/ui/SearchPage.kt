@@ -40,6 +40,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
@@ -233,6 +234,7 @@ fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
 private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
     val c = LocalColors.current
     val focus = LocalFocusManager.current
+    val keys = LocalSoftwareKeyboardController.current
     val s = Search
     val shape = RoundedCornerShape(16.dp)
     Row(
@@ -245,7 +247,7 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
             textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium),
             singleLine = true, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search),
-            keyboardActions = KeyboardActions(onSearch = { focus.clearFocus(); s.ask(s.text) }),
+            keyboardActions = KeyboardActions(onSearch = { keys?.hide(); focus.clearFocus(); s.ask(s.text) }),
         ) { inner ->
             Box(contentAlignment = Alignment.CenterStart) {
                 if (s.text.isEmpty()) Words(say("Bạn muốn nghe gì?", "What do you want to listen to?"), 15.sp, color = c.soft, weight = FontWeight.Medium)
