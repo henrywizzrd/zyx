@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 20"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_20
 ---
 
 # offerUpdate()
@@ -16,4 +16,4 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[tryIt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_20

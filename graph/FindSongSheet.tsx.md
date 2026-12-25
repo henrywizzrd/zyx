@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_133
 ---
 
 # FindSongSheet.tsx
@@ -24,13 +24,13 @@ tags:
 - [[PopupSheet()]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[clock()_3]] - `contains` [EXTRACTED]
+- [[clock()]] - `contains` [EXTRACTED]
 - [[findClosest()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[importMissing.ts]] - `imports_from` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[log()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
-- [[preview()_1]] - `contains` [EXTRACTED]
+- [[preview()]] - `contains` [EXTRACTED]
 - [[putFound()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_133

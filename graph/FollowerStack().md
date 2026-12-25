@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 18"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_18
 ---
 
 # FollowerStack()
@@ -16,7 +16,7 @@ tags:
 - [[Image()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[cached()]] - `indirect_call` [INFERRED]
 - [[getMyFollowers()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useSession()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_18

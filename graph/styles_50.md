@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/MediaCard.tsx"
+source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 40"
-location: "L61"
+community: "Community 27"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_27
 ---
 
 # styles
 
 ## Connections
-- [[MediaCard.tsx]] - `contains` [EXTRACTED]
+- [[HomeBento.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 50"
+community: "Community 38"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_38
 ---
 
 # keepImage()
@@ -21,4 +21,4 @@ tags:
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_38

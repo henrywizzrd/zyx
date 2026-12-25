@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 30"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_30
 ---
 
 # resolveUrl()
@@ -20,4 +20,4 @@ tags:
 - [[localUri()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,75 +1,73 @@
 ---
 type: community
-members: 62
+members: 60
 ---
 
 # Community 19
 
-**Members:** 62 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
-- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[CollectionList]] - code - src/data/collection.ts
-- [[CollectionSong]] - code - src/data/collection.ts
-- [[Globe]] - code - src/components/collection/Globe.tsx
-- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
-- [[PLACES]] - code - src/data/collection.ts
-- [[PLACE_GAP]] - code - src/data/collection.ts
-- [[Place]] - code - src/data/collection.ts
-- [[Props_3]] - code - src/components/collection/Globe.tsx
-- [[RECTS]] - code - src/components/collection/Globe.tsx
-- [[SURF_H]] - code - src/data/collection.ts
-- [[SURF_W]] - code - src/data/collection.ts
-- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
-- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
-- [[add()]] - code - src/screens/MyCollectionScreen.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[buildPlaces()]] - code - src/data/collection.ts
-- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[collection.ts]] - code - src/data/collection.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[collectionCount()]] - code - src/data/collection.ts
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[f()_5]] - code - src/components/collection/globeTexture.ts
-- [[fx()]] - code - src/components/collection/Globe.tsx
-- [[getCollection()_1]] - code - src/data/collection.ts
-- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
-- [[hsl()_1]] - code - src/components/collection/globeTexture.ts
-- [[hueOf()_1]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[play()_1]] - code - src/screens/MyCollectionScreen.tsx
-- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
-- [[read()]] - code - src/data/collection.ts
-- [[removeFromCollection()]] - code - src/data/collection.ts
-- [[rnd()_1]] - code - src/data/collection.ts
-- [[songOf()]] - code - src/data/collection.ts
-- [[styles_25]] - code - src/screens/MyCollectionScreen.tsx
-- [[subs_6]] - code - src/data/collection.ts
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
-- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
-- [[trackOf()]] - code - src/data/collection.ts
-- [[useCollection()]] - code - src/data/collection.ts
-- [[write()]] - code - src/data/collection.ts
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES_1]] - code - src/data/alex.ts
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_4]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[subs_9]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,45 +77,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 17 edges to [[_COMMUNITY_Community 51]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[MyCollectionScreen.tsx]] - degree 83, connects to 27 communities
-- [[MyCollectionScreen()]] - degree 30, connects to 10 communities
-- [[BlurView()]] - degree 25, connects to 10 communities
-- [[collection.ts]] - degree 36, connects to 8 communities
-- [[Globe.tsx]] - degree 21, connects to 6 communities
+- [[alex.ts]] - degree 76, connects to 11 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community
+- [[ALEX_ACCESSORIES]] - degree 2, connects to 1 community

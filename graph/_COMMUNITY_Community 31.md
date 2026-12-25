@@ -1,59 +1,60 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # Community 31
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Count()_1]] - code - src/components/Count.tsx
-- [[Count.tsx]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[cleanTag()]] - code - src/screens/EditProfileScreen.tsx
-- [[deleteAppFile()]] - code - src/data/images.ts
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[pick()_4]] - code - src/screens/EditProfileScreen.tsx
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[rise()]] - code - src/components/Count.tsx
-- [[run()_2]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_37]] - code - src/components/StreakAvatar.tsx
-- [[styles_38]] - code - src/components/TopCluster.tsx
-- [[styles_39]] - code - src/screens/BordersScreen.tsx
-- [[styles_40]] - code - src/screens/EditProfileScreen.tsx
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useFrame()]] - code - src/components/layout.ts
-- [[useFrame()_1]] - code - src/data/frames.ts
-- [[useProfile()]] - code - src/data/profile.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[useUnreadCount()]] - code - src/data/notifications.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED_MAX]] - code - src/player/fxEngine.ts
+- [[SPEED_MIN]] - code - src/player/fxEngine.ts
+- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
+- [[SPEED_STEP]] - code - src/player/fxEngine.ts
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[apply()_1]] - code - src/player/crossfade.ts
+- [[audio()_1]] - code - src/player/crossfade.ts
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[clean()_1]] - code - src/player/crossfade.ts
+- [[close()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[emit()]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[listeners_4]] - code - src/player/crossfade.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[show()_1]] - code - src/components/deck/DeckSheet.tsx
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_2]] - code - src/player/sleepTimer.ts
+- [[styles_57]] - code - src/components/deck/DeckSheet.tsx
+- [[subs_12]] - code - src/player/sleepTimer.ts
+- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,61 +64,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 4]]
-- 22 edges to [[_COMMUNITY_Community 48]]
-- 20 edges to [[_COMMUNITY_Community 15]]
-- 18 edges to [[_COMMUNITY_Community 1]]
-- 18 edges to [[_COMMUNITY_Community 33]]
-- 18 edges to [[_COMMUNITY_Community 50]]
-- 16 edges to [[_COMMUNITY_Community 32]]
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 13 edges to [[_COMMUNITY_Community 30]]
-- 11 edges to [[_COMMUNITY_Community 56]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 85]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 30 edges to [[_COMMUNITY_Community 39]]
+- 20 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 17]]
+- 9 edges to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Community 73]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[EditProfileScreen.tsx]] - degree 67, connects to 26 communities
-- [[BordersScreen.tsx]] - degree 45, connects to 20 communities
-- [[StreakAvatar.tsx]] - degree 44, connects to 18 communities
-- [[useProfile()]] - degree 41, connects to 18 communities
-- [[EditProfileScreen()]] - degree 30, connects to 12 communities
+- [[DeckSheet.tsx]] - degree 88, connects to 18 communities
+- [[DeckSheet()]] - degree 46, connects to 11 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[crossfade.ts]] - degree 15, connects to 6 communities

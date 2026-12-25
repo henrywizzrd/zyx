@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 104"
+community: "Community 100"
 location: "L315"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_104
+  - community/Community_100
 ---
 
 # rgb01()
@@ -18,4 +18,4 @@ tags:
 - [[SakuraPetals()]] - `indirect_call` [INFERRED]
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_104
+#graphify/code #graphify/INFERRED #community/Community_100

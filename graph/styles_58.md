@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 44"
-location: "L429"
+community: "Community 33"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_33
 ---
 
 # styles
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
 community: "Community 9"
-location: "L404"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

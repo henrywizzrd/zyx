@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 5"
-location: "L54"
+community: "Community 61"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_61
 ---
 
 # Row
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_61

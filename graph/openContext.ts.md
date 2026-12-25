@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 2"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_7
 ---
 
 # openContext.ts
@@ -32,4 +32,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_7

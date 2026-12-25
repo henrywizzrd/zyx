@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 18"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_75
 ---
 
 # fonts.ts
@@ -45,4 +45,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[waiting]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_75

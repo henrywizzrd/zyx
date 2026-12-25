@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LabStamp.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_44
 ---
 
 # LabStamp.tsx
@@ -20,13 +20,13 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[read()_3]] - `contains` [EXTRACTED]
+- [[read()_2]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_90]] - `contains` [EXTRACTED]
+- [[styles_69]] - `contains` [EXTRACTED]
 - [[two()]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[when()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_44

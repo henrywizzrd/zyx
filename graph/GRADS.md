@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 91"
+community: "Community 58"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_58
 ---
 
 # GRADS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 121"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_121
 ---
 
 # SnowLayer()
@@ -36,6 +36,6 @@ tags:
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[tile()_3]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_121

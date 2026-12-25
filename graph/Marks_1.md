@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 73"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_73
 ---
 
 # Marks
@@ -16,4 +16,4 @@ tags:
 - [[Scale.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_73

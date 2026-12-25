@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 1"
+community: "Community 6"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_6
 ---
 
 # useDisplayFont()
@@ -28,4 +28,4 @@ tags:
 - [[fonts.ts]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_6

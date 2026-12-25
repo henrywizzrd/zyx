@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # SettingsScreen()
@@ -61,4 +61,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

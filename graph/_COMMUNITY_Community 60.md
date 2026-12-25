@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 60
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()]] - code - src/data/backup.ts
-- [[hashOf()_1]] - code - src/data/sharedSync.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[loadTrendingSummed()]] - code - src/data/trending.ts
-- [[loadTrendingWeek()]] - code - src/data/trending.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[quietFor()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_8]] - code - src/data/backup.ts
-- [[sb()_9]] - code - src/data/sharedSync.ts
-- [[schedule()]] - code - src/data/backup.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect_1]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_3]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[styles_86]] - code - src/components/PlayerTransition.tsx
+- [[vinylArt]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,36 +47,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 14 communities
-- [[backup.ts]] - degree 28, connects to 7 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
-- [[trending.ts]] - degree 12, connects to 6 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 5 communities
+- [[PlayerTransition.tsx]] - degree 72, connects to 27 communities
+- [[PlayerTransition()]] - degree 20, connects to 9 communities
+- [[ArtSlab()]] - degree 10, connects to 5 communities
+- [[lightOpen.ts]] - degree 9, connects to 5 communities
+- [[LIGHT_OPEN]] - degree 5, connects to 3 communities

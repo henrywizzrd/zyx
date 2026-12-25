@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 133"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_133
 ---
 
 # FindSongSheet()
@@ -19,15 +19,15 @@ tags:
 - [[PopTitle()]] - `calls` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[clock()_3]] - `calls` [EXTRACTED]
+- [[clock()]] - `calls` [EXTRACTED]
 - [[findClosest()]] - `calls` [EXTRACTED]
 - [[hear()]] - `contains` [EXTRACTED]
 - [[leaveOut()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[preview()_1]] - `calls` [EXTRACTED]
+- [[preview()]] - `calls` [EXTRACTED]
 - [[putFound()]] - `calls` [EXTRACTED]
 - [[quiet()]] - `contains` [EXTRACTED]
 - [[searchLine()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_133

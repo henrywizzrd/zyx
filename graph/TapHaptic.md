@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 18"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_18
 ---
 
 # TapHaptic
@@ -15,4 +15,4 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_18

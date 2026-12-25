@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 89"
-location: "L293"
+community: "Community 9"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_9
 ---
 
 # begin()
 
 ## Connections
-- [[Reorderable()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[setDockCollapsed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_9

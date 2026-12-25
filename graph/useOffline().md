@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 10"
+community: "Community 7"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_7
 ---
 
 # useOffline()
@@ -28,4 +28,4 @@ tags:
 - [[net.ts]] - `contains` [EXTRACTED]
 - [[useBackOnline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_7

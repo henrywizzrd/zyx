@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Cassette.tsx"
+source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 64"
-location: "L134"
+community: "Community 56"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[Cassette.tsx]] - `contains` [EXTRACTED]
+- [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_56

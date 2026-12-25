@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 12"
+community: "Community 72"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_72
 ---
 
 # held
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_72

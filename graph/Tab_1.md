@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileFeed.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 48"
-location: "L26"
+community: "Community 7"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_7
 ---
 
 # Tab
 
 ## Connections
-- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_7

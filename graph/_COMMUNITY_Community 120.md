@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[DEFAULT]] - code - src/components/search/layout.ts
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[one()]] - code - src/components/search/layout.ts
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[subs_1]] - code - src/components/search/layout.ts
+- [[assert_2]] - code - scripts/test/import-missing.test.js
+- [[fill()]] - code - scripts/test/import-missing.test.js
+- [[fs_6]] - code - scripts/test/import-missing.test.js
+- [[has()_1]] - code - scripts/test/import-missing.test.js
+- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
+- [[mod_2]] - code - scripts/test/import-missing.test.js
+- [[path_3]] - code - scripts/test/import-missing.test.js
+- [[pure]] - code - scripts/test/import-missing.test.js
+- [[src_3]] - code - scripts/test/import-missing.test.js
+- [[test_2]] - code - scripts/test/import-missing.test.js
+- [[ts_2]] - code - scripts/test/import-missing.test.js
+- [[want()]] - code - scripts/test/import-missing.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[searchlayout.ts]] - degree 23, connects to 8 communities
-- [[getSearchLayout()]] - degree 6, connects to 3 communities
-- [[setSearchLayout()]] - degree 6, connects to 3 communities
-- [[SearchLayout]] - degree 3, connects to 2 communities
-- [[SearchTab]] - degree 2, connects to 1 community
+- [[import-missing.test.js]] - degree 16, connects to 4 communities

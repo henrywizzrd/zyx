@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 133
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[iconTile()_1]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
-- [[pick()_2]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[FindSongSheet()]] - code - src/components/FindSongSheet.tsx
+- [[FindSongSheet.tsx]] - code - src/components/FindSongSheet.tsx
+- [[MissingSong]] - code - src/data/importMissing.ts
+- [[clock()]] - code - src/components/FindSongSheet.tsx
+- [[findClosest()]] - code - src/music/spotifyImport.ts
+- [[hear()]] - code - src/components/FindSongSheet.tsx
+- [[preview()]] - code - src/components/FindSongSheet.tsx
+- [[quiet()]] - code - src/components/FindSongSheet.tsx
+- [[searchLine()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +26,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[AppIconScreen()]] - degree 17, connects to 5 communities
-- [[pick()_2]] - degree 6, connects to 2 communities
-- [[wordIconId()]] - degree 5, connects to 2 communities
-- [[appIconPending()]] - degree 3, connects to 2 communities
-- [[iconTile()_1]] - degree 5, connects to 1 community
+- [[FindSongSheet.tsx]] - degree 39, connects to 18 communities
+- [[FindSongSheet()]] - degree 23, connects to 9 communities
+- [[findClosest()]] - degree 7, connects to 2 communities
+- [[MissingSong]] - degree 3, connects to 2 communities
+- [[preview()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 118"
+community: "Community 104"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_104
 ---
 
 # AlexMood
@@ -19,4 +19,4 @@ tags:
 - [[alex.ts]] - `contains` [EXTRACTED]
 - [[alexBrain.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_104

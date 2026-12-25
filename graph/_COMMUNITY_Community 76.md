@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 76
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[styles_89]] - code - src/screens/onboarding/LookStep.tsx
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[MINIMAL_DARK]] - code - src/theme/skin.ts
+- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[TOON_ACCENTS]] - code - src/theme/skin.ts
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[c()_1]] - code - src/theme/skin.ts
+- [[cache_6]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[haze()]] - code - src/theme/skin.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[toonEdge()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,50 +39,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 7]]
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 46]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 23]]
 - 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 87, connects to 35 communities
-- [[LookStep.tsx]] - degree 34, connects to 10 communities
-- [[RoomTicket.tsx]] - degree 9, connects to 6 communities
-- [[POP_THEME_ORDER]] - degree 4, connects to 2 communities
-- [[POP_THEMES]] - degree 4, connects to 2 communities
+- [[skin.ts]] - degree 114, connects to 42 communities
+- [[toonEdge()]] - degree 16, connects to 7 communities
+- [[skinPalette()]] - degree 13, connects to 4 communities
+- [[ToonAccent]] - degree 2, connects to 1 community
+- [[TOON_ACCENTS]] - degree 2, connects to 1 community

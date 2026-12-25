@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_61
 ---
 
 # LyricsView.tsx
@@ -26,7 +26,7 @@ tags:
 - [[LyricsView()]] - `contains` [EXTRACTED]
 - [[LyricsViewInner()]] - `contains` [EXTRACTED]
 - [[MarkCtx]] - `contains` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_11]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MusicNotes()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PopMarker()]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Row]] - `contains` [EXTRACTED]
+- [[Row_1]] - `contains` [EXTRACTED]
 - [[ScaleCtx]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -59,11 +59,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[singFor()]] - `contains` [EXTRACTED]
 - [[stateFor()]] - `contains` [EXTRACTED]
-- [[styles_57]] - `contains` [EXTRACTED]
+- [[styles_87]] - `contains` [EXTRACTED]
 - [[useHeavyReady()]] - `imports` [EXTRACTED]
 - [[useInk()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_61

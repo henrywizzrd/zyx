@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 67"
 location: "L1214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_67
 ---
 
 # useProgress()
@@ -32,4 +32,4 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_67

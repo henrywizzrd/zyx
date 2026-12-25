@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/HeroPager.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 40"
-location: "L80"
+community: "Community 26"
+location: "L1134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # styles
 
 ## Connections
-- [[HeroPager.tsx]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

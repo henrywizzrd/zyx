@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 68"
+community: "Community 107"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_107
 ---
 
 # AlexPhase
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_107

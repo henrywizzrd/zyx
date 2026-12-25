@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 95"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_95
 ---
 
 # Props
@@ -16,4 +16,4 @@ tags:
 - [[dot-onTap()]] - `method` [EXTRACTED]
 - [[Globe.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_95

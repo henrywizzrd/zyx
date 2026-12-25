@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FeedScreen.tsx"
+source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 96"
-location: "L75"
+community: "Community 93"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_93
 ---
 
 # styles
 
 ## Connections
-- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
+- [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_93

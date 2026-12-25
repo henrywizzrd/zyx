@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 80"
+community: "Community 65"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_65
 ---
 
 # appBuildNumber()
@@ -17,4 +17,4 @@ tags:
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[ref_expo_application]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_65

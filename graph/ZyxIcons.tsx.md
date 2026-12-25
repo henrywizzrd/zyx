@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_27
 ---
 
 # ZyxIcons.tsx
@@ -21,8 +21,8 @@ tags:
 - [[P]] - `contains` [EXTRACTED]
 - [[RoomIcon()]] - `contains` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[line()_1]] - `contains` [EXTRACTED]
+- [[line()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_27

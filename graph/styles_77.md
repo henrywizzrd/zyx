@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Stretchy.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 61"
-location: "L30"
+community: "Community 5"
+location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[Stretchy.tsx]] - `contains` [EXTRACTED]
+- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_5

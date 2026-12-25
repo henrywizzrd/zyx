@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 86
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AG_1]] - code - src/components/deck/Room.tsx
-- [[APath_2]] - code - src/components/deck/Room.tsx
-- [[Mic]] - code - src/components/deck/Room.tsx
-- [[PICKS_1]] - code - src/components/deck/Room.tsx
-- [[RIBS]] - code - src/components/deck/Room.tsx
-- [[Room.tsx]] - code - src/components/deck/Room.tsx
-- [[RoomPage()]] - code - src/components/deck/Room.tsx
-- [[Wall]] - code - src/components/deck/Room.tsx
-- [[back()_2]] - code - src/components/deck/Room.tsx
-- [[floor()]] - code - src/components/deck/Room.tsx
-- [[go()_5]] - code - src/components/deck/Room.tsx
-- [[hear()_1]] - code - src/components/deck/Room.tsx
-- [[isHex()]] - code - src/components/deck/Room.tsx
-- [[mix()_1]] - code - src/components/deck/Room.tsx
-- [[n1()]] - code - src/components/deck/Room.tsx
-- [[rgb()_2]] - code - src/components/deck/Room.tsx
-- [[roomName()]] - code - src/components/deck/Room.tsx
-- [[roomSeconds()]] - code - src/player/fxEngine.ts
-- [[setRoomSize()]] - code - src/player/fxEngine.ts
-- [[styles_98]] - code - src/components/deck/Room.tsx
-- [[wall()_1]] - code - src/components/deck/Room.tsx
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert_4]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()_1]] - code - scripts/ci/app-source.js
+- [[fs_11]] - code - scripts/ci/app-source.js
+- [[fs_12]] - code - scripts/test/app-update.test.js
+- [[mod_4]] - code - scripts/test/app-update.test.js
+- [[path_7]] - code - scripts/ci/app-source.js
+- [[path_8]] - code - scripts/test/app-update.test.js
+- [[pure_1]] - code - scripts/test/app-update.test.js
+- [[ref_node_assert]] - concept
+- [[ref_path]] - concept
+- [[rel_1]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_5]] - code - scripts/test/app-update.test.js
+- [[test_4]] - code - scripts/test/app-update.test.js
+- [[ts_4]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Room.tsx]] - degree 39, connects to 13 communities
-- [[RoomPage()]] - degree 18, connects to 5 communities
-- [[roomSeconds()]] - degree 7, connects to 3 communities
-- [[setRoomSize()]] - degree 7, connects to 2 communities
-- [[roomName()]] - degree 4, connects to 2 communities
+- [[ref_path]] - degree 9, connects to 7 communities
+- [[ref_node_assert]] - degree 5, connects to 4 communities
+- [[app-update.test.js]] - degree 17, connects to 3 communities
+- [[app-source.js]] - degree 8, connects to 1 community

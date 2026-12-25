@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 58"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_45
 ---
 
 # spotifyImport.ts
@@ -20,7 +20,7 @@ tags:
 - [[PfData]] - `contains` [EXTRACTED]
 - [[PfItem]] - `contains` [EXTRACTED]
 - [[PfOp]] - `contains` [EXTRACTED]
-- [[Song]] - `imports` [EXTRACTED]
+- [[Song_1]] - `imports` [EXTRACTED]
 - [[SpotifyKind]] - `contains` [EXTRACTED]
 - [[SpotifyList]] - `contains` [EXTRACTED]
 - [[SpotifyTrack]] - `contains` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[matchAll()]] - `contains` [EXTRACTED]
 - [[matchTrack()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[overlap()]] - `contains` [EXTRACTED]
 - [[parseRef()]] - `contains` [EXTRACTED]
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_45

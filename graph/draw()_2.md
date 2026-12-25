@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/backdrop.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 68"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_68
 ---
 
 # draw()
@@ -19,4 +19,4 @@ tags:
 - [[starryShader()]] - `calls` [EXTRACTED]
 - [[surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_68

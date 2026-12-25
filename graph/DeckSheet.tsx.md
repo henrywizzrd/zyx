@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_31
 ---
 
 # DeckSheet.tsx
@@ -50,7 +50,7 @@ tags:
 - [[SleepValue()]] - `imports` [EXTRACTED]
 - [[SnowCap]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -90,7 +90,7 @@ tags:
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_87]] - `contains` [EXTRACTED]
+- [[styles_57]] - `contains` [EXTRACTED]
 - [[useCrossfade()]] - `imports` [EXTRACTED]
 - [[useDepth()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_31

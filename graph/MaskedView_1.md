@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 12"
-location: "L54"
+community: "Community 2"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_2
 ---
 
 # MaskedView
 
 ## Connections
-- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[BubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_2

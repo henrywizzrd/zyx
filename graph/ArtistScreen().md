@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 41"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_41
 ---
 
 # ArtistScreen()
@@ -20,7 +20,7 @@ tags:
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
 - [[actionsEl()]] - `contains` [EXTRACTED]
@@ -28,13 +28,13 @@ tags:
 - [[getArtistListening()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
 - [[lastDay()]] - `contains` [EXTRACTED]
-- [[openCard()_2]] - `contains` [EXTRACTED]
+- [[openCard()]] - `contains` [EXTRACTED]
 - [[openMore()_1]] - `contains` [EXTRACTED]
 - [[shelfKind()]] - `contains` [EXTRACTED]
 - [[shelvesEl()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
-- [[toggleFollow()]] - `contains` [EXTRACTED]
+- [[toggleFollow()_1]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 4"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_4
 ---
 
 # sanitizePop()
@@ -16,4 +16,4 @@ tags:
 - [[pick()_3]] - `contains` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_4

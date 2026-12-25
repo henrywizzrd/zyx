@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 18"
+community: "Community 67"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_67
 ---
 
 # fontsLoaded()
@@ -18,8 +18,8 @@ tags:
 - [[T.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[dotText()]] - `calls` [EXTRACTED]
-- [[face()_1]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
 - [[fonts.ts]] - `contains` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_67

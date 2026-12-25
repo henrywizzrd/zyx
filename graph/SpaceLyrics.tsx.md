@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 98"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_64
 ---
 
 # SpaceLyrics.tsx
@@ -25,7 +25,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word]] - `contains` [EXTRACTED]
-- [[build()_3]] - `contains` [EXTRACTED]
+- [[build()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getLiveRate()]] - `imports` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[target()]] - `contains` [EXTRACTED]
 - [[tr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_64

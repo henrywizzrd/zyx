@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchFocus.tsx"
+source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 48"
-location: "L103"
+community: "Community 41"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_41
 ---
 
 # styles
 
 ## Connections
-- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
+- [[RecentCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_41

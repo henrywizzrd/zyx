@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 87"
-location: "L58"
+community: "Community 51"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_51
 ---
 
 # close()
 
 ## Connections
-- [[ReactMenu()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[go()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_51

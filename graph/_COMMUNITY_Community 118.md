@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[ref_sentry_react_native]] - concept
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_4]] - code - src/data/crashReports.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 8 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[Alex2D]] - degree 8, connects to 2 communities
-- [[faceOf()]] - degree 3, connects to 1 community
+- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
+- [[crashReports.ts]] - degree 11, connects to 6 communities
+- [[crashReportsOn()]] - degree 5, connects to 2 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[setCrashReports()]] - degree 4, connects to 2 communities

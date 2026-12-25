@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Sync()]] - code - src/components/RoomSync.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[useActiveRoom()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[Btn()_1]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_14]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,22 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[RoomSync.tsx]] - degree 18, connects to 7 communities
-- [[useActiveRoom()]] - degree 12, connects to 5 communities
-- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
-- [[Sync()]] - degree 10, connects to 2 communities
-- [[useRoom()]] - degree 7, connects to 2 communities
+- [[GlassLab.tsx]] - degree 19, connects to 9 communities
+- [[GlassLab()]] - degree 9, connects to 3 communities
+- [[Btn()_1]] - degree 4, connects to 2 communities
+- [[Card()]] - degree 4, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community

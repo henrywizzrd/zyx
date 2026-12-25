@@ -1,71 +1,72 @@
 ---
 type: community
-members: 58
+members: 59
 ---
 
 # Community 21
 
-**Members:** 58 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[native]] - code - src/data/appIcons.ts
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
+- [[CardWait()]] - code - src/screens/NowPlayingScreen.tsx
+- [[ClassicNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
+- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
+- [[LYRICS_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[LikePop()]] - code - src/screens/NowPlayingScreen.tsx
+- [[Look]] - code - src/screens/NowPlayingScreen.tsx
+- [[LookBody]] - code - src/screens/NowPlayingScreen.tsx
+- [[LookCard]] - code - src/screens/NowPlayingScreen.tsx
+- [[LyricsIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[MaskedView_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[NONE]] - code - src/screens/NowPlayingScreen.tsx
+- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
+- [[NowPlayingScreen.tsx]] - code - src/screens/NowPlayingScreen.tsx
+- [[PICK_SPRING]] - code - src/screens/NowPlayingScreen.tsx
+- [[POP_INK_SHADOW]] - code - src/screens/NowPlayingScreen.tsx
+- [[Particle()]] - code - src/screens/NowPlayingScreen.tsx
+- [[PlayerLookScope()]] - code - src/theme/ThemeProvider.tsx
+- [[PlayerTheme]] - code - src/screens/NowPlayingScreen.tsx
+- [[QUEUE_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[QueueIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[REPEAT_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[RestingPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[TrackSwap()]] - code - src/screens/NowPlayingScreen.tsx
+- [[V_ICON]] - code - src/screens/NowPlayingScreen.tsx
+- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
+- [[VectorIcon.tsx]] - code - src/components/VectorIcon.tsx
+- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
+- [[cache_2]] - code - src/components/VectorIcon.tsx
+- [[choose()]] - code - src/screens/NowPlayingScreen.tsx
+- [[controlRow()]] - code - src/screens/NowPlayingScreen.tsx
+- [[controls()]] - code - src/screens/NowPlayingScreen.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[finish()]] - code - src/screens/NowPlayingScreen.tsx
+- [[layoutMemo]] - code - src/screens/NowPlayingScreen.tsx
+- [[matSide()]] - code - src/screens/NowPlayingScreen.tsx
+- [[onColor()]] - code - src/screens/NowPlayingScreen.tsx
+- [[onPressIn()]] - code - src/components/PlayerIcons.tsx
+- [[onPressOut()]] - code - src/components/PlayerIcons.tsx
+- [[playerSkin()]] - code - src/screens/NowPlayingScreen.tsx
+- [[playerSkinDark()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popPlay()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popPlayInk()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popRound()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popSkip()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popToggle()]] - code - src/screens/NowPlayingScreen.tsx
+- [[posMemo]] - code - src/screens/NowPlayingScreen.tsx
+- [[remember()]] - code - src/screens/NowPlayingScreen.tsx
+- [[render()]] - code - src/components/VectorIcon.tsx
+- [[setInk()]] - code - src/screens/NowPlayingScreen.tsx
+- [[setShowLyrics()]] - code - src/screens/NowPlayingScreen.tsx
+- [[settle()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[styles_42]] - code - src/screens/NowPlayingScreen.tsx
+- [[turns()]] - code - src/player/looks.ts
+- [[updatePos()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useBounce()]] - code - src/components/PlayerIcons.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,16 +76,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 144]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 44 edges to [[_COMMUNITY_Community 3]]
+- 21 edges to [[_COMMUNITY_Community 26]]
+- 13 edges to [[_COMMUNITY_Community 67]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 43]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 82, connects to 8 communities
-- [[ref_expo]] - degree 2, connects to 1 community
+- [[NowPlayingScreen.tsx]] - degree 154, connects to 36 communities
+- [[ClassicNowPlaying()]] - degree 43, connects to 11 communities
+- [[NowPlayingScreen()]] - degree 20, connects to 8 communities
+- [[VinylNowPlaying()]] - degree 21, connects to 7 communities
+- [[crumb()]] - degree 12, connects to 6 communities

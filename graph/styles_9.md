@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
 community: "Community 10"
-location: "L1071"
+location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostComposer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

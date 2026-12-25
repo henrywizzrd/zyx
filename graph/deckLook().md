@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 126"
+community: "Community 73"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_73
 ---
 
 # deckLook()
@@ -18,9 +18,9 @@ tags:
 - [[dot-lamp()]] - `method` [EXTRACTED]
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[bar()_2]] - `calls` [EXTRACTED]
-- [[hsl()]] - `calls` [EXTRACTED]
+- [[bar()_3]] - `calls` [EXTRACTED]
+- [[hsl()_1]] - `calls` [EXTRACTED]
 - [[hueOf()]] - `calls` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_73

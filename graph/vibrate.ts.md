@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 77"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_5
 ---
 
 # vibrate.ts
@@ -32,10 +32,10 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
-- [[apply()_3]] - `contains` [EXTRACTED]
+- [[apply()_2]] - `contains` [EXTRACTED]
 - [[h()]] - `imports_from` [EXTRACTED]
 - [[impactAsync()]] - `contains` [EXTRACTED]
-- [[listeners_7]] - `contains` [EXTRACTED]
+- [[listeners_5]] - `contains` [EXTRACTED]
 - [[notificationAsync()]] - `contains` [EXTRACTED]
 - [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[setHaptics()]] - `contains` [EXTRACTED]
 - [[useHaptics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_5

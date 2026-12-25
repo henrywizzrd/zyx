@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PlayerTransition.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L587"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 122"
-location: "L175"
+community: "Community 130"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_130
 ---
 
 # styles
 
 ## Connections
-- [[AppIconScreen.tsx]] - `contains` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_130

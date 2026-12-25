@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 21"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_21
 ---
 
 # VectorIcon()
@@ -24,4 +24,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[render()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 59
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[Batch]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_2]] - code - src/data/downloads.ts
+- [[fs()_3]] - code - src/data/downloads.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()_1]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_6]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[quick()_1]] - code - src/components/ActionSheet.tsx
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,26 +47,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 104]]
-- 11 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 139]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 12 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 16 communities
-- [[Canvas]] - degree 7, connects to 3 communities
-- [[StarrySky()]] - degree 5, connects to 2 communities
-- [[SvgScene()]] - degree 5, connects to 2 communities
-- [[ThemeScene()]] - degree 5, connects to 2 communities
+- [[downloads.ts]] - degree 57, connects to 16 communities
+- [[download()]] - degree 12, connects to 5 communities
+- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[fs()_3]] - degree 8, connects to 3 communities
+- [[known()_1]] - degree 10, connects to 2 communities

@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 4"
-location: "L250"
+community: "Community 13"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_13
 ---
 
 # cell()
 
 ## Connections
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[Wall()]] - `contains` [EXTRACTED]
+- [[cells()]] - `calls` [EXTRACTED]
+- [[write.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_13

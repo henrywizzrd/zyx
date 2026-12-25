@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 90"
-location: "L269"
+community: "Community 91"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_91
 ---
 
 # Look
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_91

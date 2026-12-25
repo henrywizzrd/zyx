@@ -1,20 +1,20 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 42"
+community: "Community 76"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_76
 ---
 
 # material()
 
 ## Connections
 - [[c()_1]] - `contains` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[skinPalette()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_76

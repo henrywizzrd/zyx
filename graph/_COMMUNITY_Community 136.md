@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 136
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_8]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_4]] - code - scripts/ci/android-release-tuning.js
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[subs_6]] - code - src/components/AudioModeSheet.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +25,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[android-release-tuning.js]] - degree 8, connects to 2 communities
+- [[AudioModeSheet.tsx]] - degree 18, connects to 8 communities
+- [[SoundSheet.tsx]] - degree 10, connects to 4 communities
+- [[openAudioMode()]] - degree 5, connects to 2 communities
+- [[AudioModeHost()]] - degree 4, connects to 2 communities

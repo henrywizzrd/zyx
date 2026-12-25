@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/defaultTheme.ts"
 type: "code"
-community: "Community 24"
+community: "Community 57"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_57
 ---
 
 # defaultTheme.ts
@@ -20,4 +20,4 @@ tags:
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_57

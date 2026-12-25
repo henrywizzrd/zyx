@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Btn()]] - code - src/debug/GlassLab.tsx
-- [[Busy()]] - code - src/debug/GlassLab.tsx
-- [[Card()]] - code - src/debug/GlassLab.tsx
-- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
-- [[MATERIALS]] - code - src/debug/GlassLab.tsx
-- [[RimTest()]] - code - src/debug/GlassLab.tsx
-- [[liquidGlassModule]] - code - src/components/Glass.tsx
-- [[styles_17]] - code - src/debug/GlassLab.tsx
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[norm()]] - code - src/music/zing.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[GlassLab.tsx]] - degree 19, connects to 10 communities
-- [[GlassLab()]] - degree 9, connects to 3 communities
-- [[Btn()]] - degree 4, connects to 2 communities
-- [[Card()]] - degree 4, connects to 2 communities
-- [[RimTest()]] - degree 5, connects to 1 community
+- [[zing.ts]] - degree 13, connects to 3 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[LyricLine]] - degree 2, connects to 1 community

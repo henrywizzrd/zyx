@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 8"
+community: "Community 76"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_76
 ---
 
 # toonEdge()
@@ -27,6 +27,6 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[shadeHex()]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
-- [[tile()_3]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_76

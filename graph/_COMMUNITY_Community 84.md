@@ -1,35 +1,33 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 84
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_7]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[Look_2]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()_2]] - code - src/components/HomeMini.tsx
+- [[Row()_10]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[drop()_3]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[settle()_3]] - code - src/components/HomeMini.tsx
+- [[styles_99]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +37,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 129]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 8 communities
-- [[EffectOverlay()]] - degree 11, connects to 3 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[shaders.ts]] - degree 10, connects to 1 community
+- [[HomeMini.tsx]] - degree 57, connects to 19 communities
+- [[HomeEditScreen.tsx]] - degree 12, connects to 6 communities
+- [[EditHome()]] - degree 14, connects to 4 communities
+- [[Row()_10]] - degree 10, connects to 3 communities
+- [[HomeResetButton()]] - degree 9, connects to 2 communities

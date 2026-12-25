@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 14"
+community: "Community 20"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_20
 ---
 
 # shouldOffer()
@@ -16,6 +16,6 @@ tags:
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[freshNow()]] - `calls` [EXTRACTED]
-- [[get()_1]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_20

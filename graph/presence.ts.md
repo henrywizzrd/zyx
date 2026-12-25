@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 15"
+community: "Community 106"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_106
 ---
 
 # presence.ts
@@ -31,10 +31,10 @@ tags:
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[reportListening()]] - `contains` [EXTRACTED]
-- [[sb()_3]] - `contains` [EXTRACTED]
+- [[sb()_1]] - `contains` [EXTRACTED]
 - [[setShowListening()]] - `contains` [EXTRACTED]
-- [[subs_5]] - `contains` [EXTRACTED]
+- [[subs]] - `contains` [EXTRACTED]
 - [[useListening()]] - `contains` [EXTRACTED]
 - [[useShowListening()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_106

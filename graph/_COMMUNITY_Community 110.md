@@ -15,7 +15,7 @@ members: 14
 - [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
 - [[noSub()]] - code - src/components/glass/liquidEpoch.ts
 - [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_2]] - code - src/components/glass/liquidEpoch.ts
 - [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
 - [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
 - [[timers]] - code - src/components/glass/liquidEpoch.ts
@@ -31,12 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 3 communities
+- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
 - [[useLiquidEpochIf()]] - degree 3, connects to 2 communities
 - [[bumpLiquid()]] - degree 2, connects to 1 community

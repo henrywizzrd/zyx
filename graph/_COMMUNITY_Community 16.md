@@ -1,78 +1,77 @@
 ---
 type: community
-members: 65
+members: 64
 ---
 
 # Community 16
 
-**Members:** 65 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[KeptCollection]] - code - src/data/keptCollections.ts
-- [[KeptKind]] - code - src/data/keptCollections.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[emit()]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fillKept()]] - code - src/data/keptCollections.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getKept()]] - code - src/data/keptCollections.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[ids]] - code - src/data/keptCollections.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keep()]] - code - src/data/keptCollections.ts
-- [[keptCollections.ts]] - code - src/data/keptCollections.ts
-- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[keyOf()]] - code - src/data/keptCollections.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners]] - code - src/data/downloads.ts
-- [[mem]] - code - src/data/keptCollections.ts
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[onDisk]] - code - src/data/keptCollections.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[remember()_1]] - code - src/data/keptCollections.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
-- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()]] - code - src/data/downloads.ts
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS]] - code - src/screens/LogScreen.tsx
+- [[Filter_1]] - code - src/screens/LogScreen.tsx
+- [[Flags]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[clear()]] - code - src/screens/LogScreen.tsx
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[flags_2]] - code - src/debug/vinylFlags.ts
+- [[fmtTime()_1]] - code - src/data/applog.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()_3]] - code - src/screens/LogScreen.tsx
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[pad()]] - code - src/data/applog.ts
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[sb()_3]] - code - src/data/deviceReport.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[styles_23]] - code - src/screens/LogScreen.tsx
+- [[subs_7]] - code - src/debug/vinylFlags.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useLog()]] - code - src/data/applog.ts
+- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,39 +81,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 5]]
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 36 edges to [[_COMMUNITY_Community 55]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 114]]
+- 7 edges to [[_COMMUNITY_Community 118]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[CollectionScreen()]] - degree 71, connects to 23 communities
-- [[downloads.ts]] - degree 57, connects to 13 communities
-- [[keptCollections.ts]] - degree 27, connects to 7 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[LogScreen.tsx]] - degree 72, connects to 24 communities
+- [[LogScreen()]] - degree 37, connects to 12 communities
+- [[vinylFlags.ts]] - degree 19, connects to 8 communities
+- [[deviceReport.ts]] - degree 22, connects to 7 communities
+- [[logShare.ts]] - degree 22, connects to 6 communities

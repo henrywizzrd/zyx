@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 36"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_36
 ---
 
 # ActionSheet.tsx
@@ -46,7 +46,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ORIENTATIONS]] - `contains` [EXTRACTED]
-- [[Piece()_1]] - `imports` [EXTRACTED]
+- [[Piece()]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
@@ -62,11 +62,11 @@ tags:
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
-- [[Quick()_1]] - `contains` [EXTRACTED]
+- [[Quick()]] - `contains` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[SPRING_2]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetAction]] - `contains` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[SheetOpenContext]] - `contains` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -115,7 +115,7 @@ tags:
 - [[removeFromPlaylist()]] - `imports` [EXTRACTED]
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_62]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
@@ -131,4 +131,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_36

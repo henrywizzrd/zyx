@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 138
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[Stage]] - code - src/components/playerStage.ts
+- [[listeners_1]] - code - src/components/playerStage.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subscribe()_1]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[useAmbientOff()]] - degree 6, connects to 4 communities
+- [[playerStage.ts]] - degree 10, connects to 3 communities

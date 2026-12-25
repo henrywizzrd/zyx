@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 14"
+community: "Community 20"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_20
 ---
 
 # freshNow()
@@ -17,7 +17,7 @@ tags:
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[checkUpdate()]] - `calls` [EXTRACTED]
 - [[freshOf()]] - `calls` [EXTRACTED]
-- [[get()_1]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
 - [[shouldOffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_20

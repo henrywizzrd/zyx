@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/mock.ts"
 type: "code"
-community: "Community 36"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_52
 ---
 
 # mock.ts
@@ -61,4 +61,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_52

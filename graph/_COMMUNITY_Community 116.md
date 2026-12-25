@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 116
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[pick()_1]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_13]] - code - src/screens/AlexScreen.tsx
+- [[assert]] - code - scripts/test/code-scene.test.js
+- [[at()]] - code - scripts/test/code-scene.test.js
+- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
+- [[floats()]] - code - scripts/test/code-scene.test.js
+- [[fs_4]] - code - scripts/test/code-scene.test.js
+- [[mod]] - code - scripts/test/code-scene.test.js
+- [[path_1]] - code - scripts/test/code-scene.test.js
+- [[ref_node_test]] - concept
+- [[shaders]] - code - scripts/test/code-scene.test.js
+- [[src_1]] - code - scripts/test/code-scene.test.js
+- [[test]] - code - scripts/test/code-scene.test.js
+- [[ts]] - code - scripts/test/code-scene.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,31 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 21 communities
-- [[setAlexLook()]] - degree 5, connects to 2 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
-- [[AlexSolid]] - degree 2, connects to 1 community
+- [[ref_node_test]] - degree 5, connects to 4 communities
+- [[code-scene.test.js]] - degree 15, connects to 3 communities

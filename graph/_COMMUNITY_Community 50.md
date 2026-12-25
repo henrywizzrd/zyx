@@ -1,50 +1,47 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # Community 50
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[CoverTone]] - code - src/data/profile.ts
-- [[CropRect_1]] - code - src/data/profile.ts
-- [[PENDING()]] - code - src/data/profile.ts
-- [[PickResult]] - code - src/data/profile.ts
-- [[Profile]] - code - src/data/profile.ts
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SYNC_ERR()]] - code - src/data/profile.ts
-- [[TEXT_REGION]] - code - src/data/profile.ts
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[deleteFile()]] - code - src/data/profile.ts
-- [[ensureCoverTone()]] - code - src/data/profile.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[getProfile()]] - code - src/data/profile.ts
-- [[keepImage()]] - code - src/data/profile.ts
-- [[keeping]] - code - src/data/profile.ts
-- [[key()]] - code - src/data/profile.ts
-- [[measureCoverTone()]] - code - src/data/profile.ts
-- [[pickProfileImage()]] - code - src/data/profile.ts
-- [[profile.ts]] - code - src/data/profile.ts
-- [[pushProfile()]] - code - src/data/profile.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[ref_expo_file_system]] - concept
-- [[ref_expo_image_manipulator]] - concept
-- [[removeProfileImage()]] - code - src/data/profile.ts
-- [[removeRemote()]] - code - src/data/profile.ts
-- [[save()_2]] - code - src/screens/EditProfileScreen.tsx
-- [[saveCroppedCover()]] - code - src/data/profile.ts
-- [[saveImage()]] - code - src/data/profile.ts
-- [[sb()_7]] - code - src/data/profile.ts
-- [[syncProfile()]] - code - src/data/profile.ts
-- [[toRow()]] - code - src/data/profile.ts
-- [[updateProfile()]] - code - src/data/profile.ts
-- [[uploadImage()]] - code - src/data/profile.ts
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[writeLocal()]] - code - src/data/profile.ts
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_5]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()_1]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()_1]] - code - src/components/AlexMessage.tsx
+- [[end()_2]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[later()_1]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_2]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_78]] - code - src/components/AlexMessage.tsx
+- [[subs_21]] - code - src/components/AlexMessage.tsx
+- [[subs_22]] - code - src/data/streak.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,49 +51,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 31]]
-- 14 edges to [[_COMMUNITY_Community 15]]
-- 13 edges to [[_COMMUNITY_Community 81]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 28 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 107]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[profile.ts]] - degree 66, connects to 24 communities
-- [[ref_expo_file_system]] - degree 21, connects to 11 communities
-- [[syncProfile()]] - degree 15, connects to 4 communities
-- [[updateProfile()]] - degree 15, connects to 4 communities
-- [[pushProfile()]] - degree 11, connects to 4 communities
+- [[AlexMessage.tsx]] - degree 59, connects to 25 communities
+- [[streak.ts]] - degree 33, connects to 8 communities
+- [[AlexButton()]] - degree 9, connects to 4 communities
+- [[dayKey()_1]] - degree 14, connects to 3 communities
+- [[spendFreeze()]] - degree 9, connects to 3 communities

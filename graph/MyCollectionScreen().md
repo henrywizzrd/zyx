@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 49"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_49
 ---
 
 # MyCollectionScreen()
@@ -24,14 +24,14 @@ tags:
 - [[PopRow()_1]] - `calls` [EXTRACTED]
 - [[PopTitle()]] - `calls` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[add()]] - `contains` [EXTRACTED]
+- [[add()_5]] - `contains` [EXTRACTED]
 - [[hapticPress()]] - `calls` [EXTRACTED]
 - [[landDockStrip()]] - `calls` [EXTRACTED]
 - [[onHold()]] - `contains` [EXTRACTED]
 - [[onTap()]] - `contains` [EXTRACTED]
-- [[play()_2]] - `contains` [EXTRACTED]
+- [[play()_1]] - `contains` [EXTRACTED]
 - [[removeFromCollection()]] - `calls` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_49

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 31"
+community: "Community 2"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_2
 ---
 
 # noteStreak()
@@ -17,4 +17,4 @@ tags:
 - [[alexEyes.ts]] - `contains` [EXTRACTED]
 - [[alexReact()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_2

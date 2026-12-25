@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 118"
+community: "Community 104"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_104
 ---
 
 # AlexFlat.tsx
@@ -30,10 +30,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[rgbOf()_1]] - `contains` [EXTRACTED]
+- [[rgbOf()]] - `contains` [EXTRACTED]
 - [[shade()]] - `contains` [EXTRACTED]
 - [[tabFade.ts]] - `imports_from` [EXTRACTED]
 - [[tall()]] - `contains` [EXTRACTED]
 - [[useFlatGaze()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_104

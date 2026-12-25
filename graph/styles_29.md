@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 27"
-location: "L152"
+community: "Community 18"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_18
 ---
 
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_18

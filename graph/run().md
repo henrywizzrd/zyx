@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/Alex.tsx"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 109"
-location: "L236"
+community: "Community 29"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_29
 ---
 
 # run()
 
 ## Connections
-- [[AlexLive()]] - `contains` [EXTRACTED]
+- [[engineSetMode()]] - `calls` [EXTRACTED]
+- [[engineSetReverb()]] - `calls` [EXTRACTED]
+- [[engineSetSpeed()]] - `calls` [EXTRACTED]
+- [[scheduleCommit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_29

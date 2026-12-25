@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 141
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_10]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_6]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[GlobeHandle]] - degree 7, connects to 1 community
+- [[android-release-tuning.js]] - degree 8, connects to 2 communities

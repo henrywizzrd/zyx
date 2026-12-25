@@ -1,79 +1,77 @@
 ---
 type: community
-members: 66
+members: 64
 ---
 
 # Community 15
 
-**Members:** 66 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
-- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
-- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
-- [[Filter_1]] - code - src/screens/LibraryScreen.tsx
-- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
-- [[ImageSlot]] - code - src/data/profile.ts
-- [[Item_2]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ICON_1]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
-- [[Listening]] - code - src/data/presence.ts
-- [[MaskedView_2]] - code - src/screens/LibraryScreen.tsx
-- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
-- [[OfflineBanner()]] - code - src/components/OfflineBanner.tsx
-- [[PickedImage]] - code - src/data/profile.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[Sort]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
-- [[chip2()]] - code - src/screens/LibraryScreen.tsx
-- [[clearListening()]] - code - src/data/presence.ts
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[glassShadow()]] - code - src/components/Glass.tsx
-- [[lum()]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[open()_3]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[presence.ts]] - code - src/data/presence.ts
-- [[publicSwitchNotice()]] - code - src/data/db.ts
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[reportListening()]] - code - src/data/presence.ts
-- [[savedView()]] - code - src/screens/LibraryScreen.tsx
-- [[sb()_3]] - code - src/data/presence.ts
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[setSort()]] - code - src/screens/LibraryScreen.tsx
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_20]] - code - src/screens/LibraryScreen.tsx
-- [[subs_5]] - code - src/data/presence.ts
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tap()]] - code - src/screens/LibraryScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[useShowListening()]] - code - src/data/presence.ts
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[withAlpha()_1]] - code - src/screens/LibraryScreen.tsx
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,61 +81,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 4]]
-- 20 edges to [[_COMMUNITY_Community 31]]
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 18 edges to [[_COMMUNITY_Community 5]]
-- 16 edges to [[_COMMUNITY_Community 33]]
-- 15 edges to [[_COMMUNITY_Community 48]]
-- 15 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 16]]
-- 14 edges to [[_COMMUNITY_Community 50]]
-- 14 edges to [[_COMMUNITY_Community 52]]
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 16 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[LibraryScreen.tsx]] - degree 191, connects to 45 communities
-- [[LibraryScreen()]] - degree 93, connects to 22 communities
-- [[glassShadow()]] - degree 46, connects to 19 communities
-- [[presence.ts]] - degree 24, connects to 10 communities
-- [[renderItems()]] - degree 16, connects to 6 communities
+- [[appIcons.ts]] - degree 82, connects to 8 communities
+- [[AppIcon]] - degree 2, connects to 1 community
+- [[WordColor]] - degree 2, connects to 1 community
+- [[WordShape]] - degree 2, connects to 1 community
+- [[PARTNER_ICONS]] - degree 2, connects to 1 community

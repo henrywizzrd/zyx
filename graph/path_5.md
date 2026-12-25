@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/app-source.js"
+source_file: "scripts/ci/android-signing.js"
 type: "code"
-community: "Community 93"
-location: "L5"
+community: "Community 132"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_132
 ---
 
 # path
 
 ## Connections
-- [[app-source.js]] - `contains` [EXTRACTED]
+- [[android-signing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_132

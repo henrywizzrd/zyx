@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 73"
-location: "L374"
+community: "Community 60"
+location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_60
 ---
 
 # styles
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_60

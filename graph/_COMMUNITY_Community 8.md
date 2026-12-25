@@ -1,92 +1,107 @@
 ---
 type: community
-members: 79
+members: 94
 ---
 
 # Community 8
 
-**Members:** 79 nodes
+**Members:** 94 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
-- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[Cell()_4]] - code - src/components/AppleDock.tsx
-- [[DockGlyph()]] - code - src/components/DockIcons.tsx
-- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
-- [[ICONS]] - code - src/components/DockIcons.tsx
-- [[ICONS_1]] - code - src/components/FloatingDock.tsx
-- [[Id]] - code - src/components/DockIcons.tsx
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LENS_1]] - code - src/components/AppleDock.tsx
-- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
-- [[MiniLine()]] - code - src/components/AppleDock.tsx
-- [[SNAP]] - code - src/components/AppleDock.tsx
-- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_2]] - code - src/components/ZyxDock.tsx
-- [[SQUISH_1]] - code - src/components/AppleDock.tsx
-- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
-- [[Tab_2]] - code - src/components/AppleDock.tsx
-- [[Tab_3]] - code - src/components/AppleDockLand.tsx
-- [[Tab_4]] - code - src/components/ZyxDock.tsx
-- [[TabIcon()_1]] - code - src/components/TabIcon.tsx
-- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
-- [[TabId_1]] - code - src/theme/types.ts
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[VinylIcon()]] - code - src/components/TabIcon.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[amBottom()]] - code - src/components/AppleDock.tsx
-- [[amEndPadding()]] - code - src/components/AppleDock.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_1]] - code - src/components/AppleDock.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[choose()_1]] - code - src/components/AppleDock.tsx
-- [[circle()_1]] - code - src/components/TabIcon.tsx
-- [[contentInsets()]] - code - src/components/FloatingDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[hasLiquidGlass]] - code - src/components/Glass.tsx
-- [[lastRef]] - code - src/components/AppleDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/AppleDock.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[pick()_7]] - code - src/components/AppleDock.tsx
-- [[playerProgress]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[solidChrome()]] - code - src/theme/skin.ts
-- [[squish()]] - code - src/components/AppleDock.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
-- [[squish()_2]] - code - src/components/ZyxDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[styles_92]] - code - src/components/AppleDock.tsx
-- [[styles_93]] - code - src/components/AppleDockLand.tsx
-- [[styles_94]] - code - src/components/ZyxDock.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
-- [[widthOf()]] - code - src/components/ZyxDock.tsx
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
+- [[Avatar()_1]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE_2]] - code - src/screens/WrapScreen.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[Field()_2]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()_1]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()_1]] - code - src/screens/WrapScreen.tsx
+- [[Star()_1]] - code - src/components/WrapPill.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()_1]] - code - src/screens/WrapScreen.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[open()_10]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[release()_2]] - code - src/components/AppleDock.tsx
+- [[seg()_4]] - code - src/screens/WrapScreen.tsx
+- [[setState()_1]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state_4]] - code - src/screens/WrapScreen.tsx
+- [[styles_97]] - code - src/components/WrapPill.tsx
+- [[subs_29]] - code - src/screens/WrapScreen.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -96,43 +111,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 4]]
-- 20 edges to [[_COMMUNITY_Community 51]]
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 13 edges to [[_COMMUNITY_Community 56]]
-- 12 edges to [[_COMMUNITY_Community 42]]
-- 12 edges to [[_COMMUNITY_Community 48]]
-- 12 edges to [[_COMMUNITY_Community 52]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 121]]
 - 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 49]]
 - 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[AppleDock.tsx]] - degree 72, connects to 20 communities
-- [[ZyxDock.tsx]] - degree 60, connects to 18 communities
-- [[AppleDockLand.tsx]] - degree 47, connects to 16 communities
-- [[AppleDock()]] - degree 34, connects to 12 communities
-- [[DockIcons.tsx]] - degree 25, connects to 11 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 19 communities
+- [[WrapPill.tsx]] - degree 31, connects to 13 communities
+- [[hapticSnap()]] - degree 23, connects to 7 communities
+- [[WrapPill()]] - degree 12, connects to 6 communities
+- [[useStill()]] - degree 12, connects to 6 communities

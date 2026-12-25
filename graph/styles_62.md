@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FollowerStack.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 48"
-location: "L71"
+community: "Community 36"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_36
 ---
 
 # styles
 
 ## Connections
-- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_36

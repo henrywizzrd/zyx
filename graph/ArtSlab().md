@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 60"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_60
 ---
 
 # ArtSlab()
@@ -21,6 +21,6 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
-- [[ring()]] - `contains` [EXTRACTED]
+- [[ring()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_60

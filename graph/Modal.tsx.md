@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Modal.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_5
 ---
 
 # Modal.tsx
@@ -38,4 +38,4 @@ tags:
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[windowUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DropPreview.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 71"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_71
 ---
 
 # DropPreview()
@@ -18,4 +18,4 @@ tags:
 - [[useDrag()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_71

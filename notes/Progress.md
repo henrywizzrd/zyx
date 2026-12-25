@@ -1,14 +1,15 @@
 # Progress
 
-## Where it stands (2026-12-25, 19:20)
+## Where it stands (2026-12-26, 02:00)
 
 - v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
 - `lab` is at `49036f21` (version 1.5.1; the code is that of `7e4036a9`): all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51686754523, Android and iOS. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.
 - Then five in-app Lab updates (no build): `3b453e8e` Code lyrics, `9e94b051` version, update time and commit beside the avatar on Home, `b9b9772d` the Code player (`src/screens/CodePlayer.tsx`, `src/components/codePlayer`), which replaces the Code lyrics option, `9f2ff4f2` offline pictures and the offline notice that shrinks after 3 s, and the Code player's rests, music notes (`src/components/codePlayer/notes.ts`) and two-colour time bar. The notes follow the clock, not the beat. Checked in a web preview only: the curved glass runs as a Skia image filter on phones and has not been seen on one. Leaving it writes a `code player: … frames, …% late` line to the log; read it for the Galaxy A51 first.
+- `6ea8baf3` (in-app Lab update, no build): the notes of the Code player are replaced by a tidal wave (music between two lines) and a galaxy (songs without lyrics), made of characters: `src/components/codePlayer/sceneShaders.ts` (SkSL), `sceneMath.ts` (timing, tested in `scripts/test/code-scene.test.js`), `Scene` in `CodeStage.tsx`. One pixel per character is drawn on a small raster surface, one rectangle turns it into letters; it draws every 2nd or 3rd frame when frames are late and logs `code player: wave|galaxy drawn ...`. Seen in a web preview only. Same update: playlist sort menu (`src/data/songOrder.ts`, `CollectionScreen.tsx`), a failed library backup waits 5, 10, 30 minutes (`src/data/backup.ts`), notifications are asked for every 5 minutes (`src/data/notifications.ts`).
 - Stutter lines in the logs of 2026-12-25, v1.5.0, 28 Android and 22 iPhone logs: Android 5290 in 267 minutes with activity, iPhone 670 in 247. On Android 47% are the JavaScript thread and 53% the UI thread; 7% fall in the first 15 s after opening; the player has the most. Phones differ in strength, so this does not separate the framework from the hardware. The owner leans towards rewriting the Android app; not decided.
 - Supabase: cron job 4 (`rooms-cleanup`) paused on 2026-12-25 while Live is closed. Turn it on again before Live opens. The cause of the outages is not proven.
 - Supabase outages, from the logs: 2026-12-24 about 21:00 to 02:20 with no restart logged; 2026-12-25 about 17:03 to 17:56, ended within minutes of a manual restart. During an outage even trivial statements take 10 to 30 s. The organisation is on the free plan. A watchdog that restarts the project is proposed, not approved.
-- Native Android app (Kotlin): the owner chose a full rewrite. The basic themes come first and the Vinyl player later. What the first version holds is being discussed; nothing is built.
+- Native Android app (Kotlin): the owner chose a full rewrite. It is a separate app, ZYX Android, on the branch `android-native`, next to ZYX Lab. Being set up. First test build: Classic player, dock, mini player and Search, to compare stutters with Lab on the Galaxy A51 and S21 FE. If it is not clearly smoother, stop and discuss.
 - Not checked on a phone yet: downloading and installing the APK, opening ESign / SideStore / AltStore, installing over an older version, the song previews of the find popup.
 - Before v1.5.1 goes out: `apps.json` on `main` (its address is fixed: people's phones keep it), and a hidden `<!-- app-notes en: … vi: … -->` block in the release text.
 - Sentry has been over its quota since 2026-12-22.
@@ -16,7 +17,7 @@
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal, Code.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - `v1.4.1` (`994f497`) is not released; its fixes are in v1.5.0.
-- ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
+- ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build.
 - `src/debug/*` stays untouched until the owner says so.
 
 ## Next, in order

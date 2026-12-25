@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 57
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[dot-run()_2]] - code - src/components/CenterMenu.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[FindSongSheet()]] - code - src/components/FindSongSheet.tsx
-- [[FindSongSheet.tsx]] - code - src/components/FindSongSheet.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[Sheet()_3]] - code - src/components/GlassWarning.tsx
-- [[clock()_3]] - code - src/components/FindSongSheet.tsx
-- [[close()_4]] - code - src/components/kit/Popup.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()_1]] - code - src/components/kit/Popup.tsx
-- [[findClosest()]] - code - src/music/spotifyImport.ts
-- [[fold()_2]] - code - src/components/CountryPicker.tsx
-- [[gone()_1]] - code - src/components/kit/Popup.tsx
-- [[hear()]] - code - src/components/FindSongSheet.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()_4]] - code - src/components/GlassWarning.tsx
-- [[preview()_1]] - code - src/components/FindSongSheet.tsx
-- [[quiet()]] - code - src/components/FindSongSheet.tsx
-- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
-- [[searchLine()]] - code - src/music/spotifyImport.ts
-- [[styles_76]] - code - src/components/CountryPicker.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[CartoonBg]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[types.ts]] - code - src/theme/types.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,45 +48,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 4]]
-- 17 edges to [[_COMMUNITY_Community 53]]
-- 11 edges to [[_COMMUNITY_Community 28]]
-- 10 edges to [[_COMMUNITY_Community 66]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 7 edges to [[_COMMUNITY_Community 70]]
+- 34 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 71]]
 - 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[FindSongSheet.tsx]] - degree 39, connects to 14 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 12 communities
-- [[PopupSheet()]] - degree 28, connects to 11 communities
-- [[PopButtons()]] - degree 23, connects to 9 communities
-- [[CenterMenu.tsx]] - degree 19, connects to 9 communities
+- [[types.ts]] - degree 61, connects to 18 communities
+- [[presets.ts]] - degree 17, connects to 7 communities
+- [[Palette]] - degree 8, connects to 5 communities
+- [[ThemeContextValue]] - degree 12, connects to 4 communities
+- [[strings.ts]] - degree 10, connects to 4 communities

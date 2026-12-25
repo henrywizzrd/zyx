@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GlassPane()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
 - [[rgbHex()]] - `calls` [EXTRACTED]

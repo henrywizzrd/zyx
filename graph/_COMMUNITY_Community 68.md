@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 68
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[country.ts]] - code - src/data/country.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[inflight_1]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[start()_1]] - code - src/data/alexBrain.ts
-- [[subs_27]] - code - src/data/alexBrain.ts
-- [[subs_28]] - code - src/data/country.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()_1]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
-- [[useCountry()]] - code - src/data/country.ts
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[hex()_3]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,30 +43,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 91]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 10 edges to [[_COMMUNITY_Community 46]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[alexBrain.ts]] - degree 38, connects to 11 communities
-- [[country.ts]] - degree 28, connects to 10 communities
-- [[useCountry()]] - degree 12, connects to 5 communities
-- [[useAlexSay()]] - degree 8, connects to 4 communities
-- [[searchPlaylists()]] - degree 7, connects to 4 communities
+- [[backdrop.tsx]] - degree 25, connects to 9 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[smokeTones.ts]] - degree 16, connects to 3 communities
+- [[backdropContext.ts]] - degree 8, connects to 3 communities
+- [[smokeShader()]] - degree 8, connects to 2 communities

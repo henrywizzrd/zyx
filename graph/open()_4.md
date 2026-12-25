@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
 community: "Community 2"
-location: "L757"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
+- [[join()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

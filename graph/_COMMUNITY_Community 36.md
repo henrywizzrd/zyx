@@ -1,57 +1,54 @@
 ---
 type: community
-members: 44
+members: 41
 ---
 
 # Community 36
 
-**Members:** 44 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[ImportFrom]] - code - src/data/importJob.ts
-- [[ImportStep]] - code - src/data/importJob.ts
-- [[Item_3]] - code - src/data/mock.ts
-- [[MissingList]] - code - src/data/importMissing.ts
-- [[MissingSong]] - code - src/data/importMissing.ts
-- [[T]] - code - src/data/importJob.ts
-- [[afterFound()]] - code - src/data/importMissing.ts
-- [[all()]] - code - src/data/importMissing.ts
-- [[cancelImport()]] - code - src/data/importJob.ts
-- [[clearImport()]] - code - src/data/importJob.ts
-- [[end()_3]] - code - src/data/importJob.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[followers]] - code - src/data/mock.ts
-- [[forgetMissing()]] - code - src/data/importMissing.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[getMissing()]] - code - src/data/importMissing.ts
-- [[gone()]] - code - src/data/importJob.ts
-- [[importJob.ts]] - code - src/data/importJob.ts
-- [[importMissing.ts]] - code - src/data/importMissing.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepMissing()]] - code - src/data/importMissing.ts
-- [[leaveOut()]] - code - src/data/importMissing.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[missingOf()]] - code - src/data/importMissing.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[parseYouTubeList()]] - code - src/data/importJob.ts
-- [[placeFor()]] - code - src/data/importMissing.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[put()_1]] - code - src/data/importJob.ts
-- [[putFound()]] - code - src/data/importMissing.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[startImport()]] - code - src/data/importJob.ts
-- [[step_3]] - code - src/data/importJob.ts
-- [[subs_14]] - code - src/data/importJob.ts
-- [[took()]] - code - src/data/importJob.ts
-- [[tracks]] - code - src/data/mock.ts
-- [[watchImport()]] - code - src/data/importJob.ts
-- [[worker()_1]] - code - src/music/spotifyImport.ts
-- [[zyxListIn()]] - code - src/data/shareLink.ts
+- [[dot-body()]] - code - src/components/ActionSheet.tsx
+- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
+- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
+- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[Input]] - code - src/components/ActionSheet.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[PopLook]] - code - src/components/kit/Popup.tsx
+- [[Quick()]] - code - src/components/ActionSheet.tsx
+- [[SPRING_2]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
+- [[WordsRow()]] - code - src/components/ActionSheet.tsx
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_62]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,42 +58,53 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 5]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 15 edges to [[_COMMUNITY_Community 10]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 48, connects to 25 communities
-- [[importJob.ts]] - degree 46, connects to 12 communities
-- [[importMissing.ts]] - degree 26, connects to 7 communities
-- [[startImport()]] - degree 24, connects to 7 communities
-- [[putFound()]] - degree 10, connects to 3 communities
+- [[ActionSheet.tsx]] - degree 118, connects to 36 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 11 communities
+- [[toastBridge.ts]] - degree 17, connects to 11 communities
+- [[openComposer()]] - degree 9, connects to 4 communities
+- [[PopLook]] - degree 6, connects to 4 communities

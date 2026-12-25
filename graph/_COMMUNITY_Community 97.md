@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 97
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-onPress()_6]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[FrameId]] - code - src/data/frames.ts
-- [[Grey()]] - code - src/components/kit/Img.tsx
-- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
-- [[frameScale()]] - code - src/data/frames.ts
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[onImagePill()]] - code - src/components/kit/pill.ts
-- [[onImageText()]] - code - src/components/kit/pill.ts
-- [[styles_109]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Origin_1]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[TabIcon()_1]] - code - src/components/TabIcon.tsx
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[open()_13]] - code - src/components/FloatingDock.tsx
+- [[styles_109]] - code - src/components/FloatingDock.tsx
+- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,35 +34,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 95]]
-- 10 edges to [[_COMMUNITY_Community 48]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 71]]
+- 8 edges to [[_COMMUNITY_Community 78]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 52, connects to 22 communities
-- [[ProfileHeroCard()]] - degree 22, connects to 10 communities
-- [[VideoCard()]] - degree 9, connects to 5 communities
-- [[onImagePill()]] - degree 7, connects to 4 communities
-- [[onImageText()]] - degree 7, connects to 4 communities
+- [[FloatingDock.tsx]] - degree 92, connects to 30 communities
+- [[FloatingDock()]] - degree 17, connects to 7 communities
+- [[PlayerItem()]] - degree 7, connects to 3 communities
+- [[DOCK_GAP]] - degree 3, connects to 2 communities
+- [[DOCK_PADDING]] - degree 3, connects to 2 communities

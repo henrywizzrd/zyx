@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 65"
+community: "Community 62"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_62
 ---
 
 # joinRoomByCode()
@@ -18,13 +18,13 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
 - [[getActiveRoom()]] - `calls` [EXTRACTED]
-- [[join()]] - `calls` [EXTRACTED]
 - [[join()_1]] - `calls` [EXTRACTED]
+- [[join()]] - `calls` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[open()_12]] - `calls` [EXTRACTED]
+- [[open()_11]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
 - [[setActive()]] - `calls` [EXTRACTED]
 - [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_62

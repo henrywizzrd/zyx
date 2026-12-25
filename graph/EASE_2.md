@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 73"
-location: "L33"
+community: "Community 8"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_8
 ---
 
 # EASE
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_8

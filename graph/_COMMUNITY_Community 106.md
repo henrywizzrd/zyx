@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Ask_1]] - code - src/components/GlassWarning.tsx
-- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
-- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
-- [[PICKS]] - code - src/components/GlassWarning.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[memoryGb()]] - code - src/components/GlassWarning.tsx
-- [[open()_1]] - code - src/components/GlassWarning.tsx
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
-- [[styles_11]] - code - src/components/GlassWarning.tsx
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_1]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,27 +32,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[GlassWarning.tsx]] - degree 38, connects to 16 communities
-- [[shouldWarn()]] - degree 6, connects to 2 communities
-- [[beforeGlass()]] - degree 4, connects to 2 communities
-- [[GlassWarningHost()]] - degree 4, connects to 2 communities
-- [[memoryGb()]] - degree 3, connects to 1 community
+- [[presence.ts]] - degree 24, connects to 11 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
+- [[getMutuals()]] - degree 4, connects to 2 communities

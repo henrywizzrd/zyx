@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 3"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_3
 ---
 
 # SmartImage()
@@ -35,7 +35,7 @@ tags:
 - [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
@@ -86,12 +86,12 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[Pic()_1]] - `calls` [EXTRACTED]
-- [[Pic()_2]] - `calls` [EXTRACTED]
 - [[Pic()]] - `calls` [EXTRACTED]
+- [[Pic()_2]] - `calls` [EXTRACTED]
+- [[Pic()_1]] - `calls` [EXTRACTED]
 - [[PickCard()]] - `calls` [EXTRACTED]
 - [[PickCard.tsx]] - `imports` [EXTRACTED]
-- [[Piece()_1]] - `calls` [EXTRACTED]
+- [[Piece()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
@@ -102,7 +102,7 @@ tags:
 - [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[QueueThumb()]] - `calls` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
@@ -122,16 +122,16 @@ tags:
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[card()_4]] - `calls` [EXTRACTED]
-- [[cell()_2]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 - [[cell()_1]] - `calls` [EXTRACTED]
-- [[cover()_1]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
+- [[cover()_3]] - `calls` [EXTRACTED]
 - [[getOffline()]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
-- [[head()_1]] - `calls` [EXTRACTED]
+- [[head()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
-- [[picture()]] - `calls` [EXTRACTED]
+- [[picture()_1]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 - [[visuals.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_3

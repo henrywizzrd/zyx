@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 4"
-location: "L283"
+community: "Community 95"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_95
 ---
 
 # fx()
 
 ## Connections
-- [[GlassPane()]] - `contains` [EXTRACTED]
+- [[Globe]] - `calls` [EXTRACTED]
+- [[Globe.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_95

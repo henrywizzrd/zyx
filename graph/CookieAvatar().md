@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Cookie.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 92"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_92
 ---
 
 # CookieAvatar()
@@ -19,4 +19,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[cookiePath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_92

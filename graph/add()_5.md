@@ -1,18 +1,23 @@
 ---
-source_file: "src/music/ytmusic.ts"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 69"
-location: "L882"
+community: "Community 49"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_49
 ---
 
 # add()
 
 ## Connections
-- [[searchYouTube()]] - `contains` [EXTRACTED]
-- [[videoSong()]] - `calls` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[addToCollection()]] - `calls` [EXTRACTED]
+- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
+- [[itemKey()]] - `calls` [EXTRACTED]
+- [[removeFromCollection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_49

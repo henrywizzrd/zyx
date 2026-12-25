@@ -1,11 +1,11 @@
 ---
 type: community
-members: 63
+members: 64
 ---
 
 # Community 17
 
-**Members:** 63 nodes
+**Members:** 64 nodes
 
 ## Members
 - [[dot-stop()]] - code - src/player/fxEngine.ts
@@ -34,7 +34,7 @@ members: 63
 - [[fileFor()]] - code - src/player/fxEngine.ts
 - [[fileOrder]] - code - src/player/fxEngine.ts
 - [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()_3]] - code - src/player/fxEngine.ts
+- [[fs()_1]] - code - src/player/fxEngine.ts
 - [[fxEngine.ts]] - code - src/player/fxEngine.ts
 - [[fxPrefetch()]] - code - src/player/fxEngine.ts
 - [[fxSupported()]] - code - src/player/fxEngine.ts
@@ -49,7 +49,7 @@ members: 63
 - [[holeAt]] - code - src/player/fxEngine.ts
 - [[impulse()]] - code - src/player/fxEngine.ts
 - [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()_1]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
 - [[last]] - code - src/player/fxEngine.ts
 - [[limit]] - code - src/player/fxEngine.ts
 - [[makeImpulse()]] - code - src/player/fxEngine.ts
@@ -69,6 +69,7 @@ members: 63
 - [[setFxMode()]] - code - src/player/fxEngine.ts
 - [[setFxSpeed()]] - code - src/player/fxEngine.ts
 - [[setReverbOn()]] - code - src/player/fxEngine.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
 - [[solo()]] - code - src/components/deck/DeckSheet.tsx
 - [[stuck]] - code - src/player/fxEngine.ts
 
@@ -80,35 +81,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 49 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 54]]
-- 12 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 73]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 47 edges to [[_COMMUNITY_Community 29]]
+- 17 edges to [[_COMMUNITY_Community 39]]
+- 15 edges to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 155, connects to 22 communities
-- [[setFxMode()]] - degree 9, connects to 4 communities
-- [[setEqOn()]] - degree 6, connects to 4 communities
-- [[setReverbOn()]] - degree 7, connects to 3 communities
+- [[fxEngine.ts]] - degree 155, connects to 21 communities
+- [[showToast()]] - degree 22, connects to 10 communities
 - [[fxSupported()]] - degree 11, connects to 2 communities
+- [[setFxMode()]] - degree 9, connects to 2 communities
+- [[fileFor()]] - degree 8, connects to 2 communities

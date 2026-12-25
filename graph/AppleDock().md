@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 9"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_9
 ---
 
 # AppleDock()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AppleDock.tsx]] - `contains` [EXTRACTED]
 - [[BaseCell()]] - `calls` [EXTRACTED]
-- [[Cell()_4]] - `calls` [EXTRACTED]
+- [[Cell()_6]] - `calls` [EXTRACTED]
 - [[DockGlyph()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[MiniLine()]] - `calls` [EXTRACTED]
@@ -22,11 +22,11 @@ tags:
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[amBottom()]] - `calls` [EXTRACTED]
 - [[armHold()]] - `contains` [EXTRACTED]
-- [[begin()_1]] - `contains` [EXTRACTED]
+- [[begin()_2]] - `contains` [EXTRACTED]
 - [[beginMotionAny()]] - `calls` [EXTRACTED]
 - [[choose()_1]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
@@ -34,9 +34,9 @@ tags:
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 - [[openFromMini()]] - `contains` [EXTRACTED]
-- [[pick()_7]] - `contains` [EXTRACTED]
+- [[pick()_8]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `indirect_call` [INFERRED]
-- [[release()_1]] - `contains` [EXTRACTED]
+- [[release()_2]] - `contains` [EXTRACTED]
 - [[setDockCollapsed()]] - `calls` [EXTRACTED]
 - [[solidChrome()]] - `calls` [EXTRACTED]
 - [[squish()]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_9

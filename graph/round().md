@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[HaloNowPlaying()]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_3

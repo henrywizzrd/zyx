@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 41
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[MotionCache()]] - code - src/nav/motion.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
-- [[SLIDE]] - code - src/nav/SwipeBack.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[TIMER]] - code - src/components/jsTimers.ts
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_4]] - code - src/nav/SwipeBack.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[jsTimers.ts]] - code - src/components/jsTimers.ts
-- [[justResumed()]] - code - src/data/applog.ts
-- [[lastTick]] - code - src/components/jsTimers.ts
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[release()_1]] - code - src/components/AppleDock.tsx
-- [[report()_1]] - code - src/components/JankMonitor.tsx
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[setSliding()]] - code - src/nav/motion.tsx
-- [[styles_53]] - code - src/nav/SwipeBack.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[timerTick()]] - code - src/components/jsTimers.ts
-- [[wakeTimers()]] - code - src/components/jsTimers.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[MaskedView_8]] - code - src/components/FadeBottom.tsx
+- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
+- [[MaskedView_10]] - code - src/screens/ArtistScreen.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdge()]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[greyTile()]] - code - src/theme/skin.ts
+- [[isMinimal()]] - code - src/theme/skin.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()]] - code - src/screens/ArtistScreen.tsx
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[ref_expo_linear_gradient]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[styles_65]] - code - src/components/kit/PickCard.tsx
+- [[styles_66]] - code - src/components/kit/RecentCard.tsx
+- [[styles_67]] - code - src/screens/ArtistScreen.tsx
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,45 +55,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 26]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 10 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 31 edges to [[_COMMUNITY_Community 6]]
+- 30 edges to [[_COMMUNITY_Community 18]]
+- 27 edges to [[_COMMUNITY_Community 7]]
+- 22 edges to [[_COMMUNITY_Community 1]]
+- 19 edges to [[_COMMUNITY_Community 12]]
+- 18 edges to [[_COMMUNITY_Community 22]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 58]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 76]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 59, connects to 25 communities
-- [[JankMonitor.tsx]] - degree 45, connects to 15 communities
-- [[endMotion()]] - degree 16, connects to 5 communities
-- [[SwipeBack()]] - degree 15, connects to 4 communities
-- [[Prof()]] - degree 6, connects to 4 communities
+- [[ref_expo_linear_gradient]] - degree 47, connects to 34 communities
+- [[ArtistScreen.tsx]] - degree 87, connects to 26 communities
+- [[ArtistScreen()]] - degree 38, connects to 14 communities
+- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
+- [[pill.ts]] - degree 24, connects to 9 communities

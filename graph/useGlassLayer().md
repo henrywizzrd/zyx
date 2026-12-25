@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 67"
+community: "Community 48"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_48
 ---
 
 # useGlassLayer()
@@ -17,4 +17,4 @@ tags:
 - [[Lens()]] - `calls` [EXTRACTED]
 - [[Lens.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_48

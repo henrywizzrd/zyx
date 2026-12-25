@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 57"
-location: "L93"
+community: "Community 44"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_44
 ---
 
 # nameOf()
 
 ## Connections
-- [[Sheet()_3]] - `contains` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_44

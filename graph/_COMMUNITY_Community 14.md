@@ -1,80 +1,78 @@
 ---
 type: community
-members: 67
+members: 65
 ---
 
 # Community 14
 
-**Members:** 67 nodes
+**Members:** 65 nodes
 
 ## Members
-- [[dot-cancel()]] - code - src/data/appUpdate.ts
-- [[APP_VERSION]] - code - src/data/appUpdate.ts
-- [[Ask]] - code - src/components/UpdatePopup.tsx
-- [[Asset]] - code - src/data/appUpdate.ts
-- [[Bar()_3]] - code - src/components/UpdatePopup.tsx
-- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
-- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
-- [[IDLE]] - code - src/data/appUpdate.ts
-- [[INSTALLERS]] - code - src/data/appUpdate.ts
-- [[Icon()_1]] - code - src/components/UpdatePopup.tsx
-- [[Installer]] - code - src/data/appUpdate.ts
-- [[Job]] - code - src/data/appUpdate.ts
-- [[RELEASES_URL]] - code - src/data/appUpdate.ts
-- [[Release]] - code - src/data/appUpdate.ts
-- [[SOURCE_URL]] - code - src/data/appUpdate.ts
-- [[Saved_1]] - code - src/data/appUpdate.ts
-- [[Sheet()]] - code - src/components/UpdatePopup.tsx
-- [[State]] - code - src/data/appUpdate.ts
-- [[Step]] - code - src/components/UpdatePopup.tsx
-- [[Task]] - code - src/data/appUpdate.ts
-- [[UpdateHost()]] - code - src/components/UpdatePopup.tsx
-- [[UpdatePopup.tsx]] - code - src/components/UpdatePopup.tsx
-- [[UpdatesScreen()]] - code - src/screens/UpdatesScreen.tsx
-- [[UpdatesScreen.tsx]] - code - src/screens/UpdatesScreen.tsx
-- [[apkFile()]] - code - src/data/appUpdate.ts
-- [[appUpdate.ts]] - code - src/data/appUpdate.ts
-- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
-- [[cancelDownload()]] - code - src/data/appUpdate.ts
-- [[checkIsDue()]] - code - src/data/appUpdate.ts
-- [[checkUpdate()]] - code - src/data/appUpdate.ts
-- [[cleanUp()]] - code - src/data/appUpdate.ts
-- [[downloadApk()]] - code - src/data/appUpdate.ts
-- [[firstStep()]] - code - src/components/UpdatePopup.tsx
-- [[freshNow()]] - code - src/data/appUpdate.ts
-- [[freshOf()]] - code - src/data/appUpdate.ts
-- [[fs()]] - code - src/data/appUpdate.ts
-- [[get()_1]] - code - src/data/appUpdate.ts
-- [[getInstaller()]] - code - src/data/appUpdate.ts
-- [[go()_1]] - code - src/components/UpdatePopup.tsx
-- [[installApk()]] - code - src/data/appUpdate.ts
-- [[installerLink()]] - code - src/data/appUpdate.ts
-- [[installerName()]] - code - src/components/UpdatePopup.tsx
-- [[is32()]] - code - src/data/appUpdate.ts
-- [[later()]] - code - src/data/appUpdate.ts
-- [[latestNow()]] - code - src/data/appUpdate.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[mb()]] - code - src/components/UpdatePopup.tsx
-- [[n()]] - code - src/data/appUpdate.ts
-- [[newer()]] - code - src/data/appUpdate.ts
-- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[openInstaller()]] - code - src/data/appUpdate.ts
-- [[parseRelease()]] - code - src/data/appUpdate.ts
-- [[put()]] - code - src/data/appUpdate.ts
-- [[ref_assets_icon_png]] - concept
-- [[ref_expo_constants]] - concept
-- [[ref_expo_intent_launcher]] - concept
-- [[releaseNotes()]] - code - src/data/appUpdate.ts
-- [[setInstaller()]] - code - src/data/appUpdate.ts
-- [[shouldOffer()]] - code - src/data/appUpdate.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[startUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[subs_4]] - code - src/data/appUpdate.ts
-- [[subscribe()_1]] - code - src/data/appUpdate.ts
-- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
-- [[useInstaller()]] - code - src/data/appUpdate.ts
-- [[useUpdate()]] - code - src/data/appUpdate.ts
-- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
+- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
+- [[DotPal]] - code - src/screens/onboarding/kit.tsx
+- [[Dots()]] - code - src/screens/onboarding/kit.tsx
+- [[EASE_IN_OUT]] - code - src/theme/motion.ts
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[H]] - code - src/components/haptics.ts
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[OB]] - code - src/screens/onboarding/kit.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[Preview()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[h()]] - code - src/components/haptics.ts
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[haptics.ts]] - code - src/components/haptics.ts
+- [[hitAt()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
+- [[lum()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[seg()_3]] - code - src/screens/onboarding/LookStep.tsx
+- [[set()_1]] - code - src/components/Slider.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_17]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_18]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_19]] - code - src/screens/onboarding/kit.tsx
+- [[styles_20]] - code - src/screens/onboarding/LookStep.tsx
+- [[styles_21]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[toggle()_3]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,39 +82,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 18 edges to [[_COMMUNITY_Community 9]]
+- 18 edges to [[_COMMUNITY_Community 75]]
+- 17 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 70]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 58]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 77]]
 - 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[UpdatesScreen.tsx]] - degree 46, connects to 13 communities
-- [[showToast()]] - degree 22, connects to 12 communities
-- [[UpdatePopup.tsx]] - degree 54, connects to 10 communities
-- [[appUpdate.ts]] - degree 53, connects to 9 communities
-- [[Sheet()]] - degree 26, connects to 5 communities
+- [[haptics.ts]] - degree 31, connects to 17 communities
+- [[hapticTick()]] - degree 49, connects to 16 communities
+- [[EASE_OUT]] - degree 21, connects to 16 communities
+- [[Onboarding.tsx]] - degree 31, connects to 12 communities
+- [[kit.tsx]] - degree 39, connects to 11 communities

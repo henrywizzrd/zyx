@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
 community: "Community 9"
-location: "L361"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

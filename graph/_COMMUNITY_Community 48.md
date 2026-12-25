@@ -1,51 +1,48 @@
 ---
 type: community
-members: 38
+members: 35
 ---
 
 # Community 48
 
-**Members:** 38 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[dot-onPress()_4]] - code - src/components/PlaylistRows.tsx
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
-- [[GreyBox()]] - code - src/components/kit/Img.tsx
-- [[Image()]] - code - src/components/kit/Img.tsx
-- [[Img.tsx]] - code - src/components/kit/Img.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[PlaylistRowItem]] - code - src/components/PlaylistRows.tsx
-- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
-- [[PlaylistRows.tsx]] - code - src/components/PlaylistRows.tsx
-- [[PostComposer()]] - code - src/components/PostComposer.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[SearchFocus.tsx]] - code - src/components/search/SearchFocus.tsx
-- [[T.tsx]] - code - src/components/T.tsx
-- [[Tab_1]] - code - src/components/ProfileFeed.tsx
-- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
-- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[face()_1]] - code - src/components/T.tsx
-- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[greyOn()]] - code - src/components/kit/Img.tsx
-- [[mono()]] - code - src/theme/skin.ts
-- [[popMode]] - code - src/theme/pop.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[ref_expo_vector_icons]] - concept
-- [[styles_62]] - code - src/components/FollowerStack.tsx
-- [[styles_63]] - code - src/components/kit/Img.tsx
-- [[styles_64]] - code - src/components/PlaylistRows.tsx
-- [[styles_65]] - code - src/components/ProfileFeed.tsx
-- [[styles_66]] - code - src/components/search/SearchFocus.tsx
-- [[styles_67]] - code - src/screens/LiveTabScreen.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[PressScaleCtx]] - code - src/components/pressScale.ts
+- [[TOON_SINK]] - code - src/components/pressScale.ts
+- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[pressScale.ts]] - code - src/components/pressScale.ts
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()_2]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_19]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,91 +52,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 9]]
-- 38 edges to [[_COMMUNITY_Community 4]]
-- 33 edges to [[_COMMUNITY_Community 1]]
-- 25 edges to [[_COMMUNITY_Community 35]]
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 31]]
-- 22 edges to [[_COMMUNITY_Community 56]]
-- 17 edges to [[_COMMUNITY_Community 96]]
-- 17 edges to [[_COMMUNITY_Community 42]]
-- 16 edges to [[_COMMUNITY_Community 10]]
-- 15 edges to [[_COMMUNITY_Community 15]]
-- 15 edges to [[_COMMUNITY_Community 81]]
-- 14 edges to [[_COMMUNITY_Community 46]]
-- 13 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 40]]
-- 12 edges to [[_COMMUNITY_Community 75]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 71]]
-- 10 edges to [[_COMMUNITY_Community 97]]
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 66]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 91]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 142]]
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 111]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 43]]
 - 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[T.tsx]] - degree 131, connects to 67 communities
-- [[ref_expo_vector_icons]] - degree 84, connects to 50 communities
-- [[popMode]] - degree 51, connects to 29 communities
-- [[mono()]] - degree 65, connects to 26 communities
-- [[LiveTabScreen.tsx]] - degree 60, connects to 26 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[Lens.tsx]] - degree 20, connects to 7 communities
+- [[engine.ts]] - degree 14, connects to 5 communities
+- [[ToonBlock.tsx]] - degree 10, connects to 5 communities
+- [[pressScale.ts]] - degree 7, connects to 3 communities

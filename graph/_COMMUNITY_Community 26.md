@@ -1,63 +1,64 @@
 ---
 type: community
-members: 50
+members: 51
 ---
 
 # Community 26
 
-**Members:** 50 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
-- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[bgStats]] - code - src/data/applog.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()_1]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[flushLog()]] - code - src/data/applog.ts
-- [[installAppLog()]] - code - src/data/applog.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[load()]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[log()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[markCrash()]] - code - src/data/applog.ts
-- [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[notify()]] - code - src/data/applog.ts
-- [[open()_7]] - code - src/components/AlexBubble.tsx
-- [[pending_1]] - code - src/data/applog.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[safeJson()]] - code - src/data/applog.ts
-- [[setLogContext()]] - code - src/data/applog.ts
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
-- [[startRaf()]] - code - src/data/applog.ts
-- [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[subs_8]] - code - src/data/applog.ts
-- [[subs_9]] - code - src/debug/vinylFlags.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
-- [[wrap()]] - code - src/data/applog.ts
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_2]] - code - src/screens/VinylPlayer.tsx
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE]] - code - src/screens/VinylPlayer.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerDots()]] - code - src/components/MoreDots.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[bar()_2]] - code - src/components/PlayerIcons.tsx
+- [[build()]] - code - src/theme/effects/discImage.ts
+- [[controls()_1]] - code - src/screens/MinimalPlayer.tsx
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[icon()_1]] - code - src/screens/MinimalPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[mem]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_1]] - code - src/theme/effects/discImage.ts
+- [[ref_shopify_react_native_skia]] - concept
+- [[ring()]] - code - src/screens/VinylPlayer.tsx
+- [[styles_49]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[tri()]] - code - src/components/PlayerIcons.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,82 +68,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 13]]
-- 18 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 61]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 32]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 63]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 6 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 125]]
+- 21 edges to [[_COMMUNITY_Community 3]]
+- 21 edges to [[_COMMUNITY_Community 21]]
+- 18 edges to [[_COMMUNITY_Community 9]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 126]]
+- 4 edges to [[_COMMUNITY_Community 25]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 53]]
 - 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[log()]] - degree 185, connects to 62 communities
-- [[applog.ts]] - degree 125, connects to 58 communities
-- [[vinylFlags.ts]] - degree 19, connects to 6 communities
-- [[AppUpdater.tsx]] - degree 13, connects to 6 communities
-- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
+- [[VinylPlayer.tsx]] - degree 76, connects to 21 communities
+- [[ref_shopify_react_native_skia]] - degree 32, connects to 18 communities
+- [[VinylPlayer]] - degree 24, connects to 5 communities
+- [[PlayerIcons.tsx]] - degree 21, connects to 5 communities
+- [[PlayerDots()]] - degree 12, connects to 5 communities

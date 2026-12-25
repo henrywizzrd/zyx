@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 80"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_80
 ---
 
 # InnerPetal()
@@ -15,4 +15,4 @@ tags:
 - [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
 - [[LayeredFrameView()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_80

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/beta-variant.js"
 type: "code"
-community: "Community 108"
+community: "Community 109"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_109
 ---
 
 # beta-variant.js
@@ -16,4 +16,4 @@ tags:
 - [[j]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_109

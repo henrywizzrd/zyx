@@ -8,63 +8,63 @@ members: 57
 **Members:** 57 nodes
 
 ## Members
-- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
-- [[BR]] - code - src/components/codePlayer/write.ts
-- [[C]] - code - src/components/codePlayer/write.ts
-- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeRow]] - code - src/components/codePlayer/write.ts
-- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
-- [[EIGHTH]] - code - src/components/codePlayer/notes.ts
-- [[EIGHTHS]] - code - src/components/codePlayer/notes.ts
-- [[EVERY]] - code - src/components/codePlayer/notes.ts
-- [[Flying()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[LIFE]] - code - src/components/codePlayer/notes.ts
-- [[Line]] - code - src/components/codePlayer/write.ts
-- [[ONE]] - code - src/components/codePlayer/notes.ts
-- [[Part]] - code - src/components/codePlayer/write.ts
-- [[QUARTER]] - code - src/components/codePlayer/notes.ts
-- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
-- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SIXTEENTHS]] - code - src/components/codePlayer/notes.ts
-- [[SLOTS]] - code - src/components/codePlayer/notes.ts
-- [[SPREAD]] - code - src/components/codePlayer/crt.ts
-- [[TWO]] - code - src/components/codePlayer/notes.ts
-- [[Token]] - code - src/components/codePlayer/write.ts
-- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[c()]] - code - src/components/codePlayer/write.ts
-- [[call()_1]] - code - src/components/codePlayer/write.ts
-- [[camel()]] - code - src/components/codePlayer/write.ts
-- [[cell()]] - code - src/components/codePlayer/write.ts
-- [[cells()]] - code - src/components/codePlayer/write.ts
-- [[close()]] - code - src/components/codePlayer/write.ts
-- [[crt.ts]] - code - src/components/codePlayer/crt.ts
-- [[crtShader()]] - code - src/components/codePlayer/crt.ts
-- [[cut()]] - code - src/components/codePlayer/write.ts
-- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[drop()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[end()_1]] - code - src/components/codePlayer/write.ts
-- [[field()]] - code - src/components/codePlayer/write.ts
-- [[head()]] - code - src/components/codePlayer/notes.ts
-- [[nameOf()_1]] - code - src/components/codePlayer/write.ts
-- [[noteImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[notes.ts]] - code - src/components/codePlayer/notes.ts
-- [[pairs()]] - code - src/components/codePlayer/write.ts
-- [[picture()_1]] - code - src/components/codePlayer/CodeStage.tsx
-- [[row()_1]] - code - src/components/codePlayer/write.ts
-- [[row()_2]] - code - src/components/codePlayer/write.ts
-- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[split()]] - code - src/components/codePlayer/write.ts
-- [[time()]] - code - src/components/codePlayer/write.ts
-- [[typing()]] - code - src/components/codePlayer/write.ts
-- [[up()]] - code - src/components/codePlayer/write.ts
-- [[wordsOf()]] - code - src/components/codePlayer/write.ts
-- [[write.ts]] - code - src/components/codePlayer/write.ts
-- [[writeCode()]] - code - src/components/codePlayer/write.ts
-- [[writeInfo()]] - code - src/components/codePlayer/write.ts
+- [[dot-run()]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[ArtistPage]] - code - src/nav/Nav.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
+- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
+- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[Handlers]] - code - src/screens/CollectionScreen.tsx
+- [[Info]] - code - src/screens/CollectionScreen.tsx
+- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
+- [[Nav.tsx]] - code - src/nav/Nav.tsx
+- [[NavContext]] - code - src/nav/Nav.tsx
+- [[NavProvider()]] - code - src/nav/Nav.tsx
+- [[NavValue]] - code - src/nav/Nav.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[Row]] - code - src/screens/CollectionScreen.tsx
+- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[Song]] - code - src/data/songOrder.ts
+- [[SongOrder]] - code - src/data/songOrder.ts
+- [[SongRow]] - code - src/screens/CollectionScreen.tsx
+- [[StackContext]] - code - src/nav/Nav.tsx
+- [[Translate]] - code - src/i18n/index.ts
+- [[UserPage]] - code - src/nav/Nav.tsx
+- [[ZyxList]] - code - src/data/shareLink.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
+- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()]] - code - src/data/images.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
+- [[openMore()]] - code - src/screens/CollectionScreen.tsx
+- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[popRow()]] - code - src/theme/pop.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
+- [[roundGlass()_1]] - code - src/screens/CollectionScreen.tsx
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[sheet()_1]] - code - src/components/useSongMenu.ts
+- [[songOrder.ts]] - code - src/data/songOrder.ts
+- [[sortSongs()]] - code - src/data/songOrder.ts
+- [[styles_43]] - code - src/screens/CollectionScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
+- [[zyxListIn()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,21 +74,60 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 73]]
+- 38 edges to [[_COMMUNITY_Community 7]]
+- 25 edges to [[_COMMUNITY_Community 10]]
+- 24 edges to [[_COMMUNITY_Community 6]]
+- 24 edges to [[_COMMUNITY_Community 2]]
+- 18 edges to [[_COMMUNITY_Community 41]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 59]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 74]]
+- 11 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 52]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 155]]
+- 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 36, connects to 10 communities
-- [[CodeStage()]] - degree 11, connects to 4 communities
-- [[writeCode()]] - degree 10, connects to 2 communities
-- [[writeInfo()]] - degree 7, connects to 2 communities
-- [[write.ts]] - degree 22, connects to 1 community
+- [[CollectionScreen.tsx]] - degree 154, connects to 37 communities
+- [[Nav.tsx]] - degree 58, connects to 20 communities
+- [[CollectionScreen()]] - degree 72, connects to 19 communities
+- [[useSongMenu.ts]] - degree 23, connects to 14 communities
+- [[MoreDots.tsx]] - degree 21, connects to 12 communities

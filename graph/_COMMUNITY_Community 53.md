@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 53
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-onPress()_5]] - code - src/components/kit/Popup.tsx
-- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
-- [[Box]] - code - src/components/LibraryView.tsx
-- [[Btn_1]] - code - src/components/kit/Popup.tsx
-- [[Cell()_3]] - code - src/components/LibraryView.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
-- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
-- [[Piece()_1]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[PopSwitch()]] - code - src/components/kit/Popup.tsx
-- [[PopWords()]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
-- [[SPRING_6]] - code - src/components/kit/Popup.tsx
-- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
-- [[Sort_1]] - code - src/components/LibraryView.tsx
-- [[Tick()]] - code - src/components/kit/Popup.tsx
-- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
-- [[ViewItem]] - code - src/components/LibraryView.tsx
-- [[WordsRow()]] - code - src/components/ActionSheet.tsx
-- [[clear()_2]] - code - src/components/kit/Popup.tsx
-- [[clock()_1]] - code - src/components/kit/SleepRuler.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[place()_1]] - code - src/components/LibraryView.tsx
-- [[side()]] - code - src/screens/LibraryScreen.tsx
-- [[styles_72]] - code - src/components/kit/Popup.tsx
-- [[styles_73]] - code - src/components/LibraryView.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_4]] - code - src/theme/grayCover.ts
+- [[TOON_LIKED]] - code - src/theme/toonCover.ts
+- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
+- [[ToonFace]] - code - src/theme/toonCover.ts
+- [[build()_1]] - code - src/theme/coverTint.ts
+- [[cache_4]] - code - src/theme/grayCover.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[draw()_1]] - code - src/theme/grayCover.ts
+- [[f()_5]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[hex()_1]] - code - src/theme/coverTint.ts
+- [[hex()_2]] - code - src/theme/toonCover.ts
+- [[hsl()]] - code - src/theme/coverTint.ts
+- [[jobs_1]] - code - src/theme/toonCover.ts
+- [[known()]] - code - src/theme/toonCover.ts
+- [[line_2]] - code - src/theme/toonCover.ts
+- [[lum()_3]] - code - src/theme/toonCover.ts
+- [[mem_1]] - code - src/theme/toonCover.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[read()_1]] - code - src/theme/toonCover.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_25]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_2]] - code - src/theme/coverTint.ts
+- [[toRgb()_1]] - code - src/theme/toonCover.ts
+- [[toonCover.ts]] - code - src/theme/toonCover.ts
+- [[toonFace()]] - code - src/theme/toonCover.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,38 +49,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 4]]
-- 17 edges to [[_COMMUNITY_Community 28]]
-- 17 edges to [[_COMMUNITY_Community 57]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 64, connects to 24 communities
-- [[SleepRuler.tsx]] - degree 19, connects to 10 communities
-- [[LibraryView.tsx]] - degree 23, connects to 9 communities
-- [[Piece()_1]] - degree 14, connects to 7 communities
-- [[PopRow()_1]] - degree 16, connects to 6 communities
+- [[coverTint.ts]] - degree 26, connects to 10 communities
+- [[toonCover.ts]] - degree 24, connects to 9 communities
+- [[thumbCandidates()]] - degree 12, connects to 5 communities
+- [[grayCover.ts]] - degree 12, connects to 5 communities
+- [[read()_1]] - degree 7, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 100"
+community: "Community 14"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_14
 ---
 
 # GenresStep()
@@ -20,12 +20,12 @@ tags:
 - [[Pill()]] - `calls` [EXTRACTED]
 - [[PopButton()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[hitAt()]] - `contains` [EXTRACTED]
+- [[hitAt()_1]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[onEnd()]] - `contains` [EXTRACTED]
 - [[onGrant()]] - `contains` [EXTRACTED]
 - [[onMove()]] - `contains` [EXTRACTED]
 - [[rows()_1]] - `calls` [EXTRACTED]
-- [[toggle()_1]] - `contains` [EXTRACTED]
+- [[toggle()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 13"
+community: "Community 114"
 location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_114
 ---
 
 # kvGet()
@@ -60,7 +60,7 @@ tags:
 - [[engine.ts]] - `imports` [EXTRACTED]
 - [[fetchByPathfinder()]] - `calls` [EXTRACTED]
 - [[frames.ts]] - `imports` [EXTRACTED]
-- [[get()_1]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
 - [[getAbout()]] - `calls` [EXTRACTED]
 - [[getGlassEngine()]] - `calls` [EXTRACTED]
 - [[getOnlyDownloaded()]] - `calls` [EXTRACTED]
@@ -71,16 +71,16 @@ tags:
 - [[importMissing.ts]] - `imports` [EXTRACTED]
 - [[isStudent()]] - `calls` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
-- [[known()_1]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
 - [[load()_5]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 - [[noteJank()]] - `calls` [EXTRACTED]
 - [[ownedFrames()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `imports` [EXTRACTED]
-- [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[pickMessage()]] - `calls` [EXTRACTED]
 - [[picked]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
@@ -117,4 +117,4 @@ tags:
 - [[webInfo()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_114

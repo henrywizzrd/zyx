@@ -18,7 +18,7 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[coverKey()]] - `calls` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[fs()_1]] - `calls` [EXTRACTED]
+- [[fs()_3]] - `calls` [EXTRACTED]
 - [[knownCovers()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_3

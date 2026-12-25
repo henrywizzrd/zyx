@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeTransition.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_117
 ---
 
 # ThemeTransition.tsx
@@ -15,7 +15,7 @@ tags:
 - [[Ctx]] - `contains` [EXTRACTED]
 - [[EFFECT_OF]] - `contains` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
-- [[Point_1]] - `contains` [EXTRACTED]
+- [[Point]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Shot]] - `contains` [EXTRACTED]
 - [[ThemeEffect]] - `imports` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeTransition()]] - `contains` [EXTRACTED]
-- [[TransitionContext_1]] - `contains` [EXTRACTED]
+- [[TransitionContext]] - `contains` [EXTRACTED]
 - [[loadSkiaImage()]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useThemeTransition()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_117

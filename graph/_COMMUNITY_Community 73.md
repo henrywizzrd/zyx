@@ -1,38 +1,36 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # Community 73
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Caret()]] - code - src/screens/CodePlayer.tsx
-- [[CodePlayer.tsx]] - code - src/screens/CodePlayer.tsx
-- [[EASE_2]] - code - src/screens/CodePlayer.tsx
-- [[FX_NAME]] - code - src/screens/CodePlayer.tsx
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Mono()_1]] - code - src/screens/CodePlayer.tsx
-- [[Prompt()]] - code - src/screens/CodePlayer.tsx
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[TabId]] - code - src/screens/CodePlayer.tsx
-- [[Terminal()]] - code - src/screens/CodePlayer.tsx
-- [[TimeBar()]] - code - src/screens/CodePlayer.tsx
-- [[cache_6]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[cmd()]] - code - src/screens/CodePlayer.tsx
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight_2]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[mm()]] - code - src/screens/CodePlayer.tsx
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[partAt()]] - code - src/components/codePlayer/write.ts
-- [[read()_2]] - code - src/screens/CodePlayer.tsx
-- [[styles_86]] - code - src/screens/CodePlayer.tsx
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[dot-say()]] - code - src/components/deck/Scale.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[Marks_1]] - code - src/components/deck/Scale.tsx
+- [[Piece]] - code - src/components/deck/Scale.tsx
+- [[Scale()]] - code - src/components/deck/Scale.tsx
+- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
+- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
+- [[bar()_3]] - code - src/components/deck/look.ts
+- [[clean()_2]] - code - src/components/deck/Scale.tsx
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[drop()_2]] - code - src/components/deck/Scale.tsx
+- [[end()_4]] - code - src/components/deck/Scale.tsx
+- [[f()_6]] - code - src/components/deck/look.ts
+- [[hsl()_1]] - code - src/components/deck/look.ts
+- [[hueOf()]] - code - src/components/deck/look.ts
+- [[live()]] - code - src/components/deck/Scale.tsx
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[styles_94]] - code - src/components/deck/Scale.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,35 +40,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 9]]
 - 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[CodePlayer.tsx]] - degree 55, connects to 15 communities
-- [[lyrics.ts]] - degree 27, connects to 12 communities
-- [[Terminal()]] - degree 16, connects to 5 communities
-- [[fetchLyrics()]] - degree 9, connects to 3 communities
-- [[Mono()_1]] - degree 7, connects to 2 communities
+- [[look.ts]] - degree 21, connects to 10 communities
+- [[Scale.tsx]] - degree 21, connects to 9 communities
+- [[DeckLook]] - degree 8, connects to 5 communities
+- [[Scale()]] - degree 11, connects to 2 communities
+- [[deckLook()]] - degree 10, connects to 1 community

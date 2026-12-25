@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/app-source.js"
 type: "code"
-community: "Community 93"
+community: "Community 86"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_86
 ---
 
 # source()
@@ -16,4 +16,4 @@ tags:
 - [[app-update.test.js]] - `imports` [EXTRACTED]
 - [[entry()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_86

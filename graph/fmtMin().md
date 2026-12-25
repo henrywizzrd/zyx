@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 130"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_130
 ---
 
 # fmtMin()
 
 ## Connections
 - [[MuseumScreen()]] - `contains` [EXTRACTED]
-- [[cell()_1]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_130

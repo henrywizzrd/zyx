@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 150
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,13 @@ members: 1
 TABLE source_file, type FROM #community/Community_150
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+
+## Top bridge nodes
+- [[rangeDownload.ts]] - degree 6, connects to 3 communities
+- [[rangeDownload()]] - degree 5, connects to 1 community
+- [[fs()]] - degree 3, connects to 1 community

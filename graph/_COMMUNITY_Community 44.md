@@ -1,53 +1,51 @@
 ---
 type: community
-members: 40
+members: 38
 ---
 
 # Community 44
 
-**Members:** 40 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[LyricsProps]] - code - src/components/LyricsView.tsx
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_8]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[Row]] - code - src/components/LyricsView.tsx
-- [[SPRING_4]] - code - src/components/QueueSheet.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_57]] - code - src/components/LyricsView.tsx
-- [[styles_58]] - code - src/components/QueueSheet.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[useInk()]] - code - src/components/LyricsView.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[LOOK_NAME]] - code - src/player/looks.ts
+- [[LabStamp()]] - code - src/components/LabStamp.tsx
+- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
+- [[LookCard()]] - code - src/components/SettingsLook.tsx
+- [[PLAYER_LOOKS]] - code - src/player/looks.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[SIDEWAYS]] - code - src/player/looks.ts
+- [[STAMP_1]] - code - src/components/LabStamp.tsx
+- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
+- [[Stamp]] - code - src/components/LabStamp.tsx
+- [[ThemeT]] - code - src/components/SettingsLook.tsx
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[iconTile()_1]] - code - src/screens/AppIconScreen.tsx
+- [[lookOf()]] - code - src/player/looks.ts
+- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[lookSkin()]] - code - src/components/SettingsLook.tsx
+- [[looks.ts]] - code - src/player/looks.ts
+- [[nameOf()_4]] - code - src/screens/AppIconScreen.tsx
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[pick()_4]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[styles_69]] - code - src/components/LabStamp.tsx
+- [[styles_70]] - code - src/components/SettingsLook.tsx
+- [[styles_71]] - code - src/screens/AppIconScreen.tsx
+- [[two()]] - code - src/components/LabStamp.tsx
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[variant.ts]] - code - src/data/variant.ts
+- [[when()]] - code - src/components/LabStamp.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,51 +55,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 36 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[QueueSheet.tsx]] - degree 62, connects to 24 communities
-- [[LyricsView.tsx]] - degree 53, connects to 20 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 12 communities
-- [[LyricsViewInner()]] - degree 23, connects to 7 communities
-- [[playClock]] - degree 8, connects to 7 communities
+- [[AppIconScreen.tsx]] - degree 38, connects to 12 communities
+- [[SettingsLook.tsx]] - degree 42, connects to 10 communities
+- [[LabStamp.tsx]] - degree 16, connects to 7 communities
+- [[LookCard()]] - degree 14, connects to 4 communities
+- [[variant.ts]] - degree 8, connects to 4 communities

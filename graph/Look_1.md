@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/TicketPost.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 46"
-location: "L22"
+community: "Community 4"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_4
 ---
 
 # Look
 
 ## Connections
-- [[TicketPost.tsx]] - `contains` [EXTRACTED]
+- [[LookArt.tsx]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_4

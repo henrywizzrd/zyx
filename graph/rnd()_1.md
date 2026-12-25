@@ -1,17 +1,18 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 19"
-location: "L29"
+community: "Community 13"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_13
 ---
 
 # rnd()
 
 ## Connections
-- [[buildPlaces()]] - `contains` [EXTRACTED]
+- [[galaxyUniforms()]] - `calls` [EXTRACTED]
+- [[sceneMath.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_13

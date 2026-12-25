@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 22"
-location: "L110"
+community: "Community 137"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_137
 ---
 
 # end()
 
 ## Connections
-- [[writeCode()]] - `contains` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_137

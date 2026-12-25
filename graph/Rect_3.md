@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/gridLayout.ts"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 89"
-location: "L15"
+community: "Community 78"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_78
 ---
 
 # Rect
 
 ## Connections
-- [[gridLayout.ts]] - `contains` [EXTRACTED]
+- [[useDraggable.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_78

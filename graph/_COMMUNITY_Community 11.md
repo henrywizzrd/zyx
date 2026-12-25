@@ -93,9 +93,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
 - [[frameLayers.ts]] - degree 83, connects to 3 communities

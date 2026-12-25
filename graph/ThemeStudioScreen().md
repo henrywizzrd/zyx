@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 0"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_0
 ---
 
 # ThemeStudioScreen()
@@ -17,7 +17,7 @@ tags:
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[GlassPane()]] - `calls` [EXTRACTED]
 - [[HomeArt]] - `calls` [EXTRACTED]
-- [[Label()_1]] - `calls` [EXTRACTED]
+- [[Label()]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[deleteAppFile()_1]] - `indirect_call` [INFERRED]
 - [[lookKey()]] - `calls` [EXTRACTED]
 - [[lookOfTheme()]] - `calls` [EXTRACTED]
-- [[nameOf()_3]] - `contains` [EXTRACTED]
+- [[nameOf()]] - `contains` [EXTRACTED]
 - [[pickBg()]] - `contains` [EXTRACTED]
 - [[use()]] - `contains` [EXTRACTED]
 - [[useBlurPick()]] - `calls` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[assert_3]] - code - scripts/test/song-order.test.js
+- [[fs_7]] - code - scripts/test/song-order.test.js
+- [[list]] - code - scripts/test/song-order.test.js
+- [[mod_3]] - code - scripts/test/song-order.test.js
+- [[names()]] - code - scripts/test/song-order.test.js
+- [[path_4]] - code - scripts/test/song-order.test.js
+- [[ref_typescript]] - concept
+- [[song-order.test.js]] - code - scripts/test/song-order.test.js
+- [[src_4]] - code - scripts/test/song-order.test.js
+- [[test_3]] - code - scripts/test/song-order.test.js
+- [[ts_3]] - code - scripts/test/song-order.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 4 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[ref_typescript]] - degree 5, connects to 4 communities
+- [[song-order.test.js]] - degree 14, connects to 3 communities
