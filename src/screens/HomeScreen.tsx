@@ -16,6 +16,7 @@ import { FollowRow } from '../components/feed/FollowRow';
 import { RoomsPanel } from '../components/RoomsPanel';
 import { HOME_TAB_ORDER, HomeBento } from '../components/HomeBento';
 import { HomeSwitcher } from '../components/HomeSwitcher';
+import { LabStamp } from '../components/LabStamp';
 import { MomentsSection } from '../components/MomentsSection';
 import { EditHome } from '../components/HomeMini';
 import { MediaCard } from '../components/kit/MediaCard';
@@ -1070,7 +1071,7 @@ export function HomeScreen() {
           </Animated.View>
         }
       />
-      <TabHeader top={pad.top + 2} center={<View />} right={<StreakAvatar badge={false} />} />
+      <TabHeader top={pad.top + 2} center={<View />} right={<LabStamp><StreakAvatar badge={false} /></LabStamp>} />
       </View>
     );
   }
@@ -1135,7 +1136,7 @@ export function HomeScreen() {
       {bubbleOn && <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} width={winW - 32} onHeight={setBubbleH} />}
       <Prof id="Home.bar">{pill}</Prof>
       {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
-      <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar badge={false} />} />
+      <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<LabStamp><StreakAvatar badge={false} /></LabStamp>} />
     </View>
   );
 }
