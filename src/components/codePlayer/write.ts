@@ -9,7 +9,7 @@
 export type Token = [text: string, color: string];
 // t: when its first letter is typed, d: how long the typing takes, lv: how deep it is indented, w: letters (cells) wide,
 // top: the row its part starts on, sung: a line of the song (the others are the brackets around it),
-// fly: only music follows this row, notes rise from its end between these two times
+// fly: only music follows this row, a picture moves between these two times (CodeStage, Scene)
 export type CodeRow = { lv: number; tokens: Token[]; sung: boolean; t: number; d: number; w: number; top: number; fly?: [from: number, to: number] };
 type Line = { t: number; text: string };
 
@@ -183,7 +183,7 @@ export function writeInfo(x: { title: string; artist: string; album?: string; du
   row(0, [['export function ', KEY], [nameOf(x.title), C[1]], ['()', BR[0]], [' {', BR[0]]]);
   row(1, [['while ', KEY], ['(', BR[1]], ['song', C[4]], ['.', DOT], ['isPlaying', C[3]], [')', BR[1]], [' {', BR[1]]]);
   row(2, [['listen', C[1]], ['(', BR[2]], ['song', C[4]], [')', BR[2]], [';', DOT]]);
-  // the song itself: notes until it ends, then the brackets close
+  // the song itself: a galaxy until it ends, then the brackets close
   const last = rows[rows.length - 1];
   const from = last.t + last.d + 0.5;
   t = Math.max(from + 0.5, x.duration > 0 ? x.duration - 0.6 : 1e7);

@@ -2,7 +2,7 @@
 //  - on top the open files: this song with its cover as the file's icon, the songs around it in the queue beside it (tap =
 //    play it); under them the path: artist › song › the part being sung
 //  - the lyrics type themselves as code on a curved old television (components/codePlayer). A song without timed lyrics
-//    shows what the app knows about it, then music notes; so does any stretch without singing; lyrics without times are listed as text
+//    shows what the app knows about it, then a galaxy of characters; a stretch without singing gets a tidal wave; lyrics without times are listed as text
 //  - a tap brings up a terminal like the one in a code editor: the controls and the time as commands, the queue and the
 //    audio modes as tabs. It leaves by itself while a song plays
 //  - pull down on the television to close; sideways the terminal stands on the right

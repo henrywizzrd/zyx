@@ -9,6 +9,7 @@ import { GlassScroll } from '../components/glass/scrollContext';
 import { checkNetwork, useBackOnline, useOffline } from '../data/net';
 import { getKept, keep } from '../data/keptCollections';
 import { batchOf, cancelBatch, downloadAll, downloadProgress, downloadState, isDownloaded, removeAll, setOnlyDownloaded, useDownloadVersion, useOnlyDownloaded, type DownloadState } from '../data/downloads';
+import { sortSongs, type SongOrder } from '../data/songOrder';
 import Svg, { Circle } from 'react-native-svg';
 import { Stagger } from '../components/Stagger';
 import { loadTrendingSummed, parseTrendingId } from '../data/trending';
@@ -28,7 +29,7 @@ import { useSongMenu } from '../components/useSongMenu';
 import { SheetAction, useActionSheet } from '../components/ActionSheet';
 import { SmartImage } from '../components/Cover';
 import { CollectionPage, useNav } from '../nav/Nav';
-import { Translate, useT } from '../i18n';
+import { type StringKey, Translate, useT } from '../i18n';
 import { useAnimatedBack, useEntered } from '../nav/SwipeBack';
 import type { Track } from '../data/mock';
 import type { Collection } from '../music/ytmusic';
@@ -51,7 +52,8 @@ import { RowDots } from '../components/MoreDots';
 import { linkForMyPlaylist, sharedLink, ytLink } from '../data/shareLink';
 import { popMode, popRow, popThumb, POP_ACCENTS } from '../theme/pop';
 
-type Row = Track & { position?: number };
+type Row = Track & { position?: number; addedAt?: number };
+const SORT_ICON = { own: 'hand-left-outline', new: 'arrow-up-outline', old: 'arrow-down-outline', az: 'text-outline' } as const;
 const DL_GREEN = '#34C759'; // xanh lá kiểu iOS: cả danh sách đã tải về máy
 type Info = { title: string; subtitle: string; thumb?: string; owner?: Collection['owner']; description?: string; cover?: string };
 
@@ -115,22 +117,37 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const offlineNow = useOffline();
   const onlyDl = useOnlyDownloaded() || offlineNow;
   const dlVer = useDownloadVersion();
-  // A–Z button: show (and play) the songs sorted by title; remembered per playlist. Off = the playlist's own order
-  const sortKey = `colSortAz:${page.source}:${page.id}`;
-  const [az, setAz] = useState(() => kvGet<boolean>(sortKey) === true);
-  const toggleAz = () => {
-    const next = !az;
-    setAz(next);
-    kvSet(sortKey, next);
-  };
+  // Sort button: opens a menu; what is picked is how the songs are shown and played, remembered per list
+  // (data/songOrder.ts). Lists from YouTube have no time of adding, Liked Songs and Downloaded keep the newest on top
+  const newestFirst = page.source === 'liked' || page.source === 'downloads';
+  const orders: SongOrder[] = newestFirst ? ['new', 'old', 'az'] : page.source === 'local' ? ['own', 'new', 'old', 'az'] : ['own', 'az'];
+  const sortKey = `colSort:${page.source}:${page.id}`;
+  const [order, setOrder] = useState<SongOrder>(() => {
+    const kept = kvGet<SongOrder>(sortKey) ?? (kvGet<boolean>(`colSortAz:${page.source}:${page.id}`) === true ? 'az' : orders[0]); // before 26/12: only A–Z, on or off
+    return orders.includes(kept) ? kept : orders[0];
+  });
+  const sorted = order !== orders[0];
+  const openSort = () =>
+    sheet.openActions(
+      { title: t('col.sortTitle'), subtitle: info.title, frost: true },
+      orders.map((o) => ({
+        label: t(`col.sort.${o}` as StringKey),
+        icon: o === order ? 'checkmark-circle' : SORT_ICON[o],
+        on: o === order,
+        run: () => {
+          setOrder(o);
+          kvSet(sortKey, o);
+        },
+      }))
+    );
   // 20/12: the search field of the page (title or artist); what it finds is what the page shows and plays
   const [q, setQ] = useState('');
   const rows = useMemo(() => {
     const dl = onlyDl ? allRows.filter((r) => isDownloaded(r.id)) : allRows;
     const needle = q.trim().toLowerCase();
     const shown = needle ? dl.filter((r) => r.title.toLowerCase().includes(needle) || r.artist.toLowerCase().includes(needle)) : dl;
-    return az ? [...shown].sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: 'base', numeric: true })) : shown;
-  }, [allRows, onlyDl, dlVer, az, q]); // eslint-disable-line react-hooks/exhaustive-deps
+    return sortSongs(shown, order, newestFirst);
+  }, [allRows, onlyDl, dlVer, order, newestFirst, q]); // eslint-disable-line react-hooks/exhaustive-deps
   // Nút tải cả danh sách (bên phải nút Phát): xanh lá khi mọi bài đã tải; đang tải thì hiện số bài đã xong / tổng
   const dlKey = `${page.source}:${page.id}`;
   const batch = batchOf(dlKey);
@@ -465,8 +482,8 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             </Tap>
           )}
         </View>
-        <Tap kind="button" radius={20} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[styles.round40, chipSkin(az), { borderRadius: flat ? 13 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
-          {() => <>{toon ? <ToonFill radius={20} snow={0} edge={4} /> : null}<Ionicons name={mat && az ? 'checkmark' : 'swap-vertical'} size={19} color={az ? accentText : text} /></>}
+        <Tap kind="button" radius={20} shadow="fill" haptic="light" onPress={openSort} disabled={!allRows.length} accessibilityLabel={`${t('col.sortTitle')}: ${t(`col.sort.${order}` as StringKey)}`} accessibilityState={{ selected: sorted }} style={[styles.round40, chipSkin(sorted), { borderRadius: flat ? 13 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
+          {() => <>{toon ? <ToonFill radius={20} snow={0} edge={4} /> : null}<Ionicons name={mat && sorted ? 'checkmark' : 'swap-vertical'} size={19} color={sorted ? accentText : text} /></>}
         </Tap>
         {/* Download the whole list: not yet → arrow; running → spinner (tap to stop); all in → green (tap to remove) */}
         <Tap kind="button" radius={20} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={batch ? `${t('col.dlStop')} ${batch.done + batch.failed}/${batch.total}` : t(allDl ? 'col.dlDone' : 'col.dlAll')} style={[styles.round40, chipSkin(allDl), { borderRadius: flat ? 13 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
@@ -505,16 +522,16 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           radius={ROUND_R}
           shadow="fill"
           haptic="light"
-          onPress={toggleAz}
+          onPress={openSort}
           disabled={!allRows.length}
-          accessibilityLabel={t('col.sortAz')}
-          accessibilityState={{ selected: az }}
+          accessibilityLabel={`${t('col.sortTitle')}: ${t(`col.sort.${order}` as StringKey)}`}
+          accessibilityState={{ selected: sorted }}
           style={[styles.roundBtn, { borderRadius: ROUND_R }, gs, { opacity: allRows.length ? 1 : 0.4 }]}
         >
           {(p) => (
             <>
               {roundGlass(p)}
-              <Text style={{ color: az ? accentText : text, fontSize: 14, fontWeight: popMode.on ? '800' : '700', letterSpacing: -0.3 }}>A–Z</Text>
+              <Ionicons name="swap-vertical" size={20} color={sorted ? accentText : text} />
             </>
           )}
         </Tap>
@@ -764,7 +781,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 
   // User playlist: hold a song and drag it up/down to reorder. Only the rows near the screen are mounted
   // (Reorderable windowed, 30/11), so long playlists can be reordered too; above REORDER_MAX the plain list is kept.
-  // A–Z uses this same list with dragging off (10/12): switching to another list on each press re-mounted everything,
+  // A sorted list uses this same list with dragging off (10/12): switching to another list on each press re-mounted everything,
   // which flashed and jumped back to the top; here the rows slide to their new places and the scroll stays put
   if ((local || page.source === 'liked') && rows.length > 0 && rows.length <= REORDER_MAX) {
     // ids stay the same across a reorder (track id + nth copy of it), so rows don't re-mount when the order is saved
@@ -783,7 +800,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           <Reorderable
             key={`reorder:${Math.round(width)}`}
             data={items}
-            enabled={!az}
+            enabled={!sorted}
             columns={1}
             cellWidth={width - 2 * (pad.left + 16)}
             gapX={0}
@@ -793,7 +810,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             settled={entered}
             renderItem={(it) => (
               <View style={popMode.on || skinMode.id === 'material' || isMinimal() ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
-                <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={az} />
+                <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={sorted} />
               </View>
             )}
             onReorder={(ids) => (local ? reorderPlaylist(page.id, ids.map((id) => posOf.get(id)!)) : reorderLiked(ids.map((id) => trackOf.get(id)!)))}

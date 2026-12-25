@@ -6,14 +6,15 @@
 // the typing run on the UI thread; React draws again only when a new row starts.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { PixelRatio, Platform, StyleSheet } from 'react-native';
-import { BlurMask, BlurStyle, Canvas, Group, Image as SkImage, LinearGradient, Paint, Rect, RuntimeShader, Skia, vec, type SkImage as Img, type SkTypefaceFontProvider } from '@shopify/react-native-skia';
+import { BlurMask, Canvas, Group, Image as SkImage, ImageShader, LinearGradient, Paint, Rect, RuntimeShader, Shader, Skia, vec, type SkImage as Img, type SkTypefaceFontProvider } from '@shopify/react-native-skia';
 import { useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { log } from '../../data/applog';
 import { getLiveRate } from '../../player/fxEngine';
 import { playClock } from '../../player/PlayerProvider';
 import { crtShader, SPREAD } from './crt';
-import { EVERY, LIFE, SLOTS } from './notes';
+import { CHARS, COLS, galaxyShader, glyphShader, GX, GY, ROWS, waveShader } from './sceneShaders';
+import { flash, galaxyUniforms, shake, waveUniforms } from './sceneMath';
 import { type CodeRow, type Token } from './write';
 
 export const CODE_FONT = 'ZyxCode';
@@ -28,7 +29,7 @@ const CURSOR = ['#FFD84A', '#FF9C8A', '#F4F7FF', '#7CF5B4', '#8FD3FF'];
 const RAD = Math.PI / 180;
 
 type RowImage = { plain: Img; glow: Img; w: number; code: number; xs: number[] }; // code: where the code starts in the picture, xs: where each letter ends
-type Data = { t: number[]; d: number[]; lv: number[]; w: number[]; stay: boolean[]; card: boolean; top: number[] }; // stay: the camera rests on this row, card: a song without lyrics
+type Data = { t: number[]; d: number[]; lv: number[]; w: number[]; stay: boolean[]; card: boolean; top: number[]; from: number[]; to: number[] }; // stay: the camera rests on this row, card: a song without lyrics, from / to: when only music follows it
 type Clock = { t: number; at: number; playing: boolean; rate: number };
 
 function drawTokens(fonts: SkTypefaceFontProvider, tokens: Token[], size: number, glow: boolean) {
@@ -54,22 +55,16 @@ function picture(w: number, h: number, paint: (c: ReturnType<NonNullable<ReturnT
   s.dispose();
   return img;
 }
-// one note with its glow, twice as large as it is shown at its smallest so it stays sharp close up
-const NOTE = 64;
-function noteImage(shape: string[], color: string): Img | null {
-  const paths = shape.map((d) => Skia.Path.MakeFromSVGString(d)).filter((p) => !!p);
-  return picture(NOTE * 1.6, NOTE * 1.6, (c) => {
-    c.scale(1.6, 1.6);
-    c.translate(NOTE / 2, NOTE / 2);
-    const paint = Skia.Paint();
-    paint.setAntiAlias(true);
-    paint.setColor(Skia.Color(color));
-    const glow = paint.copy();
-    glow.setAlphaf(0.55);
-    glow.setMaskFilter(Skia.MaskFilter.MakeBlur(BlurStyle.Normal, 5, true));
-    paths.forEach((p) => c.drawPath(p, glow));
-    paths.forEach((p) => c.drawPath(p, paint));
-  });
+// every character of the pictures side by side, white: the shader colours them
+const LETTER = 1.5; // drawn this much larger than shown at zoom 1
+function strip(fonts: SkTypefaceFontProvider): Img | null {
+  const w = GX * LETTER, h = GY * LETTER;
+  return picture(w * CHARS.length, h, (c) =>
+    CHARS.forEach((ch, i) => {
+      const p = drawTokens(fonts, [[ch, '#FFFFFF']], 11.2 * LETTER, false);
+      p.paint(c, i * w + (w - p.getLongestLine()) / 2, (h - p.getHeight()) / 2);
+    })
+  );
 }
 function rowImage(fonts: SkTypefaceFontProvider, row: CodeRow, i: number): RowImage | null {
   const p = drawTokens(fonts, row.tokens, SIZE, false);
@@ -103,7 +98,7 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
 }) {
   const reduced = useReducedMotion();
   const data = useMemo<Data>(() => ({
-    t: rows.map((r) => r.t), d: rows.map((r) => r.d), lv: rows.map((r) => r.lv), w: rows.map((r) => r.w), stay: rows.map((r) => r.sung || !!r.fly), card: !rows.some((r) => r.sung), top: rows.map((r) => r.top),
+    t: rows.map((r) => r.t), d: rows.map((r) => r.d), lv: rows.map((r) => r.lv), w: rows.map((r) => r.w), stay: rows.map((r) => r.sung || !!r.fly), card: !rows.some((r) => r.sung), top: rows.map((r) => r.top), from: rows.map((r) => r.fly?.[0] ?? -1), to: rows.map((r) => r.fly?.[1] ?? -1),
   }), [rows]);
   const d = useSharedValue<Data>(data);
   const xs = useSharedValue<Record<number, number[]>>({});
@@ -193,9 +188,11 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
         }
       }
       rest = rest * rest * (3 - 2 * rest);
+      // over a stretch of music the line moves up and leaves the screen to the picture
+      const low = D.from[m] >= 0 ? Math.min(H * 2.35, (HH / z1) * 0.23) * rest : 0;
       const roll = (m % 2 ? 6 : -6) * (1 - rest) + Math.sin(t * 0.95 + 1) * 4.5 * rest;
       const turn = (m === i ? (p - 0.5) * -20 : 10) * (1 - rest) + Math.sin(t * 0.7) * 9 * rest;
-      go = [x - CELL * 3.5 - 2.6 * CELL * rest, m * H + H / 2, z1, roll, turn];
+      go = [x - CELL * 3.5 - 2.6 * CELL * rest, m * H + H / 2 + low, z1, roll, turn];
       if (!reduced) {
         go[0] += Math.sin(t * 0.85) * 1.5 * CELL * rest;
         go[1] += Math.sin(t * 1.25) * 7 * rest;
@@ -270,19 +267,20 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
   }, [shown, at, xs]);
   useEffect(() => () => drop([...made.current.values()]), []);
 
-  // the notes over a stretch of music: drawn once each, then only moved
+  // the picture over a stretch of music
   const fly = useMemo(() => {
-    for (let i = at; i >= 0; i--) if (rows[i]?.fly) return i;
+    for (let i = at; i >= Math.max(0, at - 6); i--) if (rows[i]?.fly) return i;
     return -1;
   }, [rows, at]);
-  const wantNotes = fly >= 0;
-  const notes = useMemo(() => (wantNotes ? SLOTS.map((s) => noteImage(s.shape, s.color)) : []), [wantNotes]);
-  useEffect(() => () => void setTimeout(() => notes.forEach((m) => m?.dispose()), 1500), [notes]);
 
   // ---- what moves every frame
+  const jolt = useDerivedValue(() => {
+    const i = cur.value, D = d.value;
+    return reduced || D.card || i < 0 || !(D.from[i] >= 0) ? 0 : shake(time.value - D.from[i], D.to[i] - D.from[i]);
+  });
   const page = useDerivedValue(() => {
     const c = cam.value;
-    return [{ translateX: width / 2 }, { translateY: height / 2 }, { scale: c[2] / SPREAD }, { translateX: -c[0] }, { translateY: -c[1] }];
+    return [{ translateX: width / 2 }, { translateY: height / 2 }, { scale: c[2] / SPREAD }, { translateX: -c[0] }, { translateY: -c[1] - jolt.value }];
   });
   const lit = useDerivedValue(() => [{ translateY: Math.max(0, cur.value) * H }]);
   const cursor = useDerivedValue(() => [{ translateX: head.value[0] + 2 }, { translateY: head.value[1] + 6 }]);
@@ -329,9 +327,9 @@ export function CodeStage({ rows, fonts, active, width, height, area, accent, on
           <BlurMask blur={8} style="solid" respectCTM />
         </Rect>
       </Group>
-      {fly >= 0 && rows[fly]
-        ? notes.map((m, j) => (m ? <Flying key={j} slot={j} image={m} row={fly} lv={rows[fly].lv} w={rows[fly].w} from={rows[fly].fly![0]} to={rows[fly].fly![1]} xs={xs} time={time} still={reduced} /> : null))
-        : null}
+      {fly >= 0 && rows[fly]?.fly ? (
+        <Scene key={fly} fonts={fonts} row={fly} lv={rows[fly].lv} w={rows[fly].w} from={rows[fly].fly![0]} to={rows[fly].fly![1]} galaxy={data.card} xs={xs} time={time} area={area} slow={slow} still={reduced} active={active} />
+      ) : null}
     </Group>
   );
   return (
@@ -376,34 +374,99 @@ function Typed({ i, m, t, d, until, time, dim }: { i: number; m: RowImage; t: nu
   );
 }
 
-// One of the notes that rise from the end of a line while only music plays. Where it is follows from the song's time alone,
-// so it stops when the song is paused and is right after a seek
-function Flying({ slot, image, row, lv, w, from, to, xs, time, still }: {
-  slot: number; image: Img; row: number; lv: number; w: number; from: number; to: number; xs: SharedValue<Record<number, number[]>>; time: SharedValue<number>; still: boolean;
+// The picture that moves while only music plays: the wave, or the galaxy in a song without lyrics. Each frame the small
+// picture (one pixel = one character) is drawn on the CPU, then one rectangle on screen turns it into letters. A phone
+// that cannot keep up draws it every second or third frame
+function Scene({ fonts, row, lv, w, from, to, galaxy, xs, time, area, slow, still, active }: {
+  fonts: SkTypefaceFontProvider; row: number; lv: number; w: number; from: number; to: number; galaxy: boolean;
+  xs: SharedValue<Record<number, number[]>>; time: SharedValue<number>; area: Area; slow: SharedValue<number[]>; still: boolean; active: boolean;
 }) {
-  const { x, size } = SLOTS[slot];
-  const count = SLOTS.length;
-  const age = useDerivedValue(() => {
-    const n = Math.floor((time.value - from) / EVERY);
-    const q = n - ((((n - slot) % count) + count) % count);
-    const born = from + q * EVERY;
-    return q < 0 || born > to ? -1 : time.value - born;
-  });
-  const opacity = useDerivedValue(() => (age.value < 0 || age.value > LIFE ? 0 : Math.min(1, age.value * 5) * Math.min(1, (LIFE - age.value) / 1.2)));
-  const transform = useDerivedValue(() => {
-    const a = Math.max(0, age.value);
+  const [letters] = useState(() => strip(fonts));
+  const [blank] = useState(() => picture(1, 1, () => {}));
+  const [fx] = useState(() => (galaxy ? galaxyShader() : waveShader()));
+  const small = useMemo(() => Skia.Surface.Make(COLS * 2, ROWS), []);
+  const cells = useSharedValue<Img | null>(blank);
+  const old = useSharedValue<Img[]>([]);
+  const box = useSharedValue<number[]>([0, 0, 1, 1, 0]); // left, top, columns, rows, flash
+  const pace = useSharedValue<number[]>([1, 0, 0, 0, 0]); // draw every nth frame, frames so far, seen, late, drawn
+  const last = useSharedValue<number[]>([-1, 0, 0]); // the time and size drawn last: a paused song draws nothing
+  const src = glyphShader();
+
+  const frame = useFrameCallback((info) => {
+    'worklet';
+    const t = time.value - from, len = to - from;
+    if (!small || !fx || t < 0 || t > len) {
+      if (box.value[2] !== 0) box.value = [0, 0, 0, 0, 0];
+      return;
+    }
+    const p = pace.value.slice();
+    p[1]++;
+    p[2]++;
+    if ((info.timeSincePreviousFrame ?? 16) > 25) p[3]++;
+    if (p[2] >= 60) {
+      if (p[3] > 15 && p[0] < 3) p[0]++;
+      p[2] = p[3] = 0;
+    }
+    const W = area.w.value, HH = area.h.value, z = Math.min(W / (CELL * 19), HH / (H * 4)), vh = HH / z;
+    const cols = Math.min(COLS, Math.ceil((W / z / GX) * 1.24)), rows = Math.min(ROWS, Math.ceil(vh / GY) + 2);
     const E = xs.value[row];
     const end = lv * 2 * CELL + (E ? E[E.length - 1] : w * CELL);
-    return [
-      { translateX: end + x + (still ? 0 : Math.sin(a * 2 + slot) * 9) },
-      { translateY: row * H + 4 - (still ? 50 : a * 58) },
-      { rotate: still ? 0 : Math.sin(a * 1.6 + slot * 2) * 0.16 },
-      { scale: size * (0.55 + 0.45 * Math.min(1, a * 3)) },
-    ];
-  });
+    const top = row * H + H / 2 + Math.min(H * 2.35, vh * 0.23) - vh / 2 - GY;
+    box.value = [end - CELL * 6 - (cols * GX) / 2, top, cols, rows, galaxy || still ? 0 : flash(t, len)];
+    const same = last.value[0] === time.value && last.value[1] === cols && last.value[2] === rows;
+    if (!same && p[1] % p[0] === 0) {
+      last.value = [time.value, cols, rows];
+      const o = { t: still && !galaxy ? Math.min(t, len * 0.3) : t, len, now: still ? 8 : time.value, cols, rows, line: (row * H + H - top) / GY, ax: ((cols * GX) / (rows * GY)) * 0.5, still };
+      const paint = Skia.Paint();
+      const shader = fx.makeShader(galaxy ? galaxyUniforms(o) : waveUniforms(o));
+      paint.setShader(shader);
+      small.getCanvas().drawRect(Skia.XYWHRect(0, 0, cols * 2, rows), paint);
+      small.flush();
+      const img = small.makeImageSnapshot();
+      paint.dispose();
+      shader.dispose();
+      const keep = old.value.slice();
+      if (cells.value && cells.value !== blank) keep.push(cells.value);
+      cells.value = img;
+      while (keep.length > 4) keep.shift()!.dispose(); // the screen may still be drawing the last few
+      old.value = keep;
+      p[4]++;
+    }
+    pace.value = p;
+  }, false);
+  useEffect(() => {
+    frame.setActive(active);
+    return () => frame.setActive(false);
+  }, [active, frame]);
+  useEffect(
+    () => () => {
+      const p = pace.value;
+      if (p[4] > 60) log('perf', `code player: ${galaxy ? 'galaxy' : 'wave'} drawn ${p[4]} times in ${p[1]} frames, every ${p[0]} · src/components/codePlayer/CodeStage.tsx (Scene)`);
+      const kept = [...old.value, cells.value];
+      setTimeout(() => {
+        kept.forEach((m) => m?.dispose());
+        letters?.dispose();
+        small?.dispose();
+      }, 1500);
+    },
+    [] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+
+  const transform = useDerivedValue(() => [{ translateX: box.value[0] }, { translateY: box.value[1] }]);
+  // wider than the picture: the flash of the crash has to reach the corners of a page that leans
+  const width = useDerivedValue(() => (box.value[2] ? box.value[2] * GX + 400 : 0));
+  const height = useDerivedValue(() => (box.value[3] ? box.value[3] * GY + 400 : 0));
+  const letter = [(GX * LETTER * RES), Math.ceil(GY * LETTER * RES)];
+  const uniforms = useDerivedValue(() => ({ grid: [box.value[2], box.value[3]], letter, flash: box.value[4] }));
+  if (!src || !fx || !letters || !small) return null;
   return (
-    <Group transform={transform} opacity={opacity}>
-      <SkImage image={image} x={-NOTE / 2} y={-NOTE / 2} width={NOTE} height={NOTE} fit="fill" />
+    <Group transform={transform}>
+      <Rect x={-200} y={-200} width={width} height={height}>
+        <Shader source={src} uniforms={uniforms}>
+          <ImageShader image={cells} />
+          <ImageShader image={letters} />
+        </Shader>
+      </Rect>
     </Group>
   );
 }

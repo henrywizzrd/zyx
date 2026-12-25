@@ -604,14 +604,14 @@ export function removeFromPlaylist(id: string, position: number) {
   changed();
 }
 
-export function getPlaylistTracks(id: string): (Track & { position: number })[] {
+export function getPlaylistTracks(id: string): (Track & { position: number; addedAt: number })[] {
   return safe([], (d) =>
     d
-      .getAllSync<TrackRow & { position: number }>(
-        'SELECT t.*, pt.position FROM playlist_tracks pt JOIN tracks t ON t.id = pt.track_id WHERE pt.playlist_id = ? ORDER BY pt.position',
+      .getAllSync<TrackRow & { position: number; added_at: number }>(
+        'SELECT t.*, pt.position, pt.added_at FROM playlist_tracks pt JOIN tracks t ON t.id = pt.track_id WHERE pt.playlist_id = ? ORDER BY pt.position',
         [id]
       )
-      .map((r) => ({ ...rowToTrack(r), position: r.position }))
+      .map((r) => ({ ...rowToTrack(r), position: r.position, addedAt: r.added_at }))
   );
 }
 

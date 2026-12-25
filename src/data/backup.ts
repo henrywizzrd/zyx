@@ -22,6 +22,11 @@ const MIN_GAP = 90_000;
 // the whole library into text each time. Now: a change to playlists, Liked, saved items or My Collection is sent as
 // before; when only the play history or the theme changed, at most once every 30 minutes, across launches too
 const QUIET_GAP = 30 * 60_000;
+// 26/12: a save that failed was sent again after 90 s, by every phone at once, for as long as the server was down: hours of
+// full libraries on top of what had made it slow. Now each failure in a row waits longer, and phones spread out a little
+const RETRY = [5, 10, 30].map((m) => m * 60_000);
+let fails = 0;
+let retryAt = 0;
 const MARK = (uid: string) => `backup:mark:${uid}`; // what the important parts looked like at the last save (its time = `at`)
 
 // Theme cũng được sao lưu: ThemeProvider đăng ký cách đọc / đặt theme ở đây
@@ -67,7 +72,7 @@ function schedule(now = false) {
     clearTimeout(timer);
     timer = null;
   }
-  const wait = Math.max(now ? 0 : Math.max(8000, MIN_GAP - (Date.now() - lastAt)), quietFor(uid));
+  const wait = Math.max(now ? 0 : Math.max(8000, MIN_GAP - (Date.now() - lastAt)), quietFor(uid), retryAt - Date.now());
   quiet = wait > MIN_GAP;
   timer = setTimeout(() => {
     timer = null;
@@ -100,14 +105,17 @@ async function upload() {
     }
     const { error } = await sb().from('library_backups').upsert({ data, updated_at: new Date().toISOString() }, { onConflict: 'user_id' });
     if (error) throw error;
+    fails = retryAt = 0;
     cacheSet(HASH(me), h);
     cacheSet(MARK(me), mark);
     log('ui', `sao lưu thư viện: ${dump.playlists.length} playlist, ${dump.liked.length} bài thích, ${dump.history.length} lượt nghe (${Math.round(json.length / 1024)}KB, prep ${prep}ms)`);
   } catch (e: any) {
     dirty = true;
+    const gap = RETRY[Math.min(fails++, RETRY.length - 1)] * (1 + Math.random() * 0.3);
+    retryAt = Date.now() + gap;
     const m = String(e?.message ?? e);
     if (m.includes('library_backups')) noTable = true;
-    log('error', `sao lưu thư viện lỗi: ${noTable ? 'server chưa có bảng library_backups (chạy file supabase/008_library_backup.sql)' : m}`);
+    log('error', `sao lưu thư viện lỗi: ${noTable ? 'server chưa có bảng library_backups (chạy file supabase/008_library_backup.sql)' : `${m} · next try in ${Math.round(gap / 60_000)} min · src/data/backup.ts (upload)`}`);
   } finally {
     lastAt = Date.now();
     busy = false;

@@ -53,7 +53,7 @@ export function startNotificationWatch() {
   started = true;
   refreshUnread();
   AppState.addEventListener('change', (s) => s === 'active' && refreshUnread());
-  setInterval(() => AppState.currentState === 'active' && refreshUnread(), 60000);
+  setInterval(() => AppState.currentState === 'active' && refreshUnread(), 5 * 60_000); // 26/12: was every minute, about 20,000 requests a day; opening the app still asks at once
 }
 
 export async function fetchNotifications(lang: 'vi' | 'en'): Promise<Noti[]> {
