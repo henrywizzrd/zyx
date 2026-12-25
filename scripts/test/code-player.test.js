@@ -1,14 +1,14 @@
-// node --test scripts/test/code-lyrics.test.js · a song written as code keeps every word and types in time
+// node --test scripts/test/code-player.test.js · a song written as code keeps every word and types in time
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
 const path = require('path');
 const ts = require('typescript');
 
-const src = fs.readFileSync(path.join(__dirname, '../../src/components/codeLyrics/write.ts'), 'utf8');
+const src = fs.readFileSync(path.join(__dirname, '../../src/components/codePlayer/write.ts'), 'utf8');
 const mod = { exports: {} };
 new Function('module', 'exports', ts.transpileModule(src, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText)(mod, mod.exports);
-const { writeCode, nameOf, wordsOf } = mod.exports;
+const { writeCode, writeInfo, partAt, nameOf, wordsOf } = mod.exports;
 const show = (rows) => rows.map((r) => '  '.repeat(r.lv) + r.tokens.map((t) => t[0]).join('')).join('\n');
 const song = (list, step = 3, at = 8) => list.map((text, i) => (text === '' ? null : { t: at + i * step, text })).filter(Boolean);
 const VERSE = ['đèn phố còn sáng ngoài hiên', 'em xếp cơn mưa thành thuyền', 'gửi về phía cuối con đường', 'nơi anh từng đứng một mình'];
@@ -62,4 +62,15 @@ test('names and empty songs', () => {
   assert.equal(nameOf('24K Magic'), '_24kMagic');
   assert.equal(nameOf('!!!'), 'song');
   assert.equal(writeCode('a', []).rows.length, 0);
+});
+
+test('a song without timed lyrics shows what is known about it', () => {
+  const rows = writeInfo({ title: "Don't Stop", artist: 'A', duration: 0 }, 'No timed lyrics');
+  assert.match(show(rows), /title: 'Don’t Stop',\n  artist: 'A',\n};/);
+  assert.ok(!/duration|album/.test(show(rows)));
+  rows.forEach((r, i) => assert.ok(r.d > 0 && (!i || r.t > rows[i - 1].t)));
+  assert.equal(partAt(rows, 9), '');
+  const sung = writeCode('x', song([...VERSE])).rows;
+  assert.equal(partAt(sung, 0), '');
+  assert.equal(partAt(sung, 4), 'verse1()');
 });

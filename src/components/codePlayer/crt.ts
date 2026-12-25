@@ -1,4 +1,4 @@
-// The curved glass of the code lyrics: an old television. The page is drawn flat and small in the middle of a layer
+// The curved glass of the Code player: an old television. The page is drawn flat and small in the middle of a layer
 // (SPREAD times what is seen, so there is text beyond the edges to bend into view); this shader turns it with the
 // camera, bends it, rounds the tube's edge and adds faint scan lines. No flicker, on purpose.
 import { Skia, type SkRuntimeEffect } from '@shopify/react-native-skia';

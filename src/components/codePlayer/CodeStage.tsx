@@ -1,4 +1,4 @@
-// "Code" lyrics, the picture: the song as a source file typed in time, a camera that follows the letters, and the curved
+// The Code player, the picture: the song as a source file typed in time, a camera that follows the letters, and the curved
 // glass over it (crt.ts). Approved mock 25/12: "ZYX lyric gõ code".
 //
 // Cost: every row is drawn once into a picture on the JS side (row images, below), a few rows ahead of the singing. A
@@ -78,9 +78,10 @@ function rowImage(fonts: SkTypefaceFontProvider, row: CodeRow, i: number): RowIm
 }
 
 export type Area = { x: SharedValue<number>; y: SharedValue<number>; w: SharedValue<number>; h: SharedValue<number> };
-export function CodeStage({ rows, name, fonts, active, width, height, area, accent }: {
-  rows: CodeRow[]; name: string; fonts: SkTypefaceFontProvider; active: boolean; width: number; height: number; area: Area;
-  accent: SharedValue<string>; // the cursor's colour, for the time bar in the terminal
+export function CodeStage({ rows, fonts, active, width, height, area, accent, onRow }: {
+  rows: CodeRow[]; fonts: SkTypefaceFontProvider; active: boolean; width: number; height: number; area: Area;
+  accent: SharedValue<string>; // the cursor's colour, for the tab and the time bar in the terminal
+  onRow: (i: number) => void; // the row being typed
 }) {
   const reduced = useReducedMotion();
   const data = useMemo<Data>(() => ({
@@ -196,7 +197,7 @@ export function CodeStage({ rows, name, fonts, active, width, height, area, acce
   useEffect(
     () => () => {
       const [all, late] = slow.value;
-      if (all > 120) log('perf', `code lyrics: ${all} frames, ${Math.round((late / all) * 100)}% late (over 25 ms) · src/components/codeLyrics/CodeStage.tsx`);
+      if (all > 120) log('perf', `code player: ${all} frames, ${Math.round((late / all) * 100)}% late (over 25 ms) · src/components/codePlayer/CodeStage.tsx`);
     },
     [slow]
   );
@@ -214,6 +215,7 @@ export function CodeStage({ rows, name, fonts, active, width, height, area, acce
     made.current = new Map();
   }
   const at = Math.min(k, rows.length - 1);
+  useEffect(() => onRow(at), [at, onRow]);
   const shown = useMemo(() => {
     const out: { i: number; m: RowImage }[] = [];
     for (let i = Math.max(0, at - BEHIND); i <= Math.min(rows.length - 1, at + AHEAD); i++) {
@@ -237,14 +239,6 @@ export function CodeStage({ rows, name, fonts, active, width, height, area, acce
     xs.value = Object.fromEntries(shown.map(({ i, m }) => [i, m.xs]));
   }, [shown, at, xs]);
   useEffect(() => () => drop([...made.current.values()]), []);
-
-  const tabs = useMemo(() => {
-    const p = drawTokens(fonts, [[`${name}.ts`, '#C9CCD8'], ['    queue.ts', '#7E8294']], 15, false);
-    const q = drawTokens(fonts, [['ZYX  ›  src  ›  ', '#7E8294'], [`${name}.ts`, '#C9CCD8'], ['  ›  ', '#7E8294'], [name, '#F2B84B']], 15, false);
-    const w = Math.max(p.getLongestLine(), q.getLongestLine()) + 4;
-    const img = picture(w, 60, (c) => (p.paint(c, 0, 4), q.paint(c, 0, 34)));
-    return img ? { img, w } : null;
-  }, [fonts, name]);
 
   // ---- what moves every frame
   const page = useDerivedValue(() => {
@@ -288,7 +282,6 @@ export function CodeStage({ rows, name, fonts, active, width, height, area, acce
         const from = Math.max(g.a + 1, at - BEHIND);
         return <Rect key={g.a} x={g.x} y={from * H} width={1.5} height={Math.max(0, Math.min(at, g.b - 1) + 1 - from) * H} color={g === deep ? '#66719F' : '#2B3143'} />;
       })}
-      {tabs && at < BEHIND ? <SkImage image={tabs.img} x={0} y={-84} width={tabs.w} height={60} fit="fill" /> : null}
       {shown.map(({ i, m }) => (
         <Typed key={i} i={i} m={m} t={rows[i].t} d={rows[i].d} until={rows[i + 1]?.t ?? 1e9} time={time} dim={i >= at ? 1 : i >= top ? 0.74 : 0.32} />
       ))}

@@ -147,6 +147,20 @@ export const PlayerArt = React.memo(function PlayerArt({ look, width, ink, paper
       <Path key="tri" d="M47.5 155.5v9l7-4.5z" fill={light ? ink : paper} />, dot(70, 160, 4, mid), dot(86, 160, 3, mid),
       bar(13, 182, 74, 2, low), <Rect key="k" x={50} y={180} width={6} height={6} rx={1} fill={ink} />, ...[20, 40, 60, 80].map((x) => dot(x, 200, 3, mid)),
     ],
+    // a few lines of code, the one place a drawing here has colours of its own: they are what the look is
+    code: () => [
+      <Rect key="bg" x={0} y={0} width={100} height={216} fill="#0A0C11" />, <Rect key="tabs" x={0} y={12} width={100} height={18} fill="#171B25" />,
+      <Rect key="tab" x={0} y={12} width={50} height={18} fill="#0A0C11" />, <Rect key="on" x={0} y={12} width={50} height={1.6} fill="#FFD84A" />,
+      <Rect key="cv" x={7} y={17} width={9} height={9} rx={2} fill="#C9CAD1" />, bar(20, 19.7, 23, 3.4, '#E8E9EE'), <Rect key="cv2" x={57} y={17} width={9} height={9} rx={2} fill="#4A4B53" />, bar(70, 19.7, 20, 3.4, '#6A6B74'),
+      bar(10, 52, 24, 5, '#B58CFF'), bar(37, 52, 30, 5, '#4DB5FF'),
+      bar(20, 68, 17, 5, '#38D39F'), bar(40, 68, 34, 5, '#FFB13D'),
+      bar(30, 84, 20, 5, '#FF6B5E'), bar(53, 84, 32, 5, '#9FE8F5'),
+      bar(30, 100, 36, 5, '#4DB5FF'),
+      <Rect key="line" x={0} y={111} width={100} height={15} fill="#1A2340" />, bar(20, 116, 22, 5, '#FFB13D'), bar(45, 116, 18, 5, '#38D39F'), <Rect key="cur" x={66} y={113.5} width={2.2} height={10} fill="#FFD84A" />,
+      <Rect key="term" x={0} y={158} width={100} height={58} fill="#12151D" />, bar(10, 168, 8, 3.6, '#38D39F'), bar(21, 168, 14, 3.6, '#4DB5FF'), bar(38, 168, 26, 3.6, '#E8E9EE'),
+      ...Array.from({ length: 12 }, (_, i) => <Rect key={`b${i}`} x={10 + i * 6.8} y={181} width={5.2} height={7} fill={i < 5 ? '#FFD84A' : '#262C3B'} />),
+      bar(10, 198, 13, 3.6, '#FFB13D'), bar(28, 198, 16, 3.6, '#E8E9EE'), bar(49, 198, 13, 3.6, '#FFB13D'),
+    ],
     halo: () => [
       <Circle key="r" cx={50} cy={76} r={36} fill="none" stroke={low} strokeWidth={2.6} />,
       <Path key="t" d="M50 40a36 36 0 0 1 31 54" fill="none" stroke={ink} strokeWidth={2.6} strokeLinecap="round" />,

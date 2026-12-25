@@ -122,7 +122,7 @@ function migrate(saved: unknown): unknown {
   return anchor ? { ...saved, miniPlayer: { ...mp, anchor } } : saved;
 }
 
-const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal'];
+const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code'];
 const isLook = (v: unknown): v is PlayerLook => LOOKS.includes(v as PlayerLook);
 
 // Cartoon is the Christmas style: putting it on opens the songs in the fireplace room (Lab, upright). Taking it off gives
@@ -236,7 +236,7 @@ function sanitize(t: Theme): Theme {
       },
     },
     player: {
-      lyricLook: (['glow', 'karaoke', 'bounce', 'space', 'code'] as const).includes(t.player.lyricLook) ? t.player.lyricLook : 'glow',
+      lyricLook: (['glow', 'karaoke', 'bounce', 'space'] as const).includes(t.player.lyricLook) ? t.player.lyricLook : 'glow',
       look: isLook(t.player.look) ? t.player.look : 'classic',
       before: isLook(t.player.before) ? t.player.before : 'frame',
       haloBg: (['album', 'dot', 'material', 'pop', 'black', 'white'] as const).includes(t.player.haloBg as never) ? t.player.haloBg : 'album',

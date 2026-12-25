@@ -12,7 +12,7 @@
 // Opening it from the mini player, a wooden door fills the screen and swings open into the room (Door below).
 // The room is laid out on a 390 × 844 stage scaled to cover the screen. Upright only.
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Image, StatusBar, Pressable, StyleSheet, View } from 'react-native';
+import { Image, StatusBar, StyleSheet, View } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useDerivedValue, interpolate, useFrameCallback, useReducedMotion, useSharedValue, withSequence, withTiming, type SharedValue } from 'react-native-reanimated';
 import { Blur, BlurMask, Canvas, Circle, FilterMode, Group, Image as SkImage, MipmapMode, Oval, Path, RadialGradient, Rect, Skia, Text as SkText, useFont, useImage, vec } from '@shopify/react-native-skia';
 import { GestureDetector, useExclusiveGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
@@ -30,7 +30,6 @@ import { useScreenSize } from '../components/ScreenSize';
 import { getLiveRate } from '../player/fxEngine';
 import { playClock, usePlayerPick } from '../player/PlayerProvider';
 import { useLyrics } from '../music/lyrics';
-import { useCodeChosen, useCodeLyrics } from '../components/codeLyrics/store';
 import { useT } from '../i18n';
 
 const ROOM = require('../../assets/cartoon/fp-room.jpg');
@@ -211,8 +210,6 @@ export function FireplaceNowPlaying({ onClose }: { onClose: () => void }) {
   const isLiked = liked.has(track.id);
   const [queueOpen, setQueueOpen] = useState(false);
   const lyr = useLyrics(track, stage.active, duration);
-  const code = useCodeLyrics();
-  const codeOn = useCodeChosen();
 
   // ---- the stage scaled to cover the screen
   const W = win.width;
@@ -617,8 +614,6 @@ export function FireplaceNowPlaying({ onClose }: { onClose: () => void }) {
       <CloseZone>
         <View collapsable={false} accessible accessibilityRole="header" accessibilityLabel={`${track.title} — ${artist}`} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: oy + 430 * k }} />
       </CloseZone>
-      {/* with the code lyrics chosen, a tap on the fire (where the lyric rises) opens them */}
-      {codeOn && <Pressable onPress={code} accessibilityRole="button" accessibilityLabel={t('player.openLyrics')} style={at(FB.x0, FB.y0, FB.x1 - FB.x0, FB.y1 - FB.y0 - 14)} />}
       {/* the time bar: press or drag anywhere along the hearth's edge */}
       <GestureDetector gesture={seekGesture}>
         <View collapsable={false} accessible accessibilityRole="adjustable" accessibilityLabel={`${clock(scrub ?? pos.t)} / ${clock(pos.d)}`} style={at(56, 562, 278, 44)} />

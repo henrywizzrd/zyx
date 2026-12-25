@@ -1,10 +1,10 @@
-// "Code" lyrics (25/12, Tyson; approved mock "ZYX lyric gõ code"): turns a song's timed lines into a source file.
+// The Code player (25/12, Tyson; approved mock "ZYX player Code"): turns a song's timed lines into a source file.
 //   the song           export async function songName() {
 //   a part of it         function verse1() {           parts are guessed: a break in the singing, or lines that come back
 //   its first line         first.words(ofThe.line, () => {
 //   the next two             inside.that(block)  .and(chained.under)
 //   a line with "if"       if (…) { … return …; }
-// Only names and brackets are added: every sung word stays, in its order. No React here (scripts/test/code-lyrics.test.js).
+// Only names and brackets are added: every sung word stays, in its order. No React here (scripts/test/code-player.test.js).
 // ---- pure
 export type Token = [text: string, color: string];
 // t: when its first letter is typed, d: how long the typing takes, lv: how deep it is indented, w: letters (cells) wide,
@@ -157,6 +157,39 @@ export function writeCode(title: string, src: { t: number | null; text: string }
   if (rows[1]) for (let i = 1; i < rows.length && rows[i].top === 1; i++) rows[i].top = 0; // the first part is seen with the line above it
   time(rows);
   return { name, rows: rows.map(({ closes: _, ...r }) => r) };
+}
+
+// A song without timed lyrics: what the app knows about it, typed as the player opens
+export function writeInfo(x: { title: string; artist: string; album?: string; duration: number }, note: string): CodeRow[] {
+  const rows: CodeRow[] = [];
+  let t = 0.2;
+  const row = (lv: number, tokens: Token[]) => {
+    const w = tokens.reduce((a, k) => a + cells(k[0]), 0);
+    const d = Math.min(0.5, 0.02 * w + 0.06);
+    rows.push({ lv, tokens, sung: false, t, d, w, top: 0 });
+    t += d + 0.08;
+  };
+  const cut = (s: string) => (Array.from(s).length > 24 ? `${Array.from(s).slice(0, 23).join('')}…` : s).replace(/'/g, '’');
+  const field = (k: string, v: string, c: string) => row(1, [[k, C[1]], [': ', DOT], [v, c], [',', DOT]]);
+  row(0, [['const ', KEY], ['song', C[4]], [' = ', DOT], ['{', BR[0]]]);
+  field('title', `'${cut(x.title)}'`, C[0]);
+  field('artist', `'${cut(x.artist)}'`, C[0]);
+  if (x.album) field('album', `'${cut(x.album)}'`, C[0]);
+  if (x.duration > 0) field('duration', String(Math.round(x.duration)), C[2]);
+  row(0, [['}', BR[0]], [';', DOT]]);
+  row(0, [[' ', DOT]]);
+  row(0, [['export function ', KEY], [nameOf(x.title), C[1]], ['()', BR[0]], [' {', BR[0]]]);
+  row(1, [[`// ${note}`, '#7C8296']]);
+  row(1, [['while ', KEY], ['(', BR[1]], ['song', C[4]], ['.', DOT], ['isPlaying', C[3]], [')', BR[1]], [' {', BR[1]]]);
+  row(2, [['listen', C[1]], ['(', BR[2]], ['song', C[4]], [')', BR[2]], [';', DOT]]);
+  row(1, [['}', BR[1]]]);
+  row(0, [['}', BR[0]]]);
+  return rows;
+}
+// the part a row belongs to, as the path above the code shows it: verse1()
+export function partAt(rows: CodeRow[], i: number): string {
+  for (let j = Math.min(i, rows.length - 1); j >= 0; j--) if (rows[j].lv === 1 && rows[j].tokens[0][0] === 'function ') return `${rows[j].tokens[1][0]}()`;
+  return '';
 }
 
 // The brackets have no time of their own: they are typed in the pause between two sung lines, the closing ones right
