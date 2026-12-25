@@ -17,19 +17,21 @@ adb logcat -c
 shot() { adb exec-out screencap -p > "/tmp/$1.png"; convert "/tmp/$1.png" -resize 360x -quality 60 "/tmp/$1.jpg" && echo "PICTURE $1 $(base64 -w0 "/tmp/$1.jpg")"; }
 command -v convert > /dev/null || { sudo apt-get install -y -qq imagemagick > /dev/null 2>&1; }
 adb shell am start -n $PKG/.MainActivity
-sleep 25; shot search
+sleep 25; shot home
 SIZE=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+'); W=${SIZE%x*}; H=${SIZE#*x}
-adb shell input tap $((W / 2)) $((H * 32 / 100))
-sleep 30; shot playing
-adb shell input tap $((W * 35 / 100)) $((H * 86 / 100))
-sleep 6; shot player
-sleep 8; shot later
-adb shell dumpsys media_session | grep -A6 "$PKG" | grep -E "state=PlaybackState|description=" | head -3
-adb shell input swipe $((W / 2)) $((H * 30 / 100)) $((W / 2)) $((H * 90 / 100)) 250
-sleep 3; shot closed
-# and a search, typed
-adb shell input tap $((W / 2)) $((H * 16 / 100)); sleep 2; adb shell input text "lofi%schill"; sleep 1; adb shell input keyevent 66
-sleep 12; shot found
+at() { adb shell input tap $((W * $1 / 100)) $((H * $2 / 100)); }
+at 65 8; sleep 8; shot feed
+adb shell input swipe $((W / 2)) $((H * 70 / 100)) $((W / 2)) $((H * 25 / 100)) 300; sleep 3; shot feed2
+adb shell input swipe $((W / 2)) $((H * 25 / 100)) $((W / 2)) $((H * 90 / 100)) 200; sleep 2
+at 87 94; sleep 8; shot search
+at 50 32; sleep 12
+at 35 86; sleep 5; shot player
+at 33 93; sleep 12; shot lyrics
+at 33 93; sleep 2; at 50 93; sleep 4; shot sound
+at 50 10; sleep 3; at 67 93; sleep 5; shot queue
+adb shell input swipe $((W / 2)) $((H * 75 / 100)) $((W / 2)) $((H * 30 / 100)) 200; sleep 3; shot queue2
+adb shell input keyevent 4; sleep 2; at 82 63; sleep 2; at 93 63; sleep 3; shot menu
+adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2; at 41 94; sleep 3; shot library
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
 adb shell pidof $PKG && echo "== still running"

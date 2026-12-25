@@ -36,28 +36,29 @@ import kotlinx.coroutines.delay
 
 /** The open page, for the frame counter. */
 object OpenPage {
-    var name = "search"
+    var name = "home"
 }
 
 @Composable
 fun Main() {
     val c = if (isSystemInDarkTheme()) Dark else Light
-    // this build has Search and the player; it opens on Search
-    var tab by rememberSaveable { mutableStateOf(Tab.Search) }
+    var tab by rememberSaveable { mutableStateOf(Tab.Home) }
     LaunchedEffect(tab) {
         OpenPage.name = tab.name.lowercase()
         if (!Sheet.up) Stutter.place = OpenPage.name
     }
-    BackHandler(tab != Tab.Search) { tab = Tab.Search }
+    BackHandler(tab != Tab.Home) { tab = Tab.Home }
     CompositionLocalProvider(LocalColors provides c) {
         Box(Modifier.fillMaxSize().background(c.page)) {
             when (tab) {
                 Tab.Search -> SearchPage()
                 Tab.Settings -> TestPage()
-                else -> Box(Modifier.fillMaxSize(), Alignment.Center) { Note(say("${nameOf(tab)} sẽ có ở bản sau", "${nameOf(tab)} comes in a later build")) }
+                Tab.Home -> HomePage { tab = Tab.Library }
+                Tab.Library -> LibraryPage()
             }
             Dock(tab) { tab = it }
             PlayerSheet()
+            PopupHost()
         }
     }
 }

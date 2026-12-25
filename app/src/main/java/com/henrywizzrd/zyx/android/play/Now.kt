@@ -27,7 +27,6 @@ import coil3.toBitmap
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.link.picture
 import com.henrywizzrd.zyx.android.log.AppLog
-import com.henrywizzrd.zyx.android.ui.Kept
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -47,7 +46,7 @@ fun itemOf(song: Song): MediaItem = MediaItem.Builder()
     )
     .build()
 
-private fun songOf(item: MediaItem): Song {
+internal fun songOf(item: MediaItem): Song {
     val m = item.mediaMetadata
     return Song(item.mediaId, m.title?.toString() ?: "—", m.artist?.toString().orEmpty(), m.extras?.getString("thumb"), m.extras?.getInt("seconds") ?: 0)
 }
@@ -70,6 +69,11 @@ object Now {
     var haze by mutableStateOf<ImageBitmap?>(null); private set
     var tone by mutableStateOf(Color(0xFF26272D)); private set
 
+    /** The whole queue in playing order, and the place of the song playing. */
+    var queue by mutableStateOf<List<Song>>(emptyList()); private set
+    var index by mutableIntStateOf(0); private set
+    private var order: List<String>? = null // the order before Shuffle, to go back to
+
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private lateinit var app: Context
     private var player: MediaController? = null
@@ -86,6 +90,7 @@ object Now {
                 .onSuccess {
                     player = it
                     it.addListener(Watch)
+                    line(it)
                     read(it)
                     early?.invoke()
                     early = null
@@ -102,11 +107,11 @@ object Now {
         }
         side = 1
         failed = false
-        p.shuffleModeEnabled = false
+        shuffle = false
+        order = null
         p.setMediaItems(list.map(::itemOf), at, 0L)
         p.prepare()
         p.play()
-        Kept.heard(list[at])
     }
 
     fun toggle() = with { if (it.playWhenReady && it.playbackState != Player.STATE_IDLE) it.pause() else { if (it.playbackState == Player.STATE_IDLE) it.prepare(); it.play() } }
@@ -119,7 +124,31 @@ object Now {
     }
 
     fun seek(part: Float) = with { it.seekTo((part * lengthMs).toLong()) }
-    fun toggleShuffle() = with { it.shuffleModeEnabled = !it.shuffleModeEnabled }
+
+    /** The songs still to come are really put in another order, so the queue on the screen is the one that plays. */
+    fun toggleShuffle() = with { p ->
+        val from = p.currentMediaItemIndex + 1
+        val coming = (from until p.mediaItemCount).map(p::getMediaItemAt)
+        shuffle = !shuffle
+        val next = if (shuffle) {
+            order = coming.map { it.mediaId }
+            coming.shuffled()
+        } else {
+            val was = order.orEmpty()
+            order = null
+            coming.sortedBy { item -> was.indexOf(item.mediaId).let { if (it < 0) Int.MAX_VALUE else it } }
+        }
+        if (coming.size > 1) {
+            p.removeMediaItems(from, p.mediaItemCount)
+            p.addMediaItems(from, next)
+        }
+    }
+
+    fun jump(at: Int) = with { side = if (at < index) -1 else 1; it.seekTo(at, 0L); it.play() }
+    fun remove(at: Int) = with { it.removeMediaItem(at) }
+    fun move(from: Int, to: Int) = with { if (from != to) it.moveMediaItem(from, to) }
+    fun playNext(song: Song) = with { if (it.mediaItemCount == 0) play(listOf(song), 0) else it.addMediaItem(it.currentMediaItemIndex + 1, itemOf(song)) }
+    fun addLast(song: Song) = with { if (it.mediaItemCount == 0) play(listOf(song), 0) else it.addMediaItem(itemOf(song)) }
     fun turnRepeat() = with {
         it.repeatMode = when (repeat) {
             Repeat.Off -> Player.REPEAT_MODE_ALL
@@ -140,13 +169,22 @@ object Now {
     }
 
     private object Watch : Player.Listener {
-        override fun onEvents(player: Player, events: Player.Events) = read(player)
+        override fun onEvents(player: Player, events: Player.Events) {
+            if (events.contains(Player.EVENT_TIMELINE_CHANGED)) line(player)
+            read(player)
+        }
+
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) side = 1
         }
     }
 
+    private fun line(p: Player) {
+        queue = (0 until p.mediaItemCount).map { songOf(p.getMediaItemAt(it)) }
+    }
+
     private fun read(p: Player) {
+        index = p.currentMediaItemIndex
         val item = p.currentMediaItem
         val now = item?.let(::songOf)
         if (now != song) {
@@ -156,7 +194,6 @@ object Now {
         playing = p.playWhenReady && p.playbackState != Player.STATE_ENDED && p.playerError == null
         loading = p.playWhenReady && p.playbackState == Player.STATE_BUFFERING
         failed = p.playerError != null && p.playbackState == Player.STATE_IDLE
-        shuffle = p.shuffleModeEnabled
         repeat = when (p.repeatMode) {
             Player.REPEAT_MODE_ALL -> Repeat.All
             Player.REPEAT_MODE_ONE -> Repeat.One

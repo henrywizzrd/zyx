@@ -1,6 +1,7 @@
 package com.henrywizzrd.zyx.android.play
 
 import android.app.PendingIntent
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.annotation.OptIn
@@ -9,10 +10,14 @@ import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.audio.AudioProcessor
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.datasource.ResolvingDataSource
+import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.audio.AudioSink
+import androidx.media3.exoplayer.audio.DefaultAudioSink
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
 import androidx.media3.exoplayer.upstream.LoadErrorHandlingPolicy
@@ -25,6 +30,7 @@ import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.LinkError
 import com.henrywizzrd.zyx.android.link.Links
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.ui.Kept
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -60,13 +66,20 @@ class PlaybackService : MediaSessionService() {
             }
             spec.withUri(Uri.parse(url))
         }
-        val player = ExoPlayer.Builder(this)
+        val sound = object : DefaultRenderersFactory(this) {
+            override fun buildAudioSink(context: Context, enableFloatOutput: Boolean, enableAudioOutputPlaybackParams: Boolean): AudioSink =
+                DefaultAudioSink.Builder(context).setAudioProcessors(arrayOf<AudioProcessor>(Space())).build()
+        }
+        val player = ExoPlayer.Builder(this, sound)
             .setMediaSourceFactory(DefaultMediaSourceFactory(source).setLoadErrorHandlingPolicy(Patience))
             .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true)
             .setHandleAudioBecomingNoisy(true)
             .setWakeMode(C.WAKE_MODE_NETWORK)
             .build()
-        player.addListener(Watch(player))
+        val watch = Watch(player)
+        player.addListener(watch)
+        refill = watch::refill
+        Fx.player = player
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         session = MediaSession.Builder(this, player).setSessionActivity(open).setCallback(Fill).build()
     }
@@ -75,6 +88,8 @@ class PlaybackService : MediaSessionService() {
 
     override fun onDestroy() {
         scope.cancel()
+        refill = null
+        Fx.player = null
         session?.run {
             player.release()
             release()
@@ -99,7 +114,18 @@ class PlaybackService : MediaSessionService() {
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             val id = mediaItem?.mediaId ?: return
             AppLog.add("music", "song $id, reason $reason · play/PlaybackService.kt")
-            if (player.currentMediaItemIndex >= player.mediaItemCount - 1) addRadio(id) else ahead()
+            Kept.heard(songOf(mediaItem))
+            if (Fx.sleepAtEnd && reason == Player.MEDIA_ITEM_TRANSITION_REASON_SEEK) Fx.wake() // moved on by hand
+            refill()
+        }
+
+        fun refill() {
+            val id = player.currentMediaItem?.mediaId ?: return
+            if (player.currentMediaItemIndex >= player.mediaItemCount - 1 && Kept.autoplay) addRadio(id) else ahead()
+        }
+
+        override fun onPlayWhenReadyChanged(playWhenReady: Boolean, reason: Int) {
+            if (reason == Player.PLAY_WHEN_READY_CHANGE_REASON_END_OF_MEDIA_ITEM) Fx.wake()
         }
 
         override fun onPlaybackStateChanged(state: Int) {
@@ -153,6 +179,11 @@ class PlaybackService : MediaSessionService() {
 
     companion object {
         const val SCHEME = "zyx"
+
+        /** Asks for more songs like the last one, when Autoplay is switched on at the end of the queue. */
+        var refill: (() -> Unit)? = null
+            private set
+
         private fun refusal(e: Throwable?): LinkError? = generateSequence(e) { it.cause }.filterIsInstance<LinkError>().firstOrNull()
         private fun playable(item: MediaItem): MediaItem = item.buildUpon().setUri("$SCHEME://song/${item.mediaId}").build()
     }

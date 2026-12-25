@@ -66,6 +66,17 @@ object Glyphs {
     val headphones = Glyph(1f, Mark(d("M4 14V12A8 8 0 0 1 20 12V14"), 1.9f, true), Mark(d("M4 14.2H6.2Q7.4 14.2 7.4 15.4V18.6Q7.4 19.8 6.2 19.8H5.6Q4 19.8 4 18.2ZM20 14.2H17.8Q16.6 14.2 16.6 15.4V18.6Q16.6 19.8 17.8 19.8H18.4Q20 19.8 20 18.2Z")))
     val quiet = Glyph(1f, Mark(d("M4 9.5H7L11.5 5.5V18.5L7 14.5H4Z"), 1.6f, true), Mark(d("M4 9.5H7L11.5 5.5V18.5L7 14.5H4Z")), Mark(d("M15 9.6Q16.6 12 15 14.4"), 1.7f, true))
     val loud = Glyph(1f, Mark(d("M3 9.5H6L10.5 5.5V18.5L6 14.5H3Z"), 1.6f, true), Mark(d("M3 9.5H6L10.5 5.5V18.5L6 14.5H3Z")), Mark(d("M14 9.6Q15.6 12 14 14.4M16.8 7.4Q20 12 16.8 16.6M19.5 5.2Q24 12 19.5 18.8"), 1.7f, true))
+    private const val RING = "M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3Z"
+    val save = Glyph(1f, Mark(d(RING), 1.8f), Mark(d("M12 8V16M8 12H16"), 1.8f, true))
+    val saved = Glyph(1f, Mark(d(RING)), Mark(d(RING), 1.8f), Mark(d("M7.8 12.4L10.7 15.2L16.2 9.2"), 2.1f, true, true))
+    val dots = Glyph(1f, Mark(dot(5f, 12f, 1.9f)), Mark(dot(12f, 12f, 1.9f)), Mark(dot(19f, 12f, 1.9f)))
+    val next = Glyph(1f, Mark(d("M3 6H15M3 12H10M3 18H10"), 1.9f, true), Mark(d("M14 11.5L20.5 15.7L14 20Z"), 1.6f, true), Mark(d("M14 11.5L20.5 15.7L14 20Z")))
+    val moon = Glyph(1f, Mark(d("M20 14.2A8.3 8.3 0 1 1 9.8 4A6.6 6.6 0 0 0 20 14.2Z")), Mark(d("M20 14.2A8.3 8.3 0 1 1 9.8 4A6.6 6.6 0 0 0 20 14.2Z"), 1.6f, true))
+    val share = Glyph(1f, Mark(d("M12 15V3.5M8 7.2L12 3.2L16 7.2M7 11H5.5V20.5H18.5V11H17"), 1.9f, true))
+    private const val HEART = "M12 20.3C5.2 15.4 2.8 12 2.8 8.6A4.7 4.7 0 0 1 12 6.9A4.7 4.7 0 0 1 21.2 8.6C21.2 12 18.8 15.4 12 20.3Z"
+    val heart = Glyph(0.96f, Mark(d(HEART), 1.9f, true))
+    val heartFull = Glyph(0.96f, Mark(d(HEART)), Mark(d(HEART), 1.9f, true))
+    val bubble = Glyph(1f, Mark(d("M12 4C7 4 3.2 7.2 3.2 11.4C3.2 13.6 4.2 15.5 5.8 16.8L5 20.4L9 18.5C10 18.7 11 18.8 12 18.8C17 18.8 20.8 15.6 20.8 11.4C20.8 7.2 17 4 12 4Z"), 1.9f, true))
     val close = Glyph(1f, Mark(d("M6 6L18 18M18 6L6 18"), 2f, true))
 }
 

@@ -2,7 +2,7 @@ package com.henrywizzrd.zyx.android.ui
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.text.BasicText
@@ -42,7 +42,7 @@ fun Words(text: String, size: TextUnit, modifier: Modifier = Modifier, color: Co
 }
 
 /** A button: gives way a little under the finger. Only the layer changes, nothing is laid out again. */
-fun Modifier.tap(label: String?, shrink: Float = 0.92f, enabled: Boolean = true, onClick: () -> Unit): Modifier = composed {
+fun Modifier.tap(label: String?, shrink: Float = 0.92f, enabled: Boolean = true, onHold: (() -> Unit)? = null, onClick: () -> Unit): Modifier = composed {
     val touch = remember { MutableInteractionSource() }
     val down = touch.collectIsPressedAsState()
     val size = animateFloatAsState(if (down.value) shrink else 1f, tween(if (down.value) 80 else 170), label = "tap")
@@ -51,5 +51,5 @@ fun Modifier.tap(label: String?, shrink: Float = 0.92f, enabled: Boolean = true,
         scaleY = size.value
     }
         .then(if (label != null) Modifier.semantics { contentDescription = label } else Modifier)
-        .clickable(interactionSource = touch, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+        .combinedClickable(interactionSource = touch, indication = null, enabled = enabled, role = Role.Button, onLongClick = onHold, onClick = onClick)
 }

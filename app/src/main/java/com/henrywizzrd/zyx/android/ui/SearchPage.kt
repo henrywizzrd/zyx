@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
@@ -212,21 +213,28 @@ private fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType 
     }
 }
 
+/** A small picture; a grey tile until it is there. */
+@Composable
+fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    val px = with(LocalDensity.current) { size.roundToPx() }
+    val ask = remember(url, px) { url?.let { ImageRequest.Builder(context).data(picture(it, if (px <= 226) 226 else 544)).size(px).build() } }
+    Box(modifier.size(size).clip(RoundedCornerShape(round)).background(LocalColors.current.wait)) {
+        if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+    }
+}
+
 @Composable
 fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
     val c = LocalColors.current
-    val context = LocalContext.current
-    val px = with(LocalDensity.current) { 54.dp.roundToPx() }
-    val ask = remember(song.thumb, px) { song.thumb?.let { ImageRequest.Builder(context).data(picture(it, 226)).size(px).build() } }
-    Row(Modifier.fillMaxWidth().tap(null, 0.98f, onClick = onPlay).padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(song) }, onClick = onPlay).padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         if (number != null) Box(Modifier.width(24.dp), Alignment.Center) { Words("$number", 15.sp, color = c.soft, weight = FontWeight.Bold) }
-        Box(Modifier.size(54.dp).clip(RoundedCornerShape(13.dp)).background(c.wait)) {
-            if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
-        }
+        Cover(song.thumb, 54.dp, 13.dp)
         Column(Modifier.weight(1f)) {
             Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.accent else c.text, weight = FontWeight.SemiBold)
             Words(song.artist, 13.5.sp, color = c.soft)
         }
+        Box(Modifier.size(44.dp).tap(say("Thêm về bài này", "More about this song")) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 20.dp, c.soft) }
     }
 }
 

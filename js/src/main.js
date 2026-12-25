@@ -2,6 +2,7 @@
 // so a search and the link of a song can be on their way at the same time.
 import './host.js';
 import * as music from './music.js';
+import { fetchLyrics } from './lyrics.js';
 
 const H = globalThis.__host;
 const line = (m) => H.log('music', m);
@@ -12,6 +13,7 @@ const calls = {
   upNext: (id) => music.getUpNext(id),
   collection: (kind, id) => music.getCollection(kind, id),
   home: () => music.getHomeShelves(),
+  lyrics: (song, seconds) => fetchLyrics(song, seconds),
   warm: () => music.warmSessionIfReady(),
 };
 async function run(id, name, args) {

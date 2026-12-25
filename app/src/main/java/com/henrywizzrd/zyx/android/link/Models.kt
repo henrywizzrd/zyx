@@ -12,6 +12,13 @@ data class Song(val id: String, val title: String, val artist: String, val thumb
 @Immutable
 data class Found(val songs: List<Song>, val videos: List<Song>)
 
+/** One line of a song; [at] in ms, null when the words have no times. */
+@Immutable
+data class Line(val at: Long?, val text: String)
+
+@Immutable
+data class Lyrics(val timed: Boolean, val lines: List<Line>, val source: String?)
+
 @Immutable
 data class Typing(val words: List<String>, val songs: List<Song>)
 

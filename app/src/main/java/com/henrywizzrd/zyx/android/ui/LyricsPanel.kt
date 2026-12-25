@@ -1,0 +1,175 @@
+package com.henrywizzrd.zyx.android.ui
+
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.gestures.animateScrollBy
+import androidx.compose.foundation.gestures.scrollBy
+import androidx.compose.foundation.interaction.collectIsDraggedAsState
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.Line
+import com.henrywizzrd.zyx.android.link.Lyrics
+import com.henrywizzrd.zyx.android.link.Song
+import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.play.Now
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.delay
+
+/** Words already looked up, for as long as the app runs. */
+private object Found {
+    private val have = object : LinkedHashMap<String, Lyrics?>(16, 0.75f, true) {
+        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Lyrics?>) = size > 40
+    }
+
+    fun has(id: String) = have.containsKey(id)
+    fun of(id: String) = have[id]
+    fun keep(id: String, l: Lyrics?) {
+        have[id] = l
+    }
+}
+
+private const val LEAD = 200L // a line lights up a little early: the eye is slower than the ear
+private const val GAP = 10_000L // this long without words is a stretch of music
+
+/** Marks an introduction and long gaps as music: a line without words. */
+private fun withMusic(l: Lyrics, length: Long): List<Line> {
+    if (!l.timed) return l.lines
+    val from = l.lines.filter { it.at != null }.sortedBy { it.at }
+    val out = ArrayList<Line>()
+    if (from.isNotEmpty() && from[0].at!! >= 4000) out.add(Line(0, ""))
+    from.forEachIndexed { i, line ->
+        if (line.text.isBlank()) {
+            if (out.lastOrNull()?.text != "") out.add(Line(line.at, ""))
+            return@forEachIndexed
+        }
+        out.add(line)
+        val start = line.at ?: return@forEachIndexed
+        val next = from.getOrNull(i + 1)?.at ?: length.takeIf { it > 0 } ?: return@forEachIndexed
+        if (from.getOrNull(i + 1)?.text?.isBlank() == true || next - start < GAP) return@forEachIndexed
+        val sung = start + (line.text.length * 180L).coerceIn(3000, 6000)
+        if (next - sung >= GAP / 2) out.add(Line(sung, ""))
+    }
+    return out
+}
+
+@Composable
+fun LyricsPanel(song: Song, modifier: Modifier = Modifier) {
+    var words by remember(song.id) { mutableStateOf(Found.of(song.id)) }
+    var ready by remember(song.id) { mutableStateOf(Found.has(song.id)) }
+    LaunchedEffect(song.id) {
+        if (ready) return@LaunchedEffect
+        delay(600) // a burst of Next looks up only the song it ends on
+        var waited = 0
+        while (Now.loading && waited < 4000) { // the true length finds the right version
+            delay(200)
+            waited += 200
+        }
+        val t0 = System.currentTimeMillis()
+        try {
+            val l = Engine.lyrics(song, (Now.lengthMs / 1000).toInt())
+            Found.keep(song.id, l)
+            words = l
+            AppLog.add("lyrics", "${if (l == null) "none" else "${l.lines.size} lines, ${if (l.timed) "timed" else "plain"}, ${l.source}"} after ${System.currentTimeMillis() - t0} ms · ui/LyricsPanel.kt")
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            AppLog.add("lyrics", "failed: ${e.message?.take(200)} · ui/LyricsPanel.kt")
+        }
+        ready = true
+    }
+    Box(modifier, Alignment.Center) {
+        val l = words
+        when {
+            !ready -> Waiting(30.dp, Color.White)
+            l == null -> Words(say("Chưa tìm thấy lời cho bài này.", "No lyrics found for this song."), 16.sp, color = Color(0x99FFFFFF))
+            else -> Lines(remember(l, Now.lengthMs > 0) { withMusic(l, Now.lengthMs) }, l)
+        }
+    }
+}
+
+@Composable
+private fun Lines(rows: List<Line>, l: Lyrics) = BoxWithConstraints(Modifier.fillMaxSize()) {
+    val middle = with(LocalDensity.current) { (maxHeight * 0.4f).toPx() }
+    val first = if (l.timed) 0 else 1 // a note stands above plain words
+    fun lineAt(ms: Long) = rows.indexOfLast { (it.at ?: Long.MAX_VALUE) <= ms + LEAD }
+    var at by remember(rows) { mutableIntStateOf(if (l.timed) lineAt(Now.atMs()) else -1) }
+    val list = remember(rows) { LazyListState((at + first).coerceAtLeast(0)) }
+    val touched by list.interactionSource.collectIsDraggedAsState()
+    var looking by remember(rows) { mutableStateOf(false) } // the listener scrolls by hand: the page stops following
+    LaunchedEffect(touched) {
+        if (touched) looking = true
+        else if (looking) {
+            while (list.isScrollInProgress) delay(100)
+            delay(1500)
+            looking = false
+        }
+    }
+    if (l.timed) LaunchedEffect(rows) {
+        while (true) {
+            if (Sheet.up) at = lineAt(Now.atMs())
+            delay(if (Sheet.up) 80 else 500)
+        }
+    }
+    var placed by remember(rows) { mutableStateOf(false) }
+    LaunchedEffect(at, looking, rows) {
+        if (at < 0 || looking) return@LaunchedEffect
+        val seen = { list.layoutInfo.visibleItemsInfo.firstOrNull { it.index == at + first } }
+        if (seen() == null) list.scrollToItem(at + first)
+        val item = seen() ?: return@LaunchedEffect
+        // offsets are counted from below the padding above the first line, which is where the sung line belongs
+        val by = item.offset + item.size / 2f
+        if (placed) list.animateScrollBy(by, tween(420)) else list.scrollBy(by)
+        placed = true
+    }
+    LazyColumn(
+        Modifier.fillMaxSize().graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
+            drawContent()
+            drawRect(Brush.verticalGradient(0f to Color.Transparent, 0.12f to Color.Black, 0.86f to Color.Black, 1f to Color.Transparent), blendMode = BlendMode.DstIn)
+        },
+        list, PaddingValues(top = with(LocalDensity.current) { middle.toDp() }, bottom = maxHeight * 0.5f),
+    ) {
+        if (!l.timed) item("plain") { Words(say("Bài này chỉ có lời thường, chưa có lời chạy theo nhạc.", "Only plain lyrics for this song, not timed ones."), 13.sp, Modifier.padding(bottom = 12.dp), color = Color(0x8CFFFFFF), lines = 2) }
+        itemsIndexed(rows) { i, row ->
+            val far = i - at
+            val light = animateFloatAsState(
+                when {
+                    !l.timed || far == 0 -> 1f
+                    looking -> 0.55f
+                    far in -1..1 -> 0.34f
+                    else -> 0.2f
+                }, tween(300), label = "line",
+            )
+            Box(Modifier.fillMaxWidth().tap(null, 0.98f, enabled = row.at != null) { row.at?.let { if (Now.lengthMs > 0) { looking = false; Now.seek(it.toFloat() / Now.lengthMs); at = i } } }.padding(vertical = 7.dp).graphicsLayer { alpha = light.value }) {
+                Words(row.text.ifBlank { if (l.timed) "♪  ♪  ♪" else " " }, 28.sp, color = Color.White, weight = FontWeight.ExtraBold, lines = 6)
+            }
+        }
+        if (l.source != null) item("from") { Words(say("Nguồn lời: ", "Lyrics: ") + l.source.removePrefix("Source: "), 12.sp, Modifier.padding(top = 24.dp), color = Color(0x73FFFFFF), lines = 2) }
+    }
+}

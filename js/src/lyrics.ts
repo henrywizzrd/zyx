@@ -1,0 +1,119 @@
+// Copied from ZYX Lab, src/music/lyrics.ts (6ea8baf3), without its screen part and without the Zing source.
+import { getYTLyrics } from './music.js';
+
+type Track = { id: string; title: string; artist: string; duration?: number };
+export type LyricLine = { t: number | null; text: string };
+export type Lyrics = { synced: boolean; lines: LyricLine[]; source?: string }; // source: lời lấy từ đâu (hiện nhỏ ở cuối lời)
+
+const BASE = 'https://lrclib.net/api';
+// Kho lời của SimpMusic: lưu theo đúng mã video YouTube (videoId), nên mốc thời gian khớp đúng bản đang phát
+const SIMP = 'https://api-lyrics.simpmusic.org/v1';
+const MAX_DURATION_DIFF = 3; // giây
+
+// Bỏ các đoạn như (feat. ...), (Remix), (Remastered) để dễ khớp tên bài
+const cleanTitle = (s: string) => s.replace(/\s*[\(\[](?:feat|ft|with|remaster|live|version|remix)[^\)\]]*[\)\]]/gi, '').trim();
+
+function parseLrc(lrc: string): LyricLine[] {
+  const out: LyricLine[] = [];
+  for (const raw of lrc.split('\n')) {
+    const m = raw.match(/^\s*((?:\[\d+:\d+(?:\.\d+)?\])+)\s*(.*)$/);
+    if (!m) continue;
+    const text = m[2].trim();
+    for (const tm of m[1].matchAll(/\[(\d+):(\d+(?:\.\d+)?)\]/g)) {
+      out.push({ t: Number(tm[1]) * 60 + Number(tm[2]), text });
+    }
+  }
+  return out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0));
+}
+
+function fromItem(it: any): Lyrics | null {
+  if (it?.syncedLyrics) {
+    const lines = parseLrc(it.syncedLyrics);
+    if (lines.length) return { synced: true, lines };
+  }
+  if (it?.plainLyrics) {
+    return { synced: false, lines: String(it.plainLyrics).split('\n').map((text) => ({ t: null, text: text.trim() })) };
+  }
+  return null;
+}
+
+async function getJson(url: string): Promise<any | null> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal });
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Lời bài hát lấy từ lrclib.net (miễn phí, không cần khoá, có lời chạy theo thời gian)
+// duration: độ dài THẬT của bản đang phát (đọc từ trình phát), không dùng số trong thông tin bài
+// (nhiều bài từ kết quả tìm kiếm không có độ dài, hoặc là bản MV dài hơn bản gốc vì có đoạn mở đầu).
+//
+// Thứ tự tìm, từ khớp nhất tới kém nhất:
+//  1. Lời có giờ của chính YouTube Music, gắn đúng vào video đang phát (nguồn LyricFind / Musixmatch)
+//  2. Kho SimpMusic theo videoId: lời được cộng đồng canh giờ cho đúng video này
+//  3. LRCLIB theo tên bài + nghệ sĩ + độ dài thật (chỉ nhận bản lệch độ dài ≤ 3 giây)
+//  5. Không có lời chạy theo thời gian thì hiện lời thường (ưu tiên lời của YouTube Music)
+export async function fetchLyrics(t: Track, duration: number): Promise<Lyrics | null> {
+  let plainFallback: Lyrics | null = null;
+  const keepPlain = (l: Lyrics) => {
+    if (!plainFallback && l.lines.some((x) => x.text)) plainFallback = { ...l, synced: false, lines: l.lines.map((x) => ({ t: null, text: x.text })) };
+  };
+
+  // 1. YouTube Music
+  try {
+    const y = await getYTLyrics(t.id);
+    if (y?.synced && y.lines.length) return { synced: true, lines: y.lines, source: y.source };
+    if (y) keepPlain({ synced: false, lines: y.lines, source: y.source });
+  } catch (e) {
+    console.warn('[lyrics] youtube', e);
+  }
+
+  // 2. SimpMusic
+  const sm = await getJson(`${SIMP}/${encodeURIComponent(t.id)}`);
+  const item = Array.isArray(sm?.data) ? sm.data[0] : sm?.data ?? null;
+  if (item?.syncedLyrics) {
+    const lines = parseLrc(String(item.syncedLyrics));
+    if (lines.length) return { synced: true, lines, source: 'SimpMusic Lyrics' };
+  }
+  if (item?.plainLyric) {
+    keepPlain({ synced: false, lines: String(item.plainLyric).split('\n').map((text) => ({ t: null, text: text.trim() })), source: 'SimpMusic Lyrics' });
+  }
+
+  // 3. LRCLIB
+  const title = cleanTitle(t.title);
+  const artist = t.artist.split(',')[0].trim();
+  const qs = `track_name=${encodeURIComponent(title)}&artist_name=${encodeURIComponent(artist)}`;
+  const len = duration > 0 ? duration : t.duration;
+  const exact = await getJson(`${BASE}/get?${qs}${len ? `&duration=${Math.round(len)}` : ''}`);
+  const a = fromItem(exact);
+  if (a?.synced && len && Math.abs((exact?.duration ?? len) - len) <= MAX_DURATION_DIFF) return { ...a, source: 'LRCLIB' };
+  if (a) keepPlain({ ...a, source: 'LRCLIB' });
+
+  const list = await getJson(`${BASE}/search?${qs}`);
+  if (Array.isArray(list)) {
+    // Chỉ nhận bản có độ dài gần đúng bài đang phát. Lệch nhiều thường là bản khác (MV có intro, live, remix...)
+    const diff = (x: any) => Math.abs((x.duration ?? 0) - len);
+    const near = len ? list.filter((x) => diff(x) <= MAX_DURATION_DIFF) : [];
+    const sorted = [...near].sort((x, y) => diff(x) - diff(y));
+    for (const it of sorted.slice(0, 8)) {
+      if (it?.syncedLyrics) {
+        const r = fromItem(it);
+        if (r?.synced) return { ...r, source: 'LRCLIB' };
+      }
+    }
+    for (const it of [...sorted, ...list].slice(0, 8)) {
+      const r = fromItem(it);
+      if (r) keepPlain({ ...r, source: 'LRCLIB' });
+    }
+  }
+
+  // 5. Lời thường
+  return plainFallback;
+}
+

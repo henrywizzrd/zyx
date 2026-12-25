@@ -2,6 +2,7 @@ package com.henrywizzrd.zyx.android.ui
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -24,6 +25,7 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
@@ -42,6 +44,8 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.henrywizzrd.zyx.android.link.Song
+import com.henrywizzrd.zyx.android.play.Fx
 import com.henrywizzrd.zyx.android.play.Now
 import com.henrywizzrd.zyx.android.play.Repeat
 import kotlinx.coroutines.delay
@@ -49,7 +53,9 @@ import kotlinx.coroutines.launch
 
 private val Ink = Color.White
 private val Soft = Color(0xA6FFFFFF)
-private val Later = Color(0x40FFFFFF) // drawn where it will be, not working in this build
+
+/** Stays as it was left when the player is closed and opened again. */
+private var wordsOpen by mutableStateOf(false)
 private val On = Color(0xFF1ED760)
 private val Settle = CubicBezierEasing(0.22f, 1f, 0.36f, 1f)
 
@@ -68,6 +74,12 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
         swap.animateTo(1f, tween(320, easing = Settle))
     }
 
+    var queueOpen by remember { mutableStateOf(false) }
+    LaunchedEffect(Sheet.up) { if (!Sheet.up) queueOpen = false }
+    // 0 the cover, 1 the words; both are laid out, one fades into the other
+    val words = animateFloatAsState(if (wordsOpen) 1f else 0f, tween(300, easing = Settle), label = "words")
+    val wordsSeen by remember { derivedStateOf { words.value > 0f } }
+
     Box(Modifier.fillMaxSize().drawBehind {
         val haze = Now.haze
         if (haze != null) drawCover(haze, Rect(0f, 0f, size.width, size.height)) else drawRect(Now.tone)
@@ -81,7 +93,7 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
                             .graphicsLayer {
                                 compositingStrategy = CompositingStrategy.Offscreen
                                 val v = swap.value
-                                alpha = 0.2f + 0.8f * v
+                                alpha = (0.2f + 0.8f * v) * (1f - words.value)
                                 translationX = 60.dp.toPx() * Now.side * (1f - v)
                                 scaleX = 0.96f + 0.04f * v
                                 scaleY = scaleX
@@ -96,14 +108,30 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
                                 }
                             }
                     )
-                    Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 4.dp).graphicsLayer {
-                        val v = swap.value
-                        alpha = 0.2f + 0.8f * v
-                        translationX = 36.dp.toPx() * Now.side * (1f - v)
-                    }) {
-                        Words(song.title, 24.sp, color = Ink, weight = FontWeight.ExtraBold)
-                        Words(song.artist, 18.sp, color = Soft, weight = FontWeight.Medium)
+                    Row(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 4.dp).graphicsLayer { alpha = 1f - words.value }, Arrangement.spacedBy(4.dp), Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f).graphicsLayer {
+                            val v = swap.value
+                            alpha = 0.2f + 0.8f * v
+                            translationX = 36.dp.toPx() * Now.side * (1f - v)
+                        }) {
+                            Words(song.title, 24.sp, color = Ink, weight = FontWeight.ExtraBold)
+                            Words(song.artist, 18.sp, color = Soft, weight = FontWeight.Medium)
+                        }
+                        Save(song, !wordsOpen)
+                        More(song, !wordsOpen)
                     }
+                }
+                if (wordsSeen) Column(Modifier.fillMaxSize().graphicsLayer { alpha = words.value }.padding(horizontal = 24.dp).statusBarsPadding().padding(top = 34.dp)) {
+                    Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                        Cover(song.thumb, 52.dp, 8.dp)
+                        Column(Modifier.weight(1f)) {
+                            Words(song.title, 17.sp, color = Ink, weight = FontWeight.Bold)
+                            Words(song.artist, 14.sp, color = Soft, weight = FontWeight.Medium)
+                        }
+                        Save(song, wordsOpen)
+                        More(song, wordsOpen)
+                    }
+                    LyricsPanel(song, Modifier.weight(1f).fillMaxWidth())
                 }
                 Box(
                     Modifier.align(Alignment.TopCenter).statusBarsPadding().tap(say("Đóng trình phát", "Close the player")) { scope.launch { Sheet.close() } }.padding(horizontal = 24.dp, vertical = 12.dp)
@@ -129,14 +157,26 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
                 Loudness()
                 Row(Modifier.fillMaxWidth().padding(top = 14.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                     Spacer(Modifier.width(40.dp))
-                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Icon(Glyphs.lyrics, 24.dp, Later) }
-                    Box(Modifier.size(66.dp, 44.dp), Alignment.Center) { Icon(Glyphs.headphones, 24.dp, Later) }
-                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Icon(Glyphs.queue, 24.dp, Later) }
-                    Spacer(Modifier.width(40.dp))
+                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Lời bài hát", "Lyrics"), 0.88f) { wordsOpen = !wordsOpen }, Alignment.Center) { Icon(Glyphs.lyrics, 24.dp, if (wordsOpen) On else Soft) } }
+                    Box(Modifier.size(66.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Chế độ âm thanh", "Audio mode"), 0.88f) { openSound() }, Alignment.Center) { Icon(Glyphs.headphones, 24.dp, if (Fx.on) On else Soft) } }
+                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Hàng đợi", "Queue"), 0.88f) { queueOpen = true }, Alignment.Center) { Icon(Glyphs.queue, 24.dp, Soft) } }
+                    Box(Modifier.size(40.dp, 44.dp), Alignment.Center) { if (Fx.sleepAt > 0 || Fx.sleepAtEnd) Icon(Glyphs.moon, 18.dp, On) }
                 }
             }
         }
+        QueuePanel(queueOpen) { queueOpen = false }
     }
+}
+
+@Composable
+private fun Save(song: Song, live: Boolean) {
+    val on = Kept.likes(song)
+    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Kept.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else Ink) }
+}
+
+@Composable
+private fun More(song: Song, live: Boolean) {
+    Box(Modifier.size(40.dp, 44.dp).tap(say("Thêm về bài này", "More about this song"), 0.88f, live) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 24.dp, Ink) }
 }
 
 @Composable

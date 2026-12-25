@@ -102,6 +102,15 @@ object Engine {
 
     suspend fun upNext(id: String): List<Song> = withContext(Dispatchers.Default) { songsOf(JSONArray(call("upNext", id))) }
 
+    suspend fun lyrics(song: Song, seconds: Int): Lyrics? = withContext(Dispatchers.Default) {
+        val answer = call("lyrics", song.json(), seconds)
+        if (answer == "null") return@withContext null
+        val o = JSONObject(answer)
+        val a = o.getJSONArray("lines")
+        val lines = (0 until a.length()).map { i -> a.getJSONObject(i).let { Line(if (it.isNull("t")) null else (it.getDouble("t") * 1000).toLong(), it.optString("text")) } }
+        Lyrics(o.optBoolean("synced"), lines, if (o.isNull("source")) null else o.optString("source"))
+    }
+
     suspend fun audio(id: String): String = JSONObject(call("audio", id)).getString("url")
 
     /** Prepares the link decoder while nothing is asked yet, if a ready-made one exists. */

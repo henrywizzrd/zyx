@@ -10,6 +10,7 @@ import coil3.disk.directory
 import coil3.memory.MemoryCache
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.play.Fx
 import com.henrywizzrd.zyx.android.ui.Kept
 
 class ZyxApp : Application(), SingletonImageLoader.Factory {
@@ -17,6 +18,7 @@ class ZyxApp : Application(), SingletonImageLoader.Factory {
         super.onCreate()
         AppLog.add("app", "ZYX Android ${BuildConfig.VERSION_NAME} (${BuildConfig.COMMIT}) on ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} · ZyxApp.kt")
         Kept.open(this)
+        Fx.open(this)
         Engine.start(this)
     }
 
