@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 0"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_0
 ---
 
 # Accents()
@@ -20,4 +20,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_0

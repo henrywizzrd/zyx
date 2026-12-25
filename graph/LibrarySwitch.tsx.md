@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_5
 ---
 
 # LibrarySwitch.tsx
@@ -38,10 +38,10 @@ tags:
 - [[TopCluster.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
-- [[alpha()]] - `contains` [EXTRACTED]
+- [[alpha()_1]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[isLightBg()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_3]] - `contains` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_5

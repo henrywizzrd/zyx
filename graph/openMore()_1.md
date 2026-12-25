@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 8"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_8
 ---
 
 # openMore()
@@ -21,4 +21,4 @@ tags:
 - [[sharedLink()]] - `calls` [EXTRACTED]
 - [[ytLink()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_8

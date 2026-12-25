@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/screens/beachFlat.ts"
 type: "code"
 community: "Community 25"
-location: "L371"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,6 @@ tags:
 # loop()
 
 ## Connections
-- [[crumbsWithin()]] - `calls` [EXTRACTED]
-- [[installAppLog()]] - `contains` [EXTRACTED]
-- [[justResumed()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[buildBeach()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

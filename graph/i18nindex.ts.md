@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 19"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_1
 ---
 
 # i18n/index.ts
@@ -26,6 +26,7 @@ tags:
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
@@ -123,4 +124,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_1

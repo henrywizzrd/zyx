@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 9"
-location: "L97"
+community: "Community 10"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # MinimalNowPlaying()
@@ -20,13 +20,14 @@ tags:
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Timeline]] - `calls` [EXTRACTED]
-- [[Volume_1]] - `calls` [EXTRACTED]
-- [[controls()_1]] - `contains` [EXTRACTED]
-- [[gap()_1]] - `contains` [EXTRACTED]
-- [[icon()_1]] - `contains` [EXTRACTED]
+- [[Volume]] - `calls` [EXTRACTED]
+- [[controls()]] - `contains` [EXTRACTED]
+- [[gap()]] - `contains` [EXTRACTED]
+- [[icon()]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[picture()]] - `contains` [EXTRACTED]
+- [[useCodeLyrics()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useGrayCover()]] - `calls` [EXTRACTED]
@@ -40,4 +41,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

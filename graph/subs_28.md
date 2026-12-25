@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/readPosts.ts"
+source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 79"
-location: "L9"
+community: "Community 60"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_60
 ---
 
 # subs
 
 ## Connections
-- [[readPosts.ts]] - `contains` [EXTRACTED]
+- [[engine.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_60

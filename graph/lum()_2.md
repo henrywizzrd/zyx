@@ -1,18 +1,18 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 66"
-location: "L20"
+community: "Community 17"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_17
 ---
 
 # lum()
 
 ## Connections
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 112
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_1]] - code - scripts/ci/beta-variant.js
-- [[fs_2]] - code - scripts/ci/build-number.js
-- [[fs_3]] - code - scripts/ci/lab-variant.js
-- [[fs_4]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/build-number.js
-- [[j_2]] - code - scripts/ci/lab-variant.js
-- [[j_3]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[n]] - code - scripts/ci/build-number.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 11, connects to 7 communities
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

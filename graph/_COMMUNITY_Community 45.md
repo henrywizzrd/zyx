@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Community 45
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/004_community.sql
-- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[PreviewState]] - code - src/music/previewPlayer.ts
+- [[applyVolume()]] - code - src/music/audioPlayer.ts
+- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
+- [[audioBusy()]] - code - src/music/audioPlayer.ts
+- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
+- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
+- [[endCrossfade()]] - code - src/music/audioPlayer.ts
+- [[getPlayer()]] - code - src/music/audioPlayer.ts
+- [[getSleepFade()]] - code - src/music/audioPlayer.ts
+- [[getUserVolume()]] - code - src/music/audioPlayer.ts
+- [[hasNext()]] - code - src/music/audioPlayer.ts
+- [[keys]] - code - src/music/audioPlayer.ts
+- [[onTrackChange()]] - code - src/music/audioPlayer.ts
+- [[onUserVolume()]] - code - src/music/audioPlayer.ts
+- [[playPreview()]] - code - src/music/previewPlayer.ts
+- [[previewPlayer.ts]] - code - src/music/previewPlayer.ts
+- [[ref_expo_audio]] - concept
+- [[releaseForReload()]] - code - src/music/audioPlayer.ts
+- [[releaseTail()]] - code - src/music/audioPlayer.ts
+- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
+- [[setDuck()]] - code - src/music/audioPlayer.ts
+- [[setFxMix()]] - code - src/music/audioPlayer.ts
+- [[setLoopOne()]] - code - src/music/audioPlayer.ts
+- [[setNext()]] - code - src/music/audioPlayer.ts
+- [[setRate()]] - code - src/music/audioPlayer.ts
+- [[setSleepFade()]] - code - src/music/audioPlayer.ts
+- [[setUserVolume()]] - code - src/music/audioPlayer.ts
+- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
+- [[startFade()]] - code - src/music/audioPlayer.ts
+- [[startTrack()]] - code - src/music/audioPlayer.ts
+- [[stepFade()]] - code - src/music/audioPlayer.ts
+- [[stopPreview()]] - code - src/music/previewPlayer.ts
+- [[togglePreview()]] - code - src/music/previewPlayer.ts
+- [[trimNext()]] - code - src/music/audioPlayer.ts
+- [[uris]] - code - src/music/audioPlayer.ts
+- [[v()]] - code - src/music/audioPlayer.ts
+- [[volListeners]] - code - src/music/audioPlayer.ts
+- [[volumeDebug()]] - code - src/music/audioPlayer.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +55,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 146]]
-- 7 edges to [[_COMMUNITY_Community 117]]
-- 6 edges to [[_COMMUNITY_Community 118]]
-- 6 edges to [[_COMMUNITY_Community 121]]
-- 6 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 5 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
+- [[audioPlayer.ts]] - degree 35, connects to 3 communities
+- [[previewPlayer.ts]] - degree 10, connects to 3 communities
+- [[playPreview()]] - degree 5, connects to 1 community

@@ -1,33 +1,30 @@
 ---
 type: community
-members: 20
+members: 17
 ---
 
 # Community 91
 
-**Members:** 20 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TABS_2]] - code - src/components/HomeBento.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[styles_104]] - code - src/components/HomeBento.tsx
-- [[styles_105]] - code - src/components/HomeSwitcher.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[Stage_1]] - code - src/components/playerStage.ts
+- [[Who]] - code - src/nav/motion.tsx
+- [[listeners_7]] - code - src/components/playerStage.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subs_32]] - code - src/nav/motion.tsx
+- [[subscribe()_4]] - code - src/components/playerStage.ts
+- [[subscribe()_5]] - code - src/nav/motion.tsx
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[useSliding()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,29 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 71]]
 - 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[HomeBento.tsx]] - degree 37, connects to 15 communities
-- [[HomeSwitcher.tsx]] - degree 37, connects to 14 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
-- [[TabTile()]] - degree 9, connects to 5 communities
-- [[RoomIcon()]] - degree 10, connects to 2 communities
+- [[motion.tsx]] - degree 23, connects to 10 communities
+- [[FadeLayer()]] - degree 7, connects to 4 communities
+- [[useAmbientOff()]] - degree 6, connects to 3 communities
+- [[playerStage.ts]] - degree 10, connects to 2 communities
+- [[usePageSliding()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabIcon.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_4
 ---
 
 # TabIcon.tsx
@@ -26,4 +26,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_4

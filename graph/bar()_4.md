@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/AlexFlat.tsx"
+source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 64"
-location: "L21"
+community: "Community 73"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_73
 ---
 
 # bar()
 
 ## Connections
-- [[AlexFlat.tsx]] - `contains` [EXTRACTED]
+- [[dot-lamp()]] - `calls` [EXTRACTED]
+- [[deckLook()]] - `calls` [EXTRACTED]
+- [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_73

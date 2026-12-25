@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 91"
-location: "L144"
+community: "Community 9"
+location: "L361"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_86
 ---
 
 # HomeMini.tsx
@@ -24,10 +24,10 @@ tags:
 - [[HomeResetButton()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSection]] - `imports` [EXTRACTED]
-- [[Look]] - `contains` [EXTRACTED]
+- [[Look_2]] - `contains` [EXTRACTED]
 - [[Mini]] - `contains` [EXTRACTED]
-- [[Pic()]] - `contains` [EXTRACTED]
-- [[Row()]] - `contains` [EXTRACTED]
+- [[Pic()_2]] - `contains` [EXTRACTED]
+- [[Row()_8]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[Spots]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -63,11 +63,11 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles]] - `contains` [EXTRACTED]
+- [[styles_98]] - `contains` [EXTRACTED]
 - [[topOf()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useHomeReset()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_86

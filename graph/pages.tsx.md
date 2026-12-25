@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_52
 ---
 
 # pages.tsx
@@ -43,7 +43,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Word()_1]] - `contains` [EXTRACTED]
+- [[Word()]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
 - [[at()_1]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
@@ -68,11 +68,11 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_67]] - `contains` [EXTRACTED]
+- [[styles_76]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/screens/GenreScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L502"
+community: "Community 13"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_13
 ---
 
 # styles
 
 ## Connections
-- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_13

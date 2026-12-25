@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 54"
+community: "Community 42"
 location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_42
 ---
 
 # onReaction()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[entry()_1]] - `calls` [EXTRACTED]
+- [[entry()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_42

@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 16"
-location: "L129"
+community: "Community 5"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_5
 ---
 
 # subscribe()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
+- [[useGlassA11y()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_5

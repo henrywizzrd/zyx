@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 11"
+community: "Community 0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_0
 ---
 
 # ref_assets_cartoon_bg_ice_light_jpg
@@ -15,4 +15,4 @@ tags:
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_0

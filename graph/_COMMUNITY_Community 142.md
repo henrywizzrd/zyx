@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()_1]] - code - src/theme/effects/snowflakes.ts
+- [[f()_5]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[Ctx_1]] - degree 7, connects to 1 community
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

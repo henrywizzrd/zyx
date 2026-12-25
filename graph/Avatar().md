@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 28"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_28
 ---
 
 # Avatar()
@@ -24,9 +24,9 @@ tags:
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[card()_3]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
 - [[colorFor()]] - `calls` [EXTRACTED]
-- [[row()_2]] - `calls` [EXTRACTED]
+- [[row()_5]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_28

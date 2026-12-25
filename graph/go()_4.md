@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 74"
-location: "L467"
+community: "Community 62"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_62
 ---
 
 # go()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[WelcomeStep()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_62

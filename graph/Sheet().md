@@ -1,42 +1,41 @@
 ---
-source_file: "src/components/UpdatePopup.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 1"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_1
 ---
 
 # Sheet()
 
 ## Connections
-- [[Bar()_1]] - `calls` [EXTRACTED]
-- [[Icon()]] - `calls` [EXTRACTED]
-- [[PopButtons()]] - `calls` [EXTRACTED]
-- [[PopRow()]] - `calls` [EXTRACTED]
-- [[PopTitle()]] - `calls` [EXTRACTED]
-- [[PopupSheet()]] - `calls` [EXTRACTED]
+- [[BlurView()]] - `calls` [EXTRACTED]
+- [[DarkGlass()]] - `calls` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[MaskedView]] - `calls` [EXTRACTED]
+- [[Modal()]] - `calls` [EXTRACTED]
+- [[QueueSheet.tsx]] - `indirect_call` [INFERRED]
+- [[Reorderable()]] - `calls` [EXTRACTED]
+- [[ReorderableScrollView()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[UpdateHost()]] - `calls` [EXTRACTED]
-- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
-- [[cancelDownload()]] - `calls` [EXTRACTED]
-- [[copyText()]] - `calls` [EXTRACTED]
-- [[downloadApk()]] - `calls` [EXTRACTED]
-- [[firstStep()]] - `calls` [EXTRACTED]
-- [[getInstaller()]] - `calls` [EXTRACTED]
-- [[go()]] - `calls` [EXTRACTED]
-- [[installApk()]] - `calls` [EXTRACTED]
-- [[installerName()]] - `calls` [EXTRACTED]
-- [[later()]] - `calls` [EXTRACTED]
-- [[latestNow()]] - `calls` [EXTRACTED]
-- [[mb()]] - `contains` [EXTRACTED]
-- [[setInstaller()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
-- [[usePopLook()]] - `calls` [EXTRACTED]
+- [[dayOf()]] - `contains` [EXTRACTED]
+- [[enableScrollLater()]] - `contains` [EXTRACTED]
+- [[getPlayHistory()]] - `calls` [EXTRACTED]
+- [[onBegin()]] - `contains` [EXTRACTED]
+- [[onDeactivate()]] - `contains` [EXTRACTED]
+- [[onUpdate()]] - `contains` [EXTRACTED]
+- [[popupFill()]] - `calls` [EXTRACTED]
+- [[row()_1]] - `contains` [EXTRACTED]
+- [[seg()_1]] - `contains` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
+- [[useDbVersion()]] - `calls` [EXTRACTED]
+- [[useHeavyReady()]] - `calls` [EXTRACTED]
+- [[usePlayerPickLater()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
-- [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_1

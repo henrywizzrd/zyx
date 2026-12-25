@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_34
 ---
 
 # PlayerProvider.tsx
@@ -20,6 +20,8 @@ tags:
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DragContext]] - `contains` [EXTRACTED]
@@ -134,4 +136,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_34

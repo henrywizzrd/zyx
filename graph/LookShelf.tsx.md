@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_0
 ---
 
 # LookShelf.tsx
@@ -29,4 +29,4 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_0

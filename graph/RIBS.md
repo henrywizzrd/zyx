@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 76"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_76
 ---
 
 # RIBS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Room.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_76

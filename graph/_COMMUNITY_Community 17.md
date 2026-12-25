@@ -1,68 +1,74 @@
 ---
 type: community
-members: 55
+members: 61
 ---
 
 # Community 17
 
-**Members:** 55 nodes
+**Members:** 61 nodes
 
 ## Members
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
-- [[Filter_1]] - code - src/screens/LogScreen.tsx
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[Seg()]] - code - src/screens/LogOverview.tsx
-- [[SendResult]] - code - src/data/logShare.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[channel.ts]] - code - src/data/channel.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayOf()]] - code - src/data/applog.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()_2]] - code - src/screens/LogScreen.tsx
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()_2]] - code - src/data/deviceReport.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_29]] - code - src/screens/LogOverview.tsx
-- [[styles_30]] - code - src/screens/LogScreen.tsx
-- [[subs_8]] - code - src/data/crashReports.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
+- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
+- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
+- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
+- [[Filter_1]] - code - src/screens/LibraryScreen.tsx
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[Item_3]] - code - src/screens/LibraryScreen.tsx
+- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ICON_1]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
+- [[MaskedView_5]] - code - src/screens/LibraryScreen.tsx
+- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
+- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
+- [[PickedImage]] - code - src/data/profile.ts
+- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[Sort]] - code - src/screens/LibraryScreen.tsx
+- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
+- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
+- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
+- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
+- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
+- [[editImage()]] - code - src/screens/LibraryScreen.tsx
+- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
+- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[lum()_2]] - code - src/screens/LibraryScreen.tsx
+- [[matches()]] - code - src/screens/LibraryScreen.tsx
+- [[open()_2]] - code - src/screens/LibraryScreen.tsx
+- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
+- [[openMyQr()]] - code - src/components/QrSheet.tsx
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
+- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
+- [[savedView()]] - code - src/screens/LibraryScreen.tsx
+- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[setSort()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[sheet()_1]] - code - src/components/useSongMenu.ts
+- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
+- [[showSection()]] - code - src/screens/LibraryScreen.tsx
+- [[side()]] - code - src/screens/LibraryScreen.tsx
+- [[styles_37]] - code - src/screens/LibraryScreen.tsx
+- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[tap()]] - code - src/screens/LibraryScreen.tsx
+- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[userLink()]] - code - src/data/shareLink.ts
+- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
+- [[withAlpha()_1]] - code - src/screens/LibraryScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,36 +78,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 49]]
-- 10 edges to [[_COMMUNITY_Community 50]]
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 94]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 131]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 22 edges to [[_COMMUNITY_Community 3]]
+- 22 edges to [[_COMMUNITY_Community 2]]
+- 22 edges to [[_COMMUNITY_Community 5]]
+- 17 edges to [[_COMMUNITY_Community 46]]
+- 15 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 12 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 48]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 20 communities
-- [[LogOverview.tsx]] - degree 25, connects to 12 communities
-- [[LogScreen()]] - degree 37, connects to 11 communities
-- [[deviceReport.ts]] - degree 22, connects to 6 communities
-- [[logShare.ts]] - degree 22, connects to 6 communities
+- [[LibraryScreen.tsx]] - degree 191, connects to 42 communities
+- [[LibraryScreen()]] - degree 93, connects to 30 communities
+- [[renderItems()]] - degree 16, connects to 6 communities
+- [[openMyQr()]] - degree 9, connects to 4 communities
+- [[userLink()]] - degree 9, connects to 4 communities

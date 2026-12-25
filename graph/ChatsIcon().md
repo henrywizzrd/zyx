@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 87"
+community: "Community 78"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_78
 ---
 
 # ChatsIcon()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ReactIcons.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_78

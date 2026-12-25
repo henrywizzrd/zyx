@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 75"
+community: "Community 19"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_19
 ---
 
 # FADE_STEP
@@ -15,4 +15,4 @@ tags:
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[crossfade.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_19

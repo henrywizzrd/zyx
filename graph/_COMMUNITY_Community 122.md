@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 122
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert_1]] - code - scripts/test/app-update.test.js
-- [[asset()_1]] - code - scripts/test/app-update.test.js
-- [[fs_6]] - code - scripts/test/app-update.test.js
-- [[mod_1]] - code - scripts/test/app-update.test.js
-- [[path_3]] - code - scripts/test/app-update.test.js
-- [[pure_1]] - code - scripts/test/app-update.test.js
-- [[ref_node_test]] - concept
-- [[rel]] - code - scripts/test/app-update.test.js
-- [[src_2]] - code - scripts/test/app-update.test.js
-- [[test_1]] - code - scripts/test/app-update.test.js
-- [[ts_1]] - code - scripts/test/app-update.test.js
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[Star()]] - code - src/components/WrapPill.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[styles_32]] - code - src/components/WrapPill.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +28,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 91]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[app-update.test.js]] - degree 17, connects to 3 communities
-- [[ref_node_test]] - degree 2, connects to 1 community
+- [[WrapPill.tsx]] - degree 31, connects to 13 communities
+- [[WrapPill()]] - degree 12, connects to 8 communities
+- [[useStill()]] - degree 12, connects to 5 communities
+- [[wrapYear()]] - degree 4, connects to 1 community
+- [[FOIL]] - degree 2, connects to 1 community

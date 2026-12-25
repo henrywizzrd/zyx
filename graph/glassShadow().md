@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # glassShadow()
@@ -57,6 +57,6 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
 - [[solidShadow()]] - `calls` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 144"
-location: "L184"
+community: "Community 1"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_1
 ---
 
 # .onClose()
 
 ## Connections
-- [[VinylProps]] - `method` [EXTRACTED]
+- [[SheetProps]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_1

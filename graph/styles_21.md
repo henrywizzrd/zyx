@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 12"
-location: "L386"
+community: "Community 100"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_100
 ---
 
 # styles
 
 ## Connections
-- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_100

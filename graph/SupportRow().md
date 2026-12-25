@@ -1,23 +1,23 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 0"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_0
 ---
 
 # SupportRow()
 
 ## Connections
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_0

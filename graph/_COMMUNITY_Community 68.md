@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 68
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[LyricsProps]] - code - src/components/LyricsView.tsx
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_8]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[Row_1]] - code - src/components/LyricsView.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_89]] - code - src/components/LyricsView.tsx
-- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_6]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,28 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[LyricsView.tsx]] - degree 53, connects to 20 communities
-- [[LyricsViewInner()]] - degree 23, connects to 7 communities
-- [[KText]] - degree 3, connects to 1 community
+- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities

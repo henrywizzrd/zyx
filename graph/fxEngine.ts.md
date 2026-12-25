@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 2"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_15
 ---
 
 # fxEngine.ts
@@ -15,6 +15,8 @@ tags:
 - [[Api]] - `contains` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Buf]] - `contains` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[Ctx_3]] - `contains` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EQ_FREQS]] - `contains` [EXTRACTED]
@@ -86,7 +88,7 @@ tags:
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
-- [[fs()_1]] - `contains` [EXTRACTED]
+- [[fs()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
@@ -102,7 +104,7 @@ tags:
 - [[hall]] - `contains` [EXTRACTED]
 - [[hallListeners]] - `contains` [EXTRACTED]
 - [[heard()]] - `contains` [EXTRACTED]
-- [[hold()]] - `contains` [EXTRACTED]
+- [[hold()_1]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
@@ -155,7 +157,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()_1]] - `contains` [EXTRACTED]
+- [[sync()]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -166,4 +168,4 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,51 +1,54 @@
 ---
 type: community
-members: 38
+members: 41
 ---
 
 # Community 39
 
-**Members:** 38 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[AlexButton()]] - code - src/components/AlexMessage.tsx
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_2]] - code - src/components/AlexMessage.tsx
-- [[compute()]] - code - src/data/streak.ts
-- [[dayKey()]] - code - src/data/streak.ts
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()]] - code - src/components/AlexMessage.tsx
-- [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()_1]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_3]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_60]] - code - src/components/AlexMessage.tsx
-- [[subs_15]] - code - src/components/AlexMessage.tsx
-- [[subs_16]] - code - src/data/streak.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[CardFrame]] - code - src/data/frames.ts
+- [[FRAMES_ON]] - code - src/data/frames.ts
+- [[FRAME_IDS]] - code - src/data/frames.ts
+- [[FREE_FRAMES]] - code - src/data/frames.ts
+- [[FrameFx]] - code - src/data/frames.ts
+- [[IMG]] - code - src/data/frames.ts
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
+- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
+- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
+- [[current_1]] - code - src/data/frames.ts
+- [[frames.ts]] - code - src/data/frames.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[ref_assets_frames_christmas_216_webp]] - concept
+- [[ref_assets_frames_christmas_486_webp]] - concept
+- [[ref_assets_frames_christmas_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
+- [[ref_assets_frames_christmas_card_mid_webp]] - concept
+- [[ref_assets_frames_christmas_card_sock_webp]] - concept
+- [[ref_assets_frames_christmas_card_top_webp]] - concept
+- [[ref_assets_frames_fx_butterfly_webp]] - concept
+- [[ref_assets_frames_fx_glow_png]] - concept
+- [[ref_assets_frames_fx_petal_png]] - concept
+- [[ref_assets_frames_fx_sleigh_webp]] - concept
+- [[ref_assets_frames_fx_star_png]] - concept
+- [[ref_assets_frames_golden_laurel_192_webp]] - concept
+- [[ref_assets_frames_golden_laurel_432_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
+- [[ref_assets_frames_white_rose_216_webp]] - concept
+- [[ref_assets_frames_white_rose_486_webp]] - concept
+- [[subs_16]] - code - src/data/frames.ts
+- [[variant.ts]] - code - src/data/variant.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,42 +58,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 100]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 59, connects to 24 communities
-- [[streak.ts]] - degree 33, connects to 13 communities
-- [[AlexPopup()]] - degree 16, connects to 6 communities
-- [[Alex()]] - degree 12, connects to 4 communities
-- [[AlexButton()]] - degree 9, connects to 4 communities
+- [[frames.ts]] - degree 69, connects to 10 communities
+- [[IS_LAB]] - degree 7, connects to 5 communities
+- [[variant.ts]] - degree 7, connects to 4 communities
+- [[wearFrame()]] - degree 4, connects to 2 communities
+- [[isLab()]] - degree 2, connects to 1 community

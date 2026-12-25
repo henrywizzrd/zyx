@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 85"
+community: "Community 81"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_81
 ---
 
 # SPRING_FLICK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[motion.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_81

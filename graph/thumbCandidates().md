@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 108"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_108
 ---
 
 # thumbCandidates()
@@ -25,4 +25,4 @@ tags:
 - [[updateCoverTint()]] - `calls` [EXTRACTED]
 - [[useGrayCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_108

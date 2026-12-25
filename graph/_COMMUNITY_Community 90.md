@@ -1,33 +1,30 @@
 ---
 type: community
-members: 20
+members: 17
 ---
 
 # Community 90
 
-**Members:** 20 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[levelOf()]] - code - src/components/glass/blurLevel.ts
-- [[load()_5]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[save()_3]] - code - src/components/glass/blurLevel.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[subs_29]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_6]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_6]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[open()_13]] - code - src/screens/openContext.ts
+- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_107]] - code - src/screens/MuseumScreen.tsx
+- [[useOpenContext()]] - code - src/screens/openContext.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +34,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 84]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[blurLevel.ts]] - degree 30, connects to 7 communities
-- [[noteBlurMotion()]] - degree 7, connects to 2 communities
-- [[load()_5]] - degree 6, connects to 2 communities
-- [[setBlurPick()]] - degree 5, connects to 2 communities
-- [[useBlurPick()]] - degree 5, connects to 2 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 22 communities
+- [[MuseumScreen()]] - degree 31, connects to 14 communities
+- [[useOpenContext()]] - degree 17, connects to 7 communities
+- [[CardDeck()]] - degree 9, connects to 4 communities
+- [[cell()_6]] - degree 7, connects to 2 communities

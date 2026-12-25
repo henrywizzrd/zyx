@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 0"
-location: "L704"
+community: "Community 138"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_138
 ---
 
 # open()
 
 ## Connections
-- [[usePicksModel()]] - `contains` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_138

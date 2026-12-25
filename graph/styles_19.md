@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 12"
-location: "L404"
+community: "Community 10"
+location: "L543"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_10

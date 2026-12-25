@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchFocus.tsx"
+source_file: "src/components/kit/ArtistCard.tsx"
 type: "code"
-community: "Community 57"
-location: "L103"
+community: "Community 61"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_61
 ---
 
 # styles
 
 ## Connections
-- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
+- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_61

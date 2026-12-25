@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 12"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_12
 ---
 
 # fmtNum()
@@ -15,4 +15,4 @@ tags:
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_12

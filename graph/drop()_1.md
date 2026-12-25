@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/codeLyrics/CodeStage.tsx"
 type: "code"
-community: "Community 29"
-location: "L142"
+community: "Community 43"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_43
 ---
 
 # drop()
 
 ## Connections
-- [[candle()]] - `contains` [EXTRACTED]
+- [[CodeStage()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_43

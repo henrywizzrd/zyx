@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 133
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[browse()]] - code - src/music/ytmusic.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()_1]] - code - src/screens/AppIconScreen.tsx
+- [[pick()_2]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,22 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
-- [[browse()]] - degree 6, connects to 4 communities
-- [[getAudioOnce()]] - degree 7, connects to 3 communities
-- [[getAudio()]] - degree 5, connects to 3 communities
-- [[withTimeout()]] - degree 5, connects to 2 communities
+- [[AppIconScreen()]] - degree 17, connects to 4 communities
+- [[pick()_2]] - degree 6, connects to 2 communities
+- [[wordIconId()]] - degree 5, connects to 2 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[iconTile()]] - degree 5, connects to 1 community

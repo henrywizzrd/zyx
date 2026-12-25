@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 114"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_5
 ---
 
 # AlexBubble.tsx
@@ -17,17 +17,17 @@ tags:
 - [[BUBBLE_MIN]] - `contains` [EXTRACTED]
 - [[BubbleSkin()]] - `contains` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
-- [[Count()_1]] - `imports` [EXTRACTED]
+- [[Count()]] - `imports` [EXTRACTED]
 - [[Count.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[LENS]] - `imports` [EXTRACTED]
-- [[MaskedView_2]] - `contains` [EXTRACTED]
+- [[LENS_1]] - `imports` [EXTRACTED]
+- [[MaskedView_7]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Skin]] - `contains` [EXTRACTED]
+- [[Skin_1]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_15]] - `contains` [EXTRACTED]
+- [[styles_70]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAlexSay()]] - `imports` [EXTRACTED]
@@ -74,4 +74,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_5

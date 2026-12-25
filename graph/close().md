@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
 community: "Community 12"
-location: "L342"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # close()
 
 ## Connections
-- [[FloatPopup()]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()]] - `calls` [EXTRACTED]
+- [[end()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

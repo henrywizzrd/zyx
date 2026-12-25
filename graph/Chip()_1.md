@@ -1,22 +1,22 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 6"
-location: "L69"
+community: "Community 36"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_36
 ---
 
 # Chip()
 
 ## Connections
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep()]] - `calls` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
+- [[Hard()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[popEdge()]] - `calls` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_36

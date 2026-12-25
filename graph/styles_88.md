@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TopCluster.tsx"
+source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 63"
-location: "L44"
+community: "Community 73"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_73
 ---
 
 # styles
 
 ## Connections
-- [[TopCluster.tsx]] - `contains` [EXTRACTED]
+- [[Cassette.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_73

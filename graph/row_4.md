@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 27"
+community: "Community 32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_32
 ---
 
 # row
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.send_room_message()_1]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_32

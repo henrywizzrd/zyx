@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 8"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_8
 ---
 
 # shelfKind()
@@ -15,4 +15,4 @@ tags:
 - [[ArtistScreen()]] - `contains` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_8

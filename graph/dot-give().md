@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 60"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_60
 ---
 
 # .give()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LayerCtx]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_60

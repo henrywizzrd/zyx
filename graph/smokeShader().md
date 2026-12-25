@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/smoke.ts"
 type: "code"
-community: "Community 67"
+community: "Community 79"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_79
 ---
 
 # smokeShader()
@@ -21,4 +21,4 @@ tags:
 - [[draw()_2]] - `calls` [EXTRACTED]
 - [[smoke.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_79

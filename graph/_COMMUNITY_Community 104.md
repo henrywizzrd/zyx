@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 104
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_1]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_2]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
+- [[getMutuals()]] - degree 4, connects to 2 communities

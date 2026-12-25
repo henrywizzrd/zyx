@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 18"
+community: "Community 47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_47
 ---
 
 # ref_react_native_reanimated
@@ -31,6 +31,8 @@ tags:
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[Count.tsx]] - `imports_from` [EXTRACTED]
@@ -132,4 +134,4 @@ tags:
 - [[tabFade.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_47

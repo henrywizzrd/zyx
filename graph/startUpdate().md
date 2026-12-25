@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 18"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_18
 ---
 
 # startUpdate()
@@ -17,6 +17,6 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]
 - [[getInstaller()]] - `calls` [EXTRACTED]
-- [[go()]] - `calls` [EXTRACTED]
+- [[go()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_18

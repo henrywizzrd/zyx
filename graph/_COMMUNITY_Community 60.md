@@ -1,44 +1,43 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 60
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Entry]] - code - src/data/rooms.ts
-- [[HeardItem]] - code - src/data/db.ts
-- [[Item_3]] - code - src/data/mock.ts
-- [[KeptCollection]] - code - src/data/keptCollections.ts
-- [[KeptKind]] - code - src/data/keptCollections.ts
-- [[ListenStats]] - code - src/data/db.ts
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[Taste]] - code - src/data/db.ts
-- [[Track]] - code - src/data/mock.ts
-- [[WrapData]] - code - src/data/db.ts
-- [[fillKept()]] - code - src/data/keptCollections.ts
-- [[followers]] - code - src/data/mock.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[getKept()]] - code - src/data/keptCollections.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[ids]] - code - src/data/keptCollections.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keep()_1]] - code - src/data/keptCollections.ts
-- [[keptCollections.ts]] - code - src/data/keptCollections.ts
-- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
-- [[keyOf()]] - code - src/data/keptCollections.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[mem_2]] - code - src/data/keptCollections.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[onDisk]] - code - src/data/keptCollections.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[remember()_1]] - code - src/data/keptCollections.ts
-- [[tracks]] - code - src/data/mock.ts
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()_2]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_28]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,42 +47,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 48, connects to 26 communities
-- [[Track]] - degree 49, connects to 24 communities
-- [[keptCollections.ts]] - degree 27, connects to 8 communities
-- [[Room]] - degree 6, connects to 4 communities
-- [[isDownloaded()]] - degree 8, connects to 3 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[Lens.tsx]] - degree 20, connects to 4 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community
+- [[Lens()]] - degree 6, connects to 1 community

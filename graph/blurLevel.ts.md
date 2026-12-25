@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 90"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_77
 ---
 
 # blurLevel.ts
@@ -38,9 +38,9 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[save()_3]] - `contains` [EXTRACTED]
 - [[setBlurPick()]] - `contains` [EXTRACTED]
-- [[subs_29]] - `contains` [EXTRACTED]
-- [[subscribe()_6]] - `contains` [EXTRACTED]
+- [[subs_30]] - `contains` [EXTRACTED]
+- [[subscribe()_3]] - `contains` [EXTRACTED]
 - [[useBlurLevel()]] - `contains` [EXTRACTED]
 - [[useBlurPick()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_77

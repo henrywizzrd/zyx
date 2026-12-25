@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_1
 ---
 
 # CreateRoomScreen.tsx
@@ -48,14 +48,14 @@ tags:
 - [[countIn()]] - `contains` [EXTRACTED]
 - [[createRoom()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()]] - `imports` [EXTRACTED]
+- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[myPlaylists()_1]] - `imports` [EXTRACTED]
+- [[myPlaylists()]] - `imports` [EXTRACTED]
 - [[pickRoomFile()]] - `imports` [EXTRACTED]
 - [[pickRoomPhoto()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[saveToApp()]] - `imports` [EXTRACTED]
 - [[setRoomCover()]] - `imports` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_17]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_1

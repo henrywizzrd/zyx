@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[c()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[rgb()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community
+- [[material()]] - degree 4, connects to 2 communities
+- [[rgb()]] - degree 2, connects to 1 community

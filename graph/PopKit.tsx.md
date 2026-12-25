@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_28
 ---
 
 # PopKit.tsx
@@ -19,7 +19,7 @@ tags:
 - [[BlurView()]] - `imports` [EXTRACTED]
 - [[CloseIcon()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()]] - `contains` [EXTRACTED]
+- [[CoverBox()_1]] - `contains` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Digit()]] - `contains` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
-- [[alpha()_1]] - `contains` [EXTRACTED]
+- [[alpha()]] - `contains` [EXTRACTED]
 - [[canCopy()]] - `contains` [EXTRACTED]
 - [[colorFor()]] - `contains` [EXTRACTED]
 - [[copyText()]] - `contains` [EXTRACTED]
@@ -71,8 +71,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_19]] - `contains` [EXTRACTED]
+- [[styles_51]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_28

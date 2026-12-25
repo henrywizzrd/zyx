@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 102"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_0
 ---
 
 # AdminScreen.tsx
@@ -15,7 +15,7 @@ tags:
 - [[AdminDeviceScreen()]] - `contains` [EXTRACTED]
 - [[AdminScreen()]] - `contains` [EXTRACTED]
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
-- [[Chip()_1]] - `contains` [EXTRACTED]
+- [[Chip()]] - `contains` [EXTRACTED]
 - [[DOT]] - `contains` [EXTRACTED]
 - [[Device]] - `contains` [EXTRACTED]
 - [[Dot()]] - `contains` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_3]] - `imports` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Status]] - `contains` [EXTRACTED]
@@ -48,11 +48,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[sb()]] - `contains` [EXTRACTED]
 - [[statusOf()]] - `contains` [EXTRACTED]
-- [[styles_12]] - `contains` [EXTRACTED]
+- [[styles_2]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_0

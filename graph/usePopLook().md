@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 3"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_3
 ---
 
 # usePopLook()
@@ -29,9 +29,9 @@ tags:
 - [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_1]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_3

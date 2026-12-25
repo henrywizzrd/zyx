@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/NeedleStep.tsx"
+source_file: "src/debug/FpsMeter.tsx"
 type: "code"
-community: "Community 55"
-location: "L194"
+community: "Community 56"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
+- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_56

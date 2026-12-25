@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/012_scale.sql"
 type: "code"
-community: "Community 45"
+community: "Community 50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_50
 ---
 
 # 012_scale.sql
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[post_comments_user]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_50

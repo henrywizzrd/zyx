@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 30"
+community: "Community 0"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_0
 ---
 
 # POP_ACCENTS
@@ -23,6 +23,7 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
+- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
@@ -38,4 +39,4 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MomentsSection.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 86"
-location: "L157"
+community: "Community 9"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
+- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_9

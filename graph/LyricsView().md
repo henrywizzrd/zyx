@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 10"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # LyricsView()
@@ -27,4 +27,4 @@ tags:
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 - [[useHeavyReady()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

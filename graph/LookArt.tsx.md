@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_0
 ---
 
 # LookArt.tsx
 
 ## Connections
 - [[HomeArt]] - `contains` [EXTRACTED]
-- [[LINE]] - `contains` [EXTRACTED]
-- [[Look_2]] - `imports` [EXTRACTED]
+- [[LINE_1]] - `contains` [EXTRACTED]
+- [[Look]] - `imports` [EXTRACTED]
 - [[POP_SHADOW_OFFSET]] - `imports` [EXTRACTED]
 - [[PlayerArt]] - `contains` [EXTRACTED]
 - [[PlayerLook]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[themeWith()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_0

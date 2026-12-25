@@ -1,19 +1,19 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 28"
-location: "L65"
+community: "Community 31"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_31
 ---
 
 # load()
 
 ## Connections
-- [[UserScreen()]] - `contains` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[fetchCommentTree()]] - `calls` [EXTRACTED]
+- [[send()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_31

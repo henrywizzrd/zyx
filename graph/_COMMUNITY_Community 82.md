@@ -1,35 +1,33 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 82
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Label()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[box()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[nameOf()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,29 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 21 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[ThemeStudioScreen()]] - degree 27, connects to 14 communities
-- [[GlassPane()]] - degree 23, connects to 8 communities
-- [[CartoonPane()]] - degree 12, connects to 7 communities
-- [[files.ts]] - degree 8, connects to 5 communities
-- [[Accents()]] - degree 7, connects to 5 communities
+- [[searchPlaylists()]] - degree 7, connects to 4 communities
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

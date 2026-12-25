@@ -1,19 +1,17 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 97"
-location: "L200"
+community: "Community 96"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_96
 ---
 
 # pick()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[chooseUsername()]] - `calls` [EXTRACTED]
-- [[errText()]] - `calls` [EXTRACTED]
+- [[sanitizePop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_96

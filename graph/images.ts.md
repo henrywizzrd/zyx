@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/images.ts"
 type: "code"
-community: "Community 62"
+community: "Community 106"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_106
 ---
 
 # images.ts
@@ -17,7 +17,7 @@ tags:
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()]] - `contains` [EXTRACTED]
+- [[deleteAppFile()_1]] - `contains` [EXTRACTED]
 - [[holdPortrait()]] - `contains` [EXTRACTED]
 - [[keepUpright()]] - `imports` [EXTRACTED]
 - [[letTurn()]] - `imports` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[saveToApp()]] - `contains` [EXTRACTED]
 - [[upright.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_106

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 126"
-location: "L175"
+community: "Community 11"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_11
 ---
 
 # styles
 
 ## Connections
-- [[AppIconScreen.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_11

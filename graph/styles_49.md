@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Img.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 31"
-location: "L40"
+community: "Community 25"
+location: "L487"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_25
 ---
 
 # styles
 
 ## Connections
-- [[Img.tsx]] - `contains` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 19"
-location: "L296"
+community: "Community 1"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_1
 ---
 
 # onDeactivate()
 
 ## Connections
-- [[ActionSheetProvider()]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_1

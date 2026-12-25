@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
 community: "Community 1"
-location: "L30"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # MaskedView
 
 ## Connections
-- [[UserScreen.tsx]] - `contains` [EXTRACTED]
-- [[cover()_1]] - `calls` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

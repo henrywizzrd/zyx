@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 37"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_37
 ---
 
 # dotText()
@@ -23,8 +23,8 @@ tags:
 - [[FlowTop()]] - `calls` [EXTRACTED]
 - [[LanguageStep()]] - `calls` [EXTRACTED]
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
-- [[field()_1]] - `calls` [EXTRACTED]
+- [[field()]] - `calls` [EXTRACTED]
 - [[fontsLoaded()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_37

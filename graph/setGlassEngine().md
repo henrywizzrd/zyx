@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 59"
+community: "Community 60"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_60
 ---
 
 # setGlassEngine()
@@ -16,4 +16,4 @@ tags:
 - [[getGlassEngine()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_60

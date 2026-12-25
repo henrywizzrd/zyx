@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 13"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_13
 ---
 
 # SearchScreen()
@@ -19,7 +19,7 @@ tags:
 - [[GenreTile()]] - `calls` [EXTRACTED]
 - [[HeaderCircle()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
-- [[MaskedView_9]] - `calls` [EXTRACTED]
+- [[MaskedView_3]] - `calls` [EXTRACTED]
 - [[Pulse()]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[blurSearch()]] - `contains` [EXTRACTED]
-- [[clear()_2]] - `contains` [EXTRACTED]
+- [[clear()]] - `contains` [EXTRACTED]
 - [[fmtLong()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
 - [[getSuggest()]] - `calls` [EXTRACTED]
@@ -44,11 +44,11 @@ tags:
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[matChip()]] - `calls` [EXTRACTED]
 - [[matRow()]] - `calls` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 - [[onChangeText()]] - `contains` [EXTRACTED]
 - [[onSearchFocusRequest()]] - `calls` [EXTRACTED]
 - [[onSuggestItem()]] - `contains` [EXTRACTED]
-- [[openCard()_2]] - `contains` [EXTRACTED]
+- [[openCard()]] - `contains` [EXTRACTED]
 - [[openLib()]] - `contains` [EXTRACTED]
 - [[popEdge()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `contains` [EXTRACTED]
@@ -78,4 +78,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_13

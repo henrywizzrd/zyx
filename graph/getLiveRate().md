@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 29"
+community: "Community 27"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_27
 ---
 
 # getLiveRate()
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
+- [[CodeStage()]] - `calls` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
@@ -25,4 +27,4 @@ tags:
 - [[readTime()]] - `calls` [EXTRACTED]
 - [[useNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_27

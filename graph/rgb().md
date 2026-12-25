@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 37"
-location: "L40"
+community: "Community 159"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_159
 ---
 
 # rgb()
 
 ## Connections
-- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
+- [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_159

@@ -1,21 +1,21 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 66"
-location: "L78"
+community: "Community 24"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_24
 ---
 
 # build()
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[hsl()_2]] - `calls` [EXTRACTED]
-- [[rgba()]] - `calls` [EXTRACTED]
-- [[updateCoverTint()]] - `calls` [EXTRACTED]
+- [[discImage()]] - `calls` [EXTRACTED]
+- [[discImage.ts]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_24

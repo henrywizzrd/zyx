@@ -1,5 +1,5 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/data/alexBrain.ts"
 type: "code"
 community: "Community 53"
 location: "L48"
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 99
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[emit()_2]] - code - src/player/sleepTimer.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_4]] - code - src/player/sleepTimer.ts
-- [[subs_31]] - code - src/player/sleepTimer.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,23 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[sleepTimer.ts]] - degree 21, connects to 7 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 7 communities
-- [[useSleepTimerSheet()]] - degree 14, connects to 5 communities
-- [[cancelSleepTimer()]] - degree 8, connects to 3 communities
-- [[liveSleepTimer()]] - degree 6, connects to 3 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

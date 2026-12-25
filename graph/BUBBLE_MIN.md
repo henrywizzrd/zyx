@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 114"
+community: "Community 38"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_38
 ---
 
 # BUBBLE_MIN
@@ -15,4 +15,4 @@ tags:
 - [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_38

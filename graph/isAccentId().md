@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 26"
+community: "Community 96"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_96
 ---
 
 # isAccentId()
@@ -18,4 +18,4 @@ tags:
 - [[hazeSeed()]] - `calls` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_96

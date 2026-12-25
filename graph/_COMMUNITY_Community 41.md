@@ -1,49 +1,54 @@
 ---
 type: community
-members: 36
+members: 41
 ---
 
 # Community 41
 
-**Members:** 36 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step_1]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[isNetwork()]] - code - src/data/auth.ts
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[DEFAULT_1]] - code - src/components/search/layout.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[hashOf()_1]] - code - src/data/sharedSync.ts
+- [[hits]] - code - src/components/glass/autoLens.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[kvGet()]] - code - src/data/db.ts
 - [[kvSet()]] - code - src/data/db.ts
+- [[load()_4]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
 - [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[ref_expo_web_browser]] - concept
+- [[one()_1]] - code - src/components/search/layout.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
 - [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_5]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[sb()_7]] - code - src/data/sharedSync.ts
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
+- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
 - [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_63]] - code - src/screens/AuthScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
+- [[subs_18]] - code - src/components/search/layout.ts
+- [[subs_19]] - code - src/data/readPosts.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
 - [[toAuth()]] - code - src/screens/AuthGate.tsx
 - [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,66 +58,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 24]]
-- 16 edges to [[_COMMUNITY_Community 97]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 94]]
-- 8 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 14]]
+- 16 edges to [[_COMMUNITY_Community 11]]
+- 14 edges to [[_COMMUNITY_Community 46]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 54]]
+- 13 edges to [[_COMMUNITY_Community 37]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 12 edges to [[_COMMUNITY_Community 65]]
+- 10 edges to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 105]]
 - 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 39]]
 - 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 70]]
 - 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 110, connects to 40 communities
-- [[auth.ts]] - degree 69, connects to 27 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 13 communities
-- [[changeUsername()]] - degree 7, connects to 3 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
+- [[kvSet()]] - degree 110, connects to 36 communities
+- [[kvGet()]] - degree 104, connects to 35 communities
+- [[searchlayout.ts]] - degree 23, connects to 7 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[autoLens.ts]] - degree 10, connects to 4 communities

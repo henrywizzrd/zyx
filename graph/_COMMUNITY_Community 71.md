@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 71
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[create()]] - code - src/screens/HomeScreen.tsx
-- [[createPlaylist()]] - code - src/data/db.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[newId()]] - code - src/data/db.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[playlistHas()]] - code - src/data/db.ts
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[renderBody()]] - code - src/components/ActionSheet.tsx
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_93]] - code - src/components/RoomCoverPicker.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_2]] - code - src/components/AppleDock.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_5]] - code - src/nav/SwipeBack.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
+- [[release()_2]] - code - src/components/AppleDock.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,40 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 23]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 34]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[RoomCoverPicker.tsx]] - degree 39, connects to 15 communities
-- [[getPlaylists()]] - degree 28, connects to 9 communities
-- [[renderBody()]] - degree 17, connects to 6 communities
-- [[library.ts]] - degree 16, connects to 6 communities
-- [[createPlaylist()]] - degree 13, connects to 5 communities
+- [[dockCollapse.ts]] - degree 18, connects to 10 communities
+- [[SwipeBack()]] - degree 15, connects to 7 communities
+- [[endMotion()]] - degree 16, connects to 5 communities
+- [[setDockCollapsed()]] - degree 9, connects to 4 communities
+- [[beginMotion()]] - degree 10, connects to 3 communities

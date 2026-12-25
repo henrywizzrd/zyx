@@ -1,18 +1,19 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 123"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_64
 ---
 
 # lyrics.ts
 
 ## Connections
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -23,20 +24,20 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
-- [[Status_1]] - `contains` [EXTRACTED]
+- [[Status_2]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
 - [[cleanTitle()]] - `contains` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
 - [[fetchLyrics()]] - `contains` [EXTRACTED]
 - [[fromItem()]] - `contains` [EXTRACTED]
 - [[getJson()]] - `contains` [EXTRACTED]
-- [[inflight_1]] - `contains` [EXTRACTED]
+- [[inflight_2]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[parseLrc()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[useLyrics()]] - `contains` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_64

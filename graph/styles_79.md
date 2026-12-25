@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 57"
-location: "L283"
+community: "Community 59"
+location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_59
 ---
 
 # styles
 
 ## Connections
-- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_59

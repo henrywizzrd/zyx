@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_12
 ---
 
 # StreakAvatar.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BORDER_COLORS]] - `contains` [EXTRACTED]
 - [[BorderId]] - `imports` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Count()_1]] - `imports` [EXTRACTED]
+- [[Count()]] - `imports` [EXTRACTED]
 - [[Count.tsx]] - `imports_from` [EXTRACTED]
 - [[DOT_RED()]] - `imports` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[alexEyes.ts]] - `imports_from` [EXTRACTED]
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[noteStreak()]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
 - [[openAccountDrawer()]] - `imports` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[startNotificationWatch()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_87]] - `contains` [EXTRACTED]
+- [[styles_26]] - `contains` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_12

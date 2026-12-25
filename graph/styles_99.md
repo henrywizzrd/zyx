@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/components/codeLyrics/CodeLyrics.tsx"
 type: "code"
-community: "Community 85"
-location: "L174"
+community: "Community 87"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_87
 ---
 
 # styles
 
 ## Connections
-- [[Scale.tsx]] - `contains` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_87

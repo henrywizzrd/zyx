@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 38"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_38
 ---
 
 # Recent()
@@ -28,7 +28,7 @@ tags:
 - [[onTabShown()]] - `calls` [EXTRACTED]
 - [[popThumb()]] - `calls` [EXTRACTED]
 - [[reload()]] - `contains` [EXTRACTED]
-- [[sig()]] - `contains` [EXTRACTED]
+- [[sig()_1]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useNavStack()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_38

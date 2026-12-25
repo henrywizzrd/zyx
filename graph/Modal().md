@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Modal.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 1"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_1
 ---
 
 # Modal()
@@ -53,7 +53,7 @@ tags:
 - [[RegionPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[windowUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_1

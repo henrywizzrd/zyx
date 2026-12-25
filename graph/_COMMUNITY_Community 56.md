@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_1]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_5]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[fireDoor]] - code - src/components/PlayerTransition.tsx
-- [[fireSolo]] - code - src/components/PlayerTransition.tsx
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ref_react_native_view_shot]] - concept
-- [[styles_78]] - code - src/components/PlayerTransition.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_2]] - code - src/debug/perfFlags.ts
+- [[set()_6]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_3]] - code - src/debug/bench.ts
+- [[styles_77]] - code - src/debug/FpsMeter.tsx
+- [[subs_24]] - code - src/debug/bench.ts
+- [[subs_25]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,36 +49,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 115]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 71, connects to 23 communities
-- [[PlayerTransition()]] - degree 20, connects to 9 communities
-- [[lightOpen.ts]] - degree 9, connects to 6 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[LIGHT_OPEN]] - degree 5, connects to 3 communities
+- [[perfFlags.ts]] - degree 30, connects to 10 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 6 communities
+- [[runBench()]] - degree 8, connects to 2 communities
+- [[setPerfFlag()]] - degree 5, connects to 2 communities

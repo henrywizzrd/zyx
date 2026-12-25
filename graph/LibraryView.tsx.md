@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_3
 ---
 
 # LibraryView.tsx
 
 ## Connections
 - [[Box]] - `contains` [EXTRACTED]
-- [[Cell()_2]] - `contains` [EXTRACTED]
+- [[Cell()_3]] - `contains` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryViewBody()]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[PopSwitch()]] - `imports` [EXTRACTED]
 - [[PopWords()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
-- [[Sort]] - `contains` [EXTRACTED]
+- [[Sort_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ViewItem]] - `contains` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_35]] - `contains` [EXTRACTED]
+- [[styles_56]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_3

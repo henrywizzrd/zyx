@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
-- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
-- [[apply()_2]] - code - src/components/vibrate.ts
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[go()_4]] - code - src/screens/NowPlayingScreen.tsx
-- [[go()_5]] - code - src/screens/onboarding/Flow.tsx
-- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[impactAsync()]] - code - src/components/vibrate.ts
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[listeners_6]] - code - src/components/vibrate.ts
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[notificationAsync()]] - code - src/components/vibrate.ts
-- [[open()_11]] - code - src/components/RoomsPanel.tsx
-- [[open()_12]] - code - src/screens/LiveTabScreen.tsx
-- [[pick()_5]] - code - src/components/HomeSwitcher.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[ref_expo_haptics]] - concept
-- [[run()_3]] - code - src/components/vibrate.ts
-- [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[setHaptics()]] - code - src/components/vibrate.ts
-- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
-- [[vibrate.ts]] - code - src/components/vibrate.ts
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_2]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[styles_89]] - code - src/components/HomeBento.tsx
+- [[styles_90]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,35 +41,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[vibrate.ts]] - degree 32, connects to 16 communities
-- [[impactAsync()]] - degree 19, connects to 8 communities
-- [[goLive()_1]] - degree 9, connects to 7 communities
-- [[selectionAsync()]] - degree 15, connects to 6 communities
-- [[join()_1]] - degree 6, connects to 2 communities
+- [[HomeBento.tsx]] - degree 37, connects to 11 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 10 communities
+- [[HomeSwitcher()]] - degree 17, connects to 7 communities
+- [[HomeBento]] - degree 9, connects to 6 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities

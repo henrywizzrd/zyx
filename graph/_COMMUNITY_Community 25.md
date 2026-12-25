@@ -8,55 +8,55 @@ members: 49
 **Members:** 49 nodes
 
 ## Members
-- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
-- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()_1]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[flushLog()]] - code - src/data/applog.ts
-- [[fmtTime()_1]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[installAppLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[load()]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[markCrash()]] - code - src/data/applog.ts
-- [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[notify()]] - code - src/data/applog.ts
-- [[p2()]] - code - src/data/applog.ts
-- [[pad()]] - code - src/data/applog.ts
-- [[pending_1]] - code - src/data/applog.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[safeJson()]] - code - src/data/applog.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[startRaf()]] - code - src/data/applog.ts
-- [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[subs_12]] - code - src/data/applog.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[wrap()]] - code - src/data/applog.ts
+- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
+- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
+- [[BeachScene]] - code - src/screens/beachFlat.ts
+- [[Letter()]] - code - src/screens/BeachPlayer.tsx
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[Row()_4]] - code - src/screens/BeachPlayer.tsx
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
+- [[Slider()]] - code - src/components/Slider.tsx
+- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
+- [[Volume_1]] - code - src/screens/HaloPlayer.tsx
+- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
+- [[Word()_1]] - code - src/screens/BeachPlayer.tsx
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[at()_2]] - code - src/components/Slider.tsx
+- [[audio()_1]] - code - src/music/lazy.ts
+- [[band()_1]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
+- [[change()]] - code - src/components/Slider.tsx
+- [[commit()]] - code - src/components/Slider.tsx
+- [[dots()]] - code - src/components/Slider.tsx
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[hold()]] - code - src/components/Slider.tsx
+- [[lay()]] - code - src/screens/beachFlat.ts
+- [[line()]] - code - src/screens/BeachPlayer.tsx
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()]] - code - src/screens/beachFlat.ts
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[rgb()_1]] - code - src/screens/BeachPlayer.tsx
+- [[rng()_1]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
+- [[starPath()]] - code - src/screens/beachFlat.ts
+- [[styles_49]] - code - src/screens/BeachPlayer.tsx
+- [[swellPhase()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
+- [[tone()]] - code - src/screens/BeachPlayer.tsx
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,74 +66,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 17]]
-- 14 edges to [[_COMMUNITY_Community 32]]
-- 9 edges to [[_COMMUNITY_Community 88]]
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 14]]
+- 31 edges to [[_COMMUNITY_Community 10]]
+- 11 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[applog.ts]] - degree 123, connects to 61 communities
-- [[cacheSet()]] - degree 28, connects to 10 communities
-- [[AppUpdater.tsx]] - degree 13, connects to 7 communities
-- [[flushLog()]] - degree 12, connects to 3 communities
-- [[installAppLog()]] - degree 12, connects to 3 communities
+- [[BeachPlayer.tsx]] - degree 63, connects to 18 communities
+- [[audio()_1]] - degree 28, connects to 9 communities
+- [[BeachNowPlaying()]] - degree 36, connects to 7 communities
+- [[Slider()]] - degree 19, connects to 4 communities
+- [[beachFlat.ts]] - degree 19, connects to 1 community

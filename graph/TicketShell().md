@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 96"
+community: "Community 9"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_9
 ---
 
 # TicketShell()
@@ -21,4 +21,4 @@ tags:
 - [[onS()]] - `contains` [EXTRACTED]
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_9

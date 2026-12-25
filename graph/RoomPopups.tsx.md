@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_28
 ---
 
 # RoomPopups.tsx
@@ -16,7 +16,7 @@ tags:
 - [[Avatar()]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `contains` [EXTRACTED]
 - [[ChatPopup()]] - `contains` [EXTRACTED]
-- [[CoverBox()]] - `imports` [EXTRACTED]
+- [[CoverBox()_1]] - `imports` [EXTRACTED]
 - [[FloatPopup()]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
-- [[alpha()_1]] - `imports` [EXTRACTED]
+- [[alpha()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_28

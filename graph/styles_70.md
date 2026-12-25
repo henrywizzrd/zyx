@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
 community: "Community 5"
-location: "L91"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_5

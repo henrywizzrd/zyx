@@ -1,35 +1,33 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 81
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_1]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[crest()]] - code - src/components/deck/Sea.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[run()_4]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[timing]] - code - src/theme/motion.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,20 +37,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 58]]
-- 10 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 47]]
 - 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
-- [[AvatarFrame()]] - degree 10, connects to 4 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FrameFx()]] - degree 9, connects to 1 community
+- [[motion.ts]] - degree 30, connects to 15 communities
+- [[Sea.tsx]] - degree 25, connects to 8 communities
+- [[runLoop()]] - degree 12, connects to 6 communities
+- [[setDepth()]] - degree 6, connects to 3 communities
+- [[Sea]] - degree 9, connects to 2 communities

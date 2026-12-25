@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 155
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[007_trending.sql]] - code - supabase/007_trending.sql
-- [[public.trending_top()]] - code - supabase/007_trending.sql
-- [[public.trending_weekly]] - code - supabase/007_trending.sql
-- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_155
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 4]]
+
+## Top bridge nodes
+- [[squish()_2]] - degree 3, connects to 1 community

@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 117
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
+- [[authenticated]] - code
+- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 121]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[public]] - degree 9, connects to 4 communities
+- [[authenticated]] - degree 4, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 2 communities
+- [[public.limit_library_backup()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community

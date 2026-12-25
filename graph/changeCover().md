@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
-- [[deleteAppFile()]] - `calls` [EXTRACTED]
+- [[deleteAppFile()_1]] - `calls` [EXTRACTED]
 - [[pickSquareImage()]] - `calls` [EXTRACTED]
 - [[setPlaylistCover()]] - `calls` [EXTRACTED]
 

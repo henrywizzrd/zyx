@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_0
 ---
 
 # ThemeProvider.tsx
@@ -75,7 +75,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Look_2]] - `contains` [EXTRACTED]
+- [[Look]] - `contains` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
@@ -221,6 +221,7 @@ tags:
 - [[skinPalette()]] - `imports` [EXTRACTED]
 - [[smokePalette()]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
+- [[store.ts]] - `imports_from` [EXTRACTED]
 - [[systemPreset()]] - `contains` [EXTRACTED]
 - [[themeBridge]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `contains` [EXTRACTED]
@@ -235,4 +236,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_0

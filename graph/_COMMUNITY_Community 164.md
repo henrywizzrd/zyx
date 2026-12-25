@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
+- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
 
 ## Live Query (requires Dataview plugin)
 

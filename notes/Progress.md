@@ -1,9 +1,10 @@
 # Progress
 
-## Where it stands (2026-12-25, 06:10)
+## Where it stands (2026-12-25, 14:30)
 
 - v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
 - `lab` is at `49036f21` (version 1.5.1; the code is that of `7e4036a9`): all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51686754523, Android and iOS. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.
+- Then `3b453e8e`, an in-app Lab update (no build): Code lyrics (`src/components/codeLyrics`), a lyrics look for every player, chosen in Settings > Player > Lyrics. Off by default. Checked in a web preview only: the curved glass runs as a Skia image filter on phones and has not been seen on one. Each closing writes a `code lyrics: … frames, …% late` line to the log; read it for the Galaxy A51 first.
 - Not checked on a phone yet: downloading and installing the APK, opening ESign / SideStore / AltStore, installing over an older version, the song previews of the find popup.
 - Before v1.5.1 goes out: `apps.json` on `main` (its address is fixed: people's phones keep it), and a hidden `<!-- app-notes en: … vi: … -->` block in the release text.
 - Sentry has been over its quota since 2026-12-22.

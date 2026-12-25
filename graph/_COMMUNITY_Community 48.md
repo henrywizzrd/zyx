@@ -1,47 +1,50 @@
 ---
 type: community
-members: 34
+members: 37
 ---
 
 # Community 48
 
-**Members:** 34 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-set()_4]] - code - src/components/deck/pages.tsx
-- [[APath_1]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EightPage()]] - code - src/components/deck/pages.tsx
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FOOT_H]] - code - src/components/deck/pages.tsx
-- [[FadePage()]] - code - src/components/deck/pages.tsx
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SleepValue()]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[at()_1]] - code - src/components/deck/pages.tsx
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[clock()_2]] - code - src/components/deck/pages.tsx
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[ramp()]] - code - src/components/deck/pages.tsx
-- [[resetHall()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[styles_67]] - code - src/components/deck/pages.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[x()]] - code - src/components/deck/pages.tsx
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_2]] - code - src/data/downloads.ts
+- [[fs()_3]] - code - src/data/downloads.ts
+- [[getDownloadedTracks()]] - code - src/data/db.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()_1]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_5]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,26 +54,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 40]]
-- 11 edges to [[_COMMUNITY_Community 75]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 18 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[pages.tsx]] - degree 62, connects to 16 communities
-- [[SleepPage()]] - degree 12, connects to 5 communities
-- [[FadePage()]] - degree 8, connects to 5 communities
-- [[EqPage()]] - degree 12, connects to 4 communities
-- [[SleepValue()]] - degree 7, connects to 4 communities
+- [[downloads.ts]] - degree 57, connects to 15 communities
+- [[getDownloadedTracks()]] - degree 9, connects to 5 communities
+- [[download()]] - degree 12, connects to 4 communities
+- [[known()_1]] - degree 10, connects to 2 communities
+- [[backfillCovers()]] - degree 8, connects to 2 communities

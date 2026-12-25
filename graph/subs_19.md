@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/importJob.ts"
+source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 44"
-location: "L28"
+community: "Community 41"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_41
 ---
 
 # subs
 
 ## Connections
-- [[importJob.ts]] - `contains` [EXTRACTED]
+- [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_41

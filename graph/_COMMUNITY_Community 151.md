@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 151
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_151
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
-
-## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community

@@ -1,46 +1,47 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 53
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[Box()]] - code - src/components/drawer/visuals.tsx
-- [[CAPACITY]] - code - src/data/collection.ts
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[GlassNow()]] - code - src/components/Glass.tsx
-- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
-- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Icon]] - code - src/components/AccountDrawer.tsx
-- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
-- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
-- [[Sweep()_1]] - code - src/components/AccountDrawer.tsx
-- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[VisualLook]] - code - src/components/drawer/visuals.tsx
-- [[card()_4]] - code - src/components/AccountDrawer.tsx
-- [[close()_4]] - code - src/components/AccountDrawer.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[finish()_4]] - code - src/components/AccountDrawer.tsx
-- [[go()_2]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[mini()]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()_2]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()_2]] - code - src/components/AccountDrawer.tsx
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[row()_7]] - code - src/components/AccountDrawer.tsx
-- [[see()]] - code - src/components/AccountDrawer.tsx
-- [[styles_74]] - code - src/components/AccountDrawer.tsx
-- [[subs_22]] - code - src/components/AccountDrawer.tsx
-- [[tile()_2]] - code - src/components/AccountDrawer.tsx
-- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[inflight_1]] - code - src/data/alexBrain.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[pickFor()]] - code - src/data/alexBrain.ts
+- [[picked]] - code - src/data/country.ts
+- [[queryFor()]] - code - src/data/country.ts
+- [[regionLabel()]] - code - src/data/country.ts
+- [[start()_1]] - code - src/data/alexBrain.ts
+- [[subs_22]] - code - src/data/alexBrain.ts
+- [[subs_23]] - code - src/data/country.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[tick()_1]] - code - src/data/alexBrain.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[useCountry()]] - code - src/data/country.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,37 +51,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 13]]
+- 14 edges to [[_COMMUNITY_Community 37]]
+- 10 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 12]]
 - 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 0]]
 - 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 80, connects to 26 communities
-- [[AccountDrawer()]] - degree 39, connects to 14 communities
-- [[visuals.tsx]] - degree 14, connects to 4 communities
-- [[tile()_2]] - degree 7, connects to 2 communities
-- [[mini()]] - degree 6, connects to 2 communities
+- [[alexBrain.ts]] - degree 38, connects to 14 communities
+- [[country.ts]] - degree 28, connects to 10 communities
+- [[useCountry()]] - degree 12, connects to 7 communities
+- [[pickFor()]] - degree 10, connects to 5 communities
+- [[deviceRegion.ts]] - degree 9, connects to 5 communities

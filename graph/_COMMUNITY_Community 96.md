@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 96
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look_3]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[pulse()_3]] - code - src/components/TicketPost.tsx
-- [[styles_106]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
+- [[clampN()]] - code - src/theme/ThemeProvider.tsx
+- [[derive()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
+- [[isAccentId()]] - code - src/theme/accents.ts
+- [[isLook()]] - code - src/theme/ThemeProvider.tsx
+- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
+- [[merge()]] - code - src/theme/ThemeProvider.tsx
+- [[migrate()]] - code - src/theme/ThemeProvider.tsx
+- [[noteOrientation()]] - code - src/components/rotateEnter.ts
+- [[orient()]] - code - src/theme/ThemeProvider.tsx
+- [[pick()_9]] - code - src/theme/ThemeProvider.tsx
+- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[toonSeed()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,23 +33,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 28 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 11 communities
-- [[ActionBox()]] - degree 8, connects to 5 communities
-- [[SquareBox()]] - degree 8, connects to 5 communities
-- [[TicketShell()]] - degree 8, connects to 3 communities
-- [[useTicketLook()]] - degree 3, connects to 1 community
+- [[ThemeProvider()]] - degree 31, connects to 9 communities
+- [[derive()]] - degree 13, connects to 4 communities
+- [[sanitize()]] - degree 11, connects to 4 communities
+- [[toonSeed()]] - degree 4, connects to 2 communities
+- [[noteOrientation()]] - degree 3, connects to 2 communities

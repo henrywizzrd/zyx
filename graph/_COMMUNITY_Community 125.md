@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[squish()]] - code - src/components/ZyxDock.tsx
-- [[widthOf()]] - code - src/components/ZyxDock.tsx
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[render()]] - code - src/screens/HomeScreen.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +28,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[ZyxDock()]] - degree 26, connects to 11 communities
-- [[zxBottom()]] - degree 3, connects to 2 communities
-- [[onBubbleHold()]] - degree 2, connects to 1 community
+- [[HomeScreen()]] - degree 39, connects to 16 communities
+- [[onHomeReselect()]] - degree 3, connects to 2 communities
+- [[header()]] - degree 5, connects to 1 community
+- [[greetingKey()]] - degree 2, connects to 1 community
+- [[openHomeFilter()]] - degree 2, connects to 1 community

@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_64
 ---
 
 # SpaceLyrics.tsx
 
 ## Connections
-- [[Data]] - `contains` [EXTRACTED]
+- [[Data_1]] - `contains` [EXTRACTED]
 - [[FONT]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[IDENT]] - `contains` [EXTRACTED]
@@ -36,11 +36,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[rnd()_3]] - `contains` [EXTRACTED]
+- [[rnd()_1]] - `contains` [EXTRACTED]
 - [[rx()]] - `contains` [EXTRACTED]
 - [[ry()]] - `contains` [EXTRACTED]
 - [[rz()]] - `contains` [EXTRACTED]
 - [[target()]] - `contains` [EXTRACTED]
 - [[tr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_64

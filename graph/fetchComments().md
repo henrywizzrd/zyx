@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 28"
+community: "Community 31"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_31
 ---
 
 # fetchComments()
@@ -15,8 +15,8 @@ tags:
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
-- [[nameOf()_2]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[nameOf()_3]] - `calls` [EXTRACTED]
 - [[sb()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 28"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_28
 ---
 
 # CreateRoomPopup()
@@ -27,17 +27,17 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
-- [[create()_1]] - `contains` [EXTRACTED]
-- [[label()]] - `contains` [EXTRACTED]
-- [[myPlaylists()_1]] - `indirect_call` [INFERRED]
+- [[create()_2]] - `contains` [EXTRACTED]
+- [[label()_2]] - `contains` [EXTRACTED]
+- [[myPlaylists()]] - `indirect_call` [INFERRED]
 - [[reserveRoomCode()]] - `calls` [EXTRACTED]
 - [[selectionAsync()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
-- [[toggle()_2]] - `contains` [EXTRACTED]
+- [[toggle()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_28

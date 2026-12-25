@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 31"
+community: "Community 3"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_3
 ---
 
 # greyTile()
 
 ## Connections
 - [[AttachThumb()]] - `calls` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[Piece()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_3

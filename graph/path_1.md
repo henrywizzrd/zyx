@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/lab-publish.js"
+source_file: "scripts/test/import-missing.test.js"
 type: "code"
-community: "Community 101"
-location: "L7"
+community: "Community 113"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_113
 ---
 
 # path
 
 ## Connections
-- [[lab-publish.js]] - `contains` [EXTRACTED]
+- [[import-missing.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_113

@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 40"
-location: "L18"
+community: "Community 10"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_10
 ---
 
 # APath
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
-- [[RoomPage()]] - `calls` [EXTRACTED]
-- [[Wall]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Ring]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_10

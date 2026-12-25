@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appGate.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 77"
-location: "L130"
+community: "Community 91"
+location: "L20"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_77
+  - graphify/INFERRED
+  - community/Community_91
 ---
 
 # subscribe()
 
 ## Connections
-- [[appGate.ts]] - `contains` [EXTRACTED]
-- [[useAppGate()]] - `indirect_call` [INFERRED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[usePageSliding()]] - `indirect_call` [INFERRED]
+- [[useSliding()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/INFERRED #community/Community_91

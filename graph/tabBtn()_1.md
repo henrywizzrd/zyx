@@ -1,20 +1,19 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 6"
-location: "L247"
+community: "Community 2"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_2
 ---
 
 # tabBtn()
 
 ## Connections
-- [[AttachPicker()]] - `contains` [EXTRACTED]
+- [[ProfileFeed()]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[popEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_2

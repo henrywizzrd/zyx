@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 87
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_7]] - code - src/components/ReactButton.tsx
-- [[pick()_8]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[Caret()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[CodeLyrics.tsx]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[EASE_2]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FX_NAME]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[Mono()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[Prompt()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[TabId_1]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[Terminal()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[TimeBar()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[cmd()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[mm()]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[read()_2]] - code - src/components/codeLyrics/CodeLyrics.tsx
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_99]] - code - src/components/codeLyrics/CodeLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +35,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 29, connects to 13 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
-- [[ReactButton()]] - degree 11, connects to 4 communities
-- [[ReactMenu()]] - degree 7, connects to 3 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
+- [[CodeLyrics.tsx]] - degree 46, connects to 14 communities
+- [[Terminal()]] - degree 16, connects to 7 communities
+- [[fontsLoaded()]] - degree 9, connects to 5 communities
+- [[setFxMode()]] - degree 9, connects to 3 communities
+- [[Mono()]] - degree 7, connects to 1 community

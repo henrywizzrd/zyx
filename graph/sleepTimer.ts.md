@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 99"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_19
 ---
 
 # sleepTimer.ts
@@ -18,7 +18,7 @@ tags:
 - [[SleepTimer]] - `contains` [EXTRACTED]
 - [[audio()_1]] - `imports` [EXTRACTED]
 - [[cancelSleepTimer()]] - `contains` [EXTRACTED]
-- [[emit()_2]] - `contains` [EXTRACTED]
+- [[emit()_1]] - `contains` [EXTRACTED]
 - [[getSleepTimer()]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
@@ -30,8 +30,8 @@ tags:
 - [[sleepMinutes()]] - `contains` [EXTRACTED]
 - [[sleepTick()]] - `contains` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[state_4]] - `contains` [EXTRACTED]
-- [[subs_31]] - `contains` [EXTRACTED]
+- [[state_1]] - `contains` [EXTRACTED]
+- [[subs_11]] - `contains` [EXTRACTED]
 - [[useSleepTimer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_19

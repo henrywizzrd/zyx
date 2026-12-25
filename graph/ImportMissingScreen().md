@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportMissingScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # ImportMissingScreen()
@@ -16,7 +16,7 @@ tags:
 - [[Group()]] - `calls` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `contains` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WideButton()]] - `calls` [EXTRACTED]
 - [[copy()]] - `contains` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

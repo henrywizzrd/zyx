@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 102
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
-- [[DOT]] - code - src/screens/AdminScreen.tsx
-- [[Device]] - code - src/screens/AdminScreen.tsx
-- [[Dot()]] - code - src/screens/AdminScreen.tsx
-- [[Health]] - code - src/screens/AdminScreen.tsx
-- [[Status]] - code - src/screens/AdminScreen.tsx
-- [[ago()]] - code - src/screens/AdminScreen.tsx
-- [[ask()]] - code - src/screens/AdminScreen.tsx
-- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
-- [[sb()]] - code - src/screens/AdminScreen.tsx
-- [[statusOf()]] - code - src/screens/AdminScreen.tsx
-- [[styles_12]] - code - src/screens/AdminScreen.tsx
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useSession()]] - code - src/data/auth.ts
-- [[view()]] - code - src/screens/AdminScreen.tsx
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[f()]] - code - src/components/collection/globeTexture.ts
+- [[fx()_1]] - code - src/components/collection/Globe.tsx
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[hsl()]] - code - src/components/collection/globeTexture.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,25 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 30]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 103]]
+- 6 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[AdminScreen.tsx]] - degree 42, connects to 11 communities
-- [[useSession()]] - degree 13, connects to 8 communities
-- [[AdminScreen()]] - degree 16, connects to 4 communities
-- [[AdminDeviceScreen()]] - degree 15, connects to 4 communities
-- [[sb()]] - degree 7, connects to 1 community
+- [[Globe.tsx]] - degree 21, connects to 9 communities
+- [[globeTexture.ts]] - degree 19, connects to 7 communities
+- [[Globe]] - degree 5, connects to 3 communities
+- [[hsl()]] - degree 3, connects to 1 community
+- [[PLACE_GAP]] - degree 3, connects to 1 community

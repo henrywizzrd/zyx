@@ -1,12 +1,12 @@
 ---
 source_file: "src/sentry.ts"
 type: "code"
-community: "Community 17"
+community: "Community 11"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_11
 ---
 
 # initSentry()
@@ -17,4 +17,4 @@ tags:
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 - [[sentry.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_11

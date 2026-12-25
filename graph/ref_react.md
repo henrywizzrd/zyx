@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 84"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_1
 ---
 
 # ref_react
@@ -42,6 +42,8 @@ tags:
 - [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
@@ -253,6 +255,7 @@ tags:
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
+- [[store.ts]] - `imports_from` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
 - [[tabFade.ts]] - `imports_from` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
@@ -262,4 +265,4 @@ tags:
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_84
+#graphify/concept #graphify/EXTRACTED #community/Community_1

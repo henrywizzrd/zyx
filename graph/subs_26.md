@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 66"
-location: "L17"
+community: "Community 58"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_58
 ---
 
 # subs
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_58

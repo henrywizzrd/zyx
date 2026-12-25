@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 66
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[ToonFace]] - code - src/theme/toonCover.ts
-- [[build()_1]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_5]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()_1]] - code - src/theme/coverTint.ts
-- [[hex()_2]] - code - src/theme/toonCover.ts
-- [[hsl()_2]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[known()_1]] - code - src/theme/toonCover.ts
-- [[line_1]] - code - src/theme/toonCover.ts
-- [[lum()_2]] - code - src/theme/toonCover.ts
-- [[mem_3]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_1]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_26]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()]] - code - src/theme/coverTint.ts
-- [[toRgb()]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_3]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[place()_1]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,30 +44,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 10 edges to [[_COMMUNITY_Community 121]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 12 communities
-- [[toonCover.ts]] - degree 24, connects to 8 communities
-- [[thumbCandidates()]] - degree 12, connects to 5 communities
-- [[read()_1]] - degree 7, connects to 3 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
+- [[componentslayout.ts]] - degree 47, connects to 13 communities
+- [[DropPreview.tsx]] - degree 14, connects to 5 communities
+- [[Position]] - degree 7, connects to 4 communities
+- [[useDrag()]] - degree 5, connects to 3 communities
+- [[computeLayout()]] - degree 6, connects to 2 communities

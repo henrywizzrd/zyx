@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 51"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_51
 ---
 
 # Scale()
@@ -17,11 +17,11 @@ tags:
 - [[Marks_1]] - `calls` [EXTRACTED]
 - [[Piece]] - `calls` [EXTRACTED]
 - [[Scale.tsx]] - `contains` [EXTRACTED]
-- [[clean()_2]] - `contains` [EXTRACTED]
+- [[clean()_1]] - `contains` [EXTRACTED]
 - [[drop()_2]] - `contains` [EXTRACTED]
-- [[end()_3]] - `contains` [EXTRACTED]
+- [[end()_4]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[live()]] - `contains` [EXTRACTED]
 - [[nudge()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_51

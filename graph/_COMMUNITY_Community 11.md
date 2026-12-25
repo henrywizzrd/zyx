@@ -8,78 +8,78 @@ members: 72
 **Members:** 72 nodes
 
 ## Members
-- [[dot-set()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LINE]] - code - src/components/LookArt.tsx
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[Look_2]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[LyricLook]] - code - src/theme/types.ts
-- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[STYLES_13]] - code - src/screens/ThemeStudioScreen.tsx
-- [[SearchArt]] - code - src/components/LookArt.tsx
-- [[Shade]] - code - src/theme/accents.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[dark()]] - code - src/theme/pop.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
-- [[types.ts]] - code - src/theme/types.ts
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS]] - code - src/screens/LogScreen.tsx
+- [[Filter]] - code - src/screens/LogScreen.tsx
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogLine]] - code - src/data/applog.ts
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[Seg()_2]] - code - src/screens/LogOverview.tsx
+- [[SendResult]] - code - src/data/logShare.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()_1]] - code - src/data/applog.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()_1]] - code - src/screens/LogScreen.tsx
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[p2()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[sb()_2]] - code - src/data/deviceReport.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[styles_22]] - code - src/screens/LogOverview.tsx
+- [[styles_23]] - code - src/screens/LogScreen.tsx
+- [[subs_5]] - code - src/data/crashReports.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,64 +89,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 26]]
-- 28 edges to [[_COMMUNITY_Community 30]]
+- 37 edges to [[_COMMUNITY_Community 23]]
+- 24 edges to [[_COMMUNITY_Community 2]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 41]]
 - 15 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 82]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 119]]
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 67]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 136]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 87, connects to 31 communities
-- [[ThemeStudioScreen.tsx]] - degree 120, connects to 28 communities
-- [[types.ts]] - degree 61, connects to 19 communities
-- [[accents.ts]] - degree 19, connects to 8 communities
-- [[presets.ts]] - degree 17, connects to 7 communities
+- [[LogScreen.tsx]] - degree 72, connects to 15 communities
+- [[LogScreen()]] - degree 37, connects to 10 communities
+- [[LogOverview.tsx]] - degree 25, connects to 8 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[logShare.ts]] - degree 22, connects to 5 communities

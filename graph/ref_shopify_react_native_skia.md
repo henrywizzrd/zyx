@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 37"
+community: "Community 79"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_79
 ---
 
 # ref_shopify_react_native_skia
@@ -14,6 +14,8 @@ tags:
 - [[Alex.tsx]] - `imports_from` [EXTRACTED]
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLayer.tsx]] - `imports_from` [EXTRACTED]
@@ -28,9 +30,10 @@ tags:
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
 - [[backdropContext.ts]] - `imports_from` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
-- [[build()]] - `imports_from` [EXTRACTED]
+- [[build()_1]] - `imports_from` [EXTRACTED]
 - [[coverGradient()]] - `imports_from` [EXTRACTED]
-- [[draw()]] - `imports_from` [EXTRACTED]
+- [[crt.ts]] - `imports_from` [EXTRACTED]
+- [[draw()_1]] - `imports_from` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
 - [[loadSkiaImage()]] - `imports_from` [EXTRACTED]
 - [[measureCoverTone()]] - `imports_from` [EXTRACTED]
@@ -40,4 +43,4 @@ tags:
 - [[starry.ts]] - `imports_from` [EXTRACTED]
 - [[updateCoverTint()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_37
+#graphify/concept #graphify/EXTRACTED #community/Community_79

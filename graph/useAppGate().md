@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 77"
+community: "Community 95"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_95
 ---
 
 # useAppGate()
@@ -16,6 +16,6 @@ tags:
 - [[AppGateLock.tsx]] - `imports` [EXTRACTED]
 - [[appGate.ts]] - `contains` [EXTRACTED]
 - [[getState()]] - `indirect_call` [INFERRED]
-- [[subscribe()_5]] - `indirect_call` [INFERRED]
+- [[subscribe()_6]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_95

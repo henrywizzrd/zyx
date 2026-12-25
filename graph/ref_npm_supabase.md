@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 93"
+community: "Community 84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_84
 ---
 
 # ref_npm_supabase
@@ -14,4 +14,4 @@ tags:
 - [[reset-passwordindex.ts]] - `imports_from` [EXTRACTED]
 - [[trending-syncindex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_93
+#graphify/concept #graphify/EXTRACTED #community/Community_84

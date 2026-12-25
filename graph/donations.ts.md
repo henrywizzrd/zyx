@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 76"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_44
 ---
 
 # donations.ts
@@ -23,9 +23,9 @@ tags:
 - [[cacheSet()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[fetchFunding()]] - `contains` [EXTRACTED]
-- [[num()_1]] - `contains` [EXTRACTED]
+- [[num()]] - `contains` [EXTRACTED]
 - [[opt()]] - `contains` [EXTRACTED]
 - [[readFundingCache()]] - `contains` [EXTRACTED]
 - [[sb()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_44

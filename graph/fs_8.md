@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/app-source.js"
+source_file: "scripts/ci/android-release-tuning.js"
 type: "code"
-community: "Community 139"
-location: "L4"
+community: "Community 136"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_136
 ---
 
 # fs
 
 ## Connections
-- [[app-source.js]] - `contains` [EXTRACTED]
+- [[android-release-tuning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,49 +1,53 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # Community 43
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[BUBBLES]] - code - src/components/deck/Sea.tsx
-- [[Bubble()]] - code - src/components/deck/Sea.tsx
-- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[SWELLS]] - code - src/components/deck/Sea.tsx
-- [[Sea]] - code - src/components/deck/Sea.tsx
-- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[Stage_1]] - code - src/components/playerStage.ts
-- [[Swell]] - code - src/components/deck/Sea.tsx
-- [[Swelling]] - code - src/components/deck/Sea.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[crest()]] - code - src/components/deck/Sea.tsx
-- [[listeners_4]] - code - src/components/playerStage.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[run()_1]] - code - src/components/fxClock.ts
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setDepth()]] - code - src/player/fxEngine.ts
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[styles_64]] - code - src/components/kit/ToonSnow.tsx
-- [[subs_18]] - code - src/nav/motion.tsx
-- [[subscribe()_3]] - code - src/components/playerStage.ts
-- [[subscribe()_4]] - code - src/nav/motion.tsx
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[useDepth()]] - code - src/player/fxEngine.ts
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
-- [[useSliding()]] - code - src/nav/motion.tsx
+- [[Area]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[BR]] - code - src/components/codeLyrics/write.ts
+- [[C]] - code - src/components/codeLyrics/write.ts
+- [[CODE_FONT]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[CURSOR]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[Clock]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[CodeRow]] - code - src/components/codeLyrics/write.ts
+- [[CodeStage()]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[CodeStage.tsx]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[Data]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[Line]] - code - src/components/codeLyrics/write.ts
+- [[Part]] - code - src/components/codeLyrics/write.ts
+- [[RES]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[RowImage]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[SPREAD]] - code - src/components/codeLyrics/crt.ts
+- [[Token]] - code - src/components/codeLyrics/write.ts
+- [[Typed()]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[c()_1]] - code - src/components/codeLyrics/write.ts
+- [[call()_1]] - code - src/components/codeLyrics/write.ts
+- [[camel()]] - code - src/components/codeLyrics/write.ts
+- [[cell()_5]] - code - src/components/codeLyrics/write.ts
+- [[cells()]] - code - src/components/codeLyrics/write.ts
+- [[close()_4]] - code - src/components/codeLyrics/write.ts
+- [[crt.ts]] - code - src/components/codeLyrics/crt.ts
+- [[crtShader()]] - code - src/components/codeLyrics/crt.ts
+- [[drawTokens()]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[drop()_1]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[end()_3]] - code - src/components/codeLyrics/write.ts
+- [[nameOf()_4]] - code - src/components/codeLyrics/write.ts
+- [[pairs()]] - code - src/components/codeLyrics/write.ts
+- [[picture()_1]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[row()_6]] - code - src/components/codeLyrics/write.ts
+- [[rowImage()]] - code - src/components/codeLyrics/CodeStage.tsx
+- [[split()]] - code - src/components/codeLyrics/write.ts
+- [[time()]] - code - src/components/codeLyrics/write.ts
+- [[typing()]] - code - src/components/codeLyrics/write.ts
+- [[up()]] - code - src/components/codeLyrics/write.ts
+- [[wordsOf()_1]] - code - src/components/codeLyrics/write.ts
+- [[write.ts]] - code - src/components/codeLyrics/write.ts
+- [[writeCode()]] - code - src/components/codeLyrics/write.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,36 +57,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
-- [[Sea.tsx]] - degree 25, connects to 9 communities
-- [[motion.tsx]] - degree 23, connects to 9 communities
-- [[runLoop()]] - degree 12, connects to 4 communities
-- [[Depth()]] - degree 5, connects to 4 communities
+- [[CodeStage.tsx]] - degree 30, connects to 11 communities
+- [[CodeStage()]] - degree 11, connects to 4 communities
+- [[writeCode()]] - degree 10, connects to 2 communities
+- [[write.ts]] - degree 20, connects to 1 community
+- [[crt.ts]] - degree 4, connects to 1 community

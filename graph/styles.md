@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/SettingsLook.tsx"
 type: "code"
 community: "Community 0"
-location: "L339"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

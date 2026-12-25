@@ -1,18 +1,18 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 66"
-location: "L37"
+community: "Community 120"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_120
 ---
 
 # hex()
 
 ## Connections
-- [[build()_1]] - `calls` [EXTRACTED]
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[toonCover.ts]] - `contains` [EXTRACTED]
+- [[toonFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_120

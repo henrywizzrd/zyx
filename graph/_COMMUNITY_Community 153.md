@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 153
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
+- [[squish()]] - code - src/components/AppleDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[RoomTicket.tsx]] - degree 9, connects to 6 communities
-- [[RoomTicket()]] - degree 4, connects to 1 community
+- [[squish()]] - degree 3, connects to 1 community

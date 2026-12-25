@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 0"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_0
 ---
 
 # ImportScreen()
@@ -16,7 +16,7 @@ tags:
 - [[Group()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `contains` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[head()]] - `contains` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
-- [[note()]] - `contains` [EXTRACTED]
+- [[note()_1]] - `contains` [EXTRACTED]
 - [[paste()]] - `contains` [EXTRACTED]
 - [[startImport()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[watchImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_0

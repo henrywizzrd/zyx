@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/RoomScreen.tsx"
+source_file: "scripts/test/code-lyrics.test.js"
 type: "code"
-community: "Community 6"
-location: "L336"
+community: "Community 114"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_114
 ---
 
 # song()
 
 ## Connections
-- [[RoomScreen()]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[code-lyrics.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_114

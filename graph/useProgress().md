@@ -1,18 +1,19 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 10"
 location: "L1214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # useProgress()
 
 ## Connections
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LeftSong()]] - `calls` [EXTRACTED]
@@ -23,6 +24,7 @@ tags:
 - [[ProgressBar]] - `calls` [EXTRACTED]
 - [[Ring]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
+- [[TimeBar()]] - `calls` [EXTRACTED]
 - [[TimeText]] - `calls` [EXTRACTED]
 - [[Timeline]] - `calls` [EXTRACTED]
 - [[Times]] - `calls` [EXTRACTED]
@@ -30,4 +32,4 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

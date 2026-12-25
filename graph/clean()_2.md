@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 85"
-location: "L92"
+community: "Community 67"
+location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_67
 ---
 
 # clean()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
-- [[drop()_2]] - `calls` [EXTRACTED]
-- [[live()]] - `calls` [EXTRACTED]
-- [[nudge()]] - `calls` [EXTRACTED]
+- [[coreTitle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_67

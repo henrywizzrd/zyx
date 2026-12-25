@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 40"
-location: "L101"
+community: "Community 70"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_70
 ---
 
 # hear()
 
 ## Connections
-- [[RoomPage()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
-- [[setRoomSize()]] - `calls` [EXTRACTED]
+- [[FindSongSheet()]] - `contains` [EXTRACTED]
+- [[preview()_1]] - `calls` [EXTRACTED]
+- [[resolveUrl()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_70

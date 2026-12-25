@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/app-source.js"
 type: "code"
-community: "Community 139"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_83
 ---
 
 # app-source.js
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[OUT]] - `contains` [EXTRACTED]
 - [[app-update.test.js]] - `imports_from` [EXTRACTED]
-- [[entry()]] - `contains` [EXTRACTED]
-- [[fs_8]] - `contains` [EXTRACTED]
+- [[entry()_1]] - `contains` [EXTRACTED]
+- [[fs_9]] - `contains` [EXTRACTED]
 - [[path_5]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_path]] - `imports_from` [EXTRACTED]
 - [[source()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_83

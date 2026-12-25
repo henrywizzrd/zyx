@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "scripts/test/code-lyrics.test.js"
 type: "code"
-community: "Community 40"
-location: "L113"
+community: "Community 114"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_114
 ---
 
 # show()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
-- [[press()]] - `calls` [EXTRACTED]
+- [[code-lyrics.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_114

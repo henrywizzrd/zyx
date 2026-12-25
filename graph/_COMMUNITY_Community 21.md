@@ -1,66 +1,69 @@
 ---
 type: community
-members: 53
+members: 56
 ---
 
 # Community 21
 
-**Members:** 53 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[dot-onPress()]] - code - src/components/kit/Popup.tsx
-- [[dot-run()_2]] - code - src/components/CenterMenu.tsx
-- [[Btn]] - code - src/components/kit/Popup.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopRow()]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
-- [[SPRING_4]] - code - src/components/kit/Popup.tsx
-- [[Sheet()_1]] - code - src/components/GlassWarning.tsx
-- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
-- [[Tick()_1]] - code - src/components/kit/Popup.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[clear()]] - code - src/components/kit/Popup.tsx
-- [[clock()]] - code - src/components/kit/SleepRuler.tsx
-- [[close()_1]] - code - src/components/kit/Popup.tsx
-- [[copy()_1]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()_1]] - code - src/components/kit/Popup.tsx
-- [[fold()_1]] - code - src/components/CountryPicker.tsx
-- [[gone()]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()_1]] - code - src/components/GlassWarning.tsx
-- [[ref_react_native_qrcode_svg]] - concept
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[set()_2]] - code - src/components/QrSheet.tsx
-- [[share()_1]] - code - src/components/QrSheet.tsx
-- [[styles_36]] - code - src/components/CountryPicker.tsx
-- [[styles_37]] - code - src/components/kit/Popup.tsx
-- [[subs_10]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[useOpen()]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[Cell()_1]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[ENDS]] - code - src/screens/RoomScreen.tsx
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Pane]] - code - src/screens/RoomScreen.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_6]] - code - src/components/Reorderable.tsx
+- [[Props_7]] - code - src/components/ReorderableScrollView.tsx
+- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
+- [[Rect_1]] - code - src/components/gridLayout.ts
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[Room]] - code - src/data/rooms.ts
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
+- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[Skin]] - code - src/screens/RoomScreen.tsx
+- [[begin()_1]] - code - src/components/Reorderable.tsx
+- [[cell()_2]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[landDockStrip()]] - code - src/components/layout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[nearest()]] - code - src/screens/RoomScreen.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[song()_1]] - code - src/screens/RoomScreen.tsx
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_44]] - code - src/components/Reorderable.tsx
+- [[styles_45]] - code - src/screens/RoomScreen.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,51 +73,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 19]]
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 14 edges to [[_COMMUNITY_Community 13]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 111]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 120]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 98]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 20 edges to [[_COMMUNITY_Community 2]]
+- 19 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 42]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 10]]
+- 14 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 64, connects to 25 communities
-- [[QrSheet.tsx]] - degree 41, connects to 19 communities
-- [[PopupSheet()]] - degree 28, connects to 11 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 11 communities
-- [[PopButtons()]] - degree 23, connects to 9 communities
+- [[RoomScreen.tsx]] - degree 98, connects to 25 communities
+- [[ScreenSize.tsx]] - degree 41, connects to 23 communities
+- [[RoomScreen()]] - degree 38, connects to 15 communities
+- [[Reorderable.tsx]] - degree 30, connects to 7 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 7 communities

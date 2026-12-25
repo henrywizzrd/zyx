@@ -1,88 +1,87 @@
 ---
 type: community
-members: 75
+members: 74
 ---
 
 # Community 9
 
-**Members:** 75 nodes
+**Members:** 74 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath_2]] - code - src/screens/HaloPlayer.tsx
-- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[DARK]] - code - src/screens/MinimalPlayer.tsx
-- [[DOTS]] - code - src/components/MoreDots.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[EASY]] - code - src/screens/FramePlayer.tsx
-- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
-- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[Hsl]] - code - src/screens/FramePlayer.tsx
-- [[LIGHT]] - code - src/screens/MinimalPlayer.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
-- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_3]] - code - src/screens/MinimalPlayer.tsx
-- [[MaskedView_12]] - code - src/screens/HaloPlayer.tsx
-- [[MinimalNowPlaying()]] - code - src/screens/MinimalPlayer.tsx
-- [[MinimalPlayer.tsx]] - code - src/screens/MinimalPlayer.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[Pal_2]] - code - src/screens/MinimalPlayer.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[Scene]] - code - src/screens/FramePlayer.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Timeline]] - code - src/screens/MinimalPlayer.tsx
-- [[Times]] - code - src/screens/FramePlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
-- [[at()_3]] - code - src/components/Slider.tsx
-- [[audio()_1]] - code - src/music/lazy.ts
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[controls()_1]] - code - src/screens/MinimalPlayer.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[fmt()_3]] - code - src/screens/FramePlayer.tsx
-- [[fmt()_4]] - code - src/screens/HaloPlayer.tsx
-- [[fmt()_5]] - code - src/screens/MinimalPlayer.tsx
-- [[gap()_1]] - code - src/screens/MinimalPlayer.tsx
-- [[hold()_1]] - code - src/components/Slider.tsx
-- [[icon()_1]] - code - src/screens/MinimalPlayer.tsx
-- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[picture()]] - code - src/screens/MinimalPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[small()]] - code - src/screens/FramePlayer.tsx
-- [[step()]] - code - src/screens/FramePlayer.tsx
-- [[styles_101]] - code - src/screens/FramePlayer.tsx
-- [[styles_102]] - code - src/screens/HaloPlayer.tsx
-- [[styles_103]] - code - src/screens/MinimalPlayer.tsx
-- [[tile()_3]] - code - src/screens/FramePlayer.tsx
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[usePlayerActive()]] - code - src/components/PlayerTransition.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
-- [[useReverb()]] - code - src/player/fxEngine.ts
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
+- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
+- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Image()]] - code - src/components/kit/Img.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
+- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
+- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
+- [[Look_3]] - code - src/components/TicketPost.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
+- [[MaskedView_12]] - code - src/screens/UserScreen.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[Post]] - code - src/data/social.ts
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[cache_7]] - code - src/components/feed/InlineComments.tsx
+- [[close()_8]] - code - src/components/CommentsPopup.tsx
+- [[cover()_3]] - code - src/screens/UserScreen.tsx
+- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
+- [[followed()]] - code - src/components/RoomsPanel.tsx
+- [[liveFor()]] - code - src/components/RoomsPanel.tsx
+- [[mono()_1]] - code - src/theme/skin.ts
+- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[openRoom()]] - code - src/components/RoomsPanel.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[popMode]] - code - src/theme/pop.ts
+- [[pulse()_3]] - code - src/components/TicketPost.tsx
+- [[roomCover()]] - code - src/components/RoomsPanel.tsx
+- [[row()_9]] - code - src/components/feed/InlineComments.tsx
+- [[section()_1]] - code - src/components/RoomsPanel.tsx
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[styles_100]] - code - src/components/CommentsPopup.tsx
+- [[styles_101]] - code - src/components/feed/InlineComments.tsx
+- [[styles_102]] - code - src/components/feed/LoopPost.tsx
+- [[styles_103]] - code - src/components/PostCard.tsx
+- [[styles_104]] - code - src/components/RoomsPanel.tsx
+- [[styles_105]] - code - src/components/TicketPost.tsx
+- [[styles_106]] - code - src/screens/NotificationsScreen.tsx
+- [[timeAgo()]] - code - src/data/social.ts
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,51 +91,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 44 edges to [[_COMMUNITY_Community 10]]
-- 29 edges to [[_COMMUNITY_Community 18]]
-- 19 edges to [[_COMMUNITY_Community 6]]
-- 18 edges to [[_COMMUNITY_Community 3]]
-- 16 edges to [[_COMMUNITY_Community 37]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 35]]
-- 11 edges to [[_COMMUNITY_Community 89]]
-- 9 edges to [[_COMMUNITY_Community 123]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 42]]
+- 93 edges to [[_COMMUNITY_Community 2]]
+- 68 edges to [[_COMMUNITY_Community 1]]
+- 45 edges to [[_COMMUNITY_Community 31]]
+- 43 edges to [[_COMMUNITY_Community 0]]
+- 42 edges to [[_COMMUNITY_Community 4]]
+- 41 edges to [[_COMMUNITY_Community 5]]
+- 32 edges to [[_COMMUNITY_Community 12]]
+- 26 edges to [[_COMMUNITY_Community 8]]
+- 23 edges to [[_COMMUNITY_Community 28]]
+- 20 edges to [[_COMMUNITY_Community 3]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 46]]
+- 10 edges to [[_COMMUNITY_Community 69]]
+- 9 edges to [[_COMMUNITY_Community 92]]
+- 9 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 51]]
 - 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 83, connects to 24 communities
-- [[MinimalPlayer.tsx]] - degree 62, connects to 22 communities
-- [[FramePlayer.tsx]] - degree 75, connects to 19 communities
-- [[HaloNowPlaying()]] - degree 33, connects to 12 communities
-- [[MinimalNowPlaying()]] - degree 27, connects to 11 communities
+- [[RoomsPanel.tsx]] - degree 70, connects to 22 communities
+- [[LoopPost.tsx]] - degree 71, connects to 21 communities
+- [[NotificationsScreen.tsx]] - degree 66, connects to 20 communities
+- [[popMode]] - degree 51, connects to 20 communities
+- [[PostCard.tsx]] - degree 68, connects to 16 communities

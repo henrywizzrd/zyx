@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/data/historyPause.ts"
 type: "code"
-community: "Community 74"
-location: "L10"
+community: "Community 44"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_44
 ---
 
 # apply()
 
 ## Connections
-- [[setHaptics()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[historyPause.ts]] - `contains` [EXTRACTED]
+- [[setHistoryPaused()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_44

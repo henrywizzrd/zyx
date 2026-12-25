@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 98"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_1
 ---
 
 # ref_expo_modules_core
@@ -15,4 +15,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[appUpdate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_98
+#graphify/concept #graphify/EXTRACTED #community/Community_1

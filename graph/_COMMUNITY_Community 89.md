@@ -1,34 +1,30 @@
 ---
 type: community
-members: 21
+members: 17
 ---
 
 # Community 89
 
-**Members:** 21 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[Rgb_1]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[at()_2]] - code - src/screens/FramePlayer.tsx
-- [[cache_7]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/screens/FramePlayer.tsx
-- [[css()_1]] - code - src/theme/coverGradient.ts
-- [[f()_6]] - code - src/screens/FramePlayer.tsx
-- [[f()_7]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[lum()_3]] - code - src/screens/FramePlayer.tsx
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_2]] - code - src/theme/coverGradient.ts
-- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
+- [[close()_7]] - code - src/components/RoomCoverPicker.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[label()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[pick()_8]] - code - src/components/RoomCoverPicker.tsx
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 17, connects to 6 communities
-- [[CoverGradient]] - degree 4, connects to 3 communities
-- [[useCoverGradient()]] - degree 6, connects to 2 communities
-- [[coverGradient()]] - degree 5, connects to 2 communities
-- [[sceneOf()]] - degree 6, connects to 1 community
+- [[CreateRoomScreen()]] - degree 29, connects to 12 communities
+- [[setBgPick()]] - degree 7, connects to 3 communities
+- [[copyIntoApp()]] - degree 4, connects to 3 communities
+- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
+- [[pickRoomFile()]] - degree 5, connects to 1 community

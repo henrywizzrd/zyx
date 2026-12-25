@@ -1,20 +1,18 @@
 ---
-source_file: "src/theme/grayCover.ts"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 150"
-location: "L18"
+community: "Community 132"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_132
 ---
 
 # draw()
 
 ## Connections
-- [[grayCover.ts]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[useGrayCover()]] - `calls` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[band()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_132

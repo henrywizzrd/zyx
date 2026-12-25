@@ -1,35 +1,33 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 79
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[Piece()]] - code - src/components/kit/Popup.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[side()]] - code - src/screens/LibraryScreen.tsx
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[subs_28]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[ref_shopify_react_native_skia]] - concept
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,29 +37,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 143]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[PostCard()]] - degree 29, connects to 9 communities
-- [[Piece()]] - degree 14, connects to 7 communities
-- [[emitPostPatch()]] - degree 11, connects to 5 communities
-- [[readPosts.ts]] - degree 10, connects to 5 communities
-- [[InputBody()]] - degree 7, connects to 5 communities
+- [[ref_shopify_react_native_skia]] - degree 31, connects to 18 communities
+- [[backdrop.tsx]] - degree 25, connects to 7 communities
+- [[SmokeSky()]] - degree 9, connects to 4 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 3 communities
+- [[smokeShader()]] - degree 8, connects to 2 communities

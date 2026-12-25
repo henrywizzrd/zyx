@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 83
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_6]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert_2]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()_1]] - code - scripts/ci/app-source.js
+- [[fs_9]] - code - scripts/ci/app-source.js
+- [[fs_10]] - code - scripts/test/app-update.test.js
+- [[mod_2]] - code - scripts/test/app-update.test.js
+- [[path_5]] - code - scripts/ci/app-source.js
+- [[path_6]] - code - scripts/test/app-update.test.js
+- [[pure_1]] - code - scripts/test/app-update.test.js
+- [[ref_node_test]] - concept
+- [[ref_path]] - concept
+- [[rel_1]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_3]] - code - scripts/test/app-update.test.js
+- [[test_2]] - code - scripts/test/app-update.test.js
+- [[ts_2]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 132]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 8 communities
-- [[EffectOverlay()]] - degree 11, connects to 3 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[shaders.ts]] - degree 10, connects to 1 community
+- [[ref_path]] - degree 7, connects to 5 communities
+- [[app-update.test.js]] - degree 17, connects to 3 communities
+- [[ref_node_test]] - degree 3, connects to 2 communities
+- [[app-source.js]] - degree 8, connects to 1 community

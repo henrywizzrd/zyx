@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 69
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()_2]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
+- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
+- [[MaskedView_9]] - code - src/components/TabHeader.tsx
+- [[Pulse()_1]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[styles_86]] - code - src/components/TabHeader.tsx
+- [[styles_87]] - code - src/screens/LiveTabScreen.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,17 +41,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 2 communities
-- [[look()_2]] - degree 4, connects to 2 communities
-- [[isSoundCloudLink()]] - degree 4, connects to 1 community
+- [[LiveTabScreen.tsx]] - degree 60, connects to 20 communities
+- [[TabHeader.tsx]] - degree 41, connects to 13 communities
+- [[LiveTabScreen()]] - degree 23, connects to 11 communities
+- [[Skeleton.tsx]] - degree 13, connects to 7 communities
+- [[TabHeader()]] - degree 12, connects to 6 communities

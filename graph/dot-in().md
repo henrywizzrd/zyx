@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 125"
+community: "Community 155"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_155
 ---
 
 # .in()
 
 ## Connections
-- [[squish()]] - `method` [EXTRACTED]
+- [[squish()_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_155

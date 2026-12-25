@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
 community: "Community 1"
-location: "L289"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

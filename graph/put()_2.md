@@ -1,26 +1,18 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 16"
-location: "L119"
+community: "Community 52"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_52
 ---
 
 # put()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[cancelDownload()]] - `calls` [EXTRACTED]
-- [[checkUpdate()]] - `calls` [EXTRACTED]
-- [[downloadApk()]] - `calls` [EXTRACTED]
-- [[get()]] - `calls` [EXTRACTED]
-- [[installApk()]] - `calls` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[later()]] - `calls` [EXTRACTED]
-- [[openInstaller()]] - `calls` [EXTRACTED]
-- [[setInstaller()]] - `calls` [EXTRACTED]
+- [[Zone()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,18 +1,19 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 21"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_21
 ---
 
 # playClock
 
 ## Connections
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
+- [[CodeStage.tsx]] - `imports` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
@@ -20,4 +21,4 @@ tags:
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_21

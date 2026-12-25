@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 55"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_75
 ---
 
 # fonts.ts
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CONDENSED_FONT]] - `contains` [EXTRACTED]
+- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[DISPLAY_FONT]] - `contains` [EXTRACTED]
 - [[HAND_FONT]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -44,4 +45,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[waiting]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_75

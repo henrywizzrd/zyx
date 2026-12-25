@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 134
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_7]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_4]] - code - scripts/ci/android-signing.js
-- [[rel_1]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[at()]] - code - src/screens/FramePlayer.tsx
+- [[css()]] - code - src/screens/FramePlayer.tsx
+- [[f()_3]] - code - src/screens/FramePlayer.tsx
+- [[lum()_1]] - code - src/screens/FramePlayer.tsx
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
+- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 139]]
+- 7 edges to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[sceneOf()]] - degree 6, connects to 1 community
+- [[css()]] - degree 4, connects to 1 community
+- [[tame()]] - degree 4, connects to 1 community
+- [[toRgb()_1]] - degree 4, connects to 1 community
+- [[lum()_1]] - degree 3, connects to 1 community

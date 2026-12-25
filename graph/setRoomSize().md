@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 40"
+community: "Community 76"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_76
 ---
 
 # setRoomSize()
@@ -15,9 +15,9 @@ tags:
 - [[Room.tsx]] - `imports` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
-- [[go()_1]] - `calls` [EXTRACTED]
-- [[hear()]] - `calls` [EXTRACTED]
+- [[go()_5]] - `calls` [EXTRACTED]
+- [[hear()_1]] - `calls` [EXTRACTED]
 - [[roomChanged()]] - `calls` [EXTRACTED]
 - [[roomSeconds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_76

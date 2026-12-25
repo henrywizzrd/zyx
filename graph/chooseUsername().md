@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 41"
+community: "Community 33"
 location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_33
 ---
 
 # chooseUsername()
@@ -16,7 +16,7 @@ tags:
 - [[auth.ts]] - `contains` [EXTRACTED]
 - [[finishOAuth()]] - `calls` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
-- [[pick()_9]] - `calls` [EXTRACTED]
+- [[pick()_4]] - `calls` [EXTRACTED]
 - [[sb()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_33

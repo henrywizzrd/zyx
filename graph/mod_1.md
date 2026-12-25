@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/app-update.test.js"
+source_file: "scripts/test/code-lyrics.test.js"
 type: "code"
-community: "Community 122"
-location: "L12"
+community: "Community 114"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_114
 ---
 
 # mod
 
 ## Connections
-- [[app-update.test.js]] - `contains` [EXTRACTED]
+- [[code-lyrics.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_114

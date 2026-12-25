@@ -1,69 +1,76 @@
 ---
 type: community
-members: 56
+members: 63
 ---
 
 # Community 16
 
-**Members:** 56 nodes
+**Members:** 63 nodes
 
 ## Members
-- [[dot-cancel()]] - code - src/data/appUpdate.ts
-- [[Ask]] - code - src/components/UpdatePopup.tsx
-- [[Asset]] - code - src/data/appUpdate.ts
-- [[Bar()_1]] - code - src/components/UpdatePopup.tsx
-- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
-- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
-- [[IDLE]] - code - src/data/appUpdate.ts
-- [[INSTALLERS]] - code - src/data/appUpdate.ts
-- [[Icon()]] - code - src/components/UpdatePopup.tsx
-- [[Installer]] - code - src/data/appUpdate.ts
-- [[Job]] - code - src/data/appUpdate.ts
-- [[RELEASES_URL]] - code - src/data/appUpdate.ts
-- [[Release]] - code - src/data/appUpdate.ts
-- [[SOURCE_URL]] - code - src/data/appUpdate.ts
-- [[Saved_1]] - code - src/data/appUpdate.ts
-- [[Sheet()]] - code - src/components/UpdatePopup.tsx
-- [[State]] - code - src/data/appUpdate.ts
-- [[Step]] - code - src/components/UpdatePopup.tsx
-- [[Task]] - code - src/data/appUpdate.ts
-- [[UpdateHost()]] - code - src/components/UpdatePopup.tsx
-- [[UpdatePopup.tsx]] - code - src/components/UpdatePopup.tsx
-- [[apkFile()]] - code - src/data/appUpdate.ts
-- [[appUpdate.ts]] - code - src/data/appUpdate.ts
-- [[cancelDownload()]] - code - src/data/appUpdate.ts
-- [[checkIsDue()]] - code - src/data/appUpdate.ts
-- [[checkUpdate()]] - code - src/data/appUpdate.ts
-- [[cleanUp()]] - code - src/data/appUpdate.ts
-- [[downloadApk()]] - code - src/data/appUpdate.ts
-- [[firstStep()]] - code - src/components/UpdatePopup.tsx
-- [[freshNow()]] - code - src/data/appUpdate.ts
-- [[freshOf()]] - code - src/data/appUpdate.ts
-- [[fs()]] - code - src/data/appUpdate.ts
-- [[get()]] - code - src/data/appUpdate.ts
-- [[getInstaller()]] - code - src/data/appUpdate.ts
-- [[go()]] - code - src/components/UpdatePopup.tsx
-- [[installApk()]] - code - src/data/appUpdate.ts
-- [[installerLink()]] - code - src/data/appUpdate.ts
-- [[is32()]] - code - src/data/appUpdate.ts
-- [[later()]] - code - src/data/appUpdate.ts
-- [[latestNow()]] - code - src/data/appUpdate.ts
-- [[mb()]] - code - src/components/UpdatePopup.tsx
-- [[n()]] - code - src/data/appUpdate.ts
-- [[newer()]] - code - src/data/appUpdate.ts
-- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[openInstaller()]] - code - src/data/appUpdate.ts
-- [[parseRelease()]] - code - src/data/appUpdate.ts
-- [[put()_2]] - code - src/data/appUpdate.ts
-- [[ref_assets_icon_png]] - concept
-- [[ref_expo_intent_launcher]] - concept
-- [[releaseNotes()]] - code - src/data/appUpdate.ts
-- [[setInstaller()]] - code - src/data/appUpdate.ts
-- [[shouldOffer()]] - code - src/data/appUpdate.ts
-- [[startUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[subs_7]] - code - src/data/appUpdate.ts
-- [[subscribe()_2]] - code - src/data/appUpdate.ts
-- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES]] - code - src/data/alex.ts
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_4]] - code - src/data/alex.ts
+- [[pick()_3]] - code - src/screens/AlexScreen.tsx
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
+- [[subs_9]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,28 +80,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 49]]
-- 11 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[UpdatePopup.tsx]] - degree 54, connects to 10 communities
-- [[appUpdate.ts]] - degree 53, connects to 10 communities
-- [[Sheet()]] - degree 26, connects to 6 communities
-- [[get()]] - degree 11, connects to 2 communities
-- [[checkUpdate()]] - degree 10, connects to 2 communities
+- [[alex.ts]] - degree 76, connects to 7 communities
+- [[setAlexLook()]] - degree 5, connects to 2 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community

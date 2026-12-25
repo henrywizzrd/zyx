@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 24"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_24
 ---
 
 # labelAt()
@@ -16,4 +16,4 @@ tags:
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_24

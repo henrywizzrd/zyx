@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-25: Code lyrics approved: the song as nested functions (parts are guessed from breaks and lines that come back), a VS Code-like terminal that comes up on a tap, the softer of two curves for the television glass, no flicker. A song without timed lyrics shows its plain lines as text.
 - 2026-12-25: Search has four layouts the user picks from; Shelf stays the default. Lists show ten songs first and grow only when scrolled.
 - 2026-12-25: a theme's options show while swiping and are applied together with Use.
 - 2026-12-25: updates come from GitHub Releases: Android downloads and hands over to the system installer, iPhone opens the app that signed ZYX.

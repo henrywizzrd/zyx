@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 127"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_127
 ---
 
 # tri()
@@ -16,4 +16,4 @@ tags:
 - [[PlayerIcons.tsx]] - `contains` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_127

@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[assert]] - `contains` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[fs_5]] - `contains` [EXTRACTED]
+- [[fs_4]] - `contains` [EXTRACTED]
 - [[has()]] - `contains` [EXTRACTED]
 - [[mod]] - `contains` [EXTRACTED]
-- [[path_2]] - `contains` [EXTRACTED]
+- [[path_1]] - `contains` [EXTRACTED]
 - [[pure]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]

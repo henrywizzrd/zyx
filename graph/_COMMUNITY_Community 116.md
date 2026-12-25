@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 116
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
 - [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
@@ -15,12 +15,11 @@ members: 14
 - [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
 - [[noSub()]] - code - src/components/glass/liquidEpoch.ts
 - [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_3]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_6]] - code - src/components/glass/liquidEpoch.ts
 - [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
 - [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
 - [[timers]] - code - src/components/glass/liquidEpoch.ts
 - [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
 - [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
@@ -31,12 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
 - [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[useLiquidEpochIf()]] - degree 3, connects to 1 community
 - [[bumpLiquid()]] - degree 2, connects to 1 community

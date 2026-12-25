@@ -1,27 +1,32 @@
 ---
 source_file: "src/screens/PlayerLookScreen.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_0
 ---
 
 # PlayerLookScreen.tsx
 
 ## Connections
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[GROUP_COLORS]] - `imports` [EXTRACTED]
+- [[Group()]] - `imports` [EXTRACTED]
 - [[LOOK_NAME]] - `imports` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf()]] - `imports` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[PLAYER_LOOKS]] - `imports` [EXTRACTED]
+- [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[PlayerArt]] - `imports` [EXTRACTED]
 - [[PlayerLookScreen()]] - `contains` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[Seg()]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[ShelfHandle]] - `imports` [EXTRACTED]
 - [[StickyButton()]] - `imports` [EXTRACTED]
@@ -45,4 +50,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_0

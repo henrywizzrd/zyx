@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
 community: "Community 5"
-location: "L18"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # MaskedView
 
 ## Connections
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[BubbleSkin()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_5

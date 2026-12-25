@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 148
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[savedView()]] - code - src/screens/LibraryScreen.tsx
-- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[setSort()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[setFilter()]] - degree 7, connects to 2 communities
-- [[setSort()]] - degree 5, connects to 2 communities
-- [[savedView()]] - degree 5, connects to 2 communities
-- [[cycleView()]] - degree 3, connects to 1 community
-- [[openFilterMenu()]] - degree 3, connects to 1 community
+- [[Bridge]] - degree 5, connects to 1 community
