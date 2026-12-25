@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 64"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_64
 ---
 
 # airplay()
@@ -16,4 +16,4 @@ tags:
 - [[OutputChip.tsx]] - `contains` [EXTRACTED]
 - [[ref_react_airplay]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 54"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_54
 ---
 
 # ramp()
@@ -16,4 +16,4 @@ tags:
 - [[pages.tsx]] - `contains` [EXTRACTED]
 - [[x()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_54

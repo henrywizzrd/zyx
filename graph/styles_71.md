@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 42"
-location: "L270"
+community: "Community 52"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_52
 ---
 
 # styles
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_52

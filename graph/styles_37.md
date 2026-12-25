@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 15"
-location: "L371"
+community: "Community 31"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_31

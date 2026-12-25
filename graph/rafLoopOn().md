@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 28"
+community: "Community 26"
 location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_26
 ---
 
 # rafLoopOn()
@@ -15,4 +15,4 @@ tags:
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[checkFrameLoop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_26

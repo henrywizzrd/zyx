@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_3
 ---
 
 # HaloPlayer.tsx
@@ -51,7 +51,7 @@ tags:
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_1]] - `contains` [EXTRACTED]
+- [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[setScrubSec()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[styles_18]] - `contains` [EXTRACTED]
+- [[styles_33]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_3

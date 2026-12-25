@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[app_1]] - `contains` [EXTRACTED]
-- [[fs_7]] - `contains` [EXTRACTED]
-- [[g_2]] - `contains` [EXTRACTED]
+- [[fs_8]] - `contains` [EXTRACTED]
+- [[g_1]] - `contains` [EXTRACTED]
 - [[gradleFile_1]] - `contains` [EXTRACTED]
 - [[path_4]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]

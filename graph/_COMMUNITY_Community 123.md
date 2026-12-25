@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 123
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[styles_24]] - code - src/screens/onboarding/InsideStep.tsx
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 33]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 12 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[InsideStep.tsx]] - degree 33, connects to 5 communities
-- [[BandView()]] - degree 8, connects to 2 communities
-- [[StatsDemo()]] - degree 4, connects to 1 community
-- [[LyricsDemo()]] - degree 3, connects to 1 community
-- [[PeopleDemo()]] - degree 3, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

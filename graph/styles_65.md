@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 37"
-location: "L256"
+community: "Community 48"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_48
 ---
 
 # styles
 
 ## Connections
-- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_48

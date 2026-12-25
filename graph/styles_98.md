@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 76"
-location: "L495"
+community: "Community 86"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_86
 ---
 
 # styles
 
 ## Connections
-- [[Reorderable.tsx]] - `contains` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_86

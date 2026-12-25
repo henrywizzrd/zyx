@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 26"
-location: "L1106"
+community: "Community 40"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_40
 ---
 
 # styles
 
 ## Connections
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_40

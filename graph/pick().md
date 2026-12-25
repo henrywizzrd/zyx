@@ -1,19 +1,20 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 102"
-location: "L200"
+community: "Community 0"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_0
 ---
 
 # pick()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[chooseUsername()]] - `calls` [EXTRACTED]
-- [[errText()]] - `calls` [EXTRACTED]
+- [[isOver()]] - `calls` [EXTRACTED]
+- [[targetAnchor()]] - `calls` [EXTRACTED]
+- [[targetPosition()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_0

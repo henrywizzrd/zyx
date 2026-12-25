@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 57"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_57
 ---
 
 # CountryPicker.tsx
@@ -27,16 +27,16 @@ tags:
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
 - [[countryPicked()]] - `imports` [EXTRACTED]
-- [[fold()_1]] - `contains` [EXTRACTED]
+- [[fold()_2]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[setCountry()]] - `imports` [EXTRACTED]
-- [[styles_55]] - `contains` [EXTRACTED]
+- [[styles_76]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_57

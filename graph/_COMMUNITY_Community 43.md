@@ -1,50 +1,54 @@
 ---
 type: community
-members: 37
+members: 41
 ---
 
 # Community 43
 
-**Members:** 37 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-set()_4]] - code - src/components/deck/pages.tsx
-- [[APath_1]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FOOT_H]] - code - src/components/deck/pages.tsx
-- [[FadePage()]] - code - src/components/deck/pages.tsx
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SleepValue()]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[at()_2]] - code - src/components/deck/pages.tsx
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[clock()_2]] - code - src/components/deck/pages.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[put()_2]] - code - src/components/deck/pages.tsx
-- [[ramp()]] - code - src/components/deck/pages.tsx
-- [[resetHall()]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[styles_72]] - code - src/components/deck/pages.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[x()]] - code - src/components/deck/pages.tsx
+- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
+- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
+- [[BeachScene]] - code - src/screens/beachFlat.ts
+- [[Letter()]] - code - src/screens/BeachPlayer.tsx
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[Row()_8]] - code - src/screens/BeachPlayer.tsx
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
+- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
+- [[Word()]] - code - src/screens/BeachPlayer.tsx
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[band()_1]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[btn()_4]] - code - src/screens/BeachPlayer.tsx
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[lay()]] - code - src/screens/beachFlat.ts
+- [[line()]] - code - src/screens/BeachPlayer.tsx
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()_1]] - code - src/screens/beachFlat.ts
+- [[rgb()_1]] - code - src/screens/BeachPlayer.tsx
+- [[rng()_1]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
+- [[starPath()]] - code - src/screens/beachFlat.ts
+- [[styles_56]] - code - src/screens/BeachPlayer.tsx
+- [[swellPhase()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
+- [[tone()]] - code - src/screens/BeachPlayer.tsx
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[useCoverTint()]] - code - src/theme/coverTint.ts
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,23 +58,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 47]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 78]]
+- 24 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 0]]
 - 5 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[pages.tsx]] - degree 62, connects to 12 communities
-- [[SleepPage()]] - degree 12, connects to 4 communities
-- [[FadePage()]] - degree 8, connects to 4 communities
-- [[SleepValue()]] - degree 7, connects to 3 communities
-- [[EqPage()]] - degree 12, connects to 2 communities
+- [[BeachPlayer.tsx]] - degree 60, connects to 18 communities
+- [[useCoverTint()]] - degree 14, connects to 6 communities
+- [[BeachNowPlaying()]] - degree 34, connects to 5 communities
+- [[usePlayerTransition()]] - degree 13, connects to 5 communities
+- [[beachFlat.ts]] - degree 19, connects to 1 community

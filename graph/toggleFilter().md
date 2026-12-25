@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 15"
 location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_15
 ---
 
 # toggleFilter()
@@ -16,4 +16,4 @@ tags:
 - [[chip2()]] - `calls` [EXTRACTED]
 - [[setFilter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_15

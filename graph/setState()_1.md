@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 49"
-location: "L38"
+community: "Community 80"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_80
 ---
 
 # setState()
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[closeWrap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[appGate.ts]] - `contains` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_80

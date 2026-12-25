@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 73"
+community: "Community 7"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_7
 ---
 
 # CartoonBg
@@ -15,4 +15,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_7

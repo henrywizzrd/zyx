@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 127
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect]] - code - src/components/CoverCropper.tsx
-- [[SPRING]] - code - src/components/CoverCropper.tsx
-- [[band()]] - code - src/components/CoverCropper.tsx
-- [[begin()]] - code - src/components/CoverCropper.tsx
-- [[clamp()]] - code - src/components/CoverCropper.tsx
-- [[done()]] - code - src/components/CoverCropper.tsx
-- [[draw()]] - code - src/components/CoverCropper.tsx
-- [[end()]] - code - src/components/CoverCropper.tsx
-- [[settle()]] - code - src/components/CoverCropper.tsx
-- [[styles_26]] - code - src/components/CoverCropper.tsx
+- [[Btn()]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_17]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +27,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[CoverCropper.tsx]] - degree 25, connects to 12 communities
-- [[CoverCropper()]] - degree 17, connects to 7 communities
+- [[GlassLab.tsx]] - degree 19, connects to 10 communities
+- [[GlassLab()]] - degree 9, connects to 3 communities
+- [[Btn()]] - degree 4, connects to 2 communities
+- [[Card()]] - degree 4, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community

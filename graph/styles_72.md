@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 43"
-location: "L295"
+community: "Community 53"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_53
 ---
 
 # styles
 
 ## Connections
-- [[pages.tsx]] - `contains` [EXTRACTED]
+- [[Popup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_53

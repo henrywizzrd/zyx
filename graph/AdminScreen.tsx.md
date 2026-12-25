@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_1
 ---
 
 # AdminScreen.tsx
@@ -26,7 +26,7 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Status]] - `contains` [EXTRACTED]
@@ -46,13 +46,13 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[sb()_4]] - `contains` [EXTRACTED]
+- [[sb()_1]] - `contains` [EXTRACTED]
 - [[statusOf()]] - `contains` [EXTRACTED]
-- [[styles_67]] - `contains` [EXTRACTED]
+- [[styles_4]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_1

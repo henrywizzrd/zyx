@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 0"
-location: "L298"
+community: "Community 119"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_119
 ---
 
 # styles
 
 ## Connections
-- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_119

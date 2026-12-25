@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 66"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_61
 ---
 
 # genreCache.ts
@@ -21,7 +21,7 @@ tags:
 - [[cacheSet()]] - `imports` [EXTRACTED]
 - [[cachedGenre()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[inflight_1]] - `contains` [EXTRACTED]
+- [[inflight]] - `contains` [EXTRACTED]
 - [[key()_1]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadGenre()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_61

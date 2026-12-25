@@ -1,107 +1,105 @@
 ---
 type: community
-members: 94
+members: 92
 ---
 
 # Community 3
 
-**Members:** 94 nodes
+**Members:** 92 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[LookCard()]] - code - src/components/SettingsLook.tsx
-- [[NativeIcons]] - code - src/data/appIcons.ts
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[lookOf()]] - code - src/player/looks.ts
-- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
-- [[nameOf()_2]] - code - src/screens/AppIconScreen.tsx
-- [[native]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[pick()_4]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[styles_53]] - code - src/components/SettingsLook.tsx
-- [[styles_54]] - code - src/screens/AppIconScreen.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[dot-run()_1]] - code - src/components/useSongMenu.ts
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath]] - code - src/screens/HaloPlayer.tsx
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[CodeNowPlaying()]] - code - src/screens/CodePlayer.tsx
+- [[DARK]] - code - src/screens/MinimalPlayer.tsx
+- [[DOTS]] - code - src/components/MoreDots.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[EASY]] - code - src/screens/FramePlayer.tsx
+- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
+- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[Hsl]] - code - src/screens/FramePlayer.tsx
+- [[LIGHT]] - code - src/screens/MinimalPlayer.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[MOVE]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_1]] - code - src/screens/HaloPlayer.tsx
+- [[MOVE_2]] - code - src/screens/MinimalPlayer.tsx
+- [[MaskedView_3]] - code - src/screens/HaloPlayer.tsx
+- [[MinimalNowPlaying()]] - code - src/screens/MinimalPlayer.tsx
+- [[MinimalPlayer.tsx]] - code - src/screens/MinimalPlayer.tsx
+- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
+- [[Pal]] - code - src/screens/HaloPlayer.tsx
+- [[Pal_1]] - code - src/screens/MinimalPlayer.tsx
+- [[PlayerDots()]] - code - src/components/MoreDots.tsx
+- [[QueueSheet]] - code - src/components/QueueSheet.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[Scene]] - code - src/screens/FramePlayer.tsx
+- [[Slider()]] - code - src/components/Slider.tsx
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[Timeline]] - code - src/screens/MinimalPlayer.tsx
+- [[Times]] - code - src/screens/FramePlayer.tsx
+- [[Volume]] - code - src/screens/HaloPlayer.tsx
+- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
+- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
+- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
+- [[at()_1]] - code - src/components/Slider.tsx
+- [[at()_2]] - code - src/screens/FramePlayer.tsx
+- [[audio()]] - code - src/music/lazy.ts
+- [[change()]] - code - src/components/Slider.tsx
+- [[commit()]] - code - src/components/Slider.tsx
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[css()_1]] - code - src/screens/FramePlayer.tsx
+- [[dots()_1]] - code - src/components/Slider.tsx
+- [[f()_6]] - code - src/screens/FramePlayer.tsx
+- [[fmt()_1]] - code - src/screens/FramePlayer.tsx
+- [[fmt()_2]] - code - src/screens/HaloPlayer.tsx
+- [[fmt()_3]] - code - src/screens/MinimalPlayer.tsx
+- [[gap()]] - code - src/screens/MinimalPlayer.tsx
+- [[hold()_1]] - code - src/components/Slider.tsx
+- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
+- [[localCover()]] - code - src/data/downloads.ts
+- [[lum()_2]] - code - src/screens/FramePlayer.tsx
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_native_svg]] - concept
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[small()]] - code - src/screens/FramePlayer.tsx
+- [[step()]] - code - src/screens/FramePlayer.tsx
+- [[styles_32]] - code - src/screens/FramePlayer.tsx
+- [[styles_33]] - code - src/screens/HaloPlayer.tsx
+- [[styles_34]] - code - src/screens/MinimalPlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[tile()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
+- [[toRgb()]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useLyrics()]] - code - src/music/lyrics.ts
+- [[usePal()]] - code - src/screens/HaloPlayer.tsx
+- [[usePlayerActive()]] - code - src/components/PlayerTransition.tsx
+- [[useReverb()]] - code - src/player/fxEngine.ts
+- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -111,30 +109,80 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 16]]
+- 53 edges to [[_COMMUNITY_Community 12]]
+- 33 edges to [[_COMMUNITY_Community 4]]
+- 30 edges to [[_COMMUNITY_Community 0]]
+- 24 edges to [[_COMMUNITY_Community 43]]
+- 23 edges to [[_COMMUNITY_Community 51]]
+- 20 edges to [[_COMMUNITY_Community 38]]
+- 19 edges to [[_COMMUNITY_Community 73]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 44]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Community 56]]
+- 9 edges to [[_COMMUNITY_Community 78]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 104]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 17]]
 - 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 42, connects to 11 communities
-- [[AppIconScreen.tsx]] - degree 38, connects to 8 communities
-- [[LookCard()]] - degree 14, connects to 7 communities
-- [[appIcons.ts]] - degree 82, connects to 5 communities
-- [[AppIconScreen()]] - degree 17, connects to 4 communities
+- [[useScreenSize()]] - degree 86, connects to 30 communities
+- [[ref_react_native_svg]] - degree 29, connects to 25 communities
+- [[HaloPlayer.tsx]] - degree 83, connects to 24 communities
+- [[MinimalPlayer.tsx]] - degree 62, connects to 19 communities
+- [[FramePlayer.tsx]] - degree 75, connects to 15 communities

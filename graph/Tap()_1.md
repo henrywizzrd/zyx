@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 4"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_4
 ---
 
 # Tap()
@@ -47,7 +47,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
-- [[Browse()_1]] - `calls` [EXTRACTED]
+- [[Browse()]] - `calls` [EXTRACTED]
 - [[Card_1]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
@@ -163,7 +163,7 @@ tags:
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
@@ -198,9 +198,9 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[RoundGlass()]] - `calls` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
+- [[RoundGlass()_1]] - `calls` [EXTRACTED]
+- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -212,13 +212,13 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
 - [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
 - [[SideButton()]] - `calls` [EXTRACTED]
 - [[SleepBadge()]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
@@ -237,7 +237,7 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
 - [[TicketShell()]] - `calls` [EXTRACTED]
-- [[Toggle()_4]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
 - [[UpdatesScreen()]] - `calls` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
@@ -252,10 +252,10 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[actionsEl()]] - `calls` [EXTRACTED]
 - [[btn()_3]] - `calls` [EXTRACTED]
-- [[btn()_2]] - `calls` [EXTRACTED]
-- [[card()_1]] - `calls` [EXTRACTED]
-- [[cell()]] - `calls` [EXTRACTED]
+- [[btn()_4]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
 - [[cell()_2]] - `calls` [EXTRACTED]
+- [[cell()_1]] - `calls` [EXTRACTED]
 - [[chip2()]] - `calls` [EXTRACTED]
 - [[circle()]] - `calls` [EXTRACTED]
 - [[cmd()]] - `calls` [EXTRACTED]
@@ -265,8 +265,8 @@ tags:
 - [[glassCircle()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[hostTiles()]] - `calls` [EXTRACTED]
-- [[icon()_1]] - `calls` [EXTRACTED]
-- [[iconTile()]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[iconTile()_1]] - `calls` [EXTRACTED]
 - [[mini()]] - `calls` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
 - [[one()_1]] - `calls` [EXTRACTED]
@@ -280,22 +280,22 @@ tags:
 - [[renderItems()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
 - [[round()]] - `calls` [EXTRACTED]
-- [[row()_9]] - `calls` [EXTRACTED]
-- [[row()_8]] - `calls` [EXTRACTED]
-- [[row()_10]] - `calls` [EXTRACTED]
-- [[seg()_3]] - `calls` [EXTRACTED]
+- [[row()_6]] - `calls` [EXTRACTED]
+- [[row()_4]] - `calls` [EXTRACTED]
+- [[row()_3]] - `calls` [EXTRACTED]
 - [[seg()_2]] - `calls` [EXTRACTED]
+- [[seg()_3]] - `calls` [EXTRACTED]
 - [[small()]] - `calls` [EXTRACTED]
 - [[tabBtn()]] - `calls` [EXTRACTED]
 - [[tabBtn()_1]] - `calls` [EXTRACTED]
 - [[tabBtn()_2]] - `calls` [EXTRACTED]
 - [[tap()]] - `calls` [EXTRACTED]
-- [[tile()_3]] - `calls` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
 - [[tile()_1]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 - [[tile()_2]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
 - [[touchPressed()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wayTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 97"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_75
 ---
 
 # LoopPost.tsx
@@ -32,7 +32,7 @@ tags:
 - [[InlineHandle]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost]] - `contains` [EXTRACTED]
-- [[MaskView_2]] - `contains` [EXTRACTED]
+- [[MaskView]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[PLANE_D]] - `contains` [EXTRACTED]
@@ -54,9 +54,9 @@ tags:
 - [[emitPostPatch()]] - `imports` [EXTRACTED]
 - [[getPlaylist()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
-- [[notchPath()_1]] - `contains` [EXTRACTED]
+- [[notchPath()]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
@@ -73,7 +73,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_109]] - `contains` [EXTRACTED]
+- [[styles_88]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAttachCover()]] - `contains` [EXTRACTED]
@@ -84,4 +84,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_75

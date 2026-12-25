@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MinimalPlayer.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 10"
-location: "L358"
+community: "Community 13"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_13
 ---
 
 # styles
 
 ## Connections
-- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_13

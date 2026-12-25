@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 88"
+community: "Community 78"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_78
 ---
 
 # sleepTick()
@@ -18,4 +18,4 @@ tags:
 - [[setSleepTimer()]] - `calls` [EXTRACTED]
 - [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_78

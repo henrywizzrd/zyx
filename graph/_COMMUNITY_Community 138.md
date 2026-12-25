@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[sb()_2]] - code - src/data/sharedSync.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()_1]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[sharedSync.ts]] - degree 16, connects to 8 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 5 communities
-- [[coverUrl()]] - degree 7, connects to 3 communities
-- [[sb()_2]] - degree 4, connects to 1 community
+- [[VinylProps]] - degree 7, connects to 1 community

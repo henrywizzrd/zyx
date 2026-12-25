@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 49"
+community: "Community 27"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_27
 ---
 
 # useAmbientOff()
@@ -16,7 +16,7 @@ tags:
 - [[ToonSnow.tsx]] - `imports` [EXTRACTED]
 - [[motion.tsx]] - `imports` [EXTRACTED]
 - [[playerStage.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_4]] - `indirect_call` [INFERRED]
+- [[subscribe()_2]] - `indirect_call` [INFERRED]
 - [[useStill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_27

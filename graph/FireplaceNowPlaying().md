@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 29"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_29
 ---
 
 # FireplaceNowPlaying()
@@ -25,8 +25,8 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[along()]] - `contains` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
-- [[btn()]] - `contains` [EXTRACTED]
+- [[at()]] - `contains` [EXTRACTED]
+- [[btn()_1]] - `contains` [EXTRACTED]
 - [[capL()]] - `calls` [EXTRACTED]
 - [[carved()]] - `contains` [EXTRACTED]
 - [[carvedPlain()]] - `contains` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_29

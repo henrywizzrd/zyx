@@ -1,22 +1,22 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 59"
+community: "Community 58"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_58
 ---
 
 # clientToken()
 
 ## Connections
 - [[fetchByPathfinder()]] - `calls` [EXTRACTED]
-- [[hex()_1]] - `contains` [EXTRACTED]
+- [[hex()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_58

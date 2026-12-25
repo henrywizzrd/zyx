@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_12
 ---
 
 # NowPlayingScreen.tsx
@@ -21,7 +21,7 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[CodeNowPlaying()]] - `imports` [EXTRACTED]
 - [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -37,13 +37,13 @@ tags:
 - [[LOOK_NAME]] - `imports` [EXTRACTED]
 - [[LYRICS_OPS]] - `contains` [EXTRACTED]
 - [[LikePop()]] - `contains` [EXTRACTED]
-- [[Look_1]] - `contains` [EXTRACTED]
+- [[Look]] - `contains` [EXTRACTED]
 - [[LookBody]] - `contains` [EXTRACTED]
 - [[LookCard]] - `contains` [EXTRACTED]
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NONE]] - `contains` [EXTRACTED]
@@ -93,7 +93,7 @@ tags:
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()_5]] - `contains` [EXTRACTED]
+- [[fmt()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[keepUpright()]] - `imports` [EXTRACTED]
@@ -136,7 +136,7 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_78]] - `contains` [EXTRACTED]
+- [[styles_15]] - `contains` [EXTRACTED]
 - [[turns()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[upright.ts]] - `imports_from` [EXTRACTED]
@@ -167,4 +167,4 @@ tags:
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_12

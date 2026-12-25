@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 80"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_137
 ---
 
 # alexEyes.ts
@@ -26,7 +26,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[scrollContext.tsx]] - `imports_from` [EXTRACTED]
-- [[subs_28]] - `contains` [EXTRACTED]
+- [[subs_3]] - `contains` [EXTRACTED]
 - [[useAlexReaction()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_137

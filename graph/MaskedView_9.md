@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 63"
-location: "L28"
+community: "Community 61"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_61
 ---
 
 # MaskedView
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[FadeBottom()]] - `calls` [EXTRACTED]
+- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_61

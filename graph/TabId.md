@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 73"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_73
 ---
 
 # TabId
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CodePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_73

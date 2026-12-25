@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 30"
-location: "L26"
+community: "Community 26"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_26
 ---
 
 # subs
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[applog.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_26

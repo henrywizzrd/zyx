@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 66"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_66
 ---
 
 # QrScanner.tsx
@@ -34,7 +34,7 @@ tags:
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[getProfileCard()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_modules_core]] - `imports_from` [EXTRACTED]
@@ -45,11 +45,11 @@ tags:
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_86]] - `contains` [EXTRACTED]
-- [[subs_23]] - `contains` [EXTRACTED]
+- [[styles_82]] - `contains` [EXTRACTED]
+- [[subs_24]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
-- [[useOpen()_1]] - `contains` [EXTRACTED]
+- [[useOpen()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_66

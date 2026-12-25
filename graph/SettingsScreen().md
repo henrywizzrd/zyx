@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 1"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_1
 ---
 
 # SettingsScreen()
@@ -15,29 +15,29 @@ tags:
 - [[Chevron()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
-- [[IconTile()_1]] - `calls` [EXTRACTED]
+- [[IconTile()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
 - [[LookCard()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
-- [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[SupportRow()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Toggle()_4]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[askInstaller()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
 - [[confirmReset()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `calls` [EXTRACTED]
 - [[installerName()]] - `calls` [EXTRACTED]
-- [[mono()_1]] - `calls` [EXTRACTED]
+- [[mono()]] - `calls` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
-- [[usd()_1]] - `contains` [EXTRACTED]
+- [[usd()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useCrashReports()]] - `calls` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 71"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_71
 ---
 
 # StackContext
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Nav.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_71

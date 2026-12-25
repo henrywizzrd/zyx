@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexFlat.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 109"
-location: "L149"
+community: "Community 10"
+location: "L1023"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_10
 ---
 
 # rgbOf()
 
 ## Connections
-- [[Alex2D]] - `calls` [EXTRACTED]
-- [[AlexFlat.tsx]] - `contains` [EXTRACTED]
+- [[GenreTile()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_10

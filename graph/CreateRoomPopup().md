@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 9"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_9
 ---
 
 # CreateRoomPopup()
@@ -18,7 +18,7 @@ tags:
 - [[Image()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopupHeader()]] - `calls` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
 - [[create()_2]] - `contains` [EXTRACTED]
-- [[label()]] - `contains` [EXTRACTED]
+- [[label()_2]] - `contains` [EXTRACTED]
 - [[myPlaylists()_1]] - `indirect_call` [INFERRED]
 - [[reserveRoomCode()]] - `calls` [EXTRACTED]
 - [[selectionAsync()]] - `calls` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_9

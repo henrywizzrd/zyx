@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/theme/grayCover.ts"
 type: "code"
 community: "Community 62"
-location: "L47"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # cache
 
 ## Connections
-- [[player-cache.mjs]] - `contains` [EXTRACTED]
+- [[grayCover.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

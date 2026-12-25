@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_8
 ---
 
 # AppleDock.tsx
@@ -16,7 +16,7 @@ tags:
 - [[AppleDock()]] - `contains` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[BaseCell()]] - `contains` [EXTRACTED]
-- [[Cell()_3]] - `contains` [EXTRACTED]
+- [[Cell()_4]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DockGlyph()]] - `imports` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -31,13 +31,13 @@ tags:
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[SNAP_2]] - `contains` [EXTRACTED]
-- [[SQUISH_2]] - `contains` [EXTRACTED]
+- [[SNAP]] - `contains` [EXTRACTED]
+- [[SQUISH_1]] - `contains` [EXTRACTED]
 - [[SkipGlyph()]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tab_3]] - `contains` [EXTRACTED]
+- [[Tab_2]] - `contains` [EXTRACTED]
 - [[TabId_1]] - `imports` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isMinimal()]] - `imports` [EXTRACTED]
 - [[lastRef]] - `contains` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[playerOrigin]] - `imports` [EXTRACTED]
 - [[playerProgress]] - `imports` [EXTRACTED]
 - [[prewarmPlayer()]] - `imports` [EXTRACTED]
@@ -76,7 +76,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
-- [[styles_81]] - `contains` [EXTRACTED]
+- [[styles_92]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_8

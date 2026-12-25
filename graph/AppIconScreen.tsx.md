@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 122"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_122
 ---
 
 # AppIconScreen.tsx
@@ -44,11 +44,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[setAppIcon()]] - `imports` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_16]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wordIconId()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_122

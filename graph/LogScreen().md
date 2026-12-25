@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 13"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_13
 ---
 
 # LogScreen()
@@ -20,15 +20,15 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ViewToggle()]] - `calls` [EXTRACTED]
 - [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
-- [[clear()]] - `contains` [EXTRACTED]
+- [[clear()_1]] - `contains` [EXTRACTED]
 - [[copyDay()]] - `calls` [EXTRACTED]
 - [[dayLabel()]] - `contains` [EXTRACTED]
 - [[dayOf()]] - `calls` [EXTRACTED]
-- [[fmtTime()_1]] - `calls` [EXTRACTED]
+- [[fmtTime()]] - `calls` [EXTRACTED]
 - [[getDayLines()]] - `calls` [EXTRACTED]
 - [[isStableBuild()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[label()_3]] - `contains` [EXTRACTED]
+- [[label()]] - `contains` [EXTRACTED]
 - [[listLogDays()]] - `calls` [EXTRACTED]
 - [[openSend()]] - `contains` [EXTRACTED]
 - [[renderItem()]] - `contains` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[setPerfFlag()]] - `calls` [EXTRACTED]
 - [[setView()]] - `contains` [EXTRACTED]
 - [[setVinylFlag()]] - `calls` [EXTRACTED]
-- [[share()_1]] - `contains` [EXTRACTED]
+- [[share()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_13

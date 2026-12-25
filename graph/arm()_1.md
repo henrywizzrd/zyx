@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 74"
-location: "L215"
+community: "Community 134"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_134
 ---
 
 # arm()
 
 ## Connections
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[f()_3]] - `calls` [EXTRACTED]
+- [[flake()]] - `calls` [EXTRACTED]
+- [[snowflakes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_134

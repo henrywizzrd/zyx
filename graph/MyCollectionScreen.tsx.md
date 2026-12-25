@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_19
 ---
 
 # MyCollectionScreen.tsx
@@ -78,7 +78,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[songOf()]] - `imports` [EXTRACTED]
-- [[styles_74]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[swapPlaces()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_19

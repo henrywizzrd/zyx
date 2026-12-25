@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 15"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_22
 ---
 
 # write.ts
@@ -20,14 +20,14 @@ tags:
 - [[Line]] - `contains` [EXTRACTED]
 - [[Part]] - `contains` [EXTRACTED]
 - [[Token]] - `contains` [EXTRACTED]
-- [[call()]] - `contains` [EXTRACTED]
+- [[call()_1]] - `contains` [EXTRACTED]
 - [[camel()]] - `contains` [EXTRACTED]
-- [[cell()_1]] - `contains` [EXTRACTED]
+- [[cell()]] - `contains` [EXTRACTED]
 - [[cells()]] - `contains` [EXTRACTED]
-- [[nameOf()]] - `contains` [EXTRACTED]
+- [[nameOf()_1]] - `contains` [EXTRACTED]
 - [[pairs()]] - `contains` [EXTRACTED]
 - [[partAt()]] - `contains` [EXTRACTED]
-- [[split()_1]] - `contains` [EXTRACTED]
+- [[split()]] - `contains` [EXTRACTED]
 - [[time()]] - `contains` [EXTRACTED]
 - [[typing()]] - `contains` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[writeCode()]] - `contains` [EXTRACTED]
 - [[writeInfo()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_22

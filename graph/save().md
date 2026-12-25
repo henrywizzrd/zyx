@@ -1,20 +1,20 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 35"
-location: "L65"
+community: "Community 39"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_39
 ---
 
 # save()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[changeUsername()]] - `calls` [EXTRACTED]
-- [[checkNameTag()]] - `calls` [EXTRACTED]
-- [[updateProfile()]] - `calls` [EXTRACTED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+- [[noteBlurMotion()]] - `calls` [EXTRACTED]
+- [[setBlurPick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_39

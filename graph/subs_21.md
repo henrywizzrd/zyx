@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 58"
-location: "L23"
+community: "Community 62"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_62
 ---
 
 # subs
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_62

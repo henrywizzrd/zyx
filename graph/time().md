@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 15"
-location: "L197"
+community: "Community 22"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_22
 ---
 
 # time()
@@ -15,4 +15,4 @@ tags:
 - [[write.ts]] - `contains` [EXTRACTED]
 - [[writeCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_22

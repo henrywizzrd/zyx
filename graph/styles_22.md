@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 117"
-location: "L48"
+community: "Community 18"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_18
 ---
 
 # styles
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_18

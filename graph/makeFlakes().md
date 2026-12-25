@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 84"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_84
 ---
 
 # makeFlakes()
@@ -16,4 +16,4 @@ tags:
 - [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_84

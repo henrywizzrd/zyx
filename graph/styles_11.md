@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 0"
-location: "L186"
+community: "Community 106"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_106
 ---
 
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_106

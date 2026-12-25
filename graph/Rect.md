@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlayerTransition.tsx"
+source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 61"
-location: "L19"
+community: "Community 0"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_0
 ---
 
 # Rect
 
 ## Connections
-- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_0

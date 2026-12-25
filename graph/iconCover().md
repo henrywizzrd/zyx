@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 40"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_40
 ---
 
 # iconCover()
@@ -16,4 +16,4 @@ tags:
 - [[cover()_1]] - `calls` [EXTRACTED]
 - [[popThumb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 111
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Listening]] - code - src/data/presence.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[clearListening()]] - code - src/data/presence.ts
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_1]] - code - src/data/presence.ts
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_2]] - code - src/data/presence.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[SPRING_1]] - code - src/components/kit/CardDeck.tsx
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[isHaze()]] - code - src/theme/skin.ts
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[settle()]] - code - src/components/kit/CardDeck.tsx
+- [[styles_12]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +31,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[presence.ts]] - degree 24, connects to 9 communities
-- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
-- [[useShowListening()]] - degree 8, connects to 2 communities
-- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
-- [[setShowListening()]] - degree 4, connects to 2 communities
+- [[CardDeck.tsx]] - degree 33, connects to 14 communities
+- [[Deck()]] - degree 10, connects to 4 communities
+- [[DeckCard()]] - degree 6, connects to 3 communities
+- [[DeckItem]] - degree 3, connects to 2 communities
+- [[isHaze()]] - degree 3, connects to 1 community

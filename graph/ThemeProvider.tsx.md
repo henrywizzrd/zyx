@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_24
 ---
 
 # ThemeProvider.tsx
@@ -144,7 +144,7 @@ tags:
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS]] - `contains` [EXTRACTED]
+- [[TABS_1]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[TabId_1]] - `imports` [EXTRACTED]
@@ -236,4 +236,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_24

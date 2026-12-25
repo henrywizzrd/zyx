@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[ref_expo_font]] - concept
-- [[waiting]] - code - src/theme/fonts.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()_1]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_3]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,25 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 32, connects to 15 communities
-- [[fontsLoaded()]] - degree 9, connects to 6 communities
-- [[DISPLAY_FONT]] - degree 2, connects to 1 community
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

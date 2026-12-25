@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 12"
-location: "L36"
+community: "Community 30"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_30
 ---
 
 # state
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_30

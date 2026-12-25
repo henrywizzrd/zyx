@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 128"
+community: "Community 1"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_1
 ---
 
 # SupportScreen()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
@@ -26,10 +26,10 @@ tags:
 - [[skin()]] - `contains` [EXTRACTED]
 - [[statementHint()]] - `contains` [EXTRACTED]
 - [[title()]] - `contains` [EXTRACTED]
-- [[usd()]] - `calls` [EXTRACTED]
+- [[usd()_1]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wayTile()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_1

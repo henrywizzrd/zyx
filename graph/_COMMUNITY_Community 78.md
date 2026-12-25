@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[bar()_4]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_7]] - code - src/components/deck/look.ts
-- [[hsl()_2]] - code - src/components/deck/look.ts
-- [[hueOf()_1]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_99]] - code - src/components/deck/Cassette.tsx
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_5]] - code - src/components/deck/DeckSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[show()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_4]] - code - src/player/sleepTimer.ts
+- [[subs_29]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,25 +41,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 15 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 74]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 21, connects to 11 communities
-- [[Cassette.tsx]] - degree 22, connects to 6 communities
-- [[DeckLook]] - degree 8, connects to 6 communities
-- [[TapePage()]] - degree 6, connects to 4 communities
-- [[Cassette()]] - degree 8, connects to 3 communities
+- [[DeckSheet()]] - degree 46, connects to 13 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 7 communities
+- [[useSleepTimerSheet()]] - degree 14, connects to 5 communities
+- [[cancelSleepTimer()]] - degree 8, connects to 2 communities

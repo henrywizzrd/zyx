@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 57"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_57
 ---
 
 # PopFace()
@@ -24,7 +24,7 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[menu()]] - `calls` [EXTRACTED]
-- [[mono()_1]] - `calls` [EXTRACTED]
+- [[mono()]] - `calls` [EXTRACTED]
 - [[renderHead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_57

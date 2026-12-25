@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 74"
+community: "Community 0"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_0
 ---
 
 # afterMerge()
 
 ## Connections
-- [[finish()_5]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_0

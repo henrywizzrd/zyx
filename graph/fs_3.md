@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/set-channel.js"
 type: "code"
-community: "Community 114"
+community: "Community 108"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_108
 ---
 
 # fs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[set-channel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_108

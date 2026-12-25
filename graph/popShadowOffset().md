@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 52"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_52
 ---
 
 # popShadowOffset()
@@ -21,4 +21,4 @@ tags:
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[pressLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_52

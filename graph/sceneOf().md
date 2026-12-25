@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 3"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_3
 ---
 
 # sceneOf()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
-- [[at()]] - `contains` [EXTRACTED]
-- [[css()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
+- [[css()_1]] - `calls` [EXTRACTED]
 - [[tame()]] - `calls` [EXTRACTED]
-- [[toHsl()]] - `calls` [EXTRACTED]
+- [[toHsl()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_3

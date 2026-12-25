@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 84
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[cache_7]] - code - src/music/lyrics.ts
-- [[call()_1]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight_2]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[norm()_2]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_7]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 129]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 11 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[EffectOverlay.tsx]] - degree 34, connects to 8 communities
+- [[EffectOverlay()]] - degree 11, connects to 3 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[shaders.ts]] - degree 10, connects to 1 community

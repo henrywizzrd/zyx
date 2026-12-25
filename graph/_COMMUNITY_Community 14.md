@@ -1,79 +1,80 @@
 ---
 type: community
-members: 66
+members: 67
 ---
 
 # Community 14
 
-**Members:** 66 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[dot-onPress()_1]] - code - src/components/kit/HeroPager.tsx
-- [[dot-onPress()_2]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
-- [[Cover()_2]] - code - src/components/Cover.tsx
-- [[Cover.tsx]] - code - src/components/Cover.tsx
-- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
-- [[DiscoverSide()]] - code - src/components/search/SearchDiscover.tsx
-- [[Grey()]] - code - src/components/kit/Img.tsx
-- [[GreyBox()]] - code - src/components/kit/Img.tsx
-- [[HeroCard()]] - code - src/components/search/SearchDiscover.tsx
-- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
-- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
-- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
-- [[Icon]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Image()]] - code - src/components/kit/Img.tsx
-- [[Img.tsx]] - code - src/components/kit/Img.tsx
-- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
-- [[MaskView]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[MaskedView_5]] - code - src/screens/ArtistScreen.tsx
-- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
-- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard()]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
-- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
-- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
-- [[SmartImage()]] - code - src/components/Cover.tsx
-- [[SongRow()]] - code - src/components/search/SearchDiscover.tsx
-- [[TRAY_PAD]] - code - src/components/kit/pill.ts
-- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
-- [[cell()]] - code - src/components/search/SearchDiscover.tsx
-- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
-- [[coverTray()]] - code - src/components/kit/pill.ts
-- [[coverWell()]] - code - src/components/kit/pill.ts
-- [[dotSunk()]] - code - src/components/kit/pill.ts
-- [[greyOn()]] - code - src/components/kit/Img.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[isMinimal()]] - code - src/theme/skin.ts
-- [[onImagePill()]] - code - src/components/kit/pill.ts
-- [[onImageText()]] - code - src/components/kit/pill.ts
-- [[openCard()]] - code - src/screens/ArtistScreen.tsx
-- [[pageCache]] - code - src/screens/ArtistScreen.tsx
-- [[pill.ts]] - code - src/components/kit/pill.ts
-- [[ref_expo_blur]] - concept
-- [[ref_expo_linear_gradient]] - concept
-- [[row()]] - code - src/components/QueueSheet.tsx
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[styles_29]] - code - src/components/kit/ArtistCard.tsx
-- [[styles_30]] - code - src/components/kit/HeroPager.tsx
-- [[styles_31]] - code - src/components/kit/Img.tsx
-- [[styles_32]] - code - src/components/kit/MediaCard.tsx
-- [[styles_33]] - code - src/components/kit/PickCard.tsx
-- [[styles_34]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[styles_35]] - code - src/components/kit/RecentCard.tsx
-- [[styles_36]] - code - src/screens/ArtistScreen.tsx
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[dot-cancel()]] - code - src/data/appUpdate.ts
+- [[APP_VERSION]] - code - src/data/appUpdate.ts
+- [[Ask]] - code - src/components/UpdatePopup.tsx
+- [[Asset]] - code - src/data/appUpdate.ts
+- [[Bar()_3]] - code - src/components/UpdatePopup.tsx
+- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
+- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
+- [[IDLE]] - code - src/data/appUpdate.ts
+- [[INSTALLERS]] - code - src/data/appUpdate.ts
+- [[Icon()_1]] - code - src/components/UpdatePopup.tsx
+- [[Installer]] - code - src/data/appUpdate.ts
+- [[Job]] - code - src/data/appUpdate.ts
+- [[RELEASES_URL]] - code - src/data/appUpdate.ts
+- [[Release]] - code - src/data/appUpdate.ts
+- [[SOURCE_URL]] - code - src/data/appUpdate.ts
+- [[Saved_1]] - code - src/data/appUpdate.ts
+- [[Sheet()]] - code - src/components/UpdatePopup.tsx
+- [[State]] - code - src/data/appUpdate.ts
+- [[Step]] - code - src/components/UpdatePopup.tsx
+- [[Task]] - code - src/data/appUpdate.ts
+- [[UpdateHost()]] - code - src/components/UpdatePopup.tsx
+- [[UpdatePopup.tsx]] - code - src/components/UpdatePopup.tsx
+- [[UpdatesScreen()]] - code - src/screens/UpdatesScreen.tsx
+- [[UpdatesScreen.tsx]] - code - src/screens/UpdatesScreen.tsx
+- [[apkFile()]] - code - src/data/appUpdate.ts
+- [[appUpdate.ts]] - code - src/data/appUpdate.ts
+- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
+- [[cancelDownload()]] - code - src/data/appUpdate.ts
+- [[checkIsDue()]] - code - src/data/appUpdate.ts
+- [[checkUpdate()]] - code - src/data/appUpdate.ts
+- [[cleanUp()]] - code - src/data/appUpdate.ts
+- [[downloadApk()]] - code - src/data/appUpdate.ts
+- [[firstStep()]] - code - src/components/UpdatePopup.tsx
+- [[freshNow()]] - code - src/data/appUpdate.ts
+- [[freshOf()]] - code - src/data/appUpdate.ts
+- [[fs()]] - code - src/data/appUpdate.ts
+- [[get()_1]] - code - src/data/appUpdate.ts
+- [[getInstaller()]] - code - src/data/appUpdate.ts
+- [[go()_1]] - code - src/components/UpdatePopup.tsx
+- [[installApk()]] - code - src/data/appUpdate.ts
+- [[installerLink()]] - code - src/data/appUpdate.ts
+- [[installerName()]] - code - src/components/UpdatePopup.tsx
+- [[is32()]] - code - src/data/appUpdate.ts
+- [[later()]] - code - src/data/appUpdate.ts
+- [[latestNow()]] - code - src/data/appUpdate.ts
+- [[lookSkin()]] - code - src/components/SettingsLook.tsx
+- [[mb()]] - code - src/components/UpdatePopup.tsx
+- [[n()]] - code - src/data/appUpdate.ts
+- [[newer()]] - code - src/data/appUpdate.ts
+- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
+- [[openInstaller()]] - code - src/data/appUpdate.ts
+- [[parseRelease()]] - code - src/data/appUpdate.ts
+- [[put()]] - code - src/data/appUpdate.ts
+- [[ref_assets_icon_png]] - concept
+- [[ref_expo_constants]] - concept
+- [[ref_expo_intent_launcher]] - concept
+- [[releaseNotes()]] - code - src/data/appUpdate.ts
+- [[setInstaller()]] - code - src/data/appUpdate.ts
+- [[shouldOffer()]] - code - src/data/appUpdate.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[startUpdate()]] - code - src/components/UpdatePopup.tsx
+- [[subs_4]] - code - src/data/appUpdate.ts
+- [[subscribe()_1]] - code - src/data/appUpdate.ts
+- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
+- [[useInstaller()]] - code - src/data/appUpdate.ts
+- [[useUpdate()]] - code - src/data/appUpdate.ts
+- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,73 +84,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 81 edges to [[_COMMUNITY_Community 0]]
-- 63 edges to [[_COMMUNITY_Community 6]]
-- 48 edges to [[_COMMUNITY_Community 22]]
-- 36 edges to [[_COMMUNITY_Community 13]]
 - 34 edges to [[_COMMUNITY_Community 1]]
-- 34 edges to [[_COMMUNITY_Community 2]]
-- 32 edges to [[_COMMUNITY_Community 7]]
-- 23 edges to [[_COMMUNITY_Community 27]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 17 edges to [[_COMMUNITY_Community 26]]
-- 15 edges to [[_COMMUNITY_Community 37]]
-- 12 edges to [[_COMMUNITY_Community 48]]
-- 12 edges to [[_COMMUNITY_Community 66]]
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 97]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 85]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Cover.tsx]] - degree 73, connects to 36 communities
-- [[SmartImage()]] - degree 119, connects to 33 communities
-- [[ref_expo_linear_gradient]] - degree 47, connects to 32 communities
-- [[ArtistScreen.tsx]] - degree 87, connects to 25 communities
-- [[ProfileHeroCard.tsx]] - degree 52, connects to 16 communities
+- [[UpdatesScreen.tsx]] - degree 46, connects to 13 communities
+- [[showToast()]] - degree 22, connects to 12 communities
+- [[UpdatePopup.tsx]] - degree 54, connects to 10 communities
+- [[appUpdate.ts]] - degree 53, connects to 9 communities
+- [[Sheet()]] - degree 26, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/rotateEnter.ts"
 type: "code"
-community: "Community 35"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_1
 ---
 
 # rotateEnter.ts
@@ -22,4 +22,4 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[useRotateEnter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_1

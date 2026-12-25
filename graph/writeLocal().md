@@ -2,7 +2,7 @@
 source_file: "src/data/profile.ts"
 type: "code"
 community: "Community 50"
-location: "L41"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # writeLocal()
 
 ## Connections
+- [[keepImage()]] - `calls` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]

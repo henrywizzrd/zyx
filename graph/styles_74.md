@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 45"
-location: "L479"
+community: "Community 54"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_54
 ---
 
 # styles
 
 ## Connections
-- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_54

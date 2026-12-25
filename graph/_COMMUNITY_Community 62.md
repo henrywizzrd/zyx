@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 62
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - scripts/ci/player-cache.mjs
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-get()_2]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - scripts/ci/player-cache.mjs
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-remove()_2]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - scripts/ci/player-cache.mjs
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[dot-set()_2]] - code - src/music/ytCache.ts
-- [[DirCache]] - code - scripts/ci/player-cache.mjs
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cache_5]] - code - scripts/ci/player-cache.mjs
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[dir]] - code - scripts/ci/player-cache.mjs
-- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
-- [[ref_node_fs]] - concept
-- [[ref_node_module]] - concept
-- [[ref_node_path]] - concept
-- [[ref_youtubei_js]] - concept
-- [[require]] - code - scripts/ci/player-cache.mjs
-- [[t0]] - code - scripts/ci/player-cache.mjs
-- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
-- [[written]] - code - scripts/ci/player-cache.mjs
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_4]] - code - src/theme/grayCover.ts
+- [[TOON_LIKED]] - code - src/theme/toonCover.ts
+- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
+- [[ToonFace]] - code - src/theme/toonCover.ts
+- [[build()_2]] - code - src/theme/coverTint.ts
+- [[cache_5]] - code - src/theme/grayCover.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[draw()_1]] - code - src/theme/grayCover.ts
+- [[f()_7]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[hex()_1]] - code - src/theme/coverTint.ts
+- [[hex()_2]] - code - src/theme/toonCover.ts
+- [[hsl()_2]] - code - src/theme/coverTint.ts
+- [[jobs_1]] - code - src/theme/toonCover.ts
+- [[known()_1]] - code - src/theme/toonCover.ts
+- [[line_1]] - code - src/theme/toonCover.ts
+- [[lum()_3]] - code - src/theme/toonCover.ts
+- [[mem_3]] - code - src/theme/toonCover.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[read()_1]] - code - src/theme/toonCover.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_21]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_2]] - code - src/theme/coverTint.ts
+- [[toRgb()_1]] - code - src/theme/toonCover.ts
+- [[toonCover.ts]] - code - src/theme/toonCover.ts
+- [[toonFace()]] - code - src/theme/toonCover.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,12 +49,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[ytCache.ts]] - degree 5, connects to 1 community
-- [[ref_youtubei_js]] - degree 3, connects to 1 community
+- [[coverTint.ts]] - degree 26, connects to 11 communities
+- [[toonCover.ts]] - degree 24, connects to 6 communities
+- [[grayCover.ts]] - degree 12, connects to 5 communities
+- [[thumbCandidates()]] - degree 12, connects to 4 communities
+- [[read()_1]] - degree 7, connects to 3 communities

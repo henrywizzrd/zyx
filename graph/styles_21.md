@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 107"
-location: "L123"
+community: "Community 18"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_18
 ---
 
 # styles
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_18

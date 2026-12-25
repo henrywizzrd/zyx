@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/RoomScreen.tsx"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 53"
-location: "L189"
+community: "Community 65"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_65
 ---
 
 # send()
 
 ## Connections
-- [[RoomScreen()]] - `contains` [EXTRACTED]
+- [[ChatPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
 - [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_65

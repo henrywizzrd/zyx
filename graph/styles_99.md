@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Cassette.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 78"
-location: "L134"
+community: "Community 88"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_88
 ---
 
 # styles
 
 ## Connections
-- [[Cassette.tsx]] - `contains` [EXTRACTED]
+- [[Scale.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,56 +1,58 @@
 ---
 type: community
-members: 43
+members: 45
 ---
 
 # Community 35
 
-**Members:** 43 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[Chevron()]] - code - src/components/SettingsUI.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[EnterFrom]] - code - src/components/rotateEnter.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
-- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
-- [[Milestone]] - code - src/data/donations.ts
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SplitPane()]] - code - src/components/SplitPane.tsx
-- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
-- [[SupportRow()]] - code - src/components/SettingsLook.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[apply()_1]] - code - src/components/vibrate.ts
-- [[apply()_2]] - code - src/data/historyPause.ts
-- [[build()_1]] - code - src/data/donations.ts
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[listeners_2]] - code - src/data/historyPause.ts
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
-- [[save()]] - code - src/screens/EditProfileScreen.tsx
-- [[sb()_3]] - code - src/data/donations.ts
-- [[setHaptics()]] - code - src/components/vibrate.ts
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[styles_61]] - code - src/screens/SettingsScreen.tsx
-- [[usd()_1]] - code - src/screens/SettingsScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHaptics()]] - code - src/components/vibrate.ts
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useInstaller()]] - code - src/data/appUpdate.ts
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
-- [[useUpdate()]] - code - src/data/appUpdate.ts
+- [[Comment]] - code - src/data/community.ts
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[Modal()]] - code - src/components/kit/Modal.tsx
+- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
+- [[Patch]] - code - src/data/community.ts
+- [[Post]] - code - src/data/social.ts
+- [[ThreadComment]] - code - src/data/community.ts
+- [[addComment()]] - code - src/data/community.ts
+- [[addReply()]] - code - src/data/community.ts
+- [[cache_3]] - code - src/components/feed/InlineComments.tsx
+- [[close()_2]] - code - src/components/CommentsPopup.tsx
+- [[community.ts]] - code - src/data/community.ts
+- [[coverCache]] - code - src/data/community.ts
+- [[deleteComment()]] - code - src/data/community.ts
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchComments()]] - code - src/data/community.ts
+- [[find()]] - code - src/components/QrSheet.tsx
+- [[findByCode()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[like()]] - code - src/components/feed/InlineComments.tsx
+- [[listeners_2]] - code - src/data/community.ts
+- [[load()_1]] - code - src/components/CommentsPopup.tsx
+- [[load()_2]] - code - src/components/feed/InlineComments.tsx
+- [[load()_3]] - code - src/screens/UserScreen.tsx
+- [[nameOf()_2]] - code - src/data/community.ts
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[requireAccount()]] - code - src/data/community.ts
+- [[row()_4]] - code - src/components/feed/InlineComments.tsx
+- [[sb()_4]] - code - src/data/community.ts
+- [[searchUsers()]] - code - src/data/community.ts
+- [[send()_1]] - code - src/components/CommentsPopup.tsx
+- [[send()_2]] - code - src/components/feed/InlineComments.tsx
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[styles_44]] - code - src/components/CommentsPopup.tsx
+- [[styles_45]] - code - src/components/feed/InlineComments.tsx
+- [[timeAgo()]] - code - src/data/social.ts
+- [[windowUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,53 +62,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 16]]
-- 13 edges to [[_COMMUNITY_Community 39]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 117]]
+- 25 edges to [[_COMMUNITY_Community 48]]
+- 22 edges to [[_COMMUNITY_Community 4]]
+- 19 edges to [[_COMMUNITY_Community 46]]
+- 17 edges to [[_COMMUNITY_Community 75]]
+- 17 edges to [[_COMMUNITY_Community 66]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 15 edges to [[_COMMUNITY_Community 81]]
+- 14 edges to [[_COMMUNITY_Community 96]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 24]]
 - 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 100, connects to 32 communities
-- [[SettingsScreen()]] - degree 48, connects to 17 communities
-- [[SplitPane.tsx]] - degree 13, connects to 6 communities
-- [[GlassScroll()]] - degree 11, connects to 6 communities
-- [[Chevron()]] - degree 11, connects to 5 communities
+- [[CommentsPopup.tsx]] - degree 47, connects to 21 communities
+- [[Modal()]] - degree 43, connects to 20 communities
+- [[Modal.tsx]] - degree 25, connects to 20 communities
+- [[community.ts]] - degree 65, connects to 16 communities
+- [[InlineComments.tsx]] - degree 36, connects to 14 communities

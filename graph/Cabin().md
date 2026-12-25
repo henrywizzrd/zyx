@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L1031"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # Cabin()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CloudLane()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
-- [[Field()]] - `calls` [EXTRACTED]
+- [[Field()_2]] - `calls` [EXTRACTED]
 - [[Gap()_1]] - `calls` [EXTRACTED]
 - [[In()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[PlaneArt]] - `calls` [EXTRACTED]
 - [[Puff()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Split()]] - `calls` [EXTRACTED]
+- [[Split()_1]] - `calls` [EXTRACTED]
 - [[Story()]] - `calls` [EXTRACTED]
 - [[TapHint()]] - `calls` [EXTRACTED]
 - [[Wind()]] - `calls` [EXTRACTED]
@@ -32,13 +32,13 @@ tags:
 - [[hapticSnap()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[io3()]] - `calls` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[out3()]] - `calls` [EXTRACTED]
 - [[rankColors()]] - `calls` [EXTRACTED]
-- [[seg()]] - `calls` [EXTRACTED]
+- [[seg()_4]] - `calls` [EXTRACTED]
 - [[shortDate()]] - `calls` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
 - [[usePal()_1]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

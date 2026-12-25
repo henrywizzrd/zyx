@@ -2,7 +2,7 @@
 source_file: "src/data/profile.ts"
 type: "code"
 community: "Community 50"
-location: "L31"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[ensureCoverTone()]] - `calls` [EXTRACTED]
+- [[keepImage()]] - `calls` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[profile.ts]] - `contains` [EXTRACTED]

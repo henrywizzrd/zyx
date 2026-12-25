@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 16"
-location: "L129"
+community: "Community 27"
+location: "L18"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_16
+  - graphify/INFERRED
+  - community/Community_27
 ---
 
 # subscribe()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
+- [[useAmbientOff()]] - `indirect_call` [INFERRED]
+- [[usePlayerUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/INFERRED #community/Community_27

@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 120
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MaskedView_4]] - code - src/components/Glass.tsx
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[ring()]] - code - src/components/Glass.tsx
-- [[styles_23]] - code - src/components/MiniPlayer.tsx
+- [[DEFAULT]] - code - src/components/search/layout.ts
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[one()]] - code - src/components/search/layout.ts
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[subs_1]] - code - src/components/search/layout.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,27 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 13 communities
-- [[MiniPlayer()]] - degree 12, connects to 6 communities
-- [[ArtSlab()]] - degree 10, connects to 5 communities
-- [[prewarmPlayer()]] - degree 9, connects to 4 communities
-- [[playerOrigin]] - degree 6, connects to 4 communities
+- [[searchlayout.ts]] - degree 23, connects to 8 communities
+- [[getSearchLayout()]] - degree 6, connects to 3 communities
+- [[setSearchLayout()]] - degree 6, connects to 3 communities
+- [[SearchLayout]] - degree 3, connects to 2 communities
+- [[SearchTab]] - degree 2, connects to 1 community

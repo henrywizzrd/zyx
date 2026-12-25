@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 45"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_19
 ---
 
 # collection.ts
@@ -39,14 +39,14 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[markBackupDirty()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[read()_1]] - `contains` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[removeFromCollection()]] - `contains` [EXTRACTED]
 - [[songOf()]] - `contains` [EXTRACTED]
-- [[subs_15]] - `contains` [EXTRACTED]
+- [[subs_6]] - `contains` [EXTRACTED]
 - [[swapPlaces()]] - `contains` [EXTRACTED]
 - [[trackOf()]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `contains` [EXTRACTED]
 - [[write()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_19

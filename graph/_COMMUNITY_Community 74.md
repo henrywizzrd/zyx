@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 74
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[Edge]] - code - src/theme/types.ts
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Rect_2]] - code - src/components/useDraggable.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[finish()_5]] - code - src/components/useDraggable.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[pick()_8]] - code - src/components/useDraggable.ts
-- [[reset()_1]] - code - src/components/useDraggable.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED_MAX]] - code - src/player/fxEngine.ts
+- [[SPEED_MIN]] - code - src/player/fxEngine.ts
+- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
+- [[SPEED_STEP]] - code - src/player/fxEngine.ts
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[apply()_2]] - code - src/player/crossfade.ts
+- [[audio()_1]] - code - src/player/crossfade.ts
+- [[clean()_1]] - code - src/player/crossfade.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners_6]] - code - src/player/crossfade.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[styles_87]] - code - src/components/deck/DeckSheet.tsx
+- [[useCrossfade()]] - code - src/player/crossfade.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,24 +42,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 69]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 12 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 13 communities
-- [[useDraggable()]] - degree 21, connects to 7 communities
-- [[MiniAnchor]] - degree 8, connects to 5 communities
-- [[dockCell()]] - degree 6, connects to 3 communities
-- [[Edge]] - degree 4, connects to 3 communities
+- [[DeckSheet.tsx]] - degree 88, connects to 21 communities
+- [[crossfade.ts]] - degree 15, connects to 5 communities
+- [[setEqKind()]] - degree 4, connects to 3 communities
+- [[DeckKey()]] - degree 3, connects to 2 communities
+- [[FOOT_H]] - degree 3, connects to 2 communities

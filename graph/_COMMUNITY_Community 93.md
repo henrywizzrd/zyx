@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-onPress()_6]] - code - src/components/kit/Popup.tsx
-- [[Btn_1]] - code - src/components/kit/Popup.tsx
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
-- [[SPRING_6]] - code - src/components/kit/Popup.tsx
-- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
-- [[Tick()_1]] - code - src/components/kit/Popup.tsx
-- [[clear()_2]] - code - src/components/kit/Popup.tsx
-- [[clock()_3]] - code - src/components/kit/SleepRuler.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[styles_107]] - code - src/components/kit/Popup.tsx
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert_2]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()_1]] - code - scripts/ci/app-source.js
+- [[fs_9]] - code - scripts/ci/app-source.js
+- [[fs_10]] - code - scripts/test/app-update.test.js
+- [[mod_2]] - code - scripts/test/app-update.test.js
+- [[path_5]] - code - scripts/ci/app-source.js
+- [[path_6]] - code - scripts/test/app-update.test.js
+- [[pure_1]] - code - scripts/test/app-update.test.js
+- [[ref_node_test]] - concept
+- [[ref_path]] - concept
+- [[rel_1]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_3]] - code - scripts/test/app-update.test.js
+- [[test_2]] - code - scripts/test/app-update.test.js
+- [[ts_2]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,36 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 64, connects to 25 communities
-- [[SleepRuler.tsx]] - degree 19, connects to 6 communities
-- [[PopRow()_1]] - degree 16, connects to 6 communities
-- [[SleepBody()]] - degree 10, connects to 5 communities
-- [[PopHero()]] - degree 10, connects to 4 communities
+- [[ref_path]] - degree 7, connects to 5 communities
+- [[app-update.test.js]] - degree 17, connects to 3 communities
+- [[ref_node_test]] - degree 3, connects to 2 communities
+- [[app-source.js]] - degree 8, connects to 1 community

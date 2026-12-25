@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Freeze.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 0"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_0
 ---
 
 # Freeze()
@@ -17,4 +17,4 @@ tags:
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
 - [[Suspender()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 108
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved_2]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[listeners]] - code - src/data/appGate.ts
-- [[loadSavedGate()]] - code - src/data/appGate.ts
-- [[setState()]] - code - src/data/appGate.ts
-- [[startAppGate()]] - code - src/data/appGate.ts
-- [[subscribe()]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/build-number.js
+- [[fs_2]] - code - scripts/ci/lab-variant.js
+- [[fs_3]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/build-number.js
+- [[j_2]] - code - scripts/ci/lab-variant.js
+- [[j_3]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[n]] - code - scripts/ci/build-number.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[appGate.ts]] - degree 23, connects to 7 communities
-- [[check()]] - degree 7, connects to 2 communities
-- [[loadSavedGate()]] - degree 6, connects to 2 communities
-- [[channelName()]] - degree 4, connects to 2 communities
-- [[startAppGate()]] - degree 5, connects to 1 community
+- [[ref_fs]] - degree 12, connects to 7 communities

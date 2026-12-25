@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[AG_1]] - code - src/components/deck/Room.tsx
+- [[APath_2]] - code - src/components/deck/Room.tsx
+- [[Mic]] - code - src/components/deck/Room.tsx
+- [[PICKS_1]] - code - src/components/deck/Room.tsx
+- [[RIBS]] - code - src/components/deck/Room.tsx
+- [[Room.tsx]] - code - src/components/deck/Room.tsx
+- [[RoomPage()]] - code - src/components/deck/Room.tsx
+- [[Wall]] - code - src/components/deck/Room.tsx
+- [[back()_2]] - code - src/components/deck/Room.tsx
+- [[floor()]] - code - src/components/deck/Room.tsx
+- [[go()_5]] - code - src/components/deck/Room.tsx
+- [[hear()_1]] - code - src/components/deck/Room.tsx
+- [[isHex()]] - code - src/components/deck/Room.tsx
+- [[mix()_1]] - code - src/components/deck/Room.tsx
+- [[n1()]] - code - src/components/deck/Room.tsx
+- [[rgb()_2]] - code - src/components/deck/Room.tsx
+- [[roomName()]] - code - src/components/deck/Room.tsx
+- [[roomSeconds()]] - code - src/player/fxEngine.ts
+- [[setRoomSize()]] - code - src/player/fxEngine.ts
+- [[styles_98]] - code - src/components/deck/Room.tsx
+- [[wall()_1]] - code - src/components/deck/Room.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +38,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 81]]
-- 10 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 12 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 3 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FrameFx()]] - degree 9, connects to 1 community
-- [[LayeredFrameView()]] - degree 5, connects to 1 community
+- [[Room.tsx]] - degree 39, connects to 13 communities
+- [[RoomPage()]] - degree 18, connects to 5 communities
+- [[roomSeconds()]] - degree 7, connects to 3 communities
+- [[setRoomSize()]] - degree 7, connects to 2 communities
+- [[roomName()]] - degree 4, connects to 2 communities

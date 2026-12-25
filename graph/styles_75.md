@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 47"
-location: "L326"
+community: "Community 56"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[DeckSheet.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_56

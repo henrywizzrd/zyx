@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # Community 151
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[009_shared_playlists_grant.sql]] - code - supabase/009_shared_playlists_grant.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +16,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_151
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community

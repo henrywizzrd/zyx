@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 101
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[About]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[getAbout()]] - code - src/data/about.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[syncSession()]] - code - src/data/auth.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,53 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 72]]
-- 14 edges to [[_COMMUNITY_Community 57]]
-- 13 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 110, connects to 37 communities
-- [[AuthGate.tsx]] - degree 29, connects to 11 communities
-- [[about.ts]] - degree 23, connects to 7 communities
-- [[AuthGate()]] - degree 15, connects to 6 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
+- [[touchWatch.ts]] - degree 22, connects to 6 communities
+- [[afterWindow()]] - degree 4, connects to 2 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[whenHandsOff()]] - degree 5, connects to 1 community
+- [[look()_1]] - degree 3, connects to 1 community

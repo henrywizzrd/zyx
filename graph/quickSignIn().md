@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 102"
+community: "Community 37"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_37
 ---
 
 # quickSignIn()
@@ -19,4 +19,4 @@ tags:
 - [[signIn()]] - `calls` [EXTRACTED]
 - [[signInEmail()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_37

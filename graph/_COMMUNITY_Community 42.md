@@ -1,50 +1,54 @@
 ---
 type: community
-members: 37
+members: 41
 ---
 
 # Community 42
 
-**Members:** 37 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[Cell()_3]] - code - src/components/AppleDock.tsx
-- [[DockGlyph()]] - code - src/components/DockIcons.tsx
-- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[FALLBACK_1]] - code - src/components/DockIcons.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
-- [[ICONS]] - code - src/components/DockIcons.tsx
-- [[ICONS_1]] - code - src/components/FloatingDock.tsx
-- [[Id]] - code - src/components/DockIcons.tsx
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
-- [[SNAP]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_1]] - code - src/components/ZyxDock.tsx
-- [[SQUISH]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_1]] - code - src/components/ZyxDock.tsx
-- [[Tab_1]] - code - src/components/AppleDockLand.tsx
-- [[Tab_2]] - code - src/components/ZyxDock.tsx
-- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
-- [[TabId_1]] - code - src/theme/types.ts
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[VinylIcon()]] - code - src/components/TabIcon.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[circle()_1]] - code - src/components/TabIcon.tsx
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[hasLiquidGlass]] - code - src/components/Glass.tsx
-- [[landDockStrip()]] - code - src/components/layout.ts
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
-- [[styles_70]] - code - src/components/AppleDockLand.tsx
-- [[styles_71]] - code - src/components/ZyxDock.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[MINIMAL_DARK]] - code - src/theme/skin.ts
+- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
+- [[MaskedView_7]] - code - src/components/TabHeader.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TOON_ACCENTS]] - code - src/theme/skin.ts
+- [[TOON_BANDS]] - code - src/theme/skin.ts
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[c()_1]] - code - src/theme/skin.ts
+- [[cache_4]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[haze()]] - code - src/theme/skin.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()]] - code - src/theme/skin.ts
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[skinMode]] - code - src/theme/skin.ts
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[styles_54]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_55]] - code - src/components/TabHeader.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,37 +58,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 56]]
-- 12 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 120]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 48]]
+- 13 edges to [[_COMMUNITY_Community 56]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 10 edges to [[_COMMUNITY_Community 39]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[ZyxDock.tsx]] - degree 60, connects to 17 communities
-- [[AppleDockLand.tsx]] - degree 47, connects to 16 communities
-- [[DockIcons.tsx]] - degree 25, connects to 10 communities
-- [[AppleDockLand()]] - degree 16, connects to 10 communities
-- [[hasLiquidGlass]] - degree 7, connects to 5 communities
+- [[skin.ts]] - degree 114, connects to 45 communities
+- [[skinMode]] - degree 55, connects to 32 communities
+- [[TabHeader.tsx]] - degree 41, connects to 18 communities
+- [[ArtistCard.tsx]] - degree 24, connects to 10 communities
+- [[usePerfFlags()]] - degree 13, connects to 7 communities

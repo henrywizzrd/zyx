@@ -2,7 +2,7 @@
 source_file: "src/data/profile.ts"
 type: "code"
 community: "Community 50"
-location: "L118"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,11 +18,13 @@ tags:
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
+- [[deleteFile()]] - `calls` [EXTRACTED]
 - [[getProfile()]] - `calls` [EXTRACTED]
+- [[keepImage()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 

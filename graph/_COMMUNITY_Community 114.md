@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 114
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs]] - code - scripts/ci/beta-variant.js
-- [[fs_1]] - code - scripts/ci/build-number.js
-- [[fs_2]] - code - scripts/ci/lab-variant.js
-- [[fs_3]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/build-number.js
-- [[j_2]] - code - scripts/ci/lab-variant.js
-- [[j_3]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[n]] - code - scripts/ci/build-number.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[assert]] - code - scripts/test/import-missing.test.js
+- [[fill()]] - code - scripts/test/import-missing.test.js
+- [[fs_4]] - code - scripts/test/import-missing.test.js
+- [[has()]] - code - scripts/test/import-missing.test.js
+- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
+- [[mod]] - code - scripts/test/import-missing.test.js
+- [[path_1]] - code - scripts/test/import-missing.test.js
+- [[pure]] - code - scripts/test/import-missing.test.js
+- [[ref_node_assert]] - concept
+- [[src_1]] - code - scripts/test/import-missing.test.js
+- [[test]] - code - scripts/test/import-missing.test.js
+- [[ts]] - code - scripts/test/import-missing.test.js
+- [[want()]] - code - scripts/test/import-missing.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 12, connects to 7 communities
+- [[import-missing.test.js]] - degree 16, connects to 3 communities
+- [[ref_node_assert]] - degree 3, connects to 2 communities

@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 122
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Page]] - code - src/nav/Nav.tsx
-- [[ZyxList]] - code - src/data/shareLink.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[ytLink()]] - code - src/data/shareLink.ts
-- [[zyxListIn()]] - code - src/data/shareLink.ts
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[styles_16]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,24 +28,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[shareLink.ts]] - degree 24, connects to 10 communities
-- [[getPlaylist()]] - degree 14, connects to 5 communities
-- [[useOpenAttachment()]] - degree 10, connects to 5 communities
-- [[linkForMyPlaylist()]] - degree 9, connects to 3 communities
-- [[openMore()]] - degree 8, connects to 3 communities
+- [[AppIconScreen.tsx]] - degree 38, connects to 14 communities
+- [[APP_ICONS]] - degree 3, connects to 2 communities
+- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
+- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community

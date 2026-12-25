@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/previewPlayer.ts"
 type: "code"
-community: "Community 40"
+community: "Community 47"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_47
 ---
 
 # stopPreview()
@@ -15,4 +15,4 @@ tags:
 - [[playPreview()]] - `calls` [EXTRACTED]
 - [[previewPlayer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_47

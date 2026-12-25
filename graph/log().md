@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 28"
+community: "Community 26"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_26
 ---
 
 # log()
@@ -76,8 +76,8 @@ tags:
 - [[backup.ts]] - `imports` [EXTRACTED]
 - [[bench.ts]] - `imports` [EXTRACTED]
 - [[blackBox()]] - `calls` [EXTRACTED]
-- [[browse()]] - `calls` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
+- [[browse()_1]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 - [[bumpLiquid()]] - `calls` [EXTRACTED]
 - [[cancelImport()]] - `calls` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
@@ -105,8 +105,8 @@ tags:
 - [[fetchSpotifyList()]] - `calls` [EXTRACTED]
 - [[fetchTracks()]] - `calls` [EXTRACTED]
 - [[fillKept()]] - `calls` [EXTRACTED]
-- [[finish()_5]] - `calls` [EXTRACTED]
-- [[finish()_1]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[finish()_2]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[flushLog()]] - `calls` [EXTRACTED]
 - [[fonts.ts]] - `imports` [EXTRACTED]
@@ -114,18 +114,19 @@ tags:
 - [[getAudio()]] - `calls` [EXTRACTED]
 - [[getAudioOnce()]] - `calls` [EXTRACTED]
 - [[getSession()]] - `calls` [EXTRACTED]
-- [[goLive()]] - `calls` [EXTRACTED]
 - [[goLive()_1]] - `calls` [EXTRACTED]
+- [[goLive()]] - `calls` [EXTRACTED]
 - [[grayCover.ts]] - `imports` [EXTRACTED]
 - [[importJob.ts]] - `imports` [EXTRACTED]
 - [[importMissing.ts]] - `imports` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 - [[installAppLog()]] - `calls` [EXTRACTED]
 - [[jsTimers.ts]] - `imports` [EXTRACTED]
+- [[keepImage()]] - `calls` [EXTRACTED]
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 - [[loadFonts()]] - `calls` [EXTRACTED]
 - [[look()_1]] - `calls` [EXTRACTED]
 - [[look()_2]] - `calls` [EXTRACTED]
@@ -136,23 +137,24 @@ tags:
 - [[net.ts]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
 - [[notify()]] - `calls` [EXTRACTED]
-- [[open()_9]] - `calls` [EXTRACTED]
-- [[open()_10]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[open()_13]] - `calls` [EXTRACTED]
+- [[open()_11]] - `calls` [EXTRACTED]
 - [[openInstaller()]] - `calls` [EXTRACTED]
 - [[openMyQr()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `imports` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
 - [[pickFor()_1]] - `calls` [EXTRACTED]
-- [[play()]] - `calls` [EXTRACTED]
+- [[play()_3]] - `calls` [EXTRACTED]
 - [[playPreview()]] - `calls` [EXTRACTED]
 - [[previewPlayer.ts]] - `imports` [EXTRACTED]
+- [[profile.ts]] - `imports` [EXTRACTED]
 - [[publishNowPlaying()]] - `calls` [EXTRACTED]
 - [[putFound()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[removeAll()]] - `calls` [EXTRACTED]
+- [[report()_1]] - `calls` [EXTRACTED]
 - [[report()_2]] - `calls` [EXTRACTED]
-- [[report()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 - [[resetPerfFlags()]] - `calls` [EXTRACTED]
 - [[resetVinylFlags()]] - `calls` [EXTRACTED]
@@ -164,7 +166,7 @@ tags:
 - [[searchlayout.ts]] - `imports` [EXTRACTED]
 - [[searchMusic()]] - `calls` [EXTRACTED]
 - [[searchSongs()]] - `calls` [EXTRACTED]
-- [[set()_6]] - `calls` [EXTRACTED]
+- [[set()_3]] - `calls` [EXTRACTED]
 - [[setAppIcon()]] - `calls` [EXTRACTED]
 - [[setCrossfade()]] - `calls` [EXTRACTED]
 - [[setLogContext()]] - `calls` [EXTRACTED]
@@ -196,4 +198,4 @@ tags:
 - [[zing.ts]] - `imports` [EXTRACTED]
 - [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 1"
 location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_1
 ---
 
 # useTheme()
@@ -53,11 +53,11 @@ tags:
 - [[Bone()]] - `calls` [EXTRACTED]
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
-- [[Browse()_1]] - `calls` [EXTRACTED]
+- [[Browse()]] - `calls` [EXTRACTED]
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_3]] - `calls` [EXTRACTED]
+- [[Cell()_4]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[Chevron()]] - `calls` [EXTRACTED]
 - [[Chip()_1]] - `calls` [EXTRACTED]
@@ -71,8 +71,8 @@ tags:
 - [[CommunityEmpty()]] - `calls` [EXTRACTED]
 - [[CommunityInline()]] - `calls` [EXTRACTED]
 - [[CoverBackdrop()]] - `calls` [EXTRACTED]
-- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverCropper()]] - `calls` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
@@ -135,7 +135,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher()]] - `calls` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
-- [[IconTile()_1]] - `calls` [EXTRACTED]
+- [[IconTile()]] - `calls` [EXTRACTED]
 - [[ImportMissingScreen()]] - `calls` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportScreen()]] - `calls` [EXTRACTED]
@@ -144,7 +144,7 @@ tags:
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
 - [[LabStamp()]] - `calls` [EXTRACTED]
 - [[LabStamp.tsx]] - `imports` [EXTRACTED]
-- [[Label()_2]] - `calls` [EXTRACTED]
+- [[Label()_1]] - `calls` [EXTRACTED]
 - [[LanguageStep()]] - `calls` [EXTRACTED]
 - [[LibraryCornerPill()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
@@ -205,7 +205,7 @@ tags:
 - [[PlaylistRow()]] - `calls` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
@@ -246,7 +246,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -261,15 +261,15 @@ tags:
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[Sheet()_3]] - `calls` [EXTRACTED]
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[SheetShade()]] - `calls` [EXTRACTED]
 - [[Shelf()]] - `calls` [EXTRACTED]
 - [[Skeleton()]] - `calls` [EXTRACTED]
@@ -306,7 +306,7 @@ tags:
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Toggle()_4]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[ToonBackground()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
@@ -341,4 +341,4 @@ tags:
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_1

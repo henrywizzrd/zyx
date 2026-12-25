@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 57"
+community: "Community 68"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_68
 ---
 
 # queryFor()
@@ -19,4 +19,4 @@ tags:
 - [[country.ts]] - `contains` [EXTRACTED]
 - [[countryName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_68

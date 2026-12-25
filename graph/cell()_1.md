@@ -1,18 +1,23 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 15"
-location: "L23"
+community: "Community 33"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_33
 ---
 
 # cell()
 
 ## Connections
-- [[cells()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
+- [[MuseumScreen()]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[fmtMin()]] - `calls` [EXTRACTED]
+- [[pickFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_33

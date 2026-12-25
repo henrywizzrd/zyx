@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 0"
-location: "L315"
+community: "Community 22"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_22
 ---
 
 # drop()
 
 ## Connections
-- [[EditHome()]] - `contains` [EXTRACTED]
+- [[CodeStage()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_22

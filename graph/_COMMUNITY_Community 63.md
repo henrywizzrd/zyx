@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 63
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[MaskedView_9]] - code - src/components/QueueSheet.tsx
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[SPRING_5]] - code - src/components/QueueSheet.tsx
-- [[Sheet()_3]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[dayOf()_1]] - code - src/components/QueueSheet.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[fresh()]] - code - src/player/PlayerProvider.tsx
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()_3]] - code - src/components/QueueSheet.tsx
-- [[onUpdate()_3]] - code - src/components/QueueSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_91]] - code - src/components/QueueSheet.tsx
-- [[subs_24]] - code - src/components/AudioModeSheet.tsx
-- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_3]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_3]] - code - src/debug/bench.ts
+- [[styles_80]] - code - src/debug/FpsMeter.tsx
+- [[subs_22]] - code - src/debug/bench.ts
+- [[subs_23]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,48 +49,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 126]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[QueueSheet.tsx]] - degree 62, connects to 23 communities
-- [[Modal()]] - degree 43, connects to 15 communities
-- [[Modal.tsx]] - degree 25, connects to 15 communities
-- [[BlurView()]] - degree 25, connects to 10 communities
-- [[Sheet()_3]] - degree 25, connects to 10 communities
+- [[perfFlags.ts]] - degree 30, connects to 10 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 7 communities
+- [[bench.ts]] - degree 26, connects to 5 communities
+- [[runBench()]] - degree 8, connects to 2 communities
+- [[setPerfFlag()]] - degree 5, connects to 2 communities

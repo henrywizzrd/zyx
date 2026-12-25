@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/layout.ts"
+source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 39"
-location: "L22"
+community: "Community 23"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_23
 ---
 
 # DEFAULT
 
 ## Connections
-- [[searchlayout.ts]] - `contains` [EXTRACTED]
+- [[alex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_23

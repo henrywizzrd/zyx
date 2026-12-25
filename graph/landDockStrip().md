@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 42"
+community: "Community 70"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_70
 ---
 
 # landDockStrip()
@@ -22,4 +22,4 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_70

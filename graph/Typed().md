@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 15"
-location: "L315"
+community: "Community 22"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_22
 ---
 
 # Typed()
@@ -15,4 +15,4 @@ tags:
 - [[CodeStage()]] - `calls` [EXTRACTED]
 - [[CodeStage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_22

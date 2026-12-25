@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[plain()]] - code - src/screens/SupportScreen.tsx
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()]] - code - src/screens/SupportScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +27,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 13 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[SupportScreen()]] - degree 19, connects to 7 communities
-- [[wayTile()]] - degree 6, connects to 2 communities
-- [[ToonBadge()]] - degree 3, connects to 2 communities
-- [[plain()]] - degree 2, connects to 1 community
-- [[usd()]] - degree 2, connects to 1 community
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[useActiveRoom()]] - degree 12, connects to 5 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
+- [[Sync()]] - degree 10, connects to 2 communities
+- [[useRoom()]] - degree 7, connects to 2 communities

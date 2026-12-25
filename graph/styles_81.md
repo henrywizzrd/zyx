@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 56"
-location: "L501"
+community: "Community 64"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_64
 ---
 
 # styles
 
 ## Connections
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[Cassette.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_64

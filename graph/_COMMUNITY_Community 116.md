@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[LOCKED]] - code - src/screens/AlexScreen.tsx
+- [[MOODS]] - code - src/screens/AlexScreen.tsx
+- [[pick()_1]] - code - src/screens/AlexScreen.tsx
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
+- [[styles_13]] - code - src/screens/AlexScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +30,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[AlexScreen.tsx]] - degree 49, connects to 21 communities
+- [[setAlexLook()]] - degree 5, connects to 2 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/data/profile.ts"
 type: "code"
 community: "Community 50"
-location: "L198"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED

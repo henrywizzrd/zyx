@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 112"
-location: "L131"
+community: "Community 2"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_2
 ---
 
 # open()
 
 ## Connections
-- [[NotificationsScreen()]] - `contains` [EXTRACTED]
-- [[join()_1]] - `calls` [EXTRACTED]
+- [[startMix()]] - `calls` [EXTRACTED]
+- [[useOpenContext()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_2

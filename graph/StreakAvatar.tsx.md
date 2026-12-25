@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_31
 ---
 
 # StreakAvatar.tsx
@@ -37,7 +37,7 @@ tags:
 - [[alexEyes.ts]] - `imports_from` [EXTRACTED]
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[noteStreak()]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
 - [[openAccountDrawer()]] - `imports` [EXTRACTED]
@@ -49,12 +49,12 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[startNotificationWatch()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_63]] - `contains` [EXTRACTED]
-- [[useFrame()]] - `imports` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
+- [[useFrame()_1]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_31

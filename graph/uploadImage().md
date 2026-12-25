@@ -2,7 +2,7 @@
 source_file: "src/data/profile.ts"
 type: "code"
 community: "Community 50"
-location: "L159"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -21,7 +21,7 @@ tags:
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[removeRemote()]] - `calls` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
 

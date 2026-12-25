@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/RecentCard.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 14"
-location: "L48"
+community: "Community 30"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_30
 ---
 
 # styles
 
 ## Connections
-- [[RecentCard.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_30

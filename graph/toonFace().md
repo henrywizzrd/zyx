@@ -1,22 +1,22 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 67"
+community: "Community 62"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_62
 ---
 
 # toonFace()
 
 ## Connections
-- [[hex()_3]] - `calls` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[known()_1]] - `calls` [EXTRACTED]
 - [[lum()_3]] - `calls` [EXTRACTED]
-- [[read()_2]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 - [[toRgb()_1]] - `calls` [EXTRACTED]
 - [[toonCover.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_62

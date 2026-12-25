@@ -1,41 +1,43 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # Community 65
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
-- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[Globe]] - code - src/components/collection/Globe.tsx
-- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[PLACES]] - code - src/data/collection.ts
-- [[PLACE_GAP]] - code - src/data/collection.ts
-- [[Place]] - code - src/data/collection.ts
-- [[Props_3]] - code - src/components/collection/Globe.tsx
-- [[RECTS]] - code - src/components/collection/Globe.tsx
-- [[SURF_H]] - code - src/data/collection.ts
-- [[SURF_W]] - code - src/data/collection.ts
-- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
-- [[f()_5]] - code - src/components/collection/globeTexture.ts
-- [[fx()_1]] - code - src/components/collection/Globe.tsx
-- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
-- [[hsl()]] - code - src/components/collection/globeTexture.ts
-- [[hueOf()]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[Status_1]] - code - src/data/rooms.ts
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[open()_11]] - code - src/data/rooms.ts
+- [[release()_2]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_10]] - code - src/data/rooms.ts
+- [[send()_3]] - code - src/components/RoomPopups.tsx
+- [[send()_4]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +47,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 128]]
+- 11 edges to [[_COMMUNITY_Community 70]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[Globe.tsx]] - degree 21, connects to 8 communities
-- [[globeTexture.ts]] - degree 19, connects to 5 communities
-- [[Globe]] - degree 5, connects to 2 communities
-- [[GlobeTexture]] - degree 13, connects to 1 community
-- [[itemKey()]] - degree 9, connects to 1 community
+- [[rooms.ts]] - degree 68, connects to 18 communities
+- [[joinRoomByCode()]] - degree 14, connects to 7 communities
+- [[sb()_10]] - degree 16, connects to 4 communities
+- [[createRoom()]] - degree 14, connects to 3 communities
+- [[sendMessage()]] - degree 9, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 82"
+community: "Community 46"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_46
 ---
 
 # isPostRead()
@@ -19,4 +19,4 @@ tags:
 - [[readPosts.ts]] - `contains` [EXTRACTED]
 - [[usePostRead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_46

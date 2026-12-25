@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[APP_VERSION]] - code - src/data/appUpdate.ts
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
-- [[STAMP_1]] - code - src/components/LabStamp.tsx
-- [[Stamp]] - code - src/components/LabStamp.tsx
-- [[appId]] - code - src/data/appUpdate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[styles_22]] - code - src/components/LabStamp.tsx
-- [[two()]] - code - src/components/LabStamp.tsx
-- [[variant.ts]] - code - src/data/variant.ts
-- [[when()]] - code - src/components/LabStamp.tsx
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
+- [[authenticated]] - code
+- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,24 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[LabStamp.tsx]] - degree 16, connects to 6 communities
-- [[IS_LAB]] - degree 8, connects to 6 communities
-- [[variant.ts]] - degree 8, connects to 5 communities
-- [[ref_expo_application]] - degree 7, connects to 2 communities
-- [[APP_VERSION]] - degree 5, connects to 2 communities
+- [[public]] - degree 9, connects to 4 communities
+- [[authenticated]] - degree 4, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 2 communities
+- [[public.limit_library_backup()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community

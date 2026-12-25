@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 38"
+community: "Community 43"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_43
 ---
 
 # useCoverTint()
@@ -27,4 +27,4 @@ tags:
 - [[coverTint.ts]] - `contains` [EXTRACTED]
 - [[usePal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_43

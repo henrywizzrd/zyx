@@ -1,20 +1,19 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 10"
-location: "L83"
+community: "Community 29"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_29
 ---
 
 # at()
 
 ## Connections
-- [[css()]] - `calls` [EXTRACTED]
-- [[sceneOf()]] - `contains` [EXTRACTED]
-- [[tame()]] - `calls` [EXTRACTED]
-- [[toHsl()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
+- [[btn()_1]] - `calls` [EXTRACTED]
+- [[carvedPlain()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_29

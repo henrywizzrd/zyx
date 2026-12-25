@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 141
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()]] - code - src/theme/effects/snowflakes.ts
-- [[f()_3]] - code - src/theme/effects/snowflakes.ts
-- [[flake()_1]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[dot-face()]] - code - src/components/collection/Globe.tsx
+- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
+- [[dot-pop()]] - code - src/components/collection/Globe.tsx
+- [[dot-raise()]] - code - src/components/collection/Globe.tsx
+- [[dot-settle()]] - code - src/components/collection/Globe.tsx
+- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[GlobeHandle]] - degree 7, connects to 1 community

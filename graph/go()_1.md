@@ -1,18 +1,21 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 146"
-location: "L470"
+community: "Community 14"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_14
 ---
 
 # go()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
+- [[openInstaller()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[startUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_14

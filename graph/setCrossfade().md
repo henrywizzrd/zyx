@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 47"
+community: "Community 74"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_74
 ---
 
 # setCrossfade()
 
 ## Connections
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[apply()_3]] - `calls` [EXTRACTED]
-- [[clean()_2]] - `calls` [EXTRACTED]
+- [[apply()_2]] - `calls` [EXTRACTED]
+- [[clean()_1]] - `calls` [EXTRACTED]
 - [[crossfade.ts]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_74

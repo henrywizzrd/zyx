@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 123"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_18
 ---
 
 # InsideStep.tsx
@@ -17,7 +17,7 @@ tags:
 - [[BackButton()]] - `imports` [EXTRACTED]
 - [[Band_1]] - `contains` [EXTRACTED]
 - [[BandView()]] - `contains` [EXTRACTED]
-- [[Bar()_1]] - `contains` [EXTRACTED]
+- [[Bar()_4]] - `contains` [EXTRACTED]
 - [[CONDENSED_FONT]] - `imports` [EXTRACTED]
 - [[Dots()]] - `imports` [EXTRACTED]
 - [[EASE_IN_OUT]] - `imports` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[OB]] - `imports` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
 - [[PeopleDemo()]] - `contains` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[QueueDemo()]] - `contains` [EXTRACTED]
 - [[SONGS]] - `contains` [EXTRACTED]
 - [[StatsDemo()]] - `contains` [EXTRACTED]
@@ -44,6 +44,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_24]] - `contains` [EXTRACTED]
+- [[styles_22]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_18

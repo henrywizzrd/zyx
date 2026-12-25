@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 112"
+community: "Community 77"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_77
 ---
 
 # impactAsync()
@@ -21,15 +21,15 @@ tags:
 - [[copyText()]] - `calls` [EXTRACTED]
 - [[create()_2]] - `calls` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
-- [[go()]] - `calls` [EXTRACTED]
-- [[goLive()]] - `calls` [EXTRACTED]
+- [[go()_4]] - `calls` [EXTRACTED]
+- [[goLive()_1]] - `calls` [EXTRACTED]
 - [[join()]] - `calls` [EXTRACTED]
 - [[join()_1]] - `calls` [EXTRACTED]
 - [[longPress()]] - `calls` [EXTRACTED]
-- [[open()_3]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[send()_2]] - `calls` [EXTRACTED]
-- [[toggle()_1]] - `calls` [EXTRACTED]
+- [[open()_12]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
+- [[send()_3]] - `calls` [EXTRACTED]
+- [[toggle()_3]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_77

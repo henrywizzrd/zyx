@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 77
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_6]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
+- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
+- [[apply()_3]] - code - src/components/vibrate.ts
+- [[create()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[follow()]] - code - src/components/RoomsPanel.tsx
+- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[go()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[listeners_7]] - code - src/components/vibrate.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_12]] - code - src/components/RoomsPanel.tsx
+- [[pick()_6]] - code - src/components/HomeSwitcher.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ref_expo_haptics]] - concept
+- [[run()_4]] - code - src/components/vibrate.ts
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[setHaptics()]] - code - src/components/vibrate.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_3]] - code - src/components/RoomPopups.tsx
+- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
+- [[vibrate.ts]] - code - src/components/vibrate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +41,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[makeLeafPaths()]] - degree 5, connects to 3 communities
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[vibrate.ts]] - degree 32, connects to 16 communities
+- [[impactAsync()]] - degree 19, connects to 9 communities
+- [[selectionAsync()]] - degree 15, connects to 6 communities
+- [[goLive()_1]] - degree 9, connects to 6 communities
+- [[setRoomCover()]] - degree 7, connects to 5 communities

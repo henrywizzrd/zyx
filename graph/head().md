@@ -1,19 +1,17 @@
 ---
-source_file: "src/screens/ImportScreen.tsx"
+source_file: "src/components/codePlayer/notes.ts"
 type: "code"
-community: "Community 6"
-location: "L52"
+community: "Community 22"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_22
 ---
 
 # head()
 
 ## Connections
-- [[ImportScreen()]] - `contains` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[notes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_22

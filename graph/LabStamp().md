@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LabStamp.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 79"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_79
 ---
 
 # LabStamp()
@@ -19,4 +19,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[when()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_79

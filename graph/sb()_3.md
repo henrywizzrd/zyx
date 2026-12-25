@@ -1,19 +1,23 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 35"
-location: "L5"
+community: "Community 15"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_15
 ---
 
 # sb()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[clearListening()]] - `calls` [EXTRACTED]
+- [[getListening()]] - `calls` [EXTRACTED]
+- [[getMutuals()]] - `calls` [EXTRACTED]
+- [[getMyFollowingCount()]] - `calls` [EXTRACTED]
+- [[presence.ts]] - `contains` [EXTRACTED]
+- [[reportListening()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_15

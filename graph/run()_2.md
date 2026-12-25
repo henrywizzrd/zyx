@@ -1,20 +1,20 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 112"
-location: "L32"
+community: "Community 31"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_31
 ---
 
 # run()
 
 ## Connections
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[editImage()]] - `contains` [EXTRACTED]
+- [[holdPortrait()]] - `calls` [EXTRACTED]
+- [[pickProfileImage()]] - `calls` [EXTRACTED]
+- [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_31

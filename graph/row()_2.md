@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 15"
-location: "L166"
+community: "Community 22"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_22
 ---
 
 # row()
 
 ## Connections
 - [[cells()]] - `calls` [EXTRACTED]
-- [[field()_1]] - `calls` [EXTRACTED]
+- [[field()]] - `calls` [EXTRACTED]
 - [[writeInfo()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_22

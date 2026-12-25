@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/backup.ts"
 type: "code"
-community: "Community 96"
+community: "Community 19"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_19
 ---
 
 # collectionBridge
@@ -15,4 +15,4 @@ tags:
 - [[backup.ts]] - `contains` [EXTRACTED]
 - [[collection.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -8,32 +8,32 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[LINE_2]] - code - src/components/LookArt.tsx
-- [[Look_2]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
-- [[toonDark()]] - code - src/theme/skin.ts
+- [[ArtistPage_1]] - code - src/nav/Nav.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[MaskedView_11]] - code - src/screens/UserScreen.tsx
+- [[Nav.tsx]] - code - src/nav/Nav.tsx
+- [[NavContext]] - code - src/nav/Nav.tsx
+- [[NavProvider()]] - code - src/nav/Nav.tsx
+- [[NavValue]] - code - src/nav/Nav.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[SharedPlaylist]] - code - src/data/community.ts
+- [[StackContext]] - code - src/nav/Nav.tsx
+- [[UserPage]] - code - src/nav/Nav.tsx
+- [[UserScreen()]] - code - src/screens/UserScreen.tsx
+- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
+- [[cover()_3]] - code - src/screens/UserScreen.tsx
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[listenTogether()]] - code - src/screens/UserScreen.tsx
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[styles_85]] - code - src/screens/UserScreen.tsx
+- [[useListening()]] - code - src/data/presence.ts
+- [[userLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,33 +43,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 23]]
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 11 edges to [[_COMMUNITY_Community 48]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 96]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[LookArt.tsx]] - degree 29, connects to 10 communities
-- [[AppBackground.tsx]] - degree 26, connects to 9 communities
-- [[ref_expo_image]] - degree 8, connects to 6 communities
-- [[PageBackdrop()]] - degree 12, connects to 3 communities
-- [[HomeArt]] - degree 8, connects to 3 communities
+- [[UserScreen.tsx]] - degree 63, connects to 27 communities
+- [[Nav.tsx]] - degree 58, connects to 26 communities
+- [[UserScreen()]] - degree 30, connects to 13 communities
+- [[userLink()]] - degree 9, connects to 4 communities
+- [[shareMine()]] - degree 3, connects to 2 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 11"
+community: "Community 123"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_123
 ---
 
 # getBrowseSession()
 
 ## Connections
-- [[browse()]] - `calls` [EXTRACTED]
+- [[browse()_1]] - `calls` [EXTRACTED]
 - [[getArtist()]] - `calls` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `calls` [EXTRACTED]
 - [[getChartShelves()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[withTimeout()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_123

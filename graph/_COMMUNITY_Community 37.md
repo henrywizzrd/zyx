@@ -1,54 +1,56 @@
 ---
 type: community
-members: 41
+members: 43
 ---
 
 # Community 37
 
-**Members:** 41 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[Count()_1]] - code - src/components/Count.tsx
-- [[Count.tsx]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[MaskedView_7]] - code - src/components/AlexBubble.tsx
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[Skin_1]] - code - src/components/AlexBubble.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[cleanTag()]] - code - src/screens/EditProfileScreen.tsx
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[rise()]] - code - src/components/Count.tsx
-- [[set()_1]] - code - src/theme/a11y.ts
-- [[start()]] - code - src/theme/a11y.ts
-- [[state_2]] - code - src/theme/a11y.ts
-- [[styles_62]] - code - src/components/AlexBubble.tsx
-- [[styles_63]] - code - src/components/StreakAvatar.tsx
-- [[styles_64]] - code - src/screens/BordersScreen.tsx
-- [[styles_65]] - code - src/screens/EditProfileScreen.tsx
-- [[subs_11]] - code - src/theme/a11y.ts
-- [[subscribe()_3]] - code - src/theme/a11y.ts
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useFrame()]] - code - src/data/frames.ts
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
-- [[useProfile()]] - code - src/data/profile.ts
-- [[useStreak()]] - code - src/data/streak.ts
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Step_1]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[create()]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_5]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[ref_expo_web_browser]] - concept
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_5]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_46]] - code - src/screens/AuthScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,61 +60,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_Community 0]]
-- 29 edges to [[_COMMUNITY_Community 13]]
-- 25 edges to [[_COMMUNITY_Community 6]]
-- 17 edges to [[_COMMUNITY_Community 41]]
-- 15 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 50]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 36]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 8 edges to [[_COMMUNITY_Community 92]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 57]]
+- 23 edges to [[_COMMUNITY_Community 45]]
+- 22 edges to [[_COMMUNITY_Community 92]]
+- 7 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 31]]
 - 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[EditProfileScreen.tsx]] - degree 67, connects to 23 communities
-- [[AlexBubble.tsx]] - degree 61, connects to 21 communities
-- [[StreakAvatar.tsx]] - degree 44, connects to 17 communities
-- [[EditProfileScreen()]] - degree 30, connects to 15 communities
-- [[useProfile()]] - degree 41, connects to 14 communities
+- [[AuthScreen.tsx]] - degree 45, connects to 12 communities
+- [[changeUsername()]] - degree 7, connects to 5 communities
+- [[AuthScreen()]] - degree 34, connects to 4 communities
+- [[sb()_5]] - degree 15, connects to 4 communities
+- [[signIn()]] - degree 8, connects to 2 communities

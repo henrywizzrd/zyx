@@ -1,23 +1,23 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 111"
-location: "L12"
+community: "Community 1"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_1
 ---
 
 # sb()
 
 ## Connections
-- [[clearListening()]] - `calls` [EXTRACTED]
-- [[getListening()]] - `calls` [EXTRACTED]
-- [[getMutuals()]] - `calls` [EXTRACTED]
-- [[getMyFollowingCount()]] - `calls` [EXTRACTED]
-- [[presence.ts]] - `contains` [EXTRACTED]
-- [[reportListening()]] - `calls` [EXTRACTED]
+- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[ask()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[useIsAdmin()]] - `calls` [EXTRACTED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_1

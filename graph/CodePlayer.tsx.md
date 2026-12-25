@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_73
 ---
 
 # CodePlayer.tsx
@@ -21,12 +21,12 @@ tags:
 - [[CodeStage()]] - `imports` [EXTRACTED]
 - [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[EASE_1]] - `contains` [EXTRACTED]
+- [[EASE_2]] - `contains` [EXTRACTED]
 - [[FX_MODES]] - `imports` [EXTRACTED]
 - [[FX_NAME]] - `contains` [EXTRACTED]
 - [[Files]] - `contains` [EXTRACTED]
 - [[FxMode]] - `imports` [EXTRACTED]
-- [[Mono()]] - `contains` [EXTRACTED]
+- [[Mono()_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[setFxMode()]] - `imports` [EXTRACTED]
-- [[styles_37]] - `contains` [EXTRACTED]
+- [[styles_86]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useLyrics()]] - `imports` [EXTRACTED]
 - [[usePlayerActive()]] - `imports` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[writeCode()]] - `imports` [EXTRACTED]
 - [[writeInfo()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_73

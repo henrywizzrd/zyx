@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 32"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_32
 ---
 
 # AlexPopup()
@@ -22,11 +22,11 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[dismiss()]] - `contains` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]
-- [[play()_1]] - `contains` [EXTRACTED]
+- [[play()_4]] - `contains` [EXTRACTED]
 - [[spendFreeze()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wearBorder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_32

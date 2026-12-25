@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 106"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_106
 ---
 
 # GlassWarning.tsx
@@ -20,7 +20,7 @@ tags:
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PopupSheet()]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Sheet()_2]] - `contains` [EXTRACTED]
+- [[Sheet()_3]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[memoryGb()]] - `contains` [EXTRACTED]
-- [[open()_2]] - `contains` [EXTRACTED]
+- [[open()_1]] - `contains` [EXTRACTED]
 - [[ref_assets_themes_dot_dark_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_dot_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_material_dark_webp]] - `imports_from` [EXTRACTED]
@@ -45,10 +45,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shouldWarn()]] - `contains` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_11]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_106

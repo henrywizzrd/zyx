@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_10
 ---
 
 # SearchDiscover.tsx
 
 ## Connections
-- [[Browse()_1]] - `contains` [EXTRACTED]
+- [[Browse()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Discover]] - `contains` [EXTRACTED]
 - [[DiscoverGrid()]] - `contains` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RAIL_W]] - `imports` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
-- [[Rows()_1]] - `contains` [EXTRACTED]
+- [[Rows()]] - `contains` [EXTRACTED]
 - [[SearchDiscover()]] - `contains` [EXTRACTED]
 - [[SearchRail()]] - `imports` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SongRow()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
-- [[Tab_4]] - `contains` [EXTRACTED]
+- [[TABS]] - `contains` [EXTRACTED]
+- [[Tab]] - `contains` [EXTRACTED]
 - [[TabWords()]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -72,7 +72,7 @@ tags:
 - [[shelfCard()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_94]] - `contains` [EXTRACTED]
+- [[styles_7]] - `contains` [EXTRACTED]
 - [[tasteJob]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
@@ -87,4 +87,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_10

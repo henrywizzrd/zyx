@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importMissing.ts"
 type: "code"
-community: "Community 18"
+community: "Community 36"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_36
 ---
 
 # MissingList
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[importMissing.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_36

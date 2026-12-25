@@ -1,58 +1,59 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 32
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
-- [[Filter_2]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[clear()]] - code - src/screens/LogScreen.tsx
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[fmtTime()_1]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()_3]] - code - src/screens/LogScreen.tsx
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[pad()]] - code - src/data/applog.ts
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_1]] - code - src/data/blackbox.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_1]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()_1]] - code - src/components/AlexMessage.tsx
+- [[end()_2]] - code - src/components/AlexMessage.tsx
+- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[later()_1]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_4]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
 - [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()_1]] - code - src/screens/LogScreen.tsx
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[styles_56]] - code - src/screens/LogScreen.tsx
-- [[subs_9]] - code - src/debug/vinylFlags.ts
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[signOut()]] - code - src/data/auth.ts
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_41]] - code - src/components/AlexMessage.tsx
+- [[subs_12]] - code - src/components/AlexMessage.tsx
+- [[subs_13]] - code - src/data/streak.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,30 +63,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 52]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 75]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 5]]
+- 16 edges to [[_COMMUNITY_Community 31]]
+- 15 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 68]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 45]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 16 communities
-- [[LogScreen()]] - degree 37, connects to 9 communities
-- [[vinylFlags.ts]] - degree 19, connects to 8 communities
-- [[blackbox.ts]] - degree 17, connects to 3 communities
-- [[logToText()]] - degree 8, connects to 2 communities
+- [[kvSet()]] - degree 110, connects to 37 communities
+- [[AlexMessage.tsx]] - degree 59, connects to 25 communities
+- [[streak.ts]] - degree 33, connects to 10 communities
+- [[Alex()]] - degree 12, connects to 7 communities
+- [[AlexPopup()]] - degree 16, connects to 6 communities

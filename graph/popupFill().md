@@ -17,7 +17,7 @@ tags:
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[option()]] - `calls` [EXTRACTED]
 - [[popupFill.ts]] - `contains` [EXTRACTED]
 

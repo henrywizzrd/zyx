@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 64
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Props_5]] - code - src/components/kit/Blur.tsx
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[levelOf()]] - code - src/components/glass/blurLevel.ts
-- [[load()_4]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[save()_3]] - code - src/components/glass/blurLevel.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[subs_25]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_6]] - code - src/components/glass/blurLevel.ts
-- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[Airplay]] - code - src/components/deck/OutputChip.tsx
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[Route]] - code - src/components/deck/OutputChip.tsx
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[crest()]] - code - src/components/deck/Sea.tsx
+- [[ref_react_airplay]] - concept
+- [[run()_3]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_81]] - code - src/components/deck/Cassette.tsx
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,30 +47,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Blur.tsx]] - degree 23, connects to 13 communities
-- [[blurLevel.ts]] - degree 30, connects to 6 communities
-- [[HazeFill.tsx]] - degree 16, connects to 5 communities
-- [[noteBlurMotion()]] - degree 7, connects to 2 communities
-- [[blurTarget.ts]] - degree 7, connects to 2 communities
+- [[Sea.tsx]] - degree 25, connects to 10 communities
+- [[Cassette.tsx]] - degree 22, connects to 9 communities
+- [[OutputChip.tsx]] - degree 16, connects to 7 communities
+- [[DeckLook]] - degree 8, connects to 5 communities
+- [[setDepth()]] - degree 6, connects to 4 communities

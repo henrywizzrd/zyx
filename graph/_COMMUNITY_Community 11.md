@@ -1,85 +1,89 @@
 ---
 type: community
-members: 72
+members: 76
 ---
 
 # Community 11
 
-**Members:** 72 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[ArtistPage_1]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()]] - code - src/music/ytmusic.ts
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[browse()]] - code - src/music/ytmusic.ts
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[g]] - code - src/music/polyfills.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[timedFetch]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[frameLayers.ts]] - code - src/data/frameLayers.ts
+- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_vine_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,30 +93,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 88, connects to 15 communities
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
-- [[searchPlaylists()]] - degree 7, connects to 2 communities
-- [[getSession()]] - degree 6, connects to 2 communities
-- [[getAudioOnce()]] - degree 7, connects to 1 community
+- [[frameLayers.ts]] - degree 83, connects to 3 communities

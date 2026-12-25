@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-26: Code player: no zooming out in a pause; the screen stays on the line just sung and sways, brackets are typed right before the next line. Five seconds or more of music, and songs without lyrics, show notes that rise from the cursor (chosen over notes typed as code). The time bar has two fixed colours.
 - 2026-12-25 (later): Code becomes a player of its own instead of a lyrics option: open files with covers on top, a path line, the terminal only on a tap. Its drawing in Settings is a few coloured lines of code. A whole Code theme comes after the player, mock first.
 - 2026-12-25: Code lyrics approved: the song as nested functions (parts are guessed from breaks and lines that come back), a VS Code-like terminal that comes up on a tap, the softer of two curves for the television glass, no flicker. A song without timed lyrics shows its plain lines as text.
 - 2026-12-25: Search has four layouts the user picks from; Shelf stays the default. Lists show ten songs first and grow only when scrolled.

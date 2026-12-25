@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 118"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_118
 ---
 
 # faceOf()
@@ -16,4 +16,4 @@ tags:
 - [[AlexFlat.tsx]] - `contains` [EXTRACTED]
 - [[AlexPixel]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_118

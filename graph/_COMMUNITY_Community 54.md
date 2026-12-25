@@ -1,46 +1,49 @@
 ---
 type: community
-members: 33
+members: 36
 ---
 
 # Community 54
 
-**Members:** 33 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Comment]] - code - src/data/community.ts
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[NeedAccount]] - code - src/data/community.ts
-- [[Patch]] - code - src/data/community.ts
-- [[ProfileCard]] - code - src/data/community.ts
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[ThreadComment]] - code - src/data/community.ts
-- [[UserRow]] - code - src/data/community.ts
-- [[add()_5]] - code - src/components/QrScanner.tsx
-- [[addReply()]] - code - src/data/community.ts
-- [[community.ts]] - code - src/data/community.ts
-- [[coverCache]] - code - src/data/community.ts
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[listeners_6]] - code - src/data/community.ts
-- [[load()_2]] - code - src/components/feed/InlineComments.tsx
-- [[load()_3]] - code - src/screens/UserScreen.tsx
-- [[nameOf()_4]] - code - src/data/community.ts
-- [[onCode()]] - code - src/components/QrScanner.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_7]] - code - src/data/community.ts
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_4]] - code - src/components/feed/InlineComments.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[setFollow()]] - code - src/data/community.ts
-- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[dot-set()_3]] - code - src/components/deck/pages.tsx
+- [[APath_1]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[Word()_1]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_3]] - code - src/components/deck/pages.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[clock()_2]] - code - src/components/deck/pages.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[put()_2]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_74]] - code - src/components/deck/pages.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,29 +53,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 126]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 97]]
-- 8 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 17 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 78]]
+- 13 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[community.ts]] - degree 65, connects to 18 communities
-- [[setFollow()]] - degree 16, connects to 6 communities
-- [[NeedAccount]] - degree 10, connects to 6 communities
-- [[sb()_7]] - degree 21, connects to 5 communities
-- [[fetchPosts()]] - degree 12, connects to 3 communities
+- [[pages.tsx]] - degree 62, connects to 16 communities
+- [[Word()_1]] - degree 10, connects to 4 communities
+- [[FadePage()]] - degree 8, connects to 4 communities
+- [[EqPage()]] - degree 12, connects to 3 communities
+- [[SleepPage()]] - degree 12, connects to 3 communities

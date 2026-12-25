@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 14"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_14
 ---
 
 # UpdateHost()
 
 ## Connections
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
 - [[checkIsDue()]] - `calls` [EXTRACTED]
 - [[checkUpdate()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[freshNow()]] - `calls` [EXTRACTED]
 - [[shouldOffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_14

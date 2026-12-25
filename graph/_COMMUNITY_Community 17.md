@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 63
 ---
 
 # Community 17
 
-**Members:** 64 nodes
+**Members:** 63 nodes
 
 ## Members
 - [[dot-stop()]] - code - src/player/fxEngine.ts
@@ -17,6 +17,8 @@ members: 64
 - [[EqNode]] - code - src/player/fxEngine.ts
 - [[EqPreset]] - code - src/player/fxEngine.ts
 - [[EqState]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
 - [[HallKey]] - code - src/player/fxEngine.ts
 - [[HallState]] - code - src/player/fxEngine.ts
 - [[LOG_1]] - code - src/player/fxEngine.ts
@@ -24,7 +26,6 @@ members: 64
 - [[QUICK]] - code - src/player/fxEngine.ts
 - [[RoomState]] - code - src/player/fxEngine.ts
 - [[Src]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
 - [[buildChain()]] - code - src/player/fxEngine.ts
 - [[bury()]] - code - src/player/fxEngine.ts
 - [[cacheDir()]] - code - src/player/fxEngine.ts
@@ -33,7 +34,7 @@ members: 64
 - [[fileFor()]] - code - src/player/fxEngine.ts
 - [[fileOrder]] - code - src/player/fxEngine.ts
 - [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()_1]] - code - src/player/fxEngine.ts
+- [[fs()_3]] - code - src/player/fxEngine.ts
 - [[fxEngine.ts]] - code - src/player/fxEngine.ts
 - [[fxPrefetch()]] - code - src/player/fxEngine.ts
 - [[fxSupported()]] - code - src/player/fxEngine.ts
@@ -48,15 +49,13 @@ members: 64
 - [[holeAt]] - code - src/player/fxEngine.ts
 - [[impulse()]] - code - src/player/fxEngine.ts
 - [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
+- [[keep()_1]] - code - src/player/fxEngine.ts
 - [[last]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
 - [[limit]] - code - src/player/fxEngine.ts
 - [[makeImpulse()]] - code - src/player/fxEngine.ts
 - [[modeListeners]] - code - src/player/fxEngine.ts
 - [[oldReverb()]] - code - src/player/fxEngine.ts
 - [[prog]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
 - [[reopenLog]] - code - src/player/fxEngine.ts
 - [[room_1]] - code - src/player/fxEngine.ts
 - [[roomBufs]] - code - src/player/fxEngine.ts
@@ -67,10 +66,10 @@ members: 64
 - [[safeName()]] - code - src/player/fxEngine.ts
 - [[scheduleCommit()]] - code - src/player/fxEngine.ts
 - [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
 - [[setFxSpeed()]] - code - src/player/fxEngine.ts
 - [[setReverbOn()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
 - [[stuck]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
@@ -81,33 +80,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 29]]
-- 16 edges to [[_COMMUNITY_Community 47]]
-- 13 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 49 edges to [[_COMMUNITY_Community 25]]
+- 13 edges to [[_COMMUNITY_Community 54]]
+- 12 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 155, connects to 21 communities
-- [[fxSupported()]] - degree 11, connects to 3 communities
-- [[setEqOn()]] - degree 6, connects to 3 communities
-- [[fileFor()]] - degree 8, connects to 2 communities
-- [[buildChain()]] - degree 7, connects to 2 communities
+- [[fxEngine.ts]] - degree 155, connects to 22 communities
+- [[setFxMode()]] - degree 9, connects to 4 communities
+- [[setEqOn()]] - degree 6, connects to 4 communities
+- [[setReverbOn()]] - degree 7, connects to 3 communities
+- [[fxSupported()]] - degree 11, connects to 2 communities

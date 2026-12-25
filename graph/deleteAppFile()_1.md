@@ -1,24 +1,21 @@
 ---
-source_file: "src/data/images.ts"
+source_file: "src/data/files.ts"
 type: "code"
-community: "Community 9"
-location: "L50"
+community: "Community 50"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_50
 ---
 
 # deleteAppFile()
 
 ## Connections
-- [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[changeCover()]] - `calls` [EXTRACTED]
-- [[goLive()]] - `calls` [EXTRACTED]
-- [[images.ts]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `indirect_call` [INFERRED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[files.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
-- [[removeCover()]] - `calls` [EXTRACTED]
-- [[setBgPick()]] - `calls` [EXTRACTED]
+- [[use()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_50

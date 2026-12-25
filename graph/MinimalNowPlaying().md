@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 3"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_3
 ---
 
 # MinimalNowPlaying()
@@ -23,7 +23,7 @@ tags:
 - [[Volume_1]] - `calls` [EXTRACTED]
 - [[controls()]] - `contains` [EXTRACTED]
 - [[gap()]] - `contains` [EXTRACTED]
-- [[icon()_1]] - `contains` [EXTRACTED]
+- [[icon()]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[picture()]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 90
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[OUT]] - code - scripts/ci/app-source.js
-- [[app-source.js]] - code - scripts/ci/app-source.js
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert_2]] - code - scripts/test/app-update.test.js
-- [[asset()]] - code - scripts/test/app-update.test.js
-- [[entry()_1]] - code - scripts/ci/app-source.js
-- [[fs_9]] - code - scripts/ci/app-source.js
-- [[fs_10]] - code - scripts/test/app-update.test.js
-- [[mod_2]] - code - scripts/test/app-update.test.js
-- [[path_5]] - code - scripts/ci/app-source.js
-- [[path_6]] - code - scripts/test/app-update.test.js
-- [[pure_1]] - code - scripts/test/app-update.test.js
-- [[ref_node_test]] - concept
-- [[ref_path]] - concept
-- [[rel_1]] - code - scripts/test/app-update.test.js
-- [[source()]] - code - scripts/ci/app-source.js
-- [[src_3]] - code - scripts/test/app-update.test.js
-- [[test_2]] - code - scripts/test/app-update.test.js
-- [[ts_2]] - code - scripts/test/app-update.test.js
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[Look_3]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()_2]] - code - src/components/HomeMini.tsx
+- [[Row()_10]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[drop()_3]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[settle()_3]] - code - src/components/HomeMini.tsx
+- [[styles_104]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +37,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 7, connects to 5 communities
-- [[app-update.test.js]] - degree 17, connects to 3 communities
-- [[ref_node_test]] - degree 3, connects to 2 communities
-- [[app-source.js]] - degree 8, connects to 1 community
+- [[HomeMini.tsx]] - degree 57, connects to 21 communities
+- [[HomeEditScreen.tsx]] - degree 12, connects to 6 communities
+- [[EditHome()]] - degree 14, connects to 4 communities
+- [[Row()_10]] - degree 10, connects to 2 communities
+- [[HomeResetButton()]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_22
 ---
 
 # CodeStage.tsx
@@ -20,9 +20,13 @@ tags:
 - [[CodeRow]] - `imports` [EXTRACTED]
 - [[CodeStage()]] - `contains` [EXTRACTED]
 - [[Data]] - `contains` [EXTRACTED]
+- [[EVERY]] - `imports` [EXTRACTED]
+- [[Flying()]] - `contains` [EXTRACTED]
+- [[LIFE]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RES]] - `contains` [EXTRACTED]
 - [[RowImage]] - `contains` [EXTRACTED]
+- [[SLOTS]] - `imports` [EXTRACTED]
 - [[SPREAD]] - `imports` [EXTRACTED]
 - [[Token]] - `imports` [EXTRACTED]
 - [[Typed()]] - `contains` [EXTRACTED]
@@ -33,6 +37,8 @@ tags:
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getLiveRate()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
+- [[noteImage()]] - `contains` [EXTRACTED]
+- [[notes.ts]] - `imports_from` [EXTRACTED]
 - [[picture()_1]] - `contains` [EXTRACTED]
 - [[playClock]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -43,4 +49,4 @@ tags:
 - [[rowImage()]] - `contains` [EXTRACTED]
 - [[write.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_22
