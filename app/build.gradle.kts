@@ -17,6 +17,10 @@ android {
         targetSdk = 36
         versionCode = run
         versionName = "0.1.$run"
+        // the emulator is refused by YouTube: there every song plays one test sound served by scripts/try.sh
+        val tryout = providers.gradleProperty("emulator").isPresent
+        buildConfigField("String", "TRY_SOUND", if (tryout) "\"http://10.0.2.2:8123/sound.m4a\"" else "\"\"")
+        manifestPlaceholders["cleartext"] = tryout.toString()
         buildConfigField("String", "COMMIT", "\"${(System.getenv("GITHUB_SHA") ?: "local").take(8)}\"")
     }
     buildFeatures {

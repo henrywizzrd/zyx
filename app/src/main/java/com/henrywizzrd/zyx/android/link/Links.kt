@@ -1,6 +1,7 @@
 package com.henrywizzrd.zyx.android.link
 
 import android.net.Uri
+import com.henrywizzrd.zyx.android.BuildConfig
 import com.henrywizzrd.zyx.android.log.AppLog
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
@@ -33,7 +34,7 @@ object Links {
                 val ready = synchronized(this@Links) { have[id]?.takeIf { it.until > System.currentTimeMillis() }?.url }
                 ready ?: run {
                     val t0 = System.currentTimeMillis()
-                    val url = Engine.audio(id)
+                    val url = BuildConfig.TRY_SOUND.ifEmpty { Engine.audio(id) }
                     val ends = Uri.parse(url).getQueryParameter("expire")?.toLongOrNull()?.times(1000) ?: (t0 + 3_600_000)
                     synchronized(this@Links) { have[id] = Link(url, ends - 600_000) }
                     AppLog.add("music", "link of $id after ${System.currentTimeMillis() - t0} ms · link/Links.kt")

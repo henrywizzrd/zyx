@@ -13,6 +13,9 @@ emulator -avd zyx -no-window -no-snapshot -no-boot-anim -gpu swiftshader_indirec
 timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -20 /tmp/emulator.txt; exit 1; }
 sleep 15
 adb install -r app/build/outputs/apk/release/app-x86_64-release.apk || exit 1
+command -v ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; } > /dev/null 2>&1
+mkdir -p /tmp/serve; ffmpeg -v error -y -f lavfi -i "sine=330:duration=263" -f lavfi -i "sine=440:duration=263" -filter_complex "[0][1]amerge=inputs=2,tremolo=f=2:d=0.8,volume=0.3" -ac 2 -c:a aac -b:a 128k -movflags +faststart /tmp/serve/sound.m4a
+(cd /tmp/serve && python3 -m http.server 8123 > /dev/null 2>&1 &)
 adb logcat -c
 shot() { adb exec-out screencap -p > "/tmp/$1.png"; convert "/tmp/$1.png" -resize 360x -quality 60 "/tmp/$1.jpg" && echo "PICTURE $1 $(base64 -w0 "/tmp/$1.jpg")"; }
 command -v convert > /dev/null || { sudo apt-get install -y -qq imagemagick > /dev/null 2>&1; }
@@ -27,7 +30,7 @@ at 87 94; sleep 8; shot search
 at 50 32; sleep 12
 at 35 86; sleep 5; shot player
 at 33 93; sleep 12; shot lyrics
-at 33 93; sleep 2; at 50 93; sleep 4; shot sound
+at 33 93; sleep 2; at 50 93; sleep 4; at 83 51; sleep 2; at 83 61; sleep 6; shot sound
 at 50 10; sleep 3; at 67 93; sleep 5; shot queue
 adb shell input swipe $((W / 2)) $((H * 75 / 100)) $((W / 2)) $((H * 30 / 100)) 200; sleep 3; shot queue2
 adb shell input keyevent 4; sleep 2; at 82 63; sleep 2; at 93 63; sleep 3; shot menu
@@ -36,6 +39,7 @@ at 63 94; sleep 3; at 70 21; sleep 2; shot settings
 at 35 86; sleep 5; shot minimal
 at 17 93; sleep 1; shot minimal_move; sleep 12; shot minimal_lyrics
 at 69 79; sleep 14; shot next_lyrics
+at 50 55; sleep 3; shot timed; sleep 9; shot timed2
 adb shell input swipe $((W / 2)) $((H * 55 / 100)) $((W / 2)) $((H * 35 / 100)) 300; sleep 4; shot next_lyrics2
 adb shell cmd uimode night yes; sleep 6; shot dark_player
 adb shell input keyevent 4; sleep 3; at 17 94; sleep 3; shot dark_home; at 65 8; sleep 5; shot dark_feed
