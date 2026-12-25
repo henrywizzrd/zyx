@@ -19,6 +19,8 @@ import { Cover, SmartImage } from '../components/Cover';
 import { CloseZone, usePlayerTransition, RestingPlayer } from '../components/PlayerTransition';
 import { Slider } from '../components/Slider';
 import { LyricsView } from '../components/LyricsView';
+import { CodeLyrics } from '../components/codeLyrics/CodeLyrics';
+import { setCodeLyrics, useCodeLyrics, useCodeLyricsOpen } from '../components/codeLyrics/store';
 import { useLyrics } from '../music/lyrics';
 import { audio, musicSupported } from '../music/lazy';
 import { QueueSheet, useQueueOpen } from '../components/QueueSheet';
@@ -385,6 +387,11 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
   const stage = usePlayerTransition();
   const queueOpen = useQueueOpen(); // holding a song in the queue reorders it: no picker then
   const sheetOpen = useSheetOpen();
+  // the code lyrics lie over whichever player is used; closing the player closes them
+  const codeOpen = useCodeLyricsOpen();
+  useEffect(() => {
+    if (!stage.active) setCodeLyrics(false);
+  }, [stage.active]);
   const upright = win.height > win.width;
   const picked = lookOf(theme.player.look);
   // A look with no sideways layout keeps the phone upright while the player is open (Tyson 23/12)
@@ -489,7 +496,7 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
     setPicking(false);
   };
   const hold = useLongPressGesture({
-    enabled: !picking && stage.active && !stage.moving && !queueOpen && !sheetOpen,
+    enabled: !picking && stage.active && !stage.moving && !queueOpen && !sheetOpen && !codeOpen,
     minDuration: 450,
     maxDistance: 12,
     onActivate: () => {
@@ -561,6 +568,7 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
             </View>
           </RAnimated.View>
         )}
+        {codeOpen && !turning ? <CodeLyrics active={stage.active && !stage.moving} /> : null}
       </View>
     </GestureDetector>
   );
@@ -627,10 +635,14 @@ function VinylNowPlaying({ onClose }: { onClose: () => void }) {
   const showLyrics = landscape ? landLyrics : portLyrics;
   const landRef = useRef(landscape);
   landRef.current = landscape;
+  const code = useCodeLyrics();
+  const shownRef = useRef(showLyrics);
+  shownRef.current = showLyrics;
   const setShowLyrics = useCallback((v: boolean | ((p: boolean) => boolean)) => {
+    if (!shownRef.current && (typeof v === 'function' ? v(false) : v) && code()) return;
     if (landRef.current) setLandLyrics((p) => (typeof v === 'function' ? v(p) : v));
     else setPortLyrics((p) => (lyricsOpen = typeof v === 'function' ? v(p) : v));
-  }, []);
+  }, [code]);
   const [queueOpen, setQueueOpen] = useState(false);
   // tải lời sẵn ngay khi player hiện ra → vuốt đĩa lên là có chữ liền
   const vf = useVinylFlags(); // bảng dò lỗi: tắt 'Tải lời sẵn khi mở player' → chỉ tải khi bấm nút lời
@@ -747,8 +759,11 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
   const swipe = usePlayerTransition();
 
   const [showLyrics, setShowLyricsState] = useState(() => lyricsOpen);
-  const setShowLyrics = (v: boolean | ((p: boolean) => boolean)) =>
+  const code = useCodeLyrics();
+  const setShowLyrics = (v: boolean | ((p: boolean) => boolean)) => {
+    if (!showLyrics && (typeof v === 'function' ? v(false) : v) && code()) return;
     setShowLyricsState((p) => (lyricsOpen = typeof v === 'function' ? v(p) : v));
+  };
   const [queueOpen, setQueueOpen] = useState(false);
 
   // Màn hình ngang: app tự xoay theo điện thoại (không còn nút xoay). Đóng player bằng cách vuốt xuống

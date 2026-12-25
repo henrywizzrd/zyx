@@ -26,6 +26,7 @@ import { DOTS, PlayerDots } from '../components/MoreDots';
 import { Tap } from '../components/Tap';
 import { SmartImage } from '../components/Cover';
 import { LyricsView } from '../components/LyricsView';
+import { useCodeLyrics } from '../components/codeLyrics/store';
 import { PlayPauseGlyph, SkipGlyph } from '../components/PlayerIcons';
 import { QueueSheet } from '../components/QueueSheet';
 import { useSoundSheet } from '../components/SoundSheet';
@@ -321,14 +322,16 @@ export function FrameNowPlaying({
   });
 
   // ---- player ↔ lyrics
+  const code = useCodeLyrics();
   const open = useCallback(
     (on: boolean) => {
+      if (on && code()) return;
       // the move starts before React builds the large lyrics, so it never waits for them
       lp.value = withTiming(on ? 1 : 0, reduced ? { duration: 1 } : MOVE);
       setFull(on);
       if (on) setWords(true);
     },
-    [lp, reduced]
+    [lp, reduced, code]
   );
   useEffect(() => {
     if (full || !words) return;

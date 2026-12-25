@@ -12,7 +12,7 @@
 // Motion: everything runs on the UI thread from one clock. It stops while the player is closed or moving and with
 // Reduce Motion on, and slows while the song is paused.
 import React, { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, StatusBar, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, StatusBar, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn, useAnimatedStyle, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
 import { Canvas, Group, Path, Skia, useFont, usePathInterpolation, type SkPath } from '@shopify/react-native-skia';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -29,6 +29,7 @@ import { getLiveRate, useFxMode, useFxSpeed, useReverb } from '../player/fxEngin
 import { playClock, usePlayerPick } from '../player/PlayerProvider';
 import { audio, musicSupported } from '../music/lazy';
 import { useLyrics } from '../music/lyrics';
+import { useCodeChosen, useCodeLyrics } from '../components/codeLyrics/store';
 import { useCoverTint } from '../theme/coverTint';
 import { HAND_FONT, useFontsReady } from '../theme/fonts';
 import { useT } from '../i18n';
@@ -163,6 +164,8 @@ export function BeachNowPlaying({
   const isLiked = liked.has(track.id);
   const [queueOpen, setQueueOpen] = useState(false);
   const lyr = useLyrics(track, stage.active, duration);
+  const code = useCodeLyrics();
+  const codeOn = useCodeChosen();
   void onClose;
 
   const W = win.width;
@@ -438,6 +441,9 @@ export function BeachNowPlaying({
           {!!next2 && !tall && <Row key={`b${shown}`} text={next2} dim hand={hand} time={time} lift={lift} ox={lyLeft} oy={lyTop} toX={shore.toX} toY={shore.toY} />}
         </View>
       )}
+
+      {/* with the code lyrics chosen, a tap on the lyric opens them */}
+      {codeOn && <Pressable onPress={code} accessibilityRole="button" accessibilityLabel={t('player.openLyrics')} style={{ position: 'absolute', left: lyLeft, top: lyTop, width: lyW, height: 150 }} />}
 
       {/* right column: shuffle, previous, play / pause, next, repeat; the volume stands beside it */}
       <View style={{ position: 'absolute', right: 46, top: colTop, gap: 10 }}>

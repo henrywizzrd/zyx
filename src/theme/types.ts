@@ -23,7 +23,7 @@ export type _DockModeNote = never; // apple: kiểu Apple Music (thanh tab + nú
 export type Side = 'left' | 'right';
 // Kiểu hiện lời bài hát: phát sáng (Apple Music), karaoke (tô dần theo nhạc), nảy chữ
 // 'space' (test, 12/12): words hanging in a starry sky with a travelling camera; only the Halo player draws it for now
-export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space';
+export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space' | 'code'; // code: the song typed as source code, in every player (components/codeLyrics)
 // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
 export type PlayerLook = 'classic' | 'vinyl' | 'halo' | 'beach' | 'fireplace' | 'frame' | 'minimal'; // minimal: black, white and one grey, the cover too (MinimalPlayer, Lab) // frame: the cover in a square time line, its colours as the background, lyrics between volume and buttons (FramePlayer, Lab) // fireplace: the Cartoon style's Christmas room (FireplacePlayer, Lab) // beach: the cover as sand, a live sea, the lyric afloat (BeachPlayer, Lab)
 // // halo: small cover with the time as a ring around it (HaloPlayer)

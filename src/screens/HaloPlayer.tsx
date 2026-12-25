@@ -25,6 +25,7 @@ import { Tap } from '../components/Tap';
 import { Slider } from '../components/Slider';
 import { SmartImage } from '../components/Cover';
 import { LyricsView } from '../components/LyricsView';
+import { useCodeLyrics } from '../components/codeLyrics/store';
 import { SpaceLyrics } from '../components/SpaceLyrics';
 import { QueueSheet } from '../components/QueueSheet';
 import { CloseZone, usePlayerActive } from '../components/PlayerTransition';
@@ -309,12 +310,14 @@ export function HaloNowPlaying({
 
   // ---- player ↔ lyrics
   const lp = useSharedValue(0);
+  const code = useCodeLyrics();
   const setLyrics = useCallback(
     (on: boolean) => {
+      if (on && code()) return;
       setFull(on);
       lp.value = withTiming(on ? 1 : 0, reduced ? { duration: 1 } : MOVE);
     },
-    [lp, reduced]
+    [lp, reduced, code]
   );
   const [queueOpen, setQueueOpen] = useState(false);
 

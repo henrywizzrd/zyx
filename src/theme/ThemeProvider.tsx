@@ -236,7 +236,7 @@ function sanitize(t: Theme): Theme {
       },
     },
     player: {
-      lyricLook: (['glow', 'karaoke', 'bounce', 'space'] as const).includes(t.player.lyricLook) ? t.player.lyricLook : 'glow',
+      lyricLook: (['glow', 'karaoke', 'bounce', 'space', 'code'] as const).includes(t.player.lyricLook) ? t.player.lyricLook : 'glow',
       look: isLook(t.player.look) ? t.player.look : 'classic',
       before: isLook(t.player.before) ? t.player.before : 'frame',
       haloBg: (['album', 'dot', 'material', 'pop', 'black', 'white'] as const).includes(t.player.haloBg as never) ? t.player.haloBg : 'album',
