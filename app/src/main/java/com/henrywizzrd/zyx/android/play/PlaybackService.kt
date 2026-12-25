@@ -1,0 +1,139 @@
+package com.henrywizzrd.zyx.android.play
+
+import android.app.PendingIntent
+import android.content.Intent
+import android.net.Uri
+import androidx.annotation.OptIn
+import androidx.media3.common.AudioAttributes
+import androidx.media3.common.C
+import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
+import androidx.media3.common.Player
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DefaultHttpDataSource
+import androidx.media3.datasource.ResolvingDataSource
+import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
+import androidx.media3.session.MediaSession
+import androidx.media3.session.MediaSessionService
+import com.google.common.util.concurrent.Futures
+import com.google.common.util.concurrent.ListenableFuture
+import com.henrywizzrd.zyx.android.MainActivity
+import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.Links
+import com.henrywizzrd.zyx.android.log.AppLog
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import java.io.IOException
+
+/** Plays the music, also while the app is closed, and feeds the notification and the lock screen. */
+@OptIn(UnstableApi::class)
+class PlaybackService : MediaSessionService() {
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private var session: MediaSession? = null
+    private var again: String? = null // the song already tried a second time with a new link
+    private var radio: Job? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        val http = DefaultHttpDataSource.Factory().setConnectTimeoutMs(15_000).setReadTimeoutMs(15_000).setAllowCrossProtocolRedirects(true)
+        // The queue holds song ids. The link is looked up when the player opens the song, on the player's loading thread
+        val source = ResolvingDataSource.Factory(http) { spec ->
+            if (spec.uri.scheme != SCHEME) return@Factory spec
+            val id = spec.uri.lastPathSegment ?: throw IOException("No song id")
+            val url = try {
+                runBlocking { Links.get(id) }
+            } catch (e: InterruptedException) {
+                throw java.io.InterruptedIOException()
+            } catch (e: IOException) {
+                throw e
+            } catch (e: Exception) {
+                throw IOException(e.message, e)
+            }
+            spec.withUri(Uri.parse(url))
+        }
+        val player = ExoPlayer.Builder(this)
+            .setMediaSourceFactory(DefaultMediaSourceFactory(source))
+            .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true)
+            .setHandleAudioBecomingNoisy(true)
+            .setWakeMode(C.WAKE_MODE_NETWORK)
+            .build()
+        player.addListener(Watch(player))
+        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+        session = MediaSession.Builder(this, player).setSessionActivity(open).setCallback(Fill).build()
+    }
+
+    override fun onGetSession(controllerInfo: MediaSession.ControllerInfo): MediaSession? = session
+
+    override fun onDestroy() {
+        scope.cancel()
+        session?.run {
+            player.release()
+            release()
+        }
+        session = null
+        super.onDestroy()
+    }
+
+    /** A song sent by the screen arrives without its address: put it back. */
+    private object Fill : MediaSession.Callback {
+        override fun onAddMediaItems(mediaSession: MediaSession, controller: MediaSession.ControllerInfo, mediaItems: List<MediaItem>): ListenableFuture<List<MediaItem>> =
+            Futures.immediateFuture(mediaItems.map(::playable))
+    }
+
+    private inner class Watch(private val player: ExoPlayer) : Player.Listener {
+        override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
+            val id = mediaItem?.mediaId ?: return
+            AppLog.add("music", "song $id, reason $reason · play/PlaybackService.kt")
+            if (player.currentMediaItemIndex >= player.mediaItemCount - 1) addRadio(id) else ahead()
+        }
+
+        override fun onPlaybackStateChanged(state: Int) {
+            if (state == Player.STATE_READY) {
+                again = null
+                ahead()
+            }
+        }
+
+        override fun onPlayerError(error: PlaybackException) {
+            val id = player.currentMediaItem?.mediaId ?: return
+            AppLog.add("music", "song $id failed: ${error.errorCodeName} ${error.cause?.message?.take(300)} · play/PlaybackService.kt")
+            Links.forget(id)
+            if (again == id) return
+            again = id
+            player.prepare() // once more, with a new link
+        }
+
+        private fun ahead() {
+            val next = player.nextMediaItemIndex
+            if (next != C.INDEX_UNSET) Links.ahead(player.getMediaItemAt(next).mediaId)
+        }
+
+        /** The last song of the queue: go on with songs like it. */
+        private fun addRadio(id: String) {
+            radio?.cancel()
+            radio = scope.launch {
+                runCatching { Engine.upNext(id) }
+                    .onSuccess { songs ->
+                        if (player.currentMediaItem?.mediaId != id) return@onSuccess
+                        val have = (0 until player.mediaItemCount).map { player.getMediaItemAt(it).mediaId }.toSet()
+                        val more = songs.filter { it.id !in have }.take(25)
+                        player.addMediaItems(more.map { playable(itemOf(it)) })
+                        AppLog.add("music", "radio: ${more.size} songs added · play/PlaybackService.kt")
+                        ahead()
+                    }
+                    .onFailure { AppLog.add("music", "radio failed: ${it.message?.take(200)} · play/PlaybackService.kt") }
+            }
+        }
+    }
+
+    companion object {
+        const val SCHEME = "zyx"
+        private fun playable(item: MediaItem): MediaItem = item.buildUpon().setUri("$SCHEME://song/${item.mediaId}").build()
+    }
+}

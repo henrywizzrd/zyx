@@ -1,0 +1,53 @@
+# ZYX Android (Kotlin). Builds the two APKs, only when started by hand or by a commit that says "build:" first.
+name: ZYX Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [android-native]
+
+concurrency:
+  group: android-native
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'build:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v5
+        with:
+          distribution: zulu
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: 9.8.1
+      - name: Link code
+        working-directory: js
+        run: npm install --no-audit --no-fund --ignore-scripts && npm run build
+      - name: Signing key
+        env:
+          KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEY" ]; then echo "$KEY" | base64 -d > app/zyx-release.jks; else echo "::warning::no signing key, using the debug one"; fi
+      - name: APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: gradle :app:assembleRelease --stacktrace
+      - run: rm -f app/zyx-release.jks && ls -la app/build/outputs/apk/release
+        if: always()
+      - uses: actions/upload-artifact@v5
+        with:
+          name: zyx-android
+          path: app/build/outputs/apk/release/*.apk
+          retention-days: 14

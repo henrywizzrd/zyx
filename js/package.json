@@ -1,0 +1,8 @@
+{
+  "name": "zyx-link-code",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "youtubei.js": "18.3.0" },
+  "devDependencies": { "typescript": "6.0.3" }
+}

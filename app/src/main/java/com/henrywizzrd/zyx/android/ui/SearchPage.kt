@@ -1,0 +1,286 @@
+package com.henrywizzrd.zyx.android.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
+import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.Found
+import com.henrywizzrd.zyx.android.link.Song
+import com.henrywizzrd.zyx.android.link.Typing
+import com.henrywizzrd.zyx.android.link.picture
+import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.play.Now
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.delay
+import java.util.Locale
+
+private enum class Shelf { Hot, Recent }
+private enum class Kind { song, youtube }
+
+/** Kept outside the page: another tab and back finds it as it was. */
+private object Search {
+    var text by mutableStateOf("")
+    var asked by mutableStateOf<String?>(null) // what was searched; null while typing or before
+    var kind by mutableStateOf(Kind.song)
+    var shelf by mutableStateOf(Shelf.Hot)
+    var typing by mutableStateOf<Typing?>(null)
+    var found by mutableStateOf<Found?>(null)
+    var foundFor: Pair<String, Kind>? = null
+    var failed by mutableStateOf(false)
+    var hot by mutableStateOf<List<Song>?>(null)
+    var hotFailed by mutableStateOf(false)
+    var turn by mutableStateOf(0) // "try again"
+    val list = LazyListState()
+
+    fun ask(q: String) {
+        val t = q.trim()
+        if (t.isEmpty()) return
+        text = t
+        asked = t
+        Kept.searchedFor(t)
+    }
+
+    fun type(t: String) {
+        text = t
+        asked = null
+        if (t.isBlank()) typing = null
+    }
+}
+
+/** Search, laid out like the List of ZYX Lab (src/components/search/SearchDiscover.tsx). */
+@Composable
+fun SearchPage() {
+    val c = LocalColors.current
+    val focus = LocalFocusManager.current
+    val s = Search
+    var focused by remember { mutableStateOf(false) }
+
+    LaunchedEffect(s.shelf, s.turn) {
+        if (s.shelf != Shelf.Hot || s.hot != null) return@LaunchedEffect
+        s.hotFailed = false
+        try {
+            s.hot = Engine.hot(Locale.getDefault().country.ifEmpty { "VN" })
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            s.hotFailed = true
+            AppLog.add("search", "hot failed: ${e.message?.take(200)} · ui/SearchPage.kt")
+        }
+    }
+    LaunchedEffect(s.text, s.asked) {
+        if (s.asked != null || s.text.isBlank()) return@LaunchedEffect
+        delay(220) // until the finger rests
+        try {
+            s.typing = Engine.suggest(s.text)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            AppLog.add("search", "suggestions failed: ${e.message?.take(200)} · ui/SearchPage.kt")
+        }
+    }
+    LaunchedEffect(s.asked, s.kind, s.turn) {
+        val q = s.asked ?: return@LaunchedEffect
+        if (s.foundFor == q to s.kind && s.found != null) return@LaunchedEffect
+        s.found = null
+        s.failed = false
+        try {
+            s.found = Engine.search(q, s.kind.name)
+            s.foundFor = q to s.kind
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            s.failed = true
+            AppLog.add("search", "search failed: ${e.message?.take(200)} · ui/SearchPage.kt")
+        }
+    }
+
+    val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    val end = dockSpace()
+    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top + 14.dp, 16.dp, end)) {
+        item("title", "title") { Words(nameOf(Tab.Search), 30.sp, weight = FontWeight.ExtraBold) }
+        item("field", "field") { Field(focused) { focused = it } }
+        when {
+            s.asked != null -> {
+                item("kinds", "words") {
+                    WordTabs(listOf(Kind.song to say("Bài hát", "Songs"), Kind.youtube to "YouTube"), s.kind) { s.kind = it }
+                }
+                val found = s.found
+                when {
+                    s.failed -> item("failed", "note") { Note(say("Không tải được kết quả. Kiểm tra mạng rồi thử lại", "Couldn't load the results. Check your connection and try again")) { s.turn++ } }
+                    found == null -> waiting()
+                    else -> {
+                        val songs = if (s.kind == Kind.song) found.songs else found.videos
+                        val more = if (s.kind == Kind.song) found.videos else emptyList()
+                        if (songs.isEmpty() && more.isEmpty()) item("none", "note") { Note(say("Không tìm thấy kết quả cho \"${s.asked}\"", "No results for \"${s.asked}\"")) }
+                        rows("s", songs, false) { list, i -> Now.play(listOf(list[i]), 0) }
+                        if (more.isNotEmpty()) {
+                            item("from", "head") { Words(say("Từ YouTube", "From YouTube"), 17.sp, Modifier.padding(top = 14.dp, bottom = 4.dp), weight = FontWeight.Bold) }
+                            rows("v", more, false) { list, i -> Now.play(listOf(list[i]), 0) }
+                        }
+                    }
+                }
+            }
+            s.text.isNotBlank() -> {
+                val typing = s.typing
+                if (typing != null) {
+                    itemsIndexed(typing.words, key = { _, w -> "w:$w" }, contentType = { _, _ -> "word" }) { _, w -> WordRow(w) { focus.clearFocus(); s.ask(w) } }
+                    rows("t", typing.songs, false) { list, i -> focus.clearFocus(); Now.play(listOf(list[i]), 0) }
+                }
+            }
+            focused && Kept.searched.isNotEmpty() -> {
+                item("old", "head") { Words(say("Tìm kiếm gần đây", "Recent searches"), 17.sp, Modifier.padding(top = 18.dp, bottom = 4.dp), weight = FontWeight.Bold) }
+                itemsIndexed(Kept.searched, key = { _, w -> "o:$w" }, contentType = { _, _ -> "word" }) { _, w -> WordRow(w, { Kept.forget(w) }) { focus.clearFocus(); s.ask(w) } }
+            }
+            else -> {
+                item("shelves", "words") {
+                    WordTabs(listOf(Shelf.Hot to "Hot", Shelf.Recent to say("Gần đây", "Recent")), s.shelf) { s.shelf = it }
+                }
+                if (s.shelf == Shelf.Hot) {
+                    val hot = s.hot
+                    when {
+                        s.hotFailed -> item("failed", "note") { Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { s.turn++ } }
+                        hot == null -> waiting()
+                        else -> rows("h", hot, true) { list, i -> Now.play(list, i) }
+                    }
+                } else if (Kept.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }
+                else rows("r", Kept.recent, true) { list, i -> Now.play(list, i) }
+            }
+        }
+    }
+}
+
+private fun LazyListScope.rows(tag: String, songs: List<Song>, numbers: Boolean, onPlay: (List<Song>, Int) -> Unit) =
+    itemsIndexed(songs, key = { _, song -> "$tag:${song.id}" }, contentType = { _, _ -> "song" }) { i, song -> SongRow(song, if (numbers) i + 1 else null) { onPlay(songs, i) } }
+
+private fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType = { "wait" }) {
+    val c = LocalColors.current
+    Row(Modifier.fillMaxWidth().padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Spacer(Modifier.size(54.dp).background(c.wait, RoundedCornerShape(13.dp)))
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Spacer(Modifier.size(190.dp, 12.dp).background(c.wait, RoundedCornerShape(6.dp)))
+            Spacer(Modifier.size(120.dp, 10.dp).background(c.wait, RoundedCornerShape(5.dp)))
+        }
+    }
+}
+
+@Composable
+fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
+    val c = LocalColors.current
+    val context = LocalContext.current
+    val px = with(LocalDensity.current) { 54.dp.roundToPx() }
+    val ask = remember(song.thumb, px) { song.thumb?.let { ImageRequest.Builder(context).data(picture(it, 226)).size(px).build() } }
+    Row(Modifier.fillMaxWidth().tap(null, 0.98f, onClick = onPlay).padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        if (number != null) Box(Modifier.width(24.dp), Alignment.Center) { Words("$number", 15.sp, color = c.soft, weight = FontWeight.Bold) }
+        Box(Modifier.size(54.dp).clip(RoundedCornerShape(13.dp)).background(c.wait)) {
+            if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+        }
+        Column(Modifier.weight(1f)) {
+            Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.accent else c.text, weight = FontWeight.SemiBold)
+            Words(song.artist, 13.5.sp, color = c.soft)
+        }
+    }
+}
+
+@Composable
+private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
+    val c = LocalColors.current
+    val focus = LocalFocusManager.current
+    val s = Search
+    val shape = RoundedCornerShape(16.dp)
+    Row(
+        Modifier.padding(top = 16.dp).fillMaxWidth().height(48.dp).background(c.sunk, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
+        Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
+    ) {
+        Icon(Glyphs.search, 20.dp, c.text)
+        BasicTextField(
+            s.text, s::type, Modifier.weight(1f).onFocusChanged { onFocus(it.isFocused) },
+            textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium),
+            singleLine = true, cursorBrush = SolidColor(c.accent),
+            keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { focus.clearFocus(); s.ask(s.text) }),
+        ) { inner ->
+            Box(contentAlignment = Alignment.CenterStart) {
+                if (s.text.isEmpty()) Words(say("Bạn muốn nghe gì?", "What do you want to listen to?"), 15.sp, color = c.soft, weight = FontWeight.Medium)
+                inner()
+            }
+        }
+        if (s.text.isNotEmpty()) Box(Modifier.size(32.dp).tap(say("Xoá", "Clear")) { s.type("") }, Alignment.Center) { Icon(Glyphs.close, 18.dp, c.text) }
+    }
+}
+
+@Composable
+private fun <T> WordTabs(tabs: List<Pair<T, String>>, at: T, onPick: (T) -> Unit) {
+    val c = LocalColors.current
+    Row(Modifier.padding(top = 10.dp), Arrangement.spacedBy(8.dp)) {
+        for ((t, name) in tabs) Box(Modifier.height(44.dp).semantics { selected = t == at }.tap(null) { onPick(t) }.padding(horizontal = 4.dp), Alignment.Center) {
+            Words(name, 17.sp, color = if (t == at) c.text else c.soft, weight = FontWeight.SemiBold)
+        }
+    }
+}
+
+@Composable
+private fun WordRow(text: String, onRemove: (() -> Unit)? = null, onPick: () -> Unit) {
+    val c = LocalColors.current
+    Row(Modifier.fillMaxWidth().height(46.dp).tap(null, 0.98f, onClick = onPick), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        Icon(Glyphs.search, 17.dp, c.soft)
+        Words(text, 15.5.sp, Modifier.weight(1f), weight = FontWeight.Medium)
+        if (onRemove != null) Box(Modifier.size(40.dp).tap(say("Xoá", "Remove"), onClick = onRemove), Alignment.Center) { Icon(Glyphs.close, 15.dp, c.soft) }
+    }
+}
+
+@Composable
+fun Note(text: String, onAgain: (() -> Unit)? = null) {
+    val c = LocalColors.current
+    Column(Modifier.fillMaxWidth().padding(vertical = 40.dp, horizontal = 20.dp), Arrangement.spacedBy(16.dp), Alignment.CenterHorizontally) {
+        Words(text, 14.5.sp, color = c.soft, lines = 3)
+        if (onAgain != null) Box(Modifier.tap(null, onClick = onAgain).background(c.accent, RoundedCornerShape(22.dp)).height(44.dp).padding(horizontal = 22.dp), Alignment.Center) {
+            Words(say("Thử lại", "Try again"), 14.5.sp, color = if (c.dark) androidx.compose.ui.graphics.Color.Black else androidx.compose.ui.graphics.Color.White, weight = FontWeight.Bold)
+        }
+    }
+}
