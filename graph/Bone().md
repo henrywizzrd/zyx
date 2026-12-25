@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Skeleton.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 27"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_27
 ---
 
 # Bone()
@@ -20,4 +20,4 @@ tags:
 - [[Skeleton.tsx]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_27

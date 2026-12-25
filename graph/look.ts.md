@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 73"
+community: "Community 78"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_78
 ---
 
 # look.ts
@@ -34,4 +34,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_78

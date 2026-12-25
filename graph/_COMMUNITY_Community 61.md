@@ -8,36 +8,36 @@ members: 30
 **Members:** 30 nodes
 
 ## Members
-- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
-- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
-- [[Hero()]] - code - src/screens/SectionScreen.tsx
-- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
-- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
-- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
-- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard()]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
-- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
-- [[TRAY_PAD]] - code - src/components/kit/pill.ts
-- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
-- [[coverEdge()]] - code - src/components/kit/pill.ts
-- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
-- [[coverTray()]] - code - src/components/kit/pill.ts
-- [[coverWell()]] - code - src/components/kit/pill.ts
-- [[dotSunk()]] - code - src/components/kit/pill.ts
-- [[onImagePill()]] - code - src/components/kit/pill.ts
-- [[onImageText()]] - code - src/components/kit/pill.ts
-- [[pill.ts]] - code - src/components/kit/pill.ts
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[styles_80]] - code - src/components/kit/ArtistCard.tsx
-- [[styles_81]] - code - src/components/kit/MediaCard.tsx
-- [[styles_82]] - code - src/components/kit/PickCard.tsx
-- [[styles_83]] - code - src/components/kit/RecentCard.tsx
-- [[tile()_3]] - code - src/screens/HomeScreen.tsx
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_4]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[styles_90]] - code - src/components/PlayerTransition.tsx
+- [[useHeavyReady()]] - code - src/components/lightOpen.ts
+- [[vinylArt]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,22 +47,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 2]]
-- 24 edges to [[_COMMUNITY_Community 1]]
-- 22 edges to [[_COMMUNITY_Community 4]]
-- 18 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 38]]
-- 13 edges to [[_COMMUNITY_Community 8]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 63]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[pill.ts]] - degree 24, connects to 10 communities
-- [[ArtistCard.tsx]] - degree 24, connects to 8 communities
-- [[RecentCard.tsx]] - degree 22, connects to 7 communities
-- [[MediaCard.tsx]] - degree 19, connects to 6 communities
-- [[PickCard.tsx]] - degree 19, connects to 6 communities
+- [[PlayerTransition.tsx]] - degree 72, connects to 27 communities
+- [[PlayerTransition()]] - degree 20, connects to 10 communities
+- [[lightOpen.ts]] - degree 9, connects to 4 communities
+- [[useHeavyReady()]] - degree 5, connects to 3 communities
+- [[LIGHT_OPEN]] - degree 5, connects to 3 communities

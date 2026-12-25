@@ -1,17 +1,23 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 87"
-location: "L250"
+community: "Community 67"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_67
 ---
 
 # read()
 
 ## Connections
-- [[TimeBar()]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+- [[pickHue()]] - `calls` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
+- [[thumbCandidates()]] - `calls` [EXTRACTED]
+- [[toonCover.ts]] - `contains` [EXTRACTED]
+- [[toonFace()]] - `calls` [EXTRACTED]
+- [[useToonFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_67

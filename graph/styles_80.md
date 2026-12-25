@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ArtistCard.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 61"
-location: "L77"
+community: "Community 55"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_55
 ---
 
 # styles
 
 ## Connections
-- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 108
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[build()]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_1]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()]] - code - src/theme/coverTint.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_1]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_4]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()]] - code - src/theme/coverTint.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_2]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[listeners]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[setState()]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[subscribe()]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,29 +32,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 12 communities
-- [[thumbCandidates()]] - degree 12, connects to 7 communities
-- [[read()_1]] - degree 7, connects to 4 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
-- [[pickHue()]] - degree 5, connects to 1 community
+- [[appGate.ts]] - degree 23, connects to 7 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadSavedGate()]] - degree 6, connects to 2 communities
+- [[channelName()]] - degree 4, connects to 2 communities
+- [[startAppGate()]] - degree 5, connects to 1 community

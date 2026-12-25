@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LeftSong()]] - `calls` [EXTRACTED]

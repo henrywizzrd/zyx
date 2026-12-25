@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 86"
-location: "L269"
+community: "Community 71"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_71
 ---
 
 # Look
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[LookArt.tsx]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_71

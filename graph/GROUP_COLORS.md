@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 39"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_39
 ---
 
 # GROUP_COLORS
@@ -17,7 +17,6 @@ tags:
 - [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
-- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `contains` [EXTRACTED]
@@ -25,4 +24,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_39

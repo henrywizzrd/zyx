@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[build()_1]] - `contains` [EXTRACTED]
+- [[build()]] - `contains` [EXTRACTED]
 - [[discImage()]] - `contains` [EXTRACTED]
 - [[discImageCached()]] - `contains` [EXTRACTED]
 - [[discPad]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[mem_3]] - `contains` [EXTRACTED]
-- [[pending_2]] - `contains` [EXTRACTED]
+- [[mem_1]] - `contains` [EXTRACTED]
+- [[pending_1]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

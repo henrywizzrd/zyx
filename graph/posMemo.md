@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L274"
+community: "Community 5"
+location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_5
 ---
 
 # posMemo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_5

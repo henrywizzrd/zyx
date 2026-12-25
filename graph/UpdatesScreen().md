@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UpdatesScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 16"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_16
 ---
 
 # UpdatesScreen()
@@ -16,7 +16,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[useUpdate()]] - `calls` [EXTRACTED]
 - [[useVersionText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/blackbox.ts"
 type: "code"
-community: "Community 11"
+community: "Community 32"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_32
 ---
 
 # scrubLog()
@@ -15,6 +15,6 @@ tags:
 - [[blackbox.ts]] - `contains` [EXTRACTED]
 - [[dayText()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
-- [[send()]] - `calls` [EXTRACTED]
+- [[send()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_32

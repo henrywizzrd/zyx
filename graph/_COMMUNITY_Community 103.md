@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 103
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[Place]] - code - src/data/collection.ts
-- [[hueOf()]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[apply()]] - code - src/nav/upright.ts
+- [[editImage()]] - code - src/screens/LibraryScreen.tsx
+- [[held]] - code - src/nav/upright.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[keepUpright()]] - code - src/nav/upright.ts
+- [[letTurn()]] - code - src/nav/upright.ts
+- [[pick()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[sheet()]] - code - src/components/useSongMenu.ts
+- [[upright.ts]] - code - src/nav/upright.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 5]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[GlobeTexture]] - degree 13, connects to 3 communities
-- [[itemKey()]] - degree 9, connects to 3 communities
-- [[CollectionItem]] - degree 8, connects to 3 communities
-- [[Place]] - degree 4, connects to 2 communities
-- [[dot-paintCard()]] - degree 8, connects to 1 community
+- [[images.ts]] - degree 15, connects to 6 communities
+- [[saveToApp()]] - degree 5, connects to 3 communities
+- [[releasePortrait()]] - degree 9, connects to 2 communities
+- [[pickSquareImage()]] - degree 8, connects to 2 communities
+- [[holdPortrait()]] - degree 7, connects to 2 communities

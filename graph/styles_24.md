@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 115"
-location: "L220"
+community: "Community 123"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_123
 ---
 
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_123

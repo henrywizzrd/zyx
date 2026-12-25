@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 13"
+community: "Community 66"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_66
 ---
 
 # checkNetwork()
@@ -25,4 +25,4 @@ tags:
 - [[net.ts]] - `contains` [EXTRACTED]
 - [[runSearch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/effects/Ambient.tsx"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
 community: "Community 98"
-location: "L324"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,13 +12,8 @@ tags:
 # rnd()
 
 ## Connections
-- [[Ambient.tsx]] - `contains` [EXTRACTED]
-- [[CoffeeBeans()]] - `calls` [EXTRACTED]
-- [[LeafCanvas()]] - `calls` [EXTRACTED]
-- [[MeteorShower()]] - `calls` [EXTRACTED]
-- [[OceanCanvas()]] - `calls` [EXTRACTED]
-- [[SakuraPetals()]] - `calls` [EXTRACTED]
-- [[SnowCanvas()]] - `calls` [EXTRACTED]
-- [[StarryDrift()]] - `calls` [EXTRACTED]
+- [[Sky()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[build()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_98

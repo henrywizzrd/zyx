@@ -1,73 +1,77 @@
 ---
 type: community
-members: 60
+members: 64
 ---
 
 # Community 18
 
-**Members:** 60 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[dot-cancel()]] - code - src/data/appUpdate.ts
-- [[APP_VERSION]] - code - src/data/appUpdate.ts
-- [[Ask]] - code - src/components/UpdatePopup.tsx
-- [[Asset]] - code - src/data/appUpdate.ts
-- [[Bar()_1]] - code - src/components/UpdatePopup.tsx
-- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
-- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
-- [[IDLE]] - code - src/data/appUpdate.ts
-- [[INSTALLERS]] - code - src/data/appUpdate.ts
-- [[Icon()_1]] - code - src/components/UpdatePopup.tsx
-- [[Installer]] - code - src/data/appUpdate.ts
-- [[Job]] - code - src/data/appUpdate.ts
-- [[RELEASES_URL]] - code - src/data/appUpdate.ts
-- [[Release]] - code - src/data/appUpdate.ts
-- [[SOURCE_URL]] - code - src/data/appUpdate.ts
-- [[Saved_1]] - code - src/data/appUpdate.ts
-- [[Sheet()_2]] - code - src/components/UpdatePopup.tsx
-- [[State]] - code - src/data/appUpdate.ts
-- [[Step_1]] - code - src/components/UpdatePopup.tsx
-- [[Task]] - code - src/data/appUpdate.ts
-- [[UpdateHost()]] - code - src/components/UpdatePopup.tsx
-- [[UpdatePopup.tsx]] - code - src/components/UpdatePopup.tsx
-- [[apkFile()]] - code - src/data/appUpdate.ts
-- [[appId]] - code - src/data/appUpdate.ts
-- [[appUpdate.ts]] - code - src/data/appUpdate.ts
-- [[cancelDownload()]] - code - src/data/appUpdate.ts
-- [[checkIsDue()]] - code - src/data/appUpdate.ts
-- [[checkUpdate()]] - code - src/data/appUpdate.ts
-- [[cleanUp()]] - code - src/data/appUpdate.ts
-- [[downloadApk()]] - code - src/data/appUpdate.ts
-- [[firstStep()]] - code - src/components/UpdatePopup.tsx
-- [[freshNow()]] - code - src/data/appUpdate.ts
-- [[freshOf()]] - code - src/data/appUpdate.ts
-- [[fs()_1]] - code - src/data/appUpdate.ts
-- [[get()]] - code - src/data/appUpdate.ts
-- [[getInstaller()]] - code - src/data/appUpdate.ts
-- [[go()_1]] - code - src/components/UpdatePopup.tsx
-- [[installApk()]] - code - src/data/appUpdate.ts
-- [[installerLink()]] - code - src/data/appUpdate.ts
-- [[is32()]] - code - src/data/appUpdate.ts
-- [[later()]] - code - src/data/appUpdate.ts
-- [[latestNow()]] - code - src/data/appUpdate.ts
-- [[mb()]] - code - src/components/UpdatePopup.tsx
-- [[n()]] - code - src/data/appUpdate.ts
-- [[newer()]] - code - src/data/appUpdate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[openInstaller()]] - code - src/data/appUpdate.ts
-- [[parseRelease()]] - code - src/data/appUpdate.ts
-- [[put()]] - code - src/data/appUpdate.ts
-- [[ref_assets_icon_png]] - concept
-- [[ref_expo_application]] - concept
-- [[ref_expo_intent_launcher]] - concept
-- [[releaseNotes()]] - code - src/data/appUpdate.ts
-- [[setInstaller()]] - code - src/data/appUpdate.ts
-- [[shouldOffer()]] - code - src/data/appUpdate.ts
-- [[startUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[subs_10]] - code - src/data/appUpdate.ts
-- [[subscribe()_1]] - code - src/data/appUpdate.ts
-- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[MissingList]] - code - src/data/importMissing.ts
+- [[MissingSong]] - code - src/data/importMissing.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[T]] - code - src/data/importJob.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[afterFound()]] - code - src/data/importMissing.ts
+- [[all()]] - code - src/data/importMissing.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[end()_2]] - code - src/data/importJob.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[forgetMissing()]] - code - src/data/importMissing.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[getMissing()]] - code - src/data/importMissing.ts
+- [[gone()]] - code - src/data/importJob.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[importMissing.ts]] - code - src/data/importMissing.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[keepMissing()]] - code - src/data/importMissing.ts
+- [[leaveOut()]] - code - src/data/importMissing.ts
+- [[look()_2]] - code - src/music/soundcloudImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[paste()]] - code - src/screens/ImportScreen.tsx
+- [[placeFor()]] - code - src/data/importMissing.ts
+- [[plain()_1]] - code - src/music/soundcloudImport.ts
+- [[put()_1]] - code - src/data/importJob.ts
+- [[putFound()]] - code - src/data/importMissing.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[report()_1]] - code - src/music/spotifyImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[subs_6]] - code - src/data/importJob.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[vi]] - code - src/i18n/strings.ts
+- [[watchImport()]] - code - src/data/importJob.ts
+- [[wordsOf()_1]] - code - src/music/soundcloudImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,25 +81,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 3]]
-- 13 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 19]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[UpdatePopup.tsx]] - degree 54, connects to 7 communities
-- [[appUpdate.ts]] - degree 53, connects to 7 communities
-- [[Sheet()_2]] - degree 26, connects to 6 communities
-- [[get()]] - degree 11, connects to 2 communities
-- [[checkUpdate()]] - degree 10, connects to 2 communities
+- [[importJob.ts]] - degree 46, connects to 13 communities
+- [[importMissing.ts]] - degree 26, connects to 9 communities
+- [[startImport()]] - degree 24, connects to 9 communities
+- [[soundcloudImport.ts]] - degree 36, connects to 6 communities
+- [[strings.ts]] - degree 10, connects to 5 communities

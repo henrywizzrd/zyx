@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeLyrics/store.ts"
+source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 27"
-location: "L8"
+community: "Community 41"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_41
 ---
 
 # subs
 
 ## Connections
-- [[store.ts]] - `contains` [EXTRACTED]
+- [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_41

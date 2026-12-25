@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 2"
-location: "L130"
+community: "Community 21"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_21

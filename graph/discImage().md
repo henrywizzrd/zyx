@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DiscUnder]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
-- [[build()_1]] - `calls` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
 - [[discImage.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

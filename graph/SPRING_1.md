@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 22"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_22
 ---
 
 # SPRING
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_22

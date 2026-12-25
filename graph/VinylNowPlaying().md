@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L612"
+community: "Community 5"
+location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_5
 ---
 
 # VinylNowPlaying()
@@ -25,7 +25,6 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VolumeBar]] - `calls` [EXTRACTED]
 - [[onColor()]] - `calls` [EXTRACTED]
-- [[useCodeLyrics()]] - `calls` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
@@ -35,4 +34,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_5

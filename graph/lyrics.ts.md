@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 64"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_84
 ---
 
 # lyrics.ts
 
 ## Connections
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[Status_2]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[cache_5]] - `contains` [EXTRACTED]
+- [[cache_7]] - `contains` [EXTRACTED]
 - [[cleanTitle()]] - `contains` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
 - [[fetchLyrics()]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useLyrics()]] - `contains` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_84

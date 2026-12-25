@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/crossfade.ts"
+source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 19"
-location: "L18"
+community: "Community 35"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_35
 ---
 
 # apply()
 
 ## Connections
-- [[audio()]] - `calls` [EXTRACTED]
-- [[clean()]] - `calls` [EXTRACTED]
-- [[crossfade.ts]] - `contains` [EXTRACTED]
-- [[setCrossfade()]] - `calls` [EXTRACTED]
+- [[setHaptics()]] - `calls` [EXTRACTED]
+- [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_35

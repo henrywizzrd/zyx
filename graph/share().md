@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 11"
-location: "L107"
+community: "Community 30"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_30
 ---
 
 # share()
 
 ## Connections
-- [[LogScreen()]] - `contains` [EXTRACTED]
-- [[openSend()]] - `calls` [EXTRACTED]
+- [[QrCard()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_30

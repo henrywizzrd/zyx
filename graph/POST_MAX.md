@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 92"
+community: "Community 83"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_83
 ---
 
 # POST_MAX
@@ -15,4 +15,4 @@ tags:
 - [[PostComposer.tsx]] - `imports` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_83

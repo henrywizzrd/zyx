@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 30"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_30
 ---
 
 # Picker()
@@ -15,17 +15,17 @@ tags:
 - [[CountryPicker()]] - `calls` [EXTRACTED]
 - [[CountryPicker.tsx]] - `contains` [EXTRACTED]
 - [[PopButtons()]] - `calls` [EXTRACTED]
-- [[PopRow()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
 - [[PopTitle()]] - `calls` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[countryPicked()]] - `calls` [EXTRACTED]
-- [[fold()]] - `calls` [EXTRACTED]
+- [[fold()_1]] - `calls` [EXTRACTED]
 - [[setCountry()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_30

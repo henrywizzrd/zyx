@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 125"
-location: "L865"
+community: "Community 1"
+location: "L866"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_1
 ---
 
 # HomeScreen()
@@ -19,7 +19,8 @@ tags:
 - [[HomeList()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[HomeSwitcher()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
+- [[LabStamp()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()]] - `calls` [EXTRACTED]
 - [[Prof()]] - `calls` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanelMemo]] - `calls` [EXTRACTED]
@@ -52,4 +53,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_1

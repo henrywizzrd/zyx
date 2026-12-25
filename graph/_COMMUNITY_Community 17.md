@@ -1,74 +1,77 @@
 ---
 type: community
-members: 61
+members: 64
 ---
 
 # Community 17
 
-**Members:** 61 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
-- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
-- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
-- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
-- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
-- [[Filter_1]] - code - src/screens/LibraryScreen.tsx
-- [[ImageSlot]] - code - src/data/profile.ts
-- [[Item_3]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ICON_1]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
-- [[MaskedView_5]] - code - src/screens/LibraryScreen.tsx
-- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
-- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
-- [[PickedImage]] - code - src/data/profile.ts
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[Sort]] - code - src/screens/LibraryScreen.tsx
-- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
-- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[getHoursThisMonth()]] - code - src/data/db.ts
-- [[lum()_2]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[open()_2]] - code - src/screens/LibraryScreen.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[publicSwitchNotice()]] - code - src/data/db.ts
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[savedView()]] - code - src/screens/LibraryScreen.tsx
-- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[setSort()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[side()]] - code - src/screens/LibraryScreen.tsx
-- [[styles_37]] - code - src/screens/LibraryScreen.tsx
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tap()]] - code - src/screens/LibraryScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[userLink()]] - code - src/data/shareLink.ts
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[withAlpha()_1]] - code - src/screens/LibraryScreen.tsx
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[Api]] - code - src/player/fxEngine.ts
+- [[Buf]] - code - src/player/fxEngine.ts
+- [[Ctx_3]] - code - src/player/fxEngine.ts
+- [[EQ_Q]] - code - src/player/fxEngine.ts
+- [[EQ_READY]] - code - src/player/fxEngine.ts
+- [[EqNode]] - code - src/player/fxEngine.ts
+- [[EqPreset]] - code - src/player/fxEngine.ts
+- [[EqState]] - code - src/player/fxEngine.ts
+- [[HallKey]] - code - src/player/fxEngine.ts
+- [[HallState]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node]] - code - src/player/fxEngine.ts
+- [[QUICK]] - code - src/player/fxEngine.ts
+- [[RoomState]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[eq]] - code - src/player/fxEngine.ts
+- [[eqNodes]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[fs()_1]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[getDepth()]] - code - src/player/fxEngine.ts
+- [[getEq()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[getHall()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[hall]] - code - src/player/fxEngine.ts
+- [[hallListeners]] - code - src/player/fxEngine.ts
+- [[holeAt]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[limit]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[oldReverb()]] - code - src/player/fxEngine.ts
+- [[prog]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[room_1]] - code - src/player/fxEngine.ts
+- [[roomBufs]] - code - src/player/fxEngine.ts
+- [[roomChanged()]] - code - src/player/fxEngine.ts
+- [[roomImpulse()]] - code - src/player/fxEngine.ts
+- [[roomListeners]] - code - src/player/fxEngine.ts
+- [[roundSpeed()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setReverbOn()]] - code - src/player/fxEngine.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[stuck]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,54 +81,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 3]]
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 22 edges to [[_COMMUNITY_Community 5]]
-- 17 edges to [[_COMMUNITY_Community 46]]
-- 15 edges to [[_COMMUNITY_Community 8]]
-- 14 edges to [[_COMMUNITY_Community 9]]
-- 13 edges to [[_COMMUNITY_Community 28]]
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 50 edges to [[_COMMUNITY_Community 29]]
+- 16 edges to [[_COMMUNITY_Community 47]]
+- 13 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[LibraryScreen.tsx]] - degree 191, connects to 42 communities
-- [[LibraryScreen()]] - degree 93, connects to 30 communities
-- [[renderItems()]] - degree 16, connects to 6 communities
-- [[openMyQr()]] - degree 9, connects to 4 communities
-- [[userLink()]] - degree 9, connects to 4 communities
+- [[fxEngine.ts]] - degree 155, connects to 21 communities
+- [[fxSupported()]] - degree 11, connects to 3 communities
+- [[setEqOn()]] - degree 6, connects to 3 communities
+- [[fileFor()]] - degree 8, connects to 2 communities
+- [[buildChain()]] - degree 7, connects to 2 communities

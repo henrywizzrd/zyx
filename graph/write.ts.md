@@ -1,12 +1,12 @@
 ---
-source_file: "src/components/codeLyrics/write.ts"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 43"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_15
 ---
 
 # write.ts
@@ -14,23 +14,25 @@ tags:
 ## Connections
 - [[BR]] - `contains` [EXTRACTED]
 - [[C]] - `contains` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeRow]] - `contains` [EXTRACTED]
 - [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[Line]] - `contains` [EXTRACTED]
 - [[Part]] - `contains` [EXTRACTED]
 - [[Token]] - `contains` [EXTRACTED]
-- [[call()_1]] - `contains` [EXTRACTED]
+- [[call()]] - `contains` [EXTRACTED]
 - [[camel()]] - `contains` [EXTRACTED]
-- [[cell()_5]] - `contains` [EXTRACTED]
+- [[cell()_1]] - `contains` [EXTRACTED]
 - [[cells()]] - `contains` [EXTRACTED]
-- [[nameOf()_4]] - `contains` [EXTRACTED]
+- [[nameOf()]] - `contains` [EXTRACTED]
 - [[pairs()]] - `contains` [EXTRACTED]
-- [[split()]] - `contains` [EXTRACTED]
+- [[partAt()]] - `contains` [EXTRACTED]
+- [[split()_1]] - `contains` [EXTRACTED]
 - [[time()]] - `contains` [EXTRACTED]
 - [[typing()]] - `contains` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
-- [[wordsOf()_1]] - `contains` [EXTRACTED]
+- [[wordsOf()]] - `contains` [EXTRACTED]
 - [[writeCode()]] - `contains` [EXTRACTED]
+- [[writeInfo()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,19 +1,18 @@
 ---
-source_file: "src/data/backup.ts"
+source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 23"
-location: "L42"
+community: "Community 138"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_138
 ---
 
 # hashOf()
 
 ## Connections
-- [[backup.ts]] - `contains` [EXTRACTED]
-- [[markNow()]] - `calls` [EXTRACTED]
-- [[upload()]] - `calls` [EXTRACTED]
+- [[sharedSync.ts]] - `contains` [EXTRACTED]
+- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_138

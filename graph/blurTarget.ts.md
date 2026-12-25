@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurTarget.ts"
 type: "code"
-community: "Community 5"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_64
 ---
 
 # blurTarget.ts
@@ -20,4 +20,4 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_64

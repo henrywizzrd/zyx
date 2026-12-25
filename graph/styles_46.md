@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
 community: "Community 22"
-location: "L308"
+location: "L739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PostComposer.tsx]] - `contains` [EXTRACTED]
+- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

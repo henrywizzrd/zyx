@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 4"
-location: "L44"
+community: "Community 6"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_6
 ---
 
 # SQUISH
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[Tap.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_6

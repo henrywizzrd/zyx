@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 103"
+community: "Community 65"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_65
 ---
 
 # .loadCover()
@@ -19,4 +19,4 @@ tags:
 - [[itemKey()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_65

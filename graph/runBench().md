@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 56"
+community: "Community 58"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_58
 ---
 
 # runBench()
@@ -19,6 +19,6 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
 - [[sleep()]] - `calls` [EXTRACTED]
-- [[sweep()]] - `calls` [EXTRACTED]
+- [[sweep()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_58

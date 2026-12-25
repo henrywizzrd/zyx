@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 47"
+community: "Community 80"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_80
 ---
 
 # AlexReaction
@@ -15,4 +15,4 @@ tags:
 - [[Alex.tsx]] - `imports` [EXTRACTED]
 - [[alexEyes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_80

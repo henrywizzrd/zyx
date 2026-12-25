@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 22"
-location: "L55"
+community: "Community 4"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_4
 ---
 
 # add()
 
 ## Connections
-- [[songItems()]] - `contains` [EXTRACTED]
+- [[myTracks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_4

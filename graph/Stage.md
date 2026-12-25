@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthGate.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 101"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_101
 ---
 
 # Stage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AuthGate.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_101

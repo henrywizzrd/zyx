@@ -1,32 +1,32 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 39"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_39
 ---
 
 # AdminScreen()
 
 ## Connections
 - [[AdminScreen.tsx]] - `contains` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[Dot()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[ago()]] - `calls` [EXTRACTED]
 - [[onRefresh()]] - `contains` [EXTRACTED]
 - [[popEdge()]] - `calls` [EXTRACTED]
-- [[sb()]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 - [[statusOf()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_39

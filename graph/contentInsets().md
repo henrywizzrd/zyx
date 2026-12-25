@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 0"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_0
 ---
 
 # contentInsets()
@@ -17,4 +17,4 @@ tags:
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[zxEndPadding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_0

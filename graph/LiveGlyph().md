@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 42"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_42
 ---
 
 # LiveGlyph()
@@ -17,4 +17,4 @@ tags:
 - [[RoomIcon()]] - `calls` [EXTRACTED]
 - [[useActiveRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_42

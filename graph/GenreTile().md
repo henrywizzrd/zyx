@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 7"
 location: "L1031"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_7
 ---
 
 # GenreTile()
@@ -19,8 +19,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[iconFor()]] - `calls` [EXTRACTED]
-- [[rgbOf()]] - `calls` [EXTRACTED]
+- [[rgbOf()_1]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -16,6 +16,6 @@ tags:
 - [[css()_1]] - `calls` [EXTRACTED]
 - [[fromHsl()]] - `calls` [EXTRACTED]
 - [[gradientOf()]] - `calls` [EXTRACTED]
-- [[toHsl()_2]] - `calls` [EXTRACTED]
+- [[toHsl()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

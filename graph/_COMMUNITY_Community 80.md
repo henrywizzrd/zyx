@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 80
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[Flake()_1]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_1]] - code - src/components/CardFrame.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()]] - code - src/components/kit/notch.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[run()_4]] - code - src/components/Alex.tsx
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[subs_28]] - code - src/data/alexEyes.ts
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,21 +39,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 72]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 109]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[CardFrame.tsx]] - degree 32, connects to 8 communities
-- [[useFxClock()]] - degree 10, connects to 4 communities
-- [[FrameId]] - degree 5, connects to 4 communities
-- [[CardFrameOverlay()]] - degree 10, connects to 2 communities
-- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[Alex.tsx]] - degree 34, connects to 14 communities
+- [[alexEyes.ts]] - degree 16, connects to 8 communities
+- [[scrollContext.tsx]] - degree 13, connects to 8 communities
+- [[useAlexLook()]] - degree 7, connects to 4 communities
+- [[alexGlow()]] - degree 6, connects to 3 communities

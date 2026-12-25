@@ -1,27 +1,28 @@
 ---
-source_file: "src/data/frames.ts"
+source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 12"
-location: "L148"
+community: "Community 7"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_7
 ---
 
 # useFrame()
 
 ## Connections
-- [[AccountDrawer()]] - `calls` [EXTRACTED]
-- [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[BordersScreen()]] - `calls` [EXTRACTED]
-- [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[StreakAvatar()]] - `calls` [EXTRACTED]
-- [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
-- [[frames.ts]] - `contains` [EXTRACTED]
+- [[MiniPlayer()]] - `calls` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
+- [[SearchScreen()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
+- [[useDraggable()]] - `calls` [EXTRACTED]
+- [[useDraggable.ts]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_7

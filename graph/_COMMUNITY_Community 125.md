@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 125
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
-- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
-- [[blocks()]] - code - src/screens/HomeScreen.tsx
-- [[enter()]] - code - src/screens/HomeScreen.tsx
-- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
-- [[header()]] - code - src/screens/HomeScreen.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[render()]] - code - src/screens/HomeScreen.tsx
-- [[setTab()]] - code - src/screens/HomeScreen.tsx
-- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
+- [[Ctx]] - code - src/theme/ThemeTransition.tsx
+- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
+- [[Point_1]] - code - src/theme/ThemeTransition.tsx
+- [[Shot]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
+- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
+- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
+- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
+- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
+- [[ref_react_native_view_shot]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,28 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[HomeScreen()]] - degree 39, connects to 16 communities
-- [[onHomeReselect()]] - degree 3, connects to 2 communities
-- [[header()]] - degree 5, connects to 1 community
-- [[greetingKey()]] - degree 2, connects to 1 community
-- [[openHomeFilter()]] - degree 2, connects to 1 community
+- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
+- [[ThemeTransition()]] - degree 8, connects to 4 communities
+- [[loadSkiaImage()]] - degree 4, connects to 2 communities
+- [[ThemeEffect]] - degree 2, connects to 1 community

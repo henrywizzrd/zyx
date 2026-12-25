@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_33
 ---
 
 # LookStep.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BackButton()]] - `imports` [EXTRACTED]
 - [[DEFAULT_CHOICES]] - `contains` [EXTRACTED]
-- [[Dots()_1]] - `imports` [EXTRACTED]
+- [[Dots()]] - `imports` [EXTRACTED]
 - [[Hard()]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
 - [[LookChoice]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[PRESETS]] - `imports` [EXTRACTED]
 - [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Preview()]] - `contains` [EXTRACTED]
+- [[Preview()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
-- [[lum()_3]] - `contains` [EXTRACTED]
+- [[lum()_2]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
@@ -45,6 +45,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[styles_60]] - `contains` [EXTRACTED]
+- [[styles_59]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_33

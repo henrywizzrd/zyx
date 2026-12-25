@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_22
 ---
 
 # MuseumScreen.tsx
@@ -37,7 +37,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[capKey()]] - `contains` [EXTRACTED]
 - [[coverEdge()]] - `imports` [EXTRACTED]
-- [[dayKey()_1]] - `contains` [EXTRACTED]
+- [[dayKey()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getListeningStreak()]] - `imports` [EXTRACTED]
@@ -58,7 +58,7 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_107]] - `contains` [EXTRACTED]
+- [[styles_45]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -71,4 +71,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_22

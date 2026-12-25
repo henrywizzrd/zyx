@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 159
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[c()]] - code - src/theme/skin.ts
-- [[material()]] - code - src/theme/skin.ts
-- [[rgb()]] - code - src/theme/skin.ts
+- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +16,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_159
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-
-## Top bridge nodes
-- [[material()]] - degree 4, connects to 2 communities
-- [[rgb()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 18"
+community: "Community 16"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # apkFile()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[downloadApk()]] - `calls` [EXTRACTED]
-- [[fs()_1]] - `calls` [EXTRACTED]
+- [[fs()]] - `calls` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_16

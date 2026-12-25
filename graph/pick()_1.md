@@ -1,20 +1,20 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 109"
-location: "L244"
+community: "Community 103"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_103
 ---
 
 # pick()
 
 ## Connections
-- [[isOver()]] - `calls` [EXTRACTED]
-- [[targetAnchor()]] - `calls` [EXTRACTED]
-- [[targetPosition()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[EditProfileScreen()]] - `contains` [EXTRACTED]
+- [[holdPortrait()]] - `calls` [EXTRACTED]
+- [[pickProfileImage()]] - `calls` [EXTRACTED]
+- [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_103

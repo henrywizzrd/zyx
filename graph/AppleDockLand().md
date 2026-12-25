@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 42"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_42
 ---
 
 # AppleDockLand()
 
 ## Connections
 - [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
-- [[Cell()_4]] - `calls` [EXTRACTED]
+- [[Cell()_3]] - `calls` [EXTRACTED]
 - [[DockGlyph()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -24,9 +24,9 @@ tags:
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[openFromMini()_1]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `indirect_call` [INFERRED]
-- [[squish()_1]] - `contains` [EXTRACTED]
+- [[squish()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_42

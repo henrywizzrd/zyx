@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 69"
-location: "L27"
+community: "Community 63"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_63
 ---
 
 # MaskedView
 
 ## Connections
-- [[ScrollEdge()]] - `calls` [EXTRACTED]
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_63

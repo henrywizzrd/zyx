@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/CreateRoomPopup.tsx"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 62"
-location: "L63"
+community: "Community 112"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_112
 ---
 
 # toggle()
 
 ## Connections
-- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[PeoplePopup()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_112

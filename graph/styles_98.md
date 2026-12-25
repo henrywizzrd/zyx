@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 86"
-location: "L339"
+community: "Community 76"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_76
 ---
 
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_76

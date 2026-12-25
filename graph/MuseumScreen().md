@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 22"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_22
 ---
 
 # MuseumScreen()
@@ -18,9 +18,9 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[capKey()]] - `calls` [EXTRACTED]
-- [[cell()_6]] - `contains` [EXTRACTED]
+- [[cell()_2]] - `contains` [EXTRACTED]
 - [[coverEdge()]] - `calls` [EXTRACTED]
-- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[dayKey()]] - `calls` [EXTRACTED]
 - [[fmtMin()]] - `contains` [EXTRACTED]
 - [[getListeningStreak()]] - `calls` [EXTRACTED]
 - [[getMuseumDay()]] - `calls` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
-- [[pickFor()_1]] - `contains` [EXTRACTED]
+- [[pickFor()]] - `contains` [EXTRACTED]
 - [[pickKey()]] - `calls` [EXTRACTED]
 - [[pickSquareImage()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_22

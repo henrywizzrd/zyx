@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # PlaylistRows()
@@ -20,4 +20,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
 community: "Community 1"
-location: "L40"
+location: "L1155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

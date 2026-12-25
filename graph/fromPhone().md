@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 4"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_4
 ---
 
 # fromPhone()
 
 ## Connections
 - [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[pick()_6]] - `calls` [EXTRACTED]
 - [[pickRoomPhoto()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 58"
-location: "L453"
+community: "Community 5"
+location: "L1514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_5

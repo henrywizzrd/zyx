@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 35"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_35
 ---
 
 # SettingsScreen.tsx
@@ -34,10 +34,10 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()]] - `imports` [EXTRACTED]
+- [[Row()_5]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()]] - `imports` [EXTRACTED]
+- [[Toggle()_4]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
 - [[appUpdate.ts]] - `imports_from` [EXTRACTED]
 - [[askInstaller()]] - `imports` [EXTRACTED]
@@ -85,7 +85,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_68]] - `contains` [EXTRACTED]
+- [[styles_61]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -113,4 +113,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_35

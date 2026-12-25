@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 38"
-location: "L478"
+community: "Community 1"
+location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_1
 ---
 
 # REGIONS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_1

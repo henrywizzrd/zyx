@@ -1,25 +1,25 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L728"
+community: "Community 5"
+location: "L719"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_5
 ---
 
 # ClassicNowPlaying()
 
 ## Connections
 - [[CloseZone()]] - `calls` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[CtlBtn()]] - `calls` [EXTRACTED]
 - [[LikePop()]] - `calls` [EXTRACTED]
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsIcon()]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
-- [[MaskedView_4]] - `calls` [EXTRACTED]
+- [[MaskedView_8]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[ProgressBar]] - `calls` [EXTRACTED]
 - [[QueueIcon()]] - `calls` [EXTRACTED]
@@ -37,12 +37,11 @@ tags:
 - [[onColor()]] - `calls` [EXTRACTED]
 - [[playerSkin()]] - `calls` [EXTRACTED]
 - [[popRound()]] - `calls` [EXTRACTED]
-- [[remember()]] - `contains` [EXTRACTED]
+- [[remember()_1]] - `contains` [EXTRACTED]
 - [[setShowLyrics()]] - `contains` [EXTRACTED]
 - [[solidChrome()]] - `calls` [EXTRACTED]
 - [[updatePos()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
-- [[useCodeLyrics()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useCoverTint()]] - `calls` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
@@ -57,4 +56,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_5

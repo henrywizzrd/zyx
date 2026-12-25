@@ -1,33 +1,37 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 79
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_2]] - code - src/components/glass/backdrop.tsx
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[ref_shopify_react_native_skia]] - concept
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[EASE_2]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_2]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[styles_100]] - code - src/components/HomeBento.tsx
+- [[styles_101]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,37 +41,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Community 143]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 13]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[ref_shopify_react_native_skia]] - degree 31, connects to 18 communities
-- [[backdrop.tsx]] - degree 25, connects to 7 communities
-- [[SmokeSky()]] - degree 9, connects to 4 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 3 communities
-- [[smokeShader()]] - degree 8, connects to 2 communities
+- [[HomeBento.tsx]] - degree 37, connects to 11 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 11 communities
+- [[HomeSwitcher()]] - degree 17, connects to 6 communities
+- [[HomeBento]] - degree 9, connects to 6 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities

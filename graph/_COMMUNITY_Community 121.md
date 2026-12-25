@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 121
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[Edge]] - code - src/theme/types.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Rect]] - code - src/components/useDraggable.ts
-- [[Target]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_4]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()_1]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,25 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 66]]
-- 6 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 14 communities
-- [[MiniAnchor]] - degree 8, connects to 5 communities
-- [[dockCell()]] - degree 6, connects to 3 communities
-- [[Edge]] - degree 4, connects to 3 communities
-- [[DOCK_GAP]] - degree 3, connects to 2 communities
+- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
+- [[bumpLiquid()]] - degree 2, connects to 1 community

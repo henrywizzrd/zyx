@@ -1,12 +1,12 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 87"
-location: "L154"
+community: "Community 15"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_15
 ---
 
 # cmd()
@@ -16,4 +16,4 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_15

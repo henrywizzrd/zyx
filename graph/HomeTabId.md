@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 79"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_79
 ---
 
 # HomeTabId
@@ -15,4 +15,4 @@ tags:
 - [[HomeBento.tsx]] - `contains` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_79

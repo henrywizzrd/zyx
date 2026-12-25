@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 2"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_2
 ---
 
 # CreateRoomScreen()
@@ -23,10 +23,10 @@ tags:
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyCode()]] - `contains` [EXTRACTED]
-- [[goLive()_1]] - `contains` [EXTRACTED]
+- [[goLive()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[label()_3]] - `contains` [EXTRACTED]
-- [[myPlaylists()]] - `indirect_call` [INFERRED]
+- [[label()_1]] - `contains` [EXTRACTED]
+- [[myPlaylists()_1]] - `indirect_call` [INFERRED]
 - [[pickFile()]] - `contains` [EXTRACTED]
 - [[pickPhoto()]] - `contains` [EXTRACTED]
 - [[rebaseAppFile()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_2

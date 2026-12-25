@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_94
 ---
 
 # TicketPost.tsx
@@ -38,11 +38,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[styles_105]] - `contains` [EXTRACTED]
+- [[styles_108]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useTicketLook()]] - `contains` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[zig()]] - `contains` [EXTRACTED]
 - [[zigPoints()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_94

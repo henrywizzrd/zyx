@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 69"
-location: "L91"
+community: "Community 6"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_6

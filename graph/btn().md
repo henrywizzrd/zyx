@@ -1,19 +1,20 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 2"
-location: "L100"
+community: "Community 21"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_21
 ---
 
 # btn()
 
 ## Connections
-- [[Scanner()]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
+- [[PillowButton()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_21

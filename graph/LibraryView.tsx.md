@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 85"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_85
 ---
 
 # LibraryView.tsx
 
 ## Connections
 - [[Box]] - `contains` [EXTRACTED]
-- [[Cell()_3]] - `contains` [EXTRACTED]
+- [[Cell()_6]] - `contains` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryViewBody()]] - `contains` [EXTRACTED]
@@ -27,13 +27,13 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ViewItem]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_56]] - `contains` [EXTRACTED]
+- [[styles_103]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_85

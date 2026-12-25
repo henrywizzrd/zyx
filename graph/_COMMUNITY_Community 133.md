@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 133
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()_1]] - code - src/screens/AppIconScreen.tsx
-- [[pick()_2]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[Rgb]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[hex()]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[to255()]] - code - src/theme/smokeTones.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[AppIconScreen()]] - degree 17, connects to 4 communities
-- [[pick()_2]] - degree 6, connects to 2 communities
-- [[wordIconId()]] - degree 5, connects to 2 communities
-- [[appIconPending()]] - degree 3, connects to 2 communities
-- [[iconTile()]] - degree 5, connects to 1 community
+- [[smokeTones.ts]] - degree 16, connects to 6 communities
+- [[smokeUniformColors()]] - degree 7, connects to 3 communities
+- [[SMOKE_TONES]] - degree 3, connects to 2 communities
+- [[smokePalette()]] - degree 5, connects to 1 community
+- [[SMOKE_COLORS]] - degree 2, connects to 1 community

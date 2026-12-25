@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
 community: "Community 33"
-location: "L457"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

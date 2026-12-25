@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MomentsSection.tsx"
+source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 65"
-location: "L157"
+community: "Community 6"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
+- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 115
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MaskedView_2]] - code - src/components/Glass.tsx
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[ring()]] - code - src/components/Glass.tsx
-- [[styles_24]] - code - src/components/MiniPlayer.tsx
-- [[useFrame()]] - code - src/components/layout.ts
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,29 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 15 communities
-- [[useFrame()]] - degree 12, connects to 7 communities
-- [[MiniPlayer()]] - degree 12, connects to 5 communities
-- [[ArtSlab()]] - degree 10, connects to 4 communities
-- [[MP_THICKNESS]] - degree 3, connects to 2 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

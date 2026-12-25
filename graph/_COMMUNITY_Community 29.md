@@ -8,53 +8,53 @@ members: 47
 **Members:** 47 nodes
 
 ## Members
-- [[Discover]] - code - src/components/search/SearchDiscover.tsx
-- [[Item]] - code - src/components/search/SearchDiscover.tsx
-- [[Item_4]] - code - src/data/mock.ts
-- [[PAGE_1]] - code - src/components/search/SearchDiscover.tsx
-- [[PlayContext]] - code - src/data/db.ts
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[RANGE_MATCH]] - code - src/data/homeData.ts
-- [[RecentItem]] - code - src/data/db.ts
-- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
-- [[Song]] - code - src/music/ytmusic.ts
-- [[Suggestion]] - code - src/music/recommend.ts
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[TABS_1]] - code - src/components/search/SearchDiscover.tsx
-- [[TTL]] - code - src/data/homeData.ts
-- [[Tab_1]] - code - src/components/search/SearchDiscover.tsx
-- [[Track]] - code - src/data/mock.ts
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[charts()]] - code - src/data/homeData.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[followers]] - code - src/data/mock.ts
-- [[genres]] - code - src/data/mock.ts
-- [[homeData.ts]] - code - src/data/homeData.ts
-- [[lazy.ts]] - code - src/music/lazy.ts
-- [[loadTrending()]] - code - src/data/homeData.ts
-- [[loadTrendingIn()]] - code - src/data/homeData.ts
-- [[loadTrendingSummed()]] - code - src/data/trending.ts
-- [[loadTrendingWeek()]] - code - src/data/trending.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[musicSupported]] - code - src/music/lazy.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[openContext.ts]] - code - src/screens/openContext.ts
-- [[opened]] - code - src/components/search/SearchDiscover.tsx
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[remote]] - code - src/data/homeData.ts
-- [[score()_1]] - code - src/data/homeData.ts
-- [[shelfCard()]] - code - src/components/search/SearchDiscover.tsx
-- [[styles_52]] - code - src/components/search/SearchDiscover.tsx
-- [[tasteJob]] - code - src/components/search/SearchDiscover.tsx
-- [[tracks]] - code - src/data/mock.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[trendingId()]] - code - src/data/trending.ts
-- [[useSearchLayout()]] - code - src/components/search/layout.ts
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
+- [[alone()]] - code - src/player/fxEngine.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[audio()]] - code - src/music/lazy.ts
+- [[buildEq()]] - code - src/player/fxEngine.ts
+- [[cancelDip()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[endHold()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetReverb()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[heard()]] - code - src/player/fxEngine.ts
+- [[hold()]] - code - src/player/fxEngine.ts
+- [[holding()]] - code - src/player/fxEngine.ts
+- [[limiter()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[lookForHole()]] - code - src/player/fxEngine.ts
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[run()_3]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,56 +64,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 8]]
-- 26 edges to [[_COMMUNITY_Community 13]]
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 16 edges to [[_COMMUNITY_Community 49]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 13 edges to [[_COMMUNITY_Community 34]]
-- 12 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 10 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 4]]
+- 50 edges to [[_COMMUNITY_Community 17]]
+- 9 edges to [[_COMMUNITY_Community 25]]
 - 6 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 48, connects to 25 communities
-- [[Track]] - degree 49, connects to 24 communities
-- [[lazy.ts]] - degree 41, connects to 22 communities
-- [[SearchDiscover.tsx]] - degree 74, connects to 20 communities
-- [[musicSupported]] - degree 24, connects to 14 communities
+- [[audio()]] - degree 28, connects to 9 communities
+- [[flog()]] - degree 23, connects to 6 communities
+- [[loadTrack()]] - degree 16, connects to 3 communities
+- [[eqChanged()]] - degree 13, connects to 3 communities
+- [[engineOn()]] - degree 14, connects to 2 communities

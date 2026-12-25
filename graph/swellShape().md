@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 25"
+community: "Community 38"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_38
 ---
 
 # swellShape()
@@ -15,4 +15,4 @@ tags:
 - [[buildBeach()]] - `contains` [EXTRACTED]
 - [[trace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_38

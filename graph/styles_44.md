@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 21"
-location: "L495"
+community: "Community 22"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_22
 ---
 
 # styles
 
 ## Connections
-- [[Reorderable.tsx]] - `contains` [EXTRACTED]
+- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_22

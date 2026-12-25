@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_22
 ---
 
 # SectionScreen.tsx
 
 ## Connections
 - [[ArtistRef]] - `imports` [EXTRACTED]
-- [[Btn_1]] - `contains` [EXTRACTED]
+- [[Btn]] - `contains` [EXTRACTED]
 - [[Card]] - `imports` [EXTRACTED]
 - [[CardDeck()]] - `imports` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[setSaved()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[songItem()]] - `contains` [EXTRACTED]
-- [[styles_69]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -114,4 +114,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_22

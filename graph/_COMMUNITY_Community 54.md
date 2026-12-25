@@ -8,39 +8,39 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_3]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_2]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[Comment]] - code - src/data/community.ts
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Patch]] - code - src/data/community.ts
+- [[ProfileCard]] - code - src/data/community.ts
+- [[SharedPlaylist]] - code - src/data/community.ts
+- [[ThreadComment]] - code - src/data/community.ts
+- [[UserRow]] - code - src/data/community.ts
+- [[add()_5]] - code - src/components/QrScanner.tsx
+- [[addReply()]] - code - src/data/community.ts
+- [[community.ts]] - code - src/data/community.ts
+- [[coverCache]] - code - src/data/community.ts
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchFollowing24h()]] - code - src/data/community.ts
+- [[fetchPosts()]] - code - src/data/community.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[findByCode()]] - code - src/data/community.ts
+- [[getFollowingIds()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[listeners_6]] - code - src/data/community.ts
+- [[load()_2]] - code - src/components/feed/InlineComments.tsx
+- [[load()_3]] - code - src/screens/UserScreen.tsx
+- [[nameOf()_4]] - code - src/data/community.ts
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[requireAccount()]] - code - src/data/community.ts
+- [[sb()_7]] - code - src/data/community.ts
+- [[searchUsers()]] - code - src/data/community.ts
+- [[send()_4]] - code - src/components/feed/InlineComments.tsx
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setFollow()]] - code - src/data/community.ts
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,20 +50,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 41]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 29 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 126]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 97]]
+- 8 edges to [[_COMMUNITY_Community 83]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 52, connects to 10 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 2 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
-- [[score()_2]] - degree 7, connects to 2 communities
-- [[clientToken()]] - degree 6, connects to 2 communities
+- [[community.ts]] - degree 65, connects to 18 communities
+- [[setFollow()]] - degree 16, connects to 6 communities
+- [[NeedAccount]] - degree 10, connects to 6 communities
+- [[sb()_7]] - degree 21, connects to 5 communities
+- [[fetchPosts()]] - degree 12, connects to 3 communities

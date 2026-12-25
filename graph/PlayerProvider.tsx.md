@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 25"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_25
 ---
 
 # PlayerProvider.tsx
@@ -20,7 +20,7 @@ tags:
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bigThumb()]] - `imports` [EXTRACTED]
 - [[cachedUrl()]] - `contains` [EXTRACTED]
@@ -136,4 +136,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_25

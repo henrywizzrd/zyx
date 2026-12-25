@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 4"
-location: "L120"
+community: "Community 5"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_5
 ---
 
 # cache
 
 ## Connections
-- [[skin.ts]] - `contains` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_5

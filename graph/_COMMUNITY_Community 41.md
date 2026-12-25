@@ -1,54 +1,51 @@
 ---
 type: community
-members: 41
+members: 38
 ---
 
 # Community 41
 
-**Members:** 41 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[hashOf()_1]] - code - src/data/sharedSync.ts
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[one()_1]] - code - src/components/search/layout.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[sb()_7]] - code - src/data/sharedSync.ts
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[subs_18]] - code - src/components/search/layout.ts
-- [[subs_19]] - code - src/data/readPosts.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_5]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()_1]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()]] - code - src/components/AlexMessage.tsx
+- [[end()_3]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[later()_1]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_1]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_69]] - code - src/components/AlexMessage.tsx
+- [[subs_13]] - code - src/components/AlexMessage.tsx
+- [[subs_14]] - code - src/data/streak.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,54 +55,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 11]]
-- 14 edges to [[_COMMUNITY_Community 46]]
+- 17 edges to [[_COMMUNITY_Community 37]]
 - 13 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 54]]
-- 13 edges to [[_COMMUNITY_Community 37]]
-- 12 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 65]]
-- 10 edges to [[_COMMUNITY_Community 53]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 13 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 101]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 110, connects to 36 communities
-- [[kvGet()]] - degree 104, connects to 35 communities
-- [[searchlayout.ts]] - degree 23, connects to 7 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
-- [[autoLens.ts]] - degree 10, connects to 4 communities
+- [[AlexMessage.tsx]] - degree 59, connects to 21 communities
+- [[streak.ts]] - degree 33, connects to 8 communities
+- [[Alex()]] - degree 12, connects to 7 communities
+- [[AlexPopup()]] - degree 16, connects to 6 communities
+- [[AlexButton()]] - degree 9, connects to 3 communities

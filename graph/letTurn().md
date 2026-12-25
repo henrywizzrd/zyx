@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 106"
+community: "Community 103"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_103
 ---
 
 # letTurn()
@@ -19,4 +19,4 @@ tags:
 - [[releasePortrait()]] - `calls` [EXTRACTED]
 - [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_103

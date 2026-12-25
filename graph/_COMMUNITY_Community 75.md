@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 75
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[OB]] - code - src/screens/onboarding/kit.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[ref_expo_font]] - concept
-- [[styles_91]] - code - src/screens/onboarding/kit.tsx
-- [[styles_92]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[waiting]] - code - src/theme/fonts.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[read()_3]] - code - src/components/LabStamp.tsx
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[sb()_9]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_27]] - code - src/data/crashReports.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,34 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 37]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 32]]
+- 14 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 101]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 16]]
 - 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 32, connects to 15 communities
-- [[kit.tsx]] - degree 39, connects to 11 communities
-- [[NeedleStep.tsx]] - degree 21, connects to 6 communities
-- [[EASE_IN_OUT]] - degree 6, connects to 4 communities
-- [[NeedleStep()]] - degree 9, connects to 3 communities
+- [[logShare.ts]] - degree 22, connects to 7 communities
+- [[deviceReport.ts]] - degree 22, connects to 6 communities
+- [[crashReports.ts]] - degree 11, connects to 5 communities
+- [[reportDevice()]] - degree 14, connects to 4 communities
+- [[ref_expo_updates]] - degree 9, connects to 4 communities

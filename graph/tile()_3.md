@@ -1,23 +1,23 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 61"
-location: "L276"
+community: "Community 51"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_51
 ---
 
 # tile()
 
 ## Connections
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[ToonTile()]] - `calls` [EXTRACTED]
-- [[dotSunk()]] - `calls` [EXTRACTED]
-- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[ToonFill()]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
+- [[fade()]] - `calls` [EXTRACTED]
+- [[go()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_51

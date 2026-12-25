@@ -1,72 +1,75 @@
 ---
 type: community
-members: 59
+members: 62
 ---
 
 # Community 19
 
-**Members:** 59 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
-- [[EightPage()]] - code - src/components/deck/pages.tsx
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[FADE]] - code - src/components/deck/DeckSheet.tsx
-- [[FADE_MAX]] - code - src/player/crossfade.ts
-- [[FADE_STEP]] - code - src/player/crossfade.ts
-- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
-- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
-- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED_MAX]] - code - src/player/fxEngine.ts
-- [[SPEED_MIN]] - code - src/player/fxEngine.ts
-- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
-- [[SPEED_STEP]] - code - src/player/fxEngine.ts
-- [[SideButton()]] - code - src/components/deck/DeckSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
-- [[Word()]] - code - src/components/deck/pages.tsx
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[apply()_1]] - code - src/player/crossfade.ts
-- [[at()_1]] - code - src/components/deck/pages.tsx
-- [[audio()]] - code - src/player/crossfade.ts
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[clean()]] - code - src/player/crossfade.ts
-- [[close()_1]] - code - src/components/deck/DeckSheet.tsx
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[emit()_1]] - code - src/player/sleepTimer.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[listeners_1]] - code - src/player/crossfade.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[phone()]] - code - src/components/deck/OutputChip.tsx
-- [[press()]] - code - src/components/deck/DeckSheet.tsx
-- [[ref_react_airplay]] - concept
-- [[rng()]] - code - src/components/kit/ToonSnow.tsx
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[show()_1]] - code - src/components/deck/DeckSheet.tsx
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[state_1]] - code - src/player/sleepTimer.ts
-- [[styles_38]] - code - src/components/deck/DeckSheet.tsx
-- [[subs_11]] - code - src/player/sleepTimer.ts
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_2]] - code - src/data/mock.ts
+- [[KeptCollection]] - code - src/data/keptCollections.ts
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[RecentItem]] - code - src/data/db.ts
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TTL]] - code - src/data/homeData.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres_1]] - code - src/data/mock.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[ids]] - code - src/data/keptCollections.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keep()_1]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mem]] - code - src/data/keptCollections.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[open()_7]] - code - src/screens/openContext.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[play()]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remember()]] - code - src/data/keptCollections.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_1]] - code - src/data/homeData.ts
+- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,36 +79,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 52]]
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 15]]
-- 12 edges to [[_COMMUNITY_Community 51]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 76]]
-- 9 edges to [[_COMMUNITY_Community 81]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 34 edges to [[_COMMUNITY_Community 1]]
+- 32 edges to [[_COMMUNITY_Community 7]]
+- 30 edges to [[_COMMUNITY_Community 9]]
+- 20 edges to [[_COMMUNITY_Community 25]]
+- 17 edges to [[_COMMUNITY_Community 18]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 45]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 10 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[DeckSheet.tsx]] - degree 88, connects to 15 communities
-- [[DeckSheet()]] - degree 46, connects to 11 communities
-- [[sleepTimer.ts]] - degree 21, connects to 6 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
-- [[crossfade.ts]] - degree 15, connects to 5 communities
+- [[lazy.ts]] - degree 41, connects to 25 communities
+- [[mock.ts]] - degree 48, connects to 24 communities
+- [[Track]] - degree 49, connects to 23 communities
+- [[musicSupported]] - degree 24, connects to 17 communities
+- [[supabase.ts]] - degree 21, connects to 17 communities

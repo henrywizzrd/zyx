@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # useT()
@@ -48,12 +48,12 @@ tags:
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[Browse()_1]] - `calls` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_4]] - `calls` [EXTRACTED]
+- [[Cell()_3]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[ChatPopup()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[CodeLyrics()]] - `calls` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodeNowPlaying()]] - `calls` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
@@ -85,6 +85,7 @@ tags:
 - [[Failed()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
+- [[Files]] - `calls` [EXTRACTED]
 - [[FindSongSheet()]] - `calls` [EXTRACTED]
 - [[FindSongSheet.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
@@ -155,7 +156,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
+- [[MyPlaylists()]] - `calls` [EXTRACTED]
 - [[NoSongs()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
@@ -206,7 +207,7 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_8]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -223,9 +224,9 @@ tags:
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
 - [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[Shelf()]] - `calls` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepOff()]] - `calls` [EXTRACTED]
@@ -277,4 +278,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

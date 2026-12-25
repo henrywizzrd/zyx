@@ -1,15 +1,17 @@
 # Progress
 
-## Where it stands (2026-12-25, 14:30)
+## Where it stands (2026-12-25, 19:20)
 
 - v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
 - `lab` is at `49036f21` (version 1.5.1; the code is that of `7e4036a9`): all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51686754523, Android and iOS. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.
-- Then `3b453e8e`, an in-app Lab update (no build): Code lyrics (`src/components/codeLyrics`), a lyrics look for every player, chosen in Settings > Player > Lyrics. Off by default. Checked in a web preview only: the curved glass runs as a Skia image filter on phones and has not been seen on one. Each closing writes a `code lyrics: … frames, …% late` line to the log; read it for the Galaxy A51 first.
+- Then three in-app Lab updates (no build): `3b453e8e` Code lyrics, `9e94b051` version, update time and commit beside the avatar on Home, `b9b9772d` the Code player (`src/screens/CodePlayer.tsx`, `src/components/codePlayer`), which replaces the Code lyrics option. Checked in a web preview only: the curved glass runs as a Skia image filter on phones and has not been seen on one. Leaving it writes a `code player: … frames, …% late` line to the log; read it for the Galaxy A51 first.
+- Stutter lines in the logs of 2026-12-25, v1.5.0, 28 Android and 22 iPhone logs: Android 5290 in 267 minutes with activity, iPhone 670 in 247. On Android 47% are the JavaScript thread and 53% the UI thread; 7% fall in the first 15 s after opening; the player has the most. Phones differ in strength, so this does not separate the framework from the hardware. The owner leans towards rewriting the Android app; not decided.
+- Supabase: cron job 4 (`rooms-cleanup`) paused on 2026-12-25 while Live is closed. Turn it on again before Live opens. The cause of the outages is not proven.
 - Not checked on a phone yet: downloading and installing the APK, opening ESign / SideStore / AltStore, installing over an older version, the song previews of the find popup.
 - Before v1.5.1 goes out: `apps.json` on `main` (its address is fixed: people's phones keep it), and a hidden `<!-- app-notes en: … vi: … -->` block in the release text.
 - Sentry has been over its quota since 2026-12-22.
 - Stable gets no over-the-air updates: Expo answers 429, the free quota of monthly updating users is used up. A fix for v1.5.0 needs a new build until the quota resets or updates move elsewhere. Lab has its own update server and is not affected.
-- Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
+- Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal, Code.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - `v1.4.1` (`994f497`) is not released; its fixes are in v1.5.0.
 - ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.

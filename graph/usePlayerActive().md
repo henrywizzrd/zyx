@@ -12,6 +12,8 @@ tags:
 # usePlayerActive()
 
 ## Connections
+- [[CodeNowPlaying()]] - `calls` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]

@@ -1,59 +1,58 @@
 ---
 type: community
-members: 46
+members: 45
 ---
 
 # Community 31
 
-**Members:** 46 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[Comment]] - code - src/data/community.ts
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[Patch]] - code - src/data/community.ts
-- [[ProfileCard]] - code - src/data/community.ts
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[ThreadComment]] - code - src/data/community.ts
-- [[UserRow]] - code - src/data/community.ts
-- [[add()_4]] - code - src/components/QrScanner.tsx
-- [[addComment()]] - code - src/data/community.ts
-- [[addReply()]] - code - src/data/community.ts
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[community.ts]] - code - src/data/community.ts
-- [[coverCache]] - code - src/data/community.ts
-- [[deleteComment()]] - code - src/data/community.ts
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchComments()]] - code - src/data/community.ts
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[like()]] - code - src/components/feed/InlineComments.tsx
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[listeners_3]] - code - src/data/community.ts
-- [[load()_1]] - code - src/components/CommentsPopup.tsx
-- [[load()_2]] - code - src/components/feed/InlineComments.tsx
-- [[load()_3]] - code - src/screens/UserScreen.tsx
-- [[nameOf()_3]] - code - src/data/community.ts
-- [[onCode()]] - code - src/components/QrScanner.tsx
-- [[patch()]] - code - src/components/feed/InlineComments.tsx
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_4]] - code - src/data/community.ts
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_1]] - code - src/components/CommentsPopup.tsx
-- [[send()_2]] - code - src/components/feed/InlineComments.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[setFollow()]] - code - src/data/community.ts
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[toggleFollow()]] - code - src/screens/UserScreen.tsx
+- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
+- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
+- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
+- [[anon]] - code
+- [[host]] - code
+- [[m_1]] - code
+- [[me_1]] - code
+- [[pl]] - code
+- [[pos]] - code
+- [[prev]] - code
+- [[public.create_room()]] - code - supabase/015_music_rooms.sql
+- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.end_room()]] - code - supabase/015_music_rooms.sql
+- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
+- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
+- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
+- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
+- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
+- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
+- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
+- [[public.room_json()]] - code - supabase/015_music_rooms.sql
+- [[public.room_members]] - code - supabase/015_music_rooms.sql
+- [[public.room_messages]] - code - supabase/015_music_rooms.sql
+- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
+- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
+- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
+- [[public.rooms]] - code - supabase/015_music_rooms.sql
+- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
+- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
+- [[r]] - code
+- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
+- [[room_members_seen]] - code - supabase/015_music_rooms.sql
+- [[room_messages_room]] - code - supabase/015_music_rooms.sql
+- [[room_messages_user]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
+- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
+- [[row_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,32 +62,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 9]]
-- 18 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 124]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[community.ts]] - degree 65, connects to 18 communities
-- [[setFollow()]] - degree 16, connects to 7 communities
-- [[sb()_4]] - degree 21, connects to 4 communities
-- [[getFollowingIds()]] - degree 10, connects to 4 communities
-- [[getMyFollowers()]] - degree 8, connects to 4 communities
+- [[anon]] - degree 7, connects to 3 communities
+- [[public.rooms]] - degree 25, connects to 2 communities
+- [[015_music_rooms.sql]] - degree 27, connects to 1 community
+- [[public.room_members]] - degree 17, connects to 1 community
+- [[public.room_messages]] - degree 12, connects to 1 community

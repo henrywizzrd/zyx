@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 26"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_26
 ---
 
 # LibraryScreen()
@@ -54,12 +54,12 @@ tags:
 - [[getMyFollowingCount()]] - `calls` [EXTRACTED]
 - [[hasDownloads()]] - `contains` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[lum()_2]] - `calls` [EXTRACTED]
+- [[lum()_1]] - `calls` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_2]] - `contains` [EXTRACTED]
+- [[open()_8]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -90,8 +90,8 @@ tags:
 - [[useDisplayFont()]] - `calls` [EXTRACTED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
 - [[useDownloads()]] - `calls` [EXTRACTED]
-- [[useFrame()]] - `calls` [EXTRACTED]
 - [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 - [[useLibrary()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useOffline()]] - `calls` [EXTRACTED]
@@ -106,4 +106,4 @@ tags:
 - [[viewIcon()]] - `contains` [EXTRACTED]
 - [[withAlpha()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L87"
+community: "Community 22"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_22
 ---
 
 # Btn
 
 ## Connections
-- [[dot-onPress()_2]] - `method` [EXTRACTED]
-- [[Popup.tsx]] - `contains` [EXTRACTED]
+- [[dot-onPress()_3]] - `method` [EXTRACTED]
+- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,17 +1,24 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 87"
-location: "L29"
+community: "Community 42"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_42
 ---
 
 # TabId
 
 ## Connections
-- [[CodeLyrics.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
+- [[DockIcons.tsx]] - `imports` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports` [EXTRACTED]
+- [[TabIcon.tsx]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports` [EXTRACTED]
+- [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_42

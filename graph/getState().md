@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 95"
+community: "Community 108"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_108
 ---
 
 # getState()
@@ -15,4 +15,4 @@ tags:
 - [[appGate.ts]] - `contains` [EXTRACTED]
 - [[useAppGate()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_108

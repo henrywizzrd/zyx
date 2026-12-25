@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/collection/globeTexture.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 102"
-location: "L37"
+community: "Community 10"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_10
 ---
 
 # f()
 
 ## Connections
-- [[hsl()]] - `contains` [EXTRACTED]
+- [[toRgb()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_10

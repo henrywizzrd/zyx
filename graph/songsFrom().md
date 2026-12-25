@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 82"
+community: "Community 11"
 location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_11
 ---
 
 # songsFrom()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[artistsOf()]] - `calls` [EXTRACTED]
 - [[getArtist()]] - `calls` [EXTRACTED]
-- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[getCollection()]] - `calls` [EXTRACTED]
 - [[lastThumb()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_11

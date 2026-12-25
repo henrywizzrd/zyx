@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 116"
-location: "L31"
+community: "Community 18"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_18
 ---
 
 # subs
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
+- [[importJob.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_18

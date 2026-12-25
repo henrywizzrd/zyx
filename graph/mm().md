@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 87"
-location: "L27"
+community: "Community 15"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_15
 ---
 
 # mm()
 
 ## Connections
-- [[CodeLyrics.tsx]] - `contains` [EXTRACTED]
+- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 - [[TimeBar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_15

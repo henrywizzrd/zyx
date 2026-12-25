@@ -1,22 +1,18 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 133"
-location: "L68"
+community: "Community 146"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_146
 ---
 
 # pick()
 
 ## Connections
-- [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[iconTile()]] - `calls` [EXTRACTED]
-- [[pickColor()]] - `calls` [EXTRACTED]
-- [[pickShape()]] - `calls` [EXTRACTED]
-- [[setAppIcon()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[selectionAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_146

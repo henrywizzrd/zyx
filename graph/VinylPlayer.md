@@ -12,7 +12,7 @@ tags:
 # VinylPlayer
 
 ## Connections
-- [[Btn()_2]] - `calls` [EXTRACTED]
+- [[Btn()_1]] - `calls` [EXTRACTED]
 - [[CloseZone()]] - `calls` [EXTRACTED]
 - [[DiscOver_1]] - `calls` [EXTRACTED]
 - [[DiscUnder]] - `calls` [EXTRACTED]

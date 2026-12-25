@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 62"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_2
 ---
 
 # vibrate.ts
@@ -32,17 +32,17 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
-- [[apply()_3]] - `contains` [EXTRACTED]
+- [[apply()_1]] - `contains` [EXTRACTED]
 - [[h()]] - `imports_from` [EXTRACTED]
 - [[impactAsync()]] - `contains` [EXTRACTED]
-- [[listeners_6]] - `contains` [EXTRACTED]
+- [[listeners_1]] - `contains` [EXTRACTED]
 - [[notificationAsync()]] - `contains` [EXTRACTED]
 - [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_async_storage_async_storage]] - `imports_from` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[selectionAsync()]] - `contains` [EXTRACTED]
 - [[setHaptics()]] - `contains` [EXTRACTED]
 - [[useHaptics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_2

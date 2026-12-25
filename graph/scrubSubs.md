@@ -2,7 +2,7 @@
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
 community: "Community 10"
-location: "L196"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED

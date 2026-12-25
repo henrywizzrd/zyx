@@ -12,7 +12,7 @@ tags:
 # LandPanel()
 
 ## Connections
-- [[Btn()_2]] - `calls` [EXTRACTED]
+- [[Btn()_1]] - `calls` [EXTRACTED]
 - [[Frost()]] - `calls` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[PlayerDots()]] - `calls` [EXTRACTED]

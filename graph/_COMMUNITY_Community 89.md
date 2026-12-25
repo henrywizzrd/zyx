@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 89
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[close()_7]] - code - src/components/RoomCoverPicker.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[label()_3]] - code - src/screens/CreateRoomScreen.tsx
-- [[pick()_8]] - code - src/components/RoomCoverPicker.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[close()_8]] - code - src/components/ReactButton.tsx
+- [[pick()_9]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,23 +37,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[CreateRoomScreen()]] - degree 29, connects to 12 communities
-- [[setBgPick()]] - degree 7, connects to 3 communities
-- [[copyIntoApp()]] - degree 4, connects to 3 communities
-- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
-- [[pickRoomFile()]] - degree 5, connects to 1 community
+- [[ReactButton.tsx]] - degree 29, connects to 9 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 4 communities
+- [[ReactButton()]] - degree 11, connects to 3 communities
+- [[ReactMenu()]] - degree 7, connects to 3 communities
+- [[ReactionGlyph()]] - degree 6, connects to 2 communities

@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 46
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[CoverTone]] - code - src/data/profile.ts
-- [[CropRect_1]] - code - src/data/profile.ts
-- [[PENDING()]] - code - src/data/profile.ts
-- [[PickResult]] - code - src/data/profile.ts
-- [[Profile]] - code - src/data/profile.ts
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SYNC_ERR()]] - code - src/data/profile.ts
-- [[TEXT_REGION]] - code - src/data/profile.ts
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[currentAccount()]] - code - src/data/auth.ts
-- [[deleteFile()]] - code - src/data/profile.ts
-- [[ensureCoverTone()]] - code - src/data/profile.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getProfile()]] - code - src/data/profile.ts
-- [[key()_1]] - code - src/data/profile.ts
-- [[measureCoverTone()]] - code - src/data/profile.ts
-- [[pickProfileImage()]] - code - src/data/profile.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[profile.ts]] - code - src/data/profile.ts
-- [[pushProfile()]] - code - src/data/profile.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[ref_expo_file_system]] - concept
-- [[ref_expo_image_manipulator]] - concept
-- [[removeProfileImage()]] - code - src/data/profile.ts
-- [[removeRemote()]] - code - src/data/profile.ts
-- [[save()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[saveCroppedCover()]] - code - src/data/profile.ts
-- [[saveImage()]] - code - src/data/profile.ts
-- [[sb()_10]] - code - src/data/profile.ts
-- [[syncProfile()]] - code - src/data/profile.ts
-- [[toRow()]] - code - src/data/profile.ts
-- [[updateProfile()]] - code - src/data/profile.ts
-- [[uploadImage()]] - code - src/data/profile.ts
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[writeLocal()]] - code - src/data/profile.ts
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/004_community.sql
+- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,51 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 17]]
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 14 edges to [[_COMMUNITY_Community 41]]
-- 12 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 44]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 142]]
+- 7 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 124]]
+- 6 edges to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[currentAccount()]] - degree 81, connects to 21 communities
-- [[profile.ts]] - degree 62, connects to 19 communities
-- [[ref_expo_file_system]] - degree 20, connects to 14 communities
-- [[pickProfileImage()]] - degree 9, connects to 4 communities
-- [[rebaseAppFile()]] - degree 8, connects to 4 communities
+- [[public.profiles]] - degree 37, connects to 5 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities

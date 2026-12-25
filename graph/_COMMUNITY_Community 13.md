@@ -1,82 +1,81 @@
 ---
 type: community
-members: 69
+members: 68
 ---
 
 # Community 13
 
-**Members:** 69 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
-- [[HEADER_H]] - code - src/components/TabHeader.tsx
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[LAYOUT_ICON]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_3]] - code - src/screens/SearchScreen.tsx
-- [[PROBES]] - code - src/data/net.ts
-- [[Pulse()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[Stagger()]] - code - src/components/Stagger.tsx
-- [[Stagger.tsx]] - code - src/components/Stagger.tsx
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[clear()]] - code - src/screens/SearchScreen.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[getOffline()]] - code - src/data/net.ts
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[go()]] - code - src/components/search/SearchDiscover.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[inflight]] - code - src/music/genreCache.ts
-- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
-- [[isOnline()]] - code - src/data/net.ts
-- [[key()]] - code - src/music/genreCache.ts
-- [[listeners]] - code - src/data/net.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
-- [[long()]] - code - src/components/search/SearchDiscover.tsx
-- [[matChip()]] - code - src/theme/skin.ts
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[mem_1]] - code - src/music/genreCache.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[norm()_1]] - code - src/screens/SearchScreen.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[openCard()]] - code - src/screens/SearchScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[play()_1]] - code - src/components/AlexBubble.tsx
-- [[play()_2]] - code - src/screens/SearchScreen.tsx
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[renderTop()]] - code - src/screens/SearchScreen.tsx
-- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[schedule()]] - code - src/data/net.ts
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[set()_2]] - code - src/data/net.ts
-- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
-- [[styles_34]] - code - src/screens/GenreScreen.tsx
-- [[styles_35]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[useBackOnline()]] - code - src/data/net.ts
-- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
-- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[AG]] - code - src/components/Glass.tsx
+- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
+- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
+- [[FrostFill()]] - code - src/components/kit/FrostFill.tsx
+- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassFill()]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[LENS]] - code - src/components/glass/materials.ts
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[PressScaleCtx]] - code - src/components/pressScale.ts
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
+- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
+- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[TOON_SINK]] - code - src/components/pressScale.ts
+- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[actionsEl()]] - code - src/screens/ArtistScreen.tsx
+- [[alpha()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[circle()]] - code - src/screens/AlexScreen.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[hasIosDockGlass]] - code - src/components/Glass.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[isLightBg()]] - code - src/theme/accents.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/ZyxDock.tsx
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[pressScale.ts]] - code - src/components/pressScale.ts
+- [[ref_expo_glass_effect]] - concept
+- [[rimShadow()]] - code - src/components/glass/materials.ts
+- [[rng()]] - code - src/components/kit/ToonSnow.tsx
+- [[skinMode]] - code - src/theme/skin.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_27]] - code - src/components/kit/LibrarySwitch.tsx
+- [[styles_28]] - code - src/components/kit/ToonSnow.tsx
+- [[tile()_1]] - code - src/screens/HomeScreen.tsx
+- [[tile()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
+- [[widthOf()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,50 +85,69 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 8]]
-- 32 edges to [[_COMMUNITY_Community 2]]
-- 26 edges to [[_COMMUNITY_Community 29]]
-- 20 edges to [[_COMMUNITY_Community 5]]
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 34]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 49]]
-- 11 edges to [[_COMMUNITY_Community 69]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 67]]
-- 10 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 90]]
+- 112 edges to [[_COMMUNITY_Community 0]]
+- 47 edges to [[_COMMUNITY_Community 6]]
+- 36 edges to [[_COMMUNITY_Community 14]]
+- 29 edges to [[_COMMUNITY_Community 37]]
+- 28 edges to [[_COMMUNITY_Community 2]]
+- 24 edges to [[_COMMUNITY_Community 22]]
+- 19 edges to [[_COMMUNITY_Community 26]]
+- 19 edges to [[_COMMUNITY_Community 23]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 15 edges to [[_COMMUNITY_Community 27]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 79]]
+- 11 edges to [[_COMMUNITY_Community 48]]
+- 10 edges to [[_COMMUNITY_Community 56]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 64]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 141, connects to 32 communities
-- [[SearchScreen()]] - degree 65, connects to 17 communities
-- [[ytmusic()]] - degree 54, connects to 14 communities
-- [[GenreScreen.tsx]] - degree 48, connects to 14 communities
-- [[net.ts]] - degree 26, connects to 11 communities
+- [[Glass.tsx]] - degree 114, connects to 34 communities
+- [[skinMode]] - degree 55, connects to 31 communities
+- [[FrostFill.tsx]] - degree 55, connects to 20 communities
+- [[FrostFill()]] - degree 77, connects to 19 communities
+- [[GlassFill()]] - degree 76, connects to 18 communities

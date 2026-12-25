@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/tabFade.ts"
 type: "code"
-community: "Community 47"
+community: "Community 109"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_109
 ---
 
 # TabFadeCtx
@@ -18,4 +18,4 @@ tags:
 - [[fxClock.ts]] - `imports` [EXTRACTED]
 - [[tabFade.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_109

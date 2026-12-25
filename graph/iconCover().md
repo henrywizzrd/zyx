@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 38"
-location: "L292"
+community: "Community 1"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_1
 ---
 
 # iconCover()
 
 ## Connections
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()]] - `contains` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[popThumb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_1

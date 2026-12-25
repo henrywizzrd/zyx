@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 49"
-location: "L704"
+community: "Community 28"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_28
 ---
 
 # open()
 
 ## Connections
-- [[usePicksModel()]] - `contains` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 89"
-location: "L118"
+community: "Community 51"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_51
 ---
 
 # close()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[go()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_51

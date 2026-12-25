@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AnimatedSvgCircle]] - `contains` [EXTRACTED]
 - [[AnimatedSvgPath]] - `contains` [EXTRACTED]
-- [[Btn()_2]] - `contains` [EXTRACTED]
+- [[Btn()_1]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverGradient]] - `imports` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[discImageCached()]] - `imports` [EXTRACTED]
 - [[discOpen]] - `contains` [EXTRACTED]
 - [[discPad]] - `imports` [EXTRACTED]
-- [[fmt()_4]] - `contains` [EXTRACTED]
+- [[fmt()_3]] - `contains` [EXTRACTED]
 - [[fromColor()]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[labelAt()]] - `contains` [EXTRACTED]

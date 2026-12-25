@@ -1,20 +1,20 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 89"
-location: "L123"
+community: "Community 74"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_74
 ---
 
 # pick()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[close()_7]] - `calls` [EXTRACTED]
-- [[fromFile()]] - `calls` [EXTRACTED]
-- [[fromPhone()]] - `calls` [EXTRACTED]
+- [[isOver()]] - `calls` [EXTRACTED]
+- [[targetAnchor()]] - `calls` [EXTRACTED]
+- [[targetPosition()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_74

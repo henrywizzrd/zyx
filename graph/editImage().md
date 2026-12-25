@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 103"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_103
 ---
 
 # editImage()
@@ -15,6 +15,6 @@ tags:
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
 - [[run()]] - `contains` [EXTRACTED]
-- [[sheet()_1]] - `calls` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_103

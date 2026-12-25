@@ -1,21 +1,19 @@
 ---
-source_file: "src/data/backup.ts"
+source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 23"
-location: "L14"
+community: "Community 35"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_35
 ---
 
 # sb()
 
 ## Connections
-- [[backup.ts]] - `contains` [EXTRACTED]
-- [[restore()]] - `calls` [EXTRACTED]
-- [[restoreShared()]] - `calls` [EXTRACTED]
+- [[donations.ts]] - `contains` [EXTRACTED]
+- [[fetchFunding()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[upload()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_35

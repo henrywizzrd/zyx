@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 54"
+community: "Community 59"
 location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_59
 ---
 
 # versionOf()
 
 ## Connections
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[score()_2]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_59

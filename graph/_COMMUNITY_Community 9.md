@@ -1,87 +1,86 @@
 ---
 type: community
-members: 74
+members: 73
 ---
 
 # Community 9
 
-**Members:** 74 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
-- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
-- [[EASE_OUT]] - code - src/theme/motion.ts
-- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
-- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Image()]] - code - src/components/kit/Img.tsx
-- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
-- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[Look_3]] - code - src/components/TicketPost.tsx
-- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
-- [[MaskedView_12]] - code - src/screens/UserScreen.tsx
-- [[NeedAccount]] - code - src/data/community.ts
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[Post]] - code - src/data/social.ts
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[cache_7]] - code - src/components/feed/InlineComments.tsx
-- [[close()_8]] - code - src/components/CommentsPopup.tsx
-- [[cover()_3]] - code - src/screens/UserScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[mono()_1]] - code - src/theme/skin.ts
-- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[popMode]] - code - src/theme/pop.ts
-- [[pulse()_3]] - code - src/components/TicketPost.tsx
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[row()_9]] - code - src/components/feed/InlineComments.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[styles_100]] - code - src/components/CommentsPopup.tsx
-- [[styles_101]] - code - src/components/feed/InlineComments.tsx
-- [[styles_102]] - code - src/components/feed/LoopPost.tsx
-- [[styles_103]] - code - src/components/PostCard.tsx
-- [[styles_104]] - code - src/components/RoomsPanel.tsx
-- [[styles_105]] - code - src/components/TicketPost.tsx
-- [[styles_106]] - code - src/screens/NotificationsScreen.tsx
-- [[timeAgo()]] - code - src/data/social.ts
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[dot-run()_3]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[Batch]] - code - src/data/downloads.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
+- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
+- [[DotMark()]] - code - src/components/kit/DotMark.tsx
+- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[Handlers]] - code - src/screens/CollectionScreen.tsx
+- [[Info]] - code - src/screens/CollectionScreen.tsx
+- [[MaskedView_12]] - code - src/components/FadeBottom.tsx
+- [[Quick()_1]] - code - src/components/ActionSheet.tsx
+- [[Row_1]] - code - src/screens/CollectionScreen.tsx
+- [[RowDots()]] - code - src/components/MoreDots.tsx
+- [[SongRow]] - code - src/screens/CollectionScreen.tsx
+- [[Translate]] - code - src/i18n/index.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_2]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
+- [[fs()_2]] - code - src/data/downloads.ts
+- [[fs()_3]] - code - src/data/rangeDownload.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()_1]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_8]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
+- [[popRow()]] - code - src/theme/pop.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[quick()]] - code - src/components/ActionSheet.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[roundGlass()_1]] - code - src/screens/CollectionScreen.tsx
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[styles_105]] - code - src/screens/CollectionScreen.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -91,61 +90,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 93 edges to [[_COMMUNITY_Community 2]]
-- 68 edges to [[_COMMUNITY_Community 1]]
-- 45 edges to [[_COMMUNITY_Community 31]]
-- 43 edges to [[_COMMUNITY_Community 0]]
-- 42 edges to [[_COMMUNITY_Community 4]]
-- 41 edges to [[_COMMUNITY_Community 5]]
-- 32 edges to [[_COMMUNITY_Community 12]]
-- 26 edges to [[_COMMUNITY_Community 8]]
-- 23 edges to [[_COMMUNITY_Community 28]]
-- 20 edges to [[_COMMUNITY_Community 3]]
-- 14 edges to [[_COMMUNITY_Community 17]]
-- 12 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 69]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 9 edges to [[_COMMUNITY_Community 21]]
-- 9 edges to [[_COMMUNITY_Community 44]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 30 edges to [[_COMMUNITY_Community 19]]
+- 30 edges to [[_COMMUNITY_Community 0]]
+- 30 edges to [[_COMMUNITY_Community 4]]
+- 19 edges to [[_COMMUNITY_Community 14]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 12 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_Community 66]]
+- 10 edges to [[_COMMUNITY_Community 55]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 103]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 101]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 70, connects to 22 communities
-- [[LoopPost.tsx]] - degree 71, connects to 21 communities
-- [[NotificationsScreen.tsx]] - degree 66, connects to 20 communities
-- [[popMode]] - degree 51, connects to 20 communities
-- [[PostCard.tsx]] - degree 68, connects to 16 communities
+- [[CollectionScreen.tsx]] - degree 149, connects to 36 communities
+- [[CollectionScreen()]] - degree 71, connects to 20 communities
+- [[useSongMenu.ts]] - degree 23, connects to 14 communities
+- [[downloads.ts]] - degree 57, connects to 12 communities
+- [[useSongMenu()]] - degree 22, connects to 9 communities

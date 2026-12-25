@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_21
 ---
 
 # FireplacePlayer.tsx
@@ -21,7 +21,7 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Door()]] - `contains` [EXTRACTED]
-- [[FACE()_1]] - `contains` [EXTRACTED]
+- [[FACE()]] - `contains` [EXTRACTED]
 - [[FB]] - `contains` [EXTRACTED]
 - [[FLAME]] - `contains` [EXTRACTED]
 - [[FRONT]] - `contains` [EXTRACTED]
@@ -77,11 +77,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[store.ts]] - `imports_from` [EXTRACTED]
-- [[styles_50]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[tear()]] - `contains` [EXTRACTED]
-- [[useCodeChosen()]] - `imports` [EXTRACTED]
-- [[useCodeLyrics()]] - `imports` [EXTRACTED]
 - [[useLyrics()]] - `imports` [EXTRACTED]
 - [[useNow()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
@@ -90,4 +87,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_21

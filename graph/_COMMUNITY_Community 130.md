@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_6]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_3]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[show()_1]] - code - src/components/glass/Lens.tsx
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[Lens.tsx]] - degree 20, connects to 7 communities
+- [[useGlassLayer()]] - degree 4, connects to 2 communities
+- [[Lens()]] - degree 6, connects to 1 community
+- [[useGlassScroll()]] - degree 3, connects to 1 community
+- [[LENS_PEAK]] - degree 2, connects to 1 community

@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_6]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_3]] - code - src/debug/bench.ts
-- [[styles_77]] - code - src/debug/FpsMeter.tsx
-- [[subs_24]] - code - src/debug/bench.ts
-- [[subs_25]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
+- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[LENS_1]] - code - src/components/AppleDock.tsx
+- [[MiniLine()]] - code - src/components/AppleDock.tsx
+- [[SNAP_2]] - code - src/components/AppleDock.tsx
+- [[SQUISH_2]] - code - src/components/AppleDock.tsx
+- [[Tab_3]] - code - src/components/AppleDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[pick()_7]] - code - src/components/AppleDock.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[solidChrome()]] - code - src/theme/skin.ts
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[styles_81]] - code - src/components/AppleDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[toonSky()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,25 +49,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 47]]
+- 18 edges to [[_COMMUNITY_Community 42]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 10 communities
-- [[bench.ts]] - degree 26, connects to 7 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 6 communities
-- [[runBench()]] - degree 8, connects to 2 communities
-- [[setPerfFlag()]] - degree 5, connects to 2 communities
+- [[AppleDock.tsx]] - degree 72, connects to 20 communities
+- [[AppleDock()]] - degree 34, connects to 12 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[BackdropBlur.tsx]] - degree 11, connects to 7 communities
+- [[solidChrome()]] - degree 11, connects to 6 communities

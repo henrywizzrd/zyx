@@ -1,22 +1,21 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 62"
-location: "L83"
+community: "Community 112"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_112
 ---
 
 # join()
 
 ## Connections
-- [[LiveTabScreen()]] - `contains` [EXTRACTED]
-- [[askCode()]] - `calls` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
-- [[open()_12]] - `calls` [EXTRACTED]
+- [[open()_5]] - `calls` [EXTRACTED]
+- [[row()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 87"
-location: "L25"
+community: "Community 79"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_79
 ---
 
 # EASE
 
 ## Connections
-- [[CodeLyrics.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_79

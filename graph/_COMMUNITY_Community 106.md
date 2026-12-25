@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 106
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[apply()]] - code - src/nav/upright.ts
-- [[held]] - code - src/nav/upright.ts
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[keepUpright()]] - code - src/nav/upright.ts
-- [[letTurn()]] - code - src/nav/upright.ts
-- [[pick()]] - code - src/screens/EditProfileScreen.tsx
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[ref_expo_screen_orientation]] - concept
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[run()]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[upright.ts]] - code - src/nav/upright.ts
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[images.ts]] - degree 15, connects to 6 communities
-- [[pickSquareImage()]] - degree 8, connects to 3 communities
-- [[saveToApp()]] - degree 5, connects to 3 communities
-- [[releasePortrait()]] - degree 9, connects to 2 communities
-- [[holdPortrait()]] - degree 7, connects to 2 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports` [EXTRACTED]
 - [[setShown()]] - `calls` [EXTRACTED]
 - [[useSoundSheet()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 77"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_64
 ---
 
 # blurLevel.ts
@@ -31,16 +31,16 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[levelOf()]] - `contains` [EXTRACTED]
-- [[load()_5]] - `contains` [EXTRACTED]
+- [[load()_4]] - `contains` [EXTRACTED]
 - [[nextBlur()]] - `contains` [EXTRACTED]
 - [[noteBlurMotion()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[save()_3]] - `contains` [EXTRACTED]
 - [[setBlurPick()]] - `contains` [EXTRACTED]
-- [[subs_30]] - `contains` [EXTRACTED]
-- [[subscribe()_3]] - `contains` [EXTRACTED]
+- [[subs_25]] - `contains` [EXTRACTED]
+- [[subscribe()_6]] - `contains` [EXTRACTED]
 - [[useBlurLevel()]] - `contains` [EXTRACTED]
 - [[useBlurPick()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_64

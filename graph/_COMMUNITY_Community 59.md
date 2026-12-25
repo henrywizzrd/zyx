@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 59
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_2]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_6]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[fireDoor]] - code - src/components/PlayerTransition.tsx
-- [[fireSolo]] - code - src/components/PlayerTransition.tsx
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[styles_79]] - code - src/components/PlayerTransition.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hex()_1]] - code - src/music/spotifyImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[norm()]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()_2]] - code - src/music/spotifyImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,31 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 101]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 71, connects to 21 communities
-- [[PlayerTransition()]] - degree 20, connects to 9 communities
-- [[lightOpen.ts]] - degree 9, connects to 3 communities
-- [[useHeavyReady()]] - degree 5, connects to 3 communities
-- [[LIGHT_OPEN]] - degree 5, connects to 3 communities
+- [[spotifyImport.ts]] - degree 52, connects to 10 communities
+- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
+- [[clientToken()]] - degree 6, connects to 3 communities
+- [[webInfo()]] - degree 6, connects to 3 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 2 communities

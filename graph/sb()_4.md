@@ -1,37 +1,23 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 31"
-location: "L7"
+community: "Community 39"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_39
 ---
 
 # sb()
 
 ## Connections
-- [[addComment()]] - `calls` [EXTRACTED]
-- [[addReply()]] - `calls` [EXTRACTED]
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[deleteComment()]] - `calls` [EXTRACTED]
-- [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
-- [[findByCode()]] - `calls` [EXTRACTED]
-- [[findSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
-- [[setCommentLike()]] - `calls` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
-- [[setLike()]] - `calls` [EXTRACTED]
-- [[setRepost()]] - `calls` [EXTRACTED]
-- [[sharedPlaylistCover()]] - `calls` [EXTRACTED]
+- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[ask()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[useIsAdmin()]] - `calls` [EXTRACTED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_39

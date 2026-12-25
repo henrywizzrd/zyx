@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 18"
+community: "Community 16"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # put()
@@ -16,11 +16,11 @@ tags:
 - [[cancelDownload()]] - `calls` [EXTRACTED]
 - [[checkUpdate()]] - `calls` [EXTRACTED]
 - [[downloadApk()]] - `calls` [EXTRACTED]
-- [[get()]] - `calls` [EXTRACTED]
+- [[get()_1]] - `calls` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[later()]] - `calls` [EXTRACTED]
 - [[openInstaller()]] - `calls` [EXTRACTED]
 - [[setInstaller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_16

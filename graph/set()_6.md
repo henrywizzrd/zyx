@@ -1,17 +1,20 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 56"
-location: "L24"
+community: "Community 66"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_66
 ---
 
 # set()
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_66

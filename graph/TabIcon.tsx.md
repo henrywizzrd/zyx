@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabIcon.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_42
 ---
 
 # TabIcon.tsx
@@ -17,7 +17,7 @@ tags:
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[ICONS_1]] - `imports` [EXTRACTED]
 - [[TabIcon()]] - `contains` [EXTRACTED]
-- [[TabId]] - `imports` [EXTRACTED]
+- [[TabId_1]] - `imports` [EXTRACTED]
 - [[VinylIcon()]] - `contains` [EXTRACTED]
 - [[circle()_1]] - `contains` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_42

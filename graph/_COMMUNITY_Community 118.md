@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 118
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcode_ttf]] - concept
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[assert]] - code - scripts/test/import-missing.test.js
+- [[fill()]] - code - scripts/test/import-missing.test.js
+- [[fs_4]] - code - scripts/test/import-missing.test.js
+- [[has()]] - code - scripts/test/import-missing.test.js
+- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
+- [[mod]] - code - scripts/test/import-missing.test.js
+- [[path_1]] - code - scripts/test/import-missing.test.js
+- [[pure]] - code - scripts/test/import-missing.test.js
+- [[ref_node_assert]] - concept
+- [[src_1]] - code - scripts/test/import-missing.test.js
+- [[test]] - code - scripts/test/import-missing.test.js
+- [[ts]] - code - scripts/test/import-missing.test.js
+- [[want()]] - code - scripts/test/import-missing.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 13, connects to 2 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
-- [[ref_assets_fonts_zyxcode_ttf]] - degree 2, connects to 1 community
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community
+- [[import-missing.test.js]] - degree 16, connects to 3 communities
+- [[ref_node_assert]] - degree 3, connects to 2 communities

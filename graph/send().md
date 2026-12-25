@@ -1,22 +1,19 @@
 ---
-source_file: "src/data/blackbox.ts"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 11"
-location: "L50"
+community: "Community 126"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_126
 ---
 
 # send()
 
 ## Connections
-- [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
-- [[blackbox.ts]] - `contains` [EXTRACTED]
-- [[logToText()]] - `calls` [EXTRACTED]
-- [[reportPreviousRun()]] - `calls` [EXTRACTED]
-- [[scrubLog()]] - `calls` [EXTRACTED]
-- [[skipReport()]] - `calls` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
+- [[addComment()]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_126

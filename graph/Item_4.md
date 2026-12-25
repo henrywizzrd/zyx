@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/mock.ts"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 29"
-location: "L1"
+community: "Community 4"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_4
 ---
 
 # Item
 
 ## Connections
-- [[mock.ts]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_4

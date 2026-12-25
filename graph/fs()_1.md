@@ -1,22 +1,20 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 18"
-location: "L188"
+community: "Community 17"
+location: "L745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_17
 ---
 
 # fs()
 
 ## Connections
-- [[apkFile()]] - `calls` [EXTRACTED]
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[cleanUp()]] - `calls` [EXTRACTED]
-- [[downloadApk()]] - `calls` [EXTRACTED]
-- [[is32()]] - `calls` [EXTRACTED]
+- [[cacheDir()]] - `calls` [EXTRACTED]
+- [[fileFor()]] - `calls` [EXTRACTED]
+- [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 15"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_17
 ---
 
 # fxEngine.ts
@@ -15,7 +15,7 @@ tags:
 - [[Api]] - `contains` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Buf]] - `contains` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeStage.tsx]] - `imports_from` [EXTRACTED]
 - [[Ctx_3]] - `contains` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -88,7 +88,7 @@ tags:
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
-- [[fs()]] - `contains` [EXTRACTED]
+- [[fs()_1]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
@@ -104,7 +104,7 @@ tags:
 - [[hall]] - `contains` [EXTRACTED]
 - [[hallListeners]] - `contains` [EXTRACTED]
 - [[heard()]] - `contains` [EXTRACTED]
-- [[hold()_1]] - `contains` [EXTRACTED]
+- [[hold()]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
@@ -157,7 +157,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()]] - `contains` [EXTRACTED]
+- [[sync()_1]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -168,4 +168,4 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_17

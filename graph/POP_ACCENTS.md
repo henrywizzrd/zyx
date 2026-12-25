@@ -23,7 +23,6 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
-- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]

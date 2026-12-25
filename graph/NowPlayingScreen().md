@@ -1,34 +1,31 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L383"
+community: "Community 5"
+location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_5
 ---
 
 # NowPlayingScreen()
 
 ## Connections
-- [[CodeLyrics()]] - `calls` [EXTRACTED]
 - [[LookCard]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[choose()]] - `contains` [EXTRACTED]
 - [[crumb()]] - `calls` [EXTRACTED]
-- [[finish()_4]] - `contains` [EXTRACTED]
-- [[go()_3]] - `contains` [EXTRACTED]
+- [[finish()_2]] - `contains` [EXTRACTED]
+- [[go()_1]] - `contains` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[keepUpright()]] - `calls` [EXTRACTED]
 - [[letTurn()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[lookOf()]] - `calls` [EXTRACTED]
-- [[setCodeLyrics()]] - `calls` [EXTRACTED]
-- [[settle()_2]] - `contains` [EXTRACTED]
+- [[settle()_3]] - `contains` [EXTRACTED]
 - [[turns()]] - `calls` [EXTRACTED]
-- [[useCodeLyricsOpen()]] - `calls` [EXTRACTED]
 - [[usePlayerTransition()]] - `calls` [EXTRACTED]
 - [[useQueueOpen()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
@@ -36,4 +33,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,25 +1,17 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 105"
-location: "L67"
+community: "Community 15"
+location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_15
 ---
 
 # read()
 
 ## Connections
-- [[addToCollection()]] - `calls` [EXTRACTED]
-- [[collection.ts]] - `contains` [EXTRACTED]
-- [[collectionCount()]] - `calls` [EXTRACTED]
-- [[collectionHas()]] - `calls` [EXTRACTED]
-- [[getCollection()]] - `calls` [EXTRACTED]
-- [[kvGet()]] - `calls` [EXTRACTED]
-- [[removeFromCollection()]] - `calls` [EXTRACTED]
-- [[swapPlaces()]] - `calls` [EXTRACTED]
-- [[useCollection()]] - `indirect_call` [INFERRED]
+- [[TimeBar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_15

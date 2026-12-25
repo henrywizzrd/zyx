@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 39"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_39
 ---
 
 # Group()
@@ -25,8 +25,6 @@ tags:
 - [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ImportScreen()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
-- [[PlayerLookScreen()]] - `calls` [EXTRACTED]
-- [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
 - [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
@@ -42,4 +40,4 @@ tags:
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_39

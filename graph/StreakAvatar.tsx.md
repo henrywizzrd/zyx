@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_37
 ---
 
 # StreakAvatar.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BORDER_COLORS]] - `contains` [EXTRACTED]
 - [[BorderId]] - `imports` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Count()]] - `imports` [EXTRACTED]
+- [[Count()_1]] - `imports` [EXTRACTED]
 - [[Count.tsx]] - `imports_from` [EXTRACTED]
 - [[DOT_RED()]] - `imports` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
@@ -49,12 +49,12 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[startNotificationWatch()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_26]] - `contains` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[styles_63]] - `contains` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_37

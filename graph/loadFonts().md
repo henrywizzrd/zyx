@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 118"
+community: "Community 21"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_21
 ---
 
 # loadFonts()
@@ -26,4 +26,4 @@ tags:
 - [[ref_assets_fonts_zyxtoon_black_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxtoon_bold_ttf]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_21

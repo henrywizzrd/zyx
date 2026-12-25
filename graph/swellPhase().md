@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 25"
+community: "Community 38"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_38
 ---
 
 # swellPhase()
@@ -16,4 +16,4 @@ tags:
 - [[Letter()]] - `calls` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_38

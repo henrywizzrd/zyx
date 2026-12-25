@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[at()]] - code - src/screens/FramePlayer.tsx
-- [[css()]] - code - src/screens/FramePlayer.tsx
-- [[f()_3]] - code - src/screens/FramePlayer.tsx
-- [[lum()_1]] - code - src/screens/FramePlayer.tsx
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
-- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[ref_expo_font]] - concept
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +25,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[sceneOf()]] - degree 6, connects to 1 community
-- [[css()]] - degree 4, connects to 1 community
-- [[tame()]] - degree 4, connects to 1 community
-- [[toRgb()_1]] - degree 4, connects to 1 community
-- [[lum()_1]] - degree 3, connects to 1 community
+- [[fonts.ts]] - degree 32, connects to 15 communities
+- [[fontsLoaded()]] - degree 9, connects to 6 communities
+- [[DISPLAY_FONT]] - degree 2, connects to 1 community

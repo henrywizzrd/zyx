@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 1"
-location: "L246"
+community: "Community 15"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_15
 ---
 
 # row()
 
 ## Connections
-- [[Cover()_1]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[cells()]] - `calls` [EXTRACTED]
+- [[writeCode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 113
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[assert]] - code - scripts/test/import-missing.test.js
-- [[fill()]] - code - scripts/test/import-missing.test.js
-- [[fs_4]] - code - scripts/test/import-missing.test.js
-- [[has()]] - code - scripts/test/import-missing.test.js
-- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
-- [[mod]] - code - scripts/test/import-missing.test.js
-- [[path_1]] - code - scripts/test/import-missing.test.js
-- [[pure]] - code - scripts/test/import-missing.test.js
-- [[ref_node_assert]] - concept
-- [[src_1]] - code - scripts/test/import-missing.test.js
-- [[test]] - code - scripts/test/import-missing.test.js
-- [[ts]] - code - scripts/test/import-missing.test.js
-- [[want()]] - code - scripts/test/import-missing.test.js
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[import-missing.test.js]] - degree 16, connects to 3 communities
-- [[ref_node_assert]] - degree 3, connects to 2 communities
+- [[touchWatch.ts]] - degree 22, connects to 7 communities
+- [[whenHandsOff()]] - degree 5, connects to 2 communities
+- [[afterWindow()]] - degree 4, connects to 1 community
+- [[look()_1]] - degree 3, connects to 1 community

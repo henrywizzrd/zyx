@@ -1,20 +1,18 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 54"
-location: "L417"
+community: "Community 84"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_84
 ---
 
 # norm()
 
 ## Connections
-- [[core()]] - `calls` [EXTRACTED]
-- [[score()_2]] - `calls` [EXTRACTED]
-- [[spotifyImport.ts]] - `contains` [EXTRACTED]
-- [[versionOf()]] - `calls` [EXTRACTED]
+- [[zing.ts]] - `contains` [EXTRACTED]
+- [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_84

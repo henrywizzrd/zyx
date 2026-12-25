@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 46"
+community: "Community 50"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_50
 ---
 
 # ref_expo_image_manipulator
@@ -15,4 +15,4 @@ tags:
 - [[measureCoverTone()]] - `imports_from` [EXTRACTED]
 - [[saveCroppedCover()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_46
+#graphify/concept #graphify/EXTRACTED #community/Community_50

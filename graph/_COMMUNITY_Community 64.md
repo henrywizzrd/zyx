@@ -8,35 +8,35 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[Data_1]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_3]] - code - src/components/SpaceLyrics.tsx
-- [[cache_5]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight_2]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[rnd()_1]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[Props_5]] - code - src/components/kit/Blur.tsx
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[load()_4]] - code - src/components/glass/blurLevel.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[save()_3]] - code - src/components/glass/blurLevel.ts
+- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[subs_25]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_6]] - code - src/components/glass/blurLevel.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,27 +46,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 11 communities
-- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
-- [[fetchLyrics()]] - degree 9, connects to 3 communities
-- [[SpaceLyrics()]] - degree 13, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 1 community
+- [[Blur.tsx]] - degree 23, connects to 13 communities
+- [[blurLevel.ts]] - degree 30, connects to 6 communities
+- [[HazeFill.tsx]] - degree 16, connects to 5 communities
+- [[noteBlurMotion()]] - degree 7, connects to 2 communities
+- [[blurTarget.ts]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 44"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_44
 ---
 
 # ShelfHandle
@@ -16,4 +16,4 @@ tags:
 - [[LookShelf.tsx]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_44

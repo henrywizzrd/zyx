@@ -2,7 +2,7 @@
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
 community: "Community 10"
-location: "L98"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,14 +20,13 @@ tags:
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Timeline]] - `calls` [EXTRACTED]
-- [[Volume]] - `calls` [EXTRACTED]
+- [[Volume_1]] - `calls` [EXTRACTED]
 - [[controls()]] - `contains` [EXTRACTED]
 - [[gap()]] - `contains` [EXTRACTED]
-- [[icon()]] - `contains` [EXTRACTED]
+- [[icon()_1]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[picture()]] - `contains` [EXTRACTED]
-- [[useCodeLyrics()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useGrayCover()]] - `calls` [EXTRACTED]

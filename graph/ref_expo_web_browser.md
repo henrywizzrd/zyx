@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 33"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_60
 ---
 
 # ref_expo_web_browser
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[signInWithGoogle()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_60

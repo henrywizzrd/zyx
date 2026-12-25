@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
 community: "Community 0"
-location: "L209"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

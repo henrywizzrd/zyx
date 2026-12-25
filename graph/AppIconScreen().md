@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 133"
+community: "Community 3"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_3
 ---
 
 # AppIconScreen()
@@ -20,9 +20,9 @@ tags:
 - [[appIconPending()]] - `calls` [EXTRACTED]
 - [[currentAppIcon()]] - `calls` [EXTRACTED]
 - [[iconTile()]] - `contains` [EXTRACTED]
-- [[nameOf()_1]] - `contains` [EXTRACTED]
+- [[nameOf()_2]] - `contains` [EXTRACTED]
 - [[parseWordIcon()]] - `calls` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()_4]] - `contains` [EXTRACTED]
 - [[pickColor()]] - `contains` [EXTRACTED]
 - [[pickShape()]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wordIconId()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_3

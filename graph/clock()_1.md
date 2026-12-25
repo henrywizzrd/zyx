@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/SleepRuler.tsx"
+source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 51"
-location: "L30"
+community: "Community 30"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_30
 ---
 
 # clock()
 
 ## Connections
-- [[SleepBody()]] - `calls` [EXTRACTED]
-- [[SleepRuler.tsx]] - `contains` [EXTRACTED]
+- [[FindSongSheet()]] - `calls` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_30

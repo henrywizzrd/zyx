@@ -12,6 +12,6 @@ tags:
 # .out()
 
 ## Connections
-- [[squish()_2]] - `method` [EXTRACTED]
+- [[squish()_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

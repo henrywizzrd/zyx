@@ -1,83 +1,85 @@
 ---
 type: community
-members: 70
+members: 72
 ---
 
 # Community 12
 
-**Members:** 70 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexButton()]] - code - src/components/AlexMessage.tsx
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[BorderId]] - code - src/data/streak.ts
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[Count()]] - code - src/components/Count.tsx
-- [[Count.tsx]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
-- [[SLIDE]] - code - src/nav/SwipeBack.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[card()]] - code - src/screens/StatsScreen.tsx
-- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[close()]] - code - src/components/AlexMessage.tsx
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()]] - code - src/components/AlexMessage.tsx
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[play()]] - code - src/components/AlexMessage.tsx
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[rise()]] - code - src/components/Count.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[styles_25]] - code - src/components/AlexMessage.tsx
-- [[styles_26]] - code - src/components/StreakAvatar.tsx
-- [[styles_27]] - code - src/nav/SwipeBack.tsx
-- [[styles_28]] - code - src/screens/AlexScreen.tsx
-- [[styles_29]] - code - src/screens/BordersScreen.tsx
-- [[styles_30]] - code - src/screens/EditProfileScreen.tsx
-- [[styles_31]] - code - src/screens/StatsScreen.tsx
-- [[subs_7]] - code - src/components/AlexMessage.tsx
-- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
-- [[useFrame()_1]] - code - src/data/frames.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useNav()]] - code - src/nav/Nav.tsx
-- [[useProfile()]] - code - src/data/profile.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
+- [[Avatar()]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[Field()]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin_1]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[num()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state_1]] - code - src/screens/WrapScreen.tsx
+- [[subs_3]] - code - src/screens/WrapScreen.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,66 +89,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 68 edges to [[_COMMUNITY_Community 2]]
-- 55 edges to [[_COMMUNITY_Community 1]]
-- 52 edges to [[_COMMUNITY_Community 5]]
-- 50 edges to [[_COMMUNITY_Community 0]]
-- 32 edges to [[_COMMUNITY_Community 9]]
-- 27 edges to [[_COMMUNITY_Community 8]]
-- 22 edges to [[_COMMUNITY_Community 65]]
-- 18 edges to [[_COMMUNITY_Community 47]]
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 16 edges to [[_COMMUNITY_Community 3]]
-- 15 edges to [[_COMMUNITY_Community 46]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 11 edges to [[_COMMUNITY_Community 58]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 38]]
-- 9 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 8 edges to [[_COMMUNITY_Community 85]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 81]]
+- 11 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[useNav()]] - degree 95, connects to 23 communities
-- [[SwipeBack.tsx]] - degree 59, connects to 23 communities
-- [[EditProfileScreen.tsx]] - degree 67, connects to 19 communities
-- [[AlexMessage.tsx]] - degree 59, connects to 19 communities
-- [[StreakAvatar.tsx]] - degree 44, connects to 16 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 18 communities
+- [[D()]] - degree 20, connects to 3 communities
+- [[Cabin()]] - degree 28, connects to 2 communities
+- [[Story()]] - degree 14, connects to 2 communities
+- [[Boarding()]] - degree 20, connects to 1 community

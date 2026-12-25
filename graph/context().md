@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 35"
+community: "Community 29"
 location: "L846"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_29
 ---
 
 # context()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[applyEq()]] - `calls` [EXTRACTED]
 - [[applyMode()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 - [[buildEq()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[lib()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_29

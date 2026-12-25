@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 105
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[CollectionList]] - code - src/data/collection.ts
-- [[CollectionSong]] - code - src/data/collection.ts
-- [[add()]] - code - src/screens/MyCollectionScreen.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[buildPlaces()]] - code - src/data/collection.ts
-- [[collection.ts]] - code - src/data/collection.ts
-- [[collectionCount()]] - code - src/data/collection.ts
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[getCollection()]] - code - src/data/collection.ts
-- [[read()]] - code - src/data/collection.ts
-- [[removeFromCollection()]] - code - src/data/collection.ts
-- [[rnd()]] - code - src/data/collection.ts
-- [[subs_3]] - code - src/data/collection.ts
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[write()]] - code - src/data/collection.ts
+- [[Ctx_4]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[report()]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_1]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +33,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[collection.ts]] - degree 36, connects to 9 communities
-- [[add()]] - degree 7, connects to 3 communities
-- [[read()]] - degree 9, connects to 2 communities
-- [[collectionHas()]] - degree 6, connects to 2 communities
-- [[removeFromCollection()]] - degree 6, connects to 2 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 9 communities
+- [[engine.ts]] - degree 14, connects to 5 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community
+- [[getGlassEngine()]] - degree 4, connects to 1 community
+- [[report()]] - degree 4, connects to 1 community

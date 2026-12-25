@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 114
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[HOOK]] - code - scripts/test/code-lyrics.test.js
-- [[VERSE]] - code - scripts/test/code-lyrics.test.js
-- [[assert_1]] - code - scripts/test/code-lyrics.test.js
-- [[code-lyrics.test.js]] - code - scripts/test/code-lyrics.test.js
-- [[fs_5]] - code - scripts/test/code-lyrics.test.js
-- [[mod_1]] - code - scripts/test/code-lyrics.test.js
-- [[path_2]] - code - scripts/test/code-lyrics.test.js
-- [[ref_typescript]] - concept
-- [[show()]] - code - scripts/test/code-lyrics.test.js
-- [[song()]] - code - scripts/test/code-lyrics.test.js
-- [[src_2]] - code - scripts/test/code-lyrics.test.js
-- [[test_1]] - code - scripts/test/code-lyrics.test.js
-- [[ts_1]] - code - scripts/test/code-lyrics.test.js
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/build-number.js
+- [[fs_2]] - code - scripts/ci/lab-variant.js
+- [[fs_3]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/build-number.js
+- [[j_2]] - code - scripts/ci/lab-variant.js
+- [[j_3]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[n]] - code - scripts/ci/build-number.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[code-lyrics.test.js]] - degree 16, connects to 3 communities
-- [[ref_typescript]] - degree 3, connects to 2 communities
+- [[ref_fs]] - degree 12, connects to 7 communities

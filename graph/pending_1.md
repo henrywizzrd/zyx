@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 23"
-location: "L33"
+community: "Community 24"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_24
 ---
 
 # pending
 
 ## Connections
-- [[applog.ts]] - `contains` [EXTRACTED]
+- [[discImage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_24

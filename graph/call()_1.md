@@ -1,20 +1,20 @@
 ---
-source_file: "src/components/codeLyrics/write.ts"
+source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 43"
-location: "L83"
+community: "Community 84"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_84
 ---
 
 # call()
 
 ## Connections
-- [[c()_1]] - `contains` [EXTRACTED]
-- [[pairs()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
-- [[writeCode()]] - `calls` [EXTRACTED]
+- [[sign()]] - `calls` [EXTRACTED]
+- [[timed()]] - `calls` [EXTRACTED]
+- [[zing.ts]] - `contains` [EXTRACTED]
+- [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_84

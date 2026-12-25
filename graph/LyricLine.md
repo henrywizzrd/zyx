@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 126"
+community: "Community 84"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_84
 ---
 
 # LyricLine
@@ -15,4 +15,4 @@ tags:
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 - [[zing.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_84

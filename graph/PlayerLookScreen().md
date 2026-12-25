@@ -12,13 +12,10 @@ tags:
 # PlayerLookScreen()
 
 ## Connections
-- [[Group()]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PlayerArt]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `contains` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
 - [[StickyButton()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]

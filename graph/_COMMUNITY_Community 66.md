@@ -1,40 +1,41 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 66
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Rect_3]] - code - src/components/layout.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[componentslayout.ts]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[out()]] - code - src/components/layout.ts
-- [[place()_1]] - code - src/components/layout.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
+- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
+- [[PROBES]] - code - src/data/net.ts
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[StretchyBg()]] - code - src/components/Stretchy.tsx
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[getOffline()]] - code - src/data/net.ts
+- [[inflight_1]] - code - src/music/genreCache.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[key()_1]] - code - src/music/genreCache.ts
+- [[listeners_7]] - code - src/data/net.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[mem_2]] - code - src/music/genreCache.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[schedule()]] - code - src/data/net.ts
+- [[set()_6]] - code - src/data/net.ts
+- [[styles_92]] - code - src/components/Stretchy.tsx
+- [[styles_93]] - code - src/screens/GenreScreen.tsx
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,26 +45,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 121]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 115]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 24 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 14]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[componentslayout.ts]] - degree 47, connects to 13 communities
-- [[DropPreview.tsx]] - degree 14, connects to 5 communities
-- [[Position]] - degree 7, connects to 4 communities
-- [[useDrag()]] - degree 5, connects to 3 communities
-- [[computeLayout()]] - degree 6, connects to 2 communities
+- [[GenreScreen.tsx]] - degree 48, connects to 15 communities
+- [[net.ts]] - degree 26, connects to 12 communities
+- [[GenreScreen()]] - degree 21, connects to 8 communities
+- [[genreCache.ts]] - degree 19, connects to 7 communities
+- [[useEntered()]] - degree 13, connects to 7 communities

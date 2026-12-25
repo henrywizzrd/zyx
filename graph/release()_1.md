@@ -1,20 +1,19 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 42"
-location: "L291"
+community: "Community 28"
+location: "L178"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_42
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # release()
 
 ## Connections
-- [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_8]] - `calls` [EXTRACTED]
-- [[useRoom()]] - `calls` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[endMotion()]] - `indirect_call` [INFERRED]
+- [[hapticSnap()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/INFERRED #community/Community_28

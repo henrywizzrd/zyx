@@ -1,12 +1,12 @@
 ---
-source_file: "src/components/codeLyrics/CodeStage.tsx"
+source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_15
 ---
 
 # CodeStage.tsx
@@ -16,7 +16,7 @@ tags:
 - [[CODE_FONT]] - `contains` [EXTRACTED]
 - [[CURSOR]] - `contains` [EXTRACTED]
 - [[Clock]] - `contains` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports_from` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeRow]] - `imports` [EXTRACTED]
 - [[CodeStage()]] - `contains` [EXTRACTED]
 - [[Data]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[rowImage()]] - `contains` [EXTRACTED]
 - [[write.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_15

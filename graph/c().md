@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 159"
-location: "L126"
+community: "Community 15"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_15
 ---
 
 # c()
 
 ## Connections
-- [[material()]] - `contains` [EXTRACTED]
+- [[call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_15

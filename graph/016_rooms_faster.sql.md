@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/016_rooms_faster.sql"
 type: "code"
-community: "Community 32"
+community: "Community 31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_31
 ---
 
 # 016_rooms_faster.sql
@@ -15,4 +15,4 @@ tags:
 - [[public.send_room_message()_1]] - `contains` [EXTRACTED]
 - [[public.set_room_tracks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_31

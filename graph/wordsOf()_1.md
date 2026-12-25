@@ -1,19 +1,21 @@
 ---
-source_file: "src/components/codeLyrics/write.ts"
+source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 43"
-location: "L36"
+community: "Community 18"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_18
 ---
 
 # wordsOf()
 
 ## Connections
-- [[nameOf()_4]] - `calls` [EXTRACTED]
-- [[split()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
+- [[partsOf()]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
+- [[remixerOf()]] - `calls` [EXTRACTED]
+- [[scoreUpload()]] - `calls` [EXTRACTED]
+- [[soundcloudImport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_18

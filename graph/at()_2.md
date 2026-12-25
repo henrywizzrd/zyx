@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 25"
-location: "L69"
+community: "Community 43"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_43
 ---
 
 # at()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_43

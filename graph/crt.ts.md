@@ -1,12 +1,12 @@
 ---
-source_file: "src/components/codeLyrics/crt.ts"
+source_file: "src/components/codePlayer/crt.ts"
 type: "code"
-community: "Community 43"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_15
 ---
 
 # crt.ts
@@ -17,4 +17,4 @@ tags:
 - [[crtShader()]] - `contains` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_15

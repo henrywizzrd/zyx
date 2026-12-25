@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SearchLayoutScreen.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 0"
-location: "L30"
+community: "Community 30"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_30
 ---
 
 # set()
 
 ## Connections
-- [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_30

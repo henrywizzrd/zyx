@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_42
 ---
 
 # DockIcons.tsx
@@ -22,7 +22,7 @@ tags:
 - [[RoomIcon()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabIcon.tsx]] - `imports_from` [EXTRACTED]
-- [[TabId]] - `imports` [EXTRACTED]
+- [[TabId_1]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[VectorIcon()]] - `imports` [EXTRACTED]
 - [[VectorIcon.tsx]] - `imports_from` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_42

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 18"
+community: "Community 16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # ref_assets_icon_png
 
 ## Connections
-- [[Icon()_1]] - `imports_from` [EXTRACTED]
+- [[Icon()]] - `imports_from` [EXTRACTED]
 - [[UpdatesScreen()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_16

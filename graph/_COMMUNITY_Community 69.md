@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 69
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[MaskedView_9]] - code - src/components/TabHeader.tsx
-- [[Pulse()_1]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[StatusVeil()]] - code - src/components/TabHeader.tsx
-- [[TabHeader()]] - code - src/components/TabHeader.tsx
-- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
-- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
-- [[circle]] - code - src/components/TabHeader.tsx
-- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
-- [[ref_assets_cartoon_zxal_noel_png]] - concept
-- [[ref_assets_zxal_mark_png]] - concept
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_86]] - code - src/components/TabHeader.tsx
-- [[styles_87]] - code - src/screens/LiveTabScreen.tsx
-- [[toonSky()]] - code - src/theme/skin.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_1]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[place()]] - code - src/components/layout.ts
+- [[ref_react_native_safe_area_context]] - concept
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,38 +44,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 14 edges to [[_COMMUNITY_Community 74]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[LiveTabScreen.tsx]] - degree 60, connects to 20 communities
-- [[TabHeader.tsx]] - degree 41, connects to 13 communities
-- [[LiveTabScreen()]] - degree 23, connects to 11 communities
-- [[Skeleton.tsx]] - degree 13, connects to 7 communities
-- [[TabHeader()]] - degree 12, connects to 6 communities
+- [[ref_react_native_safe_area_context]] - degree 36, connects to 26 communities
+- [[componentslayout.ts]] - degree 47, connects to 13 communities
+- [[DropPreview.tsx]] - degree 14, connects to 5 communities
+- [[Position]] - degree 7, connects to 4 communities
+- [[computeLayout()]] - degree 6, connects to 2 communities

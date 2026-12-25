@@ -1,17 +1,24 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 105"
-location: "L29"
+community: "Community 100"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_100
 ---
 
 # rnd()
 
 ## Connections
-- [[buildPlaces()]] - `contains` [EXTRACTED]
+- [[Ambient.tsx]] - `contains` [EXTRACTED]
+- [[CoffeeBeans()]] - `calls` [EXTRACTED]
+- [[LeafCanvas()]] - `calls` [EXTRACTED]
+- [[MeteorShower()]] - `calls` [EXTRACTED]
+- [[OceanCanvas()]] - `calls` [EXTRACTED]
+- [[SakuraPetals()]] - `calls` [EXTRACTED]
+- [[SnowCanvas()]] - `calls` [EXTRACTED]
+- [[StarryDrift()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_100

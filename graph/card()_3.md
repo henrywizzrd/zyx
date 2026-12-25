@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 36"
-location: "L31"
+community: "Community 51"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_51
 ---
 
 # card()
 
 ## Connections
-- [[Preview()]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[mini()]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_51

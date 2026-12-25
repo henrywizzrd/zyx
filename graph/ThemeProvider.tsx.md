@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_34
 ---
 
 # ThemeProvider.tsx
@@ -68,6 +68,7 @@ tags:
 - [[LIBRARY_LAYOUTS]] - `contains` [EXTRACTED]
 - [[LOOKS]] - `contains` [EXTRACTED]
 - [[LOOK_FIELDS]] - `contains` [EXTRACTED]
+- [[LabStamp.tsx]] - `imports_from` [EXTRACTED]
 - [[LensMaterial]] - `imports` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -75,7 +76,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Look]] - `contains` [EXTRACTED]
+- [[Look_2]] - `contains` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
@@ -146,7 +147,7 @@ tags:
 - [[TABS]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[TabId]] - `imports` [EXTRACTED]
+- [[TabId_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
 - [[ThemeContext]] - `contains` [EXTRACTED]
@@ -221,7 +222,6 @@ tags:
 - [[skinPalette()]] - `imports` [EXTRACTED]
 - [[smokePalette()]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
-- [[store.ts]] - `imports_from` [EXTRACTED]
 - [[systemPreset()]] - `contains` [EXTRACTED]
 - [[themeBridge]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `contains` [EXTRACTED]
@@ -236,4 +236,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_34

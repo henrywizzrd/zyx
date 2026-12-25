@@ -1,19 +1,17 @@
 ---
-source_file: "src/player/crossfade.ts"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 19"
-location: "L16"
+community: "Community 11"
+location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_11
 ---
 
 # clean()
 
 ## Connections
-- [[apply()_1]] - `calls` [EXTRACTED]
-- [[crossfade.ts]] - `contains` [EXTRACTED]
-- [[setCrossfade()]] - `calls` [EXTRACTED]
+- [[coreTitle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_11

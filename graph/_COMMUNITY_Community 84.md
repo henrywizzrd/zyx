@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 84
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
-- [[Hit]] - code - supabase/functions/trending-sync/index.ts
-- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
-- [[admin]] - code - supabase/functions/reset-password/index.ts
-- [[cors]] - code - supabase/functions/reset-password/index.ts
-- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
-- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
-- [[json()]] - code - supabase/functions/reset-password/index.ts
-- [[mask()]] - code - supabase/functions/reset-password/index.ts
-- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
-- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
-- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
-- [[ref_npm_supabase]] - concept
-- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
-- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
-- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
-- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
-- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
-- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Status_2]] - code - src/music/lyrics.ts
+- [[cache_7]] - code - src/music/lyrics.ts
+- [[call()_1]] - code - src/music/zing.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[inflight_2]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[norm()_2]] - code - src/music/zing.ts
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +36,24 @@ members: 19
 TABLE source_file, type FROM #community/Community_84
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[lyrics.ts]] - degree 27, connects to 11 communities
+- [[zing.ts]] - degree 13, connects to 2 communities
+- [[fetchLyrics()]] - degree 9, connects to 2 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community

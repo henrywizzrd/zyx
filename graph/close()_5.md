@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 58"
-location: "L191"
+community: "Community 41"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_41
 ---
 
 # close()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[go()_2]] - `calls` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()]] - `calls` [EXTRACTED]
+- [[end()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_41

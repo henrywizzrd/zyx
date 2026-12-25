@@ -2,7 +2,7 @@
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
 community: "Community 10"
-location: "L39"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED

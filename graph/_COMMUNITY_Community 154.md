@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
+- [[squish()]] - code - src/components/AppleDockLand.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[squish()_1]] - degree 3, connects to 1 community
+- [[squish()]] - degree 3, connects to 1 community

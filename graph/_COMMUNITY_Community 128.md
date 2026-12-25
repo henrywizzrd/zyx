@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
+- [[note()]] - code - src/screens/SupportScreen.tsx
+- [[plain()]] - code - src/screens/SupportScreen.tsx
+- [[ref_assets_support_vcb_qr_only_png]] - concept
+- [[skin()]] - code - src/screens/SupportScreen.tsx
+- [[statementHint()]] - code - src/screens/SupportScreen.tsx
+- [[title()]] - code - src/screens/SupportScreen.tsx
+- [[usd()]] - code - src/screens/SupportScreen.tsx
+- [[wayTile()]] - code - src/screens/SupportScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[SupportScreen()]] - degree 19, connects to 7 communities
+- [[wayTile()]] - degree 6, connects to 2 communities
+- [[ToonBadge()]] - degree 3, connects to 2 communities
+- [[plain()]] - degree 2, connects to 1 community
+- [[usd()]] - degree 2, connects to 1 community

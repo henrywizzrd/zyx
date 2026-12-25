@@ -2,7 +2,7 @@
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
 community: "Community 10"
-location: "L48"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED

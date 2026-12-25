@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 53"
+community: "Community 57"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_57
 ---
 
 # moodAt()
@@ -15,6 +15,6 @@ tags:
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 - [[getPlayCountSince()]] - `calls` [EXTRACTED]
 - [[phaseAt()]] - `calls` [EXTRACTED]
-- [[tick()_1]] - `calls` [EXTRACTED]
+- [[tick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_57

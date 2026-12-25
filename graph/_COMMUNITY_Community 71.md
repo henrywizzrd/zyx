@@ -1,37 +1,39 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # Community 71
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_2]] - code - src/components/AppleDock.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_5]] - code - src/nav/SwipeBack.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
-- [[release()_2]] - code - src/components/AppleDock.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setSliding()]] - code - src/nav/motion.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[HomeArt]] - code - src/components/LookArt.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[LINE_2]] - code - src/components/LookArt.tsx
+- [[Look_2]] - code - src/theme/ThemeProvider.tsx
+- [[LookArt.tsx]] - code - src/components/LookArt.tsx
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[SCENES]] - code - src/components/LookArt.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[paint()]] - code - src/components/LookArt.tsx
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
+- [[toonDark()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,29 +43,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 11 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 12 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[dockCollapse.ts]] - degree 18, connects to 10 communities
-- [[SwipeBack()]] - degree 15, connects to 7 communities
-- [[endMotion()]] - degree 16, connects to 5 communities
-- [[setDockCollapsed()]] - degree 9, connects to 4 communities
-- [[beginMotion()]] - degree 10, connects to 3 communities
+- [[LookArt.tsx]] - degree 29, connects to 10 communities
+- [[AppBackground.tsx]] - degree 26, connects to 9 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[PageBackdrop()]] - degree 12, connects to 3 communities
+- [[HomeArt]] - degree 8, connects to 3 communities

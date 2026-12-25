@@ -2,7 +2,7 @@
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
 community: "Community 10"
-location: "L203"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -35,7 +35,6 @@ tags:
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[small()]] - `contains` [EXTRACTED]
 - [[tile()]] - `contains` [EXTRACTED]
-- [[useCodeLyrics()]] - `calls` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]

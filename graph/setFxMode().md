@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 87"
+community: "Community 47"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_47
 ---
 
 # setFxMode()
 
 ## Connections
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[showToast()]] - `calls` [EXTRACTED]
 - [[solo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_47

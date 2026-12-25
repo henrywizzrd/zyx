@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]

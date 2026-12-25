@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/layout.ts"
 type: "code"
-community: "Community 41"
+community: "Community 39"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_39
 ---
 
 # getSearchLayout()
@@ -19,4 +19,4 @@ tags:
 - [[searchlayout.ts]] - `contains` [EXTRACTED]
 - [[useSearchLayout()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_39

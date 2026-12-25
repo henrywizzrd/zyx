@@ -1,53 +1,50 @@
 ---
 type: community
-members: 40
+members: 37
 ---
 
 # Community 43
 
-**Members:** 40 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[Area]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[BR]] - code - src/components/codeLyrics/write.ts
-- [[C]] - code - src/components/codeLyrics/write.ts
-- [[CODE_FONT]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[CURSOR]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[Clock]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[CodeRow]] - code - src/components/codeLyrics/write.ts
-- [[CodeStage()]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[Data]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[Line]] - code - src/components/codeLyrics/write.ts
-- [[Part]] - code - src/components/codeLyrics/write.ts
-- [[RES]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[RowImage]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[SPREAD]] - code - src/components/codeLyrics/crt.ts
-- [[Token]] - code - src/components/codeLyrics/write.ts
-- [[Typed()]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[c()_1]] - code - src/components/codeLyrics/write.ts
-- [[call()_1]] - code - src/components/codeLyrics/write.ts
-- [[camel()]] - code - src/components/codeLyrics/write.ts
-- [[cell()_5]] - code - src/components/codeLyrics/write.ts
-- [[cells()]] - code - src/components/codeLyrics/write.ts
-- [[close()_4]] - code - src/components/codeLyrics/write.ts
-- [[crt.ts]] - code - src/components/codeLyrics/crt.ts
-- [[crtShader()]] - code - src/components/codeLyrics/crt.ts
-- [[drawTokens()]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[drop()_1]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[end()_3]] - code - src/components/codeLyrics/write.ts
-- [[nameOf()_4]] - code - src/components/codeLyrics/write.ts
-- [[pairs()]] - code - src/components/codeLyrics/write.ts
-- [[picture()_1]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[row()_6]] - code - src/components/codeLyrics/write.ts
-- [[rowImage()]] - code - src/components/codeLyrics/CodeStage.tsx
-- [[split()]] - code - src/components/codeLyrics/write.ts
-- [[time()]] - code - src/components/codeLyrics/write.ts
-- [[typing()]] - code - src/components/codeLyrics/write.ts
-- [[up()]] - code - src/components/codeLyrics/write.ts
-- [[wordsOf()_1]] - code - src/components/codeLyrics/write.ts
-- [[write.ts]] - code - src/components/codeLyrics/write.ts
-- [[writeCode()]] - code - src/components/codeLyrics/write.ts
+- [[dot-set()_4]] - code - src/components/deck/pages.tsx
+- [[APath_1]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_2]] - code - src/components/deck/pages.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[clock()_2]] - code - src/components/deck/pages.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[put()_2]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_72]] - code - src/components/deck/pages.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,22 +54,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 22 edges to [[_COMMUNITY_Community 47]]
+- 13 edges to [[_COMMUNITY_Community 17]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 30, connects to 11 communities
-- [[CodeStage()]] - degree 11, connects to 4 communities
-- [[writeCode()]] - degree 10, connects to 2 communities
-- [[write.ts]] - degree 20, connects to 1 community
-- [[crt.ts]] - degree 4, connects to 1 community
+- [[pages.tsx]] - degree 62, connects to 12 communities
+- [[SleepPage()]] - degree 12, connects to 4 communities
+- [[FadePage()]] - degree 8, connects to 4 communities
+- [[SleepValue()]] - degree 7, connects to 3 communities
+- [[EqPage()]] - degree 12, connects to 2 communities

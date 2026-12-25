@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-in()]] - code - src/components/ZyxDock.tsx
 - [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[squish()_2]] - code - src/components/ZyxDock.tsx
+- [[squish()_1]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[squish()_2]] - degree 3, connects to 1 community
+- [[squish()_1]] - degree 3, connects to 1 community

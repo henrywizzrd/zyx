@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/codeLyrics/write.ts"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 43"
-location: "L67"
+community: "Community 4"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_4
 ---
 
 # close()
 
 ## Connections
-- [[split()]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[pick()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_4

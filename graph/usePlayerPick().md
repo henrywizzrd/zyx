@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 1"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_1
 ---
 
 # usePlayerPick()
@@ -30,12 +30,13 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[CardWait()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[CodeLyrics()]] - `calls` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `imports` [EXTRACTED]
+- [[CodeNowPlaying()]] - `calls` [EXTRACTED]
+- [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
 - [[FadePage()]] - `calls` [EXTRACTED]
+- [[Files]] - `calls` [EXTRACTED]
 - [[FindSongSheet()]] - `calls` [EXTRACTED]
 - [[FindSongSheet.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
@@ -87,7 +88,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sync()_1]] - `calls` [EXTRACTED]
+- [[Sync()]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
@@ -96,7 +97,7 @@ tags:
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[get()_1]] - `contains` [EXTRACTED]
+- [[get()]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
@@ -106,4 +107,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_1

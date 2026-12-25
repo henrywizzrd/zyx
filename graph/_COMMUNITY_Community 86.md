@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 86
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Covers]] - code - src/components/HomeMini.tsx
-- [[EditHome()]] - code - src/components/HomeMini.tsx
-- [[H_1]] - code - src/components/HomeMini.tsx
-- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
-- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
-- [[Look_2]] - code - src/components/HomeMini.tsx
-- [[Mini]] - code - src/components/HomeMini.tsx
-- [[Pic()_2]] - code - src/components/HomeMini.tsx
-- [[Row()_8]] - code - src/components/HomeMini.tsx
-- [[Spots]] - code - src/components/HomeMini.tsx
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[drop()_3]] - code - src/components/HomeMini.tsx
-- [[flip()]] - code - src/components/HomeMini.tsx
-- [[settle()_3]] - code - src/components/HomeMini.tsx
-- [[styles_98]] - code - src/components/HomeMini.tsx
-- [[topOf()]] - code - src/components/HomeMini.tsx
-- [[useHomeReset()]] - code - src/components/HomeMini.tsx
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[place()_2]] - code - src/components/AvatarFrame.tsx
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,28 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 81]]
+- 10 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[HomeMini.tsx]] - degree 57, connects to 17 communities
-- [[EditHome()]] - degree 14, connects to 5 communities
-- [[HomeEditScreen.tsx]] - degree 12, connects to 4 communities
-- [[Row()_8]] - degree 10, connects to 2 communities
-- [[HomeResetButton()]] - degree 9, connects to 2 communities
+- [[AvatarFrame.tsx]] - degree 41, connects to 12 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 3 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FrameFx()]] - degree 9, connects to 1 community
+- [[LayeredFrameView()]] - degree 5, connects to 1 community

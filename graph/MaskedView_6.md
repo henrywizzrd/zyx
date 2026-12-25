@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/kit/EdgeFade.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 38"
-location: "L10"
+community: "Community 26"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_26
 ---
 
 # MaskedView
 
 ## Connections
-- [[EdgeFade()]] - `calls` [EXTRACTED]
-- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_26

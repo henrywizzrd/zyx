@@ -1,54 +1,53 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # Community 39
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_16]] - code - src/data/frames.ts
-- [[variant.ts]] - code - src/data/variant.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
+- [[DEFAULT_1]] - code - src/components/search/layout.ts
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
+- [[Dot()]] - code - src/screens/AdminScreen.tsx
+- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
+- [[Group()]] - code - src/components/SettingsUI.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[Row()_5]] - code - src/components/SettingsUI.tsx
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchArt]] - code - src/components/LookArt.tsx
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
+- [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[Status]] - code - src/screens/AdminScreen.tsx
+- [[Toggle()_4]] - code - src/components/SettingsUI.tsx
+- [[ago()]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[one()]] - code - src/components/search/layout.ts
+- [[sameLayout()]] - code - src/components/search/layout.ts
+- [[sb()_4]] - code - src/screens/AdminScreen.tsx
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[set()_2]] - code - src/screens/SearchLayoutScreen.tsx
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_67]] - code - src/screens/AdminScreen.tsx
+- [[subs_12]] - code - src/components/search/layout.ts
+- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
+- [[useSession()]] - code - src/data/auth.ts
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,25 +57,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 62 edges to [[_COMMUNITY_Community 0]]
+- 24 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 23]]
+- 13 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 101]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 10 communities
-- [[IS_LAB]] - degree 7, connects to 5 communities
-- [[variant.ts]] - degree 7, connects to 4 communities
-- [[wearFrame()]] - degree 4, connects to 2 communities
-- [[isLab()]] - degree 2, connects to 1 community
+- [[SearchLayoutScreen.tsx]] - degree 41, connects to 11 communities
+- [[AdminScreen.tsx]] - degree 42, connects to 9 communities
+- [[Group()]] - degree 27, connects to 9 communities
+- [[Row()_5]] - degree 26, connects to 8 communities
+- [[searchlayout.ts]] - degree 23, connects to 8 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/notch.ts"
 type: "code"
-community: "Community 80"
+community: "Community 81"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_81
 ---
 
 # notch.ts
@@ -17,4 +17,4 @@ tags:
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
 - [[notchPath()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_81

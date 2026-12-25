@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/search/layout.ts"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 41"
-location: "L25"
+community: "Community 6"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_6
 ---
 
 # one()
 
 ## Connections
-- [[cleanLayout()]] - `calls` [EXTRACTED]
-- [[searchlayout.ts]] - `contains` [EXTRACTED]
+- [[PopButtons()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_6

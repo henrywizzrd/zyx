@@ -1,20 +1,22 @@
 ---
-source_file: "src/components/codeLyrics/write.ts"
+source_file: "src/data/community.ts"
 type: "code"
-community: "Community 43"
-location: "L44"
+community: "Community 54"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_54
 ---
 
 # nameOf()
 
 ## Connections
-- [[camel()]] - `calls` [EXTRACTED]
-- [[wordsOf()_1]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
-- [[writeCode()]] - `calls` [EXTRACTED]
+- [[community.ts]] - `contains` [EXTRACTED]
+- [[fetchComments()]] - `calls` [EXTRACTED]
+- [[fetchPosts()]] - `calls` [EXTRACTED]
+- [[getMyFollowers()]] - `calls` [EXTRACTED]
+- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[searchUsers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_54

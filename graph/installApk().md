@@ -1,18 +1,18 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 18"
+community: "Community 16"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # installApk()
 
 ## Connections
-- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[apkFile()]] - `calls` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[put()]] - `calls` [EXTRACTED]
 - [[ref_expo_intent_launcher]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_16

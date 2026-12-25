@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 51
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[dot-say()]] - code - src/components/deck/Scale.tsx
-- [[H]] - code - src/components/haptics.ts
-- [[Marks_1]] - code - src/components/deck/Scale.tsx
-- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
-- [[SPRING_5]] - code - src/components/Slider.tsx
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
-- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
-- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[clean()_1]] - code - src/components/deck/Scale.tsx
-- [[clock()_1]] - code - src/components/kit/SleepRuler.tsx
-- [[drop()_2]] - code - src/components/deck/Scale.tsx
-- [[end()_4]] - code - src/components/deck/Scale.tsx
-- [[h()]] - code - src/components/haptics.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticPress()]] - code - src/components/haptics.ts
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[nudge()]] - code - src/components/deck/Scale.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
-- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
-- [[ref_react_native_gesture_handler]] - concept
-- [[ref_react_native_svg]] - concept
-- [[ref_react_native_worklets]] - concept
-- [[set()_5]] - code - src/components/Slider.tsx
-- [[styles_75]] - code - src/components/deck/Scale.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[Box()_1]] - code - src/components/drawer/visuals.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[Sweep()]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[card()_3]] - code - src/components/AccountDrawer.tsx
+- [[close()_7]] - code - src/components/AccountDrawer.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()_3]] - code - src/components/AccountDrawer.tsx
+- [[go()_3]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_1]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_1]] - code - src/components/AccountDrawer.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[row()_7]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[styles_79]] - code - src/components/AccountDrawer.tsx
+- [[subs_17]] - code - src/components/AccountDrawer.tsx
+- [[tile()_3]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,58 +50,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 3]]
-- 14 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 10 edges to [[_COMMUNITY_Community 36]]
+- 12 edges to [[_COMMUNITY_Community 0]]
 - 10 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 37]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 30]]
 - 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 45]]
 - 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[ref_react_native_worklets]] - degree 39, connects to 31 communities
-- [[ref_react_native_gesture_handler]] - degree 30, connects to 22 communities
-- [[ref_react_native_svg]] - degree 29, connects to 20 communities
-- [[haptics.ts]] - degree 31, connects to 18 communities
-- [[hapticTick()]] - degree 49, connects to 16 communities
+- [[AccountDrawer.tsx]] - degree 80, connects to 25 communities
+- [[AccountDrawer()]] - degree 39, connects to 12 communities
+- [[visuals.tsx]] - degree 14, connects to 3 communities
+- [[DrawerPush()]] - degree 4, connects to 3 communities
+- [[tile()_3]] - degree 7, connects to 2 communities

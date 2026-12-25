@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 110
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Point]] - code - src/components/touchWatch.ts
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[changed()]] - code - src/components/touchWatch.ts
-- [[down_1]] - code - src/components/touchWatch.ts
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()]] - code - src/components/kit/ToonSnow.tsx
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[crest()]] - code - src/components/deck/Sea.tsx
+- [[run()_1]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 22, connects to 5 communities
-- [[whenHandsOff()]] - degree 5, connects to 2 communities
-- [[look()_1]] - degree 3, connects to 1 community
-- [[look()]] - degree 2, connects to 1 community
+- [[Sea.tsx]] - degree 25, connects to 7 communities
+- [[runLoop()]] - degree 12, connects to 4 communities
+- [[setDepth()]] - degree 6, connects to 3 communities
+- [[Depth()]] - degree 5, connects to 3 communities
+- [[Sea]] - degree 9, connects to 2 communities

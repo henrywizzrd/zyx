@@ -1,25 +1,19 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 6"
-location: "L100"
+community: "Community 48"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_48
 ---
 
 # Pic()
 
 ## Connections
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[D()]] - `calls` [EXTRACTED]
-- [[Destinations()]] - `calls` [EXTRACTED]
-- [[Landed()]] - `calls` [EXTRACTED]
-- [[MostFlown()]] - `calls` [EXTRACTED]
-- [[Route()]] - `calls` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Mini]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[usePal()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_48

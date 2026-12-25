@@ -1,23 +1,23 @@
 ---
-source_file: "src/components/codeLyrics/CodeLyrics.tsx"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 87"
-location: "L117"
+community: "Community 15"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_15
 ---
 
 # Mono()
 
 ## Connections
-- [[CodeLyrics()]] - `calls` [EXTRACTED]
-- [[CodeLyrics.tsx]] - `contains` [EXTRACTED]
+- [[CodeNowPlaying()]] - `calls` [EXTRACTED]
+- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
 - [[Prompt()]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 - [[TimeBar()]] - `calls` [EXTRACTED]
 - [[cmd()]] - `calls` [EXTRACTED]
 - [[fontsLoaded()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_15

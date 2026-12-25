@@ -10,8 +10,8 @@ members: 7
 ## Members
 - [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
 - [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_8]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_7]] - code - scripts/ci/android-release-tuning.js
+- [[g_2]] - code - scripts/ci/android-release-tuning.js
 - [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
 - [[path_4]] - code - scripts/ci/android-release-tuning.js
 - [[rulesFile]] - code - scripts/ci/android-release-tuning.js
@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
 - [[android-release-tuning.js]] - degree 8, connects to 2 communities

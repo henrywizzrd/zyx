@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 81
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[BUBBLES]] - code - src/components/deck/Sea.tsx
-- [[Bubble()]] - code - src/components/deck/Sea.tsx
-- [[DUR]] - code - src/theme/motion.ts
-- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[SWELLS]] - code - src/components/deck/Sea.tsx
-- [[Sea]] - code - src/components/deck/Sea.tsx
-- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
-- [[Swell]] - code - src/components/deck/Sea.tsx
-- [[Swelling]] - code - src/components/deck/Sea.tsx
-- [[crest()]] - code - src/components/deck/Sea.tsx
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[run()_4]] - code - src/components/fxClock.ts
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setDepth()]] - code - src/player/fxEngine.ts
-- [[timing]] - code - src/theme/motion.ts
-- [[useDepth()]] - code - src/player/fxEngine.ts
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()]] - code - src/components/kit/notch.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,33 +39,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 11 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[motion.ts]] - degree 30, connects to 15 communities
-- [[Sea.tsx]] - degree 25, connects to 8 communities
-- [[runLoop()]] - degree 12, connects to 6 communities
-- [[setDepth()]] - degree 6, connects to 3 communities
-- [[Sea]] - degree 9, connects to 2 communities
+- [[CardFrame.tsx]] - degree 32, connects to 9 communities
+- [[useFxClock()]] - degree 10, connects to 4 communities
+- [[FrameId]] - degree 5, connects to 4 communities
+- [[FrameSwings()]] - degree 5, connects to 2 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
