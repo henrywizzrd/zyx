@@ -46,14 +46,14 @@ fun openSound() = Popup.open {
         }
         Block {
             Line(say("Tiếng vang", "Reverb"), listOf(say("Phòng thu", "Studio"), say("Phòng", "Room"), say("Nhà thờ", "Church"), say("Thánh đường", "Cathedral"))[(Fx.showRoom * 3.99f).toInt().coerceIn(0, 3)], Fx.showReverb) { Fx.switchReverb(it) }
-            if (Fx.showReverb) Slide(say("Độ rộng của phòng", "Room size"), { Fx.showRoom }, { Fx.chooseRoom(it) }, { Fx.chooseRoom(it) }, fill = c.accent, track = c.line)
+            if (Fx.showReverb) Slide(say("Độ rộng của phòng", "Room size"), { Fx.showRoom }, { Fx.chooseRoom(it) }, { Fx.chooseRoom(it) }, fill = c.accent, track = rail(c))
         }
         Block {
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                 Words(say("Tốc độ", "Speed"), 16.sp, weight = FontWeight.SemiBold)
                 Words(String.format(Locale.US, "%.2fx", Fx.speed), 16.sp, color = if (Fx.speed == 1f) c.soft else c.accent, weight = FontWeight.Bold)
             }
-            Slide(say("Tốc độ", "Speed"), { (Fx.speed - 0.5f) / 1.5f }, { Fx.changeSpeed(0.5f + it * 1.5f) }, { Fx.changeSpeed(0.5f + it * 1.5f) }, fill = c.accent, track = c.line)
+            Slide(say("Tốc độ", "Speed"), { (Fx.speed - 0.5f) / 1.5f }, { Fx.changeSpeed(0.5f + it * 1.5f) }, { Fx.changeSpeed(0.5f + it * 1.5f) }, fill = c.accent, track = rail(c))
             Row(Modifier.fillMaxWidth().padding(top = 4.dp), Arrangement.spacedBy(8.dp)) {
                 for ((v, name) in listOf(0.85f to "Slowed", 1f to say("Gốc", "Normal"), 1.15f to "Sped up", 1.25f to "Nightcore")) Choice(name, Fx.speed == v, Modifier.weight(1f)) { Fx.changeSpeed(v) }
             }
@@ -81,6 +81,9 @@ fun openSound() = Popup.open {
     }
 }
 
+/** The empty part of a bar or a switch: seen on every card. */
+private fun rail(c: Colors) = if (c.dark) Color(0x33FFFFFF) else Color(0x26141518)
+
 @Composable
 private fun Block(content: @Composable ColumnScope.() -> Unit) {
     val c = LocalColors.current
@@ -99,7 +102,7 @@ private fun Line(title: String, note: String, on: Boolean, onSwitch: (Boolean) -
 }
 
 @Composable
-private fun Choice(name: String, on: Boolean, modifier: Modifier, onTap: () -> Unit) {
+fun Choice(name: String, on: Boolean, modifier: Modifier, onTap: () -> Unit) {
     val c = LocalColors.current
     Box(modifier.height(44.dp).tap(null, 0.95f, onClick = onTap).background(if (on) c.accent else c.chosen, RoundedCornerShape(14.dp)), Alignment.Center) {
         Words(name, 13.sp, color = if (on) (if (c.dark) Color.Black else Color.White) else c.text, weight = FontWeight.SemiBold)
@@ -112,7 +115,7 @@ fun Switch(label: String, on: Boolean, onSwitch: (Boolean) -> Unit) {
     val v = animateFloatAsState(if (on) 1f else 0f, tween(180), label = "switch")
     Box(
         Modifier.semantics { contentDescription = label }.toggleable(on, role = Role.Switch, interactionSource = null, indication = null, onValueChange = onSwitch)
-            .padding(vertical = 8.dp).size(50.dp, 30.dp).background(if (on) c.accent else c.line, CircleShape),
+            .padding(vertical = 8.dp).size(50.dp, 30.dp).background(if (on) c.accent else rail(c), CircleShape),
     ) {
         Spacer(Modifier.padding(3.dp).size(24.dp).graphicsLayer { translationX = 20.dp.toPx() * v.value }.background(Color.White, CircleShape))
     }

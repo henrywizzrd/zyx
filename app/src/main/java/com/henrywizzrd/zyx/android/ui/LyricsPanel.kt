@@ -31,6 +31,7 @@ import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.link.Engine
@@ -131,8 +132,8 @@ fun LyricsBody(state: LyricsState, modifier: Modifier = Modifier, ink: Color = C
 }
 
 @Composable
-private fun Lines(rows: List<Line>, l: Lyrics) = BoxWithConstraints(Modifier.fillMaxSize()) {
-    val middle = with(LocalDensity.current) { (maxHeight * 0.4f).toPx() }
+private fun Lines(rows: List<Line>, l: Lyrics, ink: Color, size: TextUnit, focus: Float, fade: Float) = BoxWithConstraints(Modifier.fillMaxSize()) {
+    val middle = with(LocalDensity.current) { (maxHeight * (if (l.timed) focus else fade)).toPx() }
     val first = if (l.timed) 0 else 1 // a note stands above plain words
     fun lineAt(ms: Long) = rows.indexOfLast { (it.at ?: Long.MAX_VALUE) <= ms + LEAD }
     var at by remember(rows) { mutableIntStateOf(if (l.timed) lineAt(Now.atMs()) else -1) }
@@ -167,11 +168,11 @@ private fun Lines(rows: List<Line>, l: Lyrics) = BoxWithConstraints(Modifier.fil
     LazyColumn(
         Modifier.fillMaxSize().graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
             drawContent()
-            drawRect(Brush.verticalGradient(0f to Color.Transparent, 0.12f to Color.Black, 0.86f to Color.Black, 1f to Color.Transparent), blendMode = BlendMode.DstIn)
+            drawRect(Brush.verticalGradient(0f to Color.Transparent, fade to Color.Black, 0.86f to Color.Black, 1f to Color.Transparent), blendMode = BlendMode.DstIn)
         },
         list, PaddingValues(top = with(LocalDensity.current) { middle.toDp() }, bottom = maxHeight * 0.5f),
     ) {
-        if (!l.timed) item("plain") { Words(say("Bài này chỉ có lời thường, chưa có lời chạy theo nhạc.", "Only plain lyrics for this song, not timed ones."), 13.sp, Modifier.padding(bottom = 12.dp), color = Color(0x8CFFFFFF), lines = 2) }
+        if (!l.timed) item("plain") { Words(say("Bài này chỉ có lời thường, chưa có lời chạy theo nhạc.", "Only plain lyrics for this song, not timed ones."), 13.sp, Modifier.padding(bottom = 12.dp), color = ink.copy(alpha = 0.55f), lines = 2) }
         itemsIndexed(rows) { i, row ->
             val far = i - at
             val light = animateFloatAsState(
@@ -183,9 +184,9 @@ private fun Lines(rows: List<Line>, l: Lyrics) = BoxWithConstraints(Modifier.fil
                 }, tween(300), label = "line",
             )
             Box(Modifier.fillMaxWidth().tap(null, 0.98f, enabled = row.at != null) { row.at?.let { if (Now.lengthMs > 0) { looking = false; Now.seek(it.toFloat() / Now.lengthMs); at = i } } }.padding(vertical = 7.dp).graphicsLayer { alpha = light.value }) {
-                Words(row.text.ifBlank { if (l.timed) "♪  ♪  ♪" else " " }, 28.sp, color = Color.White, weight = FontWeight.ExtraBold, lines = 6)
+                Words(row.text.ifBlank { if (l.timed) "♪  ♪  ♪" else " " }, size, color = ink, weight = FontWeight.ExtraBold, lines = 6)
             }
         }
-        if (l.source != null) item("from") { Words(say("Nguồn lời: ", "Lyrics: ") + l.source.removePrefix("Source: "), 12.sp, Modifier.padding(top = 24.dp), color = Color(0x73FFFFFF), lines = 2) }
+        if (l.source != null) item("from") { Words(say("Nguồn lời: ", "Lyrics: ") + l.source.removePrefix("Source: "), 12.sp, Modifier.padding(top = 24.dp), color = ink.copy(alpha = 0.45f), lines = 2) }
     }
 }

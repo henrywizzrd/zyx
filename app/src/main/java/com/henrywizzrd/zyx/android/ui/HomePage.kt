@@ -49,6 +49,8 @@ import kotlinx.coroutines.launch
 import java.util.Calendar
 import java.util.Locale
 
+private fun songs(n: Int) = if (n == 1) "1 song" else "$n songs"
+
 private object Home {
     var feed by mutableStateOf(false)
     var hot by mutableStateOf<List<Song>?>(null)
@@ -144,7 +146,7 @@ private fun LikedTile(onTap: () -> Unit) {
         Heart(56, 14)
         Column(Modifier.weight(1f)) {
             Words(say("Bài hát đã thích", "Liked Songs"), 16.sp, weight = FontWeight.Bold)
-            Words(say("${Kept.liked.size} bài", "${Kept.liked.size} songs"), 13.5.sp, color = c.soft)
+            Words(say("${Kept.liked.size} bài", songs(Kept.liked.size)), 13.5.sp, color = c.soft)
         }
     }
 }
@@ -165,7 +167,7 @@ fun LibraryPage() {
                 Heart(76, 18)
                 Column(Modifier.weight(1f)) {
                     Words(say("Bài hát đã thích", "Liked Songs"), 18.sp, weight = FontWeight.Bold, lines = 2)
-                    Words(say("${liked.size} bài", "${liked.size} songs"), 14.sp, color = c.soft)
+                    Words(say("${liked.size} bài", songs(liked.size)), 14.sp, color = c.soft)
                 }
                 if (liked.isNotEmpty()) Box(Modifier.size(52.dp).tap(say("Phát", "Play")) { Now.play(liked, 0) }.background(c.accent, CircleShape), Alignment.Center) { PlayPauseIcon(false, 22.dp, if (c.dark) Color.Black else Color.White) }
             }

@@ -9,7 +9,12 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -56,6 +61,8 @@ fun Main() {
                 Tab.Home -> HomePage { tab = Tab.Library }
                 Tab.Library -> LibraryPage()
             }
+            // the page scrolls away under the clock instead of running through it
+            Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
             Dock(tab) { tab = it }
             PlayerSheet()
             PopupHost()
@@ -80,6 +87,12 @@ private fun TestPage() {
     }
     Column(Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 14.dp), Arrangement.spacedBy(12.dp)) {
         Words(nameOf(Tab.Settings), 30.sp, weight = FontWeight.ExtraBold)
+        Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(16.dp), Arrangement.spacedBy(12.dp)) {
+            Words(say("Kiểu trình phát", "Player look"), 16.sp, weight = FontWeight.SemiBold)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                for ((id, name) in listOf("classic" to say("Mặc định", "Classic"), "minimal" to say("Tối giản", "Minimal"))) Choice(name, Kept.look == id, Modifier.weight(1f)) { Kept.chooseLook(id) }
+            }
+        }
         Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(16.dp), Arrangement.spacedBy(6.dp)) {
             Words("ZYX Android ${BuildConfig.VERSION_NAME}", 16.sp, weight = FontWeight.SemiBold)
             Words(BuildConfig.COMMIT, 13.5.sp, color = c.soft)

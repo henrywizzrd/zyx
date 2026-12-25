@@ -32,6 +32,9 @@ at 50 10; sleep 3; at 67 93; sleep 5; shot queue
 adb shell input swipe $((W / 2)) $((H * 75 / 100)) $((W / 2)) $((H * 30 / 100)) 200; sleep 3; shot queue2
 adb shell input keyevent 4; sleep 2; at 82 63; sleep 2; at 93 63; sleep 3; shot menu
 adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2; at 41 94; sleep 3; shot library
+at 63 94; sleep 3; at 70 21; sleep 2; shot settings
+at 35 86; sleep 5; shot minimal
+at 17 93; sleep 1; shot minimal_move; sleep 12; shot minimal_lyrics
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
 adb shell pidof $PKG && echo "== still running"
