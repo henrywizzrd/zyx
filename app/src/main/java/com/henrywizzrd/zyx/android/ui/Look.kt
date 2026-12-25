@@ -19,6 +19,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.sp
@@ -36,8 +37,8 @@ val LocalColors = staticCompositionLocalOf { Dark }
 fun say(vi: String, en: String): String = if (Locale.getDefault().language == "vi") vi else en
 
 @Composable
-fun Words(text: String, size: TextUnit, modifier: Modifier = Modifier, color: Color = LocalColors.current.text, weight: FontWeight = FontWeight.Normal, lines: Int = 1) {
-    val style = remember(size, color, weight) { TextStyle(color = color, fontSize = size, fontWeight = weight, lineHeight = if (size.value > 0) (size.value * 1.3f).sp else TextUnit.Unspecified) }
+fun Words(text: String, size: TextUnit, modifier: Modifier = Modifier, color: Color = LocalColors.current.text, weight: FontWeight = FontWeight.Normal, lines: Int = 1, align: TextAlign = TextAlign.Unspecified) {
+    val style = remember(size, color, weight, align) { TextStyle(textAlign = align, color = color, fontSize = size, fontWeight = weight, lineHeight = if (size.value > 0) (size.value * 1.3f).sp else TextUnit.Unspecified) }
     BasicText(text, modifier, style, maxLines = lines, overflow = TextOverflow.Ellipsis)
 }
 

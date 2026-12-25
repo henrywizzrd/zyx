@@ -79,12 +79,19 @@ private fun withMusic(l: Lyrics, length: Long): List<Line> {
     return out
 }
 
+/** The words of a song: [ready] once the search has ended, [words] null when there are none. */
+class LyricsState {
+    var ready by mutableStateOf(false)
+    var words by mutableStateOf<Lyrics?>(null)
+}
+
+/** Looks the words up while [on]. */
 @Composable
-fun LyricsPanel(song: Song, modifier: Modifier = Modifier) {
-    var words by remember(song.id) { mutableStateOf(Found.of(song.id)) }
-    var ready by remember(song.id) { mutableStateOf(Found.has(song.id)) }
-    LaunchedEffect(song.id) {
-        if (ready) return@LaunchedEffect
+fun rememberLyrics(song: Song, on: Boolean): LyricsState {
+    val state = remember(song.id) { LyricsState().apply { ready = Found.has(song.id); words = Found.of(song.id) } }
+    LaunchedEffect(state, on) {
+        if (!on || Found.has(song.id)) return@LaunchedEffect
+        state.ready = false
         delay(600) // a burst of Next looks up only the song it ends on
         var waited = 0
         while (Now.loading && waited < 4000) { // the true length finds the right version
@@ -95,21 +102,30 @@ fun LyricsPanel(song: Song, modifier: Modifier = Modifier) {
         try {
             val l = Engine.lyrics(song, (Now.lengthMs / 1000).toInt())
             Found.keep(song.id, l)
-            words = l
+            state.words = l
             AppLog.add("lyrics", "${if (l == null) "none" else "${l.lines.size} lines, ${if (l.timed) "timed" else "plain"}, ${l.source}"} after ${System.currentTimeMillis() - t0} ms · ui/LyricsPanel.kt")
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
             AppLog.add("lyrics", "failed: ${e.message?.take(200)} · ui/LyricsPanel.kt")
         }
-        ready = true
+        state.ready = true
     }
+    return state
+}
+
+@Composable
+fun LyricsPanel(song: Song, modifier: Modifier = Modifier) = LyricsBody(rememberLyrics(song, true), modifier)
+
+/** [middle] is how far down the sung line stands, [fade] how much of the top melts away. */
+@Composable
+fun LyricsBody(state: LyricsState, modifier: Modifier = Modifier, ink: Color = Color.White, size: TextUnit = 28.sp, middle: Float = 0.4f, fade: Float = 0.12f) {
     Box(modifier, Alignment.Center) {
-        val l = words
+        val l = state.words
         when {
-            !ready -> Waiting(30.dp, Color.White)
-            l == null -> Words(say("Chưa tìm thấy lời cho bài này.", "No lyrics found for this song."), 16.sp, color = Color(0x99FFFFFF))
-            else -> Lines(remember(l, Now.lengthMs > 0) { withMusic(l, Now.lengthMs) }, l)
+            !state.ready -> Waiting(30.dp, ink)
+            l == null -> Words(say("Chưa tìm thấy lời cho bài này.", "No lyrics found for this song."), 16.sp, color = ink.copy(alpha = 0.6f))
+            else -> Lines(remember(l, Now.lengthMs > 0) { withMusic(l, Now.lengthMs) }, l, ink, size, middle, fade)
         }
     }
 }

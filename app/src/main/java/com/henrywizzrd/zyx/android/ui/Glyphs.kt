@@ -69,6 +69,7 @@ object Glyphs {
     private const val RING = "M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3Z"
     val save = Glyph(1f, Mark(d(RING), 1.8f), Mark(d("M12 8V16M8 12H16"), 1.8f, true))
     val saved = Glyph(1f, Mark(d(RING)), Mark(d(RING), 1.8f), Mark(d("M7.8 12.4L10.7 15.2L16.2 9.2"), 2.1f, true, true))
+    val down = Glyph(1f, Mark(d("M5 9L12 16L19 9"), 2.2f, true, true))
     val dots = Glyph(1f, Mark(dot(5f, 12f, 1.9f)), Mark(dot(12f, 12f, 1.9f)), Mark(dot(19f, 12f, 1.9f)))
     val next = Glyph(1f, Mark(d("M3 6H15M3 12H10M3 18H10"), 1.9f, true), Mark(d("M14 11.5L20.5 15.7L14 20Z"), 1.6f, true), Mark(d("M14 11.5L20.5 15.7L14 20Z")))
     val moon = Glyph(1f, Mark(d("M20 14.2A8.3 8.3 0 1 1 9.8 4A6.6 6.6 0 0 0 20 14.2Z")), Mark(d("M20 14.2A8.3 8.3 0 1 1 9.8 4A6.6 6.6 0 0 0 20 14.2Z"), 1.6f, true))

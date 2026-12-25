@@ -24,6 +24,7 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.RoundRect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.geometry.lerp
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Outline
@@ -60,6 +61,8 @@ object Sheet {
     var from: Spot? = null
     internal var pill = Rect.Zero
     internal var art = Rect.Zero
+    /** Where the open player shows the cover, and its corner; each look sets its own. */
+    internal var landing: () -> Pair<Rect, Float> = { Rect.Zero to 0f }
 
     suspend fun open() {
         measure()
@@ -95,7 +98,6 @@ fun PlayerSheet() {
     if (Now.song == null) return
     val scope = rememberCoroutineScope()
     val shown by remember { derivedStateOf { Sheet.p.value > 0f } }
-    var artBottom by remember { mutableFloatStateOf(0f) }
     val edge = remember { Path() }
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
@@ -103,10 +105,12 @@ fun PlayerSheet() {
     // the clock and battery of the phone: white over the player, as the theme says elsewhere
     val view = LocalView.current
     val dark = LocalColors.current.dark
-    LaunchedEffect(Sheet.up, dark) {
+    val minimal = Kept.look == "minimal"
+    val page = plain(dark).page
+    LaunchedEffect(Sheet.up, dark, minimal) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
-            isAppearanceLightStatusBars = !Sheet.up && !dark
-            isAppearanceLightNavigationBars = !Sheet.up && !dark
+            isAppearanceLightStatusBars = (!Sheet.up || minimal) && !dark
+            isAppearanceLightNavigationBars = (!Sheet.up || minimal) && !dark
         }
     }
 
@@ -124,7 +128,7 @@ fun PlayerSheet() {
                 val full = Rect(0f, 0f, size.width, size.height)
                 shape = Window(lerp(Sheet.pill, full, v), Sheet.pill.height / 2 * (1f - v) + 28.dp.toPx() * v * (1f - v))
             }
-            .drawBehind { drawRect(Now.tone, alpha = (Sheet.p.value / 0.08f).coerceAtMost(1f)) }
+            .drawBehind { drawRect(if (minimal) page else Now.tone, alpha = (Sheet.p.value / 0.08f).coerceAtMost(1f)) }
             .pointerInput(Unit) {
                 val speed = VelocityTracker()
                 var pulled = 0f
@@ -155,23 +159,23 @@ fun PlayerSheet() {
             translationX = box.left
             translationY = box.top
             alpha = ((v - 0.1f) / 0.35f).coerceIn(0f, 1f)
-        }) { ClassicPlayer { artBottom = it } }
+        }) { if (minimal) MinimalPlayer() else ClassicPlayer() }
 
         Spacer(Modifier.fillMaxSize().drawBehind {
             val v = Sheet.p.value
             val cover = Now.cover
             if (cover == null || v <= 0f || v >= 1f) return@drawBehind
-            val to = Rect(0f, 0f, size.width, artBottom)
+            val (to, round) = Sheet.landing()
             val at = lerp(Sheet.art, to, v)
             edge.rewind()
-            edge.addRoundRect(RoundRect(at, CornerRadius(10.dp.toPx() * (1f - v))))
-            clipPath(edge) { drawCover(cover, at, 1f - ((v - 0.72f) / 0.28f).coerceIn(0f, 1f)) }
+            edge.addRoundRect(RoundRect(at, CornerRadius(10.dp.toPx() * (1f - v) + round * v)))
+            clipPath(edge) { drawCover(cover, at, 1f - ((v - 0.72f) / 0.28f).coerceIn(0f, 1f), if (minimal) grey(v) else null) }
         })
     }
 }
 
 /** Fills [to] with the middle of the picture. */
-fun DrawScope.drawCover(image: ImageBitmap, to: Rect, alpha: Float = 1f) {
+fun DrawScope.drawCover(image: ImageBitmap, to: Rect, alpha: Float = 1f, tint: ColorFilter? = null) {
     if (to.width < 1f || to.height < 1f) return
     val k = min(image.width / to.width, image.height / to.height)
     val w = (to.width * k).roundToInt().coerceIn(1, image.width)
@@ -180,6 +184,6 @@ fun DrawScope.drawCover(image: ImageBitmap, to: Rect, alpha: Float = 1f) {
         image,
         IntOffset((image.width - w) / 2, (image.height - h) / 2), IntSize(w, h),
         IntOffset(to.left.roundToInt(), to.top.roundToInt()), IntSize(to.width.roundToInt(), to.height.roundToInt()),
-        alpha = alpha, filterQuality = FilterQuality.Medium,
+        alpha = alpha, colorFilter = tint, filterQuality = FilterQuality.Medium,
     )
 }

@@ -25,6 +25,9 @@ object Kept {
     var history by mutableStateOf<List<Heard>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
 
+    /** The player's look: "classic" or "minimal". */
+    var look by mutableStateOf("classic"); private set
+
     fun open(context: Context) {
         store = context.getSharedPreferences("kept", Context.MODE_PRIVATE)
         recent = runCatching { songsOf(JSONArray(store.getString("recent", "[]"))) }.getOrDefault(emptyList())
@@ -33,6 +36,7 @@ object Kept {
             JSONArray(store.getString("history", "[]")).let { a -> (0 until a.length()).mapNotNull { i -> a.getJSONObject(i).let { o -> songOf(o)?.let { Heard(it, o.getLong("at")) } } } }
         }.getOrDefault(emptyList())
         autoplay = store.getBoolean("autoplay", true)
+        look = store.getString("look", null) ?: "classic"
         searched = runCatching { JSONArray(store.getString("searched", "[]")).let { a -> List(a.length()) { a.getString(it) } } }.getOrDefault(emptyList())
     }
 
@@ -55,6 +59,11 @@ object Kept {
         autoplay = on
         store.edit().putBoolean("autoplay", on).apply()
         if (on) PlaybackService.refill?.invoke()
+    }
+
+    fun chooseLook(id: String) {
+        look = id
+        store.edit().putString("look", id).apply()
     }
 
     fun searchedFor(text: String) = words((listOf(text) + searched.filter { !it.equals(text, true) }).take(12))

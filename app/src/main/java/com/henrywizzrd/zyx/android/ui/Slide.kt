@@ -31,6 +31,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.progressBarRangeInfo
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.setProgress
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 
@@ -39,7 +40,7 @@ import kotlinx.coroutines.launch
  * Tap or slide sideways; a move up or down is left to the page, so pulling the player down never gets stuck here.
  */
 @Composable
-fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDone: (Float) -> Unit, modifier: Modifier = Modifier, fill: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF)) {
+fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDone: (Float) -> Unit, modifier: Modifier = Modifier, fill: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), thick: Dp = 6.dp, knob: Boolean = false) {
     val scope = rememberCoroutineScope()
     val grow = remember { Animatable(0f) }
     var held by remember { mutableFloatStateOf(-1f) }
@@ -80,7 +81,7 @@ fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDon
                 }
             }
             .drawBehind {
-                val h = 6.dp.toPx() * (1f + 0.6f * grow.value)
+                val h = thick.toPx() * (1f + 0.6f * grow.value)
                 val top = (size.height - h) / 2
                 val r = CornerRadius(h / 2)
                 val at = if (held >= 0f) held else value().coerceIn(0f, 1f)
@@ -88,6 +89,10 @@ fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDon
                 path.rewind()
                 path.addRoundRect(RoundRect(0f, top, size.width, top + h, r))
                 clipPath(path) { drawRect(fill, Offset(0f, top), Size(size.width * at, h)) }
+                if (knob) {
+                    val s = 14.dp.toPx() * (1f + 0.2f * grow.value)
+                    drawRoundRect(fill, Offset(size.width * at - s / 2, (size.height - s) / 2), Size(s, s), CornerRadius(4.dp.toPx()))
+                }
             }
     )
 }

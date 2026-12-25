@@ -63,7 +63,7 @@ fun clock(ms: Long): String = (ms.coerceAtLeast(0) / 1000).let { "${it / 60}:${(
 
 /** The Classic player of ZYX Lab (src/screens/NowPlayingScreen.tsx, upright). */
 @Composable
-fun ClassicPlayer(onArt: (Float) -> Unit) {
+fun ClassicPlayer() {
     val scope = rememberCoroutineScope()
     val song = Now.song ?: return
     // the next song slides in from its side
@@ -89,7 +89,7 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
                 Column(Modifier.fillMaxSize()) {
                     // The cover runs edge to edge and melts into the background at its foot
                     Spacer(
-                        Modifier.weight(1f).fillMaxWidth().onSizeChanged { onArt(it.height.toFloat()) }
+                        Modifier.weight(1f).fillMaxWidth().onSizeChanged { Sheet.landing = { Rect(0f, 0f, it.width.toFloat(), it.height.toFloat()) to 0f } }
                             .graphicsLayer {
                                 compositingStrategy = CompositingStrategy.Offscreen
                                 val v = swap.value
@@ -154,6 +154,7 @@ fun ClassicPlayer(onArt: (Float) -> Unit) {
                         if (Now.repeat == Repeat.One) Words("1", 9.sp, color = On, weight = FontWeight.Black)
                     }
                 }
+                Spacer(Modifier.height(18.dp))
                 Loudness()
                 Row(Modifier.fillMaxWidth().padding(top = 14.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                     Spacer(Modifier.width(40.dp))
@@ -186,7 +187,7 @@ private fun Side(onTap: () -> Unit, label: String, width: Int = 40, content: @Co
 
 /** The time bar. Its clock runs only while the player is on the screen; each tick redraws the bar, each second the two texts. */
 @Composable
-private fun Time() {
+fun Time(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Color(0x8CFFFFFF), whole: Boolean = false) {
     var at by remember { mutableLongStateOf(0L) }
     var held by remember { mutableFloatStateOf(-1f) }
     var wait by remember { mutableLongStateOf(0L) } // after a jump the old time is still reported for a moment
@@ -211,23 +212,24 @@ private fun Time() {
                 wait = System.currentTimeMillis() + 700
                 Now.seek(it)
             },
+            fill = ink, track = track,
         )
         Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
-            Words(clock(second * 1000), 12.sp, color = Color(0x8CFFFFFF), weight = FontWeight.SemiBold)
+            Words(clock(second * 1000), 12.sp, color = soft, weight = FontWeight.SemiBold)
             Words(
-                if (Now.failed) say("Không phát được", "Couldn't play") else "-" + clock(length - second * 1000),
-                12.sp, color = if (Now.failed) Color(0xFFFF8A80) else Color(0x8CFFFFFF), weight = FontWeight.SemiBold,
+                if (Now.failed) say("Không phát được", "Couldn't play") else if (whole) clock(length) else "-" + clock(length - second * 1000),
+                12.sp, color = if (Now.failed) (if (whole) ink else Color(0xFFFF8A80)) else soft, weight = FontWeight.SemiBold,
             )
         }
     }
 }
 
 @Composable
-private fun Loudness() {
+fun Loudness(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Soft, knob: Boolean = false) {
     var level by remember { mutableFloatStateOf(Now.volume) }
-    Row(Modifier.fillMaxWidth().padding(top = 18.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-        Icon(Glyphs.quiet, 18.dp, Soft)
-        Slide(say("Âm lượng", "Volume"), { level }, { level = it; Now.volume = it }, { level = it; Now.volume = it }, Modifier.weight(1f))
-        Icon(Glyphs.loud, 18.dp, Soft)
+    Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        Icon(Glyphs.quiet, 18.dp, soft)
+        Slide(say("Âm lượng", "Volume"), { level }, { level = it; Now.volume = it }, { level = it; Now.volume = it }, Modifier.weight(1f), ink, track, if (knob) 4.dp else 6.dp, knob)
+        Icon(Glyphs.loud, 18.dp, soft)
     }
 }
