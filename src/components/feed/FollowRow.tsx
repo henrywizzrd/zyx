@@ -27,6 +27,7 @@ import { useProfile } from '../../data/profile';
 import { isLightBg } from '../../theme/accents';
 import { Tap } from '../Tap';
 import { LoopPost } from './LoopPost';
+import { FeedOptionsButton, SwipeInvite } from './SwipeFeed';
 
 type Person = Awaited<ReturnType<typeof fetchFollowing24h>>[number];
 const SEEN = 'feed:seen24';
@@ -60,8 +61,10 @@ export const FollowRow = React.memo(function FollowRow() {
   return (
     <View style={code ? { marginBottom: 6, marginHorizontal: -8 } : { marginBottom: 18 }}>
       {/* direction A (07/12): post from the top of the Feed — a glass "What's new?" field with a Post pill */}
+      {/* 26/12: the round button beside it opens the Feed's options (list or swipe, autoplay, history) */}
       {!pop && (
-        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, toon && { height: 62, paddingTop: 13, marginTop: 8, marginBottom: 30 }, code && { height: 54, marginBottom: 6 }]}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: toon ? 30 : code ? 6 : 14, marginTop: toon ? 8 : 0 }}>
+        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, { flex: 1, marginBottom: 0 }, toon && { height: 62, paddingTop: 13 }, code && { height: 54 }]}>
           {/* light frost like the posts (11/12, Tyson) */}
           {code ? <WinFill on /> : <FrostFill radius={24} sunk={skinMode.id !== 'cartoon'} />}
           <View style={[styles.me, { backgroundColor: mono(me.avatarColor) }]}>
@@ -72,10 +75,16 @@ export const FollowRow = React.memo(function FollowRow() {
             <Text style={{ color: code ? CODE.ink : toon ? '#FFFFFF' : text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
           </View>
         </Tap>
+        <FeedOptionsButton size={50} />
+        </View>
       )}
+      <SwipeInvite />
       <View style={code ? { paddingBottom: 12, display: people?.length ? 'flex' : 'none' } : null}>
       {code ? <><WinFill /><WinBar name={t('community.followingCount')} icon="people-outline" /></> : (
-      <Text style={pop ? { color: textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 10, marginHorizontal: 2 } : { color: text, fontSize: 18, fontWeight: '700', marginBottom: 10, marginHorizontal: 2 }}>{t('feed.newFromFollowing')}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 10 }}>
+        <Text style={[{ flex: 1, marginHorizontal: 2 }, pop ? { color: textSecondary, fontSize: 13, fontWeight: '600' } : { color: text, fontSize: 18, fontWeight: '700' }]}>{t('feed.newFromFollowing')}</Text>
+        {pop ? <FeedOptionsButton /> : null}
+      </View>
       )}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: code ? 13 : 0 }}>
         {/* Pop keeps the New post tile; Default posts from the field above (07/12) */}

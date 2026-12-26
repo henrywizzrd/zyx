@@ -356,7 +356,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
 // The cover to show for an attachment: a web image as is; a playlist from someone's phone (its cover path only
 // works on that phone) uses the cover of their public copy on the server; my own playlist uses the file on this
 // phone. Animated covers (GIF) play, the image view supports them
-function useAttachCover(a: Post['attach']): string | undefined {
+export function useAttachCover(a: Post['attach']): string | undefined {
   const thumb = a?.thumb;
   const web = !!thumb && /^https?:/i.test(thumb);
   const mine = !!a && a.source === 'local' && !!getPlaylist(a.id);

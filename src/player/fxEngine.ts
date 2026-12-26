@@ -2002,6 +2002,44 @@ function reopen() {
   if (curId) loadTrack(curId);
 }
 
+// ---------- An audio context that says "running" but stands still ----------
+// iPhone, log 26/12 23:26 (Voice, silence for 40 s): the music was paused from outside while the app was in the background.
+// iOS stops the library's engine then and, when it does not ask for the music to go on, leaves it stopped, while the
+// context keeps the state "running". So the state cannot be trusted, only its clock. resume() does restart such an engine
+// (AudioContext.cpp: it looks at the driver as well). So: resume() at every play after a pause, and when the clock still
+// stands, the sound goes back to the main player until it moves
+const FROZEN_MS = 800;
+let clockWas = { c: null as Ctx | null, t: -1, at: 0 };
+let clockTries = 0; // 0 = the clock runs
+let clockTriedAt = 0;
+let wasPaused = false;
+// false = stands still, nothing can be heard from the effects
+function clockRuns(c: Ctx): boolean {
+  const now = Date.now();
+  const t = c.currentTime;
+  if (clockWas.c !== c || t !== clockWas.t) {
+    const first = clockWas.c !== c;
+    clockWas = { c, t, at: now };
+    if (first || !clockTries) return true;
+    flog(`the audio context runs again after ${clockTries} restart(s) · src/player/fxEngine.ts (clockRuns)`);
+    clockTries = 0;
+    prog = { src: null, p: -1, ok: false }; // the source has to prove that it plays before the sound goes to it
+    stuck = { p: -1, at: now };
+    if (source) source.pause(); // starts again at the right second below
+    return true;
+  }
+  if (!clockTries && now - clockWas.at < FROZEN_MS) return true;
+  if (now - clockTriedAt > 1500) {
+    clockTriedAt = now;
+    clockTries++;
+    if (clockTries <= 5) flog(`the audio context says ${c.state} but stands still at ${t.toFixed(1)}s, restart ${clockTries}, sound from the main player · src/player/fxEngine.ts (clockRuns)`);
+    // the second time and later: a full stop first
+    const go = clockTries > 1 ? c.suspend().catch(() => {}).then(() => c.resume()) : c.resume();
+    go.catch((e) => clockTries <= 5 && flog(`restart failed: ${String(e)} · src/player/fxEngine.ts (clockRuns)`));
+  }
+  return false;
+}
+
 // Đồng bộ với trình phát chính. force: chạy lại ngay cả khi không lệch
 function sync(force = false) {
   bgStats.sync++;
@@ -2024,7 +2062,14 @@ function sync(force = false) {
     if (src.playing) src.pause();
     deadSince = 0;
     stuck = { p: -1, at: Date.now() };
+    wasPaused = true;
     return;
+  }
+  if (wasPaused) {
+    // Costs nothing when the engine is alive; brings it back when iOS stopped it during the pause (clockRuns above)
+    wasPaused = false;
+    clockWas = { c, t: c.currentTime, at: Date.now() };
+    c.resume().catch((e) => flog(`resume lỗi: ${String(e)}`));
   }
   // Bộ âm thanh không chạy (bị hệ thống dừng khi chạy nền, có cuộc gọi...): thử bật lại; quá 1,5 giây vẫn không chạy
   // thì trả tiếng về trình phát chính cho khỏi im lặng, chạy lại được thì tự chuyển về hiệu ứng
@@ -2043,6 +2088,15 @@ function sync(force = false) {
     return;
   }
   deadSince = 0;
+  if (!clockRuns(c)) {
+    if (holdId) endHold();
+    if (wantMix !== 0) {
+      wantMix = 0;
+      setMix(0, 0.15);
+    }
+    stuck = { p: -1, at: Date.now() };
+    return;
+  }
   // Vừa đổi tốc độ: nguồn đang mở với tốc độ cũ → mở lại với tốc độ mới
   if (gliding) return; // đang trượt tốc độ: đừng tua (thời gian hai bên đang đổi cùng nhịp)
   if (Math.abs(src.rate - liveRate) > 0.001) {

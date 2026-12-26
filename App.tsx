@@ -94,6 +94,8 @@ import { NotificationsScreen } from './src/screens/NotificationsScreen';
 import { LiveTabScreen } from './src/screens/LiveTabScreen';
 import { AlexMessageHost } from './src/components/AlexMessage';
 import { RoomSync } from './src/components/RoomSync';
+import { FeedSoundGate } from './src/components/feed/feedSound';
+import { FeedHistoryScreen } from './src/screens/FeedHistoryScreen';
 import { loadFonts } from './src/theme/fonts';
 import { installDeviceReport } from './src/data/deviceReport';
 
@@ -497,6 +499,8 @@ const PageBody = React.memo(function PageBody({ pg }: { pg: Page }) {
         <SearchLayoutScreen />
       ) : pg.type === 'searchSongs' ? (
         <SearchSongsScreen />
+      ) : pg.type === 'feedHistory' ? (
+        <FeedHistoryScreen />
       ) : pg.type === 'importMissing' ? (
         <ImportMissingScreen id={pg.id} />
       ) : pg.type === 'updates' ? (
@@ -580,6 +584,8 @@ const StillHosts = React.memo(function StillHosts() {
       <CoverTintSync />
       <PerfInfo />
       <RoomSync />
+      {/* the swipe Feed's sound: outside the tabs, which freeze when they are hidden */}
+      <FeedSoundGate />
       <UpdateNotice />
       <GlassWarningHost />
       <UpdateHost />

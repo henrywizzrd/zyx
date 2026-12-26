@@ -15,6 +15,8 @@ import { WrapPill } from '../components/WrapPill';
 import { artistRefKey, ArtistRef, explore, findArtist, homeFeed, loadTrending, once, useRemote } from '../data/homeData';
 import { LoopPost } from '../components/feed/LoopPost';
 import { FollowRow } from '../components/feed/FollowRow';
+import { SwipeFeed } from '../components/feed/SwipeFeed';
+import { useFeedPrefs } from '../data/feedSwipe';
 import { RoomsPanel } from '../components/RoomsPanel';
 import { HOME_TAB_ORDER, HomeBento } from '../components/HomeBento';
 import { HomeSwitcher } from '../components/HomeSwitcher';
@@ -30,6 +32,7 @@ import { CardDeck } from '../components/kit/CardDeck';
 
 const SWITCH_H = 52; // HomeSwitcher's height
 import { CLUSTER_H } from '../components/TopCluster';
+import { useScreenSize } from '../components/ScreenSize';
 import { HEADER_GAP, HEADER_H, HEADER_SIDE, ScrollEdge, TabHeader } from '../components/TabHeader';
 import { StreakAvatar } from '../components/StreakAvatar';
 import { AlexBubble, BUBBLE_MIN } from '../components/AlexBubble';
@@ -104,6 +107,17 @@ function CommunityEmpty({ posts, error, refresh }: { posts: unknown[] | null; er
 
 // Landscape: the right column shows the posts; the column scrolls on its own, a "more" button loads older posts
 function CommunityInline() {
+  // sideways: the pile takes the height of the screen, or the posts one under another
+  const swipe = useFeedPrefs().mode === 'swipe';
+  return swipe ? <SwipeInline /> : <PostsInline />;
+}
+function SwipeInline() {
+  const { height } = useScreenSize();
+  const pad = useContentInsets();
+  const [w, setW] = useState(0);
+  return <View onLayout={(e) => setW(Math.round(e.nativeEvent.layout.width))}>{w > 0 ? <SwipeFeed width={w} height={height - pad.top - pad.bottom - CLUSTER_H - 40} on /> : null}</View>;
+}
+function PostsInline() {
   const { theme } = useTheme();
   const t = useT();
   const { posts, error, more, refresh, loadMore } = useFeed(20);
@@ -1220,6 +1234,7 @@ const useGlassLayer: () => { wake: { value: number } } | null =
   Platform.OS === 'web' ? () => null : require('../components/glass/GlassLayer').useGlassLayer;
 const KEEP_POSTS = 4; // posts that stay built (hidden) while Song is showing: what fills the first screen of Feed
 const noRefresh = () => {};
+const NO_POSTS: Post[] = [];
 // How Home hides the page that is not chosen (Song or Feed), 08/12. NOT display: none any more.
 // Log 17:22: every switch still froze the screen ~140 ms about 0.1 s after the tap, although React now only flips a
 // style. Cause (expo-image, ImageView.swift): an image view reloads its picture whenever its size goes from empty to
@@ -1247,16 +1262,23 @@ function HomeList({
   // switching back does not build them again (that was most of the lag between the bar and the page)
   const feedBuilt = useRef(false);
   if (community) feedBuilt.current = true;
-  const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, feedBuilt.current);
+  // 26/12: the Feed can be a pile of cards instead of a list (components/feed/SwipeFeed.tsx). Each loads only when shown
+  const swipe = useFeedPrefs().mode === 'swipe';
+  const [fresh, setFresh] = useState(0);
+  const listBuilt = useRef(false);
+  if (community && !swipe) listBuilt.current = true;
+  const { width: winW, height: winH } = useScreenSize();
+  const pileH = winH - pad.top - HEADER_GAP - SWITCH_H - (isCode() ? 12 : 22) - pad.bottom - pad.endPadding;
+  const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, listBuilt.current);
   const { accent, accentText } = theme.colors;
-  const allRows = feedBuilt.current ? (posts ?? []) : [];
+  const allRows = listBuilt.current && !swipe ? (posts ?? []) : NO_POSTS;
   // On Song the hidden posts take no room (height 0), so the list believed its screen was empty and kept building more
   // and more posts under the Song page — 5 to 9 new posts mounted during every switch to Song (log 08/12 17:33), right
   // while the page was sliding in. On Song the list now only keeps the first few posts (already built, hidden); the
   // rest come back, below the fold, when Feed is opened again.
   const kept = useMemo(() => allRows.slice(0, KEEP_POSTS), [allRows]);
   const rows = community ? allRows : kept;
-  const refreshFeed = useCallback(() => refresh(true), [refresh]);
+  const refreshFeed = useCallback(() => (swipe ? setFresh((n) => n + 1) : refresh(true)), [refresh, swipe]);
   const hide = community ? undefined : TUCKED; // see TUCKED: hidden, but never an empty size
   // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
   const renderPost = useCallback(
@@ -1281,7 +1303,7 @@ function HomeList({
       scrollEventThrottle={16}
       showsVerticalScrollIndicator={false}
       keyboardShouldPersistTaps="handled"
-      onEndReached={community ? loadMore : undefined}
+      onEndReached={community && !swipe ? loadMore : undefined}
       onEndReachedThreshold={0.6}
       // feed posts are heavy (big cover, comments): mount a few at a time so switching to Feed doesn't stall (07/12 log)
       initialNumToRender={3}
@@ -1310,15 +1332,15 @@ function HomeList({
             <View pointerEvents={hide ? 'none' : 'auto'} accessibilityElementsHidden={!!hide} importantForAccessibility={hide ? 'no-hide-descendants' : 'auto'} style={hide}>
               <Animated.View style={swapStyle}>
                 <Prof id="Home.followRow">
-                  <FollowRow />
+                  {swipe ? <SwipeFeed width={winW - pad.left - pad.right - PAD * 2} height={pileH} on={community} fresh={fresh} /> : <FollowRow />}
                 </Prof>
               </Animated.View>
             </View>
           )}
         </>
       }
-      ListEmptyComponent={community ? <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} /> : undefined}
-      ListFooterComponent={community && posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
+      ListEmptyComponent={community && !swipe ? <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} /> : undefined}
+      ListFooterComponent={community && !swipe && posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
       renderItem={renderPost}
     />
   );
