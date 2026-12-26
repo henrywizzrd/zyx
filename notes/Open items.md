@@ -1,12 +1,11 @@
 # Open items
 
 - Widgets (`a871e016`): owner's test. First question: do they show the song on an iPhone app signed with ESign or SideStore (app group)? Then Alex and Recently played. To watch: Android's streak only changes while ZYX runs.
-- Voice: the owner heard a clip with the singer taken out (Spleeter 2 stems, voice an octave down, music untouched) on 2026-12-27 and it did not sound real either. He leans to dropping the idea; whether the Voice key leaves the app is not decided.
-- New idea (2026-12-27): an epic / cinema sound for headphones, the singer in the middle and the band around in a big hall. Trial clip made with and without taking the singer out; no verdict yet.
+- Voice: dropped by the owner on 2026-12-27. Taken out of the code (engine, sheet, players, strings), not pushed yet; it goes with the next update.
+- New idea (2026-12-27): an epic / cinema sound for headphones, the singer in the middle and the band around in a big hall. First clip: "okay, not very good yet". Second clip made: a cleaner separation model (UVR MDX-Net Voc_FT; slow, licence unclear), measured ear responses (IRCAM), the hall steps back while the singer sings. Waiting for the owner's ear.
 - The Code map now moves during a scroll on Android: watch the A51 and S21 FE.
 - Swipe Feed and the audio engine fix (`629e28ad`): owner's test. To watch: how fast a card starts to sound, whether the dock's music always comes back, dragging on the A51.
 - Theme Code and Voice (`a7d71427`, `dc82c2f8`): owner's test of the map fix, of Voice by ear, of the iPhone locked for 10 minutes with Voice on, and of the A51 and S21 FE.
-- Voice decodes the whole song (about 80 to 100 MB). A pitch control for streamed songs needs a native build.
 - v1.5.0: publish the draft (owner). Then watch Sentry for the audio library crash.
 - Expo update quota: move stable's updates to our own server like Lab, or upgrade. Undecided.
 - iPhone: one stall of about 1.3 s on the first hold of the player picker after an install. Cause unknown.
