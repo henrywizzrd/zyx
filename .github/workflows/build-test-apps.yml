@@ -156,6 +156,8 @@ jobs:
             rm -rf "$APP" && cp -R build/unsigned-copy "$APP"
             echo "::warning title=Widgets::ad-hoc signing failed, the IPA is unsigned"
           fi
+      - name: Widgets - report
+        run: bash scripts/ci/widget-report.sh "$(ls -d build/Zyx.xcarchive/Products/Applications/*.app | head -n 1)"
       - name: Đóng gói IPA
         run: |
           mkdir -p Payload

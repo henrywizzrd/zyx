@@ -8,6 +8,7 @@ import { streakAhead, useStreak } from '../data/streak';
 import { useT } from '../i18n';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { useTheme } from '../theme/ThemeProvider';
+import { checkSigning } from './check';
 import { buildLooks, hasWidgets, useWidgetLooks } from './looks';
 import type { Handle, NowProps, StreakProps } from './types';
 
@@ -26,6 +27,7 @@ function widgets() {
   } catch (e) {
     log('error', `Widgets could not start: ${e instanceof Error ? e.message : String(e)} · ${WHERE} (widgets)`);
   }
+  if (Platform.OS === 'ios') checkSigning();
   return kit;
 }
 

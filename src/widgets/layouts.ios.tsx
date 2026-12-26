@@ -103,5 +103,18 @@ function Streak(p: StreakProps, env: WidgetEnvironment<Conf>) {
   );
 }
 
+// 27/12: the plainest widget there is, no style to pick and nothing from the app. On an iPhone whose Add Widget list has none
+// of ours: if this one shows up alone, the style picker is at fault; if it does not either, iOS refuses the whole part.
+// Goes away once that is known (also in app.json).
+function Test() {
+  'widget';
+  return (
+    <VStack modifiers={[containerBackground('#FFFFFF', 'widget')]}>
+      <Text modifiers={[font({ size: 17, weight: 'semibold' }), foregroundStyle('#141518')]}>ZYX test</Text>
+    </VStack>
+  );
+}
+
 export const nowPlaying = createWidget<NowProps, Conf>('ZyxNowPlaying', NowPlaying);
 export const streak = createWidget<StreakProps, Conf>('ZyxStreak', Streak);
+export const test = createWidget('ZyxTest', Test);

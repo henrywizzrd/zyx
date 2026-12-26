@@ -124,6 +124,16 @@
                 "targetCellHeight": 2,
                 "initialLayout": "./src/widgets/layouts.android.tsx"
               }
+            },
+            {
+              "name": "ZyxTest",
+              "displayName": "ZYX test",
+              "description": "Only here to find out why the other two are missing",
+              "ios": {
+                "supportedFamilies": ["systemSmall"],
+                "initialLayout": "./src/widgets/layouts.ios.tsx"
+              },
+              "android": null
             }
           ]
         }
