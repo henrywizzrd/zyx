@@ -63,3 +63,13 @@ if (!old.includes('ZYX keep rules')) {
   fs.writeFileSync(rulesFile, old + rules);
   console.log('R8 keep rules added');
 }
+
+// ---- 3. Memory ----
+// With the widgets' UI library in the app R8 ran out of Gradle's 2 GB (27/12, 17 minutes and then "Java heap space").
+// The build machine has 16 GB
+const propsFile = path.join('android', 'gradle.properties');
+const props = fs.readFileSync(propsFile, 'utf8');
+const more = props.replace(/^org\.gradle\.jvmargs=.*$/m, 'org.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g');
+if (!more.includes('-Xmx6g')) throw new Error('gradle.properties: org.gradle.jvmargs not found');
+fs.writeFileSync(propsFile, more);
+console.log('Gradle memory: 6 GB');
