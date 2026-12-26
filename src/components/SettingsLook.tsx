@@ -12,6 +12,8 @@ import { useT } from '../i18n';
 import { FrostFill } from './kit/FrostFill';
 import { HomeArt } from './LookArt';
 import { Chevron, Row } from './SettingsUI';
+import { isCode } from '../theme/skin';
+import { WinBar, WinFill } from './codeui/Win';
 import { Tap } from './Tap';
 import { APP_ICONS, SEASONAL_ICONS, WORD_PREVIEWS, appIconsAvailable, currentAppIcon, parseWordIcon } from '../data/appIcons';
 import { useNavStack } from '../nav/Nav';
@@ -44,7 +46,8 @@ export function ProfileHero({
   const t = useT();
   const { text, textSecondary } = theme.colors;
   return (
-    <View style={styles.hero}>
+    <View style={[styles.hero, isCode() && { padding: 11 }]}>
+      {isCode() ? <WinFill on /> : null}
       <Tap kind="row" radius={16} onPress={onOpen} style={styles.heroMain}>
         {avatar}
         <View style={{ flex: 1, minWidth: 0 }}>
@@ -83,7 +86,7 @@ export function LookCard({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =>
   const pop = theme.style === 'pop';
   const icon = useIconNow(theme.colors.glassTint === 'dark');
   const look = React.useMemo(() => lookOfTheme(theme), [theme]);
-  const names = { haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' };
+  const names: Record<ThemeT['style'], string> = { code: 'Code', haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' };
   const rows: { key: string; title: string; value: string; onPress: () => void }[] = [
     { key: 'theme', title: t('settings.theme'), value: names[theme.style], onPress: onTheme },
     { key: 'player', title: t('settings.tile.player'), value: t(LOOK_NAME[lookOf(theme.player.look)]), onPress: onPlayer },
@@ -92,9 +95,9 @@ export function LookCard({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =>
   // hidden on builds without the native icon module (older installs that got this code by OTA update)
   if (appIconsAvailable()) rows.push({ key: 'icon', title: t('settings.tile.icon'), value: icon.label, onPress: onIcon });
   const toon = theme.style === 'cartoon';
-  return (
+  const body = (
     <View style={[styles.look, { borderRadius: pop ? 14 : 20 }, toon && { paddingTop: 22 }, lookSkin(theme)]}>
-      {!pop && <FrostFill radius={20} />}
+      {!pop && !isCode() && <FrostFill radius={20} />}
       <Tap kind="card" radius={16} onPress={onTheme} accessibilityLabel={t('settings.theme')} style={{ width: 88, height: 158 }}>
         <HomeArt theme={theme} look={look} style={theme.style} width={88} height={158} radius={16} quiet />
         <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 16, borderCurve: 'continuous', borderWidth: pop ? 1.5 : StyleSheet.hairlineWidth, borderColor: pop ? popMode.ink : theme.colors.border }]} />
@@ -110,6 +113,14 @@ export function LookCard({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =>
           </Tap>
         ))}
       </View>
+    </View>
+  );
+  if (!isCode()) return body;
+  return (
+    <View>
+      <WinFill />
+      <WinBar name={t('settings.group.appearance')} icon="color-palette-outline" />
+      <View style={{ marginTop: -14 }}>{body}</View>
     </View>
   );
 }

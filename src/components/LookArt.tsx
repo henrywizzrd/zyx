@@ -6,10 +6,11 @@
 import React from 'react';
 import type { SearchLayout } from './search/layout';
 import { Image, View } from 'react-native';
-import Svg, { Circle, ClipPath, Defs, G, Path, Rect } from 'react-native-svg';
+import Svg, { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from 'react-native-svg';
 import { themeWith, type Look } from '../theme/ThemeProvider';
 import { POP_SHADOW_OFFSET } from '../theme/pop';
 import type { PlayerLook, Theme } from '../theme/types';
+import { CODE } from '../theme/skin';
 import { isLightBg } from '../theme/accents';
 
 const SCENES = {
@@ -28,7 +29,44 @@ function paint(c: string): { fill: string; fillOpacity: number } {
 const LINE = { thin: 0.9, bold: 1.4, chunky: 2 } as const;
 
 // quiet: the cover stays grey (Settings, where the drawing only says which style is on)
-export const HomeArt = React.memo(function HomeArt({ theme, look, style, width, height, radius, quiet }: {
+// Code: windows over the map — playlists beside the hours, a list, the taskbar
+const CodeArt = ({ width, height, radius }: { width: number; height: number; radius: number }) => {
+  const H = (100 * height) / width;
+  const win = (x: number, y: number, w: number, h: number, on?: boolean) => <Rect key={`${x}-${y}`} x={x} y={y} width={w} height={h} rx={5} fill={CODE.win} stroke={on ? CODE.mint : CODE.edge} strokeWidth={on ? 1.2 : 0.8} />;
+  const bit = (x: number, y: number, w: number, h: number, c: string, r = 1.6) => <Rect key={`b${x}-${y}`} x={x} y={y} width={w} height={h} rx={r} fill={c} />;
+  const listH = H - 27 - 19 - 78 - 8;
+  return (
+    <View style={{ width, height, borderRadius: radius, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: '#0B1C2A' }}>
+      <Svg width={width} height={height} viewBox={`0 0 100 ${H}`}>
+        {[14, 24, 34, 44, 54, 64].map((r, i) => <Ellipse key={r} cx={82} cy={H * 0.6} rx={r} ry={r * 1.25} fill="none" stroke={i % 3 ? CODE.green : CODE.mint} strokeOpacity={i % 3 ? 0.45 : 0.8} strokeWidth={0.7} />)}
+        {[10, 20, 30, 40].map((r) => <Ellipse key={`t${r}`} cx={6} cy={4} rx={r * 1.4} ry={r} fill="none" stroke={CODE.green} strokeOpacity={0.5} strokeWidth={0.7} />)}
+        {win(5, 20, 55, 54, true)}
+        {win(63, 20, 32, 54)}
+        {bit(10, 25, 18, 3, CODE.mint)}
+        {[0, 1, 2, 3, 4, 5].map((i) => bit(10 + (i % 3) * 16, 33 + (i > 2 ? 16 : 0), 13, 13, ['#5B3CC4', CODE.sky, '#E0905F', CODE.green, '#3A6EA5', '#C9708A'][i], 3))}
+        {bit(68, 25, 13, 3, CODE.mint)}
+        {[9, 14, 7, 18, 12, 20].map((h, i) => bit(68 + i * 4, 68 - h, 2.6, h, i > 3 ? CODE.sky : CODE.green, 1))}
+        {win(5, 78, 90, listH)}
+        {Array.from({ length: Math.max(1, Math.floor((listH - 6) / 13)) }, (_, i) => [bit(10, 83 + i * 13, 9, 9, '#24365C', 2.4), bit(23, 85 + i * 13, 34 - i * 5, 3, '#F1F7FA'), bit(23, 89.6 + i * 13, 20, 2.2, '#5D7299')])}
+        {win(9, H - 46, 82, 14)}
+        {bit(13, H - 42.5, 7, 7, '#24365C', 2)}
+        {bit(24, H - 40.5, 26, 3, '#F1F7FA')}
+        {win(9, H - 27, 63, 15)}
+        {bit(11, H - 25, 18, 11, CODE.on, 3.5)}
+        {bit(17, H - 22, 6, 5, CODE.mint)}
+        {bit(37, H - 22, 6, 5, CODE.sky)}
+        {bit(57, H - 22, 6, 5, CODE.red)}
+        {win(76, H - 27, 15, 15)}
+        <Circle cx={83.5} cy={H - 19.5} r={3.4} fill={CODE.sky} />
+      </Svg>
+    </View>
+  );
+};
+
+export const HomeArt = React.memo(function HomeArt(p: { theme: Theme; look: Look; style: Theme['style']; width: number; height: number; radius: number; quiet?: boolean }) {
+  return p.style === 'code' ? <CodeArt width={p.width} height={p.height} radius={p.radius} /> : <StyleArt {...p} />;
+});
+function StyleArt({ theme, look, style, width, height, radius, quiet }: {
   theme: Theme; look: Look; style: Theme['style']; width: number; height: number; radius: number; quiet?: boolean;
 }) {
   const t = React.useMemo(() => themeWith(theme, style, look), [theme, style, look]);
@@ -91,7 +129,7 @@ export const HomeArt = React.memo(function HomeArt({ theme, look, style, width, 
       </Svg>
     </View>
   );
-});
+}
 
 export const PlayerArt = React.memo(function PlayerArt({ look, width, ink, paper, radius }: { look: PlayerLook; width: number; ink: string; paper: string; radius: number }) {
   const height = Math.round(width * 2.16);

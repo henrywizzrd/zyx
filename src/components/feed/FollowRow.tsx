@@ -3,7 +3,8 @@
 // screen with their last-24-hours posts in the Loop layout (header fades to blur, bottom fades out), with Profile and
 // close buttons. The first tile writes a new post.
 import { FrostFill } from '../kit/FrostFill';
-import { skinMode, mono } from '../../theme/skin';
+import { skinMode, mono, CODE, isCode } from '../../theme/skin';
+import { WinBar, WinFill } from '../codeui/Win';
 import React, { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { Image } from '../kit/Img';
@@ -55,24 +56,28 @@ export const FollowRow = React.memo(function FollowRow() {
   const { text, textSecondary, accent, surface } = theme.colors;
   const me = useProfile();
   const light = isLightBg(theme.colors.bg);
+  const code = isCode();
   return (
-    <View style={{ marginBottom: 18 }}>
+    <View style={code ? { marginBottom: 6, marginHorizontal: -8 } : { marginBottom: 18 }}>
       {/* direction A (07/12): post from the top of the Feed — a glass "What's new?" field with a Post pill */}
       {!pop && (
-        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, toon && { height: 62, paddingTop: 13, marginTop: 8, marginBottom: 30 }]}>
+        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, toon && { height: 62, paddingTop: 13, marginTop: 8, marginBottom: 30 }, code && { height: 54, marginBottom: 6 }]}>
           {/* light frost like the posts (11/12, Tyson) */}
-          <FrostFill radius={24} sunk={skinMode.id !== 'cartoon'} />
+          {code ? <WinFill on /> : <FrostFill radius={24} sunk={skinMode.id !== 'cartoon'} />}
           <View style={[styles.me, { backgroundColor: mono(me.avatarColor) }]}>
             {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
           </View>
           <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 14, fontWeight: '600' }}>{t('feed.whatsNew')}</Text>
-          <View style={[styles.postPill, toon ? { backgroundColor: accent, borderRadius: 11 } : light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
-            <Text style={{ color: toon ? '#FFFFFF' : text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
+          <View style={[styles.postPill, code ? { backgroundColor: accent, borderRadius: 12 } : toon ? { backgroundColor: accent, borderRadius: 11 } : light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
+            <Text style={{ color: code ? CODE.ink : toon ? '#FFFFFF' : text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
           </View>
         </Tap>
       )}
+      <View style={code ? { paddingBottom: 12, display: people?.length ? 'flex' : 'none' } : null}>
+      {code ? <><WinFill /><WinBar name={t('community.followingCount')} icon="people-outline" /></> : (
       <Text style={pop ? { color: textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 10, marginHorizontal: 2 } : { color: text, fontSize: 18, fontWeight: '700', marginBottom: 10, marginHorizontal: 2 }}>{t('feed.newFromFollowing')}</Text>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12 }}>
+      )}
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: code ? 13 : 0 }}>
         {/* Pop keeps the New post tile; Default posts from the field above (07/12) */}
         {pop && (
         <Tap kind="card" radius={20} onPress={() => openComposer()} style={{ width: W, alignItems: 'center', gap: 6 }}>
@@ -95,7 +100,7 @@ export const FollowRow = React.memo(function FollowRow() {
               }}
               style={{ width: W, alignItems: 'center', gap: 6 }}
             >
-              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? (pop ? accent : '#E5484D') : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }]}>
+              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? (pop || code ? accent : '#E5484D') : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }]}>
                 <View style={[styles.inner, { backgroundColor: mono(p.user.color) }]}>
                   {p.user.avatar ? <Image source={{ uri: p.user.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{p.user.name.slice(0, 1).toUpperCase()}</Text>}
                 </View>
@@ -105,6 +110,7 @@ export const FollowRow = React.memo(function FollowRow() {
           );
         })}
       </ScrollView>
+      </View>
       <PersonPopup person={open} onClose={() => setOpen(null)} />
     </View>
   );

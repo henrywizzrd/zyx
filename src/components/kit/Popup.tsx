@@ -13,7 +13,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
-import { greyTile, mono, skinMode } from '../../theme/skin';
+import { greyTile, mono, skinMode, CODE, isCode } from '../../theme/skin';
 import { useT } from '../../i18n';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
@@ -65,6 +65,7 @@ export function usePopLook(force?: boolean): PopLook {
   // black and white styles: on a dark popup over a light theme the ink button turns white
   if (over && (id === 'dot' || id === 'minimal')) return { ...base, sheet: L.panelDark, fill: '#2E2E2E', accent: '#F4F4F4', onAccent: '#111111' };
   if (over && id) return { ...base, sheet: L.panelDark, fill: '#34343A' };
+  if (id === 'code') return { ...base, sheet: L.up, fill: L.tonal, danger: '#FF6B6B', dangerFill: '#D6454F', radius: 22, btnR: 14, frame: { borderWidth: 1, borderColor: '#23907F', boxShadow: '0px -6px 40px rgba(3,8,16,0.6)' } };
   if (id === 'dot') return { ...base, sheet: L.float, fill: dark ? '#2B2B2B' : L.dn, radius: 40 };
   if (id === 'material') return { ...base, sheet: L.float, fill: L.tonal, radius: 34 };
   if (id === 'minimal') return { ...base, sheet: dark ? '#1A1A1A' : '#FFFFFF', fill: dark ? '#303030' : '#E6E6E6' };
@@ -134,8 +135,9 @@ export function PopWords<K extends string>({ look, items, value, onChange, style
         const on = it.id === value;
         return (
           <Tap key={it.id} kind="row" radius={14} haptic="select" onPress={() => onChange(it.id)} accessibilityRole="radio" accessibilityState={{ selected: on }} accessibilityLabel={it.label} style={styles.word}>
-            <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={{ color: on ? look.ink : look.soft, fontSize: 16, fontWeight: on ? '600' : '500' }}>{it.label}</Text>
-            <View style={{ position: 'absolute', bottom: 7, width: 22, height: 3, borderRadius: 1.5, backgroundColor: on ? (look.edge ? look.ink : look.accent) : 'transparent' }} />
+            {isCode() && on ? <View pointerEvents="none" style={{ position: 'absolute', left: 2, right: 2, top: 5, bottom: 5, borderRadius: 11, backgroundColor: CODE.mint }} /> : null}
+            <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={{ color: on ? (isCode() ? CODE.ink : look.ink) : look.soft, fontSize: 16, fontWeight: on ? '600' : '500' }}>{it.label}</Text>
+            {isCode() ? null : <View style={{ position: 'absolute', bottom: 7, width: 22, height: 3, borderRadius: 1.5, backgroundColor: on ? (look.edge ? look.ink : look.accent) : 'transparent' }} />}
           </Tap>
         );
       })}

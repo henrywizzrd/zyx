@@ -9,7 +9,8 @@ import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import { Image } from '../kit/Img';
 import { Text, TextInput } from '../T';
 import { Ionicons } from '@expo/vector-icons';
-import { skinMode, mono } from '../../theme/skin';
+import { skinMode, mono, CODE, isCode } from '../../theme/skin';
+import { MONO } from '../codeui/Win';
 import { useT } from '../../i18n';
 import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
@@ -99,7 +100,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
           </Tap>
           <View style={{ flex: 1, minWidth: 0 }}>
             <Text numberOfLines={1} style={{ color: text, fontSize: 13, fontWeight: '700' }}>
-              {c.author.name}
+              {isCode() ? <Text style={[{ color: CODE.sky, fontSize: 12.5 }, MONO]}>{c.author.name}<Text style={[{ color: CODE.green, fontSize: 12.5 }, MONO]}>{' >'}</Text></Text> : c.author.name}
               <Text style={{ color: textSecondary, fontWeight: '500', fontSize: 12 }}>{` · ${timeAgo(c.createdAt, theme.language)}`}</Text>
             </Text>
             {flatReply && (

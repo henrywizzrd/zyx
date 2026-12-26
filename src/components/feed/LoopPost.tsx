@@ -2,7 +2,7 @@
 // (avatar, name, the song), the heart and "n liked" as plain text at the bottom right; at the bottom left a notch is cut out of the
 // image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
 // image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
-import { skinMode, mono } from '../../theme/skin';
+import { CODE, isCode, skinMode, mono } from '../../theme/skin';
 import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
 import { EASE_OUT as EASE } from '../../theme/motion';
 import React, { useEffect, useRef, useState } from 'react';
@@ -46,6 +46,8 @@ const RO = 26; // the image's outer corner radius
 // corner sweeps 0. Used as a mask, so whatever is behind the post shows through the notch.
 const MaskView = RNMaskedView as unknown as React.ComponentType<{ style?: object; maskElement: React.ReactElement; children?: React.ReactNode }>;
 function notchPath(w: number, h: number) {
+  const RO = isCode() ? 14 : 26;
+  const R = isCode() ? 14 : 22;
   return [
     `M0 ${RO} A${RO} ${RO} 0 0 1 ${RO} 0`,
     `H${w - RO} A${RO} ${RO} 0 0 1 ${w} ${RO}`,
@@ -205,6 +207,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
       </Tap>
     </>
   );
+  const code = isCode();
   const actions = mat ? <View style={{ flexDirection: 'row', gap: 3 }}>{actionsBare}</View> : actionsBare;
   const face = (size: number) => (
     <View style={[styles.face, { width: size, height: size, borderRadius: size / 2, backgroundColor: mono(author?.color ?? theme.colors.surface) }]}>
@@ -218,16 +221,32 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
     </Text>
   );
 
+  const songLine = a ? `♪ ${a.title}${a.subtitle ? ', ' + a.subtitle : ''}` : '';
+  // Code: the author and the song stand in the window's top line, not on the picture
+  const codeTop = (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 11, paddingHorizontal: 3, paddingTop: 1, paddingBottom: 9 }}>
+      <Tap kind="button" radius={18} onPress={() => openUser(author?.id)} accessibilityLabel={author?.name}>{face(36)}</Tap>
+      <View style={{ flex: 1, minWidth: 0 }}>
+        <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '600' }} onPress={() => openUser(author?.id)}>
+          {author?.name ?? ''}
+          <Text style={{ color: textSecondary, fontSize: 13 }}>{`  ${timeAgo(post.createdAt, theme.language)}`}</Text>
+        </Text>
+        {songLine ? <Text numberOfLines={1} onPress={() => a && openAttach(a, !mine)} style={{ color: CODE.mint, fontSize: 13.5, marginTop: 1 }}>{songLine}</Text> : null}
+      </View>
+    </View>
+  );
+
   return (
     // sideways (10/12, Tyson): the post is 2/3 of its column's width and its picture 2/3 as tall, centred
-    <View style={[styles.post, skinMode.id === 'cartoon' && { marginBottom: 36, paddingTop: 22 }, landscape && { width: '66%', alignSelf: 'center' }]}>
+    <View style={[styles.post, skinMode.id === 'cartoon' && { marginBottom: 36, paddingTop: 22 }, landscape && { width: '66%', alignSelf: 'center' }, code && { marginBottom: 6, borderRadius: CODE.r }, code && !landscape && { marginHorizontal: -8 }]}>
       {/* the post's own frame (11/12, Tyson): a flat frost (no live blur: post-sized blurs cost ~80 fps while scrolling), no glass and no shadow; Pop keeps its outlined card */}
-      <FrostFill radius={FRAME_R} flat />
+      <FrostFill radius={code ? CODE.r : FRAME_R} flat />
       {post.repostedBy && (
         <Text numberOfLines={1} style={[styles.repost, { color: textSecondary }]}>
           <Ionicons name="repeat" size={13} color={textSecondary} /> {t('community.xReposted', { name: post.repostedBy.name })}
         </Text>
       )}
+      {code ? codeTop : null}
       {cover ? (
         pop ? (
         <View style={[styles.img, landscape && { height: Math.round(IMG_H * 2 / 3) }, { borderWidth: 2.5, borderColor: ink }]}>
@@ -277,7 +296,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
                 <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
                 <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
               </Pressable>
-              <View style={styles.top}>
+              {code ? null : <View style={styles.top}>
                 <Tap kind="button" radius={20} onPress={() => openUser(author?.id)} style={[styles.ring, { backgroundColor: theme.colors.accent }]}>
                   <View style={styles.ringIn}>{face(32)}</View>
                 </Tap>
@@ -285,7 +304,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
                   <Text numberOfLines={1} style={styles.topName} onPress={() => openUser(author?.id)}>{author?.name ?? ''}</Text>
                   <Text numberOfLines={1} style={styles.topSong}>{`♪ ${a?.title ?? ''}${a?.subtitle ? ' — ' + a.subtitle : ''}`}</Text>
                 </View>
-              </View>
+              </View>}
               {post.likes > 0 && (
                 <View style={styles.liked}>
                   <Ionicons name="heart" size={13} color="#FFFFFF" />
@@ -305,13 +324,13 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
         </View>
         )
       ) : (
-        <View style={styles.textCard}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <View style={[styles.textCard, code && { paddingTop: 0 }]}>
+          {code ? null : <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Tap kind="button" radius={16} onPress={() => openUser(author?.id)}>{face(34)}</Tap>
             <View style={{ flex: 1 }}>{head}</View>
-          </View>
-          {!!post.text && <Text style={{ color: text, fontSize: 17, lineHeight: 24, marginTop: 10 }}>{post.text}</Text>}
-          {a && (
+          </View>}
+          {!!post.text && <Text style={{ color: text, fontSize: 17, lineHeight: 24, marginTop: code ? 0 : 10 }}>{post.text}</Text>}
+          {a && !code && (
             <Tap kind="row" radius={12} onPress={() => openAttach(a, !mine)} style={{ marginTop: 8 }}>
               <Text numberOfLines={1} style={{ color: theme.colors.accentText, fontSize: 13, fontWeight: '700' }}>{`♪ ${a.title}`}</Text>
             </Tap>
@@ -321,7 +340,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
       )}
       {cover && (
         <View style={{ paddingHorizontal: 4, marginTop: 10 }}>
-          {head}
+          {code ? null : head}
           {!!post.text && <Text style={{ color: text, fontSize: 14.5, lineHeight: 20, marginTop: 3, opacity: 0.9 }}>{post.text}</Text>}
         </View>
       )}

@@ -1,7 +1,7 @@
 // Top artists card (Tyson 07/12, from the "Olivia Beits" reference): the artist's photo fills a tall card, the lower
 // part fades to dark, the name sits big in the middle with a small line under it, then a wide Follow button and a
 // round play button. Tapping the card opens the artist page.
-import { skinMode } from '../../theme/skin';
+import { isCode, skinMode } from '../../theme/skin';
 import React from 'react';
 import { PixelRatio, StyleSheet, View } from 'react-native';
 import { Text } from '../T';
@@ -16,7 +16,7 @@ import { coverEdgeSunk, coverWell } from './pill';
 
 export const ARTIST_W = 262;
 const H = 340;
-const R = 30;
+const R0 = 30;
 const BTN = 46;
 
 export function ArtistCard({ name, sub, thumb, following, followLabel, followingLabel, onPress, onFollow, onPlay }: {
@@ -31,6 +31,7 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
   onPlay: () => void;
 }) {
   const { theme } = useTheme();
+  const R = isCode() ? 12 : R0;
   const pop = popMode.on;
   const mat = skinMode.id === 'material';
   const edge = coverEdgeSunk(R);

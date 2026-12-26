@@ -1,5 +1,6 @@
 import { CookieAvatar } from '../components/kit/Cookie';
-import { skinMode, isMat, matChip, greyTile, mono } from '../theme/skin';
+import { skinMode, isMat, matChip, greyTile, mono, CODE, isCode } from '../theme/skin';
+import { MONO, WinFill } from '../components/codeui/Win';
 import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
 import { EASE_OUT } from '../theme/motion';
@@ -481,9 +482,14 @@ export function SearchScreen() {
         {/* Ô tìm kiếm: kính mờ, viền màu nhấn của theme, chữ theo màu theme (hợp với mọi nền: trời sao, hoa rơi, ảnh...) */}
         <View style={styles.searchBox}>
           {/* tấm kính + viền màu nhấn của theme */}
-          <FrostFill radius={16} sunk />
-          <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 16, borderCurve: 'continuous', borderWidth: skinMode.id === 'minimal' ? 0 : 1.4, borderColor: focused ? accent : accent.slice(0, 7) + '88' }]} />
-          <Ionicons name="search" size={20} color={text} />
+          <FrostFill radius={isCode() ? 21 : 16} sunk />
+          <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: isCode() ? 21 : 16, borderCurve: 'continuous', borderWidth: skinMode.id === 'minimal' ? 0 : isCode() ? 1 : 1.4, borderColor: isCode() ? (focused ? CODE.mint : CODE.green) : focused ? accent : accent.slice(0, 7) + '88' }]} />
+          {isCode() ? (
+            <>
+              <Ionicons name="globe-outline" size={19} color={CODE.mint} />
+              <Text style={[{ color: CODE.mint, fontSize: 14, marginRight: -8 }, MONO]}>zyx://</Text>
+            </>
+          ) : <Ionicons name="search" size={20} color={text} />}
           <TextInput
             ref={inputRef}
             value={query}
@@ -494,10 +500,10 @@ export function SearchScreen() {
             returnKeyType="search"
             autoCorrect={false}
             autoCapitalize="none"
-            placeholder={tr('search.placeholder')}
+            placeholder={isCode() ? tr('code.search') : tr('search.placeholder')}
             placeholderTextColor={textSecondary}
             selectionColor={accent}
-            style={[styles.input, { color: text }]}
+            style={[styles.input, { color: text }, isCode() && { ...MONO, fontSize: 14 }]}
           />
           {(suggestBusy || resultsBusy) && searching && <ActivityIndicator size="small" color={text} />}
           {searching && (
@@ -927,6 +933,7 @@ export function SearchScreen() {
           <TabHeader top={0} title={tr('search.title')} right={discovering ? <HeaderCircle icon={LAYOUT_ICON[layout.kind]} label={tr('search.layout')} onPress={() => push({ type: 'searchLayout' })} /> : <View />} />
         </View>
 
+        {isCode() ? <View pointerEvents="none" style={{ position: 'absolute', left: 8, right: 8, top: pad.top + HEADER_GAP + HEADER_H + 4, bottom: 0 }}><WinFill on /></View> : null}
         {searchBox}
 
         {/* chạm vào chỗ trống bên dưới ô tìm kiếm → thôi tìm (cất bàn phím, lịch sử thu lại) */}

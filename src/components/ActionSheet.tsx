@@ -1,3 +1,4 @@
+import { CODE, isCode } from '../theme/skin';
 import { EASE_SHEET } from '../theme/motion';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Animated as RNAnimated, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
@@ -517,7 +518,7 @@ const styles = StyleSheet.create({
 
 function Quick({ look, icon, label, on, busy, onPress }: { look: PopLook; icon: IconName; label: string; on?: boolean; busy?: boolean; onPress: () => void }) {
   return (
-    <Tap kind="button" radius={16} haptic="light" onPress={onPress} accessibilityLabel={label} accessibilityState={{ selected: on, busy }} style={styles.quickItem}>
+    <Tap kind="button" radius={16} haptic="light" onPress={onPress} accessibilityLabel={label} accessibilityState={{ selected: on, busy }} style={[styles.quickItem, isCode() && { marginHorizontal: 4, paddingVertical: 12, gap: 6, borderRadius: 13, backgroundColor: on ? CODE.on : CODE.block }]}>
       <View style={{ height: 28, justifyContent: 'center' }}>{busy ? <ActivityIndicator color={look.ink} /> : <Ionicons name={icon} size={26} color={on && !look.edge ? look.accent : look.ink} />}</View>
       <Text numberOfLines={2} style={{ color: on && !look.edge ? look.accent : look.ink, fontSize: 12, fontWeight: on ? '600' : '500', textAlign: 'center' }}>{label}</Text>
     </Tap>

@@ -60,6 +60,8 @@ export function HomeSwitcher({
   // Material (11/12): no track behind the bar. Each option is its own block; the chosen one is the filled pill
   const mat = skinMode.id === 'material';
   const toon = skinMode.id === 'cartoon';
+  const code = skinMode.id === 'code';
+  const R = code ? 16 : H / 2;
   const bare = skinMode.id === 'minimal'; // no track: only the chosen side has a grey block
   const ink = pop ? popMode.ink : theme.colors.text;
   const [labelW, setLabelW] = useState<Record<HomeTabId, number>>({ rooms: 40, forYou: 44, community: 40 });
@@ -181,12 +183,12 @@ export function HomeSwitcher({
           </>
         )}
         {!pop && !mat && !bare && (
-          <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: toon ? 'visible' : 'hidden' }]}>
-            <GlassFill radius={H / 2} solid={0.5} slab dock sunk={!toon && skinMode.id !== 'haze'} />
+          <View style={[StyleSheet.absoluteFill, { borderRadius: R, overflow: toon ? 'visible' : 'hidden' }]}>
+            <GlassFill radius={R} solid={0.5} slab dock={!code} sunk={!toon && !code && skinMode.id !== 'haze'} />
           </View>
         )}
-        <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: 'hidden' }]} pointerEvents="box-none">
-          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: toon ? theme.colors.accent : skinMode.id === 'haze' ? skinMode.look.well : skinMode.id ? skinMode.look.knob : hi }, bare && { borderRadius: 14, borderCurve: 'continuous' }, toon ? { bottom: PAD + 3, boxShadow: `0px 3px 0px ${toonEdge(theme.colors.accent)}` } : skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null, hiStyle]} />
+        <View style={[StyleSheet.absoluteFill, { borderRadius: R, overflow: 'hidden' }]} pointerEvents="box-none">
+          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: toon ? theme.colors.accent : skinMode.id === 'haze' ? skinMode.look.well : skinMode.id ? skinMode.look.knob : hi }, code && { borderRadius: 12 }, bare && { borderRadius: 14, borderCurve: 'continuous' }, toon ? { bottom: PAD + 3, boxShadow: `0px 3px 0px ${toonEdge(theme.colors.accent)}` } : skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null, hiStyle]} />
           <Animated.View style={[styles.row, rowStyle]}>
             {ORDER.map((id, i) => {
               const on = i === sel;

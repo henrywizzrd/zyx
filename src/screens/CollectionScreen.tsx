@@ -2,7 +2,9 @@ import { getMissing } from '../data/importMissing';
 import { ToonFill } from '../components/kit/ToonTile';
 import { SnowLayer } from '../components/kit/ToonSnow';
 import { TOON_PLAIN, useToonFace } from '../theme/toonCover';
-import { skinMode, isMinimal } from '../theme/skin';
+import { skinMode, isMinimal, CODE, isCode } from '../theme/skin';
+import { WinFill } from '../components/codeui/Win';
+import { BAND, BAND_END, BAND_TOP, Playing, TopPath } from '../components/codeui/TopPath';
 import { DotMark } from '../components/kit/DotMark';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { GlassScroll } from '../components/glass/scrollContext';
@@ -447,13 +449,13 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const allGlass = theme.glass.material === 'all' && theme.style === 'glass' && !skinMode.id; // Glass for all: the field is glass too
   const plainEdge = { borderWidth: 1, borderColor: textSecondary + '66' };
   // Material: a second-rank button is tonal (no outline); a chip is outlined until it is on, then tonal with a tick
-  const tonal = toon ? {} : flat ? { backgroundColor: skinMode.look.tonal, borderRadius: 17 } : mat ? { backgroundColor: skinMode.look.tonal, borderRadius: 26 } : plainEdge;
-  const chipSkin = (on: boolean) => (toon ? {} : flat ? { backgroundColor: on ? skinMode.look.tonal : 'transparent' } : mat ? (on ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 } : { borderWidth: 1, borderColor: theme.colors.border, borderRadius: 10 }) : plainEdge);
+  const tonal = toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 14 } : flat ? { backgroundColor: skinMode.look.tonal, borderRadius: 17 } : mat ? { backgroundColor: skinMode.look.tonal, borderRadius: 26 } : plainEdge;
+  const chipSkin = (on: boolean) => (toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: on ? CODE.mint : CODE.blockEdge } : flat ? { backgroundColor: on ? skinMode.look.tonal : 'transparent' } : mat ? (on ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 } : { borderWidth: 1, borderColor: theme.colors.border, borderRadius: 10 }) : plainEdge);
   const chip = { height: 36, paddingHorizontal: 14, borderRadius: 18, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' } as const;
-  const luxActions = (
-    <>
-      <View style={{ flexDirection: 'row', gap: toon ? 12 : 8, marginTop: toon ? 30 : 20 }}>
-        <Tap kind="button" radius={24} haptic="light" onPress={() => playAll(false)} disabled={!rows.length} style={[styles.luxBtn, { backgroundColor: accent, opacity: rows.length ? 1 : 0.4 }, mat ? { borderRadius: 18 } : flat ? { borderRadius: 17 } : null, toon && styles.toonBtn]}>
+  const code = isCode();
+  const luxPlay = (
+      <View style={{ flexDirection: 'row', gap: toon ? 12 : 8, marginTop: toon ? 30 : code ? 16 : 20 }}>
+        <Tap kind="button" radius={24} haptic="light" onPress={() => playAll(false)} disabled={!rows.length} style={[styles.luxBtn, { backgroundColor: accent, opacity: rows.length ? 1 : 0.4 }, mat ? { borderRadius: 18 } : code ? { borderRadius: 14 } : flat ? { borderRadius: 17 } : null, toon && styles.toonBtn]}>
           {toon ? <ToonFill color={accent} radius={18} snow={0.65} /> : null}
           <Ionicons name="play" size={18} color={theme.colors.onAccent} />
           <Text style={{ color: theme.colors.onAccent, fontSize: 16, fontWeight: '600' }}>{t('col.play')}</Text>
@@ -469,9 +471,11 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           )}
         </Tap>
       </View>
-      {/* 20/12 (Tyson's mock): a search field on the left, then A–Z and Download as round icon buttons */}
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: toon ? 10 : 8, marginTop: toon ? 26 : 12, marginBottom: toon ? 18 : 12 }}>
-        <View style={[styles.find, toon && { height: 46, paddingTop: 6 }, allGlass || toon ? null : flat ? { backgroundColor: skinMode.look.dn, borderRadius: 13 } : mat ? { backgroundColor: skinMode.look.tonal } : plainEdge]}>
+  );
+  const luxTools = (
+      // 20/12 (Tyson's mock): a search field on the left, then A–Z and Download as round icon buttons
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: toon ? 10 : code ? 5 : 8, marginTop: toon ? 26 : code ? 9 : 12, marginBottom: toon ? 18 : code ? 6 : 12 }}>
+        <View style={[styles.find, toon && { height: 46, paddingTop: 6 }, allGlass || toon ? null : code ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 12 } : flat ? { backgroundColor: skinMode.look.dn, borderRadius: 13 } : mat ? { backgroundColor: skinMode.look.tonal } : plainEdge]}>
           {toon ? <ToonFill radius={18} snow={0.55} edge={4} /> : null}
           {allGlass && <GlassFill radius={20} solid={0.5} slab />}
           <Ionicons name="search" size={17} color={textSecondary} />
@@ -482,14 +486,19 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             </Tap>
           )}
         </View>
-        <Tap kind="button" radius={20} shadow="fill" haptic="light" onPress={openSort} disabled={!allRows.length} accessibilityLabel={`${t('col.sortTitle')}: ${t(`col.sort.${order}` as StringKey)}`} accessibilityState={{ selected: sorted }} style={[styles.round40, chipSkin(sorted), { borderRadius: flat ? 13 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={20} shadow="fill" haptic="light" onPress={openSort} disabled={!allRows.length} accessibilityLabel={`${t('col.sortTitle')}: ${t(`col.sort.${order}` as StringKey)}`} accessibilityState={{ selected: sorted }} style={[styles.round40, chipSkin(sorted), { borderRadius: flat ? 13 : code ? 12 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
           {() => <>{toon ? <ToonFill radius={20} snow={0} edge={4} /> : null}<Ionicons name={mat && sorted ? 'checkmark' : 'swap-vertical'} size={19} color={sorted ? accentText : text} /></>}
         </Tap>
         {/* Download the whole list: not yet → arrow; running → spinner (tap to stop); all in → green (tap to remove) */}
-        <Tap kind="button" radius={20} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={batch ? `${t('col.dlStop')} ${batch.done + batch.failed}/${batch.total}` : t(allDl ? 'col.dlDone' : 'col.dlAll')} style={[styles.round40, chipSkin(allDl), { borderRadius: flat ? 13 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={20} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={batch ? `${t('col.dlStop')} ${batch.done + batch.failed}/${batch.total}` : t(allDl ? 'col.dlDone' : 'col.dlAll')} style={[styles.round40, chipSkin(allDl), { borderRadius: flat ? 13 : code ? 12 : 20, opacity: allRows.length ? 1 : 0.4 }]}>
           {() => <>{toon ? <ToonFill radius={20} snow={0} edge={4} /> : null}{batch ? <ActivityIndicator size="small" color={accentText} /> : <Ionicons name={allDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={21} color={allDl && !flat ? DL_GREEN : text} />}</>}
         </Tap>
       </View>
+  );
+  const luxActions = (
+    <>
+      {luxPlay}
+      {luxTools}
     </>
   );
   // 10/12: sideways uses the same style-1 buttons (Play + Shuffle, A–Z / Downloaded chips) as upright, outside Pop
@@ -599,7 +608,27 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       )}
     </>
   );
-  const Header = (
+  const codeCover = (side: number) => (
+    <View style={{ alignSelf: 'center', width: side, height: side, borderRadius: 16, overflow: 'hidden', backgroundColor: tint?.[0] ?? CODE.block, alignItems: 'center', justifyContent: 'center' }}>
+      {info.thumb ? <SmartImage url={info.thumb} size={Math.round(side * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : <Ionicons name={tint ? tintIcon : 'musical-notes'} size={Math.round(side * 0.44)} color="rgba(255,255,255,0.9)" />}
+    </View>
+  );
+  const pathBar = <TopPath top={pad.top + 6} side={pad.left + 16} y={landscape ? undefined : scrollY} dir={t(isAlbum ? 'lib.albums' : 'lib.playlists')} name={info.title} onBack={goBack} onMore={openMore} />;
+  const Header = code ? (
+    <View style={{ paddingTop: pad.top + 62 }}>
+      <View style={{ marginHorizontal: -8, paddingHorizontal: 12, paddingTop: 16, paddingBottom: 14 }}>
+        <WinFill on />
+        {codeCover(Math.min(Math.round(width * 0.44), 200))}
+        <View style={{ marginTop: -8 }}>{infoBlock}</View>
+        {luxPlay}
+      </View>
+      <View style={{ height: 6 }} />
+      <View style={BAND_TOP}>
+        {luxTools}
+        {statusBlock}
+      </View>
+    </View>
+  ) : (
     <View>
       {lux ? (
         <View style={{ marginHorizontal: -(pad.left + 16), paddingTop: pad.top + 64, alignItems: 'center' }}>
@@ -681,7 +710,11 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
     </View>
   );
 
-  const Footer =
+  const Footer = code ? (
+    <View style={BAND_END}>
+      {rows.length > 0 ? <Text style={{ color: textSecondary, fontSize: 13.5, marginTop: 12, marginLeft: 6 }}>{t('col.songs', { n: rows.length })}{total > 0 ? `, ${fmtTotal(total, t)}` : ''}</Text> : null}
+    </View>
+  ) :
     rows.length > 0 ? (
       <Text style={{ color: textSecondary, fontSize: 14, marginTop: 18 }}>
         {t('col.songs', { n: rows.length })}
@@ -706,11 +739,13 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const rowExtra = `${track.id}:${liked.size}:${text}:${dlVer}`;
   // One stable separator component: an inline arrow here was a new component type on every render, so every
   // separator in the list was thrown away and built again each time the screen re-rendered (polish pass)
-  const Separator = useCallback(() => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: isMinimal() ? 'transparent' : border }} />, [border]);
+  const Separator = useCallback(() => isCode() ? null : <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: isMinimal() ? 'transparent' : border }} />, [border]);
   const renderRow = useCallback(
     ({ item, index }: { item: Row; index: number }) => (
       <Stagger i={index}>
+        <View style={isCode() ? BAND : null}>
         <SongRow item={item} playing={item.id === track.id} isLiked={liked.has(item.id)} dl={downloadState(item.id)} dlProgress={downloadProgress(item.id)} showThumb={!isAlbum} handlers={handlers} colors={theme.colors} shape={theme.buttonShape} />
+        </View>
       </Stagger>
     ),
     [track.id, liked, isAlbum, theme.colors, theme.buttonShape, dlVer] // eslint-disable-line react-hooks/exhaustive-deps
@@ -725,7 +760,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
     const art = Math.max(110, Math.min(leftW - 96, 170, height - pad.top - pad.bottom - 250));
     return (
       <View style={[StyleSheet.absoluteFill, { flexDirection: 'row' }]}>
-        <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>
+        <ScrollView style={[{ width: leftW, flexGrow: 0 }, code && { backgroundColor: CODE.win, borderRightWidth: 1, borderColor: CODE.edge }]} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
             <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
               {(p) => (
@@ -765,6 +800,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           style={{ flex: 1 }}
           data={entered ? rows : rows.slice(0, landscape ? 6 : 5)}
           keyExtractor={(r, i) => `${r.id}:${r.position ?? i}`}
+          ListHeaderComponent={code ? <View style={[BAND_TOP, { height: 10 }]} /> : undefined}
           ListFooterComponent={Footer}
           initialNumToRender={14}
           showsVerticalScrollIndicator={false}
@@ -809,7 +845,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             windowed
             settled={entered}
             renderItem={(it) => (
-              <View style={popMode.on || skinMode.id === 'material' || isMinimal() ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
+              <View style={code ? BAND : popMode.on || skinMode.id === 'material' || isMinimal() ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
                 <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={sorted} />
               </View>
             )}
@@ -817,6 +853,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           />
           {Footer}
         </ReorderableScrollView>
+        {code ? pathBar : null}
       </View>
     );
   }
@@ -842,7 +879,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       </GlassScroll>
       {/* Dot / Material: no glass up here, so the title used to scroll into the clock and the battery. A fixed strip
           of the page colour under the status bar, fading out below it */}
-      {!!skinMode.id && <LinearGradient pointerEvents="none" colors={[theme.colors.bg, theme.colors.bg, theme.colors.bg + '00']} locations={[0, 0.7, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 20 }} />}
+      {code ? pathBar : !!skinMode.id && <LinearGradient pointerEvents="none" colors={[theme.colors.bg, theme.colors.bg, theme.colors.bg + '00']} locations={[0, 0.7, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 20 }} />}
     </View>
   );
 }
@@ -922,9 +959,10 @@ const SongRow = React.memo(function SongRow({
     );
   }
   return (
-    <Tap kind="row" radius={12} onPress={() => handlers.current.play(item)} onLongPress={longPressMenu ? () => handlers.current.menu(item) : undefined} style={[styles.row, popRow(playing, colors.accent), skinMode.id === 'material' ? { backgroundColor: playing ? skinMode.look.tint : colors.surface, borderRadius: 14, paddingVertical: 8, paddingHorizontal: 10, marginVertical: 1.5 } : null]}>
+    <Tap kind="row" radius={12} onPress={() => handlers.current.play(item)} onLongPress={longPressMenu ? () => handlers.current.menu(item) : undefined} style={[styles.row, isCode() && { paddingVertical: 7, paddingHorizontal: 9, borderRadius: 12, backgroundColor: playing ? CODE.on + '99' : 'transparent' }, popRow(playing, colors.accent), skinMode.id === 'material' ? { backgroundColor: playing ? skinMode.look.tint : colors.surface, borderRadius: 14, paddingVertical: 8, paddingHorizontal: 10, marginVertical: 1.5 } : null]}>
       <DotMark on={playing} size={6} style={{ left: -9, top: '50%', marginTop: -3 }} />
       {inner}
+      {playing && isCode() ? <Playing /> : null}
       {showHeart && (
         <Tap kind="button" radius={16} haptic="light" onPress={() => handlers.current.like(item)} hitSlop={10} style={styles.heart} accessibilityLabel={isLiked ? 'Unlike' : 'Like'} accessibilityState={{ selected: isLiked }}>
           <Ionicons name={isLiked ? 'heart' : 'heart-outline'} size={22} color={isLiked ? colors.accentText : colors.textSecondary} />

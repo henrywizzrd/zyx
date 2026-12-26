@@ -41,7 +41,7 @@ import { SnowLayer } from '../components/kit/ToonSnow';
 const hasFiles = !!requireOptionalNativeModule('ExpoDocumentPicker');
 
 const PAD = 16;
-const STYLES: Theme['style'][] = ['haze', 'minimal', 'cartoon', 'pop', 'dot', 'material', 'glass'];
+const STYLES: Theme['style'][] = ['haze', 'code', 'minimal', 'cartoon', 'pop', 'dot', 'material', 'glass'];
 const CARD_W = 96;
 const CARD_H = 207;
 const LIGHT_DARK = ['light', 'dark'] as const;
@@ -138,7 +138,7 @@ export function ThemeStudioScreen() {
 
   const inUse = mid === now;
   const changed = inUse && (lookKey(style, look) !== lookKey(style, lookOfTheme(theme)) || (style === 'haze' && blur !== blurNow));
-  const nameOf = (i: number) => ({ haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' })[STYLES[i]] ?? '';
+  const nameOf = (i: number) => ({ code: 'Code', haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' })[STYLES[i]] ?? '';
 
   // Photos and clips copied into the app while trying: the ones that were not put on are deleted again
   const tried = useRef<string[]>([]);
@@ -229,7 +229,7 @@ export function ThemeStudioScreen() {
         />
         <Text accessibilityRole="header" style={{ color: theme.colors.text, fontSize: 19, lineHeight: 25, fontWeight: '600', textAlign: 'center', marginTop: 6 }}>{nameOf(mid)}</Text>
         <Text numberOfLines={2} style={{ color: theme.colors.textSecondary, fontSize: 14, lineHeight: 19, textAlign: 'center', marginBottom: 12, paddingHorizontal: 16 }}>{t(`studio.kindHint.${style}` as never)}</Text>
-        {style === 'pop' ? (
+        {style === 'code' ? null : style === 'pop' ? (
           <PopPane look={look} set={set} />
         ) : style === 'cartoon' ? (
           <CartoonPane look={look} set={set} onMedia={setMediaMenu} picking={picking} />

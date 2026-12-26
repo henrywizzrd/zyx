@@ -3,6 +3,7 @@
 //   EqPage     Simple: a curve through 6 points. Advanced: 10 faders. Drag a band up or down; presets below
 //   HallPage   the same curve through Music, Voice, Reverb
 //   EightPage  a wave
+//   VoicePage  the notes the singer sings, and where they are heard; Male, Original, Female
 //   SleepPage  the time left; the minutes are picked on the scale under the display
 //   FadePage   this song and the next one, overlapping by the seconds picked on the scale
 // Only the page that is shown is mounted, and only the pages with a clock redraw by themselves.
@@ -18,7 +19,7 @@ import { hapticTick } from '../haptics';
 import { useT } from '../../i18n';
 import { usePlayerPick, useProgress } from '../../player/PlayerProvider';
 import { cancelSleepTimer, sleepAtEndOfTrack, type SleepTimer } from '../../player/sleepTimer';
-import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setHallLevel, useEq, useHall } from '../../player/fxEngine';
+import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setHallLevel, forceVoice, setVoice, useEq, useHall, useVoice, type VoiceTo } from '../../player/fxEngine';
 import { Cassette } from './Cassette';
 import type { DeckLook } from './look';
 
@@ -192,6 +193,66 @@ export function EightPage({ look, w }: { look: DeckLook; w: number }) {
       <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, textAlign: 'center', marginTop: 20 }}>{t('deck.around')}</Text>
     </View>
   );
+}
+
+// ---- voice. Two rows of dots: the notes measured in the song (player/voiceRegister.ts) and the same notes where they are
+// heard now. shown: the semitones under the needle while the scale is being pulled
+const V_H = 124;
+const VOICES: VoiceTo[] = ['male', 'off', 'female'];
+export function VoicePage({ look, w, shown }: { look: DeckLook; w: number; shown: number }) {
+  const t = useT();
+  const v = useVoice();
+  const line = v.heard?.line;
+  const change = v.to === 'off' || v.same ? 0 : v.to === 'male' ? -shown : shown;
+  const [sung, heard] = useMemo(() => {
+    const top = Math.log2(700);
+    const span = top - Math.log2(65);
+    const n = line?.length ?? 0;
+    const y = (hz: number, k: number) => 8 + ((top - Math.log2(hz) - k / 12) / span) * (V_H - 16);
+    let a = '';
+    let b = '';
+    line?.forEach((hz, i) => {
+      if (!hz) return;
+      const x = (16 + ((w - 32) * (i + 0.5)) / n).toFixed(1);
+      a += `M${x} ${y(hz, 0).toFixed(1)}h0.01`;
+      b += `M${x} ${Math.max(6, Math.min(V_H - 6, y(hz, change))).toFixed(1)}h0.01`;
+    });
+    return [a, b];
+  }, [line, w, change]);
+  const note = v.same ? t(v.to === 'male' ? 'deck.voice.sameMale' : 'deck.voice.sameFemale') : t('deck.voice.note');
+  return (
+    <>
+      <View style={{ height: PAGE_H }}>
+        <View style={{ height: V_H }}>
+          {line ? (
+            <Svg width={w} height={V_H}>
+              <Path d={sung} stroke={look.soft} strokeOpacity={change ? 0.45 : 0} strokeWidth={4} strokeLinecap="round" />
+              <Path d={heard} stroke={look.line} strokeWidth={5} strokeLinecap="round" />
+            </Svg>
+          ) : (
+            <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold }}>{t(v.to === 'off' ? 'deck.voice.pick' : 'deck.voice.wait')}</Text>
+            </View>
+          )}
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingHorizontal: 16, minHeight: 40 }}>
+          <Text numberOfLines={2} style={{ color: look.soft, fontSize: 13, textAlign: 'center', flexShrink: 1 }}>{note}</Text>
+          {v.same && <Word look={look} label={t('deck.voice.force')} onPress={forceVoice} />}
+        </View>
+      </View>
+      <View style={styles.foot}>
+        {VOICES.map((k) => (
+          <Word key={k} look={look} und label={t(`deck.voice.${k}` as const)} on={v.to === k} onPress={() => setVoice(k)} />
+        ))}
+      </View>
+    </>
+  );
+}
+export function VoiceHeard({ look }: { look: DeckLook }) {
+  const t = useT();
+  const { heard } = useVoice();
+  if (!heard) return null;
+  return <Text numberOfLines={1} style={{ color: look.soft, fontSize: 13, fontWeight: look.bold, flexShrink: 1 }}>{t(heard.who === 'male' ? 'deck.voice.heardMale' : heard.who === 'female' ? 'deck.voice.heardFemale' : 'deck.voice.heardNone')}</Text>;
 }
 
 // ---- nothing on: the song as a tape. The only page that follows the song's position

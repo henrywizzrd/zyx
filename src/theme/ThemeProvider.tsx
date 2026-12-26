@@ -130,6 +130,12 @@ const isLook = (v: unknown): v is PlayerLook => LOOKS.includes(v as PlayerLook);
 // hand while Cartoon is on stays.
 function playerFor(t: Theme, style: Theme['style']): Theme['player'] {
   const p = t.player;
+  // Code comes with the Code player, and gives back the one used before it (26/12)
+  if (style === 'code' && t.style !== 'code') {
+    const own = (t.style === 'cartoon' && p.look === 'fireplace') || (t.style === 'minimal' && p.look === 'minimal');
+    return { ...p, before: own ? p.before ?? 'frame' : p.look ?? 'classic', look: 'code' };
+  }
+  if (t.style === 'code' && style !== 'code' && p.look === 'code') return playerFor({ ...t, style: 'haze', player: { ...p, look: p.before && p.before !== 'code' ? p.before : 'frame' } }, style);
   if (style === 'cartoon' && t.style !== 'cartoon') return { ...p, before: p.look === 'minimal' && t.style === 'minimal' ? p.before ?? 'frame' : p.look ?? 'classic', look: 'fireplace' };
   // Minimal comes with its own player the same way
   const back = (p.look === 'fireplace' && t.style === 'cartoon') || (p.look === 'minimal' && t.style === 'minimal') ? (p.before && p.before !== p.look ? p.before : 'frame') : p.look;
@@ -266,6 +272,7 @@ const LOOK_FIELDS: Record<Theme['style'], (keyof Look)[]> = {
   pop: ['pop'],
   dot: ['dot'],
   minimal: ['minimal'],
+  code: [],
   material: ['material'],
   cartoon: ['cartoon', 'background'],
 };

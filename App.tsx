@@ -465,8 +465,11 @@ function RestingAmbient() {
 // One page of the stack. Memo: the pages do not depend on the app frame, so they are not drawn again each time the tab,
 // the player or another page changes (an open playlist used to be redrawn on every open and close of the player)
 const PageBody = React.memo(function PageBody({ pg }: { pg: Page }) {
+  const code = useTheme().theme.style === 'code';
   return (
     <>
+      {/* Code: pages whose text does not stand in windows get the map dimmed behind them, so it stays easy to read */}
+      {code && pg.type !== 'collection' && pg.type !== 'artist' && pg.type !== 'settings' ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(12,20,34,0.88)' }]} /> : null}
       {pg.type === 'collection' ? (
         <CollectionScreen page={pg} />
       ) : pg.type === 'artist' ? (

@@ -362,7 +362,7 @@ function Shelf({ d, top }: { d: Discover; top: boolean }) {
       {top && <TabWords d={d} />}
       <View style={{ flexDirection: 'row', marginTop: top ? 6 : 18, minHeight: cardH }}>
         {!top && rail}
-        <View style={{ flex: 1, marginLeft: top ? 0 : 12, marginRight: -16 }}>
+        <View style={{ flex: 1, marginLeft: top ? 0 : 12, marginRight: skinMode.id === 'code' ? -7 : -16 }}>
           {hero.length === 0 ? <NoSongs d={d} w={cardW} h={cardH} /> : (
             <Animated.FlatList
               key={tab}

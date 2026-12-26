@@ -6,15 +6,25 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { AppState, Platform, StyleSheet, View } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 
+// Code: its drifting map (Skia: not loaded on web unless Skia itself is, like the preview build)
+const codeMap = Platform.OS === 'web' && !(globalThis as { CanvasKit?: unknown }).CanvasKit ? null : (require('./codeui/MapBackground') as typeof import('./codeui/MapBackground'));
+
 // Nền chung của cả app, nằm sau mọi màn hình (trừ Player):
 //  - 'preset': màu nền của bộ màu
 //  - 'image': ảnh hoặc GIF (expo-image tự chạy GIF)
 //  - 'video': video lặp, không tiếng
 // Phủ thêm một lớp tối (theme tối) hoặc sáng (theme sáng) theo "độ tối nền" để chữ luôn đọc được.
 export function AppBackground() {
-  const { theme } = useTheme();
+  const { theme, landscape } = useTheme();
   const { type, uri, dim } = theme.background;
   if (theme.style === 'cartoon') return <ToonBackground />;
+  if (theme.style === 'code') return codeMap ? (
+      <>
+        <codeMap.MapBackground driver />
+        {/* sideways many texts lie straight on the page: the map steps back */}
+        {landscape ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(12,20,34,0.82)' }]} /> : null}
+      </>
+    ) : null;
   if (isSkin(theme.style)) return null; // Dot / Material: plain colour
   if (theme.style === 'pop') return <PopPattern />; // Pop: plain colour, or the dots / grid pattern
   if (type === 'preset' || !uri) return theme.preset === 'cover' ? <CoverBackdrop /> : null;
@@ -65,6 +75,7 @@ export function PageBackdrop({ live = false }: { live?: boolean }) {
   const { type, uri, dim } = theme.background;
   const media = type !== 'preset' && !!uri;
   if (theme.style === 'cartoon') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}><ToonBackground still /></View>;
+  if (theme.style === 'code') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}>{codeMap ? <codeMap.MapBackground /> : null}</View>;
   if (isSkin(theme.style)) return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]} />;
   if (theme.style === 'pop') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}><PopPattern /></View>;
   return (

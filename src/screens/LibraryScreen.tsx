@@ -17,6 +17,9 @@ import RNMaskedView from '@react-native-masked-view/masked-view';
 const TILE_R = 16; // Home's playlist box corner (HomeScreen CHIP_R)
 const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 import { Ionicons, MaterialCommunityIcons, MaterialIcons } from '@expo/vector-icons';
+import { CodeProfile, KindButtons, LibCell, LibraryWindow, PathBar, whenPlayed, type CellInfo } from '../components/codeui/LibraryWins';
+import { isCode } from '../components/codeui/Win';
+import { getLastPlayed } from '../data/db';
 import { skinMode, isMinimal, greyTile, mono } from '../theme/skin';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useTheme } from '../theme/ThemeProvider';
@@ -229,6 +232,8 @@ export function LibraryScreen() {
   const [myFollowers, setMyFollowers] = useState<number | null>(null);
   const [myFollowing, setMyFollowing] = useState<number | null>(null);
   const libDbv = useDbVersion();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const played = useMemo(() => (isCode() && theme.library.layout === 'list' ? getLastPlayed() : null), [theme.style, theme.library.layout, libDbv]);
   const hoursMonth = useMemo(() => getHoursThisMonth(), [libDbv]);
   useEffect(() => {
     getMyFollowers(1).then((r) => setMyFollowers(r?.total ?? null)).catch(() => {});
@@ -485,6 +490,44 @@ export function LibraryScreen() {
     // Mô tả lưới cho Reorderable (columns = 1 là dạng danh sách)
     let grid: { columns: number; cellWidth: number; gapX: number; gapY: number };
     let renderItem: (it: Item) => React.ReactNode;
+    // Code: the list stands in one window; its cells are drawn by codeui/LibraryWins.tsx
+    if (isCode()) {
+      const W = innerW - 8;
+      const cells = layout === 'list' ? 1 : filter === 'artist' && layout !== 'columns' ? 3 : layout === 'covers3' ? 3 : 2;
+      const cols = cells === 1 ? 1 : Math.max(cells, Math.floor(W / (cells === 3 ? 140 : 200)));
+      const gapX = layout === 'columns' ? 6 : cells === 3 ? 8 : 10;
+      const w = (W - gapX * (cols - 1)) / cols;
+      const info = (it: Item): CellInfo => {
+        const who = it.kind === 'artist' ? played?.artists.get(it.title.split(',')[0].trim().toLowerCase()) : undefined;
+        return {
+          key: it.key, title: titleOf(it), sub: shortSubOf(it).replace(/^[^•]+• /, ''), round: it.kind === 'artist', album: it.kind === 'album',
+          count: it.kind === 'artist' ? (who ? String(who.plays) : '') : it.kind === 'playlist' || it.kind === 'album' ? '' : String(Number(it.subtitle) || 0),
+          when: whenPlayed(who?.at ?? played?.by.get(it.kind === 'liked' ? 'liked:liked' : it.key), t('code.today'), t('code.yesterday'), theme.language),
+          art: (size, r) => <CoverBox item={it} size={size} radius={r} />,
+        };
+      };
+      return (
+        <View style={{ minHeight: holdH || undefined }} onLayout={(e) => (listH.current = e.nativeEvent.layout.height)}>
+          <Reorderable
+            key={`code:${layout}:${cols}:${Math.round(w)}`}
+            data={withNewTile ? [...items, NEW_ITEM] : items}
+            enabled={reorderable}
+            columns={cols}
+            cellWidth={w}
+            gapX={gapX}
+            gapY={layout === 'list' ? 0 : layout === 'columns' ? 6 : 14}
+            renderItem={(it: Item) =>
+              it.id === NEW_ID ? (
+                <Tap kind="card" radius={12} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}><LibCell it={null} layout={layout} w={w} /></Tap>
+              ) : (
+                <Tap kind={layout === 'list' ? 'row' : 'card'} radius={12} onPress={() => open(it)} onLongPress={() => {}} delayLongPress={300} accessibilityLabel={titleOf(it)}><LibCell it={info(it)} layout={layout} w={w} /></Tap>
+              )
+            }
+            onReorder={reorderSubset}
+          />
+        </View>
+      );
+    }
 
     const dashed = { borderWidth: 1.5, borderStyle: 'dashed' as const, borderColor: theme.colors.textSecondary + '66', alignItems: 'center' as const, justifyContent: 'center' as const };
     if (layout === 'list') {
@@ -798,7 +841,25 @@ export function LibraryScreen() {
       </Tap>
     );
   };
-  const head2 = (
+  const kindName = { all: t('tab.library'), profile: t('tab.library'), playlist: t('lib.playlists'), album: t('lib.albums'), artist: t('lib.artists') }[filter];
+  const head2 = isCode() ? (
+    <View style={{ paddingTop: pad.top + HEADER_GAP + HEADER_H, paddingHorizontal: H_PAD }}>
+      <CodeProfile
+        name={profile.name}
+        cover={profile.cover}
+        avatar={profile.avatar}
+        color={profile.avatarColor}
+        hours={t('profile.hoursMonthLine', { n: String(hoursMonth) })}
+        followers={myFollowers == null ? '–' : String(myFollowers)}
+        following={myFollowing == null ? '–' : String(myFollowing)}
+        onAvatar={() => setMeOpen(true)}
+      />
+      <View style={{ flexDirection: 'row', gap: 6 }}>
+        <PathBar at={kindName} query={query} onQuery={setQuery} />
+        <KindButtons value={filter as 'all'} onPick={(k) => (setHoldH(listH.current), toggleFilter(k))} labels={{ playlist: t('lib.playlists'), album: t('lib.albums'), artist: t('lib.artists') }} />
+      </View>
+    </View>
+  ) : (
     <>
       <View style={{ paddingTop: pad.top + HEADER_GAP, paddingHorizontal: H_PAD }}>
         {/* the page title (the name) floats over this spot: TabHeader below */}
@@ -873,6 +934,10 @@ export function LibraryScreen() {
       </View>
     </>
   );
+  const inWindow = (list: React.ReactNode) =>
+    isCode() ? (
+      <LibraryWindow kind={filter as 'all'} title={kindName} count={items.length} onFilter={openLib2Menu} filtered={sort !== 'recents' || onlyDl} rows={layout === 'list'}>{list}</LibraryWindow>
+    ) : list;
   const overlays = (
     <>
       {roomOpen && <CreateRoomPopup onClose={() => setRoomOpen(false)} />}
@@ -1017,7 +1082,7 @@ export function LibraryScreen() {
             ) : (
               <>
                 {listControls}
-                <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>{renderItems()}</View>
+                <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>{inWindow(renderItems())}</View>
                 {!withNewTile && addRow}
               </>
             )}
@@ -1089,7 +1154,7 @@ export function LibraryScreen() {
         {listControls}
         {/* Danh sách */}
         <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>
-          <GlassNow>{renderItems()}</GlassNow>
+          <GlassNow>{inWindow(renderItems())}</GlassNow>
         </View>
         {!withNewTile && addRow}
         </>
@@ -1098,7 +1163,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TabHeader top={pad.top + HEADER_GAP} title={lib2 ? (profile.tag ? `${profile.name} #${profile.tag}` : profile.name) : t('tab.library')} y={scrollY} right={undefined} />
+    <TabHeader top={pad.top + HEADER_GAP} title={lib2 && isCode() ? `${profile.name}@zyx` : lib2 ? (profile.tag ? `${profile.name} #${profile.tag}` : profile.name) : t('tab.library')} y={scrollY} right={undefined} />
     </View>
   );
 }

@@ -24,7 +24,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { SPRING_SETTLE } from '../theme/motion';
-import { skinMode } from '../theme/skin';
+import { skinMode, CODE, isCode } from '../theme/skin';
 import { popMode } from '../theme/pop';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -104,8 +104,10 @@ export function DrawerPush({ children }: { children: React.ReactNode }) {
         ) : (
           <View pointerEvents="none" style={StyleSheet.absoluteFill}>
             <PageBackdrop />
+            {isCode() ? <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(11,19,34,0.86)' }]} /> : <>
             <BlurView flat="panel" intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
             <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
+            </>}
           </View>
         ))}
       <Animated.View style={[{ flex: 1, overflow: 'hidden', borderCurve: 'continuous' }, moved]}>
@@ -142,7 +144,7 @@ export function AccountDrawer() {
   const mat = style === 'material';
   const pop = style === 'pop';
   const toon = style === 'cartoon';
-  const flat = dot || mat || pop || toon || style === 'minimal'; // a solid panel; Glass keeps the frosted one
+  const flat = dot || mat || pop || toon || style === 'minimal' || style === 'code'; // a solid panel; Glass keeps the frosted one
   const text = flat ? theme.colors.text : dark ? '#F2F3F5' : '#15171B';
   const soft = flat ? theme.colors.textSecondary : dark ? 'rgba(255,255,255,0.65)' : 'rgba(0,0,0,0.55)';
   const [open, setOpen] = useState(false);
@@ -220,7 +222,7 @@ export function AccountDrawer() {
   const panelStyle = useAnimatedStyle(() => ({ transform: [{ translateX: x.get() }] }));
 
   // ---- the look of one tile in each style ----
-  const R = mat ? 20 : pop ? 18 : 22;
+  const R = mat ? 20 : pop ? 18 : isCode() ? 14 : 22;
   const card = (): ViewStyle =>
     toon ? {} : dot
       ? dark
@@ -230,7 +232,7 @@ export function AccountDrawer() {
         ? { backgroundColor: theme.colors.surface, borderWidth: Math.min(popMode.line, 2.5), borderColor: popMode.ink }
         : mat
           ? { backgroundColor: skinMode.look.float }
-          : { backgroundColor: dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.055)' };
+          : isCode() ? { backgroundColor: CODE.win, borderWidth: 1, borderColor: CODE.edge } : { backgroundColor: dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.055)' };
   const tapShadow = pop ? ('self' as const) : ('none' as const);
 
   const GAP = toon ? 12 : 10;
@@ -275,7 +277,7 @@ export function AccountDrawer() {
 
   if (!open) return null;
 
-  const styleName = style === 'haze' ? t('studio.kind.default') : style === 'glass' ? 'In development' : style === 'pop' ? 'Pop' : style === 'dot' ? 'Dot' : toon ? 'Cartoon' : style === 'minimal' ? t('settings.playerMinimal') : 'Material';
+  const styleName = style === 'code' ? 'Code' : style === 'haze' ? t('studio.kind.default') : style === 'glass' ? 'In development' : style === 'pop' ? 'Pop' : style === 'dot' ? 'Dot' : toon ? 'Cartoon' : style === 'minimal' ? t('settings.playerMinimal') : 'Material';
   const meEl = (
     <View style={styles.me}>
       <Tap kind="card" radius={30} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name}>
@@ -310,13 +312,13 @@ export function AccountDrawer() {
   const C = theme.colors;
   const see = (a: number) => (dark ? `rgba(255,255,255,${a})` : `rgba(0,0,0,${a})`);
   const look: VisualLook = {
-    tile: dot ? (dark ? DOT_WELL_DARK.backgroundColor : skinMode.look.dn) : pop ? C.surface : mat ? skinMode.look.float : toon || style === 'minimal' ? skinMode.look.up : dark ? '#26272C' : '#F1F1F3',
+    tile: dot ? (dark ? DOT_WELL_DARK.backgroundColor : skinMode.look.dn) : pop ? C.surface : mat ? skinMode.look.float : style === 'code' ? CODE.field : toon || style === 'minimal' ? skinMode.look.up : dark ? '#26272C' : '#F1F1F3',
     solid: text,
     mid: pop ? '#CFCFC9' : see(0.32),
     low: pop ? '#FFFFFF' : see(0.17),
     accent: dot ? RED : C.accent,
     bg: C.bg,
-    card: style === 'minimal' ? skinMode.look.tonal : dark ? '#3A3B42' : pop ? '#111111' : '#D9DADF',
+    card: style === 'code' ? CODE.block : style === 'minimal' ? skinMode.look.tonal : dark ? '#3A3B42' : pop ? '#111111' : '#D9DADF',
     ink: pop ? '#111111' : undefined,
   };
 

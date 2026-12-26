@@ -4,6 +4,7 @@ import { AppState, Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { audio } from '../music/lazy';
 import { showToast } from '../components/toastBridge';
+import { hearRegister, type Heard, type Register } from './voiceRegister';
 
 // ---- Chế độ âm thanh: 8D (tiếng xoay quanh đầu) và Phòng hoà nhạc (tiếng vang như trong khán phòng lớn)
 //
@@ -76,7 +77,7 @@ let reverb = false; // Reverb is on (its own switch since 23/12, at any speed); 
 const reverbOn = () => reverb && !alone(mode);
 // Bộ hiệu ứng chạy khi có chế độ âm thanh HOẶC đang đổi tốc độ
 // (20/12) ... or the equalizer changes the sound (eqLive, further down)
-export const engineOn = () => mode !== 'off' || speed !== 1 || reverb || eqLive;
+export const engineOn = () => mode !== 'off' || speed !== 1 || reverb || eqLive || shift.to !== 'off';
 AsyncStorage.multiGet([SPEED_KEY, OLD_SPEED_KEY])
   .then(([[, now], [, old]]) => {
     const v = now != null ? roundSpeed(Number(now)) : old === 'slowedReverb' ? 0.85 : (SPEED_NAMES.find(([, n]) => n === old)?.[0] ?? 1);
@@ -114,6 +115,7 @@ function scheduleCommit() {
     if (uiSpeed !== speed) engineSetSpeed(uiSpeed);
     if (uiMode !== mode) engineSetMode(uiMode);
     if (room.on !== reverb) engineSetReverb(room.on);
+    if (voice.to !== shift.to) engineSetVoice();
   };
   settleTimer = setTimeout(run, SETTLE_MS);
 }
@@ -285,7 +287,7 @@ async function crossfadeSource() {
   }
   try {
     const uri = await fileFor(id);
-    const s = streamSource(c, id, uri);
+    const s = await openSource(c, id, uri);
     if (!s || curId !== id) {
       s?.close();
       reopen();
@@ -353,6 +355,12 @@ function engineSetMode(m: FxMode) {
         audio().setRate(r);
       }
     }
+  }
+  // Voice is silent in Concert hall and Underwater, and comes back after them
+  if (hallEdge && shift.to !== 'off') {
+    pitchApply?.();
+    // the song was opened while one of the two was on: it is not in memory yet
+    if (live && decodes() && source && !source.decoded) setTimeout(() => decodes() && source && !source.decoded && crossfadeSource(), 1600);
   }
   // Đổi chế độ do người dùng bấm: nhạc nhỏ xuống một chút, đổi, rồi to dần lên trong ~1,5 giây
   // (vào 8D thì tiếng còn từ từ lan dần ra hai bên tai)
@@ -509,6 +517,228 @@ function engineSetReverb(on: boolean) {
     return;
   }
   transition(() => applyMode(!engineOn()));
+}
+
+// ---------- Voice (26/12, Tyson) ----------
+// Hear a woman's song in a man's voice, or the other way round: the whole song goes down or up by a few semitones and
+// keeps its speed (Tyson picked this over moving the voice alone, which left traces of the old one in the music).
+// The library has a pitch control only on a song that is decoded into memory (createBufferSource with pitchCorrection),
+// not on one that is read from its file bit by bit. So a song is decoded only while Voice is on, one at a time, and
+// not when it is longer than VOICE_MAX_SEC.
+export type VoiceTo = 'off' | Register;
+export interface VoiceState { to: VoiceTo; semis: number }
+export const VOICE_MIN = 1;
+export const VOICE_MAX = 8;
+const VOICE_KEY = 'zyx:voice';
+const VOICE_MAX_SEC = 480;
+let voice: VoiceState = { to: 'off', semis: 4 }; // what is picked
+let shift: VoiceState = { to: 'off', semis: 4 }; // what is playing; follows the pick once the taps settle
+const heardBy = new Map<string, Heard>(); // the singer of each song decoded since the app was opened
+const forced = new Set<string>(); // songs to change even though the singer already sounds like the pick
+let pitchApply: (() => void) | null = null; // set by the decoded source that is playing
+const voiceListeners = new Set<() => void>();
+let voiceSnap: VoiceState & { heard: Heard | null; same: boolean } = { ...voice, heard: null, same: false };
+const already = (id: string | null, to: VoiceTo) => !!id && to !== 'off' && heardBy.get(id)?.who === to && !forced.has(id);
+const semisFor = (id: string | null) => (shift.to === 'off' || alone(mode) || already(id, shift.to) ? 0 : shift.to === 'male' ? -shift.semis : shift.semis);
+const decodes = () => shift.to !== 'off' && !alone(mode);
+function voiceTold() {
+  voiceSnap = { ...voice, heard: (curId && heardBy.get(curId)) || null, same: already(curId, voice.to) };
+  voiceListeners.forEach((l) => l());
+}
+AsyncStorage.getItem(VOICE_KEY)
+  .then((v) => {
+    const d = v ? (JSON.parse(v) as Partial<VoiceState>) : null;
+    if (!d || !(typeof d.semis === 'number' && d.semis >= VOICE_MIN && d.semis <= VOICE_MAX)) return;
+    const to: VoiceTo = (d.to === 'male' || d.to === 'female') && fxSupported() ? d.to : 'off';
+    voice = { to, semis: Math.round(d.semis) };
+    shift = voice;
+    voiceTold();
+  })
+  .catch(() => {});
+export function useVoice() {
+  return useSyncExternalStore(
+    (l) => {
+      voiceListeners.add(l);
+      return () => {
+        voiceListeners.delete(l);
+      };
+    },
+    () => voiceSnap
+  );
+}
+export const useVoiceOn = () => useVoice().to !== 'off';
+const keepVoice = () => AsyncStorage.setItem(VOICE_KEY, JSON.stringify(voice)).catch(() => {});
+export function setVoice(to: VoiceTo) {
+  if (to !== 'off' && !fxSupported()) {
+    showToast('fx.needBuild');
+    return;
+  }
+  if (to === voice.to) return;
+  voice = { ...voice, to };
+  keepVoice();
+  voiceTold();
+  scheduleCommit();
+}
+export function setVoiceSemis(n: number) {
+  const semis = Math.max(VOICE_MIN, Math.min(VOICE_MAX, Math.round(n)));
+  if (semis === voice.semis) return;
+  voice = { ...voice, semis };
+  shift = { ...shift, semis };
+  keepVoice();
+  voiceTold();
+  pitchApply?.();
+  flog(`voice: ${semis} semitones · src/player/fxEngine.ts (setVoiceSemis)`);
+}
+// "It already sounds like that": change this song all the same
+export function forceVoice() {
+  if (!curId) return;
+  forced.add(curId);
+  voiceTold();
+  pitchApply?.();
+  flog('voice: changed although the singer already sounds like the pick · src/player/fxEngine.ts (forceVoice)');
+}
+function engineSetVoice() {
+  const live = heard();
+  const was = decodes();
+  shift = voice;
+  flog(`voice → ${shift.to}${shift.to === 'off' ? '' : ` (${shift.semis} semitones)`} · src/player/fxEngine.ts (engineSetVoice)`);
+  if (!decodes()) decoded = null;
+  if (alone(mode)) return; // not heard now; it comes in when that mode is turned off
+  if (!live) {
+    cancelDip();
+    swellNext = engineOn();
+    quickSwell = swellNext;
+    applyMode();
+    return;
+  }
+  if (!engineOn()) {
+    transition(() => applyMode(true), QUICK);
+    return;
+  }
+  if (was && decodes()) pitchApply?.(); // the song is in memory already
+  else crossfadeSource();
+}
+// One decoded song, kept so that opening it again (a new speed, the song starting over) does not decode it again
+let decoded: { id: string; buffer: Buf } | null = null;
+async function songInMemory(id: string, uri: string): Promise<Buf> {
+  if (decoded?.id === id) return decoded.buffer;
+  decoded = null; // the last one goes before the next one comes
+  const t0 = Date.now();
+  const buffer: Buf = await lib()!.decodeAudioData(uri, context()!.sampleRate);
+  if (decodes() && curId === id) decoded = { id, buffer };
+  flog(`voice: song ${id} decoded in ${Date.now() - t0} ms, ${Math.round(buffer.duration)} s, about ${Math.round((buffer.length * buffer.numberOfChannels * 4) / 1048576)} MB · src/player/fxEngine.ts (songInMemory)`);
+  if (!heardBy.has(id)) {
+    hearRegister(buffer as never, () => curId !== id)
+      .then((h) => {
+        if (curId !== id) return;
+        heardBy.set(id, h);
+        flog(`voice: the singer sounds ${h.who ?? 'like either'} (${Math.round(h.hz)} Hz) · src/player/voiceRegister.ts`);
+        voiceTold();
+        pitchApply?.();
+      })
+      .catch((e) => flog(`voice: could not tell the singer: ${String(e)} · src/player/voiceRegister.ts`));
+  }
+  return buffer;
+}
+// Past this the sound comes out this much later than it went in (measured with the library's own code, 26/12)
+const PITCH_LATE = 0.075;
+async function voiceSource(c: Ctx, id: string, uri: string): Promise<FxSource> {
+  const buffer = await songInMemory(id, uri);
+  const g = c.createGain();
+  g.connect(input!);
+  let node: Src | null = null;
+  let start = 0;
+  let offset = 0; // where in the song the last start or change of speed was
+  let r = liveRate;
+  const raw = () => offset + Math.max(0, c.currentTime - start) * r;
+  // The speed takes the pitch with it, like everywhere in Audio mode; Voice comes on top of that
+  const cents = () => semisFor(id) * 100 + 1200 * Math.log2(r);
+  const apply = () => {
+    if (!node) return;
+    node.detune.value = cents(); // the pitch shifter lays its short pieces over each other, so a step is not a click
+  };
+  const stopNode = () => {
+    const n = node;
+    node = null;
+    if (!n) return;
+    try {
+      n.stop();
+    } catch {}
+    try {
+      n.disconnect();
+    } catch {}
+    try {
+      n.buffer = null; // let go of the song now, not when the garbage collector comes by
+    } catch {}
+  };
+  const src: FxSource = {
+    id,
+    rate: r,
+    gain: g,
+    decoded: true,
+    setRate(v) {
+      if (node) {
+        offset = raw();
+        start = c.currentTime;
+        r = v;
+        node.playbackRate.value = v;
+        node.detune.value = cents();
+      } else r = v;
+      return true;
+    },
+    playing: false,
+    pos: () => (node ? Math.max(0, raw() - PITCH_LATE * r) : -1),
+    ended: () => !!node && raw() >= buffer.duration - 0.3,
+    play(at) {
+      stopNode();
+      if (!input || at >= buffer.duration - 0.05) return;
+      const n = c.createBufferSource({ pitchCorrection: true });
+      n.buffer = buffer;
+      n.playbackRate.value = r;
+      n.detune.value = cents();
+      n.connect(g);
+      const when = c.currentTime + 0.03;
+      const from = Math.min(buffer.duration - 0.05, Math.max(0, at + (0.03 + PITCH_LATE) * r));
+      n.start(when, from);
+      node = n;
+      start = when;
+      offset = from;
+      src.playing = true;
+      pitchApply = apply;
+    },
+    pause() {
+      stopNode();
+      src.playing = false;
+    },
+    close() {
+      stopNode();
+      src.playing = false;
+      if (pitchApply === apply) pitchApply = null;
+      try {
+        g.disconnect();
+      } catch {}
+    },
+  };
+  return src;
+}
+// The source the picks need: the decoded song for Voice, the file read bit by bit for everything else
+let tooLong: string | null = null;
+async function openSource(c: Ctx, id: string, uri: string): Promise<FxSource | null> {
+  if (decodes()) {
+    for (let i = 0; i < 10 && !(lastDuration > 0) && curId === id; i++) await new Promise<void>((ok) => setTimeout(ok, 150)); // the player tells the length a moment later
+    if (lastDuration > 0 && lastDuration <= VOICE_MAX_SEC) {
+      try {
+        return await voiceSource(c, id, uri);
+      } catch (e) {
+        flog(`voice: song ${id} could not be decoded: ${String(e)} · src/player/fxEngine.ts (openSource)`);
+      }
+    } else if (tooLong !== id) {
+      tooLong = id;
+      flog(`voice: song ${id} is ${Math.round(lastDuration)} s long, Voice stays out of it · src/player/fxEngine.ts (openSource)`);
+      if (lastDuration > 0) showToast('deck.voiceLong');
+    }
+  }
+  return streamSource(c, id, uri);
 }
 
 // ---------- Underwater (23/12, Tyson's mock) ----------
@@ -1422,6 +1652,7 @@ interface FxSource {
   play(at: number): void; // phát từ vị trí at
   pause(): void;
   close(): void;
+  decoded?: boolean; // the whole song is in memory (Voice)
 }
 
 function streamSource(c: Ctx, id: string, uri: string): FxSource | null {
@@ -1588,7 +1819,7 @@ let holdId: string | null = null;
 let holdTill = 0; // 0 = the song has not started to play yet
 let holdTimer: ReturnType<typeof setInterval> | null = null;
 function hold(id: string | null) {
-  if (!id || wantMix !== 1 || (mode === 'off' && speed === 1 && !reverb)) return;
+  if (!id || wantMix !== 1 || (mode === 'off' && speed === 1 && !reverb && shift.to === 'off')) return;
   holdId = id;
   holdTill = 0;
   if (holdTimer) clearInterval(holdTimer);
@@ -1635,12 +1866,12 @@ async function loadTrack(id: string) {
     if (token !== loadToken) return;
     let s: FxSource | null = null;
     try {
-      s = streamSource(c, id, uri);
+      s = await openSource(c, id, uri);
     } catch (e) {
       console.warn('[fx] stream', e);
       flog(`stream lỗi: ${String(e)}`);
     }
-    flog(`mở bài ${id} bằng ${s ? 'stream' : 'buffer'}`);
+    flog(`mở bài ${id} bằng ${s ? (s.decoded ? 'buffer (voice)' : 'stream') : 'buffer'}`);
     if (!s) {
       // Giải mã cả bài vào RAM chỉ dùng cho bài ngắn, khi app đang mở. Bài dài (mix 1-2 tiếng) mà giải mã cả bài thì
       // tốn hàng GB RAM và chặn luồng JS cả phút → iOS tắt app (cpu_resource_fatal). Không được thì nghe tiếng thường
@@ -1687,6 +1918,7 @@ function applyMode(instant = false) {
       chain?.stop();
       chain = null;
       loadToken++;
+      decoded = null;
       c?.suspend().catch(() => {});
     }, 450);
     return;
@@ -1951,13 +2183,14 @@ export function fxTick(id: string | null, playing: boolean, time: number, durati
   else if (id !== curId) lastDuration = 0;
   const changed = id !== curId;
   curId = id;
+  if (changed) voiceTold();
   if (!engineOn() || !fxSupported()) return;
   if (changed && id && source?.id !== id) hold(id);
   if (changed && id && source?.id !== id) dropSource(); // bỏ bài cũ trước khi mở bài mới
   // Chưa phát thì chưa mở file / dựng bộ hiệu ứng (vừa mở app mà đã mở stream → khựng ~1s lúc khởi động)
   // The first song after opening the app with a mode on: nothing has gone through the effects yet, so it used to start with
   // about a second of plain sound (Tyson's log 23/12 17:59:55). The main player is silenced before it starts, then as hold()
-  if (changed && id && !chain && wantMix === 0 && mix === 0 && failedId !== id && (mode !== 'off' || speed !== 1 || reverb)) {
+  if (changed && id && !chain && wantMix === 0 && mix === 0 && failedId !== id && (mode !== 'off' || speed !== 1 || reverb || shift.to !== 'off')) {
     wantMix = 1;
     setMix(1, 0.01);
     hold(id);

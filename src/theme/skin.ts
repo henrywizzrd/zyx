@@ -10,11 +10,14 @@ import type { Palette } from './presets';
 // Haze (23/12): the app's default. Flat cards on a plain page; only what floats is blurred (kit/HazeFill.tsx)
 // Minimal (23/12): white or black, one grey for whatever is chosen, no cards, no shadows, no blur; pictures lose their
 // colour (kit/Img.tsx). Made to go with the Minimal player
-export type SkinId = 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal';
-export const isSkin = (s: string | undefined): s is SkinId => s === 'dot' || s === 'material' || s === 'cartoon' || s === 'haze' || s === 'minimal';
+// Code (26/12): the app as a Linux desktop. Every group is a window with a path in its title bar (components/codeui), the
+// dock is a taskbar, a contour map drifts behind; one fixed set of colours, dark only. Made to go with the Code player
+export type SkinId = 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal' | 'code';
+export const isSkin = (s: string | undefined): s is SkinId => s === 'dot' || s === 'material' || s === 'cartoon' || s === 'haze' || s === 'minimal' || s === 'code';
 export const isHaze = () => skinMode.id === 'haze';
 // the styles whose chrome is a solid block (their buttons on it are filled); Haze keeps bare icons on its blur
 export const solidChrome = () => !!skinMode.id && skinMode.id !== 'haze';
+export const isCode = () => skinMode.id === 'code';
 export const isMinimal = () => skinMode.id === 'minimal';
 // Coloured boxes in Minimal. likedBox: Liked Songs and Downloaded, everywhere else their own colour with a white icon.
 // mono: a person's or a cover's own colour as the grey of the same lightness
@@ -229,11 +232,24 @@ const MINIMAL_DARK: { colors: Palette; look: SkinLook } = {
   look: { up: '#1C1C1C', dn: '#1C1C1C', float: '#232323', floatShadow: '', onImage: 'rgba(0,0,0,0.5)', panelDark: '#1C1C1C', tint: '#1C1C1C', tonal: '#3A3A3A', knob: '#3A3A3A', well: '#3E3E3E' },
 };
 
+// Code: the numbers of the approved mocks
+export const CODE = { mint: '#82DCCC', green: '#00AA84', sky: '#01CCFF', win: '#111826', edge: '#2B3C5C', block: '#182545', blockEdge: '#2F4265', field: '#0F1728', on: '#04463F', onInk: '#D9FFF6', ink: '#06231F', dim: '#9DB0CC', red: '#FF6B6B', r: 14 } as const;
+const CODE_SKIN: { colors: Palette; look: SkinLook } = {
+  colors: { bg: '#0B1624', surface: CODE.block, card: CODE.win, text: '#F1F7FA', textSecondary: CODE.dim, accent: CODE.mint, accentText: CODE.mint, onAccent: CODE.ink, border: CODE.edge, skeleton: 'rgba(157,176,204,0.16)', glass: CODE.win, glassRgb: '17,24,38', glassTint: 'dark', statusBar: 'light-content', switchOff: CODE.blockEdge },
+  look: {
+    up: CODE.win, upShadow: `inset 0px 0px 0px 1px ${CODE.edge}`,
+    dn: CODE.field, dnShadow: `inset 0px 0px 0px 1px ${CODE.blockEdge}`,
+    float: CODE.win, floatShadow: 'inset 0px 0px 0px 1px #344B72, 0px 10px 24px rgba(3,8,16,0.55)',
+    onImage: 'rgba(8,14,26,0.62)', panelDark: CODE.win, tint: CODE.win, tonal: CODE.block, knob: CODE.on, well: CODE.on,
+  },
+};
+
 // The palette of a flat style. dark: taken from the Glass theme the user has (a light theme gives the light version).
 // seed: the button colour picked in Appearance (Material only)
 export function skinPalette(id: SkinId, dark: boolean, seed: string): { colors: Palette; look: SkinLook } {
   if (id === 'cartoon') return cartoon(dark, seed);
   if (id === 'haze') return haze(dark, seed);
+  if (id === 'code') return CODE_SKIN;
   if (id === 'minimal') return dark ? MINIMAL_DARK : MINIMAL_LIGHT;
   if (id === 'dot') return dark ? { colors: DOT_DARK, look: DOT_LOOK_DARK } : { colors: DOT_LIGHT, look: DOT_LOOK_LIGHT };
   return material(seed, dark);

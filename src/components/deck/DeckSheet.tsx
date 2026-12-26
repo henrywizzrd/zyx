@@ -1,6 +1,6 @@
 // Audio mode as a tape deck (23/12, Tyson's approved mock "ZYX sound sheet"; same layout in every style, colours and
 // shapes in look.ts). From the top: header, the display with a ruler under it, four press-down keys that change the
-// sound, and three flat buttons: 8D (on or off), Crossfade and Sleep (23/12, layout A of his mocks;
+// sound, and four flat buttons: 8D (on or off), Voice (26/12), Crossfade and Sleep (23/12, layout A of his mocks;
 // Reverb took 8D's place among the keys the same day).
 //   - The display shows the page of the key pressed last. All pages are equally high, so the sheet never changes size.
 //   - Concert hall and Underwater are heard alone: 8D, the other one, EQ and Speed are locked while one is on, and come
@@ -24,14 +24,15 @@ import { liveSleepTimer, sleepLeftMinutes } from '../sleepTimerSheet';
 import { useT } from '../../i18n';
 import { useTheme } from '../../theme/ThemeProvider';
 import { EASE_OUT as EASE } from '../../theme/motion';
-import { WATER_DEFAULT, resetHall, roomSeconds, setReverbOn, useReverb, setDepth, setEqKind, setEqOn, setFxMode, setFxSpeed, useDepth, useEq, useFxMode, useFxSpeed, SPEED_MAX, SPEED_MIN, SPEED_NAMES, SPEED_STEP, type EqKind } from '../../player/fxEngine';
+import { WATER_DEFAULT, resetHall, roomSeconds, setReverbOn, useReverb, setDepth, setEqKind, setEqOn, setFxMode, setFxSpeed, useDepth, useEq, useFxMode, useFxSpeed, SPEED_MAX, SPEED_MIN, SPEED_NAMES, SPEED_STEP, VOICE_MAX, VOICE_MIN, setVoiceSemis, useVoice, type EqKind } from '../../player/fxEngine';
 import { cancelSleepTimer, sleepMinutes, useSleepTimer } from '../../player/sleepTimer';
 import { FADE_MAX, FADE_STEP, setCrossfade, useCrossfade } from '../../player/crossfade';
 import { OutputChip } from './OutputChip';
 import { RoomPage, roomName } from './Room';
 import { Scale, type ScaleSpec } from './Scale';
 import { Sea } from './Sea';
-import { EightPage, EqPage, FadePage, FOOT_H, HallPage, PAGE_H, SleepValue, SleepOff, SleepPage, TapePage, Word } from './pages';
+import { EightPage, EqPage, FadePage, FOOT_H, HallPage, PAGE_H, SleepValue, SleepOff, SleepPage, TapePage, VoiceHeard, VoicePage, Word } from './pages';
+import { Path } from '../codeui/Win';
 import { deckLook, type DeckLook } from './look';
 
 const TOP_H = 44;
@@ -39,6 +40,7 @@ const SCREEN_H = TOP_H + PAGE_H + FOOT_H;
 const FADE: Omit<ScaleSpec, 'zero'> = { max: FADE_MAX, step: FADE_STEP, unit: 48, tick: 0.25, mid: 0.5, big: 1, glide: 0.05 };
 const SPEED: Omit<ScaleSpec, 'zero' | 'marks'> = { min: SPEED_MIN, max: SPEED_MAX, step: SPEED_STEP, unit: 700, tick: 0.01, mid: 0.05, big: 0.25, glide: 0.06, say: (v) => `${v}x` };
 const SLEEP: Omit<ScaleSpec, 'zero'> = { max: 600, step: 1, unit: 8, tick: 1, mid: 5, big: 15, glide: 0.25 };
+const VOICE: Omit<ScaleSpec, 'zero'> = { min: VOICE_MIN, max: VOICE_MAX, step: 1, unit: 56, tick: 0.5, mid: 1, big: 1, glide: 0.05 };
 let eightBefore = false; // 8D was on when Hall / Underwater took over: it comes back after
 
 export function DeckSheet({ onClosed }: { onClosed: () => void }) {
@@ -53,7 +55,8 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
   const room = useReverb();
   const sleep = liveSleepTimer(useSleepTimer());
   const fade = useCrossfade();
-  const [side, setSide] = useState<'fade' | 'sleep' | null>(null); // the page of a button is up
+  const voice = useVoice();
+  const [side, setSide] = useState<'fade' | 'sleep' | 'voice' | null>(null); // the page of a button is up
   const [front, setFront] = useState<'reverb' | 'eq'>('reverb'); // both on: the one pressed last
   const [live, setLive] = useState<number | null>(null); // what is under the needle while its scale is pulled
   const sleepMin = sleep.kind === 'at' ? sleepLeftMinutes(sleep) : 0;
@@ -67,6 +70,7 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
   }, [counting]);
   const fadePos = useSharedValue(fade);
   const sleepPos = useSharedValue(sleepMin);
+  const voicePos = useSharedValue(voice.semis);
   const speedPos = useSharedValue(speed);
   const speedSpec = useMemo<ScaleSpec>(() => ({ ...SPEED, zero: '', marks: [...[0.5, 0.75, 1.5, 1.75, 2].map((at) => ({ at, text: `${at}x` })), ...SPEED_NAMES.map(([at, n]) => ({ at, text: t(`fx.speed.${n}`) }))] }), [t]);
   const look = useMemo(() => deckLook(theme.colors, theme.style), [theme]);
@@ -109,7 +113,8 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
   const eight = mode === '8d';
   const eqOn = eq.on && !alone;
   const vast = room.on && !alone;
-  const page = side ?? (sea ? 'sea' : hall ? 'hall' : vast && eqOn ? front : vast ? 'reverb' : eqOn ? 'eq' : eight ? '8d' : 'tape');
+  const voiced = voice.to !== 'off' && !alone;
+  const page = side ?? (sea ? 'sea' : hall ? 'hall' : vast && eqOn ? front : vast ? 'reverb' : eqOn ? 'eq' : eight ? '8d' : voiced ? 'voice' : 'tape');
   const show = (s: typeof side) => {
     setLive(null);
     setSide(s);
@@ -140,7 +145,7 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
   const screenW = Math.round(wide ? inner * 0.52 : inner);
   const w = screenW - 2 * (Number(look.screen.borderWidth) || 0);
 
-  const title = { fade: t('deck.fade'), sleep: t('sleep.title'), sea: t('deck.water'), hall: t('am.hall'), reverb: t('deck.reverb'), eq: t('eq.title'), '8d': t('am.8d'), tape: t('am.normal') }[page];
+  const title = { fade: t('deck.fade'), sleep: t('sleep.title'), voice: t('deck.voice'), sea: t('deck.water'), hall: t('am.hall'), reverb: t('deck.reverb'), eq: t('eq.title'), '8d': t('am.8d'), tape: t('am.normal') }[page];
   const wet = page === 'sea';
   const wetInk = look.sea.foam;
 
@@ -152,6 +157,7 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
         {(page === 'tape' || page === '8d') && <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, fontVariant: ['tabular-nums'] }}>{`${live ?? speed}x`}</Text>}
         {page === 'reverb' && <Text numberOfLines={1} style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, fontVariant: ['tabular-nums'] }}>{`${t(roomName(room.size))}, ${t('deck.sec', { n: roomSeconds(room.size).toFixed(1) })}`}</Text>}
         {page === 'sleep' && sleep.kind !== 'off' && <SleepOff look={look} />}
+        {page === 'voice' && <VoiceHeard look={look} />}
         {page === 'eq' && (
           <View style={{ flexDirection: 'row', gap: 18 }}>
             {(['simple', 'advanced'] as EqKind[]).map((k) => (
@@ -166,8 +172,9 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
       {page === 'reverb' && <RoomPage look={look} w={w} />}
       {page === 'hall' && <HallPage look={look} w={w} />}
       {page === '8d' && <EightPage look={look} w={w} />}
+      {page === 'voice' && <VoicePage look={look} w={w} shown={side === 'voice' ? live ?? voice.semis : voice.semis} />}
       {page === 'sleep' && <SleepPage look={look} sleep={sleep} live={live} />}
-      {page === 'fade' && <FadePage look={look} w={w} sec={live ?? fade} pos={fadePos} waits={mode !== 'off' || room.on || eq.on || speed !== 1} />}
+      {page === 'fade' && <FadePage look={look} w={w} sec={live ?? fade} pos={fadePos} waits={mode !== 'off' || room.on || eq.on || speed !== 1 || voice.to !== 'off'} />}
       {(wet || page === 'hall') && (
         <View pointerEvents="box-none" style={styles.bottom}>
           <Text style={{ color: wet ? wetInk : look.soft, fontSize: 12, flexShrink: 1 }}>{t('deck.alone')}</Text>
@@ -180,6 +187,8 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
   const ruler =
     side === 'fade' ? (
       <Scale key="fade" look={look} w={rulerW} spec={{ ...FADE, zero: t('am.off') }} value={fade} pos={fadePos} label={t('deck.fade')} text={fade ? t('deck.sec', { n: fade }) : t('am.off')} onLive={setLive} onPick={setCrossfade} />
+    ) : side === 'voice' ? (
+      <Scale key="voice" look={look} w={rulerW} spec={{ ...VOICE, zero: '' }} value={voice.semis} pos={voicePos} faded={!voiced} locked={alone} label={t('deck.voice')} text={t('deck.voice.semis', { n: voice.semis })} onLive={setLive} onPick={setVoiceSemis} />
     ) : side === 'sleep' ? (
       // stops at the end of the song: the minutes are not in use, pulling the scale brings them back
       <Scale key="sleep" look={look} w={rulerW} spec={{ ...SLEEP, zero: t('am.off') }} value={sleepMin} pos={sleepPos} faded={sleep.kind === 'endOfTrack' && live == null} label={t('sleep.title')} text={sleepMin ? t('sleep.chipMin', { n: sleepMin }) : t('am.off')} onLive={setLive} onPick={(n) => (n ? sleepMinutes(n) : cancelSleepTimer())} />
@@ -202,6 +211,9 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
       <View style={{ flexDirection: 'row', gap: 8, marginTop: look.id === 'cartoon' || look.id === 'pop' ? 14 : 10 }}>
         <SideButton look={look} short={short} on={eight} locked={alone} name={t('am.8d')} label={t('deck.k8d')} onPress={() => setFxMode(eight ? 'off' : '8d')}>
           {(style) => <Text numberOfLines={1} style={style}>{t(eight ? 'deck.on' : 'am.off')}</Text>}
+        </SideButton>
+        <SideButton look={look} short={short} on={voiced || side === 'voice'} locked={alone} name={t('deck.voice')} onPress={() => show(side === 'voice' ? null : 'voice')}>
+          {(style) => <Text numberOfLines={1} style={style}>{t(voice.to === 'off' ? 'am.off' : `deck.voice.${voice.to}` as const)}</Text>}
         </SideButton>
         <SideButton look={look} short={short} on={side === 'fade'} name={t('deck.fade')} onPress={() => show(side === 'fade' ? null : 'fade')}>
           {(style) => <Text numberOfLines={1} style={[style, { fontVariant: ['tabular-nums'] }]}>{fade ? t('deck.sec', { n: fade }) : t('am.off')}</Text>}
@@ -227,7 +239,7 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
               {look.id !== 'cartoon' && <View style={{ width: 36, height: 5, borderRadius: 3, backgroundColor: look.ink, opacity: 0.3 }} />}
             </View>
             <View style={[styles.head, wide && { height: 38 }]}>
-              <Text accessibilityRole="header" style={{ color: look.ink, fontSize: 20, fontWeight: look.bold, flexShrink: 1 }}>{t('fx.title')}</Text>
+              {look.id === 'code' ? <Path name={t('fx.title')} size={16} /> : <Text accessibilityRole="header" style={{ color: look.ink, fontSize: 20, fontWeight: look.bold, flexShrink: 1 }}>{t('fx.title')}</Text>}
               <OutputChip look={look} />
             </View>
           </View>

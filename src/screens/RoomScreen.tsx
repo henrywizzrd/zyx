@@ -30,7 +30,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { landDockStrip } from '../components/layout';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode, POP_ACCENTS } from '../theme/pop';
-import { skinMode } from '../theme/skin';
+import { skinMode, isCode } from '../theme/skin';
 import { currentAccount } from '../data/auth';
 import { type RoomMember, endLive, hostControl, leaveRoom, onReaction, roomPlaylistTracks, sendMessage, useRoom, type Room, type RoomPlaylist } from '../data/rooms';
 import type { Track } from '../data/mock';
@@ -272,7 +272,7 @@ export function RoomScreen({ id }: { id: string }) {
   const background = (
     <View style={{ position: 'absolute', top: 0, bottom: 0, left: -bleedL, right: -bleedR }} pointerEvents="none">
       {pop || flat ? (
-        <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg }]} />
+        <View style={[StyleSheet.absoluteFill, { backgroundColor: isCode() ? 'rgba(11,19,34,0.82)' : theme.colors.bg }]} />
       ) : (
         <>
           <LiveArt uri={(isHost && playerTrack.id !== 'none' ? playerTrack.thumb : np?.track.thumb) ?? room.coverUrl} color={np?.track.color ?? '#1C1C24'} blurOnly />

@@ -5,7 +5,8 @@
 //    lines, the song playing, the host and the listener count); two columns upright, more columns sideways
 //  - nothing live: a short invitation and the button to open a room
 // Pull down to refresh. Colours come from the active theme; red is only the "live" mark.
-import { mono, skinMode } from '../theme/skin';
+import { mono, skinMode, isCode } from '../theme/skin';
+import { WinBar, WinFill } from '../components/codeui/Win';
 import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, RefreshControl, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { Image } from '../components/kit/Img';
@@ -114,7 +115,7 @@ export function LiveTabScreen() {
   const popEdge = pop ? { borderWidth: 2, borderColor: popMode.ink } : null;
   const headerRight = (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-      <Tap kind="button" radius={18} onPress={askCode} hitSlop={6} accessibilityLabel={t('live.joinCode')} style={[styles.keyBtn, { backgroundColor: surface }, popEdge]}>
+      <Tap kind="button" radius={18} onPress={askCode} hitSlop={6} accessibilityLabel={t('live.joinCode')} style={[styles.keyBtn, isCode() && { borderRadius: 13 }, { backgroundColor: surface }, popEdge]}>
         {busy ? <ActivityIndicator color={textSecondary} /> : <Ionicons name="key-outline" size={17} color={text} />}
       </Tap>
       {/* icon only (10/12): with its label the button reached the title in the middle of the header */}
@@ -153,6 +154,7 @@ export function LiveTabScreen() {
     return (
       <View style={{ flex: 1 }}>
         <View style={[styles.empty, { paddingTop: pad.top + HEADER_GAP + HEADER_H, paddingBottom: pad.bottom + pad.endPadding }]}>
+          {isCode() ? <View pointerEvents="none" style={{ position: 'absolute', left: 8, right: 8, top: '26%', bottom: '26%' }}><WinFill on /></View> : null}
           <ClosedSign />
           <Text style={{ color: text, fontSize: 22, fontWeight: '900', textAlign: 'center', marginTop: 40 }}>{t('live.closedTitle')}</Text>
           <Text style={{ color: textSecondary, fontSize: 15, lineHeight: 22, textAlign: 'center', marginTop: 8, maxWidth: 300 }}>{t('live.closedMsg')}</Text>
@@ -172,8 +174,8 @@ export function LiveTabScreen() {
         contentContainerStyle={{ flexGrow: 1, paddingTop: pad.top + HEADER_GAP + HEADER_H + 10, paddingBottom: pad.bottom + pad.endPadding + 8, paddingLeft: pad.left ?? 0, paddingRight: pad.right ?? 0 }}
       >
         {friends.length > 0 && (
-          <View style={{ marginBottom: 18 }}>
-            <Text style={[styles.section, { color: textSecondary }]}>{t('live.friends')}</Text>
+          <View style={isCode() ? { marginHorizontal: 8, marginBottom: 6, paddingBottom: 12 } : { marginBottom: 18 }}>
+            {isCode() ? <><WinFill /><WinBar name={t('live.friends')} icon="people-outline" /></> : <Text style={[styles.section, { color: textSecondary }]}>{t('live.friends')}</Text>}
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: PAD, gap: 14 }}>
               {friends.map((r) => (
                 <Tap key={r.id} kind="card" radius={32} onPress={() => open(r)} accessibilityLabel={r.hostName} style={{ width: 64, alignItems: 'center' }}>
@@ -211,10 +213,10 @@ export function LiveTabScreen() {
             </Tap>
           </Animated.View>
         ) : (
-          <>
-            <Text style={[styles.section, { color: textSecondary }]}>{t('live.everyone')}</Text>
+          <View style={isCode() ? { paddingBottom: 14 } : null}>
+            {isCode() ? <><View pointerEvents="none" style={{ position: 'absolute', left: 8, right: 8, top: 0, bottom: 0 }}><WinFill /></View><View style={{ marginHorizontal: 8 }}><WinBar name={t('live.everyone')} icon="radio-outline" /></View></> : <Text style={[styles.section, { color: textSecondary }]}>{t('live.everyone')}</Text>}
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP, rowGap: 20, paddingHorizontal: PAD }}>{list.map(card)}</View>
-          </>
+          </View>
         )}
       </Animated.ScrollView>
       <TabHeader top={pad.top + HEADER_GAP} title={t('tab.live')} right={headerRight} y={scrollY} />

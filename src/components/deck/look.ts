@@ -8,10 +8,10 @@ import type { TextStyle, ViewStyle } from 'react-native';
 import type { Theme } from '../../theme/types';
 import type { Palette } from '../../theme/presets';
 import { popMode } from '../../theme/pop';
-import { skinMode } from '../../theme/skin';
+import { CODE, skinMode } from '../../theme/skin';
 
 export interface DeckLook {
-  id: 'default' | 'dot' | 'material' | 'pop' | 'cartoon' | 'minimal';
+  id: 'default' | 'dot' | 'material' | 'pop' | 'cartoon' | 'minimal' | 'code';
   sheet: ViewStyle;
   ink: string; // text on the sheet
   screen: ViewStyle;
@@ -103,6 +103,24 @@ export function deckLook(C: Palette, style: Theme['style']): DeckLook {
       sea: dark
         ? { swells: ['#5B5B58', '#40403E', '#2B2B2A', '#1C1C1B'], deep: '#000000', foam: '#F2F2EE', phones: '#F2F2EE' }
         : { swells: ['#8F8F8B', '#6B6B67', '#4A4A47', '#333331'], deep: '#0A0A0A', foam: '#FFFFFF', phones: '#FFFFFF' },
+    };
+  }
+  // Code: a window with a screen, blocks for keys, mint for what is on
+  if (style === 'code') {
+    return {
+      id: 'code', ink: C.text, on: C.text, soft: C.textSecondary, bold: '600',
+      sheet: { backgroundColor: CODE.win, borderRadius: 22, borderWidth: 1, borderColor: CODE.edge },
+      screen: { borderRadius: 14, borderWidth: 1, borderColor: CODE.edge }, screenBg: '#0B1120',
+      line: CODE.mint, lineW: 3, dotted: false, dot: { r: 6, fill: CODE.win, stroke: CODE.mint, sw: 3 },
+      grid: 'rgba(157,176,204,0.13)', rail: '#24344F', railW: 4, knob: CODE.mint, knobInk: CODE.ink,
+      tick: '#3B5480', tickBig: CODE.dim, needle: CODE.sky,
+      tray: { gap: 6 },
+      key: (on) => ({ height: 84, borderRadius: 13, borderWidth: 1, borderColor: on ? CODE.green : CODE.blockEdge, backgroundColor: on ? CODE.on : CODE.block }),
+      keyInk: (on) => (on ? CODE.onInk : C.text),
+      lamp: (_, lit) => ({ ...bar(), backgroundColor: lit ? CODE.mint : '#3B5480' }),
+      side: { bg: CODE.block, bgOn: CODE.mint, ink: C.text, inkOn: CODE.ink },
+      tape: { shell: '#182545', raised: '#24365C', metal: '#5D7299', label: '#DDF7F1', stripes: [CODE.mint, CODE.green, CODE.sky], ink: CODE.ink, pack: '#0B1120' },
+      sea: { swells: ['#82DCCC', '#00AA84', '#0E6E7A', '#0B3B55'], deep: '#0B1120', foam: '#E6FFF8', phones: '#F1F7FA' },
     };
   }
   // Minimal: one grey sheet, darker grey keys, ink for what is on; no colour and no shadow

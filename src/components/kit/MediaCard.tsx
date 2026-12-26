@@ -7,12 +7,13 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';
+import { isCode } from '../../theme/skin';
 import { useTheme } from '../../theme/ThemeProvider';
 import { coverEdgeSunk, coverWell } from './pill';
 
 export const MEDIA_W = 210;
 const H = 270;
-const R = 26;
+const R0 = 26;
 
 export function MediaCard({ title, top, playing, count, thumb, onPress, onTop, onLongPress, testID }: {
   onTop?: () => void; // tapping the artist's name does this instead of the card's own action
@@ -26,6 +27,7 @@ export function MediaCard({ title, top, playing, count, thumb, onPress, onTop, o
   testID?: string;
 }) {
   const { theme, landscape } = useTheme();
+  const R = isCode() ? 12 : R0;
   return (
     // sideways: a smaller card (10/12, 270 pt was more than half of the short side)
     <Tap kind="card" radius={R} onPress={onPress} onLongPress={onLongPress} testID={testID} style={[styles.card, landscape && { width: 156, height: 200 }, coverEdgeSunk(R)]}>

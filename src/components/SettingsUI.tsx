@@ -1,4 +1,4 @@
-import { skinMode } from '../theme/skin';
+import { isCode, skinMode, CODE } from '../theme/skin';
 import { EASE_OUT as SEG_EASE } from '../theme/motion';
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -7,6 +7,7 @@ import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTimin
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../theme/pop';
+import { WinBar, WinFill, type IconName } from './codeui/Win';
 import { FrostFill } from './kit/FrostFill';
 import { GlassFill, glassShadow } from './Glass';
 import { Tap } from './Tap';
@@ -20,13 +21,13 @@ export const GROUP_COLORS = POP_ACCENTS;
 // bare: the card alone, without its label (a row that continues the group above it, like Language under the
 // Appearance tiles in Settings)
 // foot: what the rows mean, in one small paragraph under the card, so the rows themselves stay one line each (25/12)
-export function Group({ label, color, children, style, bare, foot }: { label: string; color: string; children: React.ReactNode; style?: object; bare?: boolean; foot?: string }) {
+export function Group({ label, color, children, style, bare, foot, icon }: { icon?: IconName; label: string; color: string; children: React.ReactNode; style?: object; bare?: boolean; foot?: string }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
   const gs = glassShadow(0.8, theme.colors.glassTint !== 'dark');
   return (
-    <View style={[{ marginTop: pop || skinMode.id === 'cartoon' ? 30 : 26 }, style]}>
-      {bare ? null : pop ? (
+    <View style={[{ marginTop: isCode() ? 12 : pop || skinMode.id === 'cartoon' ? 30 : 26 }, style]}>
+      {bare || isCode() ? null : pop ? (
         <View style={[styles.tag, { backgroundColor: color, borderColor: '#111111', borderWidth: Math.min(popMode.line, 2.5) }]}>
           <Text style={styles.tagText}>{label}</Text>
         </View>
@@ -34,7 +35,14 @@ export function Group({ label, color, children, style, bare, foot }: { label: st
         <Text style={[styles.glassLabel, { color: theme.colors.textSecondary }, skinMode.id === 'cartoon' && { marginBottom: 14 }]}>{label}</Text>
       )}
       {/* 11/12 (Tyson): every Settings group is a light frost (was glass + shadow) */}
-      {skinMode.id === 'material' ? (
+      {isCode() ? (
+        <View style={[styles.card, bare && { paddingTop: 2 }]}>
+          <WinFill />
+          {bare ? null : <View style={{ marginHorizontal: -14 }}><WinBar name={label} icon={icon ?? 'terminal-outline'} /></View>}
+          {children}
+          {foot ? <Text style={{ color: theme.colors.textSecondary, fontSize: 13, lineHeight: 18, marginTop: 4, marginBottom: 12 }}>{foot}</Text> : null}
+        </View>
+      ) : skinMode.id === 'material' ? (
         // Material: every row is its own block, 3 pt apart; the group's outer corners are cut large, the inner ones stay small
         <View style={{ borderRadius: 22, borderCurve: 'continuous', overflow: 'hidden', gap: 3 }}>{children}</View>
       ) : (
@@ -43,7 +51,7 @@ export function Group({ label, color, children, style, bare, foot }: { label: st
           <View style={{ paddingTop: pop && !bare ? 8 : skinMode.id === 'cartoon' ? 10 : 0 }}>{children}</View>
         </View>
       )}
-      {foot ? <Text style={{ color: theme.colors.textSecondary, fontSize: 13, lineHeight: 18, marginTop: pop ? 12 : 8, marginHorizontal: 14 }}>{foot}</Text> : null}
+      {foot && !isCode() ? <Text style={{ color: theme.colors.textSecondary, fontSize: 13, lineHeight: 18, marginTop: pop ? 12 : 8, marginHorizontal: 14 }}>{foot}</Text> : null}
     </View>
   );
 }
@@ -145,13 +153,13 @@ export function Seg<T extends string>({ options, value, onSelect, labels, wide }
   const r = wide ? 16 : 12;
   return (
     <View accessibilityRole="radiogroup" style={[styles.seg, pop ? { borderWidth: line, borderColor: border, borderRadius: 11, overflow: 'hidden', backgroundColor: theme.colors.surface } : { padding: wide ? 4 : 3, borderRadius: r }, wide && { alignSelf: 'stretch' }]}>
-      {pop ? null : <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r, borderCurve: 'continuous', backgroundColor: text, opacity: dark ? 0.12 : 0.07 }]} />}
+      {pop ? null : <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r, borderCurve: 'continuous' }, isCode() ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge } : { backgroundColor: text, opacity: dark ? 0.12 : 0.07 }]} />}
       {/* the sliding knob (absolute, no children: animating its width is cheap) */}
       <Animated.View
         pointerEvents="none"
         style={[
           styles.segFill,
-          pop ? { top: 0, bottom: 0, backgroundColor: accent } : { top: wide ? 4 : 3, bottom: wide ? 4 : 3, borderRadius: wide ? 12 : 9, borderCurve: 'continuous', backgroundColor: dark ? 'rgba(255,255,255,0.2)' : '#FFFFFF' },
+          pop ? { top: 0, bottom: 0, backgroundColor: accent } : { top: wide ? 4 : 3, bottom: wide ? 4 : 3, borderRadius: wide ? 12 : 9, borderCurve: 'continuous', backgroundColor: isCode() ? CODE.on : dark ? 'rgba(255,255,255,0.2)' : '#FFFFFF' },
           !pop && !dark && { boxShadow: '0px 1px 3px rgba(0,0,0,0.14)' },
           fill,
         ]}
@@ -235,11 +243,11 @@ export function PageHeader({ title, right }: { title: string; right?: React.Reac
         onPress={goBack}
         hitSlop={10}
         style={[
-          { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: pop ? 12 : 21, borderCurve: 'continuous' },
+          { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: isCode() ? 14 : pop ? 12 : 21, borderCurve: 'continuous' },
           pop ? glassShadow(0.75) : { overflow: 'hidden' },
         ]}
       >
-        {pop ? <GlassFill radius={12} /> : <FrostFill radius={21} />}
+        {pop ? <GlassFill radius={12} /> : <FrostFill radius={isCode() ? 14 : 21} />}
         <Ionicons name="chevron-back" size={24} color={theme.colors.text} />
       </Tap>
       <Text numberOfLines={1} style={[{ flex: 1, color: theme.colors.text, fontSize: 26, fontWeight: '600' }, df]}>{title}</Text>

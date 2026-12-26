@@ -1,4 +1,4 @@
-import { skinMode, mono } from '../theme/skin';
+import { skinMode, mono, isCode } from '../theme/skin';
 import { useEntered } from '../nav/SwipeBack';
 import { SplitPane } from '../components/SplitPane';
 import { IS_LAB } from '../data/variant';
@@ -90,7 +90,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const enter = useRotateEnter();
   useRenderProbe('Cài đặt', { theme, landscape, t, push, pad, session, profile, syncErr });
   const pop = theme.style === 'pop';
-  const gap = pop || theme.style === 'cartoon' ? 24 : 14;
+  const gap = isCode() ? 12 : pop || theme.style === 'cartoon' ? 24 : 14;
   const { text, textSecondary } = theme.colors;
 
   const sheet = useActionSheet();
@@ -142,8 +142,8 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
 
   // Appearance: one drawing of the app as it is, and its four settings
   const appearance = (
-    <View style={{ marginTop: pop ? 30 : 22 }}>
-      {pop ? (
+    <View style={{ marginTop: isCode() ? 12 : pop ? 30 : 22 }}>
+      {isCode() ? null : pop ? (
         <View style={[styles.popTag, { backgroundColor: GROUP_COLORS.yellow, borderWidth: Math.min(popMode.line, 2.5) }]}>
           <Text style={styles.popTagText}>{t('settings.group.appearance')}</Text>
         </View>
@@ -161,7 +161,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
 
   const haptics = useHaptics();
   const general = (
-    <Group label={t('settings.group.general')} color={GROUP_COLORS.sky}>
+    <Group icon="settings-outline" label={t('settings.group.general')} color={GROUP_COLORS.sky}>
       {/* Language names are always written in their own language, so everyone can find theirs */}
       <Row
         first
@@ -179,7 +179,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
 
   const showListening = useShowListening();
   const privacy = (
-    <Group label={t('settings.group.privacy')} color={GROUP_COLORS.lime} foot={t('settings.privacyFoot')}>
+    <Group icon="lock-closed-outline" label={t('settings.group.privacy')} color={GROUP_COLORS.lime} foot={t('settings.privacyFoot')}>
       <Row first left={<IconTile name="eye-off" />} title={t('settings.historyPause')} right={<Toggle label={t('settings.historyPause')} value={historyOff} onChange={setHistoryPaused} />} />
       {/* Profile: let others see the song I'm playing (on by default) */}
       <Row left={<IconTile name="radio" />} title={t('settings.showListening')} right={<Toggle label={t('settings.showListening')} value={showListening} onChange={setShowListening} />} />
@@ -191,7 +191,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const update = useUpdate();
   const installer = useInstaller();
   const updates = (
-    <Group label={t('upd.title')} color={GROUP_COLORS.mint}>
+    <Group icon="arrow-up-circle-outline" label={t('upd.title')} color={GROUP_COLORS.mint}>
       <Row
         first
         left={<IconTile name="arrow-up-circle" />}

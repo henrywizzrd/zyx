@@ -4,6 +4,7 @@
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Text } from '../T';
+import { CODE, isCode } from '../../theme/skin';
 import { useTheme } from '../../theme/ThemeProvider';
 import { Tap } from '../Tap';
 
@@ -20,16 +21,17 @@ export function SearchRail<T extends string>({ items, value, onChange }: { items
         const h = Math.max(56, it.label.length * 8.6 + 18);
         return (
           <Tap key={it.id} kind="row" radius={12} haptic="select" onPress={() => on || onChange(it.id)} accessibilityRole="tab" accessibilityState={{ selected: on }} accessibilityLabel={it.label} style={{ width: RAIL_W, height: h }}>
+            {isCode() ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 12, backgroundColor: on ? CODE.mint : CODE.block }]} /> : null}
             <Text
               numberOfLines={1}
               style={[
                 styles.label,
-                { width: h, left: (RAIL_W - h) / 2, top: h / 2 - 10, color: on ? text : textSecondary, opacity: on ? 1 : 0.75 },
+                { width: h, left: (RAIL_W - h) / 2, top: h / 2 - 10, color: on ? (isCode() ? CODE.ink : text) : textSecondary, opacity: on ? 1 : 0.75 },
               ]}
             >
               {it.label}
             </Text>
-            {on && <View style={[styles.bar, { backgroundColor: accent, top: h / 2 - 11 }]} />}
+            {on && !isCode() && <View style={[styles.bar, { backgroundColor: accent, top: h / 2 - 11 }]} />}
           </Tap>
         );
       })}

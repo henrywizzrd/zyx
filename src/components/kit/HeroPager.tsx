@@ -8,17 +8,19 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';
+import { isCode } from '../../theme/skin';
 import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
 import { coverEdgeSunk, coverWell } from './pill';
 
 const H = 300;
-const R = 28;
+const R0 = 28;
 
 export type HeroPage = { key: string; title: string; line: string; thumb?: string; strip?: string[]; onPress: () => void };
 
 export function HeroPager({ pages, playLabel, pad = 16 }: { pages: HeroPage[]; playLabel: string; pad?: number }) {
   const { theme } = useTheme();
+  const R = isCode() ? 12 : R0;
   const [cw, setCw] = useState(0); // the column's width (phone width in portrait, the right column in landscape)
   const [at, setAt] = useState(0);
   const PW = cw + pad * 2; // one page: the column plus the side padding the row bleeds into

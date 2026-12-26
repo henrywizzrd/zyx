@@ -23,7 +23,7 @@ import { TabId } from '../theme/types';
 import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
 import { LABELS } from './FloatingDock';
-import { skinMode, toonEdge, toonSky, solidChrome, isMinimal, mono } from '../theme/skin';
+import { CODE, isCode, skinMode, toonEdge, toonSky, solidChrome, isMinimal, mono } from '../theme/skin';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { SmartImage } from './Cover';
 import { usePlayerPick, useProgress, ViewRef } from '../player/PlayerProvider';
@@ -56,18 +56,22 @@ function BaseCell({ i, tw, lensX, lensOn, children }: { i: number; tw: number; l
 export function Cell({ id, on, labels, width, height = AM.H, icon }: { id: Tab; on: boolean; labels: boolean; width: number; height?: number; icon?: number }) {
   const { theme } = useTheme();
   const t = useT();
-  const color = on ? (skinMode.id === 'material' || skinMode.id === 'cartoon' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
+  const color = on ? (skinMode.id === 'material' || skinMode.id === 'cartoon' ? theme.colors.onAccent : skinMode.id === 'dot' || isCode() ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
   return (
     <View style={{ width, height, alignItems: 'center', justifyContent: 'center' }}>
+      {isCode() ? <Mark on={on} /> : null}
       <DockGlyph id={id} size={icon ?? (labels ? 26 : 28)} color={color} />
       {labels && (
-        <Text numberOfLines={1} style={{ color, fontSize: icon ? 11 : 10, fontWeight: '600', marginTop: 2 }}>
+        <Text numberOfLines={1} style={{ color, fontSize: icon ? 11 : 10, fontWeight: '600', marginTop: isCode() ? 0 : 2, marginBottom: isCode() ? 6 : 0 }}>
           {t(LABELS[id])}
         </Text>
       )}
     </View>
   );
 }
+
+// Code: the taskbar's mark under an icon, long under the open one
+export const Mark = ({ on }: { on: boolean }) => <View pointerEvents="none" style={{ position: 'absolute', bottom: 6, alignSelf: 'center', width: on ? 20 : 5, height: 3, borderRadius: 1.5, backgroundColor: on ? CODE.mint : '#5D7299' }} />;
 
 // Minimal: how far the song is, a thin line at the bottom of the mini player. A component of its own, so the tick
 // redraws these two boxes and not the dock
@@ -93,9 +97,10 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
   const { M, H, GAP, MH } = AM;
   const MGAP = skinMode.id === 'cartoon' ? AM.MGAP + 6 : AM.MGAP; // the mini player's thick edge needs air above the bar
   const flat = isMinimal(); // Minimal: rounded blocks instead of pills, bare icons on them
-  const RB = flat ? 24 : H / 2;
-  const RM = flat ? 20 : MH / 2;
-  const filled = solidChrome() && !flat; // the play button stands on a disc of its own
+  const code = isCode(); // Code: a floating taskbar — square-ish blocks, a mark under every icon, the time as a line
+  const RB = code ? 16 : flat ? 24 : H / 2;
+  const RM = code ? 16 : flat ? 20 : MH / 2;
+  const filled = solidChrome() && !flat && !code; // the play button stands on a disc of its own
   const bottom = amBottom(insets.bottom);
   const labels = theme.dock.labels;
 
@@ -386,7 +391,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             >
               <GlassFill radius={RM} solid={0.5} slab dock chrome noRim={noRim} />
               <Pressable testID={short ? 'mini-pill-short' : 'mini-pill'} onPress={() => openFromMini(short)} {...squish(miniPress, 1.03, prewarmPlayer)} style={styles.miniRow}>
-                <View ref={short ? artRefS : artRef} collapsable={false} style={[styles.miniArt, flat && { borderTopLeftRadius: 13, borderBottomLeftRadius: 13, borderTopRightRadius: 13, borderBottomRightRadius: 13 }, { backgroundColor: mono(track.color) }]}>
+                <View ref={short ? artRefS : artRef} collapsable={false} style={[styles.miniArt, code && { borderRadius: 10, borderTopLeftRadius: 10, borderBottomLeftRadius: 10 }, flat && { borderTopLeftRadius: 13, borderBottomLeftRadius: 13, borderTopRightRadius: 13, borderBottomRightRadius: 13 }, { backgroundColor: mono(track.color) }]}>
                 {track.thumb ? <SmartImage url={track.thumb} size={96} style={StyleSheet.absoluteFill} /> : null}
               </View>
               <View style={{ flex: 1, minWidth: 0 }}>
@@ -408,6 +413,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
               )}
               </Pressable>
               {flat && short === collapsed ? <MiniLine track={theme.colors.border} ink={theme.colors.text} /> : null}
+              {code && short === collapsed ? <MiniLine track={CODE.edge} ink={CODE.mint} /> : null}
               {/* Cartoon: snow lies on the pill, over its buttons */}
               <SnowLayer depth={0.55} />
             </Animated.View>
@@ -431,7 +437,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             <View testID="dock-bar" collapsable={false} style={[styles.abs, { left: 0, top: 0, height: H, width: collapsed ? H : fullW }]} />
           </GestureDetector>
           <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, rowFade]}>
-            <Animated.View style={[styles.pill, flat && { borderRadius: 20, borderCurve: 'continuous' }, skinMode.id === 'cartoon' && { bottom: 9 }, { width: tw, backgroundColor: skinMode.id ? skinMode.look.well : light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' }, skinMode.id ? { boxShadow: skinMode.look.wellShadow } : null, pillStyle]} />
+            <Animated.View style={[styles.pill, code && { borderRadius: 12 }, flat && { borderRadius: 20, borderCurve: 'continuous' }, skinMode.id === 'cartoon' && { bottom: 9 }, { width: tw, backgroundColor: skinMode.id ? skinMode.look.well : light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' }, skinMode.id ? { boxShadow: skinMode.look.wellShadow } : null, pillStyle]} />
             <View style={styles.row}>
               {tabs.map((id, i) => (
                 <BaseCell key={id} i={i} tw={tw} lensX={lensX} lensOn={lensOn}>
@@ -442,12 +448,13 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             <Animated.View
               style={[
                 styles.lens,
+                code && { borderRadius: 18 },
                 { left: -1, width: lw, height: lh, borderColor: light ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.3)' },
                 lensStyle,
               ]}
             >
               {/* kính lúp là kính trong thật (Liquid Glass trong), không phủ màu đục */}
-              <GlassFill radius={lh / 2} solid={0} slab dock chrome noRim={noRim} />
+              <GlassFill radius={code ? 18 : lh / 2} solid={0} slab dock chrome noRim={noRim} />
               <Animated.View style={[styles.row, { left: 0, top: 0, width: fullW, height: H, transformOrigin: 'left top' }, lensRow]}>
                 {tabs.map((id) => (
                   <Cell key={id} id={id} on={id === active} labels={labels} width={tw} />
@@ -475,7 +482,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             )}
             {/* Dot / Material: on the Search page the button is pressed in like a chosen tab (the dock's well) */}
             {!!skinMode.id && active === 'search' && (
-              <View pointerEvents="none" style={{ position: 'absolute', left: 6, top: 6, right: 6, bottom: 6, borderRadius: skinMode.id === 'material' ? 16 : flat ? 18 : H / 2, borderCurve: 'continuous', backgroundColor: skinMode.look.well, boxShadow: skinMode.look.wellShadow }} />
+              <View pointerEvents="none" style={{ position: 'absolute', left: 6, top: 6, right: 6, bottom: 6, borderRadius: skinMode.id === 'material' ? 16 : flat ? 18 : code ? 12 : H / 2, borderCurve: 'continuous', backgroundColor: skinMode.look.well, boxShadow: skinMode.look.wellShadow }} />
             )}
             <Pressable
               testID="dock-search"
@@ -485,6 +492,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
                 // no keyboard on arrival (08/12): Search opens on its discover page; tap the field to type
                 void requestSearchFocus;
               }} {...squish(searchPress, 1.12)} style={[StyleSheet.absoluteFill, styles.center]}>
+              {code ? <Mark on={active === 'search'} /> : null}
               <DockGlyph id="search" size={27} color={active === 'search' ? (skinMode.id === 'material' || skinMode.id === 'cartoon' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text} />
             </Pressable>
             <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, snowShort]}><SnowLayer depth={0.7} /></Animated.View>

@@ -50,6 +50,9 @@ export function loadFonts() {
     // Cartoon (22/12): Nunito (SIL OFL 1.1, licence in assets/fonts/OFL-Nunito.txt) at weights 700 and 900
     'ZyxToon-Bold': require('../../assets/fonts/ZyxToon-Bold.ttf'),
     'ZyxToon-Black': require('../../assets/fonts/ZyxToon-Black.ttf'),
+    // Code style (26/12): Fira Sans (SIL OFL 1.1, licence in assets/fonts/OFL-FiraSans.txt) at weights 400 and 600
+    'ZyxLin-Regular': require('../../assets/fonts/ZyxLin-Regular.ttf'),
+    'ZyxLin-Bold': require('../../assets/fonts/ZyxLin-Bold.ttf'),
     // The Code player (25/12): JetBrains Mono (SIL OFL 1.1, licence in assets/fonts/OFL-JetBrainsMono.txt) at weight 600
     ZyxCode: require('../../assets/fonts/ZyxCode.ttf'),
   })

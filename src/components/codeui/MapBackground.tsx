@@ -1,0 +1,91 @@
+// The moving map behind every page of the Code theme.
+//  - it drifts while music plays, and slows to a stop over a second and a half when the music stops
+//  - it holds still while a page scrolls, while the player covers it, with the app in the background and with Reduce Motion
+//  - it is redrawn 30 times a second (Android 20), on the UI thread; a phone whose blur had to be switched off for being
+//    slow (glass/blurLevel.ts) gets the still map
+// One clock for every copy: the copy inside a page that is being swiped lines up with the one behind it.
+import React, { useEffect, useState } from 'react';
+import { AppState, PixelRatio, Platform, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Canvas, Fill, FilterMode, ImageShader, MipmapMode, Shader, useImage } from '@shopify/react-native-skia';
+import { makeMutable, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
+import { usePlayerPick } from '../../player/PlayerProvider';
+import { useAmbientOff } from '../playerStage';
+import { useBlurLevel } from '../glass/blurLevel';
+import { alexScroll } from '../../data/alexEyes';
+import { log } from '../../data/applog';
+import { MAP_SECONDS, mapShader } from './mapShader';
+
+const STEP = Platform.OS === 'android' ? 1 / 20 : 1 / 30;
+const clock = makeMutable(5.4); // seconds of drift; the starting picture is the one of the approved stills
+
+function Drift() {
+  const { isPlaying } = usePlayerPick('isPlaying');
+  const [front, setFront] = useState(AppState.currentState !== 'background');
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (s) => setFront(s !== 'background'));
+    return () => sub.remove();
+  }, []);
+  const covered = useAmbientOff();
+  const speed = useSharedValue(0);
+  const due = useSharedValue(0);
+  const seen = useSharedValue(0);
+  const held = useSharedValue(0);
+  const go = isPlaying && front && !covered;
+  const [run, setRun] = useState(go);
+  useEffect(() => {
+    speed.set(withTiming(go ? 1 : 0, { duration: covered || !front ? 0 : 1500 }));
+    if (go) return setRun(true);
+    const id = setTimeout(() => setRun(false), 1600); // nothing left to move: the frame callback stops as well
+    return () => clearTimeout(id);
+  }, [go]); // eslint-disable-line react-hooks/exhaustive-deps
+  const cb = useFrameCallback((f) => {
+    'worklet';
+    const dt = Math.min(0.1, (f.timeSincePreviousFrame ?? 16) / 1000);
+    const s = alexScroll.get();
+    if (s !== seen.get()) {
+      seen.set(s);
+      held.set(0.18);
+      return;
+    }
+    if (held.get() > 0) return void held.set(held.get() - dt);
+    const d = due.get() + dt;
+    if (d < STEP) return void due.set(d);
+    due.set(0);
+    const v = speed.get();
+    if (v > 0.002) clock.set((clock.get() + d * v) % MAP_SECONDS);
+  }, false);
+  useEffect(() => cb.setActive(run), [run]); // eslint-disable-line react-hooks/exhaustive-deps
+  return null;
+}
+
+let noted = '';
+export function MapBackground({ driver }: { driver?: boolean }) {
+  const { width, height } = useWindowDimensions();
+  const image = useImage(require('../../../assets/code-map.png'));
+  const reduced = useReducedMotion();
+  const weak = useBlurLevel() === 'off';
+  const px = PixelRatio.get();
+  const uniforms = useDerivedValue(() => ({ size: [width, height], px, turn: (clock.get() / MAP_SECONDS) * 2 * Math.PI }), [width, height, px]);
+  const fx = mapShader();
+  const how = !fx ? 'no shader, plain colour' : reduced ? 'still (Reduce Motion)' : weak ? 'still (slow phone)' : `moving, ${Math.round(1 / STEP)} fps`;
+  useEffect(() => {
+    if (!driver || noted === how) return;
+    noted = how;
+    log('ui', `Code background: ${how} · src/components/codeui/MapBackground.tsx (MapBackground)`);
+  }, [how, driver]);
+  return (
+    <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: '#0B1624' }]}>
+      {driver && !reduced && !weak && fx ? <Drift /> : null}
+      {fx && image ? (
+        <Canvas style={StyleSheet.absoluteFill} opaque>
+          <Fill>
+            <Shader source={fx} uniforms={uniforms}>
+              {/* at its own size: the shader asks in texels */}
+              <ImageShader image={image} tx="clamp" ty="clamp" fit="none" sampling={{ filter: FilterMode.Linear, mipmap: MipmapMode.None }} />
+            </Shader>
+          </Fill>
+        </Canvas>
+      ) : null}
+    </View>
+  );
+}

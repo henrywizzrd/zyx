@@ -1,6 +1,6 @@
 // Small recently-played card: the cover alone, title and subtitle under it (no tag on the cover since 10/12; the kind
 // is the second line when there is no subtitle).
-import { greyTile, isMinimal } from '../../theme/skin';
+import { greyTile, isCode, isMinimal } from '../../theme/skin';
 import React from 'react';
 import { PixelRatio, StyleSheet, View } from 'react-native';
 import { Text } from '../T';
@@ -12,7 +12,7 @@ import { TRAY_PAD, coverEdgeSunk, coverTray } from './pill';
 
 const W = 132;
 const H = 150;
-const R = 22;
+const R0 = 22;
 const LAND_W = 108;
 const LAND_H = 122;
 
@@ -27,6 +27,7 @@ export function RecentCard({ title, subtitle, pill, thumb, icon, iconBg, onPress
   onLongPress?: () => void;
 }) {
   const { theme, landscape } = useTheme();
+  const R = isCode() ? 12 : R0;
   const edge = isMinimal() ? {} as ReturnType<typeof coverEdgeSunk> : coverEdgeSunk(R);
   const tray = coverTray(R);
   // sideways the screen is short: a smaller card (10/12, the upright size took a third of the height)

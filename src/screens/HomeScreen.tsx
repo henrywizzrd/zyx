@@ -1,4 +1,6 @@
-import { skinMode, isMinimal, greyTile } from '../theme/skin';
+import { isCode, skinMode, isMinimal, greyTile } from '../theme/skin';
+import { WinBar, WinFill, type IconName } from '../components/codeui/Win';
+import { HomeDesk, RecentRows } from '../components/codeui/HomeWins';
 import { TOON_GAP, ToonTile } from '../components/kit/ToonTile';
 import { useRenderProbe } from '../components/JankMonitor';
 import { registerBenchScroll } from '../debug/bench';
@@ -35,7 +37,7 @@ import { useAlexLook } from '../data/alex';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
 import type { Post } from '../data/social';
-import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import React, { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, LayoutChangeEvent, PixelRatio, Platform, Pressable, RefreshControl, ScrollView, StyleSheet, Switch, useWindowDimensions, View } from 'react-native';
 import { Modal } from '../components/kit/Modal';
 import { Text, TextInput } from '../components/T';
@@ -125,6 +127,8 @@ function CommunityInline() {
 function SectionTitle({ title, right, onPress }: { title: string; right?: React.ReactNode; onPress?: () => void }) {
   const { theme } = useTheme();
   const df = useDisplayFont();
+  const secIcon = useContext(SecIcon);
+  if (isCode()) return <View style={{ marginHorizontal: -PAD, marginBottom: 4 }}><WinBar name={title} icon={secIcon} right={right} onPress={onPress} /></View>;
   const text = <Text style={[styles.sectionTitle, { color: theme.colors.text }, df]}>{title}</Text>;
   return (
     <View style={styles.sectionHead}>
@@ -136,6 +140,22 @@ function SectionTitle({ title, right, onPress }: { title: string; right?: React.
         text
       )}
       {right}
+    </View>
+  );
+}
+
+const SecIcon = createContext<IconName>('terminal-outline');
+const SEC_ICON: Partial<Record<HomeSection, IconName>> = { recent: 'time-outline', trending: 'globe-outline', topArtists: 'person-outline', recommended: 'sparkles-outline', playlistPicks: 'albums-outline', moments: 'sunny-outline', myPlaylists: 'folder' };
+// Code: a section stands in a window. A section that draws nothing (no top artists yet) must not leave an empty one
+export function CodeSection({ id, children }: { id: HomeSection; children: React.ReactNode }) {
+  const [full, setFull] = useState(true);
+  return (
+    <View style={full ? { marginHorizontal: -8, paddingHorizontal: 8 } : null}>
+      {full ? <WinFill /> : null}
+      <View onLayout={(e) => setFull(e.nativeEvent.layout.height > 1)} style={{ overflow: 'hidden', borderRadius: 14, marginHorizontal: -8, paddingHorizontal: PAD }}>
+        <SecIcon.Provider value={SEC_ICON[id] ?? 'terminal-outline'}>{children}</SecIcon.Provider>
+      </View>
+      {full ? <View style={{ height: 14 }} /> : null}
     </View>
   );
 }
@@ -300,6 +320,7 @@ function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
   // Portrait (Home redesign 07/12): 2 columns × 3 rows. Liked Songs is a box too. More than 5 → the 6th box is "···"
   // (goes to Library, its playlists; the deck it used to open is gone, Tyson 23/12); otherwise the 6th box makes a new playlist
   // Landscape keeps the older two-column list of up to 8
+  if (isCode() && row) return <HomeDesk all={all} onMore={openLibraryPlaylists} onNew={create} />;
   const many = row && all.length > 5;
   const shown = row ? all.slice(0, 5) : all.slice(0, 8);
   const plainBg = popMode.on ? '#FFFFFF' : bare ? skinMode.look.tonal : theme.colors.surface;
@@ -453,6 +474,13 @@ function Recent({ list }: { list?: boolean }) {
       </>
     );
   }
+  if (isCode()) return (
+    <>
+      {head}
+      <RecentRows items={items} label={label} onOpen={open} likedTitle={t('home.liked')} />
+      {recentDeck}
+    </>
+  );
   return (
     <>
     {head}
@@ -853,8 +881,8 @@ const SongSections = React.memo(function SongSections({ sections, landscape }: {
   return (
     <>
       {sections.slice(0, built).map((s, i) => (
-        <View key={s} style={{ marginTop: i === 0 ? 0 : 30 }}>
-          {one(s)}
+        <View key={s} style={{ marginTop: i === 0 ? 0 : isCode() ? 6 : 30 }}>
+          {isCode() && s !== 'myPlaylists' ? <CodeSection id={s}>{one(s)}</CodeSection> : one(s)}
         </View>
       ))}
       {sections.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
@@ -1019,7 +1047,7 @@ export function HomeScreen() {
   const header = (from: 'up' | 'left') => (
     <Animated.View
       entering={enter(0, from)}
-      style={{ marginBottom: 22 }}
+      style={{ marginBottom: isCode() ? 12 : 22 }}
       onLayout={(e) => {
         // portrait: the list's top padding comes before its header and is not counted in y
         if (!landscape) swAnchor.value = e.nativeEvent.layout.y + rowTop;
@@ -1039,8 +1067,8 @@ export function HomeScreen() {
   const rooms = tab === 'rooms' && !offline;
   const blocks = (list: HomeSection[], from: 'up' | 'left' | 'right', first = 1) =>
     list.map((s, i) => (
-      <Animated.View key={s} entering={enter(i + first, from)} style={{ marginTop: i === 0 ? 0 : 30 }}>
-        {render(s)}
+      <Animated.View key={s} entering={enter(i + first, from)} style={{ marginTop: i === 0 ? 0 : isCode() ? 6 : 30 }}>
+        {isCode() ? <CodeSection id={s}>{render(s)}</CodeSection> : render(s)}
       </Animated.View>
     ));
 

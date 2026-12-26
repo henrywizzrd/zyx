@@ -240,6 +240,24 @@ export function getRecent(limit = 12): RecentItem[] {
   });
 }
 
+// When each playlist, album, artist page was last played from, and when each artist was last heard (first name in the
+// artist line) with how often in 90 days — the "played" column of Library in the Code style (26/12)
+export function getLastPlayed(): { by: Map<string, number>; artists: Map<string, { at: number; plays: number }> } {
+  return safe({ by: new Map(), artists: new Map() }, (d) => {
+    const by = new Map(
+      d.getAllSync<{ k: string; at: number }>("SELECT ctx_kind || ':' || ctx_id AS k, MAX(played_at) AS at FROM play_history WHERE ctx_kind NOT IN ('search', 'mix', 'chart') GROUP BY k").map((r) => [r.k, r.at] as const)
+    );
+    const artists = new Map<string, { at: number; plays: number }>();
+    const since = Date.now() - 90 * 86400000;
+    for (const r of d.getAllSync<{ a: string; at: number; n: number }>('SELECT t.artist AS a, MAX(h.played_at) AS at, SUM(h.played_at >= ?) AS n FROM play_history h JOIN tracks t ON t.id = h.track_id GROUP BY t.artist', [since])) {
+      const key = r.a.split(',')[0].trim().toLowerCase();
+      const old = artists.get(key);
+      artists.set(key, { at: Math.max(old?.at ?? 0, r.at), plays: (old?.plays ?? 0) + r.n });
+    }
+    return { by, artists };
+  });
+}
+
 // Nghệ sĩ nghe nhiều nhất trong `days` ngày gần đây, kèm bài nghe nhiều nhất của họ (làm hạt giống cho mix)
 export function getTopArtists(days = 30, limit = 4): { artist: string; plays: number; seed: Track }[] {
   return safe([], (d) => {

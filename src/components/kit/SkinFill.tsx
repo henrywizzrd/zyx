@@ -37,6 +37,7 @@ export function SkinFill({ radius, kind = 'up', dark, panelDark }: { radius: num
       style={[StyleSheet.absoluteFill, { borderRadius: radius, borderCurve: 'circular', backgroundColor: round && watch ? l.tonal : backgroundColor, boxShadow }]}
     />
   );
+  // Code: a line instead of a shadow, and never rounder than a window (a full circle or pill stays one)
   // Haze: what floats, and every sheet, is a live blur
   if (skinMode.id === 'haze' && (panelDark || (kind === 'float' && !dark))) return <HazeFill radius={radius} dark={panelDark} />;
   // the snow lies above the card's own content (zIndex): covers and buttons are under it
