@@ -1,0 +1,149 @@
+diff --git a/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/ExpoWidgetEmittableTree.kt b/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/ExpoWidgetEmittableTree.kt
+index 3df9e4a..af777f6 100644
+--- a/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/ExpoWidgetEmittableTree.kt
++++ b/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/ExpoWidgetEmittableTree.kt
+@@ -419,6 +419,15 @@ private fun ModifierType.toPeekModifier(converterContext: ConverterContext): Gla
+     "background" -> asRecord<BackgroundParams>(converterContext)?.color?.toGlanceColorProvider()
+       ?.let { GlanceModifier.background(it) }
+     "cornerRadius" -> asRecord<CornerRadiusParams>(converterContext)?.let { GlanceModifier.cornerRadius(it.radius.dp) }
++    // ZYX: taps. openURL is what newer versions of this library have; clickable needs the widget's name as well
++    "openURL" -> this["url"]?.asString()?.let { GlanceModifier.clickable(openUrlAction(it)) }
++    "clickable" -> this["target"]?.asString()?.let { target ->
++      this["source"]?.asString()?.let { source ->
++        GlanceModifier.clickable(
++          WidgetInteraction(InteractionSource.Widget(source), target).toGlanceAction(converterContext.applicationContext)
++        )
++      }
++    }
+     // Unsupported Expo UI modifiers are ignored until they have exact Glance semantics.
+     else -> null
+   } ?: GlanceModifier
+diff --git a/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/WidgetInteractionAction.kt b/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/WidgetInteractionAction.kt
+index b0b6479..7bb4cd5 100644
+--- a/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/WidgetInteractionAction.kt
++++ b/node_modules/expo-widgets/android/src/main/java/expo/modules/widgets/WidgetInteractionAction.kt
+@@ -5,6 +5,7 @@ import android.content.Intent
+ import android.net.Uri
+ import androidx.glance.action.Action
+ import androidx.glance.appwidget.action.actionSendBroadcast
++import androidx.glance.appwidget.action.actionStartActivity
+ import expo.modules.widgets.notifications.ExpoWidgetsNotificationReceiver
+ 
+ internal const val WIDGET_INTERACTION_ACTION = "expo.modules.widgets.ACTION_WIDGET_INTERACTION"
+@@ -52,6 +53,12 @@ internal fun WidgetInteraction.toGlanceAction(context: Context): Action {
+   return actionSendBroadcast(intent)
+ }
+ 
++internal fun openUrlAction(url: String): Action {
++  val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url).normalizeScheme())
++    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
++  return actionStartActivity(intent)
++}
++
+ internal object WidgetsInteraction {
+   fun handle(context: Context, source: String, target: String) {
+     val layout = WidgetsLayoutRegistry.layout(context, source) ?: return
+diff --git a/node_modules/expo-widgets/ios/Widgets/AppIntent.swift b/node_modules/expo-widgets/ios/Widgets/AppIntent.swift
+index 1730fff..1025406 100644
+--- a/node_modules/expo-widgets/ios/Widgets/AppIntent.swift
++++ b/node_modules/expo-widgets/ios/Widgets/AppIntent.swift
+@@ -23,7 +23,9 @@ struct WidgetReload: AppIntent {
+   }
+ }
+ 
+-struct WidgetUserInteraction: AppIntent {
++// ZYX: AudioPlaybackIntent, so the tap runs in the app (started in the background if needed) and may start the music
++@available(iOS 17.0, *)
++struct WidgetUserInteraction: AudioPlaybackIntent {
+   // title is not used for non-discoverable intents, but it is required
+   static var title: LocalizedStringResource = "User Interaction"
+   static var isDiscoverable: Bool = false
+diff --git a/node_modules/expo-widgets/ios/WidgetsEvents.swift b/node_modules/expo-widgets/ios/WidgetsEvents.swift
+index 0dec3e3..3eb8ecf 100644
+--- a/node_modules/expo-widgets/ios/WidgetsEvents.swift
++++ b/node_modules/expo-widgets/ios/WidgetsEvents.swift
+@@ -1,3 +1,5 @@
++import Foundation
++
+ public enum WidgetsEventType: String {
+   case userEvent = "ExpoWidgetsUserInteraction"
+ }
+@@ -7,9 +9,16 @@ public class WidgetsEvents {
+ 
+   private init() {}
+ 
++  // ZYX: a tap that started the app comes before JS listens; it is kept until then
++  static var listening = false
++  static var waiting: (data: [String: Any], at: Date)?
++
+   public func sendNotification(type: WidgetsEventType, data: [String: Any]) {
+     var eventData = data
+     eventData["type"] = type.rawValue
++    if !WidgetsEvents.listening {
++      WidgetsEvents.waiting = (eventData, Date())
++    }
+     let userInfo = ["eventData": eventData] as [String: Any]
+     NotificationCenter.default.post(name: onUserInteractionNotification, object: nil, userInfo: userInfo)
+   }
+diff --git a/node_modules/expo-widgets/ios/WidgetsModule.swift b/node_modules/expo-widgets/ios/WidgetsModule.swift
+index 285136b..9c7cf03 100644
+--- a/node_modules/expo-widgets/ios/WidgetsModule.swift
++++ b/node_modules/expo-widgets/ios/WidgetsModule.swift
+@@ -24,9 +24,19 @@ public final class WidgetsModule: Module {
+         name: onUserInteractionNotification,
+         object: nil
+       )
++      WidgetsEvents.listening = true
++      if let waiting = WidgetsEvents.waiting {
++        WidgetsEvents.waiting = nil
++        if Date().timeIntervalSince(waiting.at) < 25 {
++          DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in
++            self?.sendEvent(onUserInteraction, waiting.data)
++          }
++        }
++      }
+     }
+ 
+     OnStopObserving(onUserInteraction) {
++      WidgetsEvents.listening = false
+       NotificationCenter.default.removeObserver(
+         self,
+         name: onUserInteractionNotification,
+diff --git a/node_modules/expo-widgets/ios/WidgetsStorage.swift b/node_modules/expo-widgets/ios/WidgetsStorage.swift
+index 86f9d6c..7812d84 100644
+--- a/node_modules/expo-widgets/ios/WidgetsStorage.swift
++++ b/node_modules/expo-widgets/ios/WidgetsStorage.swift
+@@ -1,5 +1,32 @@
++import Foundation
++
+ public enum WidgetsStorage {
+-  public static var appGroupIdentifier: String? = Bundle.main.object(forInfoDictionaryKey: "ExpoWidgetsAppGroupIdentifier") as? String
++  // ZYX: an app that is signed again (SideStore, AltStore, ESign, Sideloadly) gets an app group with another name than the
++  // one in Info.plist. The app and its widgets each look up the group their own signature really has: the built-in name,
++  // then the names AltStore / SideStore write into Info.plist, then those of the provisioning profile.
++  public static var appGroupIdentifier: String? = {
++    let builtIn = Bundle.main.object(forInfoDictionaryKey: "ExpoWidgetsAppGroupIdentifier") as? String
++    let candidates = [builtIn].compactMap { $0 }
++      + (Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String] ?? [])
++      + profileGroups()
++    let usable = candidates.first {
++      !$0.contains("*") && FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: $0) != nil
++    }
++    return usable ?? builtIn
++  }()
++
++  private static func profileGroups() -> [String] {
++    guard let url = Bundle.main.url(forResource: "embedded", withExtension: "mobileprovision"),
++          let data = try? Data(contentsOf: url),
++          let start = data.range(of: Data("<?xml".utf8)),
++          let end = data.range(of: Data("</plist>".utf8), in: start.lowerBound..<data.endIndex),
++          let plist = try? PropertyListSerialization.propertyList(from: data.subdata(in: start.lowerBound..<end.upperBound), format: nil) as? [String: Any],
++          let entitlements = plist["Entitlements"] as? [String: Any] else {
++      return []
++    }
++    return entitlements["com.apple.security.application-groups"] as? [String] ?? []
++  }
++
+   static let defaults = UserDefaults(suiteName: appGroupIdentifier)
+ 
+   static func set(_ value: [String: Any], forKey key: String) {

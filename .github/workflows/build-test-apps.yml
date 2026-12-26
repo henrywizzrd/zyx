@@ -134,6 +134,28 @@ jobs:
           name: ios-build-log
           path: xcodebuild.log
           if-no-files-found: ignore
+      # The archive is not signed, so nothing in it says that the app and its home-screen widgets share an app group, and a
+      # signing app (SideStore, AltStore) would not ask for one. An ad-hoc signature carries that wish; every signing app
+      # replaces it with its own. If it fails, the unsigned app is packed as before.
+      - name: Widgets - app group entitlements
+        run: |
+          APP=$(ls -d build/Zyx.xcarchive/Products/Applications/*.app | head -n 1)
+          EXT="$APP/PlugIns/ExpoWidgetsTarget.appex"
+          [ -d "$EXT" ] || { echo "no widgets in this app"; exit 0; }
+          ENT=$(ls ios/*/*.entitlements | grep -v ExpoWidgetsTarget | head -n 1)
+          cp -R "$APP" build/unsigned-copy
+          sign() {
+            find "$APP/Frameworks" -maxdepth 1 \( -name '*.framework' -o -name '*.dylib' \) -print0 2>/dev/null | xargs -0 -n 1 codesign -f -s - || return 1
+            codesign -f -s - --entitlements ios/ExpoWidgetsTarget/ExpoWidgetsTarget.entitlements "$EXT" || return 1
+            codesign -f -s - --entitlements "$ENT" "$APP" || return 1
+          }
+          if sign; then
+            codesign -d --entitlements - "$APP" "$EXT" || true
+            echo "::notice title=Widgets::app group entitlements are in the IPA"
+          else
+            rm -rf "$APP" && cp -R build/unsigned-copy "$APP"
+            echo "::warning title=Widgets::ad-hoc signing failed, the IPA is unsigned"
+          fi
       - name: Đóng gói IPA
         run: |
           mkdir -p Payload
@@ -272,7 +294,7 @@ jobs:
   # Lưu ý: máy ảo của GitHub vẽ đồ hoạ bằng CPU (không có GPU) nên app (Skia, kính mờ, hiệu ứng nền) chạy rất chậm,
   # dễ treo giữa chừng — chưa dùng được để đo độ mượt, chỉ để thử luồng bấm cơ bản.
   # Mở app, bấm theo kịch bản .maestro/flow.yaml (mở / đóng player, đổi dock, thu dock, kính lúp, nhật ký),
-  # chụp từng bước + quay video + đo khung hình. Kết quả ở Artifacts → "ui-check" (Claude tự tải về xem)
+  # chụp từng bước + quay video + đo khung hình. Kết quả ở Artifacts → "ui-check"
   ui-check:
     needs: [android, update]
     if: >-
@@ -320,7 +342,7 @@ jobs:
         with:
           name: ui-check
           path: ui-out
-      # Đẩy kết quả lên nhánh riêng "ui-check" (ghi đè mỗi lần): Claude đọc được qua git (không tải được Artifacts)
+      # Đẩy kết quả lên nhánh riêng "ui-check" (ghi đè mỗi lần), đọc được qua git
       - name: Đẩy kết quả lên nhánh ui-check
         if: always()
         run: |

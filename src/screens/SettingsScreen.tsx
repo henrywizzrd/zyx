@@ -35,6 +35,8 @@ import { useStreak } from '../data/streak';
 import { fetchFunding, goals, readFundingCache, SERVER_USD, type Funding } from '../data/donations';
 import { requestTab } from '../nav/homeEvents';
 import { popMode } from '../theme/pop';
+import { hasWidgets, LOOK_IDS, setWidgetLook, useWidgetLooks } from '../widgets/looks';
+import type { LookId } from '../widgets/types';
 
 // One-colour line icon at the left of a settings row (design B, 10/12: the coloured squares read as a template).
 // Red only on the reset row.
@@ -188,6 +190,18 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </Group>
   );
 
+  // Android: the style of each home-screen widget (an iPhone widget has its own Edit Widget)
+  const looks = useWidgetLooks();
+  const lookName = (id: LookId) => t(`widget.look.${id}`);
+  const askLook = (which: 'now' | 'streak', title: string) =>
+    sheet.openActions({ title }, LOOK_IDS.map((id) => ({ label: lookName(id), icon: 'color-palette-outline' as const, on: looks[which] === id, run: () => setWidgetLook(which, id) })));
+  const widgets = Platform.OS === 'android' && hasWidgets && (
+    <Group icon="grid-outline" label={t('widget.group')} color={GROUP_COLORS.sky}>
+      <Row first left={<IconTile name="play-circle" />} title={t('widget.rowNow')} right={<Chevron value={lookName(looks.now)} />} onPress={() => askLook('now', t('widget.rowNow'))} />
+      <Row left={<IconTile name="flame" />} title={t('widget.rowStreak')} right={<Chevron value={lookName(looks.streak)} />} onPress={() => askLook('streak', t('widget.rowStreak'))} />
+    </Group>
+  );
+
   const update = useUpdate();
   const installer = useInstaller();
   const updates = (
@@ -253,6 +267,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         right={
           <>
             {general}
+            {widgets}
             {privacy}
             {updates}
             {more}
@@ -284,6 +299,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         {appearance}
         {general}
         {/* below the first screen: built once the page has slid in, so it starts to move sooner (23/12) */}
+        {entered && widgets}
         {entered && privacy}
         {entered && updates}
         {entered && more}

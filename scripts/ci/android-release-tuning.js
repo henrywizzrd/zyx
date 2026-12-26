@@ -52,6 +52,9 @@ const rules = `
 -keep class fr.greweb.reactnativeviewshot.** { *; }
 -keep class io.sentry.** { *; }
 -keep class androidx.media3.** { *; }
+# home-screen widgets (expo-widgets draws them with Glance)
+-keep class io.github.expo.peek.** { *; }
+-dontwarn io.github.expo.peek.**
 -dontwarn io.sentry.**
 -dontwarn com.facebook.**
 `;

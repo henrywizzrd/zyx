@@ -46,6 +46,9 @@ function world({ autoplay = true, playing = true } = {}) {
   assert.equal(w.main.playing, false, 'the dock does not start because of it');
   w.feed.toggle();
   assert.equal(w.on(), 'b');
+  w.feed.seek(0.5);
+  assert.equal(w.live.find((p) => p.uri === 'b').at, 90, 'the line moves the song');
+  assert.equal(w.feed.get().at, 90);
   w.feed.gate('shown', false);
   assert.equal(w.on(), '', 'leaving stops the card');
   assert.equal(w.main.playing, true, 'and the dock goes on');

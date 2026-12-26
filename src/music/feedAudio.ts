@@ -85,6 +85,8 @@ export function makeFeedAudio(d: Deps) {
   const begin = (k: Deck) => {
     if (now !== k || !k.ready || paused) return;
     k.p.play();
+    if (asked) d.log(`card ${k.id} sounds after ${Date.now() - asked} ms`);
+    asked = 0;
     if (fade) clearInterval(fade);
     let step = 0;
     fade = setInterval(() => {
@@ -100,6 +102,7 @@ export function makeFeedAudio(d: Deps) {
     say({ playing: true, loading: false, long: k.long, at: k.long * START });
   };
   let paused = false; // by hand, on the card
+  let asked = 0; // when the card on top was asked to play; 0 once the log has it
 
   const hold = () => {
     if (d.main.playing()) {
@@ -132,6 +135,7 @@ export function makeFeedAudio(d: Deps) {
   };
   const start = async (t: Track) => {
     const mine = ++run;
+    asked = Date.now();
     drop(now);
     now = null;
     paused = false;
@@ -217,6 +221,14 @@ export function makeFeedAudio(d: Deps) {
         now.p.pause();
         say({ playing: false, loading: false });
       }
+    },
+    // the line on the card was dragged: 0 … 1 of the song
+    seek(to: number) {
+      const k = now;
+      if (!k?.ready || sound.id !== k.id) return;
+      const at = Math.max(0, Math.min(k.long - 1, k.long * to));
+      k.p.seekTo(at).catch(() => {});
+      say({ at });
     },
     autoplayChanged() {
       if (!open) return;

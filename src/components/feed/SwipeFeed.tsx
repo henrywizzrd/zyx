@@ -25,6 +25,7 @@ import { prefetchThumbs, SmartImage } from '../Cover';
 import { FrostFill } from '../kit/FrostFill';
 import { PopButtons, PopFace, PopRow, PopSwitch, PopTitle, PopupSheet, usePopLook, type PopLook } from '../kit/Popup';
 import { hapticSnap } from '../haptics';
+import { Slider } from '../Slider';
 import { useOpenAttachment } from '../PostCard';
 import { openComposer } from '../PostComposer';
 import { Tap } from '../Tap';
@@ -32,6 +33,7 @@ import { Text } from '../T';
 import { feedAudio, useFeedSound } from './feedSound';
 import { InlineComments } from './InlineComments';
 import { useAttachCover } from './LoopPost';
+import { TalkPopup } from './TalkPopup';
 
 const NOTICE_MS = 6500;
 type Way = 'like' | 'skip';
@@ -323,7 +325,7 @@ const Card = React.memo(function Card({ item, n, front, pull, top, w, h, wide, o
         <PlayDot item={item} top={top} look={look} />
       </View>
       <Bar item={item} top={top} look={look} />
-      {post?.text.trim() ? <Text numberOfLines={wide ? 4 : 2} style={{ color: look.ink, fontSize: 15, lineHeight: 20, paddingHorizontal: 4, paddingTop: 9 }}>{post.text.trim()}</Text> : null}
+      {post?.text.trim() ? <Text numberOfLines={wide ? 3 : 2} style={{ color: look.ink, fontSize: 15, lineHeight: 20, paddingHorizontal: 4, paddingTop: 5 }}>{post.text.trim()}</Text> : null}
     </>
   );
   return (
@@ -373,15 +375,32 @@ function PlayDot({ item, top, look }: { item: SwipeItem; top: boolean; look: Pop
     </Tap>
   );
 }
+// The song's line: drag it (or tap it) to hear another part. It takes the finger before the card does (4 pt against 10)
+const clock = (x: number) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
 function Bar({ item, top, look }: { item: SwipeItem; top: boolean; look: PopLook }) {
   const { s } = useMine(item, top);
-  const w = useSharedValue(0);
-  const at = s && s.long > 0 ? Math.min(1, s.at / s.long) : 0;
-  useEffect(() => void w.set(at ? withTiming(at, { duration: 500 }) : 0), [at, w]);
-  const st = useAnimatedStyle(() => ({ width: `${w.get() * 100}%` }));
+  const [drag, setDrag] = useState<number | null>(null);
+  const live = !!s && s.long > 0;
+  const at = drag ?? (live ? Math.min(1, s.at / s.long) : 0);
+  const time = (x: string, right?: boolean) => <Text style={{ flex: 1, textAlign: right ? 'right' : 'left', color: look.soft, fontSize: 12, lineHeight: 16, fontVariant: ['tabular-nums'] }}>{x}</Text>;
   return (
-    <View style={{ height: 4, borderRadius: 2, marginTop: 10, marginHorizontal: 4, overflow: 'hidden', backgroundColor: look.dark ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.10)' }}>
-      <Animated.View style={[{ position: 'absolute', left: 0, top: 0, height: 4, borderRadius: 2, backgroundColor: look.edge ? '#111111' : look.accent }, st]} />
+    <View pointerEvents={live ? 'auto' : 'none'} style={{ marginTop: 2, marginHorizontal: 4 }}>
+      <Slider
+        value={at}
+        thickness={5}
+        moving={!!s?.playing}
+        fill={look.edge ? '#111111' : look.accent}
+        track={look.dark ? 'rgba(255,255,255,0.18)' : 'rgba(0,0,0,0.11)'}
+        onChange={setDrag}
+        onCommit={(v) => {
+          feedAudio.seek(v);
+          setDrag(null);
+        }}
+      />
+      <View style={{ flexDirection: 'row', marginTop: -6, opacity: live ? 1 : 0 }}>
+        {time(live ? clock(at * s.long) : ' ')}
+        {time(live ? clock(s.long) : ' ', true)}
+      </View>
     </View>
   );
 }
@@ -476,6 +495,48 @@ export function PostSheet({ post, onClose, heart }: { post: Post; onClose: () =>
         </View>
       )}
     </PopupSheet>
+  );
+}
+
+// ---- the comments of the card on top (27/12, Tyson; mock "zyx-feed-comment" B): the card and its comments as two panels
+function CardTalk({ item, post, onClose }: { item: SwipeItem; post: Post; onClose: () => void }) {
+  const { theme } = useTheme();
+  const { look, art } = useCardLook();
+  const { push } = useNav();
+  const cover = useAttachCover(post.attach);
+  const who = authorOf(post);
+  const names = (big: boolean) => (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: big ? 4 : 0 }}>
+      {big ? null : <View style={[{ width: 46, height: 46, borderRadius: Math.min(13, art), borderCurve: 'continuous', overflow: 'hidden', backgroundColor: mono('#30343C') }, look.edge]}>{cover ? <SmartImage url={cover} size={300} style={StyleSheet.absoluteFill} /> : null}</View>}
+      <View style={{ flex: 1, minWidth: 0 }}>
+        <Text numberOfLines={1} style={{ color: look.ink, fontSize: big ? 19 : 16, lineHeight: big ? 25 : 21, fontWeight: '600' }}>{post.attach?.title ?? ''}</Text>
+        <Text numberOfLines={1} style={{ color: look.soft, fontSize: big ? 14 : 13.5, lineHeight: 19 }}>{post.attach?.subtitle ?? ''}</Text>
+      </View>
+      <PlayDot item={item} top look={look} />
+    </View>
+  );
+  return (
+    <TalkPopup
+      post={post}
+      onClose={onClose}
+      onOpenUser={(id) => push({ type: 'user', id })}
+      small={<>{names(false)}<View style={{ marginTop: -2 }}><Bar item={item} top look={look} /></View></>}
+      full={(pic) => (
+        <>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, height: 40, marginBottom: 10, paddingLeft: 2 }}>
+            <PopFace uri={who.avatar} name={who.name} color={who.color} size={38} />
+            <View style={{ flex: 1, minWidth: 0 }}>
+              <Text numberOfLines={1} style={{ color: look.ink, fontSize: 15.5, lineHeight: 20, fontWeight: '600' }}>{who.name}</Text>
+              <Text numberOfLines={1} style={{ color: look.soft, fontSize: 13, lineHeight: 17 }}>{timeAgo(post.createdAt, theme.language)}</Text>
+            </View>
+          </View>
+          <View style={[{ height: pic, borderRadius: art, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: mono('#30343C'), marginBottom: 10 }, look.edge]}>{cover ? <SmartImage url={cover} size={900} style={StyleSheet.absoluteFill} /> : null}</View>
+          {names(true)}
+          <Bar item={item} top look={look} />
+          {post.text.trim() ? <Text numberOfLines={3} style={{ color: look.ink, fontSize: 15, lineHeight: 20, paddingHorizontal: 4, paddingTop: 5, paddingBottom: 4 }}>{post.text.trim()}</Text> : null}
+        </>
+      )}
+    />
   );
 }
 
@@ -650,7 +711,7 @@ export function SwipeFeed({ width: w, height, on, fresh = 0 }: { width: number; 
         </View>
         {cur ? buttons : null}
       </View>
-      {talk ? <PostSheet post={talk} heart onClose={() => setTalk(null)} /> : null}
+      {talk ? talk.id === cur?.post?.id ? <CardTalk item={cur} post={talk} onClose={() => setTalk(null)} /> : <PostSheet post={talk} heart onClose={() => setTalk(null)} /> : null}
     </View>
   );
 }

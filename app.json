@@ -45,6 +45,89 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
+      "./plugins/withWidgetTarget",
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "widgets": [
+            {
+              "name": "ZyxNowPlaying",
+              "displayName": "Now playing",
+              "description": "The song in the player, with its buttons",
+              "ios": {
+                "supportedFamilies": ["systemMedium"],
+                "contentMarginsDisabled": true,
+                "initialLayout": "./src/widgets/layouts.ios.tsx",
+                "configuration": {
+                  "title": "Widget",
+                  "parameters": {
+                    "style": {
+                      "title": "Style",
+                      "type": "enum",
+                      "default": "match",
+                      "values": [
+                        { "name": "Match app", "value": "match" },
+                        { "name": "Default", "value": "standard" },
+                        { "name": "Pop", "value": "pop" },
+                        { "name": "Minimal", "value": "minimal" },
+                        { "name": "Dot", "value": "dot" },
+                        { "name": "Material", "value": "material" },
+                        { "name": "Cartoon", "value": "cartoon" },
+                        { "name": "Code", "value": "code" }
+                      ]
+                    }
+                  }
+                }
+              },
+              "android": {
+                "minWidth": 250,
+                "minHeight": 110,
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "initialLayout": "./src/widgets/layouts.android.tsx"
+              }
+            },
+            {
+              "name": "ZyxStreak",
+              "displayName": "Listening streak",
+              "description": "Days in a row, and this week",
+              "ios": {
+                "supportedFamilies": ["systemSmall"],
+                "contentMarginsDisabled": true,
+                "initialLayout": "./src/widgets/layouts.ios.tsx",
+                "configuration": {
+                  "title": "Widget",
+                  "parameters": {
+                    "style": {
+                      "title": "Style",
+                      "type": "enum",
+                      "default": "match",
+                      "values": [
+                        { "name": "Match app", "value": "match" },
+                        { "name": "Default", "value": "standard" },
+                        { "name": "Pop", "value": "pop" },
+                        { "name": "Minimal", "value": "minimal" },
+                        { "name": "Dot", "value": "dot" },
+                        { "name": "Material", "value": "material" },
+                        { "name": "Cartoon", "value": "cartoon" },
+                        { "name": "Code", "value": "code" }
+                      ]
+                    }
+                  }
+                }
+              },
+              "android": {
+                "minWidth": 110,
+                "minHeight": 110,
+                "targetCellWidth": 2,
+                "targetCellHeight": 2,
+                "initialLayout": "./src/widgets/layouts.android.tsx"
+              }
+            }
+          ]
+        }
+      ],
       [
         "expo-audio",
         {

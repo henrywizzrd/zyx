@@ -1,8 +1,6 @@
 // The moving map behind every page of the Code theme.
-//  - it drifts while music plays, and slows to a stop over a second and a half when the music stops. A song that is
-//    loading counts as playing: the map used to stop and start again at every song the user picked (log 26/12 22:54)
-//  - iPhone: it keeps drifting while a page scrolls. Android: it eases to a halt for the scroll and eases back in
-//  - it rests while the player covers it, with the app in the background and with Reduce Motion
+//  - it drifts all the time, with or without music and while a page scrolls (asked for on 27/12)
+//  - it rests only where nobody sees it: the app in the background, the player over it; and with Reduce Motion
 //  - it is redrawn 30 times a second (Android 20), on the UI thread; a phone whose blur had to be switched off for being
 //    slow (glass/blurLevel.ts) gets the still map
 // One clock for every copy: the copy inside a page that is being swiped lines up with the one behind it.
@@ -10,29 +8,16 @@ import React, { useEffect, useRef, useState } from 'react';
 import { AppState, PixelRatio, Platform, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Canvas, Fill, FilterMode, ImageShader, MipmapMode, Shader, useImage } from '@shopify/react-native-skia';
 import { makeMutable, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
-import { usePlayerPick } from '../../player/PlayerProvider';
 import { useAmbientOff } from '../playerStage';
 import { useBlurLevel } from '../glass/blurLevel';
-import { alexScroll } from '../../data/alexEyes';
 import { log } from '../../data/applog';
 import { MAP_SECONDS, mapShader } from './mapShader';
 
 const STEP = Platform.OS === 'android' ? 1 / 20 : 1 / 30;
-const HOLD = Platform.OS === 'android'; // rest while a page scrolls
-const EASE = 0.3; // seconds to ease into that rest and out of it
 const clock = makeMutable(5.4); // seconds of drift; the starting picture is the one of the approved stills
 
 let lastWhy = '';
 function Drift() {
-  const { isPlaying, loading } = usePlayerPick('isPlaying', 'loading');
-  const sound = isPlaying || loading;
-  // Between the link arriving and the first sound neither is true for half a second: wait before calling it a stop
-  const [music, setMusic] = useState(sound);
-  useEffect(() => {
-    if (sound) return setMusic(true);
-    const id = setTimeout(() => setMusic(false), 800);
-    return () => clearTimeout(id);
-  }, [sound]);
   const [front, setFront] = useState(AppState.currentState !== 'background');
   useEffect(() => {
     const sub = AppState.addEventListener('change', (s) => setFront(s !== 'background'));
@@ -43,12 +28,9 @@ function Drift() {
   const wasAway = useRef(away);
   const speed = useSharedValue(0);
   const due = useSharedValue(0);
-  const seen = useSharedValue(0);
-  const held = useSharedValue(0);
-  const flow = useSharedValue(1); // 0 = resting for a scroll
-  const go = music && !away;
+  const go = !away;
   const [run, setRun] = useState(go);
-  const why = go ? 'moving' : !front ? 'resting, app in the background' : covered ? 'resting, the player covers it' : 'resting, no song playing';
+  const why = go ? 'moving' : !front ? 'resting, app in the background' : 'resting, the player covers it';
   useEffect(() => {
     if (why === lastWhy) return;
     lastWhy = why;
@@ -64,18 +46,10 @@ function Drift() {
   const cb = useFrameCallback((f) => {
     'worklet';
     const dt = Math.min(0.1, (f.timeSincePreviousFrame ?? 16) / 1000);
-    if (HOLD) {
-      const s = alexScroll.get();
-      if (s !== seen.get()) {
-        seen.set(s);
-        held.set(0.18);
-      } else if (held.get() > 0) held.set(held.get() - dt);
-      flow.set(Math.min(1, Math.max(0, flow.get() + (held.get() > 0 ? -dt : dt) / EASE)));
-    }
     const d = due.get() + dt;
     if (d < STEP) return void due.set(d);
     due.set(0);
-    const v = speed.get() * flow.get();
+    const v = speed.get();
     if (v > 0.002) clock.set((clock.get() + d * v) % MAP_SECONDS);
   }, false);
   useEffect(() => cb.setActive(run), [run]); // eslint-disable-line react-hooks/exhaustive-deps

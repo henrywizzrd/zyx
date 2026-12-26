@@ -24,7 +24,9 @@ const STEP = 5;
 
 export type InlineHandle = { showAll: () => void; focus: () => void };
 
-export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpenUser: (id: string) => void; handle?: React.MutableRefObject<InlineHandle | null> }) {
+// frame: the caller lays out the parts itself (TalkPopup: the list scrolls, the bar stays at the bottom). fill: the bar's colour
+export type CommentParts = { list: React.ReactNode[]; bar: React.ReactNode; total: number; waiting: boolean };
+export function InlineComments({ post, onOpenUser, handle, frame, fill }: { post: Post; onOpenUser: (id: string) => void; handle?: React.MutableRefObject<InlineHandle | null>; frame?: (p: CommentParts) => React.ReactNode; fill?: string }) {
   const t = useT();
   const { theme } = useTheme();
   const sheet = useActionSheet();
@@ -34,6 +36,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
   const [draft, setDraft] = useState('');
   const [replyTo, setReplyTo] = useState<ThreadComment | null>(null);
   const [sending, setSending] = useState(false);
+  const [failed, setFailed] = useState(false);
   const input = useRef<React.ComponentRef<typeof TextInput>>(null);
   const load = () =>
     fetchCommentTree(post.id)
@@ -41,7 +44,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
         cache.set(post.id, d);
         setData(d);
       })
-      .catch(() => {});
+      .catch(() => setFailed(true));
   useEffect(() => {
     if (post.remote && (post.comments ?? 0) > 0 && !cache.has(post.id)) load();
   }, [post.id, post.comments]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -127,10 +130,10 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
     );
   };
 
-  const visible = roots.slice(0, shown);
+  const visible = frame ? roots : roots.slice(0, shown);
   const pop = popMode.on;
-  return (
-    <View style={{ marginTop: 10 }}>
+  const bar = (
+    <>
       {replyTo && (
         <View style={[styles.replyBar, { backgroundColor: surface }]}>
           <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 12, fontWeight: '600' }}>{t('cm.replyingTo', { name: replyTo.author.name })}</Text>
@@ -139,7 +142,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
           </Tap>
         </View>
       )}
-      <View style={[styles.bar, { backgroundColor: surface }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
+      <View style={[styles.bar, { backgroundColor: fill ?? surface }, frame && styles.tall, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <TextInput
           ref={input}
           value={draft}
@@ -157,6 +160,12 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
           </Tap>
         )}
       </View>
+    </>
+  );
+  if (frame) return <>{frame({ list: visible.map((c) => row(c, 0)), bar, total, waiting: !data && !!post.remote && (post.comments ?? 0) > 0 && !failed })}</>;
+  return (
+    <View style={{ marginTop: 10 }}>
+      {bar}
       {visible.map((c) => row(c, 0))}
       {roots.length > 2 && (
         <View style={styles.more}>
@@ -183,6 +192,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
 
 const styles = StyleSheet.create({
   bar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 20, paddingLeft: 14, paddingRight: 4, minHeight: 40 },
+  tall: { minHeight: 46, borderRadius: 23, paddingRight: 8 },
   send: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
   replyBar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4, marginBottom: 6, alignSelf: 'flex-start', maxWidth: '100%' },
   comment: { flexDirection: 'row', gap: 8, marginTop: 10 },

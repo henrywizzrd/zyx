@@ -94,6 +94,7 @@ import { NotificationsScreen } from './src/screens/NotificationsScreen';
 import { LiveTabScreen } from './src/screens/LiveTabScreen';
 import { AlexMessageHost } from './src/components/AlexMessage';
 import { RoomSync } from './src/components/RoomSync';
+import { WidgetSync } from './src/widgets/sync';
 import { FeedSoundGate } from './src/components/feed/feedSound';
 import { FeedHistoryScreen } from './src/screens/FeedHistoryScreen';
 import { loadFonts } from './src/theme/fonts';
@@ -594,6 +595,7 @@ const StillHosts = React.memo(function StillHosts() {
       <AlexMessageHost />
       <QrScannerHost />
       <PresenceReporter />
+      <WidgetSync />
     </>
   );
 });

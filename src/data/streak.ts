@@ -96,6 +96,21 @@ function compute(): Streak {
   };
 }
 
+// The streak as it stands `ahead` days from now if nothing more is played, and this week's days (Monday first): the
+// home-screen widget turns to them at midnight while the app is closed
+export function streakAhead(ahead = 0): { days: number; week: boolean[] } {
+  const set = new Set([...playDays(), ...(kvGet<string[]>(K_FROZEN) ?? [])]);
+  const day = addDays(dayKey(), ahead);
+  let k = set.has(day) ? day : addDays(day, -1);
+  let days = 0;
+  while (set.has(k)) {
+    days++;
+    k = addDays(k, -1);
+  }
+  const monday = weekOf(day);
+  return { days, week: [0, 1, 2, 3, 4, 5, 6].map((i) => set.has(addDays(monday, i))) };
+}
+
 export function getStreak(): Streak {
   const v = dbVersion();
   if (!cache || cache.v !== v || cache.extra !== extra) {
