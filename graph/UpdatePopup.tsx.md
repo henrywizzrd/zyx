@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_19
 ---
 
 # UpdatePopup.tsx
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[APP_VERSION]] - `imports` [EXTRACTED]
 - [[Ask]] - `contains` [EXTRACTED]
-- [[Bar()_2]] - `contains` [EXTRACTED]
+- [[Bar()_3]] - `contains` [EXTRACTED]
 - [[CAN_INSTALL]] - `imports` [EXTRACTED]
 - [[INSTALLERS]] - `imports` [EXTRACTED]
-- [[Icon()_1]] - `contains` [EXTRACTED]
+- [[Icon()]] - `contains` [EXTRACTED]
 - [[Installer]] - `imports` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[PopLook]] - `imports` [EXTRACTED]
-- [[PopRow()]] - `imports` [EXTRACTED]
+- [[PopRow()_1]] - `imports` [EXTRACTED]
 - [[PopTitle()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PopupSheet()]] - `imports` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[firstStep()]] - `contains` [EXTRACTED]
 - [[freshNow()]] - `imports` [EXTRACTED]
 - [[getInstaller()]] - `imports` [EXTRACTED]
-- [[go()_4]] - `contains` [EXTRACTED]
+- [[go()_1]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[installApk()]] - `imports` [EXTRACTED]
 - [[installerName()]] - `contains` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUpdate()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 50"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_50
 ---
 
 # usePopLook()
@@ -34,4 +34,4 @@ tags:
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_50

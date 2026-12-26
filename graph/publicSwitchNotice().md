@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 72"
+community: "Community 71"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_71
 ---
 
 # publicSwitchNotice()
@@ -17,4 +17,4 @@ tags:
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_71

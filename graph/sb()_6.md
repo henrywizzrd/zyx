@@ -1,20 +1,31 @@
 ---
-source_file: "src/data/about.ts"
+source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 35"
-location: "L17"
+community: "Community 27"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_27
 ---
 
 # sb()
 
 ## Connections
-- [[about.ts]] - `contains` [EXTRACTED]
-- [[pullAbout()]] - `calls` [EXTRACTED]
-- [[pushAbout()]] - `calls` [EXTRACTED]
+- [[auth.ts]] - `contains` [EXTRACTED]
+- [[callReset()]] - `calls` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[finishOAuth()]] - `calls` [EXTRACTED]
+- [[resendCode()]] - `calls` [EXTRACTED]
+- [[signIn()]] - `calls` [EXTRACTED]
+- [[signInEmail()]] - `calls` [EXTRACTED]
+- [[signInWithGoogle()]] - `calls` [EXTRACTED]
+- [[signOut()]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncSession()]] - `calls` [EXTRACTED]
+- [[usernameExists()]] - `calls` [EXTRACTED]
+- [[verifyCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_27

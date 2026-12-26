@@ -1,61 +1,63 @@
 ---
 type: community
-members: 48
+members: 50
 ---
 
 # Community 26
 
-**Members:** 48 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_2]] - code - src/screens/VinylPlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE_3]] - code - src/screens/VinylPlayer.tsx
-- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[Shape()]] - code - src/components/PlayerIcons.tsx
-- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[bar()_3]] - code - src/components/PlayerIcons.tsx
-- [[build()]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_4]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ref_shopify_react_native_skia]] - concept
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_54]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[tri()]] - code - src/components/PlayerIcons.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
+- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[Handlers]] - code - src/screens/CollectionScreen.tsx
+- [[Info]] - code - src/screens/CollectionScreen.tsx
+- [[MaskedView_6]] - code - src/components/FadeBottom.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[Row]] - code - src/screens/CollectionScreen.tsx
+- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
+- [[Song_1]] - code - src/data/songOrder.ts
+- [[SongOrder]] - code - src/data/songOrder.ts
+- [[Translate]] - code - src/i18n/index.ts
+- [[ZyxList]] - code - src/data/shareLink.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
+- [[codeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()]] - code - src/data/images.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
+- [[openMore()]] - code - src/screens/CollectionScreen.tsx
+- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
+- [[openSort()]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
+- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[setSaved()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[songOrder.ts]] - code - src/data/songOrder.ts
+- [[sortSongs()]] - code - src/data/songOrder.ts
+- [[styles_62]] - code - src/screens/CollectionScreen.tsx
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[ytLink()]] - code - src/data/shareLink.ts
+- [[zyxListIn()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,46 +67,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 47 edges to [[_COMMUNITY_Community 1]]
+- 28 edges to [[_COMMUNITY_Community 11]]
+- 23 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 46]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 59]]
+- 11 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 76, connects to 21 communities
-- [[ref_shopify_react_native_skia]] - degree 32, connects to 17 communities
-- [[VinylPlayer]] - degree 24, connects to 7 communities
-- [[PlayerIcons.tsx]] - degree 21, connects to 7 communities
-- [[PlayPauseGlyph()]] - degree 16, connects to 6 communities
+- [[CollectionScreen.tsx]] - degree 164, connects to 39 communities
+- [[CollectionScreen()]] - degree 76, connects to 20 communities
+- [[shareLink.ts]] - degree 24, connects to 8 communities
+- [[getPlaylist()]] - degree 14, connects to 4 communities
+- [[setSaved()]] - degree 12, connects to 4 communities

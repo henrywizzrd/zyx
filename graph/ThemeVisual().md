@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 83"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_83
 ---
 
 # ThemeVisual()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AccountDrawer()]] - `calls` [EXTRACTED]
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[Box()_1]] - `calls` [EXTRACTED]
+- [[Box()_2]] - `calls` [EXTRACTED]
 - [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_83

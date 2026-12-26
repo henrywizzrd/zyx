@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 48
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/004_community.sql
+- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,23 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 102]]
-- 10 edges to [[_COMMUNITY_Community 62]]
-- 9 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 149]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 120]]
+- 6 edges to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 13 communities
-- [[SmokeSky()]] - degree 9, connects to 5 communities
-- [[Canvas]] - degree 7, connects to 2 communities
-- [[StarrySky()]] - degree 5, connects to 2 communities
-- [[SvgScene()]] - degree 5, connects to 2 communities
+- [[public.profiles]] - degree 37, connects to 5 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities

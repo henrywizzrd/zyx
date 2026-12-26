@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 4"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_4
 ---
 
 # HostChip()
 
 ## Connections
-- [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[Avatar()]] - `calls` [EXTRACTED]
 - [[RoomCard()]] - `calls` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_4

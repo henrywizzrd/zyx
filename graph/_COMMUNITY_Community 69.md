@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 69
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[GREY_DARK]] - code - src/components/WrapPill.tsx
-- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
-- [[MotionCache()]] - code - src/nav/motion.tsx
-- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[Star()_1]] - code - src/components/WrapPill.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[getWrapData()]] - code - src/data/db.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[styles_90]] - code - src/components/WrapPill.tsx
-- [[subs_25]] - code - src/nav/motion.tsx
-- [[subscribe()_5]] - code - src/nav/motion.tsx
-- [[toon]] - code - src/components/WrapPill.tsx
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
-- [[wrapReady()]] - code - src/data/db.ts
-- [[yearSpan()]] - code - src/data/db.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[MoreSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[NoSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[PAGE_1]] - code - src/components/search/SearchDiscover.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Rows()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchSongsScreen()]] - code - src/screens/SearchSongsScreen.tsx
+- [[SearchSongsScreen.tsx]] - code - src/screens/SearchSongsScreen.tsx
+- [[Shelf()]] - code - src/components/search/SearchDiscover.tsx
+- [[TABS_1]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab_4]] - code - src/components/search/SearchDiscover.tsx
+- [[TabWords()]] - code - src/components/search/SearchDiscover.tsx
+- [[Wall()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[go()_2]] - code - src/components/search/SearchDiscover.tsx
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[onScroll()]] - code - src/screens/SearchSongsScreen.tsx
+- [[opened]] - code - src/components/search/SearchDiscover.tsx
+- [[shelfCard()]] - code - src/components/search/SearchDiscover.tsx
+- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_101]] - code - src/components/search/SearchDiscover.tsx
+- [[tasteJob]] - code - src/components/search/SearchDiscover.tsx
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,29 +44,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 32 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 39]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[WrapPill.tsx]] - degree 31, connects to 12 communities
-- [[motion.tsx]] - degree 23, connects to 9 communities
-- [[WrapPill()]] - degree 12, connects to 6 communities
-- [[useStill()]] - degree 12, connects to 5 communities
-- [[FadeLayer()]] - degree 7, connects to 4 communities
+- [[SearchDiscover.tsx]] - degree 74, connects to 19 communities
+- [[useDiscover()]] - degree 18, connects to 6 communities
+- [[RecentItem]] - degree 8, connects to 6 communities
+- [[SearchSongsScreen.tsx]] - degree 14, connects to 5 communities
+- [[TabWords()]] - degree 9, connects to 4 communities

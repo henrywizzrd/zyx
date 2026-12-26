@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()_1]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[sb()_3]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +24,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchOnce()]] - degree 7, connects to 1 community
-- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[sharedSync.ts]] - degree 16, connects to 8 communities
+- [[syncSharedPlaylists()]] - degree 12, connects to 5 communities
+- [[coverUrl()]] - degree 7, connects to 3 communities
+- [[sb()_3]] - degree 4, connects to 1 community

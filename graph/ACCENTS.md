@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 17"
+community: "Community 24"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_24
 ---
 
 # ACCENTS
@@ -18,4 +18,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[accents.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_24

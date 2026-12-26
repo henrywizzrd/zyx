@@ -1,17 +1,18 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_39
 ---
 
 # SearchScreen.tsx
 
 ## Connections
+- [[CODE]] - `imports` [EXTRACTED]
 - [[Card]] - `imports` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
 - [[CookieAvatar()]] - `imports` [EXTRACTED]
@@ -36,6 +37,7 @@ tags:
 - [[KINDS]] - `contains` [EXTRACTED]
 - [[LAYOUT_ICON_1]] - `contains` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
+- [[MONO]] - `imports` [EXTRACTED]
 - [[MaskedView_7]] - `contains` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
@@ -68,6 +70,8 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[UserRow]] - `imports` [EXTRACTED]
+- [[Win.tsx]] - `imports_from` [EXTRACTED]
+- [[WinFill()]] - `imports` [EXTRACTED]
 - [[addHistory()]] - `contains` [EXTRACTED]
 - [[cacheGet()]] - `imports` [EXTRACTED]
 - [[cacheSet()]] - `imports` [EXTRACTED]
@@ -87,6 +91,7 @@ tags:
 - [[greyTile()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[iconFor()]] - `contains` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[isEmpty()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `imports` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
@@ -96,7 +101,7 @@ tags:
 - [[matChip()]] - `imports` [EXTRACTED]
 - [[matRow()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
@@ -124,7 +129,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_64]] - `contains` [EXTRACTED]
+- [[styles_76]] - `contains` [EXTRACTED]
 - [[suggestCache]] - `contains` [EXTRACTED]
 - [[takePeopleRequest()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -154,4 +159,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_39

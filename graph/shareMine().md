@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 73"
-location: "L247"
+community: "Community 0"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_0
 ---
 
 # shareMine()
@@ -16,4 +16,4 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[userLink()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_0

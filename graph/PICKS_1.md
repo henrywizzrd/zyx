@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 4"
-location: "L21"
+community: "Community 96"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_96
 ---
 
 # PICKS
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_96

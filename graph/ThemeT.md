@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 0"
-location: "L19"
+community: "Community 95"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_95
 ---
 
 # ThemeT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_95

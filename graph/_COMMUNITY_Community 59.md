@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 59
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Props_7]] - code - src/components/kit/Blur.tsx
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[levelOf()]] - code - src/components/glass/blurLevel.ts
-- [[load()_4]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[save()_3]] - code - src/components/glass/blurLevel.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[subs_24]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_4]] - code - src/components/glass/blurLevel.ts
-- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[MissingList]] - code - src/data/importMissing.ts
+- [[T]] - code - src/data/importJob.ts
+- [[afterFound()]] - code - src/data/importMissing.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[end()_4]] - code - src/data/importJob.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[forgetMissing()]] - code - src/data/importMissing.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[getMissing()]] - code - src/data/importMissing.ts
+- [[gone()_1]] - code - src/data/importJob.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[importMissing.ts]] - code - src/data/importMissing.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[keepMissing()]] - code - src/data/importMissing.ts
+- [[leaveOut()]] - code - src/data/importMissing.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[placeFor()]] - code - src/data/importMissing.ts
+- [[put()_2]] - code - src/data/importJob.ts
+- [[putFound()]] - code - src/data/importMissing.ts
+- [[report()_2]] - code - src/music/spotifyImport.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[subs_23]] - code - src/data/importJob.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[watchImport()]] - code - src/data/importJob.ts
+- [[worker()_1]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,26 +49,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 15 edges to [[_COMMUNITY_Community 30]]
+- 14 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 6 edges to [[_COMMUNITY_Community 103]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[Blur.tsx]] - degree 23, connects to 10 communities
-- [[blurLevel.ts]] - degree 30, connects to 5 communities
-- [[HazeFill.tsx]] - degree 16, connects to 5 communities
-- [[noteBlurMotion()]] - degree 7, connects to 2 communities
-- [[blurTarget.ts]] - degree 7, connects to 2 communities
+- [[importJob.ts]] - degree 46, connects to 16 communities
+- [[importMissing.ts]] - degree 26, connects to 9 communities
+- [[startImport()]] - degree 24, connects to 8 communities
+- [[putFound()]] - degree 10, connects to 3 communities
+- [[getMissing()]] - degree 9, connects to 3 communities

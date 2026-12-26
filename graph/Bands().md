@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 4"
-location: "L94"
+community: "Community 47"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_47
 ---
 
 # Bands()
@@ -18,4 +18,4 @@ tags:
 - [[Zone()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_47

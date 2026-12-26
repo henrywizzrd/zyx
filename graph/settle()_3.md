@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 43"
-location: "L164"
+community: "Community 8"
+location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_8
 ---
 
 # settle()
 
 ## Connections
-- [[Row()_7]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_8

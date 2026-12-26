@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 63
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()_1]] - code - src/music/soundcloudImport.ts
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_4]] - code - src/theme/grayCover.ts
+- [[TOON_LIKED]] - code - src/theme/toonCover.ts
+- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
+- [[build()_2]] - code - src/theme/coverTint.ts
+- [[cache_4]] - code - src/theme/grayCover.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[draw()_1]] - code - src/theme/grayCover.ts
+- [[f()_6]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[hex()_2]] - code - src/theme/coverTint.ts
+- [[hex()_3]] - code - src/theme/toonCover.ts
+- [[hsl()_1]] - code - src/theme/coverTint.ts
+- [[jobs_1]] - code - src/theme/toonCover.ts
+- [[line_2]] - code - src/theme/toonCover.ts
+- [[lum()_3]] - code - src/theme/toonCover.ts
+- [[mem_2]] - code - src/theme/toonCover.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[read()_3]] - code - src/theme/toonCover.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_26]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_2]] - code - src/theme/coverTint.ts
+- [[toRgb()_1]] - code - src/theme/toonCover.ts
+- [[toonCover.ts]] - code - src/theme/toonCover.ts
+- [[toonFace()]] - code - src/theme/toonCover.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +47,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 32]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 8 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 2 communities
-- [[look()]] - degree 4, connects to 2 communities
-- [[SpotifyList]] - degree 3, connects to 2 communities
+- [[coverTint.ts]] - degree 26, connects to 11 communities
+- [[toonCover.ts]] - degree 24, connects to 8 communities
+- [[grayCover.ts]] - degree 12, connects to 6 communities
+- [[thumbCandidates()]] - degree 12, connects to 5 communities
+- [[read()_3]] - degree 7, connects to 3 communities

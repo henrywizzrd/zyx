@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 34"
+community: "Community 18"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_18
 ---
 
 # getProfile()
@@ -25,4 +25,4 @@ tags:
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_18

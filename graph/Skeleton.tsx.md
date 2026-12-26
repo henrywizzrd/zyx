@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Skeleton.tsx"
 type: "code"
-community: "Community 87"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_34
 ---
 
 # Skeleton.tsx
@@ -16,7 +16,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()_3]] - `contains` [EXTRACTED]
+- [[Pulse()_2]] - `contains` [EXTRACTED]
 - [[RowBones()]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[motion.tsx]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[useStill()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_34

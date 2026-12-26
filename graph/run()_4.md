@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 77"
-location: "L32"
+community: "Community 87"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_87
 ---
 
 # run()
 
 ## Connections
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[runLoop()]] - `calls` [EXTRACTED]
+- [[useFxClock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_87

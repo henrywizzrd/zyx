@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 134"
+community: "Community 13"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_13
 ---
 
 # MP_THICKNESS
@@ -16,4 +16,4 @@ tags:
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 18"
-location: "L45"
+community: "Community 12"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_12
 ---
 
 # fxSupported()
@@ -23,5 +23,6 @@ tags:
 - [[setFxMode()]] - `calls` [EXTRACTED]
 - [[setFxSpeed()]] - `calls` [EXTRACTED]
 - [[setReverbOn()]] - `calls` [EXTRACTED]
+- [[setVoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_12

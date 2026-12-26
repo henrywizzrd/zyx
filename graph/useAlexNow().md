@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 25"
+community: "Community 70"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_70
 ---
 
 # useAlexNow()
@@ -18,4 +18,4 @@ tags:
 - [[start()_1]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_70

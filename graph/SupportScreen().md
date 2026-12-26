@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 31"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_31
 ---
 
 # SupportScreen()
@@ -17,13 +17,13 @@ tags:
 - [[Goal()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_1]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[goals()]] - `calls` [EXTRACTED]
-- [[open()_7]] - `contains` [EXTRACTED]
+- [[open()_8]] - `contains` [EXTRACTED]
 - [[ranking()]] - `calls` [EXTRACTED]
 - [[shortDay()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_31

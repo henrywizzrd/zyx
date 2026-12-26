@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 29"
-location: "L68"
+community: "Community 37"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_37
 ---
 
 # settle()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[Row()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_37

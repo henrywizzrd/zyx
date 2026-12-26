@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SplitPane.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 39"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_39
 ---
 
 # SplitPane()
@@ -23,4 +23,4 @@ tags:
 - [[useRotateEnter()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_39

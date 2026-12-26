@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 0"
-location: "L221"
+community: "Community 28"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_28
 ---
 
 # PageHeader()
@@ -50,6 +50,7 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
+- [[isCode()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_28

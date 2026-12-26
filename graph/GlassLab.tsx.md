@@ -1,20 +1,20 @@
 ---
 source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 128"
+community: "Community 132"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_132
 ---
 
 # GlassLab.tsx
 
 ## Connections
-- [[Btn()_1]] - `contains` [EXTRACTED]
+- [[Btn()_2]] - `contains` [EXTRACTED]
 - [[Busy()]] - `contains` [EXTRACTED]
-- [[Card()_1]] - `contains` [EXTRACTED]
+- [[Card()]] - `contains` [EXTRACTED]
 - [[CroppedGlass()]] - `contains` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[styles_35]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_132

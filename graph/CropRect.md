@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 1"
-location: "L14"
+community: "Community 18"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_18
 ---
 
 # CropRect
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_18

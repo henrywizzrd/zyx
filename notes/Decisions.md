@@ -2,6 +2,9 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-26 (evening): theme Code looks like a polished Linux desktop: windows with paths, mint / green / sky on dark blue, a contour map that drifts slowly at the speed of the approved clip, fixed colours. Own drawings only, no logos or icons of a real system. The dock keeps its form and gets a taskbar look. Artists are three across (84 pt), not large.
+- 2026-12-26 (evening): Voice = the whole song pitched lower or higher, speed unchanged (of four trials the owner chose this one). Male / Original / Female and 1 to 8 semitones, default 4; the app may guess the singer.
+- 2026-12-26 (evening): no v1.5.1 release for now, keep building on Lab. An update server of our own for stable: the owner will think about it.
 - 2026-12-26 (afternoon): Supabase Pro is paid for by the owner, with help from donations. Donations fill the running server month first, the rest goes to the App Store. Support page: QR first (layout 2), Vietcombank, Techcombank and MoMo for Vietnam, Ko-fi and PayPal for abroad, kept as two separate ways. Statement split by Vietnam, Ko-fi and PayPal, with a list of who gave the most. No account numbers as text.
 - 2026-12-26 (later): the Code player's music notes are dropped: a tidal wave made of characters for music between lines, a galaxy for songs without lyrics.
 - 2026-12-26: ZYX Android (Kotlin, Jetpack Compose, Media3, Coil): Default theme first. Order: Classic player with dock and mini player, Search (like the List layout), Queue, Home, Library. No sign-in and no Vinyl for now. Stream links: Lab's own JavaScript link code run in quickjs-kt (Apache 2.0, one pinned version). Lab on Android gets bug fixes only, plus four speed-ups.

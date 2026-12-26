@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 109"
-location: "L123"
+community: "Community 10"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_4
 ---
 
 # CreateRoomPopup.tsx
@@ -61,4 +61,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_4

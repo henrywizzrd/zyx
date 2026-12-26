@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 34"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_34
 ---
 
 # openWrap()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[open()_14]] - `calls` [EXTRACTED]
-- [[setState()_1]] - `calls` [EXTRACTED]
+- [[open()_5]] - `calls` [EXTRACTED]
+- [[setState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_34

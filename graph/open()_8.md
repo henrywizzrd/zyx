@@ -1,26 +1,18 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 47"
-location: "L198"
+community: "Community 53"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_53
 ---
 
 # open()
 
 ## Connections
-- [[isReaction()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[SupportScreen()]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[notify()_1]] - `calls` [EXTRACTED]
-- [[roomEnded()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_7]] - `calls` [EXTRACTED]
-- [[setActive()]] - `calls` [EXTRACTED]
-- [[toMessage()]] - `indirect_call` [INFERRED]
-- [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_53

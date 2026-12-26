@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/homeEvents.ts"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 124"
-location: "L2"
+community: "Community 119"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_119
 ---
 
 # subs
 
 ## Connections
-- [[homeEvents.ts]] - `contains` [EXTRACTED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_119

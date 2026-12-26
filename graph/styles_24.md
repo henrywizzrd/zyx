@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 1"
-location: "L386"
+community: "Community 10"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_10

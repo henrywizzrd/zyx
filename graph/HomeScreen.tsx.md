@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_3
 ---
 
 # HomeScreen.tsx
@@ -23,6 +23,7 @@ tags:
 - [[Card]] - `imports` [EXTRACTED]
 - [[CardDeck()]] - `imports` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
+- [[CodeSection()]] - `contains` [EXTRACTED]
 - [[CommunityEmpty()]] - `contains` [EXTRACTED]
 - [[CommunityInline()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -49,6 +50,7 @@ tags:
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento]] - `imports` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeDesk()]] - `imports` [EXTRACTED]
 - [[HomeList()]] - `contains` [EXTRACTED]
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen()]] - `contains` [EXTRACTED]
@@ -56,6 +58,8 @@ tags:
 - [[HomeSwitcher()]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeTab]] - `contains` [EXTRACTED]
+- [[HomeWins.tsx]] - `imports_from` [EXTRACTED]
+- [[IconName]] - `imports` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LabStamp()]] - `imports` [EXTRACTED]
 - [[LabStamp.tsx]] - `imports_from` [EXTRACTED]
@@ -82,13 +86,16 @@ tags:
 - [[RecentCard()]] - `imports` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
+- [[RecentRows()]] - `imports` [EXTRACTED]
 - [[Recommended()]] - `contains` [EXTRACTED]
 - [[RegionPicker()]] - `contains` [EXTRACTED]
 - [[RoomsPanel()]] - `indirect_call` [INFERRED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanelMemo]] - `contains` [EXTRACTED]
+- [[SEC_ICON]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `imports` [EXTRACTED]
 - [[ScrollViewRef]] - `contains` [EXTRACTED]
+- [[SecIcon]] - `contains` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionTitle()]] - `contains` [EXTRACTED]
 - [[Shelf]] - `imports` [EXTRACTED]
@@ -117,6 +124,9 @@ tags:
 - [[Trending()]] - `contains` [EXTRACTED]
 - [[TrendingRange]] - `imports` [EXTRACTED]
 - [[TrendingRegion]] - `imports` [EXTRACTED]
+- [[Win.tsx]] - `imports_from` [EXTRACTED]
+- [[WinBar()]] - `imports` [EXTRACTED]
+- [[WinFill()]] - `imports` [EXTRACTED]
 - [[WrapPill()]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[alex.ts]] - `imports_from` [EXTRACTED]
@@ -148,6 +158,7 @@ tags:
 - [[homeEvents.ts]] - `imports_from` [EXTRACTED]
 - [[homeFeed()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -183,7 +194,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_50]] - `contains` [EXTRACTED]
+- [[styles_66]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -209,4 +220,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_3

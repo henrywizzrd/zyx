@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
-- [[PopRow()]] - code - src/components/kit/Popup.tsx
-- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
-- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
-- [[Tick()]] - code - src/components/kit/Popup.tsx
-- [[clock()_1]] - code - src/components/kit/SleepRuler.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_10]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_6]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,22 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[SleepRuler.tsx]] - degree 19, connects to 9 communities
-- [[PopRow()]] - degree 16, connects to 8 communities
-- [[SleepBody()]] - degree 10, connects to 5 communities
-- [[Ruler]] - degree 3, connects to 1 community
-- [[Tick()]] - degree 2, connects to 1 community
+- [[android-release-tuning.js]] - degree 8, connects to 2 communities

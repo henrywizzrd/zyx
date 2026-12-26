@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_12]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[Ask_1]] - code - src/components/GlassWarning.tsx
+- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
+- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
+- [[PICKS_1]] - code - src/components/GlassWarning.tsx
+- [[Sheet()_3]] - code - src/components/GlassWarning.tsx
+- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
+- [[memoryGb()]] - code - src/components/GlassWarning.tsx
+- [[nameOf()_4]] - code - src/components/GlassWarning.tsx
+- [[open()_14]] - code - src/components/GlassWarning.tsx
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_minimal_dark_webp]] - concept
+- [[ref_assets_themes_minimal_light_webp]] - concept
+- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
+- [[styles_113]] - code - src/components/GlassWarning.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,23 +34,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 41, connects to 11 communities
-- [[deletePost()]] - degree 8, connects to 3 communities
-- [[useMyPosts()]] - degree 5, connects to 3 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
+- [[GlassWarning.tsx]] - degree 38, connects to 17 communities
+- [[Sheet()_3]] - degree 12, connects to 6 communities
+- [[shouldWarn()]] - degree 6, connects to 2 communities
+- [[beforeGlass()]] - degree 4, connects to 2 communities
+- [[GlassWarningHost()]] - degree 4, connects to 1 community

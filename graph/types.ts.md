@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 54"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_38
 ---
 
 # types.ts
@@ -35,6 +35,7 @@ tags:
 - [[LibraryLayout]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
+- [[LibraryWins.tsx]] - `imports_from` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricLook]] - `contains` [EXTRACTED]
 - [[MiniAnchor]] - `contains` [EXTRACTED]
@@ -74,4 +75,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 8"
-location: "L360"
+community: "Community 65"
+location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_65
 ---
 
 # styles
 
 ## Connections
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_65

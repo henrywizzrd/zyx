@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 26"
-location: "L47"
+community: "Community 6"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_6
 ---
 
 # MOVE
 
 ## Connections
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 15"
-location: "L11"
+community: "Community 140"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_140
 ---
 
 # subs
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
+- [[alexEyes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_140

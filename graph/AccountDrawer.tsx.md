@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_2
 ---
 
 # AccountDrawer.tsx
@@ -17,6 +17,7 @@ tags:
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[BlurView()]] - `imports` [EXTRACTED]
 - [[CAPACITY]] - `imports` [EXTRACTED]
+- [[CODE]] - `imports` [EXTRACTED]
 - [[CountryPicker()]] - `imports` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[DOT_WELL_DARK]] - `contains` [EXTRACTED]
@@ -37,7 +38,7 @@ tags:
 - [[RingAvatar()]] - `imports` [EXTRACTED]
 - [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
-- [[Sweep()]] - `contains` [EXTRACTED]
+- [[Sweep()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -61,6 +62,7 @@ tags:
 - [[hasAppleGlass]] - `imports` [EXTRACTED]
 - [[homeEvents.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
 - [[openAccountDrawer()]] - `contains` [EXTRACTED]
@@ -80,8 +82,8 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_108]] - `contains` [EXTRACTED]
-- [[subs_30]] - `contains` [EXTRACTED]
+- [[styles_43]] - `contains` [EXTRACTED]
+- [[subs_11]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `imports` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
@@ -93,4 +95,4 @@ tags:
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_2

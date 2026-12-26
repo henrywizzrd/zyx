@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 108"
+community: "Community 7"
 location: "L810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_7
 ---
 
 # io3()
@@ -16,4 +16,4 @@ tags:
 - [[Puff()]] - `calls` [EXTRACTED]
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_7

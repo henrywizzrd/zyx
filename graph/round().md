@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 17"
-location: "L403"
+community: "Community 1"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_1
 ---
 
 # round()
 
 ## Connections
-- [[HaloNowPlaying()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[HomeDesk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_1

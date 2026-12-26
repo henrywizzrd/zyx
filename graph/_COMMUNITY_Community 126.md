@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 126
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[assert_3]] - code - scripts/test/song-order.test.js
-- [[fs_7]] - code - scripts/test/song-order.test.js
-- [[list]] - code - scripts/test/song-order.test.js
-- [[mod_3]] - code - scripts/test/song-order.test.js
-- [[names()]] - code - scripts/test/song-order.test.js
-- [[path_4]] - code - scripts/test/song-order.test.js
-- [[ref_typescript]] - concept
-- [[song-order.test.js]] - code - scripts/test/song-order.test.js
-- [[src_4]] - code - scripts/test/song-order.test.js
-- [[test_3]] - code - scripts/test/song-order.test.js
-- [[ts_3]] - code - scripts/test/song-order.test.js
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_2]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
+- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[styles_33]] - code - src/screens/MuseumScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +29,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[song-order.test.js]] - degree 14, connects to 4 communities
-- [[ref_typescript]] - degree 5, connects to 4 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 24 communities
+- [[MuseumScreen()]] - degree 31, connects to 13 communities
+- [[getMuseumMonth()]] - degree 6, connects to 2 communities
+- [[glassBtn()]] - degree 3, connects to 2 communities
+- [[cell()_2]] - degree 7, connects to 1 community

@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[styles_36]] - code - src/screens/AppIconScreen.tsx
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[libSubs]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[subs_5]] - code - src/nav/homeEvents.ts
+- [[tabSubs]] - code - src/nav/homeEvents.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,19 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[AppIconScreen.tsx]] - degree 38, connects to 9 communities
-- [[APP_ICONS]] - degree 3, connects to 2 communities
-- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
-- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
-- [[AppIcon]] - degree 2, connects to 1 community
+- [[homeEvents.ts]] - degree 19, connects to 5 communities
+- [[requestTab()]] - degree 10, connects to 5 communities
+- [[openLibraryPlaylists()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_1
 ---
 
 # HeroPager.tsx
@@ -24,6 +24,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[coverEdgeSunk()]] - `imports` [EXTRACTED]
 - [[coverWell()]] - `imports` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -31,7 +32,8 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_29]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[styles_15]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_1

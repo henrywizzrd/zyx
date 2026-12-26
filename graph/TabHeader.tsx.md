@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 74"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_74
 ---
 
 # TabHeader.tsx
 
 ## Connections
+- [[CodeEdge()]] - `contains` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[HEADER_GAP]] - `contains` [EXTRACTED]
@@ -21,7 +22,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_5]] - `contains` [EXTRACTED]
+- [[MaskedView_11]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `contains` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatusVeil()]] - `contains` [EXTRACTED]
@@ -31,8 +32,10 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[TopPath.tsx]] - `imports_from` [EXTRACTED]
 - [[circle]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -49,9 +52,9 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
-- [[styles_61]] - `contains` [EXTRACTED]
+- [[styles_103]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_74

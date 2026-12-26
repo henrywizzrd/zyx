@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 56"
+community: "Community 13"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_13
 ---
 
 # computeLayout()
@@ -19,4 +19,4 @@ tags:
 - [[componentslayout.ts]] - `contains` [EXTRACTED]
 - [[place()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_13

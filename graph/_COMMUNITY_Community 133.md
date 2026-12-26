@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[LabStamp()]] - code - src/components/LabStamp.tsx
-- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
-- [[STAMP_1]] - code - src/components/LabStamp.tsx
-- [[Stamp]] - code - src/components/LabStamp.tsx
-- [[isLab()]] - code - src/data/variant.ts
-- [[styles_38]] - code - src/components/LabStamp.tsx
-- [[two()]] - code - src/components/LabStamp.tsx
-- [[variant.ts]] - code - src/data/variant.ts
-- [[when()]] - code - src/components/LabStamp.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
+- [[widthOf()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[IS_LAB]] - degree 8, connects to 5 communities
-- [[LabStamp.tsx]] - degree 16, connects to 4 communities
-- [[variant.ts]] - degree 8, connects to 4 communities
-- [[LabStamp()]] - degree 6, connects to 2 communities
-- [[isLab()]] - degree 2, connects to 1 community
+- [[ZyxDock()]] - degree 26, connects to 10 communities
+- [[onBubbleHold()]] - degree 2, connects to 1 community

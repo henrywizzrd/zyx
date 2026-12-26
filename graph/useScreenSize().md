@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 6"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # useScreenSize()
@@ -99,4 +99,4 @@ tags:
 - [[componentslayout.ts]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

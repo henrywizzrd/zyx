@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 36"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_36
 ---
 
 # DeckSheet.tsx
@@ -31,6 +31,7 @@ tags:
 - [[OutputChip()]] - `imports` [EXTRACTED]
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PAGE_H]] - `imports` [EXTRACTED]
+- [[Path()]] - `imports` [EXTRACTED]
 - [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomPage()]] - `imports` [EXTRACTED]
 - [[SLEEP]] - `contains` [EXTRACTED]
@@ -56,8 +57,14 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
+- [[VOICE_1]] - `contains` [EXTRACTED]
+- [[VOICE_MAX]] - `imports` [EXTRACTED]
+- [[VOICE_MIN]] - `imports` [EXTRACTED]
+- [[VoiceHeard()]] - `imports` [EXTRACTED]
+- [[VoicePage()]] - `imports` [EXTRACTED]
 - [[WATER_DEFAULT]] - `imports` [EXTRACTED]
-- [[Word()_1]] - `imports` [EXTRACTED]
+- [[Win.tsx]] - `imports_from` [EXTRACTED]
+- [[Word()]] - `imports` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[deckLook()]] - `imports` [EXTRACTED]
@@ -86,11 +93,12 @@ tags:
 - [[setFxMode()]] - `imports` [EXTRACTED]
 - [[setFxSpeed()]] - `imports` [EXTRACTED]
 - [[setReverbOn()]] - `imports` [EXTRACTED]
+- [[setVoiceSemis()]] - `imports` [EXTRACTED]
 - [[sleepLeftMinutes()]] - `imports` [EXTRACTED]
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_68]] - `contains` [EXTRACTED]
+- [[styles_73]] - `contains` [EXTRACTED]
 - [[useCrossfade()]] - `imports` [EXTRACTED]
 - [[useDepth()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -100,5 +108,6 @@ tags:
 - [[useSleepTimer()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
+- [[useVoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_36

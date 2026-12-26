@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_4
 ---
 
 # RoomsPanel.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup()]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
@@ -62,7 +62,7 @@ tags:
 - [[joinRoomByCode()]] - `imports` [EXTRACTED]
 - [[listPublicRooms()]] - `imports` [EXTRACTED]
 - [[liveFor()]] - `contains` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_93]] - `contains` [EXTRACTED]
+- [[styles_78]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
@@ -83,4 +83,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_4

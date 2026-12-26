@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 16"
+community: "Community 14"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_14
 ---
 
 # nameOf()
@@ -18,4 +18,4 @@ tags:
 - [[writeCode()]] - `calls` [EXTRACTED]
 - [[writeInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/FpsMeter.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 50"
-location: "L97"
+community: "Community 4"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_4

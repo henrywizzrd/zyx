@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 118"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_118
 ---
 
 # Wall
 
 ## Connections
-- [[APath_2]] - `calls` [EXTRACTED]
+- [[APath]] - `calls` [EXTRACTED]
 - [[Room.tsx]] - `contains` [EXTRACTED]
 - [[RoomPage()]] - `calls` [EXTRACTED]
-- [[wall()_1]] - `calls` [EXTRACTED]
+- [[wall()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_118

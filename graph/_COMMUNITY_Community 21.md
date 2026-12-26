@@ -1,73 +1,69 @@
 ---
 type: community
-members: 60
+members: 56
 ---
 
 # Community 21
 
-**Members:** 60 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[ACC]] - code - src/data/alex.ts
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[DEFAULT_1]] - code - src/data/alex.ts
-- [[EYES_1]] - code - src/data/alex.ts
-- [[ORB]] - code - src/data/alex.ts
-- [[SOLID]] - code - src/data/alex.ts
-- [[SOLID_GLOW]] - code - src/data/alex.ts
-- [[alex.ts]] - code - src/data/alex.ts
-- [[getAlexLook()]] - code - src/data/alex.ts
-- [[look_4]] - code - src/data/alex.ts
-- [[ref_assets_alex_eyes_asleep_126_png]] - concept
-- [[ref_assets_alex_eyes_asleep_510_png]] - concept
-- [[ref_assets_alex_eyes_blink_126_png]] - concept
-- [[ref_assets_alex_eyes_blink_510_png]] - concept
-- [[ref_assets_alex_eyes_happy_126_png]] - concept
-- [[ref_assets_alex_eyes_happy_510_png]] - concept
-- [[ref_assets_alex_eyes_heart_126_png]] - concept
-- [[ref_assets_alex_eyes_heart_510_png]] - concept
-- [[ref_assets_alex_eyes_note_126_png]] - concept
-- [[ref_assets_alex_eyes_note_510_png]] - concept
-- [[ref_assets_alex_eyes_open_126_png]] - concept
-- [[ref_assets_alex_eyes_open_510_png]] - concept
-- [[ref_assets_alex_eyes_repost_126_png]] - concept
-- [[ref_assets_alex_eyes_repost_510_png]] - concept
-- [[ref_assets_alex_eyes_sad_126_png]] - concept
-- [[ref_assets_alex_eyes_sad_510_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
-- [[ref_assets_alex_hat_noel_126_webp]] - concept
-- [[ref_assets_alex_hat_noel_510_webp]] - concept
-- [[ref_assets_alex_hat_shadow_126_webp]] - concept
-- [[ref_assets_alex_hat_shadow_510_webp]] - concept
-- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_noel_126_webp]] - concept
-- [[ref_assets_alex_orb_noel_510_webp]] - concept
-- [[ref_assets_alex_orb_ocean_126_webp]] - concept
-- [[ref_assets_alex_orb_ocean_510_webp]] - concept
-- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_sunset_126_webp]] - concept
-- [[ref_assets_alex_orb_sunset_510_webp]] - concept
-- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_126_webp]] - concept
-- [[ref_assets_alex_orb_violet_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
-- [[ref_assets_alex_phones_ocean_126_webp]] - concept
-- [[ref_assets_alex_phones_ocean_510_webp]] - concept
-- [[ref_assets_alex_phones_shadow_126_webp]] - concept
-- [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_10]] - code - src/data/alex.ts
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_3]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[getLiveRate()]] - code - src/player/fxEngine.ts
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[release()]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_58]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
+- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,19 +73,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 9 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
-- [[AlexSolid]] - degree 2, connects to 1 community
-- [[ALEX_ACCESSORIES]] - degree 2, connects to 1 community
+- [[FireplacePlayer.tsx]] - degree 74, connects to 18 communities
+- [[FireplaceNowPlaying()]] - degree 35, connects to 8 communities
+- [[getLiveRate()]] - degree 14, connects to 6 communities
+- [[loadFonts()]] - degree 15, connects to 3 communities
+- [[btn()_3]] - degree 4, connects to 1 community

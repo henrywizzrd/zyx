@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 1"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_30
 ---
 
 # i18n/index.ts
@@ -51,6 +51,7 @@ tags:
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeWins.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
@@ -58,6 +59,7 @@ tags:
 - [[Language]] - `re_exports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
+- [[LibraryWins.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -105,6 +107,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TopCluster.tsx]] - `imports_from` [EXTRACTED]
+- [[TopPath.tsx]] - `imports_from` [EXTRACTED]
 - [[Translate]] - `contains` [EXTRACTED]
 - [[UpdateNotice.tsx]] - `imports_from` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
@@ -125,4 +128,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_30

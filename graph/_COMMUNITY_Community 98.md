@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 98
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_5]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[subs_31]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_2]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[authFetch()]] - code - src/backend/supabase.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[listeners_8]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[subscribe()_6]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,24 +34,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[PostCard()]] - degree 29, connects to 8 communities
-- [[readPosts.ts]] - degree 10, connects to 4 communities
-- [[menu()]] - degree 6, connects to 4 communities
-- [[emitPostPatch()]] - degree 11, connects to 3 communities
-- [[markPostRead()]] - degree 6, connects to 2 communities
+- [[supabase.ts]] - degree 22, connects to 17 communities
+- [[appGate.ts]] - degree 23, connects to 8 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadSavedGate()]] - degree 6, connects to 2 communities
+- [[channelName()]] - degree 4, connects to 2 communities

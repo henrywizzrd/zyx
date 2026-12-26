@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 50"
+community: "Community 60"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_60
 ---
 
 # sleep()
@@ -15,4 +15,4 @@ tags:
 - [[bench.ts]] - `contains` [EXTRACTED]
 - [[runBench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_60

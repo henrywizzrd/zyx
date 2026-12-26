@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomTicket.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 117"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_117
 ---
 
 # RoomTicket()
@@ -17,4 +17,4 @@ tags:
 - [[outline()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_117

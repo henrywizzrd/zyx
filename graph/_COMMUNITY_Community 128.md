@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Btn()_1]] - code - src/debug/GlassLab.tsx
-- [[Busy()]] - code - src/debug/GlassLab.tsx
-- [[Card()_1]] - code - src/debug/GlassLab.tsx
-- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
-- [[MATERIALS]] - code - src/debug/GlassLab.tsx
-- [[RimTest()]] - code - src/debug/GlassLab.tsx
-- [[hasLiquidGlass]] - code - src/components/Glass.tsx
-- [[liquidGlassModule]] - code - src/components/Glass.tsx
-- [[styles_35]] - code - src/debug/GlassLab.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[show()_1]] - code - src/components/glass/Lens.tsx
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[GlassLab.tsx]] - degree 19, connects to 6 communities
-- [[hasLiquidGlass]] - degree 7, connects to 4 communities
-- [[GlassLab()]] - degree 9, connects to 3 communities
-- [[Btn()_1]] - degree 4, connects to 2 communities
-- [[Card()_1]] - degree 4, connects to 2 communities
+- [[Lens.tsx]] - degree 20, connects to 7 communities
+- [[useGlassLayer()]] - degree 4, connects to 2 communities
+- [[Lens()]] - degree 6, connects to 1 community
+- [[useGlassScroll()]] - degree 3, connects to 1 community
+- [[LensLook]] - degree 2, connects to 1 community

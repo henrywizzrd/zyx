@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 14"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_14
 ---
 
 # RowImage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CodeStage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_14

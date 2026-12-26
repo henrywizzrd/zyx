@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 143
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_9]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_6]] - code - scripts/ci/android-release-tuning.js
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()_1]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_2]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[android-release-tuning.js]] - degree 8, connects to 2 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

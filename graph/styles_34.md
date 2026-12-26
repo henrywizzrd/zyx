@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MuseumScreen.tsx"
+source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 12"
-location: "L343"
+community: "Community 13"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_13
 ---
 
 # styles
 
 ## Connections
-- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_13

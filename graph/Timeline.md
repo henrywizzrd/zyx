@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 6"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_6
 ---
 
 # Timeline
@@ -16,7 +16,7 @@ tags:
 - [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmt()]] - `calls` [EXTRACTED]
+- [[fmt()_3]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_6

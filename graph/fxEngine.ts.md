@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 18"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_12
 ---
 
 # fxEngine.ts
@@ -37,6 +37,7 @@ tags:
 - [[HallKey]] - `contains` [EXTRACTED]
 - [[HallState]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[Heard]] - `imports` [EXTRACTED]
 - [[LOG_1]] - `contains` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -44,6 +45,7 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[QUICK]] - `contains` [EXTRACTED]
+- [[Register]] - `imports` [EXTRACTED]
 - [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomState]] - `contains` [EXTRACTED]
 - [[SPEED_MAX]] - `contains` [EXTRACTED]
@@ -54,12 +56,17 @@ tags:
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[Src]] - `contains` [EXTRACTED]
+- [[VOICE_MAX]] - `contains` [EXTRACTED]
+- [[VOICE_MIN]] - `contains` [EXTRACTED]
+- [[VoiceState]] - `contains` [EXTRACTED]
+- [[VoiceTo]] - `contains` [EXTRACTED]
 - [[WATER_DEFAULT]] - `contains` [EXTRACTED]
 - [[alone()]] - `contains` [EXTRACTED]
+- [[already()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -71,12 +78,14 @@ tags:
 - [[chainKey()]] - `contains` [EXTRACTED]
 - [[context()]] - `contains` [EXTRACTED]
 - [[crossfadeSource()]] - `contains` [EXTRACTED]
+- [[decodes()]] - `contains` [EXTRACTED]
 - [[dropSource()]] - `contains` [EXTRACTED]
 - [[endHold()]] - `contains` [EXTRACTED]
 - [[engineOn()]] - `contains` [EXTRACTED]
 - [[engineSetMode()]] - `contains` [EXTRACTED]
 - [[engineSetReverb()]] - `contains` [EXTRACTED]
 - [[engineSetSpeed()]] - `contains` [EXTRACTED]
+- [[engineSetVoice()]] - `contains` [EXTRACTED]
 - [[eq]] - `contains` [EXTRACTED]
 - [[eqChanged()]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `contains` [EXTRACTED]
@@ -88,6 +97,8 @@ tags:
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
+- [[forceVoice()]] - `contains` [EXTRACTED]
+- [[forced]] - `contains` [EXTRACTED]
 - [[fs()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
@@ -103,12 +114,15 @@ tags:
 - [[graveyard]] - `contains` [EXTRACTED]
 - [[hall]] - `contains` [EXTRACTED]
 - [[hallListeners]] - `contains` [EXTRACTED]
+- [[hearRegister()]] - `imports` [EXTRACTED]
 - [[heard()]] - `contains` [EXTRACTED]
-- [[hold()_1]] - `contains` [EXTRACTED]
+- [[heardBy]] - `contains` [EXTRACTED]
+- [[hold()]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
 - [[impulses]] - `contains` [EXTRACTED]
+- [[keepVoice()]] - `contains` [EXTRACTED]
 - [[last]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lib()]] - `contains` [EXTRACTED]
@@ -120,6 +134,7 @@ tags:
 - [[makeImpulse()]] - `contains` [EXTRACTED]
 - [[modeListeners]] - `contains` [EXTRACTED]
 - [[oldReverb()]] - `contains` [EXTRACTED]
+- [[openSource()]] - `contains` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[prog]] - `contains` [EXTRACTED]
 - [[rampDuck()]] - `contains` [EXTRACTED]
@@ -140,6 +155,7 @@ tags:
 - [[roundSpeed()]] - `contains` [EXTRACTED]
 - [[safeName()]] - `contains` [EXTRACTED]
 - [[scheduleCommit()]] - `contains` [EXTRACTED]
+- [[semisFor()]] - `contains` [EXTRACTED]
 - [[setDepth()]] - `contains` [EXTRACTED]
 - [[setEqBand()]] - `contains` [EXTRACTED]
 - [[setEqKind()]] - `contains` [EXTRACTED]
@@ -152,8 +168,12 @@ tags:
 - [[setMix()]] - `contains` [EXTRACTED]
 - [[setReverbOn()]] - `contains` [EXTRACTED]
 - [[setRoomSize()]] - `contains` [EXTRACTED]
+- [[setVoice()]] - `contains` [EXTRACTED]
+- [[setVoiceSemis()]] - `contains` [EXTRACTED]
 - [[settleRate()]] - `contains` [EXTRACTED]
+- [[shift]] - `contains` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
+- [[songInMemory()]] - `contains` [EXTRACTED]
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
@@ -166,6 +186,14 @@ tags:
 - [[useFxSpeed()]] - `contains` [EXTRACTED]
 - [[useHall()]] - `contains` [EXTRACTED]
 - [[useReverb()]] - `contains` [EXTRACTED]
+- [[useVoice()]] - `contains` [EXTRACTED]
+- [[useVoiceOn()]] - `contains` [EXTRACTED]
+- [[voice]] - `contains` [EXTRACTED]
+- [[voiceListeners]] - `contains` [EXTRACTED]
+- [[voiceRegister.ts]] - `imports_from` [EXTRACTED]
+- [[voiceSnap]] - `contains` [EXTRACTED]
+- [[voiceSource()]] - `contains` [EXTRACTED]
+- [[voiceTold()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_12

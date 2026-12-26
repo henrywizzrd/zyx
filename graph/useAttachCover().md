@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 27"
-location: "L340"
+community: "Community 0"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_0
 ---
 
 # useAttachCover()
@@ -17,4 +17,4 @@ tags:
 - [[getPlaylist()]] - `calls` [EXTRACTED]
 - [[sharedPlaylistCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_0

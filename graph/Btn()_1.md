@@ -1,20 +1,20 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/components/codeui/TopPath.tsx"
 type: "code"
-community: "Community 128"
-location: "L49"
+community: "Community 1"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_1
 ---
 
 # Btn()
 
 ## Connections
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[GlassLab()]] - `calls` [EXTRACTED]
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[TopPath()]] - `calls` [EXTRACTED]
+- [[TopPath.tsx]] - `contains` [EXTRACTED]
+- [[WinFill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_1

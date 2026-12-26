@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 107"
+community: "Community 109"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_109
 ---
 
 # clearListening()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `contains` [EXTRACTED]
-- [[sb()_1]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
 - [[setShowListening()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_109

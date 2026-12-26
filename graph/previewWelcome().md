@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthGate.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 54"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_54
 ---
 
 # previewWelcome()
@@ -15,4 +15,4 @@ tags:
 - [[AdminScreen.tsx]] - `imports` [EXTRACTED]
 - [[AuthGate.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_54

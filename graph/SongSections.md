@@ -1,17 +1,18 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 2"
-location: "L820"
+community: "Community 4"
+location: "L848"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_4
 ---
 
 # SongSections
 
 ## Connections
+- [[CodeSection()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[MomentsSection()]] - `calls` [EXTRACTED]
@@ -23,9 +24,10 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
+- [[isCode()]] - `calls` [EXTRACTED]
 - [[useBuildSteps()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_4

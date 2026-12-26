@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 75"
-location: "L141"
+community: "Community 32"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_32
 ---
 
 # isPlainObject()
@@ -16,4 +16,4 @@ tags:
 - [[merge()]] - `calls` [EXTRACTED]
 - [[migrate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_32

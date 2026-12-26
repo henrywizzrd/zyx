@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/functions/trending-sync/index.ts"
 type: "code"
-community: "Community 84"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_94
 ---
 
 # trending-sync/index.ts
@@ -25,4 +25,4 @@ tags:
 - [[weekStart()]] - `contains` [EXTRACTED]
 - [[ytm()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_94

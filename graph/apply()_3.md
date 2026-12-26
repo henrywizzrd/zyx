@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 7"
+community: "Community 75"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_75
 ---
 
 # apply()
@@ -15,4 +15,4 @@ tags:
 - [[setHaptics()]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_75

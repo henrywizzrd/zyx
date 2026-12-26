@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 33"
+community: "Community 8"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_8
 ---
 
 # crumb()
@@ -19,10 +19,10 @@ tags:
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `contains` [EXTRACTED]
-- [[finish()_2]] - `calls` [EXTRACTED]
+- [[finish()_4]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[lyrics.ts]] - `imports` [EXTRACTED]
 - [[markRender()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_8

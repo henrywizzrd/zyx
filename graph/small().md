@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 17"
-location: "L380"
+community: "Community 6"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_6
 ---
 
 # small()
@@ -15,4 +15,4 @@ tags:
 - [[FrameNowPlaying()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_6

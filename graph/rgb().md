@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 11"
-location: "L40"
+community: "Community 118"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_118
 ---
 
 # rgb()
 
 ## Connections
-- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[RoomPage()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_118

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 55"
+community: "Community 70"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_70
 ---
 
 # phaseAt()
@@ -16,4 +16,4 @@ tags:
 - [[moodAt()]] - `calls` [EXTRACTED]
 - [[tick()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_70

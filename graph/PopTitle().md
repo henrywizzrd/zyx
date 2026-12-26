@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 40"
-location: "L78"
+community: "Community 50"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_50
 ---
 
 # PopTitle()
@@ -33,4 +33,4 @@ tags:
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[renderHead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_50

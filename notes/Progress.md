@@ -1,7 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-26, 15:35)
+## Where it stands (2026-12-26, 20:45)
 
+- `a7d71427` (in-app Lab update, no build): theme **Code** and **Voice**. Not tried on a phone yet. The owner has not asked for a v1.5.1 release; work stays on Lab.
 - v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
 - `lab` is at `49036f21` (version 1.5.1; the code is that of `7e4036a9`): all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51686754523, Android and iOS. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.
 - Then five in-app Lab updates (no build): `3b453e8e` Code lyrics, `9e94b051` version, update time and commit beside the avatar on Home, `b9b9772d` the Code player (`src/screens/CodePlayer.tsx`, `src/components/codePlayer`), which replaces the Code lyrics option, `9f2ff4f2` offline pictures and the offline notice that shrinks after 3 s, and the Code player's rests, music notes (`src/components/codePlayer/notes.ts`) and two-colour time bar. The notes follow the clock, not the beat. Checked in a web preview only: the curved glass runs as a Skia image filter on phones and has not been seen on one. Leaving it writes a `code player: … frames, …% late` line to the log; read it for the Galaxy A51 first.
@@ -37,6 +38,14 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-26 (evening): theme Code and Voice, `a7d71427`
+- Theme Code: style id `code` in `src/theme/skin.ts` (`CODE`, `CODE_SKIN`), its own parts in `src/components/codeui`: `Win` (window, path, square button, dot graph), `MapBackground` + `mapShader` (the moving contour map), `Glyph` (taskbar icons, folder), `HomeWins`, `LibraryWins`, `TopPath`. Other screens branch on `isCode()`. Font Fira Sans as `ZyxLin-*`. Brings the Code player and gives the old one back when it is taken off.
+- The map: 16 s round, 30 fps (Android 20), moves only while music plays, slows to a stop on pause, holds while a page scrolls, still with Reduce Motion or on a phone whose blur was switched off for being slow. The app log says which (`Code background: ...`).
+- Pages without a mock (section lists, genre, notifications, support, updates...) keep their layout on a dimmed map.
+- Voice: `src/player/fxEngine.ts` (Voice section), `src/player/voiceRegister.ts` (guess of the singer, only a hint). Moves the whole song by semitones with the audio library's own pitch correction; needs the song decoded in memory, so songs over 8 minutes are left as they are.
+- Checked: types, both exports, every page in a browser copy of the app, the sound engine in a simulation. To check on phones: how the map runs on the A51, memory with Voice on in the background (iPhone), how Voice sounds, the Library list while dragging.
+- The donation QR codes were scanned with a banking app and work (owner). The promo video is finished.
 
 ### 2026-12-25: v1.5.1 work, on Lab
 - Settings on one page with one Appearance card; Player and Theme pages with drawings; options of a theme are set before Use (`SettingsScreen`, `PlayerLookScreen`, `ThemeStudioScreen`, `LookArt`, `LookShelf`).

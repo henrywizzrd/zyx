@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 145"
+community: "Community 50"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_50
 ---
 
 # PIECES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SleepRuler.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_50

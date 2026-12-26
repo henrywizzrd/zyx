@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 5"
-location: "L45"
+community: "Community 6"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_6
 ---
 
 # MaskedView
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
-- [[BubbleSkin()]] - `calls` [EXTRACTED]
+- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_6

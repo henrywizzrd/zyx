@@ -1,31 +1,33 @@
 ---
 type: community
-members: 18
+members: 20
 ---
 
 # Community 89
 
-**Members:** 18 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[Flake()_1]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_2]] - code - src/components/CardFrame.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[EASE_2]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_2]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[styles_109]] - code - src/components/HomeBento.tsx
+- [[styles_110]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,20 +37,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[CardFrame.tsx]] - degree 32, connects to 10 communities
-- [[CardFrameOverlay()]] - degree 10, connects to 2 communities
-- [[LayeredCard]] - degree 3, connects to 2 communities
-- [[CARD_FRAMES]] - degree 3, connects to 2 communities
-- [[LAYERED_CARDS]] - degree 3, connects to 2 communities
+- [[HomeBento.tsx]] - degree 37, connects to 14 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 12 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[TabTile()]] - degree 9, connects to 5 communities
+- [[RoomIcon()]] - degree 10, connects to 2 communities

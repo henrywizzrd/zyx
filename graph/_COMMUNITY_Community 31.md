@@ -1,57 +1,59 @@
 ---
 type: community
-members: 44
+members: 46
 ---
 
 # Community 31
 
-**Members:** 44 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_3]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_3]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()_2]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[release()]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_65]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[BANKS]] - code - src/screens/SupportScreen.tsx
+- [[BILLS]] - code - src/data/donations.ts
+- [[Bill]] - code - src/data/donations.ts
+- [[Block()]] - code - src/screens/SupportScreen.tsx
+- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[DonorRow()]] - code - src/screens/SupportScreen.tsx
+- [[FILTERS_1]] - code - src/screens/StatementScreen.tsx
+- [[Filter_2]] - code - src/screens/StatementScreen.tsx
+- [[Funding]] - code - src/data/donations.ts
+- [[Goal()]] - code - src/screens/SupportScreen.tsx
+- [[Goals]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SERVER_USD]] - code - src/data/donations.ts
+- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
+- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Way]] - code - src/data/donations.ts
+- [[amount()]] - code - src/screens/StatementScreen.tsx
+- [[build()]] - code - src/data/donations.ts
+- [[count()_2]] - code - src/screens/StatementScreen.tsx
+- [[day()_1]] - code - src/screens/StatementScreen.tsx
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[giftHint()]] - code - src/screens/StatementScreen.tsx
+- [[goals()]] - code - src/data/donations.ts
+- [[iso()]] - code - src/data/donations.ts
+- [[money()]] - code - src/screens/StatementScreen.tsx
+- [[num()]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[ranking()]] - code - src/data/donations.ts
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[ref_assets_support_qr_momo_png]] - concept
+- [[ref_assets_support_qr_tcb_png]] - concept
+- [[ref_assets_support_qr_vcb_png]] - concept
+- [[sb()_7]] - code - src/data/donations.ts
+- [[serverMonth()]] - code - src/data/donations.ts
+- [[shortDay()]] - code - src/screens/SupportScreen.tsx
+- [[styles_69]] - code - src/screens/StatementScreen.tsx
+- [[styles_70]] - code - src/screens/SupportScreen.tsx
+- [[usd()]] - code - src/screens/SupportScreen.tsx
+- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
+- [[wayOf()]] - code - src/data/donations.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,29 +63,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 17]]
+- 23 edges to [[_COMMUNITY_Community 28]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 4]]
 - 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 74, connects to 16 communities
-- [[FireplaceNowPlaying()]] - degree 35, connects to 12 communities
-- [[getLiveRate()]] - degree 14, connects to 6 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
-- [[btn()_3]] - degree 4, connects to 1 community
+- [[SupportScreen.tsx]] - degree 53, connects to 13 communities
+- [[StatementScreen.tsx]] - degree 38, connects to 9 communities
+- [[SupportScreen()]] - degree 19, connects to 6 communities
+- [[StatementScreen()]] - degree 20, connects to 5 communities
+- [[DonorRow()]] - degree 8, connects to 4 communities

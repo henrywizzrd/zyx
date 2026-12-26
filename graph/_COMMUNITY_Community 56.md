@@ -1,43 +1,46 @@
 ---
 type: community
-members: 30
+members: 33
 ---
 
 # Community 56
 
-**Members:** 30 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Rect_1]] - code - src/components/layout.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[componentslayout.ts]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[out()]] - code - src/components/layout.ts
-- [[place()]] - code - src/components/layout.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[withAlpha()]] - code - src/components/FloatingDock.tsx
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[Point_1]] - code - src/components/touchWatch.ts
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()_1]] - code - src/components/touchWatch.ts
+- [[down_1]] - code - src/components/touchWatch.ts
+- [[finish()_3]] - code - src/nav/SwipeBack.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_2]] - code - src/nav/SwipeBack.tsx
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[onUpdate()_2]] - code - src/nav/SwipeBack.tsx
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[since]] - code - src/components/touchWatch.ts
+- [[styles_91]] - code - src/nav/SwipeBack.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,26 +50,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 68]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 54]]
+- 15 edges to [[_COMMUNITY_Community 53]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 34]]
 - 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 134]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[componentslayout.ts]] - degree 47, connects to 12 communities
-- [[FloatingDock()]] - degree 17, connects to 8 communities
-- [[DropPreview.tsx]] - degree 14, connects to 5 communities
-- [[Position]] - degree 7, connects to 4 communities
-- [[useDrag()]] - degree 5, connects to 2 communities
+- [[SwipeBack.tsx]] - degree 59, connects to 24 communities
+- [[touchWatch.ts]] - degree 22, connects to 6 communities
+- [[SwipeBack()]] - degree 15, connects to 4 communities
+- [[FadeLayer()]] - degree 7, connects to 3 communities
+- [[afterWindow()]] - degree 4, connects to 2 communities

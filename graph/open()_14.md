@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 9"
-location: "L76"
+community: "Community 96"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_96
 ---
 
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_96

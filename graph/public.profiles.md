@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/001_init.sql"
 type: "code"
-community: "Community 45"
+community: "Community 48"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_48
 ---
 
 # public.profiles
@@ -50,4 +50,4 @@ tags:
 - [[public.user_by_username()]] - `reads_from` [EXTRACTED]
 - [[public.username_exists()]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_48

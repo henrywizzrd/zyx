@@ -1,44 +1,47 @@
 ---
 type: community
-members: 31
+members: 34
 ---
 
 # Community 54
 
-**Members:** 31 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[LANGUAGES]] - code - src/i18n/strings.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage_1]] - code - src/screens/AuthGate.tsx
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[about.ts]] - code - src/data/about.ts
+- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
+- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
+- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[saveAbout()]] - code - src/data/about.ts
+- [[savedView()]] - code - src/screens/LibraryScreen.tsx
+- [[sb()_9]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[setSort()]] - code - src/screens/LibraryScreen.tsx
+- [[showSection()]] - code - src/screens/LibraryScreen.tsx
+- [[syncSession()]] - code - src/data/auth.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useSession()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,40 +51,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 106]]
+- 19 edges to [[_COMMUNITY_Community 76]]
+- 18 edges to [[_COMMUNITY_Community 70]]
+- 16 edges to [[_COMMUNITY_Community 27]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[types.ts]] - degree 61, connects to 21 communities
-- [[presets.ts]] - degree 17, connects to 9 communities
-- [[Theme]] - degree 18, connects to 5 communities
-- [[strings.ts]] - degree 10, connects to 5 communities
-- [[Palette]] - degree 8, connects to 5 communities
+- [[kvSet()]] - degree 110, connects to 39 communities
+- [[AuthGate.tsx]] - degree 29, connects to 10 communities
+- [[useSession()]] - degree 13, connects to 8 communities
+- [[about.ts]] - degree 23, connects to 7 communities
+- [[AuthGate()]] - degree 15, connects to 5 communities

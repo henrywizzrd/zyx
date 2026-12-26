@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # CreateRoomScreen.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AText]] - `imports` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen()]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[countIn()]] - `contains` [EXTRACTED]
 - [[createRoom()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
+- [[deleteAppFile()]] - `imports` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[saveToApp()]] - `imports` [EXTRACTED]
 - [[setRoomCover()]] - `imports` [EXTRACTED]
-- [[styles_24]] - `contains` [EXTRACTED]
+- [[styles_79]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

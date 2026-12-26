@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 21"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_21
 ---
 
 # readTime()
@@ -15,4 +15,4 @@ tags:
 - [[LyricsViewInner()]] - `contains` [EXTRACTED]
 - [[getLiveRate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_21

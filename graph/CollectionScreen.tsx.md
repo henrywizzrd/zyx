@@ -1,18 +1,22 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_26
 ---
 
 # CollectionScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[BAND_2]] - `imports` [EXTRACTED]
+- [[BAND_END]] - `imports` [EXTRACTED]
+- [[BAND_TOP]] - `imports` [EXTRACTED]
+- [[CODE]] - `imports` [EXTRACTED]
 - [[Collection]] - `imports` [EXTRACTED]
 - [[CollectionPage]] - `imports` [EXTRACTED]
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
@@ -38,6 +42,7 @@ tags:
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PlayContext]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[Playing()]] - `imports` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[Reorderable()]] - `imports` [EXTRACTED]
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
@@ -68,8 +73,12 @@ tags:
 - [[ToonFill()]] - `imports` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
+- [[TopPath()]] - `imports` [EXTRACTED]
+- [[TopPath.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[Translate]] - `imports` [EXTRACTED]
+- [[Win.tsx]] - `imports_from` [EXTRACTED]
+- [[WinFill()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[batchOf()]] - `imports` [EXTRACTED]
 - [[cancelBatch()]] - `imports` [EXTRACTED]
@@ -77,7 +86,7 @@ tags:
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
+- [[deleteAppFile()]] - `imports` [EXTRACTED]
 - [[deletePlaylist()]] - `imports` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[downloadAll()]] - `imports` [EXTRACTED]
@@ -96,10 +105,11 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[importMissing.ts]] - `imports_from` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[isDownloaded()]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
-- [[keep()_1]] - `imports` [EXTRACTED]
+- [[keep()]] - `imports` [EXTRACTED]
 - [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
@@ -114,7 +124,7 @@ tags:
 - [[pickSquareImage()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
-- [[popRow()_1]] - `imports` [EXTRACTED]
+- [[popRow()]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -140,7 +150,7 @@ tags:
 - [[songOrder.ts]] - `imports_from` [EXTRACTED]
 - [[sortSongs()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_47]] - `contains` [EXTRACTED]
+- [[styles_62]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `imports_from` [EXTRACTED]
@@ -167,4 +177,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_26

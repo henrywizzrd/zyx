@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 71"
+community: "Community 62"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_62
 ---
 
 # usePlayerPick()
@@ -35,6 +35,7 @@ tags:
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
+- [[Drift()]] - `calls` [EXTRACTED]
 - [[FadePage()]] - `calls` [EXTRACTED]
 - [[Files]] - `calls` [EXTRACTED]
 - [[FindSongSheet()]] - `calls` [EXTRACTED]
@@ -58,6 +59,7 @@ tags:
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
+- [[MapBackground.tsx]] - `imports` [EXTRACTED]
 - [[MiniLine()]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
@@ -107,4 +109,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_62

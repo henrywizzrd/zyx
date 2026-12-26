@@ -1,82 +1,74 @@
 ---
 type: community
-members: 69
+members: 61
 ---
 
 # Community 16
 
-**Members:** 69 nodes
+**Members:** 61 nodes
 
 ## Members
-- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
-- [[BR]] - code - src/components/codePlayer/write.ts
-- [[C]] - code - src/components/codePlayer/write.ts
-- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
-- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeRow]] - code - src/components/codePlayer/write.ts
-- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
-- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
-- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
-- [[Line]] - code - src/components/codePlayer/write.ts
-- [[Part]] - code - src/components/codePlayer/write.ts
-- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SPREAD]] - code - src/components/codePlayer/crt.ts
-- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SceneAt]] - code - src/components/codePlayer/sceneMath.ts
-- [[Token]] - code - src/components/codePlayer/write.ts
-- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[c()]] - code - src/components/codePlayer/write.ts
-- [[call()_1]] - code - src/components/codePlayer/write.ts
-- [[camel()]] - code - src/components/codePlayer/write.ts
-- [[cell()_4]] - code - src/components/codePlayer/write.ts
-- [[cells()]] - code - src/components/codePlayer/write.ts
-- [[close()_2]] - code - src/components/codePlayer/write.ts
-- [[crt.ts]] - code - src/components/codePlayer/crt.ts
-- [[crtShader()]] - code - src/components/codePlayer/crt.ts
-- [[cut()]] - code - src/components/codePlayer/write.ts
-- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[drop()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ease()]] - code - src/components/codePlayer/sceneMath.ts
-- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[end()]] - code - src/components/codePlayer/write.ts
-- [[fade()_1]] - code - src/components/codePlayer/sceneMath.ts
-- [[field()]] - code - src/components/codePlayer/write.ts
-- [[flash()]] - code - src/components/codePlayer/sceneMath.ts
-- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[galaxyUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[hitAt()]] - code - src/components/codePlayer/sceneMath.ts
-- [[made]] - code - src/components/codePlayer/sceneShaders.ts
-- [[nameOf()_1]] - code - src/components/codePlayer/write.ts
-- [[pairs()]] - code - src/components/codePlayer/write.ts
-- [[picture()_1]] - code - src/components/codePlayer/CodeStage.tsx
-- [[rnd()_1]] - code - src/components/codePlayer/sceneMath.ts
-- [[row()_5]] - code - src/components/codePlayer/write.ts
-- [[row()_6]] - code - src/components/codePlayer/write.ts
-- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[sceneMath.ts]] - code - src/components/codePlayer/sceneMath.ts
-- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
-- [[shake()]] - code - src/components/codePlayer/sceneMath.ts
-- [[sinceHit()]] - code - src/components/codePlayer/sceneMath.ts
-- [[split()]] - code - src/components/codePlayer/write.ts
-- [[strip()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[time()]] - code - src/components/codePlayer/write.ts
-- [[typing()]] - code - src/components/codePlayer/write.ts
-- [[up()]] - code - src/components/codePlayer/write.ts
-- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[waveUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[waves()]] - code - src/components/codePlayer/sceneMath.ts
-- [[wordsOf()]] - code - src/components/codePlayer/write.ts
-- [[write.ts]] - code - src/components/codePlayer/write.ts
-- [[writeCode()]] - code - src/components/codePlayer/write.ts
-- [[writeInfo()]] - code - src/components/codePlayer/write.ts
+- [[dot-art()]] - code - src/components/codeui/LibraryWins.tsx
+- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
+- [[CellInfo]] - code - src/components/codeui/LibraryWins.tsx
+- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
+- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
+- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
+- [[Filter]] - code - src/screens/LibraryScreen.tsx
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[Item_3]] - code - src/screens/LibraryScreen.tsx
+- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
+- [[MaskedView_3]] - code - src/screens/LibraryScreen.tsx
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
+- [[PickedImage]] - code - src/data/profile.ts
+- [[Sort]] - code - src/screens/LibraryScreen.tsx
+- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
+- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()_1]] - code - src/components/CoverCropper.tsx
+- [[chip2()]] - code - src/screens/LibraryScreen.tsx
+- [[cover()_2]] - code - src/screens/HomeScreen.tsx
+- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
+- [[day()]] - code - src/components/codeui/LibraryWins.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[end()_1]] - code - src/components/CoverCropper.tsx
+- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
+- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[inWindow()]] - code - src/screens/LibraryScreen.tsx
+- [[lum()_1]] - code - src/screens/LibraryScreen.tsx
+- [[matches()]] - code - src/screens/LibraryScreen.tsx
+- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[open()_2]] - code - src/screens/LibraryScreen.tsx
+- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
+- [[openMyQr()]] - code - src/components/QrSheet.tsx
+- [[popRow()]] - code - src/theme/pop.ts
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
+- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[settle()]] - code - src/components/CoverCropper.tsx
+- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
+- [[side()]] - code - src/screens/LibraryScreen.tsx
+- [[styles_42]] - code - src/screens/LibraryScreen.tsx
+- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[tap()_1]] - code - src/screens/LibraryScreen.tsx
+- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
+- [[whenPlayed()]] - code - src/components/codeui/LibraryWins.tsx
+- [[withAlpha()_2]] - code - src/screens/LibraryScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,21 +78,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 50 edges to [[_COMMUNITY_Community 1]]
+- 42 edges to [[_COMMUNITY_Community 0]]
+- 34 edges to [[_COMMUNITY_Community 2]]
+- 27 edges to [[_COMMUNITY_Community 4]]
+- 17 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 137]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 46, connects to 11 communities
-- [[CodeStage()]] - degree 11, connects to 3 communities
-- [[write.ts]] - degree 22, connects to 1 community
-- [[sceneShaders.ts]] - degree 12, connects to 1 community
-- [[Scene()]] - degree 11, connects to 1 community
+- [[LibraryScreen.tsx]] - degree 202, connects to 45 communities
+- [[LibraryScreen()]] - degree 99, connects to 26 communities
+- [[MyPlaylists()]] - degree 17, connects to 8 communities
+- [[CoverCropper()]] - degree 17, connects to 7 communities
+- [[renderItems()]] - degree 19, connects to 5 communities

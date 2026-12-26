@@ -1,26 +1,18 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 8"
-location: "L169"
+community: "Community 83"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_83
 ---
 
 # row()
 
 ## Connections
-- [[Image()]] - `calls` [EXTRACTED]
-- [[NotificationsScreen()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[followBack()]] - `calls` [EXTRACTED]
-- [[join()_1]] - `calls` [EXTRACTED]
-- [[mono()_1]] - `calls` [EXTRACTED]
-- [[pill()_1]] - `calls` [EXTRACTED]
-- [[sentence()]] - `calls` [EXTRACTED]
-- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_83

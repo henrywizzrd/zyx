@@ -1,71 +1,66 @@
 ---
 type: community
-members: 58
+members: 53
 ---
 
 # Community 23
 
-**Members:** 58 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[ContextKind]] - code - src/data/db.ts
-- [[DB]] - code - src/data/db.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[Listener]] - code - src/data/db.ts
-- [[LocalPlaylist]] - code - src/data/db.ts
-- [[MuseumContext]] - code - src/data/db.ts
-- [[MuseumDay]] - code - src/data/db.ts
-- [[SavedItem]] - code - src/data/db.ts
-- [[SavedKind]] - code - src/data/db.ts
-- [[TrackRow]] - code - src/data/db.ts
-- [[addToPlaylist()]] - code - src/data/db.ts
-- [[addToPlaylistAt()]] - code - src/data/db.ts
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[changed()]] - code - src/data/db.ts
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[create()]] - code - src/screens/HomeScreen.tsx
-- [[createPlaylist()]] - code - src/data/db.ts
-- [[db.ts]] - code - src/data/db.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[deletePlaylist()]] - code - src/data/db.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[getArtistListening()]] - code - src/data/db.ts
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getHoursThisMonth()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getListenStats()]] - code - src/data/db.ts
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumDay()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[getPlayHistory()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[historyCount()]] - code - src/data/db.ts
-- [[isLibraryEmpty()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[listeners_3]] - code - src/data/db.ts
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[newId()]] - code - src/data/db.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[open()_5]] - code - src/data/db.ts
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[recordPlay()]] - code - src/data/db.ts
-- [[ref_expo_sqlite]] - concept
-- [[removeFromPlaylist()]] - code - src/data/db.ts
-- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
-- [[renamePlaylist()]] - code - src/data/db.ts
-- [[reorderLiked()]] - code - src/data/db.ts
-- [[reorderPlaylist()]] - code - src/data/db.ts
-- [[rowToTrack()]] - code - src/data/db.ts
-- [[safe()]] - code - src/data/db.ts
-- [[saveTrack()]] - code - src/data/db.ts
-- [[setDownload()]] - code - src/data/db.ts
-- [[setLiked()]] - code - src/data/db.ts
-- [[setPlaylistDescription()]] - code - src/data/db.ts
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[ArtistPage]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_4]] - code - src/music/ytmusic.ts
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[browse()_1]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[count()_1]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,66 +70,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 2]]
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 19]]
-- 16 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 11 edges to [[_COMMUNITY_Community 25]]
-- 10 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 73]]
-- 9 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 8 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 152]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 138]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[db.ts]] - degree 164, connects to 54 communities
-- [[safe()]] - degree 48, connects to 14 communities
-- [[getPlaylists()]] - degree 28, connects to 12 communities
-- [[createPlaylist()]] - degree 13, connects to 6 communities
-- [[changed()]] - degree 18, connects to 5 communities
+- [[ytmusic.ts]] - degree 88, connects to 17 communities
+- [[searchPlaylists()]] - degree 7, connects to 2 communities
+- [[getBrowseSession()]] - degree 14, connects to 1 community
+- [[searchMusic()]] - degree 7, connects to 1 community
+- [[browse()_1]] - degree 6, connects to 1 community

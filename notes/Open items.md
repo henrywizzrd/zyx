@@ -1,11 +1,12 @@
 # Open items
 
+- Theme Code and Voice (`a7d71427`): owner's test on his phones.
+- Voice decodes the whole song (about 80 to 100 MB). A pitch control for streamed songs needs a native build.
 - v1.5.0: publish the draft (owner). Then watch Sentry for the audio library crash.
 - Expo update quota: move stable's updates to our own server like Lab, or upgrade. Undecided.
 - iPhone: one stall of about 1.3 s on the first hold of the player picker after an install. Cause unknown.
 - Bring `dd78de5d`, `dd77afc9` and `211531cd` to `lab`.
 - Supabase is on Pro since 2026-12-26. To confirm: the billing date (the app assumes the 26th).
-- Techcombank and MoMo QR codes: payload equals the owner's originals, but not scanned with a banking app yet.
 - Next native build: a "save QR to photos" button (needs `NSPhotoLibraryAddUsageDescription`).
 - Stable needs the 402 sign-in fix (`authFetch`, `c21305cf`).
 - Cause of the 2026-12-19 Supabase outage is unknown.

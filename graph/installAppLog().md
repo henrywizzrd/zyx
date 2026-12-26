@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 44"
+community: "Community 45"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_45
 ---
 
 # installAppLog()
@@ -17,12 +17,12 @@ tags:
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[cacheSet()]] - `calls` [EXTRACTED]
 - [[flushLog()]] - `calls` [EXTRACTED]
-- [[fmtTime()_1]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
+- [[fmtTime()]] - `calls` [EXTRACTED]
+- [[load()_5]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[loop()_1]] - `contains` [EXTRACTED]
+- [[loop()]] - `contains` [EXTRACTED]
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 - [[startRaf()]] - `contains` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_45

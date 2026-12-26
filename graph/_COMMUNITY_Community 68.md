@@ -1,38 +1,40 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 68
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[Edge]] - code - src/theme/types.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Rect_3]] - code - src/components/useDraggable.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[finish()_5]] - code - src/components/useDraggable.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[pick()_6]] - code - src/components/useDraggable.ts
-- [[reset()_1]] - code - src/components/useDraggable.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_10]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_100]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,22 +44,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 56]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 134]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 12 communities
-- [[MiniAnchor]] - degree 8, connects to 5 communities
-- [[useDraggable()]] - degree 21, connects to 4 communities
-- [[Edge]] - degree 4, connects to 3 communities
-- [[dockCell()]] - degree 6, connects to 2 communities
+- [[LyricsView.tsx]] - degree 53, connects to 20 communities
+- [[LyricsViewInner()]] - degree 23, connects to 7 communities
+- [[playClock]] - degree 8, connects to 7 communities
+- [[KText]] - degree 3, connects to 1 community

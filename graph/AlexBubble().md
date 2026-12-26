@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 2"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_2
 ---
 
 # AlexBubble()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
-- [[Count()_2]] - `calls` [EXTRACTED]
+- [[Count()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -22,8 +22,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Zzz()]] - `calls` [EXTRACTED]
 - [[cookiePath()]] - `calls` [EXTRACTED]
-- [[open()_6]] - `contains` [EXTRACTED]
-- [[play()]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
+- [[play()_3]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 - [[useBubbleSkin()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 17"
-location: "L54"
+community: "Community 6"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_6
 ---
 
 # fmt()
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
-- [[TimeText]] - `calls` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Timeline]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_6

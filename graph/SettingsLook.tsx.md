@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 95"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_95
 ---
 
 # SettingsLook.tsx
@@ -22,7 +22,7 @@ tags:
 - [[LookCard()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `contains` [EXTRACTED]
-- [[Row()_1]] - `imports` [EXTRACTED]
+- [[Row()_6]] - `imports` [EXTRACTED]
 - [[SEASONAL_ICONS]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -35,10 +35,14 @@ tags:
 - [[ThemeT]] - `contains` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[WORD_PREVIEWS]] - `imports` [EXTRACTED]
+- [[Win.tsx]] - `imports_from` [EXTRACTED]
+- [[WinBar()]] - `imports` [EXTRACTED]
+- [[WinFill()]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 - [[appIconsAvailable()]] - `imports` [EXTRACTED]
 - [[currentAppIcon()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isCode()]] - `imports` [EXTRACTED]
 - [[lookOf()]] - `imports` [EXTRACTED]
 - [[lookOfTheme()]] - `imports` [EXTRACTED]
 - [[lookSkin()]] - `contains` [EXTRACTED]
@@ -49,10 +53,11 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_1]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[styles_112]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_95

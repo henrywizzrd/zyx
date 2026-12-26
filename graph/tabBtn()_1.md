@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 0"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_0
 ---
 
 # tabBtn()
@@ -16,4 +16,4 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_0

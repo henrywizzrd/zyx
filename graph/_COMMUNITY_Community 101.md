@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[Drift()]] - code - src/components/codeui/MapBackground.tsx
+- [[MAP_SECONDS]] - code - src/components/codeui/mapShader.ts
+- [[MapBackground()]] - code - src/components/codeui/MapBackground.tsx
+- [[MapBackground.tsx]] - code - src/components/codeui/MapBackground.tsx
+- [[Stage]] - code - src/components/playerStage.ts
+- [[clock_1]] - code - src/components/codeui/MapBackground.tsx
+- [[listeners_1]] - code - src/components/playerStage.ts
+- [[mapShader()]] - code - src/components/codeui/mapShader.ts
+- [[mapShader.ts]] - code - src/components/codeui/mapShader.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[ref_assets_code_map_png]] - concept
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subscribe()]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +33,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[MapBackground.tsx]] - degree 21, connects to 9 communities
+- [[useAmbientOff()]] - degree 8, connects to 3 communities
+- [[playerStage.ts]] - degree 11, connects to 2 communities
+- [[MapBackground()]] - degree 6, connects to 2 communities
+- [[Drift()]] - degree 4, connects to 1 community

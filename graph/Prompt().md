@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 71"
+community: "Community 62"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_62
 ---
 
 # Prompt()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CodePlayer.tsx]] - `contains` [EXTRACTED]
 - [[D()]] - `indirect_call` [INFERRED]
-- [[Mono()]] - `calls` [EXTRACTED]
+- [[Mono()_1]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_62

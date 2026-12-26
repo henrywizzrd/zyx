@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 15"
-location: "L406"
+community: "Community 14"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_14
 ---
 
 # cell()
 
 ## Connections
-- [[Cell()_2]] - `calls` [EXTRACTED]
-- [[Reorderable()]] - `contains` [EXTRACTED]
+- [[cells()]] - `calls` [EXTRACTED]
+- [[write.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_14

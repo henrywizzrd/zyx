@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 165
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[pick()_3]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,14 +16,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_165
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-
-## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_3]] - degree 2, connects to 1 community
-- [[rename()]] - degree 2, connects to 1 community

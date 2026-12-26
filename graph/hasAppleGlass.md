@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 2"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_2
 ---
 
 # hasAppleGlass
@@ -15,4 +15,4 @@ tags:
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_2

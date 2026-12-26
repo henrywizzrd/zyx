@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 33"
+community: "Community 66"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_66
 ---
 
 # fromItem()
@@ -16,4 +16,4 @@ tags:
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 - [[parseLrc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_66

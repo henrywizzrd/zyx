@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverGradient.ts"
+source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 130"
-location: "L8"
+community: "Community 38"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_38
 ---
 
 # Rgb
 
 ## Connections
-- [[coverGradient.ts]] - `contains` [EXTRACTED]
+- [[smokeTones.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_38

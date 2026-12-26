@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/CreateRoomPopup.tsx"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 127"
-location: "L63"
+community: "Community 102"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_102
 ---
 
 # toggle()
 
 ## Connections
-- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[GenresStep()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
+- [[onEnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_102

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 86"
-location: "L94"
+community: "Community 25"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_25
 ---
 
 # ActionSheetProvider()
@@ -21,8 +21,8 @@ tags:
 - [[headerOf()]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[onCardLayout()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_3]] - `contains` [EXTRACTED]
-- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[onDeactivate()_1]] - `contains` [EXTRACTED]
+- [[onUpdate()_1]] - `contains` [EXTRACTED]
 - [[quick()_1]] - `contains` [EXTRACTED]
 - [[renderBody()]] - `contains` [EXTRACTED]
 - [[renderHead()]] - `contains` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_25

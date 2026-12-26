@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 6"
+community: "Community 37"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_37
 ---
 
 # hapticTick()
@@ -58,8 +58,8 @@ tags:
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 - [[put()_1]] - `indirect_call` [INFERRED]
-- [[seg()_4]] - `calls` [EXTRACTED]
-- [[set()_6]] - `indirect_call` [INFERRED]
-- [[toggle()_3]] - `calls` [EXTRACTED]
+- [[seg()_2]] - `calls` [EXTRACTED]
+- [[set()_5]] - `indirect_call` [INFERRED]
+- [[toggle()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_37

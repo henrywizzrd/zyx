@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 65"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_65
 ---
 
 # PlayerTransition.tsx
@@ -49,7 +49,7 @@ tags:
 - [[PlayerTransition()]] - `contains` [EXTRACTED]
 - [[Rect_2]] - `contains` [EXTRACTED]
 - [[RestingPlayer()]] - `contains` [EXTRACTED]
-- [[SPRING_5]] - `contains` [EXTRACTED]
+- [[SPRING_6]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -66,7 +66,7 @@ tags:
 - [[hapticSnap()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[lightOpen.ts]] - `imports_from` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[playerOrigin]] - `contains` [EXTRACTED]
 - [[playerProgress]] - `contains` [EXTRACTED]
 - [[playerShotHide]] - `contains` [EXTRACTED]
@@ -77,7 +77,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_78]] - `contains` [EXTRACTED]
+- [[styles_99]] - `contains` [EXTRACTED]
 - [[usePlayerActive()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `contains` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vinylArt]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_65

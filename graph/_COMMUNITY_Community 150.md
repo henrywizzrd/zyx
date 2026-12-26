@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 150
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
+- [[STAMP_1]] - code - src/components/LabStamp.tsx
+- [[Stamp]] - code - src/components/LabStamp.tsx
+- [[styles_41]] - code - src/components/LabStamp.tsx
+- [[two()]] - code - src/components/LabStamp.tsx
+- [[when()]] - code - src/components/LabStamp.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[LabStamp.tsx]] - degree 16, connects to 8 communities
+- [[when()]] - degree 3, connects to 1 community

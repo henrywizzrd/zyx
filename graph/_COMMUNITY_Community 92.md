@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 92
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()_1]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_13]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_9]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()_3]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[dot-copyFromChannel()]] - code - src/player/voiceRegister.ts
+- [[Heard]] - code - src/player/voiceRegister.ts
+- [[Pcm]] - code - src/player/voiceRegister.ts
+- [[Register]] - code - src/player/voiceRegister.ts
+- [[already()]] - code - src/player/fxEngine.ts
+- [[apply()_4]] - code - src/player/fxEngine.ts
+- [[cents()]] - code - src/player/fxEngine.ts
+- [[forceVoice()]] - code - src/player/fxEngine.ts
+- [[hearRegister()]] - code - src/player/voiceRegister.ts
+- [[keepVoice()]] - code - src/player/fxEngine.ts
+- [[raw()]] - code - src/player/fxEngine.ts
+- [[rest()]] - code - src/player/voiceRegister.ts
+- [[semisFor()]] - code - src/player/fxEngine.ts
+- [[setVoice()]] - code - src/player/fxEngine.ts
+- [[setVoiceSemis()]] - code - src/player/fxEngine.ts
+- [[songInMemory()]] - code - src/player/fxEngine.ts
+- [[stopNode()_1]] - code - src/player/fxEngine.ts
+- [[voiceRegister.ts]] - code - src/player/voiceRegister.ts
+- [[voiceSource()]] - code - src/player/fxEngine.ts
+- [[voiceTold()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[setVoice()]] - degree 8, connects to 4 communities
+- [[setVoiceSemis()]] - degree 5, connects to 3 communities
+- [[forceVoice()]] - degree 4, connects to 3 communities
+- [[songInMemory()]] - degree 8, connects to 2 communities
+- [[voiceSource()]] - degree 7, connects to 2 communities

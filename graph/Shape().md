@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 8"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_8
 ---
 
 # Shape()
@@ -18,4 +18,4 @@ tags:
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[VectorIcon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_8

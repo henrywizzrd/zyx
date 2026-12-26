@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 70"
-location: "L29"
+community: "Community 110"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_110
 ---
 
 # ImageBg()
@@ -17,4 +17,4 @@ tags:
 - [[ToonBackground()]] - `calls` [EXTRACTED]
 - [[ref_expo_image]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_110

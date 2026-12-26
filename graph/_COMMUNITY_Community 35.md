@@ -1,55 +1,57 @@
 ---
 type: community
-members: 42
+members: 44
 ---
 
 # Community 35
 
-**Members:** 42 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[finish()_3]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_6]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[styles_67]] - code - src/screens/onboarding/Flow.tsx
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CAPACITY]] - code - src/data/collection.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[Place]] - code - src/data/collection.ts
+- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[getCollection()_1]] - code - src/data/collection.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_1]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_2]] - code - src/data/collection.ts
+- [[songOf()]] - code - src/data/collection.ts
+- [[styles_72]] - code - src/screens/MyCollectionScreen.tsx
+- [[subs_16]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
+- [[trackOf()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,31 +61,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 28]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 55]]
-- 11 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 18 edges to [[_COMMUNITY_Community 79]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 37]]
+- 11 edges to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 11 communities
-- [[AuthGate.tsx]] - degree 29, connects to 8 communities
-- [[about.ts]] - degree 23, connects to 7 communities
-- [[AuthScreen()]] - degree 34, connects to 6 communities
-- [[AboutFlow()]] - degree 23, connects to 5 communities
+- [[MyCollectionScreen.tsx]] - degree 83, connects to 29 communities
+- [[MyCollectionScreen()]] - degree 30, connects to 12 communities
+- [[collection.ts]] - degree 36, connects to 8 communities
+- [[LibrarySheet()]] - degree 18, connects to 7 communities
+- [[ListPopup()]] - degree 15, connects to 6 communities

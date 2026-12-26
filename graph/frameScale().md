@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 65"
+community: "Community 77"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_77
 ---
 
 # frameScale()
@@ -18,4 +18,4 @@ tags:
 - [[frames.ts]] - `contains` [EXTRACTED]
 - [[isPremiumFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_77

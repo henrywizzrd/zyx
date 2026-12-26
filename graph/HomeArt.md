@@ -1,24 +1,23 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 24"
-location: "L31"
+community: "Community 95"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_95
 ---
 
 # HomeArt
 
 ## Connections
+- [[CodeArt()]] - `calls` [EXTRACTED]
 - [[LookArt.tsx]] - `contains` [EXTRACTED]
 - [[LookCard()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
+- [[StyleArt()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[isLightBg()]] - `calls` [EXTRACTED]
-- [[paint()]] - `calls` [EXTRACTED]
-- [[themeWith()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_95

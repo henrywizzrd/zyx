@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 71"
+community: "Community 62"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_62
 ---
 
 # CodeNowPlaying()
@@ -17,7 +17,7 @@ tags:
 - [[CodeStage()]] - `calls` [EXTRACTED]
 - [[Files]] - `calls` [EXTRACTED]
 - [[LookBody]] - `calls` [EXTRACTED]
-- [[Mono()]] - `calls` [EXTRACTED]
+- [[Mono()_1]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 - [[partAt()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[writeCode()]] - `calls` [EXTRACTED]
 - [[writeInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_62

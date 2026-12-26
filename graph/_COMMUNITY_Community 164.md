@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 164
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[squish()]] - code - src/components/ZyxDock.tsx
+- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +16,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_164
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-
-## Top bridge nodes
-- [[squish()]] - degree 3, connects to 1 community

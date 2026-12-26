@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 40"
-location: "L88"
+community: "Community 50"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_50
 ---
 
 # PopButtons()
@@ -33,7 +33,7 @@ tags:
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
-- [[one()_1]] - `contains` [EXTRACTED]
+- [[one()]] - `contains` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_50

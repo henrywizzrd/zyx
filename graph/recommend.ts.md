@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 100"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_22
 ---
 
 # recommend.ts
@@ -39,4 +39,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_22

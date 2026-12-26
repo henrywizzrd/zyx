@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/streak.ts"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 25"
-location: "L49"
+community: "Community 2"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_2
 ---
 
 # subs
 
 ## Connections
-- [[streak.ts]] - `contains` [EXTRACTED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_2

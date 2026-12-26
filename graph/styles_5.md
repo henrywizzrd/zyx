@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SettingsScreen.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
 community: "Community 0"
-location: "L297"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

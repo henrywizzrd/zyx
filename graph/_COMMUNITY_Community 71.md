@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 71
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Caret()]] - code - src/screens/CodePlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[CodeNowPlaying()]] - code - src/screens/CodePlayer.tsx
-- [[CodePlayer.tsx]] - code - src/screens/CodePlayer.tsx
-- [[EASE_1]] - code - src/screens/CodePlayer.tsx
-- [[FX_NAME]] - code - src/screens/CodePlayer.tsx
-- [[Files]] - code - src/screens/CodePlayer.tsx
-- [[MiniLine()]] - code - src/components/AppleDock.tsx
-- [[Mono()]] - code - src/screens/CodePlayer.tsx
-- [[Prompt()]] - code - src/screens/CodePlayer.tsx
-- [[TabId_1]] - code - src/screens/CodePlayer.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[Terminal()]] - code - src/screens/CodePlayer.tsx
-- [[TimeBar()]] - code - src/screens/CodePlayer.tsx
-- [[cmd()]] - code - src/screens/CodePlayer.tsx
-- [[get()_1]] - code - src/player/PlayerProvider.tsx
-- [[mm()]] - code - src/screens/CodePlayer.tsx
-- [[partAt()]] - code - src/components/codePlayer/write.ts
-- [[read()_2]] - code - src/screens/CodePlayer.tsx
-- [[styles_95]] - code - src/screens/CodePlayer.tsx
-- [[usePlayerActive()]] - code - src/components/PlayerTransition.tsx
-- [[usePlayerPick()]] - code - src/player/PlayerProvider.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[MARK()_1]] - code - src/data/backup.ts
+- [[RETRY]] - code - src/data/backup.ts
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_11]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,48 +44,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 17]]
-- 15 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 13 edges to [[_COMMUNITY_Community 14]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 53]]
 - 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 125]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[usePlayerPick()]] - degree 94, connects to 30 communities
-- [[CodePlayer.tsx]] - degree 55, connects to 16 communities
-- [[useProgress()]] - degree 19, connects to 7 communities
-- [[Terminal()]] - degree 16, connects to 7 communities
-- [[CloseZone()]] - degree 17, connects to 6 communities
+- [[cacheGet()]] - degree 36, connects to 14 communities
+- [[cacheSet()]] - degree 28, connects to 12 communities
+- [[backup.ts]] - degree 29, connects to 7 communities
+- [[artistRefKey()]] - degree 8, connects to 5 communities
+- [[findArtist()]] - degree 12, connects to 4 communities

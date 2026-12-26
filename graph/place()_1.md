@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AvatarFrame.tsx"
+source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 65"
-location: "L24"
+community: "Community 25"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_25
 ---
 
 # place()
 
 ## Connections
-- [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
-- [[FrameFx()]] - `calls` [EXTRACTED]
+- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[LibraryViewBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_25

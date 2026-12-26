@@ -2,7 +2,7 @@
 source_file: "src/components/search/SearchRail.tsx"
 type: "code"
 community: "Community 1"
-location: "L12"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,6 +19,7 @@ tags:
 - [[Shelf()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[isCode()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

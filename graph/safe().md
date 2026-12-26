@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 23"
+community: "Community 11"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_11
 ---
 
 # safe()
@@ -25,6 +25,7 @@ tags:
 - [[getDownloadedTracks()]] - `calls` [EXTRACTED]
 - [[getDownloads()]] - `calls` [EXTRACTED]
 - [[getHoursThisMonth()]] - `calls` [EXTRACTED]
+- [[getLastPlayed()]] - `calls` [EXTRACTED]
 - [[getLikedIds()]] - `calls` [EXTRACTED]
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
 - [[getListenStats()]] - `calls` [EXTRACTED]
@@ -61,4 +62,4 @@ tags:
 - [[setSaved()]] - `calls` [EXTRACTED]
 - [[wrapReady()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_11

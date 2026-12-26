@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 86
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[PopGrab()]] - code - src/components/kit/Popup.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_3]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_3]] - code - src/components/ActionSheet.tsx
-- [[playlistHas()]] - code - src/data/db.ts
-- [[renderBody()]] - code - src/components/ActionSheet.tsx
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_4]] - code - src/player/sleepTimer.ts
+- [[subs_30]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,37 +37,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 67]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 14 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[toastBridge.ts]] - degree 17, connects to 12 communities
-- [[ActionSheetProvider()]] - degree 24, connects to 8 communities
-- [[renderBody()]] - degree 17, connects to 8 communities
-- [[InputBody()]] - degree 7, connects to 4 communities
-- [[useDownloads()]] - degree 6, connects to 4 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[useSleepTimerSheet()]] - degree 14, connects to 5 communities
+- [[cancelSleepTimer()]] - degree 8, connects to 2 communities
+- [[SleepBadge()]] - degree 7, connects to 2 communities

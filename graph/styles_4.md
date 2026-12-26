@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/kit/Img.tsx"
 type: "code"
 community: "Community 0"
-location: "L186"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[Img.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

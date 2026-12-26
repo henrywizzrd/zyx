@@ -1,51 +1,56 @@
 ---
 type: community
-members: 38
+members: 43
 ---
 
 # Community 38
 
-**Members:** 38 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[PreviewState]] - code - src/music/previewPlayer.ts
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[playPreview()]] - code - src/music/previewPlayer.ts
-- [[previewPlayer.ts]] - code - src/music/previewPlayer.ts
-- [[ref_expo_audio]] - concept
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[startFade()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[stopPreview()]] - code - src/music/previewPlayer.ts
-- [[togglePreview()]] - code - src/music/previewPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[CartoonBg]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Rgb]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[hex()]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[types.ts]] - code - src/theme/types.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,14 +60,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 26 edges to [[_COMMUNITY_Community 24]]
+- 22 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 35, connects to 3 communities
-- [[previewPlayer.ts]] - degree 10, connects to 3 communities
-- [[playPreview()]] - degree 5, connects to 1 community
+- [[types.ts]] - degree 62, connects to 17 communities
+- [[presets.ts]] - degree 17, connects to 7 communities
+- [[strings.ts]] - degree 10, connects to 5 communities
+- [[Theme]] - degree 18, connects to 4 communities
+- [[smokeTones.ts]] - degree 16, connects to 4 communities

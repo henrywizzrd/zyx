@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 100
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[GENRE_QUERY]] - code - src/music/recommend.ts
-- [[Song]] - code - src/music/ytmusic.ts
-- [[SuggestReason]] - code - src/music/recommend.ts
-- [[Suggestion]] - code - src/music/recommend.ts
-- [[VERSION_GENRES]] - code - src/music/recommend.ts
-- [[artistKey()]] - code - src/music/recommend.ts
-- [[genreCache]] - code - src/music/recommend.ts
-- [[genreQuery()]] - code - src/music/recommend.ts
-- [[genreSongs()]] - code - src/music/recommend.ts
-- [[getTaste()]] - code - src/data/db.ts
-- [[noteListen()]] - code - src/music/recommend.ts
-- [[radioCache]] - code - src/music/recommend.ts
-- [[recommend.ts]] - code - src/music/recommend.ts
-- [[sessionArtistSkips]] - code - src/music/recommend.ts
-- [[sessionPlayed]] - code - src/music/recommend.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[Chip()]] - code - src/screens/AdminScreen.tsx
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[Dot()]] - code - src/screens/AdminScreen.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[Status]] - code - src/screens/AdminScreen.tsx
+- [[ago()_1]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[popEdge()]] - code - src/theme/pop.ts
+- [[sb()_1]] - code - src/screens/AdminScreen.tsx
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_27]] - code - src/screens/AdminScreen.tsx
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +34,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 32]]
+- 12 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 52]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[recommend.ts]] - degree 26, connects to 9 communities
-- [[Song]] - degree 6, connects to 4 communities
-- [[suggestNext()]] - degree 8, connects to 3 communities
-- [[getTaste()]] - degree 5, connects to 1 community
-- [[genreSongs()]] - degree 4, connects to 1 community
+- [[AdminScreen.tsx]] - degree 42, connects to 14 communities
+- [[popEdge()]] - degree 16, connects to 6 communities
+- [[AdminScreen()]] - degree 16, connects to 5 communities
+- [[AdminDeviceScreen()]] - degree 15, connects to 4 communities
+- [[sb()_1]] - degree 7, connects to 2 communities

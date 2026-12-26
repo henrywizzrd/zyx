@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 47
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Active]] - code - src/data/rooms.ts
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPrivacy]] - code - src/data/rooms.ts
-- [[Status_2]] - code - src/data/rooms.ts
-- [[activeSubs]] - code - src/data/rooms.ts
-- [[createRoom()]] - code - src/data/rooms.ts
-- [[endLive()]] - code - src/data/rooms.ts
-- [[entries]] - code - src/data/rooms.ts
-- [[entry()]] - code - src/data/rooms.ts
-- [[getActiveRoom()]] - code - src/data/rooms.ts
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[joinRoomByCode()]] - code - src/data/rooms.ts
-- [[learnClock()]] - code - src/data/rooms.ts
-- [[leaveRoom()]] - code - src/data/rooms.ts
-- [[listPublicRooms()]] - code - src/data/rooms.ts
-- [[loadMembers()]] - code - src/data/rooms.ts
-- [[notify()_1]] - code - src/data/rooms.ts
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[open()_8]] - code - src/data/rooms.ts
-- [[release()_2]] - code - src/data/rooms.ts
-- [[roomEnded()]] - code - src/data/rooms.ts
-- [[rooms.ts]] - code - src/data/rooms.ts
-- [[sb()_7]] - code - src/data/rooms.ts
-- [[send()_3]] - code - src/components/RoomPopups.tsx
-- [[send()_4]] - code - src/screens/RoomScreen.tsx
-- [[sendMessage()]] - code - src/data/rooms.ts
-- [[setActive()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[toMember()]] - code - src/data/rooms.ts
-- [[toMessage()]] - code - src/data/rooms.ts
-- [[toRoom()]] - code - src/data/rooms.ts
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[dot-set()_4]] - code - src/components/deck/pages.tsx
+- [[APath_1]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[VOICES]] - code - src/components/deck/pages.tsx
+- [[VoiceTo]] - code - src/player/fxEngine.ts
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_2]] - code - src/components/deck/pages.tsx
+- [[clock()_2]] - code - src/components/deck/pages.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[put()_1]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_82]] - code - src/components/deck/pages.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,30 +53,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 7]]
-- 13 edges to [[_COMMUNITY_Community 135]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 26 edges to [[_COMMUNITY_Community 36]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[rooms.ts]] - degree 68, connects to 18 communities
-- [[joinRoomByCode()]] - degree 14, connects to 5 communities
-- [[sb()_7]] - degree 16, connects to 4 communities
-- [[createRoom()]] - degree 14, connects to 4 communities
-- [[leaveRoom()]] - degree 10, connects to 3 communities
+- [[pages.tsx]] - degree 69, connects to 16 communities
+- [[FadePage()]] - degree 8, connects to 4 communities
+- [[SleepValue()]] - degree 7, connects to 3 communities
+- [[EqPage()]] - degree 12, connects to 2 communities
+- [[HallPage()]] - degree 7, connects to 2 communities

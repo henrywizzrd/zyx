@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 55"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_70
 ---
 
 # alexBrain.ts
@@ -28,7 +28,7 @@ tags:
 - [[getCountry()]] - `imports` [EXTRACTED]
 - [[getPlayCountSince()]] - `imports` [EXTRACTED]
 - [[getTopArtists()]] - `imports` [EXTRACTED]
-- [[inflight_2]] - `contains` [EXTRACTED]
+- [[inflight_1]] - `contains` [EXTRACTED]
 - [[isStudent()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[searchPlaylists()]] - `imports` [EXTRACTED]
 - [[start()_1]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[subs_22]] - `contains` [EXTRACTED]
+- [[subs_28]] - `contains` [EXTRACTED]
 - [[taste()]] - `contains` [EXTRACTED]
 - [[tick()_1]] - `contains` [EXTRACTED]
 - [[useAlexNow()]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_70

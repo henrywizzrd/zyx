@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 67"
-location: "L87"
+community: "Community 50"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_50
 ---
 
 # Btn
@@ -15,4 +15,4 @@ tags:
 - [[dot-onPress()_6]] - `method` [EXTRACTED]
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_50

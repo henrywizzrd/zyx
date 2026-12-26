@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 107"
-location: "L16"
+community: "Community 0"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_0
 ---
 
 # subs
 
 ## Connections
-- [[presence.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[DEFAULT]] - code - src/components/search/layout.ts
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[one()]] - code - src/components/search/layout.ts
-- [[sameLayout()]] - code - src/components/search/layout.ts
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[subs_3]] - code - src/components/search/layout.ts
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_4]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()_1]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[searchlayout.ts]] - degree 23, connects to 9 communities
-- [[getSearchLayout()]] - degree 6, connects to 3 communities
-- [[setSearchLayout()]] - degree 6, connects to 3 communities
-- [[SearchLayout]] - degree 3, connects to 2 communities
-- [[sameLayout()]] - degree 3, connects to 1 community
+- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
+- [[bumpLiquid()]] - degree 2, connects to 1 community

@@ -1,52 +1,57 @@
 ---
 type: community
-members: 39
+members: 44
 ---
 
 # Community 37
 
-**Members:** 39 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_2]] - code - src/data/downloads.ts
-- [[fs()_3]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_5]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()_1]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()]] - code - src/data/downloads.ts
+- [[dot-go()]] - code - src/components/LookShelf.tsx
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[H]] - code - src/components/haptics.ts
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[Look_2]] - code - src/components/HomeMini.tsx
+- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
+- [[Marks]] - code - src/components/deck/Scale.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()]] - code - src/components/HomeMini.tsx
+- [[Piece]] - code - src/components/deck/Scale.tsx
+- [[Row()_7]] - code - src/components/HomeMini.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[Scale()]] - code - src/components/deck/Scale.tsx
+- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
+- [[ShelfHandle]] - code - src/components/LookShelf.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[clean()_2]] - code - src/components/deck/Scale.tsx
+- [[drop()_3]] - code - src/components/deck/Scale.tsx
+- [[end()_3]] - code - src/components/deck/Scale.tsx
+- [[h()]] - code - src/components/haptics.ts
+- [[haptic()]] - code - src/components/Tap.tsx
+- [[hapticPress()]] - code - src/components/haptics.ts
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[haptics.ts]] - code - src/components/haptics.ts
+- [[live()]] - code - src/components/deck/Scale.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[seg()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[set()_5]] - code - src/components/Slider.tsx
+- [[settle()_2]] - code - src/components/HomeMini.tsx
+- [[styles_74]] - code - src/components/deck/Scale.tsx
+- [[styles_75]] - code - src/components/HomeMini.tsx
+- [[timing]] - code - src/theme/motion.ts
+- [[topOf()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,27 +61,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 39]]
+- 26 edges to [[_COMMUNITY_Community 1]]
+- 18 edges to [[_COMMUNITY_Community 15]]
+- 15 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 117]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 0]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 57, connects to 13 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[setOnlyDownloaded()]] - degree 6, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[localCover()]] - degree 8, connects to 3 communities
+- [[hapticTick()]] - degree 49, connects to 19 communities
+- [[HomeMini.tsx]] - degree 57, connects to 17 communities
+- [[haptics.ts]] - degree 31, connects to 17 communities
+- [[motion.ts]] - degree 30, connects to 13 communities
+- [[hapticSnap()]] - degree 23, connects to 10 communities

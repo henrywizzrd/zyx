@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 58"
+community: "Community 13"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_13
 ---
 
 # LAND_COL
@@ -15,4 +15,4 @@ tags:
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[componentslayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_13

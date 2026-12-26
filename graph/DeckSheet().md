@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 4"
-location: "L44"
+community: "Community 36"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_36
 ---
 
 # DeckSheet()
@@ -22,6 +22,7 @@ tags:
 - [[FadePage()]] - `calls` [EXTRACTED]
 - [[HallPage()]] - `calls` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
+- [[Path()]] - `calls` [EXTRACTED]
 - [[RoomPage()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Sea]] - `calls` [EXTRACTED]
@@ -32,9 +33,11 @@ tags:
 - [[SnowCap]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Word()_1]] - `calls` [EXTRACTED]
+- [[VoiceHeard()]] - `calls` [EXTRACTED]
+- [[VoicePage()]] - `calls` [EXTRACTED]
+- [[Word()]] - `calls` [EXTRACTED]
 - [[cancelSleepTimer()]] - `calls` [EXTRACTED]
-- [[close()_4]] - `contains` [EXTRACTED]
+- [[close()_5]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
@@ -58,5 +61,6 @@ tags:
 - [[useSleepTimer()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
+- [[useVoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_36

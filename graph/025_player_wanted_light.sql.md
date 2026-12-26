@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/025_player_wanted_light.sql"
 type: "code"
-community: "Community 103"
+community: "Community 107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_107
 ---
 
 # 025_player_wanted_light.sql
@@ -17,4 +17,4 @@ tags:
 - [[public.player_wanted_seen]] - `contains` [EXTRACTED]
 - [[public.refresh_player_wanted()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_107

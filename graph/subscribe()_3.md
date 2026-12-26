@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 20"
-location: "L129"
+community: "Community 34"
+location: "L20"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_20
+  - graphify/INFERRED
+  - community/Community_34
 ---
 
 # subscribe()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[usePageSliding()]] - `indirect_call` [INFERRED]
+- [[useSliding()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/INFERRED #community/Community_34

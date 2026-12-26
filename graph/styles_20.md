@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/components/search/SearchRail.tsx"
 type: "code"
 community: "Community 1"
-location: "L173"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

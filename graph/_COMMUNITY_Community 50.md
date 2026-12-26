@@ -1,46 +1,48 @@
 ---
 type: community
-members: 33
+members: 35
 ---
 
 # Community 50
 
-**Members:** 33 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_5]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_4]] - code - src/debug/bench.ts
-- [[styles_77]] - code - src/debug/FpsMeter.tsx
-- [[subs_20]] - code - src/debug/bench.ts
-- [[subs_21]] - code - src/debug/perfFlags.ts
-- [[sweep()_1]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[dot-onPress()_6]] - code - src/components/kit/Popup.tsx
+- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
+- [[Btn_1]] - code - src/components/kit/Popup.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
+- [[Me]] - code - src/components/CenterMenu.tsx
+- [[PATCH_1]] - code - src/components/kit/Popup.tsx
+- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
+- [[Picker()]] - code - src/components/CountryPicker.tsx
+- [[PopButtons()]] - code - src/components/kit/Popup.tsx
+- [[PopCovers()]] - code - src/components/kit/Popup.tsx
+- [[PopFace()]] - code - src/components/kit/Popup.tsx
+- [[PopHero()]] - code - src/components/kit/Popup.tsx
+- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
+- [[PopTitle()]] - code - src/components/kit/Popup.tsx
+- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
+- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
+- [[SPRING_5]] - code - src/components/kit/Popup.tsx
+- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
+- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
+- [[Tick()]] - code - src/components/kit/Popup.tsx
+- [[clear()_2]] - code - src/components/kit/Popup.tsx
+- [[clock()_3]] - code - src/components/kit/SleepRuler.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[fold()_1]] - code - src/components/CountryPicker.tsx
+- [[middle()]] - code - src/components/kit/Popup.tsx
+- [[renderHead()]] - code - src/components/ActionSheet.tsx
+- [[styles_86]] - code - src/components/CountryPicker.tsx
+- [[styles_87]] - code - src/components/kit/Popup.tsx
+- [[useCountry()]] - code - src/data/country.ts
+- [[usePopLook()]] - code - src/components/kit/Popup.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,26 +52,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 74]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 25]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 103]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 96]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 142]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 24]]
 - 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 12 communities
-- [[bench.ts]] - degree 26, connects to 7 communities
-- [[usePerfFlags()]] - degree 13, connects to 6 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 4 communities
-- [[runBench()]] - degree 8, connects to 2 communities
+- [[Popup.tsx]] - degree 66, connects to 22 communities
+- [[CountryPicker.tsx]] - degree 26, connects to 11 communities
+- [[PopButtons()]] - degree 23, connects to 11 communities
+- [[usePopLook()]] - degree 21, connects to 9 communities
+- [[PopTitle()]] - degree 20, connects to 9 communities

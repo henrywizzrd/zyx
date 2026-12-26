@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/screens/AlexScreen.tsx"
 type: "code"
 community: "Community 2"
-location: "L540"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[AlexScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/app-source.js"
 type: "code"
-community: "Community 88"
+community: "Community 93"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_93
 ---
 
 # app-source.js
@@ -21,4 +21,4 @@ tags:
 - [[ref_path]] - `imports_from` [EXTRACTED]
 - [[source()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_93

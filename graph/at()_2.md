@@ -1,20 +1,18 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 17"
-location: "L83"
+community: "Community 47"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_47
 ---
 
 # at()
 
 ## Connections
-- [[css()_1]] - `calls` [EXTRACTED]
-- [[sceneOf()]] - `contains` [EXTRACTED]
-- [[tame()]] - `calls` [EXTRACTED]
-- [[toHsl()_1]] - `calls` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_47

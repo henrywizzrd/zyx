@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 20"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_19
 ---
 
 # appUpdate.ts
@@ -61,9 +61,9 @@ tags:
 - [[releaseNotes()]] - `contains` [EXTRACTED]
 - [[setInstaller()]] - `contains` [EXTRACTED]
 - [[shouldOffer()]] - `contains` [EXTRACTED]
-- [[subs_9]] - `contains` [EXTRACTED]
-- [[subscribe()_3]] - `contains` [EXTRACTED]
+- [[subs_10]] - `contains` [EXTRACTED]
+- [[subscribe()_2]] - `contains` [EXTRACTED]
 - [[useInstaller()]] - `contains` [EXTRACTED]
 - [[useUpdate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_19

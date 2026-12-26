@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 78
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[EASE_2]] - code - src/components/HomeSwitcher.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[cartoon()]] - code - src/theme/skin.ts
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[shadeHex()]] - code - src/theme/skin.ts
-- [[styles_96]] - code - src/components/HomeSwitcher.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
+- [[BeachScene]] - code - src/screens/beachFlat.ts
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[band()_1]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[lay()]] - code - src/screens/beachFlat.ts
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()_1]] - code - src/screens/beachFlat.ts
+- [[rng()]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,29 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[HomeSwitcher.tsx]] - degree 37, connects to 11 communities
-- [[toonEdge()]] - degree 16, connects to 7 communities
-- [[HomeSwitcher()]] - degree 17, connects to 6 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
-- [[FeedIcon()]] - degree 8, connects to 3 communities
+- [[beachFlat.ts]] - degree 19, connects to 2 communities
+- [[buildBeach()]] - degree 14, connects to 1 community
+- [[sandTitle()]] - degree 5, connects to 1 community
+- [[shoreOf()]] - degree 4, connects to 1 community
+- [[SURGE]] - degree 2, connects to 1 community

@@ -1,79 +1,73 @@
 ---
 type: community
-members: 66
+members: 60
 ---
 
 # Community 17
 
-**Members:** 66 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[dot-run()]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_1]] - code - src/components/useSongMenu.ts
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
-- [[DOTS]] - code - src/components/MoreDots.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[EASY]] - code - src/screens/FramePlayer.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
-- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[Hsl]] - code - src/screens/FramePlayer.tsx
-- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
-- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_2]] - code - src/screens/HaloPlayer.tsx
-- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[PlayerDots()]] - code - src/components/MoreDots.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[SPRING_4]] - code - src/components/Slider.tsx
-- [[Scene]] - code - src/screens/FramePlayer.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Times]] - code - src/screens/FramePlayer.tsx
-- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
-- [[at()_2]] - code - src/screens/FramePlayer.tsx
-- [[c()_1]] - code - src/theme/skin.ts
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[css()_1]] - code - src/screens/FramePlayer.tsx
-- [[f()_4]] - code - src/screens/FramePlayer.tsx
-- [[fmt()_2]] - code - src/screens/FramePlayer.tsx
-- [[fmt()_3]] - code - src/screens/HaloPlayer.tsx
-- [[haze()]] - code - src/theme/skin.ts
-- [[lum()]] - code - src/screens/FramePlayer.tsx
-- [[material()]] - code - src/theme/skin.ts
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[ref_react_native_gesture_handler]] - concept
-- [[ref_react_native_svg]] - concept
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[skinPalette()]] - code - src/theme/skin.ts
-- [[small()]] - code - src/screens/FramePlayer.tsx
-- [[step()]] - code - src/screens/FramePlayer.tsx
-- [[styles_43]] - code - src/screens/FramePlayer.tsx
-- [[styles_44]] - code - src/screens/HaloPlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[tile()_1]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
-- [[toRgb()]] - code - src/screens/FramePlayer.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
-- [[usePal()]] - code - src/screens/HaloPlayer.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[useSongMenu()]] - code - src/components/useSongMenu.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES_1]] - code - src/data/alex.ts
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_4]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[subs_9]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,59 +77,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_Community 11]]
-- 33 edges to [[_COMMUNITY_Community 1]]
-- 20 edges to [[_COMMUNITY_Community 71]]
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 16 edges to [[_COMMUNITY_Community 15]]
-- 14 edges to [[_COMMUNITY_Community 26]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 3]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 33]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[ref_react_native_svg]] - degree 29, connects to 22 communities
-- [[ref_react_native_gesture_handler]] - degree 30, connects to 21 communities
-- [[HaloPlayer.tsx]] - degree 83, connects to 19 communities
-- [[FramePlayer.tsx]] - degree 75, connects to 15 communities
-- [[HaloNowPlaying()]] - degree 33, connects to 11 communities
+- [[alex.ts]] - degree 76, connects to 10 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community
+- [[ALEX_ACCESSORIES]] - degree 2, connects to 1 community

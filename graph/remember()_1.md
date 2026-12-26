@@ -1,19 +1,17 @@
 ---
-source_file: "src/data/keptCollections.ts"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 51"
-location: "L37"
+community: "Community 8"
+location: "L819"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_8
 ---
 
 # remember()
 
 ## Connections
-- [[getKept()]] - `calls` [EXTRACTED]
-- [[keep()_1]] - `calls` [EXTRACTED]
-- [[keptCollections.ts]] - `contains` [EXTRACTED]
+- [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_8

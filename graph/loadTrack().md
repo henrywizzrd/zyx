@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 53"
-location: "L1627"
+community: "Community 29"
+location: "L1858"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_29
 ---
 
 # loadTrack()
@@ -22,11 +22,11 @@ tags:
 - [[flushLog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[fxTick()]] - `calls` [EXTRACTED]
+- [[openSource()]] - `calls` [EXTRACTED]
 - [[rate()]] - `calls` [EXTRACTED]
 - [[reopen()]] - `calls` [EXTRACTED]
 - [[settleRate()]] - `calls` [EXTRACTED]
 - [[showToast()]] - `calls` [EXTRACTED]
-- [[streamSource()]] - `calls` [EXTRACTED]
 - [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_29

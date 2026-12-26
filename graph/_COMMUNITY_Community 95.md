@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 95
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[Stage_1]] - code - src/components/playerStage.ts
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[listeners_8]] - code - src/components/playerStage.ts
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[styles_109]] - code - src/components/kit/ToonSnow.tsx
-- [[subscribe()_6]] - code - src/components/playerStage.ts
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[CodeArt()]] - code - src/components/LookArt.tsx
+- [[HomeArt]] - code - src/components/LookArt.tsx
+- [[LOOK_NAME]] - code - src/player/looks.ts
+- [[LookCard()]] - code - src/components/SettingsLook.tsx
+- [[PLAYER_LOOKS]] - code - src/player/looks.ts
+- [[SIDEWAYS]] - code - src/player/looks.ts
+- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
+- [[ThemeT]] - code - src/components/SettingsLook.tsx
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
+- [[bit()]] - code - src/components/LookArt.tsx
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[lookOf()]] - code - src/player/looks.ts
+- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[looks.ts]] - code - src/player/looks.ts
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[styles_112]] - code - src/components/SettingsLook.tsx
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[win()_1]] - code - src/components/LookArt.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,24 +36,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 69]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
-- [[playerStage.ts]] - degree 10, connects to 2 communities
-- [[SnowCap]] - degree 5, connects to 2 communities
-- [[useAmbientOff()]] - degree 6, connects to 1 community
-- [[FallingSnow()]] - degree 5, connects to 1 community
+- [[SettingsLook.tsx]] - degree 47, connects to 13 communities
+- [[LookCard()]] - degree 17, connects to 5 communities
+- [[looks.ts]] - degree 12, connects to 5 communities
+- [[lookOfTheme()]] - degree 6, connects to 3 communities
+- [[useNavStack()]] - degree 5, connects to 3 communities

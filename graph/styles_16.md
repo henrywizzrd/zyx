@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
 community: "Community 1"
-location: "L37"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

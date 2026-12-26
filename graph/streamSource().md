@@ -1,20 +1,19 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 53"
-location: "L1427"
+community: "Community 12"
+location: "L1658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_12
 ---
 
 # streamSource()
 
 ## Connections
-- [[crossfadeSource()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[lib()]] - `calls` [EXTRACTED]
-- [[loadTrack()]] - `calls` [EXTRACTED]
+- [[openSource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_12

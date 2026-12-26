@@ -1,18 +1,19 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 3"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_30
 ---
 
 # skin.ts
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Alex.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
@@ -23,6 +24,8 @@ tags:
 - [[AvatarFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[BackdropBlur.tsx]] - `imports_from` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
+- [[CODE]] - `contains` [EXTRACTED]
+- [[CODE_SKIN]] - `contains` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -32,6 +35,7 @@ tags:
 - [[DOT_LIGHT]] - `contains` [EXTRACTED]
 - [[DOT_LOOK_DARK]] - `contains` [EXTRACTED]
 - [[DOT_LOOK_LIGHT]] - `contains` [EXTRACTED]
+- [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -39,8 +43,10 @@ tags:
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[Glyph.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HazeFill.tsx]] - `imports_from` [EXTRACTED]
+- [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
@@ -50,9 +56,11 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MINIMAL_DARK]] - `contains` [EXTRACTED]
 - [[MINIMAL_LIGHT]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -73,8 +81,10 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SkinFill.tsx]] - `imports_from` [EXTRACTED]
@@ -96,13 +106,15 @@ tags:
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[WideButton.tsx]] - `imports_from` [EXTRACTED]
+- [[Win.tsx]] - `re_exports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_2]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
+- [[isCode()]] - `contains` [EXTRACTED]
 - [[isHaze()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isMinimal()]] - `contains` [EXTRACTED]
@@ -111,12 +123,12 @@ tags:
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[matChip()]] - `contains` [EXTRACTED]
 - [[material()]] - `contains` [EXTRACTED]
-- [[mono()_1]] - `contains` [EXTRACTED]
+- [[mono()]] - `contains` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[popupFill.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_material_material_color_utilities]] - `imports_from` [EXTRACTED]
-- [[rgb()_1]] - `contains` [EXTRACTED]
+- [[rgb()_2]] - `contains` [EXTRACTED]
 - [[setSkinMode()]] - `contains` [EXTRACTED]
 - [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
@@ -128,4 +140,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 125"
+community: "Community 21"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_21
 ---
 
 # loadFonts()
@@ -20,10 +20,12 @@ tags:
 - [[ref_assets_fonts_zyxdot_bold_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxdot_regular_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxhand_ttf]] - `imports_from` [EXTRACTED]
+- [[ref_assets_fonts_zyxlin_bold_ttf]] - `imports_from` [EXTRACTED]
+- [[ref_assets_fonts_zyxlin_regular_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxmat_bold_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxmat_medium_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxmat_regular_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxtoon_black_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxtoon_bold_ttf]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_21

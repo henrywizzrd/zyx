@@ -1,102 +1,96 @@
 ---
 type: community
-members: 89
+members: 83
 ---
 
 # Community 5
 
-**Members:** 89 nodes
+**Members:** 83 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[AppleGlass()]] - code - src/components/Glass.tsx
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[EDGE_1]] - code - src/components/Glass.tsx
-- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
-- [[Glass.tsx]] - code - src/components/Glass.tsx
-- [[GlassFill()]] - code - src/components/Glass.tsx
-- [[GlassInsideCtx]] - code - src/components/Glass.tsx
-- [[GlassNowCtx]] - code - src/components/Glass.tsx
-- [[LENS]] - code - src/components/glass/materials.ts
-- [[LG]] - code - src/components/Glass.tsx
-- [[LGModule]] - code - src/components/Glass.tsx
-- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
-- [[MaskedView_9]] - code - src/components/AlexBubble.tsx
-- [[MaskedView_10]] - code - src/components/Glass.tsx
-- [[NoLensCtx]] - code - src/components/Glass.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[PageBornCtx]] - code - src/components/Glass.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopPressFill()]] - code - src/components/Glass.tsx
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[SNAP]] - code - src/components/ZyxDock.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[SQUISH_1]] - code - src/components/ZyxDock.tsx
-- [[Skin]] - code - src/components/AlexBubble.tsx
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[Tab_2]] - code - src/components/ZyxDock.tsx
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[actionsEl()]] - code - src/screens/ArtistScreen.tsx
-- [[alpha()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[card()_3]] - code - src/screens/StatsScreen.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[hasIosDockGlass]] - code - src/components/Glass.tsx
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popShadowOffset()]] - code - src/components/Glass.tsx
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[pressLook()]] - code - src/components/Glass.tsx
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[rimShadow()]] - code - src/components/glass/materials.ts
-- [[ring()_1]] - code - src/components/Glass.tsx
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[styles_73]] - code - src/components/AlexBubble.tsx
-- [[styles_74]] - code - src/components/kit/LibrarySwitch.tsx
-- [[styles_75]] - code - src/components/ZyxDock.tsx
-- [[styles_76]] - code - src/screens/StatsScreen.tsx
-- [[tile()_3]] - code - src/screens/HomeScreen.tsx
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
-- [[useGlassArmed()]] - code - src/components/Glass.tsx
-- [[widthOf()]] - code - src/components/ZyxDock.tsx
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
+- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()_3]] - code - src/screens/AppIconScreen.tsx
+- [[native]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[pick()_8]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
+- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[styles_85]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -106,72 +100,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 83 edges to [[_COMMUNITY_Community 1]]
-- 65 edges to [[_COMMUNITY_Community 0]]
-- 43 edges to [[_COMMUNITY_Community 8]]
-- 41 edges to [[_COMMUNITY_Community 12]]
-- 39 edges to [[_COMMUNITY_Community 3]]
-- 31 edges to [[_COMMUNITY_Community 2]]
-- 29 edges to [[_COMMUNITY_Community 7]]
-- 26 edges to [[_COMMUNITY_Community 19]]
-- 24 edges to [[_COMMUNITY_Community 29]]
-- 13 edges to [[_COMMUNITY_Community 58]]
-- 13 edges to [[_COMMUNITY_Community 24]]
-- 11 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 106]]
-- 10 edges to [[_COMMUNITY_Community 78]]
-- 8 edges to [[_COMMUNITY_Community 128]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 6 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 123]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 12 edges to [[_COMMUNITY_Community 95]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[Glass.tsx]] - degree 113, connects to 32 communities
-- [[pop.ts]] - degree 87, connects to 21 communities
-- [[GlassFill()]] - degree 75, connects to 21 communities
-- [[AlexBubble.tsx]] - degree 61, connects to 21 communities
-- [[ZyxDock.tsx]] - degree 60, connects to 21 communities
+- [[AppIconScreen.tsx]] - degree 38, connects to 11 communities
+- [[appIcons.ts]] - degree 82, connects to 6 communities
+- [[AppIconScreen()]] - degree 17, connects to 6 communities
+- [[setAppIcon()]] - degree 6, connects to 1 community
+- [[pick()_8]] - degree 6, connects to 1 community

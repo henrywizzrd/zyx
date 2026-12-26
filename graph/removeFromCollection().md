@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 9"
+community: "Community 35"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_35
 ---
 
 # removeFromCollection()
@@ -16,7 +16,7 @@ tags:
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[add()_5]] - `calls` [EXTRACTED]
 - [[collection.ts]] - `contains` [EXTRACTED]
-- [[read()_3]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 - [[write()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_35

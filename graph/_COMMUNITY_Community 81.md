@@ -1,33 +1,36 @@
 ---
 type: community
-members: 20
+members: 23
 ---
 
 # Community 81
 
-**Members:** 20 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_27]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonFace]] - code - src/theme/toonCover.ts
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[known()_1]] - code - src/theme/toonCover.ts
+- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_107]] - code - src/components/kit/ToonSnow.tsx
+- [[tile()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
+- [[useToonFace()]] - code - src/theme/toonCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,22 +40,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 106]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 12 edges to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 9 communities
-- [[engine.ts]] - degree 14, connects to 4 communities
-- [[report()_2]] - degree 4, connects to 2 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
-- [[getGlassEngine()]] - degree 4, connects to 1 community
+- [[ToonSnow.tsx]] - degree 32, connects to 13 communities
+- [[SnowLayer()]] - degree 25, connects to 12 communities
+- [[ToonTile.tsx]] - degree 24, connects to 9 communities
+- [[toonEdge()]] - degree 16, connects to 8 communities
+- [[ToonFill()]] - degree 17, connects to 5 communities

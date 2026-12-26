@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 87"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_87
 ---
 
 # Inside()
@@ -18,4 +18,4 @@ tags:
 - [[MaskView_2]] - `calls` [EXTRACTED]
 - [[notchPath()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_87

@@ -1,32 +1,35 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # Community 84
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
-- [[Hit]] - code - supabase/functions/trending-sync/index.ts
-- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
-- [[admin]] - code - supabase/functions/reset-password/index.ts
-- [[cors]] - code - supabase/functions/reset-password/index.ts
-- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
-- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
-- [[json()]] - code - supabase/functions/reset-password/index.ts
-- [[mask()]] - code - supabase/functions/reset-password/index.ts
-- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
-- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
-- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
-- [[ref_npm_supabase]] - concept
-- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
-- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
-- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
-- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
-- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
-- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_7]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_4]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +37,20 @@ members: 19
 TABLE source_file, type FROM #community/Community_84
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 143]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+
+## Top bridge nodes
+- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
+- [[EffectOverlay()]] - degree 11, connects to 4 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[shaders.ts]] - degree 10, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 15"
-location: "L279"
+community: "Community 20"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_20
 ---
 
 # dayOf()
 
 ## Connections
-- [[Sheet()]] - `contains` [EXTRACTED]
+- [[Sheet()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_20

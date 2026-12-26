@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 83
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[Box()_2]] - code - src/components/drawer/visuals.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[Sweep()_1]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[card()_4]] - code - src/components/AccountDrawer.tsx
+- [[close()_7]] - code - src/components/AccountDrawer.tsx
+- [[fade()_1]] - code - src/components/AccountDrawer.tsx
+- [[finish()_5]] - code - src/components/AccountDrawer.tsx
+- [[go()_5]] - code - src/components/AccountDrawer.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
+- [[row()_10]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[tile()_3]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +39,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[searchPlaylists()]] - degree 7, connects to 3 communities
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 2 communities
-- [[listCard()]] - degree 5, connects to 2 communities
+- [[AccountDrawer()]] - degree 40, connects to 12 communities
+- [[visuals.tsx]] - degree 14, connects to 5 communities
+- [[tile()_3]] - degree 7, connects to 2 communities
+- [[mini()]] - degree 6, connects to 2 communities
+- [[HistoryVisual()]] - degree 5, connects to 1 community

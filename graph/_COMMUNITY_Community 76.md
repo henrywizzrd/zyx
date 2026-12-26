@@ -1,35 +1,38 @@
 ---
 type: community
-members: 22
+members: 25
 ---
 
 # Community 76
 
-**Members:** 22 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[alone()]] - code - src/player/fxEngine.ts
-- [[applyEq()]] - code - src/player/fxEngine.ts
-- [[cancelDip()]] - code - src/player/fxEngine.ts
-- [[catchUp()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetMode()]] - code - src/player/fxEngine.ts
-- [[engineSetReverb()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[eqChanged()]] - code - src/player/fxEngine.ts
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[glide()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[heard()]] - code - src/player/fxEngine.ts
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[run()_3]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[settleRate()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[transition()]] - code - src/player/fxEngine.ts
-- [[waitForSource()]] - code - src/player/fxEngine.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[styles_105]] - code - src/screens/onboarding/Flow.tsx
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +42,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 53]]
-- 23 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 39]]
+- 19 edges to [[_COMMUNITY_Community 54]]
+- 19 edges to [[_COMMUNITY_Community 27]]
+- 14 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[engineOn()]] - degree 14, connects to 3 communities
-- [[engineSetMode()]] - degree 14, connects to 3 communities
-- [[eqChanged()]] - degree 13, connects to 3 communities
-- [[glideTo()]] - degree 10, connects to 3 communities
-- [[settleRate()]] - degree 8, connects to 3 communities
+- [[Flow.tsx]] - degree 49, connects to 15 communities
+- [[AboutFlow()]] - degree 23, connects to 5 communities
+- [[deviceRegion.ts]] - degree 9, connects to 4 communities
+- [[useDot()]] - degree 17, connects to 3 communities
+- [[LanguageStep()]] - degree 15, connects to 3 communities

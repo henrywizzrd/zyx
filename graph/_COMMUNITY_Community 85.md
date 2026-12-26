@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 85
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_10]] - code - src/data/notifications.ts
-- [[set()_7]] - code - src/data/notifications.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_105]] - code - src/components/TopCluster.tsx
-- [[subs_28]] - code - src/data/notifications.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[inflight_2]] - code - src/music/genreCache.ts
+- [[key()_1]] - code - src/music/genreCache.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[mem_3]] - code - src/music/genreCache.ts
+- [[open()_13]] - code - src/screens/openContext.ts
+- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
+- [[openCard()_2]] - code - src/screens/SearchScreen.tsx
+- [[play()_3]] - code - src/components/AlexBubble.tsx
+- [[play()_4]] - code - src/screens/SearchScreen.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +38,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 39]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 114]]
 - 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[notifications.ts]] - degree 20, connects to 8 communities
-- [[TopCluster.tsx]] - degree 20, connects to 7 communities
-- [[TopCluster()]] - degree 7, connects to 3 communities
-- [[markAllRead()]] - degree 7, connects to 3 communities
-- [[useUnreadCount()]] - degree 7, connects to 3 communities
+- [[ytmusic()]] - degree 54, connects to 21 communities
+- [[toTrack()]] - degree 41, connects to 17 communities
+- [[genreCache.ts]] - degree 19, connects to 8 communities
+- [[renderTop()]] - degree 8, connects to 4 communities
+- [[useGenres()]] - degree 7, connects to 3 communities

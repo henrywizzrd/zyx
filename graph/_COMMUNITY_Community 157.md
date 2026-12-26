@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[dot-body()]] - code - src/components/ActionSheet.tsx
-- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
-- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
-- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_157
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[Confirm]] - degree 4, connects to 1 community

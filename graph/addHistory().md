@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 25"
-location: "L47"
+community: "Community 39"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_39
 ---
 
 # addHistory()
@@ -18,4 +18,4 @@ tags:
 - [[runSearch()]] - `calls` [EXTRACTED]
 - [[runUsers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_39

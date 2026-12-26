@@ -1,21 +1,20 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 50"
-location: "L32"
+community: "Community 41"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_41
 ---
 
 # save()
 
 ## Connections
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
-- [[resetPerfFlags()]] - `calls` [EXTRACTED]
-- [[setPerfFlag()]] - `calls` [EXTRACTED]
-- [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
+- [[noteBlurMotion()]] - `calls` [EXTRACTED]
+- [[setBlurPick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 140
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[FADE_MAX]] - code - src/player/crossfade.ts
-- [[FADE_STEP]] - code - src/player/crossfade.ts
-- [[apply()_1]] - code - src/player/crossfade.ts
-- [[audio()_1]] - code - src/player/crossfade.ts
-- [[clean()]] - code - src/player/crossfade.ts
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[listeners_1]] - code - src/player/crossfade.ts
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[subs_7]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +25,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[crossfade.ts]] - degree 15, connects to 6 communities
-- [[setCrossfade()]] - degree 5, connects to 2 communities
-- [[audio()_1]] - degree 3, connects to 1 community
-- [[useCrossfade()]] - degree 3, connects to 1 community
-- [[FADE_MAX]] - degree 2, connects to 1 community
+- [[alexEyes.ts]] - degree 17, connects to 8 communities
+- [[scrollContext.tsx]] - degree 13, connects to 7 communities
+- [[alexScroll]] - degree 5, connects to 3 communities
+- [[noteStreak()]] - degree 4, connects to 2 communities
+- [[AlexReaction]] - degree 2, connects to 1 community

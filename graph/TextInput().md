@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 1"
-location: "L42"
+community: "Community 4"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # TextInput()
@@ -39,6 +39,8 @@ tags:
 - [[InputBody()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
+- [[LibraryWins.tsx]] - `imports` [EXTRACTED]
+- [[PathBar()]] - `calls` [EXTRACTED]
 - [[Picker()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
@@ -61,4 +63,4 @@ tags:
 - [[face()]] - `calls` [EXTRACTED]
 - [[field()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

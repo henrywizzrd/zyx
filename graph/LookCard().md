@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 0"
-location: "L80"
+community: "Community 95"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_95
 ---
 
 # LookCard()
@@ -19,7 +19,10 @@ tags:
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[WinBar()]] - `calls` [EXTRACTED]
+- [[WinFill()]] - `calls` [EXTRACTED]
 - [[appIconsAvailable()]] - `calls` [EXTRACTED]
+- [[isCode()]] - `calls` [EXTRACTED]
 - [[lookOf()]] - `calls` [EXTRACTED]
 - [[lookOfTheme()]] - `calls` [EXTRACTED]
 - [[lookSkin()]] - `calls` [EXTRACTED]
@@ -27,4 +30,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,0 +1,25 @@
+---
+source_file: "src/components/codeui/HomeWins.tsx"
+type: "code"
+community: "Community 1"
+location: "L86"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_1
+---
+
+# RecentRows()
+
+## Connections
+- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[HomeWins.tsx]] - `contains` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[ago()]] - `contains` [EXTRACTED]
+- [[mmss()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_1

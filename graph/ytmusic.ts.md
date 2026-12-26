@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 64"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_23
 ---
 
 # ytmusic.ts
 
 ## Connections
-- [[ArtistPage_1]] - `contains` [EXTRACTED]
+- [[ArtistPage]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioInfo]] - `contains` [EXTRACTED]
 - [[CARD_KINDS]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[argb()]] - `contains` [EXTRACTED]
 - [[artistsOf()]] - `contains` [EXTRACTED]
-- [[browse()]] - `contains` [EXTRACTED]
+- [[browse()_1]] - `contains` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
 - [[coreTitle()]] - `contains` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_23

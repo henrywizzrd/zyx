@@ -1,30 +1,30 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_117
 ---
 
 # Room.tsx
 
 ## Connections
-- [[AG_1]] - `contains` [EXTRACTED]
-- [[APath_2]] - `contains` [EXTRACTED]
+- [[AG]] - `contains` [EXTRACTED]
+- [[APath]] - `contains` [EXTRACTED]
 - [[DeckLook]] - `imports` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[FOOT_H]] - `imports` [EXTRACTED]
 - [[Mic]] - `contains` [EXTRACTED]
 - [[PAGE_H]] - `imports` [EXTRACTED]
-- [[PICKS_1]] - `contains` [EXTRACTED]
+- [[PICKS]] - `contains` [EXTRACTED]
 - [[RIBS]] - `contains` [EXTRACTED]
 - [[RoomPage()]] - `contains` [EXTRACTED]
 - [[Wall]] - `contains` [EXTRACTED]
-- [[Word()_1]] - `imports` [EXTRACTED]
+- [[Word()]] - `imports` [EXTRACTED]
 - [[back()]] - `contains` [EXTRACTED]
 - [[floor()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isHex()]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
-- [[mix()_1]] - `contains` [EXTRACTED]
+- [[mix()]] - `contains` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[n1()]] - `contains` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
@@ -43,13 +43,13 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[rgb()_2]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
 - [[roomName()]] - `contains` [EXTRACTED]
 - [[roomSeconds()]] - `imports` [EXTRACTED]
 - [[setRoomSize()]] - `imports` [EXTRACTED]
-- [[styles_70]] - `contains` [EXTRACTED]
+- [[styles_31]] - `contains` [EXTRACTED]
 - [[useReverb()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
-- [[wall()_1]] - `contains` [EXTRACTED]
+- [[wall()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_117

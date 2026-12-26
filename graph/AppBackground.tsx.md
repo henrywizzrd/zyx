@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_110
 ---
 
 # AppBackground.tsx
@@ -18,6 +18,7 @@ tags:
 - [[CoverBackdrop()]] - `contains` [EXTRACTED]
 - [[FallingSnow()]] - `imports` [EXTRACTED]
 - [[ImageBg()]] - `contains` [EXTRACTED]
+- [[MapBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[PageBackdrop()]] - `contains` [EXTRACTED]
 - [[PopPattern()]] - `contains` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
@@ -39,4 +40,4 @@ tags:
 - [[toonDark()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_110

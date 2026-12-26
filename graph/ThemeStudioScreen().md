@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 28"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_28
 ---
 
 # ThemeStudioScreen()
@@ -17,16 +17,16 @@ tags:
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[GlassPane()]] - `calls` [EXTRACTED]
 - [[HomeArt]] - `calls` [EXTRACTED]
-- [[Label()_3]] - `calls` [EXTRACTED]
+- [[Label()_2]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[StickyButton()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
 - [[beforeGlass()]] - `calls` [EXTRACTED]
-- [[deleteAppFile()]] - `indirect_call` [INFERRED]
+- [[deleteAppFile()_1]] - `indirect_call` [INFERRED]
 - [[lookKey()]] - `calls` [EXTRACTED]
 - [[lookOfTheme()]] - `calls` [EXTRACTED]
 - [[nameOf()_2]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_28

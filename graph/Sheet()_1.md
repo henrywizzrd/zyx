@@ -1,21 +1,21 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 19"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_19
 ---
 
 # Sheet()
 
 ## Connections
-- [[Bar()_2]] - `calls` [EXTRACTED]
-- [[Icon()_1]] - `calls` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
+- [[Icon()]] - `calls` [EXTRACTED]
 - [[PopButtons()]] - `calls` [EXTRACTED]
-- [[PopRow()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
 - [[PopTitle()]] - `calls` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[downloadApk()]] - `calls` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]
 - [[getInstaller()]] - `calls` [EXTRACTED]
-- [[go()_4]] - `calls` [EXTRACTED]
+- [[go()_1]] - `calls` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 - [[installerName()]] - `calls` [EXTRACTED]
 - [[later()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_19

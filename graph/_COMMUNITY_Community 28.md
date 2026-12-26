@@ -1,60 +1,61 @@
 ---
 type: community
-members: 47
+members: 48
 ---
 
 # Community 28
 
-**Members:** 47 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step_2]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[create()_1]] - code - src/screens/AuthScreen.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[pick()_4]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[ref_expo_web_browser]] - concept
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()]] - code - src/screens/AuthScreen.tsx
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_4]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_55]] - code - src/screens/AuthScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verify()]] - code - src/screens/AuthScreen.tsx
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Card_1]] - code - src/components/LookShelf.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
+- [[DEFAULT_1]] - code - src/components/search/layout.ts
+- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
+- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
+- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
+- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Group()]] - code - src/components/SettingsUI.tsx
+- [[Label()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[LookShelf()]] - code - src/components/LookShelf.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
+- [[PageHeader()]] - code - src/components/SettingsUI.tsx
+- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Row()_6]] - code - src/components/SettingsUI.tsx
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchArt]] - code - src/components/LookArt.tsx
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
+- [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[Seg()_1]] - code - src/components/SettingsUI.tsx
+- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Toggle()_2]] - code - src/components/SettingsUI.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[box()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[fx()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[nameOf()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[one()_1]] - code - src/components/search/layout.ts
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[sameLayout()]] - code - src/components/search/layout.ts
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[set()_4]] - code - src/screens/SearchLayoutScreen.tsx
+- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[setPop()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[styles_64]] - code - src/components/SettingsUI.tsx
+- [[subs_14]] - code - src/components/search/layout.ts
+- [[useSearchLayout()]] - code - src/components/search/layout.ts
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,37 +65,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 35]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 44 edges to [[_COMMUNITY_Community 30]]
+- 35 edges to [[_COMMUNITY_Community 1]]
+- 24 edges to [[_COMMUNITY_Community 24]]
+- 24 edges to [[_COMMUNITY_Community 52]]
+- 23 edges to [[_COMMUNITY_Community 31]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 100]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[auth.ts]] - degree 69, connects to 23 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 8 communities
-- [[changeUsername()]] - degree 7, connects to 3 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
-- [[cleanUsername()]] - degree 6, connects to 2 communities
+- [[SettingsUI.tsx]] - degree 51, connects to 16 communities
+- [[ThemeStudioScreen()]] - degree 27, connects to 15 communities
+- [[POP_ACCENTS]] - degree 26, connects to 15 communities
+- [[SearchLayoutScreen.tsx]] - degree 41, connects to 14 communities
+- [[PageHeader()]] - degree 40, connects to 14 communities

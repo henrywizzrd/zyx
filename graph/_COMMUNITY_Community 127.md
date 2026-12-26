@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
-- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[pick()_1]] - code - src/components/HomeSwitcher.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
+- [[assert_3]] - code - scripts/test/song-order.test.js
+- [[fs_7]] - code - scripts/test/song-order.test.js
+- [[list]] - code - scripts/test/song-order.test.js
+- [[mod_3]] - code - scripts/test/song-order.test.js
+- [[names()]] - code - scripts/test/song-order.test.js
+- [[path_4]] - code - scripts/test/song-order.test.js
+- [[ref_typescript]] - concept
+- [[song-order.test.js]] - code - scripts/test/song-order.test.js
+- [[src_4]] - code - scripts/test/song-order.test.js
+- [[test_3]] - code - scripts/test/song-order.test.js
+- [[ts_3]] - code - scripts/test/song-order.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,21 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[selectionAsync()]] - degree 15, connects to 6 communities
-- [[CoverRing()]] - degree 8, connects to 3 communities
-- [[ringOf()]] - degree 3, connects to 1 community
-- [[toggle()_1]] - degree 2, connects to 1 community
-- [[pick()_1]] - degree 2, connects to 1 community
+- [[ref_typescript]] - degree 5, connects to 4 communities
+- [[song-order.test.js]] - degree 14, connects to 3 communities

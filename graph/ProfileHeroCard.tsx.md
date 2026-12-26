@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_0
 ---
 
 # ProfileHeroCard.tsx
@@ -30,7 +30,7 @@ tags:
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LAYERED_CARDS]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskView]] - `contains` [EXTRACTED]
+- [[MaskView_1]] - `contains` [EXTRACTED]
 - [[ProfileHeroCard()]] - `contains` [EXTRACTED]
 - [[ProfileRound]] - `contains` [EXTRACTED]
 - [[ProfileStat]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[hasCardFrame()]] - `imports` [EXTRACTED]
 - [[isPremiumFrame()]] - `imports` [EXTRACTED]
-- [[mono()_1]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[notch.ts]] - `imports_from` [EXTRACTED]
 - [[notchPath()_1]] - `imports` [EXTRACTED]
 - [[onImagePill()]] - `imports` [EXTRACTED]
@@ -61,8 +61,8 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_32]] - `contains` [EXTRACTED]
+- [[styles_5]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_0

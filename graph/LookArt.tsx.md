@@ -1,20 +1,22 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_24
 ---
 
 # LookArt.tsx
 
 ## Connections
+- [[CODE]] - `imports` [EXTRACTED]
+- [[CodeArt()]] - `contains` [EXTRACTED]
 - [[HomeArt]] - `contains` [EXTRACTED]
-- [[LINE_2]] - `contains` [EXTRACTED]
-- [[Look_2]] - `imports` [EXTRACTED]
+- [[LINE_1]] - `contains` [EXTRACTED]
+- [[Look_1]] - `imports` [EXTRACTED]
 - [[POP_SHADOW_OFFSET]] - `imports` [EXTRACTED]
 - [[PlayerArt]] - `contains` [EXTRACTED]
 - [[PlayerLook]] - `imports` [EXTRACTED]
@@ -24,6 +26,7 @@ tags:
 - [[SearchLayout]] - `imports` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
+- [[StyleArt()]] - `contains` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -39,7 +42,8 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[searchlayout.ts]] - `imports_from` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[themeWith()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 155
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-go()]] - code - src/components/LookShelf.tsx
-- [[Card_1]] - code - src/components/LookShelf.tsx
-- [[LookShelf()]] - code - src/components/LookShelf.tsx
-- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
-- [[ShelfHandle]] - code - src/components/LookShelf.tsx
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,15 +21,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[LookShelf.tsx]] - degree 16, connects to 6 communities
-- [[LookShelf()]] - degree 10, connects to 4 communities
-- [[ShelfHandle]] - degree 3, connects to 1 community
-- [[Card_1]] - degree 3, connects to 1 community
+- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[installedNativeVersion()]] - degree 3, connects to 1 community

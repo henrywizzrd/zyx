@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 153
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[set()_2]] - code - src/theme/a11y.ts
-- [[start()]] - code - src/theme/a11y.ts
-- [[state_1]] - code - src/theme/a11y.ts
-- [[subs_8]] - code - src/theme/a11y.ts
-- [[subscribe()_2]] - code - src/theme/a11y.ts
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[a11y.ts]] - degree 12, connects to 3 communities
-- [[subscribe()_2]] - degree 3, connects to 1 community
+- [[LayerCtx]] - degree 4, connects to 1 community

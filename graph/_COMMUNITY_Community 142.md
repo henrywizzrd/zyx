@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()]] - code - src/theme/effects/snowflakes.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[f()_2]] - code - src/theme/effects/snowflakes.ts
-- [[flake()]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[add()_3]] - code - src/components/QrSheet.tsx
+- [[back()_1]] - code - src/components/QrSheet.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[find()]] - code - src/components/QrSheet.tsx
+- [[share()]] - code - src/components/QrSheet.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[QrCard()]] - degree 18, connects to 5 communities
+- [[QrSheetHost()]] - degree 4, connects to 2 communities
+- [[add()_3]] - degree 2, connects to 1 community
+- [[find()]] - degree 2, connects to 1 community
+- [[useOpen()_1]] - degree 2, connects to 1 community
