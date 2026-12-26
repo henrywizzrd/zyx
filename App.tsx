@@ -105,6 +105,7 @@ const LogScreen = lazyScreen(() => (require('./src/screens/LogScreen') as typeof
 const MuseumScreen = lazyScreen(() => (require('./src/screens/MuseumScreen') as typeof import('./src/screens/MuseumScreen')).MuseumScreen);
 const ThemeStudioScreen = lazyScreen(() => (require('./src/screens/ThemeStudioScreen') as typeof import('./src/screens/ThemeStudioScreen')).ThemeStudioScreen);
 const AppIconScreen = lazyScreen(() => (require('./src/screens/AppIconScreen') as typeof import('./src/screens/AppIconScreen')).AppIconScreen);
+const StatementScreen = lazyScreen(() => (require('./src/screens/StatementScreen') as typeof import('./src/screens/StatementScreen')).StatementScreen);
 const SupportScreen = lazyScreen(() => (require('./src/screens/SupportScreen') as typeof import('./src/screens/SupportScreen')).SupportScreen);
 const ImportScreen = lazyScreen(() => (require('./src/screens/ImportScreen') as typeof import('./src/screens/ImportScreen')).ImportScreen);
 const AlexScreen = lazyScreen(() => (require('./src/screens/AlexScreen') as typeof import('./src/screens/AlexScreen')).AlexScreen);
@@ -501,6 +502,8 @@ const PageBody = React.memo(function PageBody({ pg }: { pg: Page }) {
         <AppIconScreen />
       ) : pg.type === 'support' ? (
         <SupportScreen />
+      ) : pg.type === 'statement' ? (
+        <StatementScreen />
       ) : pg.type === 'notifications' ? (
         <NotificationsScreen />
       ) : pg.type === 'alex' ? (

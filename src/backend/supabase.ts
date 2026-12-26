@@ -9,7 +9,18 @@ import { AppState, Platform } from 'react-native';
 const SUPABASE_URL = 'https://ykekybcmliysyvqfyytx.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_WsvPSq1B93IpX_wMdnXKyA_ZiQ2vkqT';
 
+// 26/12: over its plan's quota Supabase answers every request with 402. The auth library takes any 4xx on a token refresh
+// for "this session is dead" and wipes it, so the next start showed the sign-in screen to everybody. Told 503 (server
+// trouble, try again later) it keeps the session.
+const authFetch: typeof fetch = async (input, init) => {
+  const res = await fetch(input, init);
+  const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+  if (res.status !== 402 || !url.startsWith(`${SUPABASE_URL}/auth/`)) return res;
+  return new Response(JSON.stringify({ message: 'Server over its quota (402)' }), { status: 503, headers: { 'Content-Type': 'application/json' } });
+};
+
 export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
+  global: { fetch: authFetch },
   auth: {
     storage: Platform.OS === 'web' ? undefined : AsyncStorage, // nhớ phiên đăng nhập trong máy
     autoRefreshToken: true,

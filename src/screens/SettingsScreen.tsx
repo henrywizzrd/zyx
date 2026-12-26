@@ -32,7 +32,7 @@ import { LookCard, ProfileHero, SupportRow } from '../components/SettingsLook';
 import { askInstaller, installerName } from '../components/UpdatePopup';
 import { APP_VERSION, useInstaller, useUpdate } from '../data/appUpdate';
 import { useStreak } from '../data/streak';
-import { fetchFunding, readFundingCache, type Funding } from '../data/donations';
+import { fetchFunding, goals, readFundingCache, SERVER_USD, type Funding } from '../data/donations';
 import { requestTab } from '../nav/homeEvents';
 import { popMode } from '../theme/pop';
 
@@ -47,7 +47,7 @@ function IconTile({ name, danger }: { name: React.ComponentProps<typeof Ionicons
   );
 }
 
-// Settings' Support card: progress toward the next milestone (cached copy first, then a quiet refresh)
+// Settings' Support card: progress of the running server month (cached copy first, then a quiet refresh)
 function useFunding(): Funding | null {
   const [f, setF] = React.useState<Funding | null>(() => readFundingCache());
   React.useEffect(() => {
@@ -106,11 +106,8 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   );
 
   const funding = useFunding();
-  const total = funding?.totalUsd ?? 0;
-  const ms = funding?.milestones ?? [];
-  const next = ms.find((m) => total < m.amountUsd) ?? ms[ms.length - 1];
-  const pct = next ? Math.min(1, total / next.amountUsd) : 0;
-  const usd = (n: number) => `$${n.toLocaleString('en-US', { maximumFractionDigits: 0 })}`;
+  // 26/12: the bar shows the running server month (it was the App Store milestone)
+  const server = funding ? goals(funding.donations).serverUsd : null;
 
   // 1. Profile at the top (design B, 10/12): avatar, name, #tag and the listening streak; Edit profile on the right.
   // Tapping the avatar or name opens my profile (Library tab), like the old account card did.
@@ -209,7 +206,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
 
   const more = (
     <Group label="" color={GROUP_COLORS.pink} bare style={{ marginTop: gap }}>
-      <SupportRow first pct={next ? pct : null} amount={next ? t('settings.supportOf', { a: usd(total), b: usd(next.amountUsd) }) : ''} onPress={() => push({ type: 'support' })} />
+      <SupportRow first pct={server == null ? null : server / SERVER_USD} amount={server == null ? '' : t('settings.supportOf', { a: `$${Math.floor(server)}`, b: `$${SERVER_USD}` })} onPress={() => push({ type: 'support' })} />
       {/* 12/12 (Tyson): the Log and the Audio log show only in ZYX Lab (the closed beta); the stable app reports errors
           by itself (Sentry), so these two rows are not offered there */}
       {IS_LAB && <Row left={<IconTile name="document-text" />} title={t('settings.log')} onPress={() => push({ type: 'log' })} right={<Chevron />} />}
