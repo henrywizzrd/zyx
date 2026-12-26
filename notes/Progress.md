@@ -1,7 +1,9 @@
 # Progress
 
-## Where it stands (2026-12-27, 02:00)
+## Where it stands (2026-12-27, 03:10)
 
+- Widget builds: Android from `f2725910`, run 51995809822 (`Zyx-android`; the first try ran out of memory, Gradle now has 6 GB). iPhone from `a871e016`, run 51990611093 (`Zyx-ios`, build 708); the iPhone job of the second run never got a Mac and was cancelled.
+- OPEN: on the owner's iPhone (build 708, signed with ESign, Remove All PlugIns off) the widgets are not in iOS's Add Widget gallery at all. No crash report of the widget part; signing without "Set Minimum: iOS 10.0" changed nothing. Cause not known. Prepared, not pushed, waiting for the owner's yes: `LD_RUNPATH_SEARCH_PATHS` and `SKIP_INSTALL` in `plugins/withWidgetTarget.js`, a report on the finished widget part in the iPhone job (`scripts/ci/widget-report.sh`), a log line about the signature (`src/widgets/check.ts`), and proposed: a plain test widget without the style picker.
 - `a871e016` (in-app Lab update, and a Lab build: run 51990611093, because the widgets are native code), not tried on a phone yet:
   - Home screen widgets, first two: Now playing (4 x 2) and Listening streak (2 x 2), iPhone (iOS 17 and later) and Android. Library `expo-widgets` 58.0.25 with `@expo/ui` 58.0.25, the versions made for Expo 58.0.21; newer ones want a newer Expo. Layouts in `src/widgets/layouts.ios.tsx` and `layouts.android.tsx`, colours of the eight styles in `looks.ts`, data and buttons in `sync.tsx` (mounted in `App.tsx`). iPhone: the style is picked with Edit Widget. Android: in Settings. Builds without the module skip all of it.
   - `patches/expo-widgets+58.0.25.patch`: finds the app group the signature really has (a re-signed app gets another name), taps run in the app as an audio intent and wait for JS on a cold start, `openURL` and `clickable` on Android. `plugins/withWidgetTarget.js` sets iOS 17 for the widget target. The iOS job adds an ad-hoc signature that carries the app group.
