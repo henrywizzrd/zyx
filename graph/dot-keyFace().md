@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 131"
+community: "Community 130"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_130
 ---
 
 # .keyFace()
@@ -15,4 +15,4 @@ tags:
 - [[deckLook()]] - `method` [EXTRACTED]
 - [[hsl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_130

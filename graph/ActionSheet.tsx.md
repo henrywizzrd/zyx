@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 51"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_51
 ---
 
 # ActionSheet.tsx
@@ -47,7 +47,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ORIENTATIONS]] - `contains` [EXTRACTED]
-- [[Piece()]] - `imports` [EXTRACTED]
+- [[Piece()_1]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
@@ -118,7 +118,7 @@ tags:
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_60]] - `contains` [EXTRACTED]
+- [[styles_68]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
@@ -134,4 +134,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_51

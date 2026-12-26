@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 131"
+community: "Community 130"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_130
 ---
 
 # bar()
@@ -16,4 +16,4 @@ tags:
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_130

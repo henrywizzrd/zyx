@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 68"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_68
 ---
 
 # middle()
@@ -15,4 +15,4 @@ tags:
 - [[PopHero()]] - `calls` [EXTRACTED]
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 6"
 location: "L894"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_6
 ---
 
 # HomeScreen()
@@ -20,7 +20,7 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[HomeSwitcher()]] - `calls` [EXTRACTED]
 - [[LabStamp()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[Prof()]] - `calls` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanelMemo]] - `calls` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[onHomeReselect()]] - `calls` [EXTRACTED]
 - [[openHomeFilter()]] - `contains` [EXTRACTED]
 - [[registerBenchScroll()]] - `calls` [EXTRACTED]
-- [[render()]] - `contains` [EXTRACTED]
+- [[render()_1]] - `contains` [EXTRACTED]
 - [[setDockCollapsed()]] - `calls` [EXTRACTED]
 - [[setTab()]] - `contains` [EXTRACTED]
 - [[switchEnter()]] - `contains` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_6

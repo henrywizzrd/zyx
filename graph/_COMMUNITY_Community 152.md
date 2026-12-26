@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
 - [[Bridge]] - degree 5, connects to 1 community

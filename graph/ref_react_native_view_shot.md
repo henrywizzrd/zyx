@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 8"
+community: "Community 53"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_53
 ---
 
 # ref_react_native_view_shot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeTransition()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_53

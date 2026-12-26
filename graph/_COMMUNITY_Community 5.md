@@ -1,96 +1,103 @@
 ---
 type: community
-members: 83
+members: 90
 ---
 
 # Community 5
 
-**Members:** 83 nodes
+**Members:** 90 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[NativeIcons]] - code - src/data/appIcons.ts
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()_3]] - code - src/screens/AppIconScreen.tsx
-- [[native]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[pick()_8]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[styles_85]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BorderId]] - code - src/data/streak.ts
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[Box()]] - code - src/components/drawer/visuals.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Count()_2]] - code - src/components/Count.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[DotMark()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
+- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Pic()_1]] - code - src/components/drawer/visuals.tsx
+- [[PickedImage]] - code - src/data/profile.ts
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[Sweep()_1]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[card()_3]] - code - src/components/AccountDrawer.tsx
+- [[cleanTag()]] - code - src/screens/EditProfileScreen.tsx
+- [[close()_5]] - code - src/components/AccountDrawer.tsx
+- [[close()_6]] - code - src/components/AlexMessage.tsx
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[emit()_1]] - code - src/components/AlexMessage.tsx
+- [[end()_3]] - code - src/components/AlexMessage.tsx
+- [[fade()_1]] - code - src/components/AccountDrawer.tsx
+- [[finish()_5]] - code - src/components/AccountDrawer.tsx
+- [[go()_2]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[onDeactivate()_1]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_1]] - code - src/components/AccountDrawer.tsx
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[ownedFrames()]] - code - src/data/frames.ts
+- [[play()_1]] - code - src/components/AlexMessage.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[row()_8]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_62]] - code - src/components/AccountDrawer.tsx
+- [[styles_63]] - code - src/components/AlexMessage.tsx
+- [[styles_64]] - code - src/components/StreakAvatar.tsx
+- [[styles_65]] - code - src/components/TopCluster.tsx
+- [[styles_66]] - code - src/screens/BordersScreen.tsx
+- [[styles_67]] - code - src/screens/EditProfileScreen.tsx
+- [[subs_20]] - code - src/components/AccountDrawer.tsx
+- [[subs_21]] - code - src/components/AlexMessage.tsx
+- [[tile()_3]] - code - src/components/AccountDrawer.tsx
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useFrame()_1]] - code - src/data/frames.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useStreak()]] - code - src/data/streak.ts
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -100,25 +107,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 95]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 66 edges to [[_COMMUNITY_Community 0]]
+- 41 edges to [[_COMMUNITY_Community 2]]
+- 30 edges to [[_COMMUNITY_Community 1]]
+- 29 edges to [[_COMMUNITY_Community 29]]
+- 29 edges to [[_COMMUNITY_Community 7]]
+- 20 edges to [[_COMMUNITY_Community 6]]
+- 17 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 36]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 46]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 136]]
+- 5 edges to [[_COMMUNITY_Community 100]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[AppIconScreen.tsx]] - degree 38, connects to 11 communities
-- [[appIcons.ts]] - degree 82, connects to 6 communities
-- [[AppIconScreen()]] - degree 17, connects to 6 communities
-- [[setAppIcon()]] - degree 6, connects to 1 community
-- [[pick()_8]] - degree 6, connects to 1 community
+- [[AccountDrawer.tsx]] - degree 82, connects to 24 communities
+- [[EditProfileScreen.tsx]] - degree 67, connects to 22 communities
+- [[AlexMessage.tsx]] - degree 59, connects to 21 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 17 communities
+- [[StreakAvatar.tsx]] - degree 44, connects to 15 communities

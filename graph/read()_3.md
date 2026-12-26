@@ -1,23 +1,17 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 63"
-location: "L37"
+community: "Community 61"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_61
 ---
 
 # read()
 
 ## Connections
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[pickHue()]] - `calls` [EXTRACTED]
-- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[thumbCandidates()]] - `calls` [EXTRACTED]
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
-- [[useToonFace()]] - `calls` [EXTRACTED]
+- [[TimeBar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_61

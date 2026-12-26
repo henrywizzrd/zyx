@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 84"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_84
 ---
 
 # StretchyBg()
@@ -21,4 +21,4 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_84

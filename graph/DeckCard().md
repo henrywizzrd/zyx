@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 2"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_2
 ---
 
 # DeckCard()
@@ -19,4 +19,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_2

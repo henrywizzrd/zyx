@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/codeui/HomeWins.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
 community: "Community 1"
-location: "L114"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeWins.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

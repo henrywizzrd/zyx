@@ -1,17 +1,22 @@
 ---
-source_file: "src/data/songOrder.ts"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 26"
+community: "Community 31"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_31
 ---
 
 # Song
 
 ## Connections
-- [[songOrder.ts]] - `contains` [EXTRACTED]
+- [[Suggestion]] - `references` [EXTRACTED]
+- [[lazy.ts]] - `imports` [EXTRACTED]
+- [[recommend.ts]] - `imports` [EXTRACTED]
+- [[soundcloudImport.ts]] - `imports` [EXTRACTED]
+- [[spotifyImport.ts]] - `imports` [EXTRACTED]
+- [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_31

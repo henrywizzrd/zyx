@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ImportScreen.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 30"
-location: "L26"
+community: "Community 0"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_0
 ---
 
 # ORDER
 
 ## Connections
-- [[ImportScreen.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_0

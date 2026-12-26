@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/InsideStep.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 15"
-location: "L185"
+community: "Community 21"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[InsideStep.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_21

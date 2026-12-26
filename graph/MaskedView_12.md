@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L54"
+community: "Community 9"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_9
 ---
 
 # MaskedView
 
 ## Connections
-- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen()]] - `calls` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_9

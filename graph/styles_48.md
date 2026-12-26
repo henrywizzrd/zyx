@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TopCluster.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 2"
-location: "L44"
+community: "Community 34"
+location: "L1134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[TopCluster.tsx]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_34

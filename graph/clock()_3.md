@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 42"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_42
 ---
 
 # clock()
@@ -15,4 +15,4 @@ tags:
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_42

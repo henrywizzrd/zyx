@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 57
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Place]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[f()_7]] - code - src/components/collection/globeTexture.ts
+- [[fx()]] - code - src/components/collection/Globe.tsx
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[hsl()_2]] - code - src/components/collection/globeTexture.ts
+- [[hueOf()_1]] - code - src/components/collection/globeTexture.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[text()_1]] - code - src/components/collection/globeTexture.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,23 +47,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 21 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 52, connects to 13 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
-- [[clientToken()]] - degree 6, connects to 3 communities
-- [[webInfo()]] - degree 6, connects to 3 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 2 communities
+- [[Globe.tsx]] - degree 21, connects to 6 communities
+- [[globeTexture.ts]] - degree 19, connects to 5 communities
+- [[Globe]] - degree 5, connects to 2 communities
+- [[GlobeTexture]] - degree 13, connects to 1 community
+- [[itemKey()]] - degree 9, connects to 1 community

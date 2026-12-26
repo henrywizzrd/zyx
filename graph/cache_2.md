@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 30"
-location: "L123"
+community: "Community 120"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_120
 ---
 
 # cache
 
 ## Connections
-- [[skin.ts]] - `contains` [EXTRACTED]
+- [[coverGradient.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_120

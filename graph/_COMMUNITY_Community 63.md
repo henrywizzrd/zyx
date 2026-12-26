@@ -1,43 +1,42 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Community 63
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[GREY]] - code - src/theme/grayCover.ts
-- [[ROW_4]] - code - src/theme/grayCover.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[build()_2]] - code - src/theme/coverTint.ts
-- [[cache_4]] - code - src/theme/grayCover.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[draw()_1]] - code - src/theme/grayCover.ts
-- [[f()_6]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[grayCover.ts]] - code - src/theme/grayCover.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hex()_3]] - code - src/theme/toonCover.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[line_2]] - code - src/theme/toonCover.ts
-- [[lum()_3]] - code - src/theme/toonCover.ts
-- [[mem_2]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_3]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_26]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_2]] - code - src/theme/coverTint.ts
-- [[toRgb()_1]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGrayCover()]] - code - src/theme/grayCover.ts
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_2]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[styles_77]] - code - src/components/PlayerTransition.tsx
+- [[useHeavyReady()]] - code - src/components/lightOpen.ts
+- [[vinylArt]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,31 +46,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 62]]
 - 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 11 communities
-- [[toonCover.ts]] - degree 24, connects to 8 communities
-- [[grayCover.ts]] - degree 12, connects to 6 communities
-- [[thumbCandidates()]] - degree 12, connects to 5 communities
-- [[read()_3]] - degree 7, connects to 3 communities
+- [[PlayerTransition.tsx]] - degree 72, connects to 22 communities
+- [[PlayerTransition()]] - degree 20, connects to 9 communities
+- [[lightOpen.ts]] - degree 9, connects to 5 communities
+- [[useHeavyReady()]] - degree 5, connects to 3 communities
+- [[LIGHT_OPEN]] - degree 5, connects to 3 communities

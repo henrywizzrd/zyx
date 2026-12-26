@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/StatsScreen.tsx"
+source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 2"
-location: "L248"
+community: "Community 4"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[StatsScreen.tsx]] - `contains` [EXTRACTED]
+- [[Win.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_4

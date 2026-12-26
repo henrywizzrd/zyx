@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 6"
-location: "L482"
+community: "Community 76"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_76
 ---
 
 # styles
 
 ## Connections
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_76

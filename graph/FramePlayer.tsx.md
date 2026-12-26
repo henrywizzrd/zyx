@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 55"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_3
 ---
 
 # FramePlayer.tsx
@@ -16,18 +16,18 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverGradient]] - `imports` [EXTRACTED]
-- [[DOTS_1]] - `imports` [EXTRACTED]
+- [[DOTS]] - `imports` [EXTRACTED]
 - [[EASY]] - `contains` [EXTRACTED]
 - [[FrameNowPlaying()]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Hsl]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE_1]] - `contains` [EXTRACTED]
+- [[MOVE]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal]] - `imports` [EXTRACTED]
+- [[Pal_1]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerDots()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -47,9 +47,9 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Times]] - `contains` [EXTRACTED]
 - [[VolumeBar()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[coverGradient.ts]] - `imports_from` [EXTRACTED]
-- [[css()]] - `contains` [EXTRACTED]
+- [[css()_1]] - `contains` [EXTRACTED]
 - [[fmt()_1]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lineWidth()]] - `contains` [EXTRACTED]
-- [[lum()_2]] - `contains` [EXTRACTED]
+- [[lum()]] - `contains` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -71,9 +71,9 @@ tags:
 - [[ringFraction()]] - `imports` [EXTRACTED]
 - [[sceneOf()]] - `contains` [EXTRACTED]
 - [[setScrubSec()]] - `imports` [EXTRACTED]
-- [[styles_90]] - `contains` [EXTRACTED]
+- [[styles_44]] - `contains` [EXTRACTED]
 - [[tame()]] - `contains` [EXTRACTED]
-- [[toHsl()]] - `contains` [EXTRACTED]
+- [[toHsl()_1]] - `contains` [EXTRACTED]
 - [[toRgb()]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useVoiceOn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_3

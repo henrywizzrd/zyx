@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 126"
+community: "Community 76"
 location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_76
 ---
 
 # getMuseumMonth()
@@ -19,4 +19,4 @@ tags:
 - [[lastDays()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_76

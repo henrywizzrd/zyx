@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 99"
+community: "Community 94"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_94
 ---
 
 # deletePost()
@@ -17,8 +17,8 @@ tags:
 - [[isServerId()]] - `calls` [EXTRACTED]
 - [[menu()]] - `calls` [EXTRACTED]
 - [[readPosts()]] - `calls` [EXTRACTED]
-- [[sb()_12]] - `calls` [EXTRACTED]
+- [[sb()_11]] - `calls` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_94

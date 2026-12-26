@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 57"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_57
 ---
 
 # Globe
@@ -15,7 +15,7 @@ tags:
 - [[Globe.tsx]] - `contains` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[fx()_1]] - `calls` [EXTRACTED]
+- [[fx()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
 - [[polyfills.ts]] - degree 3, connects to 1 community

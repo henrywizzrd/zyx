@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 87"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_87
 ---
 
 # LogScreen()
@@ -20,7 +20,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ViewToggle()]] - `calls` [EXTRACTED]
 - [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
-- [[clear()_1]] - `contains` [EXTRACTED]
+- [[clear()_2]] - `contains` [EXTRACTED]
 - [[copyDay()]] - `calls` [EXTRACTED]
 - [[dayLabel()]] - `contains` [EXTRACTED]
 - [[dayOf()_1]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_87

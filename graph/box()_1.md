@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 28"
-location: "L572"
+community: "Community 60"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_60
 ---
 
 # box()
 
 ## Connections
-- [[ToonMini()]] - `contains` [EXTRACTED]
+- [[StyleArt()]] - `contains` [EXTRACTED]
+- [[paint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_60

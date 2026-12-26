@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 30"
+community: "Community 18"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_18
 ---
 
 # isLightBg()
@@ -38,4 +38,4 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[hazeDark()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_18

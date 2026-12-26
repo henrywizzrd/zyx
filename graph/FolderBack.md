@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/Glyph.tsx"
 type: "code"
-community: "Community 1"
-location: "L59"
+community: "Community 4"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # FolderBack
@@ -16,4 +16,4 @@ tags:
 - [[LibCell()]] - `calls` [EXTRACTED]
 - [[LibraryWins.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

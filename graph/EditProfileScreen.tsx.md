@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # EditProfileScreen.tsx
@@ -67,7 +67,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_51]] - `contains` [EXTRACTED]
+- [[styles_67]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -80,4 +80,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wearBorder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

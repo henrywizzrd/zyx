@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/codeui/LibraryWins.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
 community: "Community 1"
-location: "L215"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[LibraryWins.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

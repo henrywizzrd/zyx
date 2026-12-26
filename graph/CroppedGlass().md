@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 132"
+community: "Community 0"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_0
 ---
 
 # CroppedGlass()
@@ -16,4 +16,4 @@ tags:
 - [[RimTest()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_0

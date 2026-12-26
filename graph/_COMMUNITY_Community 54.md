@@ -1,47 +1,45 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # Community 54
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage_1]] - code - src/screens/AuthGate.tsx
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[about.ts]] - code - src/data/about.ts
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[saveAbout()]] - code - src/data/about.ts
-- [[savedView()]] - code - src/screens/LibraryScreen.tsx
-- [[sb()_9]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[setSort()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useSession()]] - code - src/data/auth.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[Status_2]] - code - src/data/rooms.ts
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[notify()]] - code - src/data/rooms.ts
+- [[open()_8]] - code - src/data/rooms.ts
+- [[release()_2]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_9]] - code - src/data/rooms.ts
+- [[send()_3]] - code - src/components/RoomPopups.tsx
+- [[send()_4]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,57 +49,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 76]]
-- 18 edges to [[_COMMUNITY_Community 70]]
-- 16 edges to [[_COMMUNITY_Community 27]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 3]]
+- 22 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 69]]
+- 11 edges to [[_COMMUNITY_Community 135]]
+- 8 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 37]]
 - 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 98]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 110, connects to 39 communities
-- [[AuthGate.tsx]] - degree 29, connects to 10 communities
-- [[useSession()]] - degree 13, connects to 8 communities
-- [[about.ts]] - degree 23, connects to 7 communities
-- [[AuthGate()]] - degree 15, connects to 5 communities
+- [[rooms.ts]] - degree 68, connects to 17 communities
+- [[sb()_9]] - degree 16, connects to 4 communities
+- [[joinRoomByCode()]] - degree 14, connects to 4 communities
+- [[createRoom()]] - degree 14, connects to 3 communities
+- [[sendMessage()]] - degree 9, connects to 3 communities

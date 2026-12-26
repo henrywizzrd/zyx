@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 26"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_26
 ---
 
 # SettingsScreen()
@@ -21,13 +21,13 @@ tags:
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Seg()_1]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[SupportRow()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Toggle()_2]] - `calls` [EXTRACTED]
+- [[Toggle()_1]] - `calls` [EXTRACTED]
 - [[askInstaller()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
 - [[confirmReset()]] - `contains` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_26

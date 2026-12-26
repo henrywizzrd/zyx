@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Skeleton.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 64"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_64
 ---
 
 # RowBones()
@@ -18,4 +18,4 @@ tags:
 - [[Pulse()_2]] - `calls` [EXTRACTED]
 - [[Skeleton.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_64

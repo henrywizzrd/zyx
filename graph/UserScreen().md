@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 1"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # UserScreen()
@@ -21,7 +21,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `contains` [EXTRACTED]
 - [[applyPatch()]] - `calls` [EXTRACTED]
-- [[cover()_1]] - `contains` [EXTRACTED]
+- [[cover()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[fetchPosts()]] - `calls` [EXTRACTED]
 - [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[mono()]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[shareProfile()]] - `contains` [EXTRACTED]
-- [[tabBtn()_2]] - `contains` [EXTRACTED]
+- [[tabBtn()_1]] - `contains` [EXTRACTED]
 - [[toggleFollow()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

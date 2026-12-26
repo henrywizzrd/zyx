@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 11"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_11
 ---
 
 # TabTile()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[HomeBento.tsx]] - `contains` [EXTRACTED]
 - [[HomeTabTiles()]] - `calls` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[TabIcon()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[popShadowOffset()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_11

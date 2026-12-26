@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 62"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_62
 ---
 
 # LABELS
@@ -16,4 +16,4 @@ tags:
 - [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_62

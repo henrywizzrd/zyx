@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LabStamp.tsx"
 type: "code"
-community: "Community 150"
+community: "Community 26"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_26
 ---
 
 # two()
@@ -15,4 +15,4 @@ tags:
 - [[LabStamp.tsx]] - `contains` [EXTRACTED]
 - [[when()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_26

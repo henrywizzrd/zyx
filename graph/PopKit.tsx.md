@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_11
 ---
 
 # PopKit.tsx
@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[AText]] - `imports` [EXTRACTED]
 - [[AVATAR_COLORS]] - `contains` [EXTRACTED]
-- [[Avatar()]] - `contains` [EXTRACTED]
+- [[Avatar()_1]] - `contains` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[BlurView()]] - `imports` [EXTRACTED]
 - [[CloseIcon()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()_1]] - `contains` [EXTRACTED]
+- [[CoverBox()]] - `contains` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Digit()]] - `contains` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[Modal()]] - `imports` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `contains` [EXTRACTED]
+- [[PopButton()]] - `contains` [EXTRACTED]
 - [[PopCard()]] - `contains` [EXTRACTED]
 - [[PopInput()]] - `contains` [EXTRACTED]
 - [[PopupHeader()]] - `contains` [EXTRACTED]
@@ -71,8 +71,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_77]] - `contains` [EXTRACTED]
+- [[styles_23]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_11

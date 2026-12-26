@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 31"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_40
 ---
 
 # donations.ts
@@ -24,14 +24,14 @@ tags:
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TopDonor]] - `contains` [EXTRACTED]
 - [[Way]] - `contains` [EXTRACTED]
-- [[build()]] - `contains` [EXTRACTED]
+- [[build()_1]] - `contains` [EXTRACTED]
 - [[cacheGet()]] - `imports` [EXTRACTED]
 - [[cacheSet()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[fetchFunding()]] - `contains` [EXTRACTED]
 - [[goals()]] - `contains` [EXTRACTED]
 - [[iso()]] - `contains` [EXTRACTED]
-- [[num()]] - `contains` [EXTRACTED]
+- [[num()_1]] - `contains` [EXTRACTED]
 - [[opt()]] - `contains` [EXTRACTED]
 - [[ranking()]] - `contains` [EXTRACTED]
 - [[readFundingCache()]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[serverMonth()]] - `contains` [EXTRACTED]
 - [[wayOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_40

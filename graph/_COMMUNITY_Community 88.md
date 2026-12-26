@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[Cell()_5]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_7]] - code - src/components/Reorderable.tsx
-- [[Rect_3]] - code - src/components/gridLayout.ts
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[begin()_2]] - code - src/components/Reorderable.tsx
-- [[cell()_6]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[styles_108]] - code - src/components/Reorderable.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,18 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 21 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[Reorderable.tsx]] - degree 30, connects to 9 communities
-- [[Reorderable()]] - degree 18, connects to 7 communities
-- [[useReorderContext()]] - degree 4, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[searchPlaylists()]] - degree 7, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

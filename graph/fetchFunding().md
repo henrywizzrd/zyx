@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 31"
+community: "Community 40"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_40
 ---
 
 # fetchFunding()
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 - [[cacheSet()]] - `calls` [EXTRACTED]
 - [[donations.ts]] - `contains` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[opt()]] - `calls` [EXTRACTED]
 - [[sb()_7]] - `calls` [EXTRACTED]
 - [[useFunding()]] - `calls` [EXTRACTED]
 - [[useFundingPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_40

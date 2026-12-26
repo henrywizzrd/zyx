@@ -1,52 +1,56 @@
 ---
 type: community
-members: 39
+members: 43
 ---
 
 # Community 41
 
-**Members:** 39 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AmbientEffect()]] - code - src/components/AmbientLayer.tsx
-- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[levelOf()]] - code - src/components/glass/blurLevel.ts
-- [[load()_4]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[ref_react_native]] - concept
-- [[save()_2]] - code - src/components/glass/blurLevel.ts
-- [[set()_6]] - code - src/theme/a11y.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[start()]] - code - src/theme/a11y.ts
-- [[state_1]] - code - src/theme/a11y.ts
-- [[subs_17]] - code - src/components/glass/blurLevel.ts
-- [[subs_18]] - code - src/theme/a11y.ts
-- [[subscribe()_4]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_5]] - code - src/theme/a11y.ts
-- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[CoverTone]] - code - src/data/profile.ts
+- [[CropRect]] - code - src/data/profile.ts
+- [[PENDING()]] - code - src/data/profile.ts
+- [[PickResult]] - code - src/data/profile.ts
+- [[Profile]] - code - src/data/profile.ts
+- [[SYNC_ERR()]] - code - src/data/profile.ts
+- [[TEXT_REGION]] - code - src/data/profile.ts
+- [[checkNameTag()]] - code - src/data/profile.ts
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deleteFile()]] - code - src/data/profile.ts
+- [[ensureCoverTone()]] - code - src/data/profile.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[getProfile()]] - code - src/data/profile.ts
+- [[keepImage()]] - code - src/data/profile.ts
+- [[keeping]] - code - src/data/profile.ts
+- [[key()]] - code - src/data/profile.ts
+- [[measureCoverTone()]] - code - src/data/profile.ts
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[profile.ts]] - code - src/data/profile.ts
+- [[pushProfile()]] - code - src/data/profile.ts
+- [[rebaseAppFile()]] - code - src/data/files.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_file_system]] - concept
+- [[ref_expo_image_manipulator]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[removeProfileImage()]] - code - src/data/profile.ts
+- [[removeRemote()]] - code - src/data/profile.ts
+- [[save()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[saveCroppedCover()]] - code - src/data/profile.ts
+- [[saveImage()]] - code - src/data/profile.ts
+- [[sb()_8]] - code - src/data/profile.ts
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[syncProfile()]] - code - src/data/profile.ts
+- [[toRow()]] - code - src/data/profile.ts
+- [[updateProfile()]] - code - src/data/profile.ts
+- [[uploadImage()]] - code - src/data/profile.ts
+- [[useProfileSyncError()]] - code - src/data/profile.ts
+- [[userLink()]] - code - src/data/shareLink.ts
+- [[writeLocal()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,108 +60,53 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 2]]
-- 18 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 20]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 25]]
+- 28 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 5]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 29]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 100]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 66]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 47]]
 - 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 65]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[ref_react_native]] - degree 233, connects to 98 communities
-- [[blurLevel.ts]] - degree 31, connects to 8 communities
-- [[HazeFill.tsx]] - degree 16, connects to 4 communities
-- [[SkinFill.tsx]] - degree 14, connects to 4 communities
-- [[blurTarget.ts]] - degree 7, connects to 3 communities
+- [[currentAccount()]] - degree 82, connects to 20 communities
+- [[profile.ts]] - degree 66, connects to 19 communities
+- [[ref_expo_file_system]] - degree 21, connects to 12 communities
+- [[userLink()]] - degree 9, connects to 5 communities
+- [[files.ts]] - degree 8, connects to 5 communities

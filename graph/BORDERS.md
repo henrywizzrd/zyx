@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # BORDERS
@@ -17,4 +17,4 @@ tags:
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

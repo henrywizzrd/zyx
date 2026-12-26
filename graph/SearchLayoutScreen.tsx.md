@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchLayoutScreen.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_18
 ---
 
 # SearchLayoutScreen.tsx
@@ -22,7 +22,7 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()_5]] - `imports` [EXTRACTED]
 - [[SEARCH_LAYOUTS]] - `imports` [EXTRACTED]
 - [[SEARCH_TABS]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_2]] - `imports` [EXTRACTED]
+- [[Toggle()_1]] - `imports` [EXTRACTED]
 - [[getSearchLayout()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_18

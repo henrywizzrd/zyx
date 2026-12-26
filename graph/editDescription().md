@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 25"
 location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # editDescription()
@@ -15,4 +15,4 @@ tags:
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
 - [[setPlaylistDescription()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

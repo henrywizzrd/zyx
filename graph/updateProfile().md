@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 18"
+community: "Community 41"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_41
 ---
 
 # updateProfile()
@@ -23,9 +23,9 @@ tags:
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
-- [[save()]] - `calls` [EXTRACTED]
+- [[save()_1]] - `calls` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 58"
+community: "Community 54"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_54
 ---
 
 # createRoom()
@@ -21,10 +21,10 @@ tags:
 - [[leaveRoom()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()_9]] - `calls` [EXTRACTED]
 - [[setActive()]] - `calls` [EXTRACTED]
 - [[toRoom()]] - `calls` [EXTRACTED]
 - [[tracksOfLocal()]] - `calls` [EXTRACTED]
 - [[uploadTracks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_54

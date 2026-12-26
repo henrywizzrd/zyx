@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 66"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_66
 ---
 
 # useNavStack()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `contains` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[useIconNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_66

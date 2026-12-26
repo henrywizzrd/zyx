@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 138
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[load()_3]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[subs_4]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 6, connects to 1 community
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
-- [[getGenres()]] - degree 4, connects to 1 community
+- [[readPosts.ts]] - degree 10, connects to 4 communities
+- [[markPostRead()]] - degree 6, connects to 2 communities
+- [[isPostRead()]] - degree 6, connects to 1 community
+- [[comment()]] - degree 4, connects to 1 community
+- [[load()_3]] - degree 4, connects to 1 community

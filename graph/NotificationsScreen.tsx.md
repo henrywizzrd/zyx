@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # NotificationsScreen.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FILTERS]] - `contains` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[Filter]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_52]] - `contains` [EXTRACTED]
+- [[styles_8]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -79,4 +79,4 @@ tags:
 - [[userLink()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 18"
 location: "L651"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_18
 ---
 
 # PopPane()
@@ -15,15 +15,15 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[Label()_2]] - `calls` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Seg()_1]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[Toggle()_2]] - `calls` [EXTRACTED]
+- [[Toggle()_1]] - `calls` [EXTRACTED]
 - [[popSystemTheme()]] - `calls` [EXTRACTED]
 - [[setPop()]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 119"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_119
 ---
 
 # FeedIcon()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[HomeBento.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
-- [[Icon()_2]] - `calls` [EXTRACTED]
+- [[Icon()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabIcon()_1]] - `calls` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
-- [[line()_1]] - `calls` [EXTRACTED]
+- [[line()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_119

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 117"
+community: "Community 42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_42
 ---
 
 # ref_react_native_svg
@@ -17,7 +17,7 @@ tags:
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
-- [[Dots]] - `imports_from` [EXTRACTED]
+- [[Dots_1]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Glyph.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_117
+#graphify/concept #graphify/EXTRACTED #community/Community_42

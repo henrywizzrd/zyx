@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[pick()_2]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
+- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
+- [[NativeIcons]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_2]] - degree 2, connects to 1 community
-- [[rename()]] - degree 2, connects to 1 community
+- [[NativeIcons]] - degree 3, connects to 1 community

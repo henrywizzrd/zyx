@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 20"
-location: "L133"
+community: "Community 2"
+location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_2
 ---
 
 # play()
 
 ## Connections
-- [[AlexPopup()]] - `contains` [EXTRACTED]
-- [[dismiss()]] - `calls` [EXTRACTED]
+- [[openCard()]] - `calls` [EXTRACTED]
+- [[renderTop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_2

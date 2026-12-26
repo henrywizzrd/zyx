@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 68"
-location: "L19"
+community: "Community 7"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_7
 ---
 
 # MaskedView
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
-- [[LyricsViewInner()]] - `calls` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_7

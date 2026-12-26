@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[KeptCollection]] - code - src/data/keptCollections.ts
-- [[KeptKind]] - code - src/data/keptCollections.ts
-- [[fillKept()]] - code - src/data/keptCollections.ts
-- [[getKept()]] - code - src/data/keptCollections.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[ids]] - code - src/data/keptCollections.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keep()]] - code - src/data/keptCollections.ts
-- [[keptCollections.ts]] - code - src/data/keptCollections.ts
-- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
-- [[keyOf()]] - code - src/data/keptCollections.ts
-- [[mem]] - code - src/data/keptCollections.ts
-- [[onDisk]] - code - src/data/keptCollections.ts
-- [[remember()]] - code - src/data/keptCollections.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[send()_2]] - code - src/data/blackbox.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,20 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[keptCollections.ts]] - degree 27, connects to 10 communities
-- [[isDownloaded()]] - degree 8, connects to 3 communities
-- [[getKept()]] - degree 8, connects to 3 communities
-- [[fillKept()]] - degree 7, connects to 3 communities
-- [[keep()]] - degree 7, connects to 2 communities
+- [[blackbox.ts]] - degree 17, connects to 5 communities
+- [[logToText()]] - degree 8, connects to 3 communities
+- [[fmtTime()]] - degree 7, connects to 3 communities
+- [[LogLine]] - degree 4, connects to 3 communities
+- [[blackBoxSnapshot()]] - degree 5, connects to 2 communities

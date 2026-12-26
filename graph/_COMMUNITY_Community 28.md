@@ -1,61 +1,62 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 28
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Card_1]] - code - src/components/LookShelf.tsx
-- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
-- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Group()]] - code - src/components/SettingsUI.tsx
-- [[Label()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LookShelf()]] - code - src/components/LookShelf.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[PageHeader()]] - code - src/components/SettingsUI.tsx
-- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()_6]] - code - src/components/SettingsUI.tsx
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchArt]] - code - src/components/LookArt.tsx
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[Seg()_1]] - code - src/components/SettingsUI.tsx
-- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Toggle()_2]] - code - src/components/SettingsUI.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[box()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[fx()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[nameOf()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[one()_1]] - code - src/components/search/layout.ts
-- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sameLayout()]] - code - src/components/search/layout.ts
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[set()_4]] - code - src/screens/SearchLayoutScreen.tsx
-- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[setPop()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[styles_64]] - code - src/components/SettingsUI.tsx
-- [[subs_14]] - code - src/components/search/layout.ts
-- [[useSearchLayout()]] - code - src/components/search/layout.ts
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[AmbientEffect()]] - code - src/components/AmbientLayer.tsx
+- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[Drift()]] - code - src/components/codeui/MapBackground.tsx
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[MAP_SECONDS]] - code - src/components/codeui/mapShader.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[MapBackground()]] - code - src/components/codeui/MapBackground.tsx
+- [[MapBackground.tsx]] - code - src/components/codeui/MapBackground.tsx
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[clock_1]] - code - src/components/codeui/MapBackground.tsx
+- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[load()_4]] - code - src/components/glass/blurLevel.ts
+- [[mapShader()]] - code - src/components/codeui/mapShader.ts
+- [[mapShader.ts]] - code - src/components/codeui/mapShader.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[ref_assets_code_map_png]] - concept
+- [[ref_react_native]] - concept
+- [[save()]] - code - src/components/glass/blurLevel.ts
+- [[set()_2]] - code - src/theme/a11y.ts
+- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[start()]] - code - src/theme/a11y.ts
+- [[state_2]] - code - src/theme/a11y.ts
+- [[subs_9]] - code - src/components/glass/blurLevel.ts
+- [[subs_10]] - code - src/theme/a11y.ts
+- [[subscribe()_2]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_3]] - code - src/theme/a11y.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,49 +66,105 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 44 edges to [[_COMMUNITY_Community 30]]
-- 35 edges to [[_COMMUNITY_Community 1]]
-- 24 edges to [[_COMMUNITY_Community 24]]
-- 24 edges to [[_COMMUNITY_Community 52]]
-- 23 edges to [[_COMMUNITY_Community 31]]
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 16 edges to [[_COMMUNITY_Community 3]]
-- 12 edges to [[_COMMUNITY_Community 100]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 7 edges to [[_COMMUNITY_Community 69]]
+- 31 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 36]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 5]]
 - 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 144]]
 - 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[SettingsUI.tsx]] - degree 51, connects to 16 communities
-- [[ThemeStudioScreen()]] - degree 27, connects to 15 communities
-- [[POP_ACCENTS]] - degree 26, connects to 15 communities
-- [[SearchLayoutScreen.tsx]] - degree 41, connects to 14 communities
-- [[PageHeader()]] - degree 40, connects to 14 communities
+- [[ref_react_native]] - degree 233, connects to 93 communities
+- [[MapBackground.tsx]] - degree 21, connects to 9 communities
+- [[blurLevel.ts]] - degree 31, connects to 6 communities
+- [[RoomTicket.tsx]] - degree 9, connects to 5 communities
+- [[HazeFill.tsx]] - degree 16, connects to 3 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L92"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,13 +13,14 @@ tags:
 
 ## Connections
 - [[Image()]] - `calls` [EXTRACTED]
-- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[like()]] - `calls` [EXTRACTED]
+- [[followBack()]] - `calls` [EXTRACTED]
+- [[join()_1]] - `calls` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
-- [[row()]] - `calls` [EXTRACTED]
+- [[pill()]] - `calls` [EXTRACTED]
+- [[sentence()]] - `calls` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

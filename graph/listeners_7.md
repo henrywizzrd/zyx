@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 75"
-location: "L9"
+community: "Community 84"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_84
 ---
 
 # listeners
 
 ## Connections
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_84

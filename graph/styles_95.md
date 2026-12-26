@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/FpsMeter.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 60"
-location: "L97"
+community: "Community 8"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 27"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_27
 ---
 
 # DeckSheet()
@@ -37,7 +37,7 @@ tags:
 - [[VoicePage()]] - `calls` [EXTRACTED]
 - [[Word()]] - `calls` [EXTRACTED]
 - [[cancelSleepTimer()]] - `calls` [EXTRACTED]
-- [[close()_5]] - `contains` [EXTRACTED]
+- [[close()_3]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[setEqOn()]] - `calls` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
 - [[setReverbOn()]] - `calls` [EXTRACTED]
-- [[show()_2]] - `contains` [EXTRACTED]
+- [[show()_1]] - `contains` [EXTRACTED]
 - [[sleepLeftMinutes()]] - `calls` [EXTRACTED]
 - [[sleepMinutes()]] - `calls` [EXTRACTED]
 - [[solo()]] - `contains` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_27

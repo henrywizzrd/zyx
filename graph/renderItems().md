@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 4"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_4
 ---
 
 # renderItems()
 
 ## Connections
-- [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[LibCell()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[titleOf()]] - `calls` [EXTRACTED]
 - [[whenPlayed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_4

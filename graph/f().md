@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/look.ts"
+source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 131"
-location: "L47"
+community: "Community 120"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_120
 ---
 
 # f()
 
 ## Connections
-- [[hsl()]] - `contains` [EXTRACTED]
+- [[fromHsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_120

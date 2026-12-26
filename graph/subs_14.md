@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/layout.ts"
+source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 28"
-location: "L42"
+community: "Community 36"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_36
 ---
 
 # subs
 
 ## Connections
-- [[searchlayout.ts]] - `contains` [EXTRACTED]
+- [[engine.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 3"
 location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_3
 ---
 
 # Ring
 
 ## Connections
 - [[ACircle]] - `calls` [EXTRACTED]
-- [[APath_2]] - `calls` [EXTRACTED]
+- [[APath_1]] - `calls` [EXTRACTED]
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[ringPoint()]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_3

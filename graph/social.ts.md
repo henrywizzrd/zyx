@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 99"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_94
 ---
 
 # social.ts
@@ -45,7 +45,7 @@ tags:
 - [[readPosts()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[sampleReposts()]] - `contains` [EXTRACTED]
-- [[sb()_12]] - `contains` [EXTRACTED]
+- [[sb()_11]] - `contains` [EXTRACTED]
 - [[syncPosts()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `contains` [EXTRACTED]
 - [[toggleLikePost()]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useMyPosts()]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_94

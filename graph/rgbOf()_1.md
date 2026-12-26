@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 2"
 location: "L1030"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_2
 ---
 
 # rgbOf()
@@ -15,4 +15,4 @@ tags:
 - [[GenreTile()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_2

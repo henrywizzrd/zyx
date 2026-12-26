@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_0
 ---
 
 # HomeSwitcher.tsx
 
 ## Connections
-- [[EASE_2]] - `contains` [EXTRACTED]
+- [[EASE]] - `contains` [EXTRACTED]
 - [[FeedIcon()]] - `imports` [EXTRACTED]
 - [[ForYouIcon()]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
@@ -21,9 +21,9 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher()]] - `contains` [EXTRACTED]
 - [[HomeTabId]] - `imports` [EXTRACTED]
-- [[Icon()_2]] - `contains` [EXTRACTED]
+- [[Icon()]] - `contains` [EXTRACTED]
 - [[KEY]] - `contains` [EXTRACTED]
-- [[ORDER_1]] - `contains` [EXTRACTED]
+- [[ORDER]] - `contains` [EXTRACTED]
 - [[RoomIcon()]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -44,10 +44,10 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_110]] - `contains` [EXTRACTED]
+- [[styles]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_0

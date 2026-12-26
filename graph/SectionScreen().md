@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 2"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # SectionScreen()
@@ -19,7 +19,7 @@ tags:
 - [[MoreTile()]] - `calls` [EXTRACTED]
 - [[PillButton()]] - `calls` [EXTRACTED]
 - [[RangeChips()]] - `calls` [EXTRACTED]
-- [[RoundGlass()_1]] - `calls` [EXTRACTED]
+- [[RoundGlass()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

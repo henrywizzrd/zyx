@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 41"
+community: "Community 28"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_28
 ---
 
 # countLiveBlur()
@@ -16,4 +16,4 @@ tags:
 - [[HazeFill.tsx]] - `imports` [EXTRACTED]
 - [[blurLevel.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_28

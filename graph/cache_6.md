@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/VectorIcon.tsx"
+source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 8"
-location: "L15"
+community: "Community 74"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_74
 ---
 
 # cache
 
 ## Connections
-- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
+- [[shaders.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_74

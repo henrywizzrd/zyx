@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 59"
+community: "Community 30"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_30
 ---
 
 # startImport()
@@ -16,11 +16,11 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[addToPlaylist()]] - `calls` [EXTRACTED]
 - [[createPlaylist()]] - `calls` [EXTRACTED]
-- [[end()_4]] - `contains` [EXTRACTED]
+- [[end()_1]] - `contains` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
 - [[fetchSoundCloudList()]] - `calls` [EXTRACTED]
 - [[fetchSpotifyList()]] - `calls` [EXTRACTED]
-- [[gone()_1]] - `contains` [EXTRACTED]
+- [[gone()]] - `contains` [EXTRACTED]
 - [[importJob.ts]] - `contains` [EXTRACTED]
 - [[isSoundCloudLink()]] - `calls` [EXTRACTED]
 - [[keepMissing()]] - `calls` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[ytmusic()]] - `calls` [EXTRACTED]
 - [[zyxListIn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_30

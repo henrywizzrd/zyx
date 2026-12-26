@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 1"
+community: "Community 9"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_9
 ---
 
 # isCode()
@@ -21,11 +21,9 @@ tags:
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cell()_1]] - `calls` [EXTRACTED]
+- [[Cell()_5]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[DockGlyph()]] - `calls` [EXTRACTED]
-- [[DockIcons.tsx]] - `imports` [EXTRACTED]
 - [[DrawerPush()]] - `calls` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
@@ -44,14 +42,14 @@ tags:
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
 - [[MediaCard()]] - `calls` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopWords()]] - `calls` [EXTRACTED]
 - [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[Quick()]] - `calls` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
@@ -67,20 +65,20 @@ tags:
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports` [EXTRACTED]
 - [[blocks()]] - `calls` [EXTRACTED]
-- [[card()_4]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 - [[chipSkin()]] - `calls` [EXTRACTED]
 - [[header()]] - `calls` [EXTRACTED]
 - [[inWindow()]] - `calls` [EXTRACTED]
 - [[notchPath()]] - `calls` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
-- [[row()]] - `calls` [EXTRACTED]
+- [[row()_1]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_9

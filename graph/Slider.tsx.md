@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_42
 ---
 
 # Slider.tsx
@@ -16,7 +16,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_4]] - `contains` [EXTRACTED]
+- [[SPRING]] - `contains` [EXTRACTED]
 - [[Slider()]] - `contains` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_42

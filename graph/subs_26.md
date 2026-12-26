@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/data/country.ts"
 type: "code"
-community: "Community 63"
-location: "L17"
+community: "Community 64"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_64
 ---
 
 # subs
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[country.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_64

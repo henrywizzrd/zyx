@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 55"
-location: "L57"
+community: "Community 10"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_10
 ---
 
 # Pal
 
 ## Connections
-- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_10

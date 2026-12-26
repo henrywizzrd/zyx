@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/CardDeck.tsx"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 20"
-location: "L265"
+community: "Community 40"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_40
 ---
 
 # styles
 
 ## Connections
-- [[CardDeck.tsx]] - `contains` [EXTRACTED]
+- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 104
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Ctx_4]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[report()]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_2]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[initSentry()]] - code - src/sentry.ts
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[read()]] - code - src/components/LabStamp.tsx
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[sentry.ts]] - code - src/sentry.ts
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,23 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 9 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
-- [[getGlassEngine()]] - degree 4, connects to 1 community
-- [[report()]] - degree 4, connects to 1 community
+- [[AppUpdater.tsx]] - degree 13, connects to 7 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 6 communities
+- [[ref_expo_updates]] - degree 9, connects to 4 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 4 communities
+- [[AppUpdater()]] - degree 7, connects to 3 communities

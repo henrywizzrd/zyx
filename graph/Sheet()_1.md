@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # Sheet()
 
 ## Connections
-- [[Bar()_3]] - `calls` [EXTRACTED]
-- [[Icon()]] - `calls` [EXTRACTED]
+- [[Bar()_2]] - `calls` [EXTRACTED]
+- [[Icon()_1]] - `calls` [EXTRACTED]
 - [[PopButtons()]] - `calls` [EXTRACTED]
 - [[PopRow()_1]] - `calls` [EXTRACTED]
 - [[PopTitle()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[downloadApk()]] - `calls` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]
 - [[getInstaller()]] - `calls` [EXTRACTED]
-- [[go()_1]] - `calls` [EXTRACTED]
+- [[go()]] - `calls` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 - [[installerName()]] - `calls` [EXTRACTED]
 - [[later()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

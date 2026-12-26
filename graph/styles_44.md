@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 2"
-location: "L319"
+community: "Community 3"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_3
 ---
 
 # styles
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_3

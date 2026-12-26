@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_43
 ---
 
 # WrapPill.tsx
@@ -17,7 +17,7 @@ tags:
 - [[GREY_LIGHT]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
-- [[Star()]] - `contains` [EXTRACTED]
+- [[Star()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_STARS]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -37,11 +37,11 @@ tags:
 - [[runLoop()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_71]] - `contains` [EXTRACTED]
+- [[styles_59]] - `contains` [EXTRACTED]
 - [[toon]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
 - [[useStill()]] - `imports` [EXTRACTED]
 - [[wrapReady()]] - `imports` [EXTRACTED]
 - [[wrapYear()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_43

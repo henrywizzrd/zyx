@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 83"
-location: "L377"
+community: "Community 9"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_9
 ---
 
 # row()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[Playing()]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_9

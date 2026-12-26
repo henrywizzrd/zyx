@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 34"
 location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_34
 ---
 
 # useDiscStyle()
@@ -16,8 +16,8 @@ tags:
 - [[DiscUnder]] - `calls` [EXTRACTED]
 - [[GhostArc]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[swapDX()]] - `calls` [EXTRACTED]
 - [[swapDY()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_34

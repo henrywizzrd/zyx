@@ -1,22 +1,22 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 16"
-location: "L114"
+community: "Community 11"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_11
 ---
 
 # CoverBox()
 
 ## Connections
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
+- [[PlaylistRow()]] - `calls` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[greyTile()]] - `calls` [EXTRACTED]
-- [[popThumb()]] - `calls` [EXTRACTED]
-- [[renderItems()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_11

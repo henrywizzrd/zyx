@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/TopPath.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # TopPath()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Btn()_1]] - `calls` [EXTRACTED]
+- [[Btn()_4]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[slug()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

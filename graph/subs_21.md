@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 45"
-location: "L22"
+community: "Community 5"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_5
 ---
 
 # subs
 
 ## Connections
-- [[applog.ts]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 95
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[CodeArt()]] - code - src/components/LookArt.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[LOOK_NAME]] - code - src/player/looks.ts
-- [[LookCard()]] - code - src/components/SettingsLook.tsx
-- [[PLAYER_LOOKS]] - code - src/player/looks.ts
-- [[SIDEWAYS]] - code - src/player/looks.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[bit()]] - code - src/components/LookArt.tsx
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[lookOf()]] - code - src/player/looks.ts
-- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
-- [[looks.ts]] - code - src/player/looks.ts
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[styles_112]] - code - src/components/SettingsLook.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[win()_1]] - code - src/components/LookArt.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_4]] - code - src/player/sleepTimer.ts
+- [[subs_31]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,25 +35,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 52]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 11 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 47, connects to 13 communities
-- [[LookCard()]] - degree 17, connects to 5 communities
-- [[looks.ts]] - degree 12, connects to 5 communities
-- [[lookOfTheme()]] - degree 6, connects to 3 communities
-- [[useNavStack()]] - degree 5, connects to 3 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 7 communities
+- [[useSleepTimerSheet()]] - degree 14, connects to 6 communities
+- [[liveSleepTimer()]] - degree 6, connects to 3 communities
+- [[sleepLeftMinutes()]] - degree 6, connects to 3 communities

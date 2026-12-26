@@ -1,56 +1,58 @@
 ---
 type: community
-members: 43
+members: 45
 ---
 
 # Community 38
 
-**Members:** 43 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LANGUAGES]] - code - src/i18n/strings.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[field()_2]] - code - src/screens/AuthScreen.tsx
+- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_6]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_50]] - code - src/screens/onboarding/Flow.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,37 +62,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 24]]
-- 22 edges to [[_COMMUNITY_Community 32]]
-- 11 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 131]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 31 edges to [[_COMMUNITY_Community 33]]
+- 15 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[types.ts]] - degree 62, connects to 17 communities
-- [[presets.ts]] - degree 17, connects to 7 communities
-- [[strings.ts]] - degree 10, connects to 5 communities
-- [[Theme]] - degree 18, connects to 4 communities
-- [[smokeTones.ts]] - degree 16, connects to 4 communities
+- [[Flow.tsx]] - degree 49, connects to 13 communities
+- [[AuthGate.tsx]] - degree 29, connects to 10 communities
+- [[about.ts]] - degree 23, connects to 7 communities
+- [[AuthScreen()]] - degree 34, connects to 5 communities
+- [[AboutFlow()]] - degree 23, connects to 5 communities

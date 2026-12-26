@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 6"
+community: "Community 3"
 location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_3
 ---
 
 # useFxMode()
@@ -28,4 +28,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_3

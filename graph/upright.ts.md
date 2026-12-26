@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 18"
+community: "Community 100"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_100
 ---
 
 # upright.ts
@@ -20,4 +20,4 @@ tags:
 - [[letTurn()]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_100

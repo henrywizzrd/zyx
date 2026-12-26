@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 82"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_82
 ---
 
 # ThemeStudioScreen()
@@ -29,7 +29,7 @@ tags:
 - [[deleteAppFile()_1]] - `indirect_call` [INFERRED]
 - [[lookKey()]] - `calls` [EXTRACTED]
 - [[lookOfTheme()]] - `calls` [EXTRACTED]
-- [[nameOf()_2]] - `contains` [EXTRACTED]
+- [[nameOf()_4]] - `contains` [EXTRACTED]
 - [[pickBg()]] - `contains` [EXTRACTED]
 - [[use()]] - `contains` [EXTRACTED]
 - [[useBlurPick()]] - `calls` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_82

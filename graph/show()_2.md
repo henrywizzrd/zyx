@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/glass/Lens.tsx"
 type: "code"
 community: "Community 36"
-location: "L118"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # show()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
-- [[press()]] - `calls` [EXTRACTED]
+- [[Lens()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

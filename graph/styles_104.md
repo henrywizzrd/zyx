@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 74"
-location: "L242"
+community: "Community 84"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_84
 ---
 
 # styles
 
 ## Connections
-- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_84

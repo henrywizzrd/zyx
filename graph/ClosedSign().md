@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 11"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_11
 ---
 
 # ClosedSign()
@@ -17,4 +17,4 @@ tags:
 - [[SnowLayer()]] - `calls` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_11

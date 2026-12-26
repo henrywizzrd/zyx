@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[KeptCollection]] - code - src/data/keptCollections.ts
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[ids]] - code - src/data/keptCollections.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keep()]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[mem]] - code - src/data/keptCollections.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[remember()]] - code - src/data/keptCollections.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 120]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[keptCollections.ts]] - degree 27, connects to 10 communities
+- [[fillKept()]] - degree 7, connects to 4 communities
+- [[isDownloaded()]] - degree 8, connects to 3 communities
+- [[getKept()]] - degree 8, connects to 3 communities
+- [[keep()]] - degree 7, connects to 2 communities

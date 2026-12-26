@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[Drift()]] - code - src/components/codeui/MapBackground.tsx
-- [[MAP_SECONDS]] - code - src/components/codeui/mapShader.ts
-- [[MapBackground()]] - code - src/components/codeui/MapBackground.tsx
-- [[MapBackground.tsx]] - code - src/components/codeui/MapBackground.tsx
-- [[Stage]] - code - src/components/playerStage.ts
-- [[clock_1]] - code - src/components/codeui/MapBackground.tsx
-- [[listeners_1]] - code - src/components/playerStage.ts
-- [[mapShader()]] - code - src/components/codeui/mapShader.ts
-- [[mapShader.ts]] - code - src/components/codeui/mapShader.ts
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[ref_assets_code_map_png]] - concept
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[subscribe()]] - code - src/components/playerStage.ts
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName]] - code - src/components/TicketPost.tsx
+- [[Look]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()]] - code - src/components/TicketPost.tsx
+- [[styles_20]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[MapBackground.tsx]] - degree 21, connects to 9 communities
-- [[useAmbientOff()]] - degree 8, connects to 3 communities
-- [[playerStage.ts]] - degree 11, connects to 2 communities
-- [[MapBackground()]] - degree 6, connects to 2 communities
-- [[Drift()]] - degree 4, connects to 1 community
+- [[TicketPost.tsx]] - degree 32, connects to 9 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[Burst()]] - degree 3, connects to 1 community
+- [[useTicketLook()]] - degree 3, connects to 1 community

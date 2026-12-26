@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppUpdater.tsx"
 type: "code"
-community: "Community 151"
+community: "Community 104"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_104
 ---
 
 # AppUpdater.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AppUpdater()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[stopMusic()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_104

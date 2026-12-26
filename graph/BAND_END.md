@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/TopPath.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 25"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_25
 ---
 
 # BAND_END
@@ -15,4 +15,4 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[TopPath.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_25

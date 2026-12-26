@@ -1,20 +1,20 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_9
 ---
 
 # ArtistScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[ArtistPage_1]] - `imports` [EXTRACTED]
 - [[ArtistPage]] - `imports` [EXTRACTED]
+- [[ArtistPage_1]] - `imports` [EXTRACTED]
 - [[ArtistScreen()]] - `contains` [EXTRACTED]
 - [[CODE]] - `imports` [EXTRACTED]
 - [[Card]] - `imports` [EXTRACTED]
@@ -28,9 +28,9 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
-- [[IconName]] - `imports` [EXTRACTED]
+- [[IconName_1]] - `imports` [EXTRACTED]
 - [[MONO]] - `imports` [EXTRACTED]
-- [[MaskedView_1]] - `contains` [EXTRACTED]
+- [[MaskedView_12]] - `contains` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
@@ -90,7 +90,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_22]] - `contains` [EXTRACTED]
+- [[styles_113]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -110,4 +110,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_9

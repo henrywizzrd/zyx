@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_8]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_5]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[RoomSync.tsx]] - degree 18, connects to 9 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
+- [[Sync()]] - degree 10, connects to 2 communities
+- [[useRoom()]] - degree 7, connects to 2 communities
+- [[publishNowPlaying()]] - degree 6, connects to 2 communities

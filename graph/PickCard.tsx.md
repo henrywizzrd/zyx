@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/PickCard.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_9
 ---
 
 # PickCard.tsx
@@ -29,7 +29,7 @@ tags:
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_17]] - `contains` [EXTRACTED]
+- [[styles_111]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_9

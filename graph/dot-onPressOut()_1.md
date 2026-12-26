@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDockLand.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 10"
-location: "L92"
+community: "Community 75"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_75
 ---
 
 # .onPressOut()
 
 ## Connections
-- [[squish()_1]] - `method` [EXTRACTED]
+- [[squish()_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 103"
+community: "Community 46"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_46
 ---
 
 # PopupSheet()
@@ -30,15 +30,15 @@ tags:
 - [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
-- [[gone()]] - `contains` [EXTRACTED]
+- [[close()_4]] - `contains` [EXTRACTED]
+- [[gone()_1]] - `contains` [EXTRACTED]
 - [[leave()]] - `contains` [EXTRACTED]
 - [[swiped()]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_46

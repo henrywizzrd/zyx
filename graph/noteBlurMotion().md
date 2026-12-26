@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 41"
+community: "Community 28"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_28
 ---
 
 # noteBlurMotion()
@@ -17,7 +17,7 @@ tags:
 - [[endMotion()]] - `calls` [EXTRACTED]
 - [[load()_4]] - `calls` [EXTRACTED]
 - [[nextBlur()]] - `calls` [EXTRACTED]
-- [[save()_2]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_28

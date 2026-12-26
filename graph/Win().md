@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # Win()
@@ -18,4 +18,4 @@ tags:
 - [[WinBar()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

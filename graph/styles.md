@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
 community: "Community 0"
-location: "L239"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

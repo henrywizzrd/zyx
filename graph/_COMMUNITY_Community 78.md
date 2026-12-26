@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 78
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[BeachScene]] - code - src/screens/beachFlat.ts
@@ -27,7 +27,6 @@ members: 24
 - [[rng()]] - code - src/screens/beachFlat.ts
 - [[same()]] - code - src/screens/beachFlat.ts
 - [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
 - [[swellShape()]] - code - src/screens/beachFlat.ts
 - [[trace()]] - code - src/screens/beachFlat.ts
 - [[turn()]] - code - src/screens/beachFlat.ts
@@ -41,12 +40,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[beachFlat.ts]] - degree 19, connects to 2 communities
 - [[buildBeach()]] - degree 14, connects to 1 community
 - [[sandTitle()]] - degree 5, connects to 1 community
-- [[shoreOf()]] - degree 4, connects to 1 community
 - [[SURGE]] - degree 2, connects to 1 community

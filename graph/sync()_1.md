@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 29"
+community: "Community 32"
 location: "L2006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_32
 ---
 
 # sync()
@@ -17,7 +17,7 @@ tags:
 - [[dot-play()]] - `calls` [INFERRED]
 - [[dot-pos()]] - `calls` [INFERRED]
 - [[applyMode()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 - [[catchUp()]] - `calls` [EXTRACTED]
 - [[crossfadeSource()]] - `calls` [EXTRACTED]
 - [[endHold()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[flog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[fxTick()]] - `calls` [EXTRACTED]
-- [[hold()]] - `calls` [EXTRACTED]
+- [[hold()_1]] - `calls` [EXTRACTED]
 - [[holding()]] - `calls` [EXTRACTED]
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[lookForHole()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[transition()]] - `calls` [EXTRACTED]
 - [[waitForSource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_32

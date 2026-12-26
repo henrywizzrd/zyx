@@ -1,24 +1,18 @@
 ---
-source_file: "src/components/RoomPopups.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 4"
-location: "L71"
+community: "Community 5"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_5
 ---
 
 # row()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
-- [[ChatPanel()]] - `contains` [EXTRACTED]
-- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()_1]] - `calls` [EXTRACTED]
-- [[hhmm()]] - `calls` [EXTRACTED]
-- [[sameGroup()]] - `calls` [EXTRACTED]
-- [[sig()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_5

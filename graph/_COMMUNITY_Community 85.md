@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 85
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight_2]] - code - src/music/genreCache.ts
-- [[key()_1]] - code - src/music/genreCache.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem_3]] - code - src/music/genreCache.ts
-- [[open()_13]] - code - src/screens/openContext.ts
-- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
-- [[openCard()_2]] - code - src/screens/SearchScreen.tsx
-- [[play()_3]] - code - src/components/AlexBubble.tsx
-- [[play()_4]] - code - src/screens/SearchScreen.tsx
-- [[playGenre()]] - code - src/screens/GenreScreen.tsx
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[renderTop()]] - code - src/screens/SearchScreen.tsx
-- [[startMix()]] - code - src/screens/openContext.ts
-- [[toTrack()]] - code - src/music/lazy.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[Look_3]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()_2]] - code - src/components/HomeMini.tsx
+- [[Row()_9]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[drop()_3]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[settle()_3]] - code - src/components/HomeMini.tsx
+- [[styles_106]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,35 +37,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 39]]
-- 12 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 71]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[ytmusic()]] - degree 54, connects to 21 communities
-- [[toTrack()]] - degree 41, connects to 17 communities
-- [[genreCache.ts]] - degree 19, connects to 8 communities
-- [[renderTop()]] - degree 8, connects to 4 communities
-- [[useGenres()]] - degree 7, connects to 3 communities
+- [[HomeMini.tsx]] - degree 57, connects to 17 communities
+- [[EditHome()]] - degree 14, connects to 5 communities
+- [[HomeEditScreen.tsx]] - degree 12, connects to 5 communities
+- [[Row()_9]] - degree 10, connects to 3 communities
+- [[HomeResetButton()]] - degree 9, connects to 2 communities

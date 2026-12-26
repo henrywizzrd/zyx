@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 46"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_47
 ---
 
 # downloads.ts
@@ -35,7 +35,7 @@ tags:
 - [[downloadProgress()]] - `contains` [EXTRACTED]
 - [[downloadState()]] - `contains` [EXTRACTED]
 - [[downloadedCount()]] - `contains` [EXTRACTED]
-- [[emit()_1]] - `contains` [EXTRACTED]
+- [[emit()]] - `contains` [EXTRACTED]
 - [[fs()_2]] - `contains` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getDownloads()]] - `imports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
-- [[listeners_5]] - `contains` [EXTRACTED]
+- [[listeners_4]] - `contains` [EXTRACTED]
 - [[localCover()]] - `contains` [EXTRACTED]
 - [[localUri()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -70,4 +70,4 @@ tags:
 - [[useOnlyDownloaded()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_47

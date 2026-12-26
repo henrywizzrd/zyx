@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 53"
-location: "L231"
+community: "Community 43"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_43
 ---
 
 # open()
 
 ## Connections
-- [[AlexBubble()]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[WrapPill()]] - `contains` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[openWrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_43

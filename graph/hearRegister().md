@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/voiceRegister.ts"
 type: "code"
-community: "Community 92"
+community: "Community 93"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_93
 ---
 
 # hearRegister()
@@ -18,4 +18,4 @@ tags:
 - [[songInMemory()]] - `calls` [EXTRACTED]
 - [[voiceRegister.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_93

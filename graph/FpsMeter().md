@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/FpsMeter.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 49"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_49
 ---
 
 # FpsMeter()
@@ -16,4 +16,4 @@ tags:
 - [[Meter()]] - `calls` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_49

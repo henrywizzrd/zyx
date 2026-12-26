@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 103"
-location: "L252"
+community: "Community 11"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_11
 ---
 
 # close()
 
 ## Connections
-- [[PopupSheet()]] - `contains` [EXTRACTED]
-- [[leave()]] - `calls` [EXTRACTED]
+- [[FloatPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 45"
+community: "Community 77"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_77
 ---
 
 # loadDays()
@@ -24,4 +24,4 @@ tags:
 - [[persistPending()]] - `calls` [EXTRACTED]
 - [[pruneDays()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_77

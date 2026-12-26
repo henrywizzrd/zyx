@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 29"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_29
 ---
 
 # setBgPick()
@@ -20,4 +20,4 @@ tags:
 - [[pickPhoto()]] - `calls` [EXTRACTED]
 - [[saveToApp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_29

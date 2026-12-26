@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 27"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_27
 ---
 
 # press()
 
 ## Connections
 - [[DeckSheet()]] - `contains` [EXTRACTED]
-- [[show()_2]] - `calls` [EXTRACTED]
+- [[show()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_27

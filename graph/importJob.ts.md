@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 59"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_30
 ---
 
 # importJob.ts
@@ -51,7 +51,7 @@ tags:
 - [[startImport()]] - `contains` [EXTRACTED]
 - [[step_3]] - `contains` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[subs_23]] - `contains` [EXTRACTED]
+- [[subs_13]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useImport()]] - `contains` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[zyxListIn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_30

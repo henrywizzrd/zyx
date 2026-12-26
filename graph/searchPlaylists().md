@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 23"
+community: "Community 88"
 location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_88
 ---
 
 # searchPlaylists()
@@ -17,7 +17,7 @@ tags:
 - [[alexBrain.ts]] - `imports` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `calls` [EXTRACTED]
 - [[listCard()]] - `calls` [EXTRACTED]
-- [[pickFor()_1]] - `calls` [EXTRACTED]
+- [[pickFor()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 24"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_60
 ---
 
 # ref_assets_cartoon_bg_ice_dark_jpg
@@ -15,4 +15,4 @@ tags:
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_60

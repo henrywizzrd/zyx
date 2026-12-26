@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_27
 ---
 
 # pages.tsx
 
 ## Connections
-- [[APath_1]] - `contains` [EXTRACTED]
+- [[APath]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[VoiceTo]] - `imports` [EXTRACTED]
 - [[Word()]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_3]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[clock()_2]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
@@ -74,7 +74,7 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_82]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useVoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_27

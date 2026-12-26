@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[f()_2]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,21 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[library.ts]] - degree 16, connects to 6 communities
-- [[useLibrary()]] - degree 11, connects to 4 communities
-- [[getLikedIds()]] - degree 8, connects to 4 communities
-- [[subscribeDb()]] - degree 6, connects to 4 communities
-- [[LibraryEntry]] - degree 5, connects to 4 communities
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_18
 ---
 
 # SettingsUI.tsx
@@ -25,13 +25,13 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[Group()]] - `contains` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName]] - `imports` [EXTRACTED]
+- [[IconName_1]] - `imports` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_6]] - `contains` [EXTRACTED]
+- [[Row()_5]] - `contains` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchSongsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Seg()_1]] - `contains` [EXTRACTED]
@@ -45,7 +45,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_2]] - `contains` [EXTRACTED]
+- [[Toggle()_1]] - `contains` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
 - [[WinBar()]] - `imports` [EXTRACTED]
@@ -61,7 +61,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_64]] - `contains` [EXTRACTED]
+- [[styles_31]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_18

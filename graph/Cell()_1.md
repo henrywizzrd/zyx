@@ -1,26 +1,20 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 10"
-location: "L56"
+community: "Community 2"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_2
 ---
 
 # Cell()
 
 ## Connections
-- [[AppleDock()]] - `calls` [EXTRACTED]
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
-- [[AppleDockLand()]] - `calls` [EXTRACTED]
-- [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
-- [[DockGlyph()]] - `calls` [EXTRACTED]
-- [[Mark()]] - `calls` [EXTRACTED]
+- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[LibraryViewBody()]] - `calls` [EXTRACTED]
+- [[Piece()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[useT()]] - `calls` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_2

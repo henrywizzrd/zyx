@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 150"
-location: "L48"
+community: "Community 26"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_26
 ---
 
 # styles
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_26

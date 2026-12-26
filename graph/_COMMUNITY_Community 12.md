@@ -1,86 +1,91 @@
 ---
 type: community
-members: 73
+members: 78
 ---
 
 # Community 12
 
-**Members:** 73 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[RoomState]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[VoiceState]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[forced]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[getDepth()]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[heardBy]] - code - src/player/fxEngine.ts
-- [[holeAt]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()_1]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[limit]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[oldReverb()]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[room_1]] - code - src/player/fxEngine.ts
-- [[roomBufs]] - code - src/player/fxEngine.ts
-- [[roomChanged()]] - code - src/player/fxEngine.ts
-- [[roomImpulse()]] - code - src/player/fxEngine.ts
-- [[roomListeners]] - code - src/player/fxEngine.ts
-- [[roundSpeed()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setReverbOn()]] - code - src/player/fxEngine.ts
-- [[shift]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
-- [[voice]] - code - src/player/fxEngine.ts
-- [[voiceListeners]] - code - src/player/fxEngine.ts
-- [[voiceSnap]] - code - src/player/fxEngine.ts
+- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
+- [[dot-set()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACCENT_IDS]] - code - src/theme/accents.ts
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[CartoonBg]] - code - src/theme/types.ts
+- [[Ctx]] - code - src/theme/ThemeTransition.tsx
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LENS]] - code - src/components/glass/materials.ts
+- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Point_1]] - code - src/theme/ThemeTransition.tsx
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Rgb]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[STYLES_28]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Shade]] - code - src/theme/accents.ts
+- [[Shot]] - code - src/theme/ThemeTransition.tsx
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[TOON_BANDS]] - code - src/theme/skin.ts
+- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
+- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[accents.ts]] - code - src/theme/accents.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[hex()]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[ref_expo_modules_core]] - concept
+- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[types.ts]] - code - src/theme/types.ts
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,36 +95,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 51 edges to [[_COMMUNITY_Community 29]]
-- 19 edges to [[_COMMUNITY_Community 36]]
-- 16 edges to [[_COMMUNITY_Community 92]]
-- 14 edges to [[_COMMUNITY_Community 47]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 36 edges to [[_COMMUNITY_Community 44]]
+- 31 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 82]]
+- 10 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 53]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 183, connects to 24 communities
-- [[fxSupported()]] - degree 12, connects to 4 communities
-- [[scheduleCommit()]] - degree 6, connects to 3 communities
-- [[setEqOn()]] - degree 6, connects to 3 communities
-- [[fileFor()]] - degree 8, connects to 2 communities
+- [[ThemeStudioScreen.tsx]] - degree 120, connects to 22 communities
+- [[types.ts]] - degree 62, connects to 21 communities
+- [[accents.ts]] - degree 19, connects to 8 communities
+- [[ThemeTransition.tsx]] - degree 20, connects to 6 communities
+- [[presets.ts]] - degree 17, connects to 6 communities

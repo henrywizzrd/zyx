@@ -30,7 +30,7 @@ tags:
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LAYERED_CARDS]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskView_1]] - `contains` [EXTRACTED]
+- [[MaskView]] - `contains` [EXTRACTED]
 - [[ProfileHeroCard()]] - `contains` [EXTRACTED]
 - [[ProfileRound]] - `contains` [EXTRACTED]
 - [[ProfileStat]] - `contains` [EXTRACTED]
@@ -61,7 +61,7 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_5]] - `contains` [EXTRACTED]
+- [[styles_2]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 

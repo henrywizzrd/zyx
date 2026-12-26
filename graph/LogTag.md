@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 91"
+community: "Community 83"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_83
 ---
 
 # LogTag
@@ -15,4 +15,4 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_83

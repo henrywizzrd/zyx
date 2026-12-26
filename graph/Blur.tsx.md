@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Blur.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_1
 ---
 
 # Blur.tsx
@@ -36,4 +36,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[useBlurLevel()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_1

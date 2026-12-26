@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_4
 ---
 
 # HomeWins.tsx
@@ -15,7 +15,7 @@ tags:
 - [[CODE]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DeskItem]] - `contains` [EXTRACTED]
-- [[Dots]] - `imports` [EXTRACTED]
+- [[Dots_1]] - `imports` [EXTRACTED]
 - [[HomeDesk()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MONO]] - `imports` [EXTRACTED]
@@ -41,9 +41,9 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_11]] - `contains` [EXTRACTED]
+- [[styles_51]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_4

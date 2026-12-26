@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 116]]
+- 8 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
 - [[public.reposts]] - degree 7, connects to 2 communities

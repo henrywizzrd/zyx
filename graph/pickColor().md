@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 139"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_139
 ---
 
 # pickColor()
 
 ## Connections
 - [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[pick()_2]] - `calls` [EXTRACTED]
 - [[wordIconId()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_139

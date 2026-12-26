@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 19"
-location: "L129"
+community: "Community 28"
+location: "L64"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_19
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # subscribe()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[useBlurLevel()]] - `indirect_call` [INFERRED]
+- [[useBlurPick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Community_28

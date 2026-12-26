@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_23
 ---
 
 # JankMonitor.tsx
@@ -17,7 +17,7 @@ tags:
 - [[JankMonitor()]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[M_1]] - `contains` [EXTRACTED]
+- [[M]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[P_1]] - `contains` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
@@ -43,19 +43,19 @@ tags:
 - [[justResumed()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[markRender()]] - `contains` [EXTRACTED]
-- [[marks_1]] - `contains` [EXTRACTED]
+- [[marks]] - `contains` [EXTRACTED]
 - [[noteBlurMotion()]] - `imports` [EXTRACTED]
 - [[perfFlush()]] - `contains` [EXTRACTED]
-- [[recent()_1]] - `contains` [EXTRACTED]
+- [[recent()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[report()_1]] - `contains` [EXTRACTED]
+- [[report()]] - `contains` [EXTRACTED]
 - [[setPerfInfo()]] - `contains` [EXTRACTED]
 - [[timerTick()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `contains` [EXTRACTED]
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[winStart]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_12
 ---
 
 # ThemeStudioScreen.tsx
@@ -41,7 +41,7 @@ tags:
 - [[LIGHT_DARK]] - `contains` [EXTRACTED]
 - [[Label()_2]] - `contains` [EXTRACTED]
 - [[LensMaterial]] - `imports` [EXTRACTED]
-- [[Look_1]] - `imports` [EXTRACTED]
+- [[Look_2]] - `imports` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf()]] - `imports` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
@@ -59,10 +59,10 @@ tags:
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[PaneProps]] - `contains` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()_5]] - `imports` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
-- [[STYLES_59]] - `contains` [EXTRACTED]
+- [[STYLES_28]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -84,7 +84,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_2]] - `imports` [EXTRACTED]
+- [[Toggle()_1]] - `imports` [EXTRACTED]
 - [[ToneChip()]] - `contains` [EXTRACTED]
 - [[ToonAccent]] - `imports` [EXTRACTED]
 - [[ToonMini()]] - `contains` [EXTRACTED]
@@ -133,4 +133,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_12

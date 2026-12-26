@@ -1,18 +1,19 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 8"
-location: "L122"
+community: "Community 79"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_79
 ---
 
 # rgb()
 
 ## Connections
-- [[material()]] - `calls` [EXTRACTED]
-- [[skin.ts]] - `contains` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[RoomPage()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_79

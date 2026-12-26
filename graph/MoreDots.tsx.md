@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MoreDots.tsx"
 type: "code"
-community: "Community 55"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_3
 ---
 
 # MoreDots.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[DOTS_1]] - `contains` [EXTRACTED]
+- [[DOTS]] - `contains` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerDots()]] - `contains` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_3

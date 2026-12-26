@@ -1,18 +1,20 @@
 ---
-source_file: "src/data/historyPause.ts"
+source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 52"
-location: "L11"
+community: "Community 56"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_56
 ---
 
 # apply()
 
 ## Connections
-- [[historyPause.ts]] - `contains` [EXTRACTED]
-- [[setHistoryPaused()]] - `calls` [EXTRACTED]
+- [[audio()_1]] - `calls` [EXTRACTED]
+- [[clean()_1]] - `calls` [EXTRACTED]
+- [[crossfade.ts]] - `contains` [EXTRACTED]
+- [[setCrossfade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_56

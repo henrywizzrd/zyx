@@ -1,19 +1,21 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 20"
-location: "L288"
+community: "Community 10"
+location: "L806"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_10
 ---
 
 # seg()
 
 ## Connections
-- [[Sheet()_2]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[Cabin()]] - `calls` [EXTRACTED]
+- [[FlyLetter()]] - `calls` [EXTRACTED]
+- [[Puff()]] - `calls` [EXTRACTED]
+- [[Wind()]] - `calls` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_10

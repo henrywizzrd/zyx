@@ -1,47 +1,44 @@
 ---
 type: community
-members: 34
+members: 31
 ---
 
 # Community 55
 
-**Members:** 34 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DOTS_1]] - code - src/components/MoreDots.tsx
-- [[EASY]] - code - src/screens/FramePlayer.tsx
-- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
-- [[Hsl]] - code - src/screens/FramePlayer.tsx
-- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
-- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
-- [[Pal]] - code - src/screens/HaloPlayer.tsx
-- [[Rgb_1]] - code - src/theme/coverGradient.ts
-- [[Scene]] - code - src/screens/FramePlayer.tsx
-- [[Times]] - code - src/screens/FramePlayer.tsx
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[at()_3]] - code - src/screens/FramePlayer.tsx
-- [[cache_3]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/screens/FramePlayer.tsx
-- [[css()_1]] - code - src/theme/coverGradient.ts
-- [[f()_4]] - code - src/screens/FramePlayer.tsx
-- [[f()_5]] - code - src/theme/coverGradient.ts
-- [[fmt()_1]] - code - src/screens/FramePlayer.tsx
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[lum()_2]] - code - src/screens/FramePlayer.tsx
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[styles_90]] - code - src/screens/FramePlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
-- [[toRgb()]] - code - src/screens/FramePlayer.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[RETRY]] - code - src/data/backup.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[inflight_2]] - code - src/music/genreCache.ts
+- [[key()_1]] - code - src/music/genreCache.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[mem_3]] - code - src/music/genreCache.ts
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_10]] - code - src/data/backup.ts
+- [[schedule()]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,35 +48,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 15 edges to [[_COMMUNITY_Community 15]]
+- 12 edges to [[_COMMUNITY_Community 77]]
+- 10 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[FramePlayer.tsx]] - degree 76, connects to 18 communities
-- [[MoreDots.tsx]] - degree 21, connects to 11 communities
-- [[coverGradient.ts]] - degree 17, connects to 5 communities
-- [[Times]] - degree 6, connects to 3 communities
-- [[useCoverGradient()]] - degree 6, connects to 2 communities
+- [[cacheGet()]] - degree 36, connects to 14 communities
+- [[cacheSet()]] - degree 28, connects to 11 communities
+- [[genreCache.ts]] - degree 19, connects to 9 communities
+- [[backup.ts]] - degree 29, connects to 6 communities
+- [[useGenres()]] - degree 7, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 15"
+community: "Community 8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_8
 ---
 
 # ref_expo_font
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_15
+#graphify/concept #graphify/EXTRACTED #community/Community_8

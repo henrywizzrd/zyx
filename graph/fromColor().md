@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 53"
 location: "L821"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_53
 ---
 
 # fromColor()
@@ -16,4 +16,4 @@ tags:
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 - [[k()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_53

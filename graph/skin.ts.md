@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 30"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_9
 ---
 
 # skin.ts
@@ -35,7 +35,6 @@ tags:
 - [[DOT_LIGHT]] - `contains` [EXTRACTED]
 - [[DOT_LOOK_DARK]] - `contains` [EXTRACTED]
 - [[DOT_LOOK_LIGHT]] - `contains` [EXTRACTED]
-- [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -110,7 +109,7 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_2]] - `contains` [EXTRACTED]
+- [[cache_7]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
@@ -128,7 +127,7 @@ tags:
 - [[popupFill.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_material_material_color_utilities]] - `imports_from` [EXTRACTED]
-- [[rgb()_2]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
 - [[setSkinMode()]] - `contains` [EXTRACTED]
 - [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
@@ -140,4 +139,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_9

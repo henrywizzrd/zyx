@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 28"
-location: "L217"
+community: "Community 5"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_5

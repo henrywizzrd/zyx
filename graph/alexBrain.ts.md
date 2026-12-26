@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 70"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_29
 ---
 
 # alexBrain.ts
@@ -23,7 +23,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[baseFor()]] - `contains` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
-- [[dayKey()_1]] - `imports` [EXTRACTED]
+- [[dayKey()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[getCountry()]] - `imports` [EXTRACTED]
 - [[getPlayCountSince()]] - `imports` [EXTRACTED]
@@ -36,19 +36,19 @@ tags:
 - [[moodAt()]] - `contains` [EXTRACTED]
 - [[now]] - `contains` [EXTRACTED]
 - [[phaseAt()]] - `contains` [EXTRACTED]
-- [[pickFor()_1]] - `contains` [EXTRACTED]
+- [[pickFor()]] - `contains` [EXTRACTED]
 - [[queryFor()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[searchPlaylists()]] - `imports` [EXTRACTED]
 - [[start()_1]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[subs_28]] - `contains` [EXTRACTED]
+- [[subs_11]] - `contains` [EXTRACTED]
 - [[taste()]] - `contains` [EXTRACTED]
-- [[tick()_1]] - `contains` [EXTRACTED]
+- [[tick()]] - `contains` [EXTRACTED]
 - [[useAlexNow()]] - `contains` [EXTRACTED]
 - [[useAlexSay()]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_29

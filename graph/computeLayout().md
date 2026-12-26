@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 13"
+community: "Community 73"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_73
 ---
 
 # computeLayout()
@@ -17,6 +17,6 @@ tags:
 - [[FloatingDock()]] - `calls` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
 - [[componentslayout.ts]] - `contains` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_73

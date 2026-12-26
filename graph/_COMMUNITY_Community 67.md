@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 67
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
+- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
+- [[apply()_3]] - code - src/components/vibrate.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[create()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[go()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[listeners_6]] - code - src/components/vibrate.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_11]] - code - src/components/RoomsPanel.tsx
+- [[open()_12]] - code - src/screens/LiveTabScreen.tsx
+- [[open()_13]] - code - src/screens/NotificationsScreen.tsx
+- [[pick()_6]] - code - src/components/HomeSwitcher.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ref_expo_haptics]] - concept
+- [[run()_4]] - code - src/components/vibrate.ts
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[setHaptics()]] - code - src/components/vibrate.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[vibrate.ts]] - code - src/components/vibrate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,26 +44,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 106]]
-- 11 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 148]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 143]]
+- 18 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 29]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 6]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 16 communities
-- [[ocean.ts]] - degree 12, connects to 2 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
-- [[AmbientEffect()_1]] - degree 3, connects to 2 communities
-- [[drawFish()]] - degree 3, connects to 1 community
+- [[vibrate.ts]] - degree 32, connects to 15 communities
+- [[impactAsync()]] - degree 19, connects to 6 communities
+- [[selectionAsync()]] - degree 15, connects to 5 communities
+- [[goLive()_1]] - degree 9, connects to 5 communities
+- [[setRoomCover()]] - degree 7, connects to 4 communities

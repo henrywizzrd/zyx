@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 10"
-location: "L41"
+community: "Community 12"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_12
 ---
 
 # LENS
 
 ## Connections
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `imports` [EXTRACTED]
+- [[FrostFill.tsx]] - `imports` [EXTRACTED]
+- [[Glass.tsx]] - `imports` [EXTRACTED]
+- [[materials.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_12

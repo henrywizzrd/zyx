@@ -1,19 +1,25 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 118"
-location: "L64"
+community: "Community 34"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_34
 ---
 
 # mix()
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
-- [[RoomPage()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[GhostArc]] - `calls` [EXTRACTED]
+- [[VinylArc]] - `calls` [EXTRACTED]
+- [[VinylLabel]] - `calls` [EXTRACTED]
+- [[VinylPlayer]] - `calls` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[labelAt()]] - `calls` [EXTRACTED]
+- [[swapDX()]] - `calls` [EXTRACTED]
+- [[swapDY()]] - `calls` [EXTRACTED]
+- [[useDiscStyle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_34

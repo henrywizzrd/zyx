@@ -1,85 +1,90 @@
 ---
 type: community
-members: 72
+members: 77
 ---
 
 # Community 13
 
-**Members:** 72 nodes
+**Members:** 77 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[Edge]] - code - src/theme/types.ts
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MaskedView_2]] - code - src/components/Glass.tsx
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[MiniRect]] - code - src/components/layout.ts
-- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
-- [[Position]] - code - src/theme/types.ts
-- [[Rect]] - code - src/components/layout.ts
-- [[Rect_1]] - code - src/components/useDraggable.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[Target]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[clamp()]] - code - src/components/layout.ts
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[componentslayout.ts]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[detach()]] - code - src/components/FloatingDock.tsx
-- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[finish()]] - code - src/components/useDraggable.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[open()_1]] - code - src/components/FloatingDock.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[out()]] - code - src/components/layout.ts
-- [[pick()_1]] - code - src/components/useDraggable.ts
-- [[place()]] - code - src/components/layout.ts
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[reset()]] - code - src/components/useDraggable.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[ring()]] - code - src/components/Glass.tsx
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[styles_34]] - code - src/components/MiniPlayer.tsx
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
-- [[useFrame()]] - code - src/components/layout.ts
-- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[Api]] - code - src/player/fxEngine.ts
+- [[Buf]] - code - src/player/fxEngine.ts
+- [[Ctx_3]] - code - src/player/fxEngine.ts
+- [[EQ_Q]] - code - src/player/fxEngine.ts
+- [[EQ_READY]] - code - src/player/fxEngine.ts
+- [[EqNode]] - code - src/player/fxEngine.ts
+- [[EqPreset]] - code - src/player/fxEngine.ts
+- [[EqState]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[HallKey]] - code - src/player/fxEngine.ts
+- [[HallState]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node]] - code - src/player/fxEngine.ts
+- [[QUICK]] - code - src/player/fxEngine.ts
+- [[RoomState]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[VoiceState]] - code - src/player/fxEngine.ts
+- [[already()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[eq]] - code - src/player/fxEngine.ts
+- [[eqNodes]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[forceVoice()]] - code - src/player/fxEngine.ts
+- [[forced]] - code - src/player/fxEngine.ts
+- [[fs()]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[getDepth()]] - code - src/player/fxEngine.ts
+- [[getEq()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[getHall()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[hall]] - code - src/player/fxEngine.ts
+- [[hallListeners]] - code - src/player/fxEngine.ts
+- [[heardBy]] - code - src/player/fxEngine.ts
+- [[holeAt]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[keep()_1]] - code - src/player/fxEngine.ts
+- [[keepVoice()]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[limit]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[oldReverb()]] - code - src/player/fxEngine.ts
+- [[prog]] - code - src/player/fxEngine.ts
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[room_1]] - code - src/player/fxEngine.ts
+- [[roomBufs]] - code - src/player/fxEngine.ts
+- [[roomImpulse()]] - code - src/player/fxEngine.ts
+- [[roomListeners]] - code - src/player/fxEngine.ts
+- [[roundSpeed()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[semisFor()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setReverbOn()]] - code - src/player/fxEngine.ts
+- [[setVoice()]] - code - src/player/fxEngine.ts
+- [[setVoiceSemis()]] - code - src/player/fxEngine.ts
+- [[shift]] - code - src/player/fxEngine.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[stuck]] - code - src/player/fxEngine.ts
+- [[voice]] - code - src/player/fxEngine.ts
+- [[voiceListeners]] - code - src/player/fxEngine.ts
+- [[voiceSnap]] - code - src/player/fxEngine.ts
+- [[voiceTold()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,33 +94,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 30]]
-- 11 edges to [[_COMMUNITY_Community 38]]
+- 54 edges to [[_COMMUNITY_Community 32]]
+- 23 edges to [[_COMMUNITY_Community 27]]
+- 16 edges to [[_COMMUNITY_Community 56]]
+- 12 edges to [[_COMMUNITY_Community 93]]
 - 9 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 13 communities
-- [[componentslayout.ts]] - degree 47, connects to 12 communities
-- [[useDraggable.ts]] - degree 36, connects to 11 communities
-- [[FloatingDock()]] - degree 17, connects to 8 communities
-- [[DropPreview.tsx]] - degree 14, connects to 7 communities
+- [[fxEngine.ts]] - degree 183, connects to 22 communities
+- [[showToast()]] - degree 24, connects to 10 communities
+- [[fxSupported()]] - degree 12, connects to 3 communities
+- [[setFxMode()]] - degree 9, connects to 3 communities
+- [[setReverbOn()]] - degree 7, connects to 3 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 62"
-location: "L33"
+community: "Community 0"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_0
 ---
 
 # EASE
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_0

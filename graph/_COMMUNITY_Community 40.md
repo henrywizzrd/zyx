@@ -1,54 +1,56 @@
 ---
 type: community
-members: 41
+members: 43
 ---
 
 # Community 40
 
-**Members:** 41 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_4]] - code - src/screens/VinylPlayer.tsx
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[PlayerDots()]] - code - src/components/MoreDots.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[build()_1]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[markRender()]] - code - src/components/JankMonitor.tsx
-- [[mem_1]] - code - src/theme/effects/discImage.ts
-- [[mix()_1]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
-- [[styles_81]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[BANKS]] - code - src/screens/SupportScreen.tsx
+- [[BILLS]] - code - src/data/donations.ts
+- [[Bill]] - code - src/data/donations.ts
+- [[Block()]] - code - src/screens/SupportScreen.tsx
+- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[FILTERS_1]] - code - src/screens/StatementScreen.tsx
+- [[Filter_2]] - code - src/screens/StatementScreen.tsx
+- [[Funding]] - code - src/data/donations.ts
+- [[Goal()]] - code - src/screens/SupportScreen.tsx
+- [[Goals]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SERVER_USD]] - code - src/data/donations.ts
+- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
+- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Way]] - code - src/data/donations.ts
+- [[amount()]] - code - src/screens/StatementScreen.tsx
+- [[build()_1]] - code - src/data/donations.ts
+- [[count()_1]] - code - src/screens/StatementScreen.tsx
+- [[day()_1]] - code - src/screens/StatementScreen.tsx
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[giftHint()]] - code - src/screens/StatementScreen.tsx
+- [[goals()]] - code - src/data/donations.ts
+- [[iso()]] - code - src/data/donations.ts
+- [[money()]] - code - src/screens/StatementScreen.tsx
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[ranking()]] - code - src/data/donations.ts
+- [[ref_assets_support_qr_momo_png]] - concept
+- [[ref_assets_support_qr_tcb_png]] - concept
+- [[ref_assets_support_qr_vcb_png]] - concept
+- [[sb()_7]] - code - src/data/donations.ts
+- [[serverMonth()]] - code - src/data/donations.ts
+- [[shortDay()]] - code - src/screens/SupportScreen.tsx
+- [[styles_55]] - code - src/screens/StatementScreen.tsx
+- [[styles_56]] - code - src/screens/SupportScreen.tsx
+- [[usd()]] - code - src/screens/SupportScreen.tsx
+- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
+- [[wayOf()]] - code - src/data/donations.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,34 +60,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 31 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 76, connects to 19 communities
-- [[PlayerDots()]] - degree 12, connects to 7 communities
-- [[VinylPlayer]] - degree 24, connects to 5 communities
-- [[usePlayerTransition()]] - degree 13, connects to 5 communities
-- [[VinylArc]] - degree 12, connects to 3 communities
+- [[SupportScreen.tsx]] - degree 53, connects to 14 communities
+- [[StatementScreen.tsx]] - degree 38, connects to 8 communities
+- [[donations.ts]] - degree 26, connects to 3 communities
+- [[StatementScreen()]] - degree 20, connects to 3 communities
+- [[useFundingPage()]] - degree 7, connects to 3 communities

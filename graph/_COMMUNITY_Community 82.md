@@ -1,35 +1,34 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 82
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-get()_2]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-remove()_2]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[dot-set()_2]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Label()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
+- [[box()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[deleteAppFile()_1]] - code - src/data/files.ts
+- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[lookKey()]] - code - src/theme/ThemeProvider.tsx
+- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[nameOf()_4]] - code - src/screens/ThemeStudioScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,23 +38,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 23]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 13 edges to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 41]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
-- [[getAudioOnce()]] - degree 7, connects to 2 communities
-- [[getSession()]] - degree 6, connects to 2 communities
-- [[getAudio()]] - degree 5, connects to 2 communities
-- [[dot-file()]] - degree 7, connects to 1 community
+- [[ThemeStudioScreen()]] - degree 27, connects to 10 communities
+- [[GlassPane()]] - degree 23, connects to 7 communities
+- [[CartoonPane()]] - degree 12, connects to 6 communities
+- [[Accents()]] - degree 7, connects to 4 communities
+- [[lookOfTheme()]] - degree 6, connects to 4 communities

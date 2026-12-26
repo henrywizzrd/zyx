@@ -28,13 +28,13 @@ members: 56
 - [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
 - [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
 - [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_3]] - code - src/screens/FireplacePlayer.tsx
+- [[at()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_1]] - code - src/screens/FireplacePlayer.tsx
 - [[candle()]] - code - src/screens/FireplacePlayer.tsx
 - [[capL()]] - code - src/screens/FireplacePlayer.tsx
 - [[carved()]] - code - src/screens/FireplacePlayer.tsx
 - [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()]] - code - src/screens/FireplacePlayer.tsx
 - [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
 - [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
 - [[flames()]] - code - src/screens/FireplacePlayer.tsx
@@ -61,7 +61,7 @@ members: 56
 - [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
 - [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
 - [[release()]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_58]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_37]] - code - src/screens/FireplacePlayer.tsx
 - [[tear()]] - code - src/screens/FireplacePlayer.tsx
 - [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
@@ -73,31 +73,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[FireplacePlayer.tsx]] - degree 74, connects to 18 communities
-- [[FireplaceNowPlaying()]] - degree 35, connects to 8 communities
+- [[FireplaceNowPlaying()]] - degree 35, connects to 10 communities
 - [[getLiveRate()]] - degree 14, connects to 6 communities
 - [[loadFonts()]] - degree 15, connects to 3 communities
-- [[btn()_3]] - degree 4, connects to 1 community
+- [[btn()_1]] - degree 4, connects to 1 community

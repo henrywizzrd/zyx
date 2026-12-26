@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AvatarFrame.tsx"
+source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 77"
-location: "L24"
+community: "Community 73"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_73
 ---
 
 # place()
 
 ## Connections
-- [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
-- [[FrameFx()]] - `calls` [EXTRACTED]
+- [[componentslayout.ts]] - `contains` [EXTRACTED]
+- [[computeLayout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_73

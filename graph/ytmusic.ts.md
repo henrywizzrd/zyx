@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 23"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_70
 ---
 
 # ytmusic.ts
 
 ## Connections
-- [[ArtistPage]] - `contains` [EXTRACTED]
+- [[ArtistPage_1]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioInfo]] - `contains` [EXTRACTED]
 - [[CARD_KINDS]] - `contains` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Shelf]] - `contains` [EXTRACTED]
-- [[Song]] - `contains` [EXTRACTED]
+- [[Song_1]] - `contains` [EXTRACTED]
 - [[SuggestItem]] - `contains` [EXTRACTED]
 - [[SuggestKind]] - `contains` [EXTRACTED]
 - [[Suggestions]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[argb()]] - `contains` [EXTRACTED]
 - [[artistsOf()]] - `contains` [EXTRACTED]
-- [[browse()_1]] - `contains` [EXTRACTED]
+- [[browse()]] - `contains` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
 - [[coreTitle()]] - `contains` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[getBrowseSession()]] - `contains` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `contains` [EXTRACTED]
 - [[getChartShelves()]] - `contains` [EXTRACTED]
-- [[getCollection()]] - `contains` [EXTRACTED]
+- [[getCollection()_1]] - `contains` [EXTRACTED]
 - [[getExploreShelves()]] - `contains` [EXTRACTED]
 - [[getGenre()]] - `contains` [EXTRACTED]
 - [[getGenres()]] - `contains` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_70

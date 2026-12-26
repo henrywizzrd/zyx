@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 45"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_77
 ---
 
 # applog.ts
@@ -107,7 +107,7 @@ tags:
 - [[markCrash()]] - `contains` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
-- [[notify()]] - `contains` [EXTRACTED]
+- [[notify()_1]] - `contains` [EXTRACTED]
 - [[p2()]] - `contains` [EXTRACTED]
 - [[pad()]] - `contains` [EXTRACTED]
 - [[pending_2]] - `contains` [EXTRACTED]
@@ -131,7 +131,7 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_21]] - `contains` [EXTRACTED]
+- [[subs_29]] - `contains` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
@@ -139,4 +139,4 @@ tags:
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_77

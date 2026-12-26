@@ -1,20 +1,23 @@
 ---
-source_file: "src/data/sharedSync.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 146"
-location: "L8"
+community: "Community 18"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_18
 ---
 
 # sb()
 
 ## Connections
-- [[coverUrl()]] - `calls` [EXTRACTED]
-- [[sharedSync.ts]] - `contains` [EXTRACTED]
+- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[ask()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
+- [[useIsAdmin()]] - `calls` [EXTRACTED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_18

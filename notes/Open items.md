@@ -1,6 +1,6 @@
 # Open items
 
-- Theme Code and Voice (`a7d71427`): owner's test on his phones.
+- Theme Code and Voice (`a7d71427`, `dc82c2f8`): owner's test of the map fix, of Voice by ear, of the iPhone locked for 10 minutes with Voice on, and of the A51 and S21 FE.
 - Voice decodes the whole song (about 80 to 100 MB). A pitch control for streamed songs needs a native build.
 - v1.5.0: publish the draft (owner). Then watch Sentry for the audio library crash.
 - Expo update quota: move stable's updates to our own server like Lab, or upgrade. Undecided.

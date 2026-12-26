@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 66
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Data_1]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_3]] - code - src/components/SpaceLyrics.tsx
-- [[cache_5]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[ArtistPage]] - code - src/nav/Nav.tsx
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[Nav.tsx]] - code - src/nav/Nav.tsx
+- [[NavContext]] - code - src/nav/Nav.tsx
+- [[NavProvider()]] - code - src/nav/Nav.tsx
+- [[NavValue]] - code - src/nav/Nav.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[StackContext]] - code - src/nav/Nav.tsx
+- [[UserPage]] - code - src/nav/Nav.tsx
+- [[add()_4]] - code - src/components/QrScanner.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[btn()_5]] - code - src/components/QrScanner.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[ref_expo_camera]] - concept
+- [[set()_6]] - code - src/components/QrScanner.tsx
+- [[styles_80]] - code - src/components/QrScanner.tsx
+- [[subs_27]] - code - src/components/QrScanner.tsx
+- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[useOpen()_1]] - code - src/components/QrScanner.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,27 +44,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 11 communities
-- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
-- [[SpaceLyrics()]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 1 community
+- [[Nav.tsx]] - degree 60, connects to 23 communities
+- [[QrScanner.tsx]] - degree 39, connects to 14 communities
+- [[Scanner()]] - degree 15, connects to 5 communities
+- [[useNavStack()]] - degree 5, connects to 4 communities
+- [[onCode()]] - degree 3, connects to 2 communities

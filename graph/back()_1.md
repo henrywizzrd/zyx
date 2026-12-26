@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 142"
-location: "L118"
+community: "Community 79"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_79
 ---
 
 # back()
 
 ## Connections
-- [[QrCard()]] - `contains` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[floor()]] - `calls` [EXTRACTED]
+- [[wall()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_79

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/kit/MediaCard.tsx"
+source_file: "src/components/PostCard.tsx"
 type: "code"
 community: "Community 1"
-location: "L63"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[MediaCard.tsx]] - `contains` [EXTRACTED]
+- [[PostCard.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

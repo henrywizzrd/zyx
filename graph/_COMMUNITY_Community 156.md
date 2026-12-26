@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[014_donations.sql]] - code - supabase/014_donations.sql
+- [[donations_received_on_idx]] - code - supabase/014_donations.sql
+- [[public.donation_milestones]] - code - supabase/014_donations.sql
+- [[public.donations]] - code - supabase/014_donations.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_156
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
-
-## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community

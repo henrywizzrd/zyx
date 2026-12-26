@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/glass/backdrop.tsx"
 type: "code"
-community: "Community 80"
+community: "Community 53"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_53
 ---
 
 # GlassBackdropProvider()
 
 ## Connections
 - [[backdrop.tsx]] - `contains` [EXTRACTED]
-- [[draw()_2]] - `contains` [EXTRACTED]
+- [[draw()_1]] - `contains` [EXTRACTED]
 - [[flatten()]] - `calls` [EXTRACTED]
 - [[ref_expo_image_manipulator]] - `imports_from` [EXTRACTED]
 - [[smokeShader()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_53

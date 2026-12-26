@@ -1,8 +1,8 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/components/search/layout.ts"
 type: "code"
 community: "Community 60"
-location: "L23"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
+- [[searchlayout.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

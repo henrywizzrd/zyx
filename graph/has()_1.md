@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/import-missing.test.js"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 123"
-location: "L15"
+community: "Community 2"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_2
 ---
 
 # has()
 
 ## Connections
-- [[import-missing.test.js]] - `contains` [EXTRACTED]
+- [[AttachPicker()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_2

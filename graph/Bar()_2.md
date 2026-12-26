@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/InsideStep.tsx"
+source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 15"
-location: "L73"
+community: "Community 24"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_24
 ---
 
 # Bar()
 
 ## Connections
-- [[InsideStep.tsx]] - `contains` [EXTRACTED]
-- [[StatsDemo()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 142
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[add()_3]] - code - src/components/QrSheet.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[find()]] - code - src/components/QrSheet.tsx
-- [[share()]] - code - src/components/QrSheet.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_10]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_6]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[QrCard()]] - degree 18, connects to 5 communities
-- [[QrSheetHost()]] - degree 4, connects to 2 communities
-- [[add()_3]] - degree 2, connects to 1 community
-- [[find()]] - degree 2, connects to 1 community
-- [[useOpen()_1]] - degree 2, connects to 1 community
+- [[android-release-tuning.js]] - degree 8, connects to 2 communities

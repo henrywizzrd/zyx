@@ -1,50 +1,51 @@
 ---
 type: community
-members: 37
+members: 38
 ---
 
 # Community 46
 
-**Members:** 37 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_2]] - code - src/data/downloads.ts
-- [[fs()_3]] - code - src/data/rangeDownload.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_5]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()_1]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()]] - code - src/data/downloads.ts
+- [[dot-run()]] - code - src/components/CenterMenu.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
+- [[Me]] - code - src/components/CenterMenu.tsx
+- [[Picker()]] - code - src/components/CountryPicker.tsx
+- [[PopButtons()]] - code - src/components/kit/Popup.tsx
+- [[PopFace()]] - code - src/components/kit/Popup.tsx
+- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
+- [[PopTitle()]] - code - src/components/kit/Popup.tsx
+- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[Sheet()_2]] - code - src/components/GlassWarning.tsx
+- [[Tick()_1]] - code - src/components/kit/Popup.tsx
+- [[back()]] - code - src/components/QrSheet.tsx
+- [[close()_4]] - code - src/components/kit/Popup.tsx
+- [[copy()_1]] - code - src/components/QrSheet.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[done()]] - code - src/components/kit/Popup.tsx
+- [[fold()_1]] - code - src/components/CountryPicker.tsx
+- [[gone()_1]] - code - src/components/kit/Popup.tsx
+- [[leave()]] - code - src/components/kit/Popup.tsx
+- [[nameOf()_3]] - code - src/components/GlassWarning.tsx
+- [[ref_react_native_qrcode_svg]] - concept
+- [[set()_4]] - code - src/components/QrSheet.tsx
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[share()]] - code - src/components/QrSheet.tsx
+- [[styles_60]] - code - src/components/CountryPicker.tsx
+- [[subs_16]] - code - src/components/QrSheet.tsx
+- [[swiped()]] - code - src/components/kit/Popup.tsx
+- [[useCountry()]] - code - src/data/country.ts
+- [[useOpen()]] - code - src/components/QrSheet.tsx
+- [[usePopLook()]] - code - src/components/kit/Popup.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,28 +55,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 22]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 68]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 58]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 41]]
 - 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 57, connects to 16 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[known()]] - degree 10, connects to 3 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[quick()_1]] - degree 5, connects to 3 communities
+- [[QrSheet.tsx]] - degree 41, connects to 18 communities
+- [[PopupSheet()]] - degree 28, connects to 11 communities
+- [[CountryPicker.tsx]] - degree 26, connects to 11 communities
+- [[PopButtons()]] - degree 23, connects to 10 communities
+- [[usePopLook()]] - degree 21, connects to 8 communities

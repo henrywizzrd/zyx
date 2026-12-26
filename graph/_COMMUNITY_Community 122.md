@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[HOOK]] - code - scripts/test/code-player.test.js
-- [[VERSE]] - code - scripts/test/code-player.test.js
-- [[assert_1]] - code - scripts/test/code-player.test.js
-- [[code-player.test.js]] - code - scripts/test/code-player.test.js
-- [[fs_5]] - code - scripts/test/code-player.test.js
-- [[mod_1]] - code - scripts/test/code-player.test.js
-- [[path_2]] - code - scripts/test/code-player.test.js
-- [[show()]] - code - scripts/test/code-player.test.js
-- [[song()]] - code - scripts/test/code-player.test.js
-- [[src_2]] - code - scripts/test/code-player.test.js
-- [[test_1]] - code - scripts/test/code-player.test.js
-- [[ts_1]] - code - scripts/test/code-player.test.js
+- [[assert]] - code - scripts/test/code-scene.test.js
+- [[at()]] - code - scripts/test/code-scene.test.js
+- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
+- [[floats()]] - code - scripts/test/code-scene.test.js
+- [[fs_4]] - code - scripts/test/code-scene.test.js
+- [[mod]] - code - scripts/test/code-scene.test.js
+- [[path_1]] - code - scripts/test/code-scene.test.js
+- [[ref_node_test]] - concept
+- [[shaders]] - code - scripts/test/code-scene.test.js
+- [[src_1]] - code - scripts/test/code-scene.test.js
+- [[test]] - code - scripts/test/code-scene.test.js
+- [[ts]] - code - scripts/test/code-scene.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[code-player.test.js]] - degree 16, connects to 4 communities
+- [[ref_node_test]] - degree 5, connects to 4 communities
+- [[code-scene.test.js]] - degree 15, connects to 3 communities

@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 59
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[ImportFrom]] - code - src/data/importJob.ts
-- [[ImportStep]] - code - src/data/importJob.ts
-- [[MissingList]] - code - src/data/importMissing.ts
-- [[T]] - code - src/data/importJob.ts
-- [[afterFound()]] - code - src/data/importMissing.ts
-- [[cancelImport()]] - code - src/data/importJob.ts
-- [[clearImport()]] - code - src/data/importJob.ts
-- [[end()_4]] - code - src/data/importJob.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[forgetMissing()]] - code - src/data/importMissing.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[getMissing()]] - code - src/data/importMissing.ts
-- [[gone()_1]] - code - src/data/importJob.ts
-- [[importJob.ts]] - code - src/data/importJob.ts
-- [[importMissing.ts]] - code - src/data/importMissing.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepMissing()]] - code - src/data/importMissing.ts
-- [[leaveOut()]] - code - src/data/importMissing.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[missingOf()]] - code - src/data/importMissing.ts
-- [[parseYouTubeList()]] - code - src/data/importJob.ts
-- [[placeFor()]] - code - src/data/importMissing.ts
-- [[put()_2]] - code - src/data/importJob.ts
-- [[putFound()]] - code - src/data/importMissing.ts
-- [[report()_2]] - code - src/music/spotifyImport.ts
-- [[setPlaylistDescription()]] - code - src/data/db.ts
-- [[startImport()]] - code - src/data/importJob.ts
-- [[step_3]] - code - src/data/importJob.ts
-- [[subs_23]] - code - src/data/importJob.ts
-- [[took()]] - code - src/data/importJob.ts
-- [[watchImport()]] - code - src/data/importJob.ts
-- [[worker()_1]] - code - src/music/spotifyImport.ts
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,30 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 30]]
-- 14 edges to [[_COMMUNITY_Community 11]]
-- 12 edges to [[_COMMUNITY_Community 26]]
-- 7 edges to [[_COMMUNITY_Community 73]]
-- 6 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 24 edges to [[_COMMUNITY_Community 89]]
+- 16 edges to [[_COMMUNITY_Community 53]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 147]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[importJob.ts]] - degree 46, connects to 16 communities
-- [[importMissing.ts]] - degree 26, connects to 9 communities
-- [[startImport()]] - degree 24, connects to 8 communities
-- [[putFound()]] - degree 10, connects to 3 communities
-- [[getMissing()]] - degree 9, connects to 3 communities
+- [[Ambient.tsx]] - degree 76, connects to 13 communities
+- [[SmokeSky()]] - degree 9, connects to 3 communities
+- [[ocean.ts]] - degree 12, connects to 2 communities
+- [[Canvas]] - degree 7, connects to 2 communities
+- [[SvgScene()]] - degree 5, connects to 2 communities

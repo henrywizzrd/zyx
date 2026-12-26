@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 14"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_16
 ---
 
 # sceneMath.ts
@@ -18,11 +18,11 @@ tags:
 - [[fade()]] - `contains` [EXTRACTED]
 - [[flash()]] - `contains` [EXTRACTED]
 - [[galaxyUniforms()]] - `contains` [EXTRACTED]
-- [[hitAt()_1]] - `contains` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[hitAt()]] - `contains` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
 - [[shake()]] - `contains` [EXTRACTED]
 - [[sinceHit()]] - `contains` [EXTRACTED]
 - [[waveUniforms()]] - `contains` [EXTRACTED]
 - [[waves()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_16

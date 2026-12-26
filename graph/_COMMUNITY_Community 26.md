@@ -8,56 +8,56 @@ members: 50
 **Members:** 50 nodes
 
 ## Members
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MaskedView_6]] - code - src/components/FadeBottom.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
-- [[Song_1]] - code - src/data/songOrder.ts
-- [[SongOrder]] - code - src/data/songOrder.ts
-- [[Translate]] - code - src/i18n/index.ts
-- [[ZyxList]] - code - src/data/shareLink.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[codeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[deleteAppFile()]] - code - src/data/images.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[openSort()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
-- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[setSaved()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[songOrder.ts]] - code - src/data/songOrder.ts
-- [[sortSongs()]] - code - src/data/songOrder.ts
-- [[styles_62]] - code - src/screens/CollectionScreen.tsx
-- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[ytLink()]] - code - src/data/shareLink.ts
-- [[zyxListIn()]] - code - src/data/shareLink.ts
+- [[APP_VERSION]] - code - src/data/appUpdate.ts
+- [[Chevron()]] - code - src/components/SettingsUI.tsx
+- [[EnterFrom]] - code - src/components/rotateEnter.ts
+- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
+- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
+- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
+- [[RELEASES_URL]] - code - src/data/appUpdate.ts
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[STAMP_1]] - code - src/components/LabStamp.tsx
+- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
+- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
+- [[SplitPane()]] - code - src/components/SplitPane.tsx
+- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
+- [[Stamp]] - code - src/components/LabStamp.tsx
+- [[SupportRow()]] - code - src/components/SettingsLook.tsx
+- [[UpdatesScreen()]] - code - src/screens/UpdatesScreen.tsx
+- [[UpdatesScreen.tsx]] - code - src/screens/UpdatesScreen.tsx
+- [[apply()_1]] - code - src/data/historyPause.ts
+- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
+- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[installerName()]] - code - src/components/UpdatePopup.tsx
+- [[listeners_2]] - code - src/data/historyPause.ts
+- [[lookSkin()]] - code - src/components/SettingsLook.tsx
+- [[noteOrientation()]] - code - src/components/rotateEnter.ts
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[ref_assets_icon_png]] - concept
+- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[styles_40]] - code - src/components/LabStamp.tsx
+- [[styles_41]] - code - src/screens/SettingsScreen.tsx
+- [[subs_8]] - code - src/data/crashReports.ts
+- [[subscribe()_1]] - code - src/data/appUpdate.ts
+- [[two()]] - code - src/components/LabStamp.tsx
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
+- [[useHaptics()]] - code - src/components/vibrate.ts
+- [[useHistoryPaused()]] - code - src/data/historyPause.ts
+- [[useInstaller()]] - code - src/data/appUpdate.ts
+- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
+- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
+- [[useSession()]] - code - src/data/auth.ts
+- [[useUpdate()]] - code - src/data/appUpdate.ts
+- [[variant.ts]] - code - src/data/variant.ts
+- [[when()]] - code - src/components/LabStamp.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,51 +67,53 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 1]]
-- 28 edges to [[_COMMUNITY_Community 11]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 46]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 59]]
-- 11 edges to [[_COMMUNITY_Community 30]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 81]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 41]]
+- 41 edges to [[_COMMUNITY_Community 18]]
+- 28 edges to [[_COMMUNITY_Community 2]]
+- 26 edges to [[_COMMUNITY_Community 24]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 41]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 98]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 164, connects to 39 communities
-- [[CollectionScreen()]] - degree 76, connects to 20 communities
-- [[shareLink.ts]] - degree 24, connects to 8 communities
-- [[getPlaylist()]] - degree 14, connects to 4 communities
-- [[setSaved()]] - degree 12, connects to 4 communities
+- [[SettingsScreen.tsx]] - degree 104, connects to 29 communities
+- [[SettingsScreen()]] - degree 49, connects to 14 communities
+- [[UpdatesScreen.tsx]] - degree 46, connects to 12 communities
+- [[useSession()]] - degree 13, connects to 8 communities
+- [[LabStamp.tsx]] - degree 16, connects to 7 communities

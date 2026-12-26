@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 86"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_86
 ---
 
 # reactionFromEmoji()
@@ -16,4 +16,4 @@ tags:
 - [[ReactionGlyph()]] - `calls` [EXTRACTED]
 - [[strip()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_86

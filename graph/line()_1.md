@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/ZyxIcons.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 89"
-location: "L9"
+community: "Community 3"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_3
 ---
 
 # line()
 
 ## Connections
-- [[FeedIcon()]] - `calls` [EXTRACTED]
-- [[ForYouIcon()]] - `calls` [EXTRACTED]
-- [[RoomIcon()]] - `calls` [EXTRACTED]
-- [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
+- [[BeachNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_3

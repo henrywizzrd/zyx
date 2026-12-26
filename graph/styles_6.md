@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
 community: "Community 0"
-location: "L290"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PostCard.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

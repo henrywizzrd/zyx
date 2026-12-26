@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 92
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-copyFromChannel()]] - code - src/player/voiceRegister.ts
-- [[Heard]] - code - src/player/voiceRegister.ts
-- [[Pcm]] - code - src/player/voiceRegister.ts
-- [[Register]] - code - src/player/voiceRegister.ts
-- [[already()]] - code - src/player/fxEngine.ts
-- [[apply()_4]] - code - src/player/fxEngine.ts
-- [[cents()]] - code - src/player/fxEngine.ts
-- [[forceVoice()]] - code - src/player/fxEngine.ts
-- [[hearRegister()]] - code - src/player/voiceRegister.ts
-- [[keepVoice()]] - code - src/player/fxEngine.ts
-- [[raw()]] - code - src/player/fxEngine.ts
-- [[rest()]] - code - src/player/voiceRegister.ts
-- [[semisFor()]] - code - src/player/fxEngine.ts
-- [[setVoice()]] - code - src/player/fxEngine.ts
-- [[setVoiceSemis()]] - code - src/player/fxEngine.ts
-- [[songInMemory()]] - code - src/player/fxEngine.ts
-- [[stopNode()_1]] - code - src/player/fxEngine.ts
-- [[voiceRegister.ts]] - code - src/player/voiceRegister.ts
-- [[voiceSource()]] - code - src/player/fxEngine.ts
-- [[voiceTold()]] - code - src/player/fxEngine.ts
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 72]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[setVoice()]] - degree 8, connects to 4 communities
-- [[setVoiceSemis()]] - degree 5, connects to 3 communities
-- [[forceVoice()]] - degree 4, connects to 3 communities
-- [[songInMemory()]] - degree 8, connects to 2 communities
-- [[voiceSource()]] - degree 7, connects to 2 communities
+- [[CardFrame.tsx]] - degree 32, connects to 9 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[CARD_FRAMES]] - degree 3, connects to 2 communities
+- [[LAYERED_CARDS]] - degree 3, connects to 2 communities

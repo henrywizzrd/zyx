@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 50"
-location: "L75"
+community: "Community 77"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_77
 ---
 
 # clear()
 
 ## Connections
-- [[PopCovers()]] - `calls` [EXTRACTED]
-- [[PopHero()]] - `calls` [EXTRACTED]
-- [[Popup.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen()]] - `contains` [EXTRACTED]
+- [[clearLog()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_77

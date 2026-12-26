@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 5"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_5
 ---
 
 # AccountDrawer()
@@ -26,21 +26,21 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeVisual()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_4]] - `contains` [EXTRACTED]
-- [[close()_7]] - `contains` [EXTRACTED]
+- [[card()_3]] - `contains` [EXTRACTED]
+- [[close()_5]] - `contains` [EXTRACTED]
 - [[fade()_1]] - `contains` [EXTRACTED]
 - [[finish()_5]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
-- [[go()_5]] - `contains` [EXTRACTED]
+- [[go()_2]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[mini()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_3]] - `contains` [EXTRACTED]
-- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[onDeactivate()_1]] - `contains` [EXTRACTED]
+- [[onUpdate()_1]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[row()_10]] - `contains` [EXTRACTED]
+- [[row()_8]] - `contains` [EXTRACTED]
 - [[see()]] - `contains` [EXTRACTED]
 - [[tile()_3]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_5

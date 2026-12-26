@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 158
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[014_donations.sql]] - code - supabase/014_donations.sql
-- [[donations_received_on_idx]] - code - supabase/014_donations.sql
-- [[public.donation_milestones]] - code - supabase/014_donations.sql
-- [[public.donations]] - code - supabase/014_donations.sql
+- [[pick()_3]] - code - src/screens/AlexScreen.tsx
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,13 @@ members: 4
 TABLE source_file, type FROM #community/Community_158
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+
+## Top bridge nodes
+- [[setAlexLook()]] - degree 5, connects to 3 communities
+- [[pick()_3]] - degree 2, connects to 1 community
+- [[rename()]] - degree 2, connects to 1 community

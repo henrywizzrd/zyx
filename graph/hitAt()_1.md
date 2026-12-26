@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/codePlayer/sceneMath.ts"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 14"
-location: "L11"
+community: "Community 8"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_8
 ---
 
 # hitAt()
 
 ## Connections
-- [[sceneMath.ts]] - `contains` [EXTRACTED]
-- [[sinceHit()]] - `calls` [EXTRACTED]
-- [[waveUniforms()]] - `calls` [EXTRACTED]
+- [[GenresStep()]] - `contains` [EXTRACTED]
+- [[onGrant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_8

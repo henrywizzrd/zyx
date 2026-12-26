@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/mapShader.ts"
 type: "code"
-community: "Community 101"
+community: "Community 28"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_28
 ---
 
 # mapShader()
@@ -16,4 +16,4 @@ tags:
 - [[MapBackground.tsx]] - `imports` [EXTRACTED]
 - [[mapShader.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_28

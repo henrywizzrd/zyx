@@ -1,21 +1,18 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L46"
+community: "Community 139"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_139
 ---
 
 # nameOf()
 
 ## Connections
-- [[camel()]] - `calls` [EXTRACTED]
-- [[wordsOf()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
-- [[writeCode()]] - `calls` [EXTRACTED]
-- [[writeInfo()]] - `calls` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_139
