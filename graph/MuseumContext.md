@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 8"
+community: "Community 27"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_27
 ---
 
 # MuseumContext
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[db.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_27

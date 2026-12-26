@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/HomeWins.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 64"
-location: "L114"
+community: "Community 70"
+location: "L361"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_70
 ---
 
 # styles
 
 ## Connections
-- [[HomeWins.tsx]] - `contains` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_70

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 59"
-location: "L720"
+community: "Community 67"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_67
 ---
 
 # styles
 
 ## Connections
-- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
+- [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_67

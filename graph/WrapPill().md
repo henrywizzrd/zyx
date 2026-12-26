@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 105"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_105
 ---
 
 # WrapPill()
@@ -15,7 +15,7 @@ tags:
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[Star()_1]] - `calls` [EXTRACTED]
+- [[Star()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WrapPill.tsx]] - `contains` [EXTRACTED]
 - [[open()_14]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[wrapReady()]] - `calls` [EXTRACTED]
 - [[wrapYear()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_105

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 2"
+community: "Community 23"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_23
 ---
 
 # Post
@@ -22,9 +22,10 @@ tags:
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `imports` [EXTRACTED]
 - [[feedSwipe.ts]] - `imports` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_23

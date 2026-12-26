@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 3"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_3
 ---
 
 # GROUP_COLORS
@@ -25,4 +25,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_3

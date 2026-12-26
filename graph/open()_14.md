@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 67"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_67
 ---
 
 # open()
@@ -16,4 +16,4 @@ tags:
 - [[hapticSnap()]] - `calls` [EXTRACTED]
 - [[openWrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_67

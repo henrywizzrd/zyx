@@ -1,27 +1,17 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 30"
-location: "L109"
+community: "Community 5"
+location: "L1161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_5
 ---
 
 # get()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[checkIsDue()]] - `calls` [EXTRACTED]
-- [[downloadApk()]] - `calls` [EXTRACTED]
-- [[freshNow()]] - `calls` [EXTRACTED]
-- [[getInstaller()]] - `calls` [EXTRACTED]
-- [[kvGet()]] - `calls` [EXTRACTED]
-- [[latestNow()]] - `calls` [EXTRACTED]
-- [[openInstaller()]] - `calls` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
-- [[shouldOffer()]] - `calls` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[usePlayerPick()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_5

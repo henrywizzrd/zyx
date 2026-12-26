@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 65"
+community: "Community 118"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_118
 ---
 
 # ref_assets_fonts_zyxcondensed_ttf
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[loadFonts()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_65
+#graphify/concept #graphify/EXTRACTED #community/Community_118

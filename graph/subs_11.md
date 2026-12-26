@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 31"
-location: "L8"
+community: "Community 23"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_23
 ---
 
 # subs
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_23

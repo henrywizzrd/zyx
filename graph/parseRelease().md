@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 30"
+community: "Community 17"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_17
 ---
 
 # parseRelease()
@@ -16,4 +16,4 @@ tags:
 - [[checkUpdate()]] - `calls` [EXTRACTED]
 - [[releaseNotes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_17

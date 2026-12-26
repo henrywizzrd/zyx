@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 14"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_14
 ---
 
 # LogScreen()
@@ -16,7 +16,7 @@ tags:
 - [[LogCalendar()]] - `calls` [EXTRACTED]
 - [[LogDayList()]] - `calls` [EXTRACTED]
 - [[LogScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ViewToggle()]] - `calls` [EXTRACTED]
 - [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[setPerfFlag()]] - `calls` [EXTRACTED]
 - [[setView()]] - `contains` [EXTRACTED]
 - [[setVinylFlag()]] - `calls` [EXTRACTED]
-- [[share()_1]] - `contains` [EXTRACTED]
+- [[share()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_14

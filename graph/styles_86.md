@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 54"
-location: "L253"
+community: "Community 66"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_66
 ---
 
 # styles
 
 ## Connections
-- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_15
 ---
 
 # CodeStage.tsx
@@ -21,7 +21,7 @@ tags:
 - [[CodePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeRow]] - `imports` [EXTRACTED]
 - [[CodeStage()]] - `contains` [EXTRACTED]
-- [[Data]] - `contains` [EXTRACTED]
+- [[Data_1]] - `contains` [EXTRACTED]
 - [[GX]] - `imports` [EXTRACTED]
 - [[GY]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[getLiveRate()]] - `imports` [EXTRACTED]
 - [[glyphShader()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[picture()_1]] - `contains` [EXTRACTED]
+- [[picture()]] - `contains` [EXTRACTED]
 - [[playClock]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -54,9 +54,9 @@ tags:
 - [[sceneMath.ts]] - `imports_from` [EXTRACTED]
 - [[sceneShaders.ts]] - `imports_from` [EXTRACTED]
 - [[shake()]] - `imports` [EXTRACTED]
-- [[strip()_1]] - `contains` [EXTRACTED]
+- [[strip()]] - `contains` [EXTRACTED]
 - [[waveShader()]] - `imports` [EXTRACTED]
 - [[waveUniforms()]] - `imports` [EXTRACTED]
 - [[write.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_1
 ---
 
 # FollowRow.tsx
@@ -35,7 +35,7 @@ tags:
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeInvite()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -68,10 +68,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_108]] - `contains` [EXTRACTED]
+- [[styles_5]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_1

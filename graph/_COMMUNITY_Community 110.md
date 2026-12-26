@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 110
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[count()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getCollection()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 114]]
+- 16 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[searchMusic()]] - degree 7, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getCollection()]] - degree 8, connects to 2 communities
+- [[artistsOf()]] - degree 5, connects to 2 communities
+- [[getArtist()]] - degree 5, connects to 2 communities

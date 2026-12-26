@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 144"
+community: "Community 110"
 location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_110
 ---
 
 # collect()
@@ -18,4 +18,4 @@ tags:
 - [[toSong()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_110

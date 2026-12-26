@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/screens/SearchLayoutScreen.tsx"
 type: "code"
-community: "Community 31"
-location: "L9"
+community: "Community 8"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_8
 ---
 
 # set()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_8

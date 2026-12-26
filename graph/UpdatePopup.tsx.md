@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_17
 ---
 
 # UpdatePopup.tsx
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[APP_VERSION]] - `imports` [EXTRACTED]
 - [[Ask]] - `contains` [EXTRACTED]
-- [[Bar()_3]] - `contains` [EXTRACTED]
+- [[Bar()_2]] - `contains` [EXTRACTED]
 - [[CAN_INSTALL]] - `imports` [EXTRACTED]
 - [[INSTALLERS]] - `imports` [EXTRACTED]
-- [[Icon()_2]] - `contains` [EXTRACTED]
+- [[Icon()_1]] - `contains` [EXTRACTED]
 - [[Installer]] - `imports` [EXTRACTED]
 - [[PopButtons()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[SOURCE_URL]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Sheet()_2]] - `contains` [EXTRACTED]
-- [[Step]] - `contains` [EXTRACTED]
+- [[Step_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -47,11 +47,11 @@ tags:
 - [[firstStep()]] - `contains` [EXTRACTED]
 - [[freshNow()]] - `imports` [EXTRACTED]
 - [[getInstaller()]] - `imports` [EXTRACTED]
-- [[go()_4]] - `contains` [EXTRACTED]
+- [[go()_2]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[installApk()]] - `imports` [EXTRACTED]
 - [[installerName()]] - `contains` [EXTRACTED]
-- [[later()]] - `imports` [EXTRACTED]
+- [[later()_1]] - `imports` [EXTRACTED]
 - [[latestNow()]] - `imports` [EXTRACTED]
 - [[offerUpdate()]] - `contains` [EXTRACTED]
 - [[openInstaller()]] - `imports` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUpdate()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_17

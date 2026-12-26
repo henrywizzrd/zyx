@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/MomentsSection.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 44"
-location: "L121"
+community: "Community 53"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_53
 ---
 
 # open()
 
 ## Connections
-- [[MomentsSection()]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_53

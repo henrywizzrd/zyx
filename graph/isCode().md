@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 4"
+community: "Community 0"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_0
 ---
 
 # isCode()
@@ -21,7 +21,7 @@ tags:
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cell()_2]] - `calls` [EXTRACTED]
+- [[Cell()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[DrawerPush()]] - `calls` [EXTRACTED]
@@ -57,19 +57,19 @@ tags:
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Round()]] - `calls` [EXTRACTED]
+- [[Round()_1]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchRail()]] - `calls` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
@@ -78,14 +78,14 @@ tags:
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports` [EXTRACTED]
 - [[blocks()]] - `calls` [EXTRACTED]
-- [[card()_1]] - `calls` [EXTRACTED]
+- [[card()]] - `calls` [EXTRACTED]
 - [[chipSkin()]] - `calls` [EXTRACTED]
 - [[header()]] - `calls` [EXTRACTED]
 - [[inWindow()]] - `calls` [EXTRACTED]
-- [[notchPath()]] - `calls` [EXTRACTED]
+- [[notchPath()_1]] - `calls` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
-- [[row()_8]] - `calls` [EXTRACTED]
+- [[row()_9]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[tile()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 16"
-location: "L87"
+community: "Community 23"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_23
 ---
 
 # close()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 111
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
+- [[Layer()]] - code - src/theme/effects/Ambient.tsx
+- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
+- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
+- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
+- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
+- [[rnd()_1]] - code - src/theme/effects/Ambient.tsx
+- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
+- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 20 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[LeafCanvas()]] - degree 12, connects to 4 communities
+- [[SnowCanvas()]] - degree 11, connects to 3 communities
+- [[StarryDrift()]] - degree 9, connects to 3 communities
+- [[AuroraRibbons()]] - degree 5, connects to 3 communities
+- [[pickEffect()]] - degree 11, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 3"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # homeData.ts
@@ -44,12 +44,12 @@ tags:
 - [[once()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[remote]] - `contains` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[trendingId()]] - `imports` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
 - [[useRemote()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

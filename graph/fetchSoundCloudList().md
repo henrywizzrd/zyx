@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 70"
+community: "Community 20"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_20
 ---
 
 # fetchSoundCloudList()
@@ -21,4 +21,4 @@ tags:
 - [[startImport()]] - `calls` [EXTRACTED]
 - [[toWanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_20

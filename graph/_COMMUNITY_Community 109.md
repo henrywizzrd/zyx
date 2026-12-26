@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 109
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[currentAccount()]] - code - src/data/auth.ts
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()]] - code - src/data/notifications.ts
-- [[set()_1]] - code - src/data/notifications.ts
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[subs_1]] - code - src/data/notifications.ts
-- [[userLink()]] - code - src/data/shareLink.ts
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-get()_1]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-remove()_1]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[dot-set()_1]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[ICache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[getSession()]] - code - src/music/ytmusic.ts
+- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
+- [[ytCache.ts]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,36 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 11 edges to [[_COMMUNITY_Community 56]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[currentAccount()]] - degree 84, connects to 23 communities
-- [[notifications.ts]] - degree 20, connects to 6 communities
-- [[userLink()]] - degree 9, connects to 5 communities
-- [[markAllRead()]] - degree 7, connects to 4 communities
-- [[fetchNotifications()]] - degree 5, connects to 2 communities
+- [[getSession()]] - degree 6, connects to 3 communities
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 1 community
+- [[warmSessionIfReady()]] - degree 3, connects to 1 community

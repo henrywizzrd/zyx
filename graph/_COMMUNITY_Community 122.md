@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 122
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[APP_VERSION]] - code - src/data/appUpdate.ts
-- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
-- [[RELEASES_URL]] - code - src/data/appUpdate.ts
-- [[UpdatesScreen()]] - code - src/screens/UpdatesScreen.tsx
-- [[UpdatesScreen.tsx]] - code - src/screens/UpdatesScreen.tsx
-- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
-- [[installerName()]] - code - src/components/UpdatePopup.tsx
-- [[latestNow()]] - code - src/data/appUpdate.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,23 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 11 edges to [[_COMMUNITY_Community 69]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[UpdatesScreen.tsx]] - degree 46, connects to 13 communities
-- [[UpdatesScreen()]] - degree 22, connects to 8 communities
-- [[APP_VERSION]] - degree 5, connects to 3 communities
-- [[installerName()]] - degree 6, connects to 2 communities
-- [[askInstaller()]] - degree 5, connects to 2 communities
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

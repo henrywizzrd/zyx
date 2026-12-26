@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 100
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[Flake()]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()]] - code - src/components/kit/notch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[CardFrame.tsx]] - degree 32, connects to 7 communities
+- [[CardFrameOverlay()]] - degree 10, connects to 3 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[CARD_FRAMES]] - degree 3, connects to 2 communities
+- [[LAYERED_CARDS]] - degree 3, connects to 2 communities

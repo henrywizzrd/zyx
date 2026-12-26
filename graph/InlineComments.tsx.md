@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_26
 ---
 
 # InlineComments.tsx
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[CODE]] - `imports` [EXTRACTED]
+- [[CommentParts]] - `contains` [EXTRACTED]
 - [[Image()]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments()]] - `contains` [EXTRACTED]
@@ -24,7 +25,8 @@ tags:
 - [[Post]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -32,7 +34,7 @@ tags:
 - [[ThreadComment]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
 - [[addReply()]] - `imports` [EXTRACTED]
-- [[cache_4]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[emitPostPatch()]] - `imports` [EXTRACTED]
 - [[fetchCommentTree()]] - `imports` [EXTRACTED]
@@ -48,10 +50,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_38]] - `contains` [EXTRACTED]
+- [[styles_33]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_26

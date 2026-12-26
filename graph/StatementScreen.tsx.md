@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_37
 ---
 
 # StatementScreen.tsx
@@ -16,25 +16,25 @@ tags:
 - [[CHANNEL_KEY]] - `contains` [EXTRACTED]
 - [[Donation]] - `imports` [EXTRACTED]
 - [[DonorRow()]] - `imports` [EXTRACTED]
-- [[FILTERS_3]] - `contains` [EXTRACTED]
-- [[Filter_4]] - `contains` [EXTRACTED]
+- [[FILTERS_2]] - `contains` [EXTRACTED]
+- [[Filter_2]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_3]] - `imports` [EXTRACTED]
-- [[Seg()]] - `imports` [EXTRACTED]
+- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Seg()_4]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StatementScreen()]] - `contains` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Way]] - `imports` [EXTRACTED]
+- [[Way_1]] - `imports` [EXTRACTED]
 - [[donations.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[money()]] - `contains` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shortDay()]] - `imports` [EXTRACTED]
-- [[styles_78]] - `contains` [EXTRACTED]
+- [[styles_49]] - `contains` [EXTRACTED]
 - [[usd()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFundingPage()]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wayOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_37

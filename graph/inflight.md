@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 124"
-location: "L13"
+community: "Community 102"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_102
 ---
 
 # inflight
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_102

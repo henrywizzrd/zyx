@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/FpsMeter.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 2"
-location: "L97"
+community: "Community 4"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_4

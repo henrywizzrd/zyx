@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 87
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[Look_4]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()_2]] - code - src/components/HomeMini.tsx
+- [[Row()_10]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[drop()_4]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[readCovers()]] - code - src/components/HomeMini.tsx
+- [[settle()_4]] - code - src/components/HomeMini.tsx
+- [[styles_108]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,21 +39,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 42]]
-- 9 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 9 communities
-- [[useFxClock()]] - degree 10, connects to 4 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
-- [[FrameSwings()]] - degree 5, connects to 1 community
+- [[HomeMini.tsx]] - degree 57, connects to 16 communities
+- [[EditHome()]] - degree 14, connects to 4 communities
+- [[HomeEditScreen.tsx]] - degree 12, connects to 4 communities
+- [[Row()_10]] - degree 10, connects to 4 communities
+- [[readCovers()]] - degree 7, connects to 3 communities

@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 86"
+community: "Community 79"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_79
 ---
 
 # setFade()
 
 ## Connections
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 - [[setSleepTimer()]] - `calls` [EXTRACTED]
 - [[sleepTick()]] - `calls` [EXTRACTED]
 - [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_79

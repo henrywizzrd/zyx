@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 3"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_3
 ---
 
 # StatsScreen()
@@ -15,7 +15,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[barLabel()]] - `contains` [EXTRACTED]
 - [[card()_3]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_3

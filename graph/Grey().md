@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 4"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_4
 ---
 
 # Grey()
@@ -19,4 +19,4 @@ tags:
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_4

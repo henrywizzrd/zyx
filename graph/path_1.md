@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/code-scene.test.js"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 115"
-location: "L5"
+community: "Community 103"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_103
 ---
 
 # path
 
 ## Connections
-- [[code-scene.test.js]] - `contains` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_103

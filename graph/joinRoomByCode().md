@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 58"
+community: "Community 59"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_59
 ---
 
 # joinRoomByCode()
@@ -27,4 +27,4 @@ tags:
 - [[setActive()]] - `calls` [EXTRACTED]
 - [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 2"
-location: "L168"
+community: "Community 35"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_35
 ---
 
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_35

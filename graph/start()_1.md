@@ -1,18 +1,27 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 31"
-location: "L16"
+community: "Community 12"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_12
 ---
 
 # start()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `calls` [EXTRACTED]
+- [[dot-autoplayChanged()]] - `calls` [EXTRACTED]
+- [[dot-cards()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[begin()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
+- [[drop()]] - `calls` [EXTRACTED]
+- [[hold()]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_12

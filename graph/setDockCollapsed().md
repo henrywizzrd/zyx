@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/dockCollapse.ts"
 type: "code"
-community: "Community 14"
+community: "Community 6"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_6
 ---
 
 # setDockCollapsed()
@@ -16,10 +16,10 @@ tags:
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[begin()_1]] - `calls` [EXTRACTED]
+- [[begin()_2]] - `calls` [EXTRACTED]
 - [[beginMotionAny()]] - `calls` [EXTRACTED]
 - [[dockCollapse.ts]] - `contains` [EXTRACTED]
 - [[endMotion()]] - `indirect_call` [INFERRED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_6

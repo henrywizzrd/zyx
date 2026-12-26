@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 71"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_73
 ---
 
 # ytmusic.ts
 
 ## Connections
-- [[ArtistPage]] - `contains` [EXTRACTED]
+- [[ArtistPage_1]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioInfo]] - `contains` [EXTRACTED]
 - [[CARD_KINDS]] - `contains` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Shelf]] - `contains` [EXTRACTED]
-- [[Song_1]] - `contains` [EXTRACTED]
+- [[Song]] - `contains` [EXTRACTED]
 - [[SuggestItem]] - `contains` [EXTRACTED]
 - [[SuggestKind]] - `contains` [EXTRACTED]
 - [[Suggestions]] - `contains` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[getBrowseSession()]] - `contains` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `contains` [EXTRACTED]
 - [[getChartShelves()]] - `contains` [EXTRACTED]
-- [[getCollection()_1]] - `contains` [EXTRACTED]
+- [[getCollection()]] - `contains` [EXTRACTED]
 - [[getExploreShelves()]] - `contains` [EXTRACTED]
 - [[getGenre()]] - `contains` [EXTRACTED]
 - [[getGenres()]] - `contains` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_73

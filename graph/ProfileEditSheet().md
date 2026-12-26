@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 3"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_3
 ---
 
 # ProfileEditSheet()
@@ -20,13 +20,13 @@ tags:
 - [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[cleanTag()_1]] - `calls` [EXTRACTED]
+- [[cleanTag()]] - `calls` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
-- [[save()_4]] - `contains` [EXTRACTED]
+- [[save()]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_3

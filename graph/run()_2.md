@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/Alex.tsx"
+source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 50"
-location: "L236"
+community: "Community 138"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_138
 ---
 
 # run()
 
 ## Connections
-- [[AlexLive()]] - `contains` [EXTRACTED]
+- [[Sync()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_138

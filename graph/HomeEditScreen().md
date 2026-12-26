@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeEditScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 87"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_87
 ---
 
 # HomeEditScreen()
@@ -19,4 +19,4 @@ tags:
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_87

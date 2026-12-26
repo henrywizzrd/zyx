@@ -1,21 +1,24 @@
 ---
-source_file: "src/music/feedAudio.ts"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 13"
-location: "L58"
+community: "Community 101"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_101
 ---
 
 # build()
 
 ## Connections
-- [[begin()]] - `calls` [EXTRACTED]
-- [[makeFeedAudio()]] - `contains` [EXTRACTED]
-- [[prepare()]] - `calls` [EXTRACTED]
-- [[say()]] - `calls` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[rx()]] - `calls` [EXTRACTED]
+- [[ry()]] - `calls` [EXTRACTED]
+- [[rz()]] - `calls` [EXTRACTED]
+- [[tr()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_101

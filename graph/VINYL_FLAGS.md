@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 28"
+community: "Community 14"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_14
 ---
 
 # VINYL_FLAGS
@@ -15,4 +15,4 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_14

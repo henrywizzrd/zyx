@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 8"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_8
 ---
 
 # .go()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ShelfHandle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_8

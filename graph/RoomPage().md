@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 83"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_83
 ---
 
 # RoomPage()
 
 ## Connections
-- [[AG_1]] - `calls` [EXTRACTED]
+- [[AG]] - `calls` [EXTRACTED]
 - [[APath_2]] - `calls` [EXTRACTED]
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[useReverb()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_83

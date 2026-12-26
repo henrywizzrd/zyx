@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 143
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[pick()_3]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[tap()]] - code - src/components/ReactButton.tsx
+- [[browse()]] - code - src/music/ytmusic.ts
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,20 +26,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ReactButton()]] - degree 11, connects to 6 communities
-- [[sendReaction()]] - degree 6, connects to 3 communities
-- [[pick()_3]] - degree 5, connects to 1 community
-- [[tap()]] - degree 5, connects to 1 community
-- [[reactionEmoji()]] - degree 4, connects to 1 community
+- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
+- [[browse()]] - degree 6, connects to 4 communities
+- [[getAudioOnce()]] - degree 7, connects to 3 communities
+- [[getAudio()]] - degree 5, connects to 3 communities
+- [[withTimeout()]] - degree 5, connects to 2 communities

@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 123
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[styles_22]] - code - src/screens/AppIconScreen.tsx
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_6]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,23 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[AppIconScreen.tsx]] - degree 38, connects to 13 communities
-- [[APP_ICONS]] - degree 3, connects to 2 communities
-- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
-- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
-- [[AppIcon]] - degree 2, connects to 1 community
+- [[liquidEpoch.ts]] - degree 17, connects to 3 communities
+- [[bumpLiquid()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 55"
+community: "Community 48"
 location: "L655"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_48
 ---
 
 # kvGet()
@@ -60,13 +60,14 @@ tags:
 - [[engine.ts]] - `imports` [EXTRACTED]
 - [[fetchByPathfinder()]] - `calls` [EXTRACTED]
 - [[frames.ts]] - `imports` [EXTRACTED]
-- [[get()_1]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
 - [[getAbout()]] - `calls` [EXTRACTED]
 - [[getGlassEngine()]] - `calls` [EXTRACTED]
 - [[getOnlyDownloaded()]] - `calls` [EXTRACTED]
 - [[getProfile()]] - `calls` [EXTRACTED]
 - [[getSearchLayout()]] - `calls` [EXTRACTED]
 - [[getShowListening()]] - `calls` [EXTRACTED]
+- [[getWidgetLooks()]] - `calls` [EXTRACTED]
 - [[goLive()]] - `calls` [EXTRACTED]
 - [[importMissing.ts]] - `imports` [EXTRACTED]
 - [[isStudent()]] - `calls` [EXTRACTED]
@@ -82,7 +83,7 @@ tags:
 - [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[pickFor()]] - `calls` [EXTRACTED]
 - [[pickMessage()]] - `calls` [EXTRACTED]
-- [[picked]] - `calls` [EXTRACTED]
+- [[picked_1]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
@@ -92,8 +93,8 @@ tags:
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[removeHistory()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
-- [[safeGet()]] - `calls` [EXTRACTED]
 - [[safeGet()_1]] - `calls` [EXTRACTED]
+- [[safeGet()]] - `calls` [EXTRACTED]
 - [[saved()]] - `calls` [EXTRACTED]
 - [[savedView()]] - `calls` [EXTRACTED]
 - [[searchlayout.ts]] - `imports` [EXTRACTED]
@@ -104,6 +105,7 @@ tags:
 - [[spendFreeze()]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports` [EXTRACTED]
+- [[streakAhead()]] - `calls` [EXTRACTED]
 - [[suggestNext()]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[syncSession()]] - `calls` [EXTRACTED]
@@ -115,6 +117,7 @@ tags:
 - [[useSession()]] - `calls` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports` [EXTRACTED]
 - [[webInfo()]] - `calls` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_48

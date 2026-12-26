@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 25"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_25
 ---
 
 # WinFill()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Btn()_3]] - `calls` [EXTRACTED]
+- [[Btn()_2]] - `calls` [EXTRACTED]
 - [[CodeProfile()]] - `calls` [EXTRACTED]
 - [[CodeSection()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -37,8 +37,8 @@ tags:
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
 - [[TopPath()]] - `calls` [EXTRACTED]
 - [[TopPath.tsx]] - `imports` [EXTRACTED]
-- [[Win()_1]] - `calls` [EXTRACTED]
+- [[Win()]] - `calls` [EXTRACTED]
 - [[Win.tsx]] - `contains` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_25

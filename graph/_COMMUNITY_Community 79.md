@@ -1,36 +1,38 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 79
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[AText]] - code - src/components/T.tsx
-- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomPrivacy]] - code - src/data/rooms.ts
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[copy()_1]] - code - src/screens/ImportMissingScreen.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
-- [[label()_2]] - code - src/components/CreateRoomPopup.tsx
-- [[label()_3]] - code - src/screens/CreateRoomScreen.tsx
-- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[paste()]] - code - src/screens/ImportScreen.tsx
-- [[pasteText()]] - code - src/components/PopKit.tsx
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[ref_expo_clipboard]] - concept
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
-- [[styles_100]] - code - src/screens/CreateRoomScreen.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[VoiceHeard()]] - code - src/components/deck/pages.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_7]] - code - src/components/deck/DeckSheet.tsx
+- [[emit()_1]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[show()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_3]] - code - src/player/sleepTimer.ts
+- [[subs_26]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[useVoice()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,42 +42,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 2]]
-- 23 edges to [[_COMMUNITY_Community 7]]
-- 12 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 106]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 121]]
+- 18 edges to [[_COMMUNITY_Community 42]]
+- 15 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[CreateRoomScreen.tsx]] - degree 69, connects to 25 communities
-- [[CreateRoomPopup.tsx]] - degree 48, connects to 16 communities
-- [[CreateRoomScreen()]] - degree 29, connects to 13 communities
-- [[CreateRoomPopup()]] - degree 27, connects to 10 communities
-- [[copyText()]] - degree 12, connects to 4 communities
+- [[DeckSheet()]] - degree 50, connects to 12 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 7 communities
+- [[useSleepTimerSheet()]] - degree 14, connects to 5 communities
+- [[useVoice()]] - degree 7, connects to 4 communities

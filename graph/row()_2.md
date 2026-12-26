@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 18"
-location: "L377"
+community: "Community 15"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_15
 ---
 
 # row()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[cells()]] - `calls` [EXTRACTED]
+- [[writeCode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_15

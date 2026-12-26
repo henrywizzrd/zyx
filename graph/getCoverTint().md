@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 72"
+community: "Community 71"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_71
 ---
 
 # getCoverTint()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_71

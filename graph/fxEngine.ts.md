@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 5"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_7
 ---
 
 # fxEngine.ts
@@ -66,7 +66,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -179,7 +179,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()_1]] - `contains` [EXTRACTED]
+- [[sync()_2]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -198,4 +198,4 @@ tags:
 - [[voiceTold()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_7

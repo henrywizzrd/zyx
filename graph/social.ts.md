@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 96"
+community: "Community 106"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_106
 ---
 
 # social.ts
@@ -31,6 +31,7 @@ tags:
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
@@ -41,14 +42,14 @@ tags:
 - [[deletePost()]] - `contains` [EXTRACTED]
 - [[feedSwipe.ts]] - `imports_from` [EXTRACTED]
 - [[isServerId()]] - `contains` [EXTRACTED]
-- [[key()_2]] - `contains` [EXTRACTED]
+- [[key()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[readPosts()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[sampleReposts()]] - `contains` [EXTRACTED]
-- [[sb()_12]] - `contains` [EXTRACTED]
+- [[sb()]] - `contains` [EXTRACTED]
 - [[syncPosts()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `contains` [EXTRACTED]
 - [[toggleLikePost()]] - `contains` [EXTRACTED]
@@ -57,4 +58,4 @@ tags:
 - [[useMyPosts()]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_106

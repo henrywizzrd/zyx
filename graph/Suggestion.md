@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 26"
+community: "Community 28"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_28
 ---
 
 # Suggestion
 
 ## Connections
-- [[Song_1]] - `references` [EXTRACTED]
+- [[Song]] - `references` [EXTRACTED]
 - [[Track]] - `references` [EXTRACTED]
 - [[recommend.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_28

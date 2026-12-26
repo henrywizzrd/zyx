@@ -8,35 +8,35 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[BorderId]] - code - src/data/streak.ts
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[compute()]] - code - src/data/streak.ts
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[dayKey()]] - code - src/data/streak.ts
-- [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()_1]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_90]] - code - src/components/MomentsSection.tsx
-- [[subs_23]] - code - src/data/streak.ts
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[Box()]] - code - src/components/drawer/visuals.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon]] - code - src/components/AccountDrawer.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Pic()_1]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[Sweep()]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[close()_6]] - code - src/components/AccountDrawer.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[finish()_5]] - code - src/components/AccountDrawer.tsx
+- [[go()_4]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
+- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
+- [[openMyQr()]] - code - src/components/QrSheet.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[row()_8]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[styles_83]] - code - src/components/AccountDrawer.tsx
+- [[subs_21]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,36 +46,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 142]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 77]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 50, connects to 21 communities
-- [[streak.ts]] - degree 33, connects to 8 communities
-- [[dayKey()]] - degree 14, connects to 3 communities
-- [[spendFreeze()]] - degree 9, connects to 3 communities
-- [[getStreak()]] - degree 8, connects to 3 communities
+- [[AccountDrawer.tsx]] - degree 82, connects to 25 communities
+- [[AccountDrawer()]] - degree 40, connects to 13 communities
+- [[openMyQr()]] - degree 9, connects to 6 communities
+- [[visuals.tsx]] - degree 14, connects to 3 communities
+- [[Pic()_1]] - degree 4, connects to 1 community

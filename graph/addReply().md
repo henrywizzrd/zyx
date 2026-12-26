@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 35"
+community: "Community 26"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_26
 ---
 
 # addReply()
@@ -16,6 +16,6 @@ tags:
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
 - [[sb()_3]] - `calls` [EXTRACTED]
-- [[send()_2]] - `calls` [EXTRACTED]
+- [[send()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_26

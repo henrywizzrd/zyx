@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/codePlayer/sceneMath.ts"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 118"
-location: "L20"
+community: "Community 101"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_101
 ---
 
 # rnd()
 
 ## Connections
-- [[galaxyUniforms()]] - `calls` [EXTRACTED]
-- [[sceneMath.ts]] - `contains` [EXTRACTED]
+- [[Sky()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_101

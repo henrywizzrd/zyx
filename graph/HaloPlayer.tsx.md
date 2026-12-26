@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_5
 ---
 
 # HaloPlayer.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ACCENTS]] - `imports` [EXTRACTED]
 - [[ACircle]] - `contains` [EXTRACTED]
-- [[APath]] - `contains` [EXTRACTED]
+- [[APath_1]] - `contains` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -25,10 +25,10 @@ tags:
 - [[HaloNowPlaying()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE_1]] - `contains` [EXTRACTED]
-- [[MaskedView]] - `contains` [EXTRACTED]
+- [[MOVE_2]] - `contains` [EXTRACTED]
+- [[MaskedView_7]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal]] - `contains` [EXTRACTED]
+- [[Pal_1]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
@@ -42,16 +42,16 @@ tags:
 - [[SpaceLyrics()]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[TimeText]] - `contains` [EXTRACTED]
 - [[Volume]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_1]] - `contains` [EXTRACTED]
+- [[fmt()_4]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -75,14 +75,14 @@ tags:
 - [[setScrubSec()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[styles_3]] - `contains` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useFxSpeed()]] - `imports` [EXTRACTED]
 - [[useLyrics()]] - `imports` [EXTRACTED]
-- [[usePal()]] - `contains` [EXTRACTED]
+- [[usePal()_1]] - `contains` [EXTRACTED]
 - [[usePlayerActive()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[useVoiceOn()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_5

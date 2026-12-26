@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 23"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_23
 ---
 
 # PopFace()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[Card_1]] - `calls` [EXTRACTED]
+- [[CardTalk()]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[EndLivePopup()]] - `calls` [EXTRACTED]
@@ -25,7 +26,7 @@ tags:
 - [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -33,4 +34,4 @@ tags:
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[renderHead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_23

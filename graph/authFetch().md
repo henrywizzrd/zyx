@@ -1,12 +1,12 @@
 ---
 source_file: "src/backend/supabase.ts"
 type: "code"
-community: "Community 94"
+community: "Community 85"
 location: "L15"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_94
+  - community/Community_85
 ---
 
 # authFetch()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[supabase.ts]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_94
+#graphify/code #graphify/INFERRED #community/Community_85

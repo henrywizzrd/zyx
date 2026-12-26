@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 111"
 location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_111
 ---
 
 # Layer()
@@ -22,4 +22,4 @@ tags:
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[StarryDrift()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_111

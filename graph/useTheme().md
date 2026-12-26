@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 0"
 location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_0
 ---
 
 # useTheme()
@@ -58,11 +58,12 @@ tags:
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
 - [[Card_1]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
+- [[CardTalk()]] - `calls` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_2]] - `calls` [EXTRACTED]
+- [[Cell()]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[Choice()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CloseIcon()]] - `calls` [EXTRACTED]
@@ -149,7 +150,7 @@ tags:
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
 - [[LabStamp()]] - `calls` [EXTRACTED]
 - [[LabStamp.tsx]] - `imports` [EXTRACTED]
-- [[Label()]] - `calls` [EXTRACTED]
+- [[Label()_3]] - `calls` [EXTRACTED]
 - [[LanguageStep()]] - `calls` [EXTRACTED]
 - [[LibraryCornerPill()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
@@ -254,9 +255,9 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Round()]] - `calls` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
-- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Round()_1]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -271,14 +272,14 @@ tags:
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[Sheet()_1]] - `calls` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
 - [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[SheetShade()]] - `calls` [EXTRACTED]
 - [[Shelf()]] - `calls` [EXTRACTED]
@@ -308,11 +309,12 @@ tags:
 - [[SwipeFeed()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[SwipeInvite()]] - `calls` [EXTRACTED]
+- [[Sync()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
 - [[TabWords()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
 - [[ThemeScene()]] - `calls` [EXTRACTED]
@@ -321,7 +323,7 @@ tags:
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Toggle()_4]] - `calls` [EXTRACTED]
+- [[Toggle()_3]] - `calls` [EXTRACTED]
 - [[ToonBackground()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
@@ -343,6 +345,7 @@ tags:
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports` [EXTRACTED]
+- [[sync.tsx]] - `imports` [EXTRACTED]
 - [[useBubbleSkin()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
@@ -351,10 +354,10 @@ tags:
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useHomeReset()]] - `calls` [EXTRACTED]
-- [[usePal()]] - `calls` [EXTRACTED]
+- [[usePal()_1]] - `calls` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_0

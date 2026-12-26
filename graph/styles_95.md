@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SettingsScreen.tsx"
+source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 69"
-location: "L297"
+community: "Community 74"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_74
 ---
 
 # styles
 
 ## Connections
-- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibraryView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_74

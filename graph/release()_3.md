@@ -1,17 +1,19 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 65"
-location: "L279"
+community: "Community 67"
+location: "L183"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_65
+  - graphify/INFERRED
+  - community/Community_67
 ---
 
 # release()
 
 ## Connections
-- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[endMotion()]] - `indirect_call` [INFERRED]
+- [[hapticSnap()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/INFERRED #community/Community_67

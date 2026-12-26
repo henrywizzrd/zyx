@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 91"
+community: "Community 102"
 location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_102
 ---
 
 # searchPlaylists()
@@ -20,4 +20,4 @@ tags:
 - [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_102

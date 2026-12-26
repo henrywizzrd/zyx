@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 124
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Status]] - code - src/music/lyrics.ts
-- [[cache_3]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,19 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 10 communities
-- [[fetchLyrics()]] - degree 9, connects to 3 communities
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[touchWatch.ts]] - degree 22, connects to 5 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[whenHandsOff()]] - degree 5, connects to 1 community
+- [[look()_1]] - degree 3, connects to 1 community

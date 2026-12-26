@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 105
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Point]] - code - src/components/touchWatch.ts
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[changed()]] - code - src/components/touchWatch.ts
-- [[down]] - code - src/components/touchWatch.ts
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchPressed()]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[Star()]] - code - src/components/WrapPill.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[run()]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[styles_15]] - code - src/components/WrapPill.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +34,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 22, connects to 6 communities
-- [[touchPressed()]] - degree 3, connects to 2 communities
-- [[whenHandsOff()]] - degree 5, connects to 1 community
-- [[look()_1]] - degree 3, connects to 1 community
-- [[look()]] - degree 2, connects to 1 community
+- [[WrapPill.tsx]] - degree 31, connects to 11 communities
+- [[WrapPill()]] - degree 12, connects to 5 communities
+- [[runLoop()]] - degree 12, connects to 4 communities
+- [[useStill()]] - degree 12, connects to 4 communities
+- [[fxClock.ts]] - degree 10, connects to 4 communities

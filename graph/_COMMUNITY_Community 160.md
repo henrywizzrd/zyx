@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 160
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
+- [[dot-face()]] - code - src/components/collection/Globe.tsx
+- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
+- [[dot-pop()]] - code - src/components/collection/Globe.tsx
+- [[dot-raise()]] - code - src/components/collection/Globe.tsx
+- [[dot-settle()]] - code - src/components/collection/Globe.tsx
+- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[lazyScreen.tsx]] - degree 2, connects to 1 community
+- [[GlobeHandle]] - degree 7, connects to 2 communities

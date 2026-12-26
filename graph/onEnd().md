@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 29"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_29
 ---
 
 # onEnd()
 
 ## Connections
 - [[GenresStep()]] - `contains` [EXTRACTED]
-- [[toggle()_3]] - `calls` [EXTRACTED]
+- [[toggle()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_29

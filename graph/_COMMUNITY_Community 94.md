@@ -1,31 +1,33 @@
 ---
 type: community
-members: 18
+members: 20
 ---
 
 # Community 94
 
-**Members:** 18 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Listening]] - code - src/data/presence.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[authFetch()]] - code - src/backend/supabase.ts
-- [[clearListening()]] - code - src/data/presence.ts
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_11]] - code - src/data/presence.ts
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_30]] - code - src/data/presence.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[create()_2]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_2]] - code - src/screens/AuthScreen.tsx
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_9]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[resetStart()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,32 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 17 edges to [[_COMMUNITY_Community 51]]
+- 12 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 22, connects to 16 communities
-- [[presence.ts]] - degree 24, connects to 9 communities
-- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
-- [[useShowListening()]] - degree 8, connects to 2 communities
-- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
+- [[AuthScreen()]] - degree 34, connects to 6 communities
+- [[cleanUsername()]] - degree 6, connects to 2 communities
+- [[field()_2]] - degree 3, connects to 2 communities
+- [[quickSignIn()]] - degree 6, connects to 1 community
+- [[resetStart()]] - degree 5, connects to 1 community

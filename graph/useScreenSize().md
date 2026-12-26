@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 5"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_5
 ---
 
 # useScreenSize()
@@ -59,6 +59,7 @@ tags:
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[OceanCanvas()]] - `calls` [EXTRACTED]
+- [[Panels()]] - `calls` [EXTRACTED]
 - [[Picker()]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen()]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
@@ -80,7 +81,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[SmokeSky()]] - `calls` [EXTRACTED]
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[StarryDrift()]] - `calls` [EXTRACTED]
@@ -89,6 +90,7 @@ tags:
 - [[SwipeBack()]] - `calls` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[SwipeInline()]] - `calls` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
@@ -102,4 +104,4 @@ tags:
 - [[componentslayout.ts]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_5

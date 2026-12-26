@@ -1,19 +1,19 @@
 ---
-source_file: "src/nav/motion.tsx"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 54"
-location: "L20"
+community: "Community 43"
+location: "L18"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_54
+  - community/Community_43
 ---
 
 # subscribe()
 
 ## Connections
-- [[motion.tsx]] - `contains` [EXTRACTED]
-- [[usePageSliding()]] - `indirect_call` [INFERRED]
-- [[useSliding()]] - `indirect_call` [INFERRED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
+- [[useAmbientOff()]] - `indirect_call` [INFERRED]
+- [[usePlayerUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_54
+#graphify/code #graphify/INFERRED #community/Community_43

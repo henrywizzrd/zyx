@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/pill.ts"
 type: "code"
-community: "Community 23"
+community: "Community 4"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_4
 ---
 
 # onImagePill()
@@ -20,4 +20,4 @@ tags:
 - [[VideoCard()]] - `calls` [EXTRACTED]
 - [[pill.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_4

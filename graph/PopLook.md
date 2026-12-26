@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 108"
+community: "Community 74"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_74
 ---
 
 # PopLook
@@ -20,4 +20,4 @@ tags:
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_74

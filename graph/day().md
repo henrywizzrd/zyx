@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/codeui/LibraryWins.tsx"
+source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L129"
+community: "Community 37"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_37
 ---
 
 # day()
 
 ## Connections
-- [[whenPlayed()]] - `contains` [EXTRACTED]
+- [[StatementScreen()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[shortDay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 101
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[Data]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()]] - code - src/components/SpaceLyrics.tsx
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()]] - code - src/components/SpaceLyrics.tsx
+- [[dot()]] - code - src/components/SpaceLyrics.tsx
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[rnd()]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities

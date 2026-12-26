@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 79"
+community: "Community 34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_34
 ---
 
 # ref_expo_clipboard
@@ -15,4 +15,4 @@ tags:
 - [[copyText()]] - `imports_from` [EXTRACTED]
 - [[pasteText()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_79
+#graphify/concept #graphify/EXTRACTED #community/Community_34

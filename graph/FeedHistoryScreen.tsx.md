@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/FeedHistoryScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_23
 ---
 
 # FeedHistoryScreen.tsx
 
 ## Connections
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[FILTERS]] - `contains` [EXTRACTED]
+- [[FILTERS_1]] - `contains` [EXTRACTED]
 - [[FeedHistoryScreen()]] - `contains` [EXTRACTED]
 - [[Filter_1]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -25,14 +25,14 @@ tags:
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
 - [[PostSheet()]] - `imports` [EXTRACTED]
-- [[Row()_10]] - `contains` [EXTRACTED]
+- [[Row()_5]] - `contains` [EXTRACTED]
 - [[SegmentSwitch()]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SwipeEntry]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_23

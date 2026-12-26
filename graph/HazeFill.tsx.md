@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/HazeFill.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_9
 ---
 
 # HazeFill.tsx
@@ -29,4 +29,4 @@ tags:
 - [[useBlurLevel()]] - `imports` [EXTRACTED]
 - [[useGlassA11y()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_9

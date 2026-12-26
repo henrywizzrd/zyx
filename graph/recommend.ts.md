@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 26"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_28
 ---
 
 # recommend.ts
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[GENRE_QUERY]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Song_1]] - `imports` [EXTRACTED]
+- [[Song]] - `imports` [EXTRACTED]
 - [[SuggestReason]] - `contains` [EXTRACTED]
 - [[Suggestion]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_28

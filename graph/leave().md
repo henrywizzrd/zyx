@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 29"
-location: "L225"
+community: "Community 23"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_23
 ---
 
 # leave()
 
 ## Connections
-- [[PopupSheet()]] - `contains` [EXTRACTED]
-- [[close()_5]] - `calls` [EXTRACTED]
-- [[done()_1]] - `contains` [EXTRACTED]
-- [[swiped()]] - `calls` [EXTRACTED]
+- [[Notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_23

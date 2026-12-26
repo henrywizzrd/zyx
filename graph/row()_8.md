@@ -1,25 +1,18 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 7"
-location: "L92"
+community: "Community 63"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_63
 ---
 
 # row()
 
 ## Connections
-- [[Image()]] - `calls` [EXTRACTED]
-- [[InlineComments()]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[like()_1]] - `calls` [EXTRACTED]
-- [[mono()_1]] - `calls` [EXTRACTED]
-- [[row()_8]] - `calls` [EXTRACTED]
-- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_63

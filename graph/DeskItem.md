@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 25"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_25
 ---
 
 # DeskItem
@@ -15,4 +15,4 @@ tags:
 - [[dot-open()_1]] - `method` [EXTRACTED]
 - [[HomeWins.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_25

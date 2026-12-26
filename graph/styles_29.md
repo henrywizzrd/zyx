@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/StreakAvatar.tsx"
+source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 18"
-location: "L86"
+community: "Community 23"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_23
 ---
 
 # styles
 
 ## Connections
-- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
+- [[PostCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Img.tsx"
+source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 2"
-location: "L40"
+community: "Community 34"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[Img.tsx]] - `contains` [EXTRACTED]
+- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_34

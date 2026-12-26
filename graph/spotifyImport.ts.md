@@ -1,26 +1,26 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 47"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_48
 ---
 
 # spotifyImport.ts
 
 ## Connections
 - [[Cached]] - `contains` [EXTRACTED]
-- [[FALLBACK_2]] - `contains` [EXTRACTED]
+- [[FALLBACK_1]] - `contains` [EXTRACTED]
 - [[FindSongSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[MATCH_MIN]] - `contains` [EXTRACTED]
 - [[PfAnswer]] - `contains` [EXTRACTED]
 - [[PfData]] - `contains` [EXTRACTED]
 - [[PfItem]] - `contains` [EXTRACTED]
 - [[PfOp]] - `contains` [EXTRACTED]
-- [[Song_1]] - `imports` [EXTRACTED]
+- [[Song]] - `imports` [EXTRACTED]
 - [[SpotifyKind]] - `contains` [EXTRACTED]
 - [[SpotifyList]] - `contains` [EXTRACTED]
 - [[SpotifyTrack]] - `contains` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
 - [[queryRe()]] - `contains` [EXTRACTED]
 - [[resolveLink()]] - `contains` [EXTRACTED]
-- [[score()_2]] - `contains` [EXTRACTED]
+- [[score()_3]] - `contains` [EXTRACTED]
 - [[searchLine()]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[splitArtists()]] - `contains` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 154
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_7]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_8]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[Props_2]] - degree 4, connects to 1 community
+- [[android-release-tuning.js]] - degree 8, connects to 2 communities

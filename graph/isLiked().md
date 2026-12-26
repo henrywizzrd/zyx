@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedHistoryScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 23"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_23
 ---
 
 # isLiked()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FeedHistoryScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_23

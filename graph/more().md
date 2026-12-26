@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 35"
+community: "Community 30"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_30
 ---
 
 # more()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[fetchPosts()]] - `calls` [EXTRACTED]
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[score()_1]] - `calls` [EXTRACTED]
+- [[score()_2]] - `calls` [EXTRACTED]
 - [[useSwipePile()]] - `contains` [EXTRACTED]
 - [[wasSeen()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_30

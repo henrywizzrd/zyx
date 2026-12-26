@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 110"
+community: "Community 121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_121
 ---
 
 # v_email
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.login_email()]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_121

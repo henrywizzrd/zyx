@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 18"
-location: "L109"
+community: "Community 77"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_77
 ---
 
 # useStreak()
@@ -26,8 +26,10 @@ tags:
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
+- [[Sync()]] - `calls` [EXTRACTED]
 - [[getStreak()]] - `indirect_call` [INFERRED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 - [[subscribeDb()]] - `calls` [EXTRACTED]
+- [[sync.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_77

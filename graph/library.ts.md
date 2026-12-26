@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/library.ts"
 type: "code"
-community: "Community 8"
+community: "Community 108"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_108
 ---
 
 # library.ts
@@ -29,4 +29,4 @@ tags:
 - [[subscribeDb()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_108

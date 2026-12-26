@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
 community: "Community 1"
-location: "L150"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[Popup.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

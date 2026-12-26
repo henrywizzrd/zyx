@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 136
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Marks]] - code - src/components/deck/Scale.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[clean()_1]] - code - src/components/deck/Scale.tsx
-- [[drop()_1]] - code - src/components/deck/Scale.tsx
-- [[end()_1]] - code - src/components/deck/Scale.tsx
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[styles_20]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +28,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 46]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Scale()]] - degree 11, connects to 3 communities
-- [[Marks]] - degree 3, connects to 2 communities
-- [[Piece]] - degree 3, connects to 2 communities
-- [[live()]] - degree 3, connects to 1 community
+- [[AppIconScreen.tsx]] - degree 38, connects to 12 communities
+- [[APP_ICONS]] - degree 3, connects to 2 communities
+- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
+- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community

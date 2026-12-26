@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/SleepRuler.tsx"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 108"
-location: "L30"
+community: "Community 30"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_30
 ---
 
 # clock()
 
 ## Connections
-- [[SleepBody()]] - `calls` [EXTRACTED]
-- [[SleepRuler.tsx]] - `contains` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_30

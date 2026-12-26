@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/blackbox.ts"
 type: "code"
-community: "Community 37"
+community: "Community 14"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_14
 ---
 
 # reportPreviousRun()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[blackbox.ts]] - `contains` [EXTRACTED]
-- [[send()_3]] - `calls` [EXTRACTED]
+- [[send()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_14

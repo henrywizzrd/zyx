@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 29"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_29
 ---
 
 # AGES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_29

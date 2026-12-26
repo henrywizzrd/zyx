@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 106
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[create()]] - code - src/components/CreateRoomPopup.tsx
-- [[follow()]] - code - src/components/RoomsPanel.tsx
-- [[go()]] - code - src/screens/onboarding/Flow.tsx
-- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
-- [[impactAsync()]] - code - src/components/vibrate.ts
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[notificationAsync()]] - code - src/components/vibrate.ts
-- [[open()_1]] - code - src/components/RoomsPanel.tsx
-- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[run()]] - code - src/components/vibrate.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[toggle()]] - code - src/components/RoomPopups.tsx
+- [[AttachKind]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[POST_MAX]] - code - src/data/social.ts
+- [[createPost()]] - code - src/data/social.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()]] - code - src/data/social.ts
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,28 +34,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 79]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 36]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[impactAsync()]] - degree 19, connects to 7 communities
-- [[goLive()]] - degree 9, connects to 5 communities
-- [[setRoomCover()]] - degree 7, connects to 5 communities
-- [[join()]] - degree 6, connects to 2 communities
-- [[open()_1]] - degree 4, connects to 2 communities
+- [[social.ts]] - degree 45, connects to 16 communities
+- [[useMyPosts()]] - degree 5, connects to 3 communities
+- [[syncPosts()]] - degree 9, connects to 2 communities
+- [[deletePost()]] - degree 8, connects to 2 communities
+- [[createPost()]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 119"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_119
 ---
 
 # PopPattern()
@@ -18,4 +18,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_119

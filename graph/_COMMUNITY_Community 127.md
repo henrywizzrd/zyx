@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 127
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[assert_1]] - code - scripts/test/code-scene.test.js
+- [[at()]] - code - scripts/test/code-scene.test.js
+- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
+- [[floats()]] - code - scripts/test/code-scene.test.js
+- [[fs_2]] - code - scripts/test/code-scene.test.js
+- [[mod]] - code - scripts/test/code-scene.test.js
+- [[path_3]] - code - scripts/test/code-scene.test.js
+- [[ref_node_test]] - concept
+- [[shaders]] - code - scripts/test/code-scene.test.js
+- [[src_1]] - code - scripts/test/code-scene.test.js
+- [[test]] - code - scripts/test/code-scene.test.js
+- [[ts_1]] - code - scripts/test/code-scene.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[code-scene.test.js]] - degree 15, connects to 4 communities
+- [[ref_node_test]] - degree 5, connects to 4 communities

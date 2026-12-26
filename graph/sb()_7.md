@@ -1,20 +1,31 @@
 ---
-source_file: "src/data/sharedSync.ts"
+source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 55"
-location: "L8"
+community: "Community 51"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_51
 ---
 
 # sb()
 
 ## Connections
-- [[coverUrl()]] - `calls` [EXTRACTED]
-- [[sharedSync.ts]] - `contains` [EXTRACTED]
+- [[auth.ts]] - `contains` [EXTRACTED]
+- [[callReset()]] - `calls` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[finishOAuth()]] - `calls` [EXTRACTED]
+- [[resendCode()]] - `calls` [EXTRACTED]
+- [[signIn()]] - `calls` [EXTRACTED]
+- [[signInEmail()]] - `calls` [EXTRACTED]
+- [[signInWithGoogle()]] - `calls` [EXTRACTED]
+- [[signOut()]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
+- [[syncSession()]] - `calls` [EXTRACTED]
+- [[usernameExists()]] - `calls` [EXTRACTED]
+- [[verifyCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_51

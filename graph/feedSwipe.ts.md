@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 38"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_30
 ---
 
 # feedSwipe.ts
@@ -47,11 +47,11 @@ tags:
 - [[markSeen()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[onPostPatch()]] - `imports` [EXTRACTED]
-- [[open()_10]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
 - [[prefSubs]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[save()_1]] - `contains` [EXTRACTED]
-- [[score()_1]] - `contains` [EXTRACTED]
+- [[score()_2]] - `contains` [EXTRACTED]
 - [[setFeedPrefs()]] - `contains` [EXTRACTED]
 - [[setLike()]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[whoAmI()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_30

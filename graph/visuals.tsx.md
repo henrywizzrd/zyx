@@ -1,24 +1,24 @@
 ---
 source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 63"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_63
 ---
 
 # visuals.tsx
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
-- [[Box()_2]] - `contains` [EXTRACTED]
+- [[Box()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[HistoryVisual()]] - `contains` [EXTRACTED]
 - [[HomeVisual()]] - `contains` [EXTRACTED]
 - [[ImportVisual()]] - `contains` [EXTRACTED]
-- [[Pic()_2]] - `contains` [EXTRACTED]
+- [[Pic()_1]] - `contains` [EXTRACTED]
 - [[PlacesVisual]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[ThemeVisual()]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_63

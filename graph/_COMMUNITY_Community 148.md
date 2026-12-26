@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 148
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[Marks]] - code - src/components/deck/Scale.tsx
+- [[Piece]] - code - src/components/deck/Scale.tsx
+- [[Scale()]] - code - src/components/deck/Scale.tsx
+- [[clean()]] - code - src/components/deck/Scale.tsx
+- [[drop()_1]] - code - src/components/deck/Scale.tsx
+- [[end()_1]] - code - src/components/deck/Scale.tsx
+- [[live()]] - code - src/components/deck/Scale.tsx
+- [[nudge()]] - code - src/components/deck/Scale.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 139]]
 - 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[currentAppIcon()]] - degree 6, connects to 4 communities
-- [[setAppIcon()]] - degree 6, connects to 4 communities
-- [[parseWordIcon()]] - degree 5, connects to 4 communities
-- [[useIconNow()]] - degree 5, connects to 3 communities
-- [[applyOnLeave()]] - degree 3, connects to 2 communities
+- [[Scale()]] - degree 11, connects to 4 communities
+- [[Marks]] - degree 3, connects to 2 communities
+- [[Piece]] - degree 3, connects to 2 communities
+- [[live()]] - degree 3, connects to 1 community

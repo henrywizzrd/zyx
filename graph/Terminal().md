@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 125"
+community: "Community 5"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_5
 ---
 
 # Terminal()
@@ -18,7 +18,7 @@ tags:
 - [[D()]] - `indirect_call` [INFERRED]
 - [[Mono()]] - `calls` [EXTRACTED]
 - [[Prompt()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[TimeBar()]] - `calls` [EXTRACTED]
 - [[cmd()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_5

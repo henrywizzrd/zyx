@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 134"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_47
 ---
 
 # crossfade.ts
@@ -17,10 +17,10 @@ tags:
 - [[FADE_STEP]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[apply()]] - `contains` [EXTRACTED]
-- [[audio()]] - `contains` [EXTRACTED]
-- [[clean()]] - `contains` [EXTRACTED]
-- [[listeners]] - `contains` [EXTRACTED]
+- [[apply()_2]] - `contains` [EXTRACTED]
+- [[audio()_1]] - `contains` [EXTRACTED]
+- [[clean()_1]] - `contains` [EXTRACTED]
+- [[listeners_6]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[setCrossfade()]] - `contains` [EXTRACTED]
 - [[useCrossfade()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_47

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 15"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_15
 ---
 
 # Scene()
@@ -19,9 +19,9 @@ tags:
 - [[galaxyUniforms()]] - `calls` [EXTRACTED]
 - [[glyphShader()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[picture()_1]] - `calls` [EXTRACTED]
-- [[strip()_1]] - `calls` [EXTRACTED]
+- [[picture()]] - `calls` [EXTRACTED]
+- [[strip()]] - `calls` [EXTRACTED]
 - [[waveShader()]] - `calls` [EXTRACTED]
 - [[waveUniforms()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 13"
-location: "L119"
+community: "Community 12"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_12
 ---
 
 # stop()
@@ -16,8 +16,8 @@ tags:
 - [[dot-cards()]] - `calls` [EXTRACTED]
 - [[dot-mainStarted()]] - `calls` [EXTRACTED]
 - [[drop()]] - `calls` [EXTRACTED]
-- [[look()_2]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 - [[makeFeedAudio()]] - `contains` [EXTRACTED]
 - [[say()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 33"
+community: "Community 41"
 location: "L1973"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_41
 ---
 
 # reopen()
@@ -22,6 +22,6 @@ tags:
 - [[rate()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
 - [[settleRate()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_41

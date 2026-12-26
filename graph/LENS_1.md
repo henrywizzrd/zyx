@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 31"
+community: "Community 9"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_9
 ---
 
 # LENS
@@ -17,4 +17,4 @@ tags:
 - [[Glass.tsx]] - `imports` [EXTRACTED]
 - [[materials.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_9

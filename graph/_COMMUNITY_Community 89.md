@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 89
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[CommunityInline()]] - code - src/screens/HomeScreen.tsx
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[FollowRow]] - code - src/components/feed/FollowRow.tsx
-- [[PersonPopup()]] - code - src/components/feed/FollowRow.tsx
-- [[PostsInline()]] - code - src/screens/HomeScreen.tsx
-- [[SwipeInline()]] - code - src/screens/HomeScreen.tsx
-- [[SwipeInvite()]] - code - src/components/feed/SwipeFeed.tsx
-- [[add()_6]] - code - src/data/feedSwipe.ts
-- [[applyPatch()]] - code - src/data/community.ts
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[renderPost()]] - code - src/screens/FeedScreen.tsx
-- [[score()_3]] - code - src/components/FeedList.tsx
-- [[styles_104]] - code - src/screens/FeedScreen.tsx
-- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
-- [[useSwipePile()]] - code - src/data/feedSwipe.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_7]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_4]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,40 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 16 edges to [[_COMMUNITY_Community 19]]
-- 15 edges to [[_COMMUNITY_Community 7]]
-- 12 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 6 edges to [[_COMMUNITY_Community 142]]
+- 4 edges to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[useAnimatedBack()]] - degree 37, connects to 17 communities
-- [[FollowRow]] - degree 28, connects to 13 communities
-- [[FeedScreen.tsx]] - degree 29, connects to 12 communities
-- [[SwipeInvite()]] - degree 12, connects to 7 communities
-- [[PersonPopup()]] - degree 12, connects to 5 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[EffectOverlay()]] - degree 11, connects to 4 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[shaders.ts]] - degree 10, connects to 1 community

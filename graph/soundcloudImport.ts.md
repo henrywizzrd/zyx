@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 70"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_20
 ---
 
 # soundcloudImport.ts
@@ -19,7 +19,7 @@ tags:
 - [[ScPlaylist]] - `contains` [EXTRACTED]
 - [[ScTrack]] - `contains` [EXTRACTED]
 - [[ScUser]] - `contains` [EXTRACTED]
-- [[Song_1]] - `imports` [EXTRACTED]
+- [[Song]] - `imports` [EXTRACTED]
 - [[SpotifyList]] - `imports` [EXTRACTED]
 - [[SpotifyTrack]] - `imports` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
@@ -45,8 +45,8 @@ tags:
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toWanted()]] - `contains` [EXTRACTED]
-- [[wordsOf()]] - `contains` [EXTRACTED]
+- [[wordsOf()_1]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_20

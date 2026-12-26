@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/feedSound.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_30
 ---
 
 # feedSound.tsx
@@ -18,7 +18,7 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[feedAudio_1]] - `contains` [EXTRACTED]
 - [[feedAudio.ts]] - `imports_from` [EXTRACTED]
 - [[feedPrefs()]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_30

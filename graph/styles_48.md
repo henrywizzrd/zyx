@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/OfflineBanner.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 2"
-location: "L50"
+community: "Community 36"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_36
 ---
 
 # styles
 
 ## Connections
-- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_36

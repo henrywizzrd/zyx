@@ -1,18 +1,21 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 36"
-location: "L101"
+community: "Community 12"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_12
 ---
 
 # build()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[begin()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_12

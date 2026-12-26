@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 7"
-location: "L84"
+community: "Community 68"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_68
 ---
 
 # patch()
 
 ## Connections
-- [[like()_1]] - `contains` [EXTRACTED]
+- [[like()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_68

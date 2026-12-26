@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 97
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[inflight_2]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[start()_2]] - code - src/data/alexBrain.ts
-- [[subs_31]] - code - src/data/alexBrain.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()_1]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,27 +34,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_97
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-
-## Top bridge nodes
-- [[alexBrain.ts]] - degree 38, connects to 14 communities
-- [[pickFor()_1]] - degree 10, connects to 5 communities
-- [[useAlexSay()]] - degree 8, connects to 5 communities
-- [[useAlexNow()]] - degree 5, connects to 2 communities
-- [[taste()]] - degree 4, connects to 2 communities

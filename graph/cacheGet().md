@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 3"
+community: "Community 60"
 location: "L638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_60
 ---
 
 # cacheGet()
@@ -37,9 +37,9 @@ tags:
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[keptHasDownloads()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[load()_5]] - `calls` [EXTRACTED]
+- [[load()_3]] - `calls` [EXTRACTED]
 - [[loadDays()]] - `calls` [EXTRACTED]
-- [[open()_10]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[persistPending()]] - `calls` [EXTRACTED]
 - [[publicSwitchNotice()]] - `calls` [EXTRACTED]
 - [[quietFor()]] - `calls` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useGenres()]] - `calls` [EXTRACTED]
 - [[useRemote()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_60

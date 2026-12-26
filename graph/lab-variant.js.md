@@ -1,19 +1,19 @@
 ---
 source_file: "scripts/ci/lab-variant.js"
 type: "code"
-community: "Community 83"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_90
 ---
 
 # lab-variant.js
 
 ## Connections
-- [[fs_9]] - `contains` [EXTRACTED]
+- [[fs_11]] - `contains` [EXTRACTED]
 - [[j_2]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_90

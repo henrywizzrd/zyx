@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 1"
+community: "Community 81"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_81
 ---
 
 # pop.ts
@@ -99,6 +99,7 @@ tags:
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[setPopMode()]] - `contains` [EXTRACTED]
 - [[shapeMode]] - `contains` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_81

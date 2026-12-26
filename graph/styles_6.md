@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
 community: "Community 1"
-location: "L339"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

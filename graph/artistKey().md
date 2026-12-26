@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 26"
+community: "Community 28"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_28
 ---
 
 # artistKey()
@@ -16,4 +16,4 @@ tags:
 - [[recommend.ts]] - `contains` [EXTRACTED]
 - [[suggestNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_28

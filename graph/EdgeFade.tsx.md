@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EdgeFade()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_2]] - `contains` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]

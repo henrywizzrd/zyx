@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 37"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_37
 ---
 
 # DonorRow()
 
 ## Connections
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
 - [[StatementScreen()]] - `calls` [EXTRACTED]
 - [[StatementScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,66 +1,67 @@
 ---
 type: community
-members: 53
+members: 54
 ---
 
 # Community 27
 
-**Members:** 53 nodes
+**Members:** 54 nodes
 
 ## Members
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniRect]] - code - src/components/layout.ts
-- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
-- [[Rect_2]] - code - src/components/layout.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[componentslayout.ts]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[detach()]] - code - src/components/FloatingDock.tsx
-- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[finish()_2]] - code - src/components/useDraggable.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[open()_6]] - code - src/components/FloatingDock.tsx
-- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
-- [[out()]] - code - src/components/layout.ts
-- [[pick()_5]] - code - src/components/useDraggable.ts
-- [[place()_1]] - code - src/components/layout.ts
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[reset()]] - code - src/components/useDraggable.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
+- [[ContextKind]] - code - src/data/db.ts
+- [[DB]] - code - src/data/db.ts
+- [[Listener]] - code - src/data/db.ts
+- [[LocalPlaylist]] - code - src/data/db.ts
+- [[MuseumContext]] - code - src/data/db.ts
+- [[MuseumDay]] - code - src/data/db.ts
+- [[SavedItem]] - code - src/data/db.ts
+- [[SavedKind]] - code - src/data/db.ts
+- [[TrackRow]] - code - src/data/db.ts
+- [[addToPlaylist()]] - code - src/data/db.ts
+- [[addToPlaylistAt()]] - code - src/data/db.ts
+- [[apply()_1]] - code - src/data/historyPause.ts
+- [[changed()_1]] - code - src/data/db.ts
+- [[create()_1]] - code - src/screens/HomeScreen.tsx
+- [[createPlaylist()]] - code - src/data/db.ts
+- [[db.ts]] - code - src/data/db.ts
+- [[deletePlaylist()]] - code - src/data/db.ts
+- [[getArtistListening()]] - code - src/data/db.ts
+- [[getDownloadedTracks()]] - code - src/data/db.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getLastPlayed()]] - code - src/data/db.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getListenStats()]] - code - src/data/db.ts
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumDay()]] - code - src/data/db.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[getPlayHistory()]] - code - src/data/db.ts
+- [[getTaste()]] - code - src/data/db.ts
+- [[getWrapData()]] - code - src/data/db.ts
+- [[historyCount()]] - code - src/data/db.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[historyPaused()]] - code - src/data/historyPause.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[isLibraryEmpty()]] - code - src/data/db.ts
+- [[listeners_1]] - code - src/data/db.ts
+- [[listeners_2]] - code - src/data/historyPause.ts
+- [[newId()]] - code - src/data/db.ts
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[open()_6]] - code - src/data/db.ts
+- [[recordPlay()]] - code - src/data/db.ts
+- [[ref_expo_sqlite]] - concept
+- [[removeFromPlaylist()]] - code - src/data/db.ts
+- [[renamePlaylist()]] - code - src/data/db.ts
+- [[reorderLiked()]] - code - src/data/db.ts
+- [[reorderPlaylist()]] - code - src/data/db.ts
+- [[rowToTrack()]] - code - src/data/db.ts
+- [[safe()]] - code - src/data/db.ts
+- [[saveTrack()]] - code - src/data/db.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[wrapReady()]] - code - src/data/db.ts
+- [[yearSpan()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,30 +71,69 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 1]]
-- 22 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 21 edges to [[_COMMUNITY_Community 32]]
+- 19 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 98]]
+- 12 edges to [[_COMMUNITY_Community 60]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 20]]
+- 10 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[componentslayout.ts]] - degree 47, connects to 11 communities
-- [[FloatingDock()]] - degree 17, connects to 8 communities
-- [[useDraggable()]] - degree 21, connects to 5 communities
-- [[MiniPlayer()]] - degree 12, connects to 5 communities
-- [[PlayerItem()]] - degree 7, connects to 4 communities
+- [[db.ts]] - degree 170, connects to 56 communities
+- [[safe()]] - degree 49, connects to 10 communities
+- [[createPlaylist()]] - degree 13, connects to 6 communities
+- [[getLikedIds()]] - degree 10, connects to 5 communities
+- [[getDownloadedTracks()]] - degree 9, connects to 5 communities

@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 75
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS_1]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_7]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_4]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_2]] - code - src/debug/bench.ts
+- [[subs_24]] - code - src/debug/bench.ts
+- [[subs_25]] - code - src/debug/perfFlags.ts
+- [[sweep()_1]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[makeLeafPaths()]] - degree 5, connects to 3 communities
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[perfFlags.ts]] - degree 30, connects to 9 communities
+- [[bench.ts]] - degree 26, connects to 6 communities
+- [[runBench()]] - degree 8, connects to 2 communities
+- [[setPerfFlag()]] - degree 5, connects to 2 communities
+- [[resetPerfFlags()]] - degree 4, connects to 2 communities

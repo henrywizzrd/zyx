@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Collection]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()_3]] - code - src/music/ytmusic.ts
-- [[clean()_2]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[timedFetch]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[TOON_LIKED]] - code - src/theme/toonCover.ts
+- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
+- [[ToonFace]] - code - src/theme/toonCover.ts
+- [[build()_4]] - code - src/theme/coverTint.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[f()_6]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[hex()_2]] - code - src/theme/coverTint.ts
+- [[hex()_3]] - code - src/theme/toonCover.ts
+- [[hsl()_1]] - code - src/theme/coverTint.ts
+- [[jobs_1]] - code - src/theme/toonCover.ts
+- [[known()_1]] - code - src/theme/toonCover.ts
+- [[line_1]] - code - src/theme/toonCover.ts
+- [[lum()_3]] - code - src/theme/toonCover.ts
+- [[mem_3]] - code - src/theme/toonCover.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[read()_2]] - code - src/theme/toonCover.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_23]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_2]] - code - src/theme/coverTint.ts
+- [[toRgb()_1]] - code - src/theme/toonCover.ts
+- [[toonCover.ts]] - code - src/theme/toonCover.ts
+- [[toonFace()]] - code - src/theme/toonCover.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[useToonFace()]] - code - src/theme/toonCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,28 +44,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 91]]
-- 12 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 130]]
-- 7 edges to [[_COMMUNITY_Community 127]]
-- 7 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 88, connects to 18 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[searchYouTube()]] - degree 4, connects to 1 community
-- [[SuggestItem]] - degree 2, connects to 1 community
-- [[SearchResults]] - degree 2, connects to 1 community
+- [[coverTint.ts]] - degree 26, connects to 10 communities
+- [[toonCover.ts]] - degree 24, connects to 8 communities
+- [[thumbCandidates()]] - degree 12, connects to 7 communities
+- [[read()_2]] - degree 7, connects to 2 communities
+- [[useToonFace()]] - degree 7, connects to 2 communities

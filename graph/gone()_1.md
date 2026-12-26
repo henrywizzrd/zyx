@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 38"
-location: "L606"
+community: "Community 23"
+location: "L667"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_23
 ---
 
 # gone()
@@ -16,4 +16,4 @@ tags:
 - [[markSeen()]] - `calls` [EXTRACTED]
 - [[setLiked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_23

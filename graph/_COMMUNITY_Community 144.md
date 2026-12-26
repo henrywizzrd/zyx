@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 144
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_6]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_7]] - code - scripts/ci/android-signing.js
+- [[rel]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchOnce()]] - degree 7, connects to 1 community
-- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[android-signing.js]] - degree 10, connects to 2 communities

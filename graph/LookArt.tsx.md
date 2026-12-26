@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # LookArt.tsx
@@ -15,7 +15,7 @@ tags:
 - [[CODE]] - `imports` [EXTRACTED]
 - [[CodeArt()]] - `contains` [EXTRACTED]
 - [[HomeArt]] - `contains` [EXTRACTED]
-- [[LINE_1]] - `contains` [EXTRACTED]
+- [[LINE_2]] - `contains` [EXTRACTED]
 - [[Look_2]] - `imports` [EXTRACTED]
 - [[POP_SHADOW_OFFSET]] - `imports` [EXTRACTED]
 - [[PlayerArt]] - `contains` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[searchlayout.ts]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[themeWith()]] - `imports` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

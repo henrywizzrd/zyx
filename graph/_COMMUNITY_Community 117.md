@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 117
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[assert_2]] - code - scripts/test/import-missing.test.js
-- [[fill()]] - code - scripts/test/import-missing.test.js
-- [[fs_2]] - code - scripts/test/import-missing.test.js
-- [[has()]] - code - scripts/test/import-missing.test.js
-- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
-- [[mod_2]] - code - scripts/test/import-missing.test.js
-- [[path_3]] - code - scripts/test/import-missing.test.js
-- [[pure]] - code - scripts/test/import-missing.test.js
-- [[src_3]] - code - scripts/test/import-missing.test.js
-- [[test_2]] - code - scripts/test/import-missing.test.js
-- [[ts_2]] - code - scripts/test/import-missing.test.js
-- [[want()]] - code - scripts/test/import-missing.test.js
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_1]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_4]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[import-missing.test.js]] - degree 16, connects to 5 communities
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[useShowListening()]] - degree 8, connects to 3 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 3 communities
+- [[getMutuals()]] - degree 4, connects to 2 communities

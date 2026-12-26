@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 33"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_33
 ---
 
 # jsTick()
@@ -15,4 +15,4 @@ tags:
 - [[JankMonitor.tsx]] - `contains` [EXTRACTED]
 - [[beginMotion()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_33

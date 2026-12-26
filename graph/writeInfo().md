@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 152"
+community: "Community 15"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_15
 ---
 
 # writeInfo()
@@ -15,9 +15,9 @@ tags:
 - [[CodeNowPlaying()]] - `calls` [EXTRACTED]
 - [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[cut()]] - `contains` [EXTRACTED]
-- [[field()]] - `contains` [EXTRACTED]
-- [[nameOf()_4]] - `calls` [EXTRACTED]
-- [[row()_1]] - `contains` [EXTRACTED]
+- [[field()_1]] - `contains` [EXTRACTED]
+- [[nameOf()_2]] - `calls` [EXTRACTED]
+- [[row()_3]] - `contains` [EXTRACTED]
 - [[write.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_15

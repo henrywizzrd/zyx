@@ -1,7 +1,14 @@
 # Progress
 
-## Where it stands (2026-12-27, 00:05)
+## Where it stands (2026-12-27, 02:00)
 
+- `a871e016` (in-app Lab update, and a Lab build: run 51990611093, because the widgets are native code), not tried on a phone yet:
+  - Home screen widgets, first two: Now playing (4 x 2) and Listening streak (2 x 2), iPhone (iOS 17 and later) and Android. Library `expo-widgets` 58.0.25 with `@expo/ui` 58.0.25, the versions made for Expo 58.0.21; newer ones want a newer Expo. Layouts in `src/widgets/layouts.ios.tsx` and `layouts.android.tsx`, colours of the eight styles in `looks.ts`, data and buttons in `sync.tsx` (mounted in `App.tsx`). iPhone: the style is picked with Edit Widget. Android: in Settings. Builds without the module skip all of it.
+  - `patches/expo-widgets+58.0.25.patch`: finds the app group the signature really has (a re-signed app gets another name), taps run in the app as an audio intent and wait for JS on a cold start, `openURL` and `clickable` on Android. `plugins/withWidgetTarget.js` sets iOS 17 for the widget target. The iOS job adds an ad-hoc signature that carries the app group.
+  - Checked: both layouts run in the library's own widget runtime with every style, both native projects generate. The app group on a re-signed iPhone app is not proven.
+  - Feed comments of a card: two floating panels, `src/components/feed/TalkPopup.tsx`. Few comments: centred; many: pull the lower panel up and the card folds to one row. `InlineComments` got a `frame` prop. The history page and posts of words keep `PostSheet`.
+  - The song's line on a card can be dragged (`seek` in `feedAudio.ts`). New log line `card <id> sounds after <n> ms`.
+  - Theme Code: the map drifts all the time, on Android during a scroll too. It rests only in the background, under the player and with Reduce Motion.
 - `a7d71427` (in-app Lab update, no build): theme **Code** and **Voice**. Tried by the owner on an iPhone 16 Pro Max (UI about 118 of 120 fps). The owner has not asked for a v1.5.1 release; work stays on Lab.
 - `629e28ad` (in-app Lab update, no build), not tried on a phone yet:
   - Feed as a pile of cards, next to the list. `src/components/feed/SwipeFeed.tsx` (pile, notice, options, comments popup), `src/data/feedSwipe.ts` (prefs, seen posts, history, the pile's pages, the song a post plays), `src/music/feedAudio.ts` (who plays and who waits; tested in `scripts/test/feed-audio.test.js`), `src/components/feed/feedSound.tsx` (joins it to the player, tabs, pages; mounted once in `App.tsx`), `src/screens/FeedHistoryScreen.tsx` (page `feedHistory`). Seen posts and history stay on the phone, per account, in the `kv` table (`feed:seen:*`, `feed:history:*`, `feed:prefs`). No server change.

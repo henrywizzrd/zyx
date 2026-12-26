@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 56"
+community: "Community 55"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_55
 ---
 
 # ref_expo_image_manipulator
 
 ## Connections
 - [[GlassBackdropProvider()]] - `imports_from` [EXTRACTED]
+- [[cover()]] - `imports_from` [EXTRACTED]
 - [[measureCoverTone()]] - `imports_from` [EXTRACTED]
 - [[saveCroppedCover()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_56
+#graphify/concept #graphify/EXTRACTED #community/Community_55

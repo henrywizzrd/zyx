@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedScreen.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 0"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_0
 ---
 
 # FeedScreen()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FeedScreen.tsx]] - `contains` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_0

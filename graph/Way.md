@@ -1,18 +1,17 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 36"
-location: "L38"
+community: "Community 30"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_30
 ---
 
 # Way
 
 ## Connections
-- [[StatementScreen.tsx]] - `imports` [EXTRACTED]
-- [[donations.ts]] - `contains` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_30

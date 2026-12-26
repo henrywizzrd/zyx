@@ -8,52 +8,52 @@ members: 46
 **Members:** 46 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[sb()_5]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_3]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[share()_1]] - code - src/screens/LogScreen.tsx
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[subs_12]] - code - src/data/crashReports.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[BANKS]] - code - src/screens/SupportScreen.tsx
+- [[BILLS]] - code - src/data/donations.ts
+- [[Bill]] - code - src/data/donations.ts
+- [[Block()]] - code - src/screens/SupportScreen.tsx
+- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[DonorRow()]] - code - src/screens/SupportScreen.tsx
+- [[FILTERS_2]] - code - src/screens/StatementScreen.tsx
+- [[Filter_2]] - code - src/screens/StatementScreen.tsx
+- [[Funding]] - code - src/data/donations.ts
+- [[Goal()]] - code - src/screens/SupportScreen.tsx
+- [[Goals]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SERVER_USD]] - code - src/data/donations.ts
+- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
+- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
+- [[StringKey]] - code - src/i18n/strings.ts
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Way_1]] - code - src/data/donations.ts
+- [[amount()]] - code - src/screens/StatementScreen.tsx
+- [[build()_3]] - code - src/data/donations.ts
+- [[count()_1]] - code - src/screens/StatementScreen.tsx
+- [[day()]] - code - src/screens/StatementScreen.tsx
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[giftHint()]] - code - src/screens/StatementScreen.tsx
+- [[goals()]] - code - src/data/donations.ts
+- [[iso()]] - code - src/data/donations.ts
+- [[money()]] - code - src/screens/StatementScreen.tsx
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[ranking()]] - code - src/data/donations.ts
+- [[ref_assets_support_qr_momo_png]] - concept
+- [[ref_assets_support_qr_tcb_png]] - concept
+- [[ref_assets_support_qr_vcb_png]] - concept
+- [[sb()_6]] - code - src/data/donations.ts
+- [[serverMonth()]] - code - src/data/donations.ts
+- [[shortDay()]] - code - src/screens/SupportScreen.tsx
+- [[styles_49]] - code - src/screens/StatementScreen.tsx
+- [[styles_50]] - code - src/screens/SupportScreen.tsx
+- [[usd()]] - code - src/screens/SupportScreen.tsx
+- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
+- [[wayOf()]] - code - src/data/donations.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,26 +63,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 53]]
-- 12 edges to [[_COMMUNITY_Community 28]]
-- 12 edges to [[_COMMUNITY_Community 55]]
-- 9 edges to [[_COMMUNITY_Community 43]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 38 edges to [[_COMMUNITY_Community 3]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[logShare.ts]] - degree 22, connects to 6 communities
-- [[UpdateNotice.tsx]] - degree 10, connects to 6 communities
-- [[deviceReport.ts]] - degree 22, connects to 5 communities
-- [[getDayLines()]] - degree 13, connects to 5 communities
-- [[crashReports.ts]] - degree 11, connects to 4 communities
+- [[StringKey]] - degree 19, connects to 14 communities
+- [[SupportScreen.tsx]] - degree 53, connects to 10 communities
+- [[StatementScreen.tsx]] - degree 38, connects to 7 communities
+- [[donations.ts]] - degree 26, connects to 4 communities
+- [[SupportScreen()]] - degree 19, connects to 4 communities

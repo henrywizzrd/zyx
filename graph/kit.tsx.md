@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 67"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_67
 ---
 
 # kit.tsx
@@ -25,7 +25,7 @@ tags:
 - [[DotPill()]] - `contains` [EXTRACTED]
 - [[DotTitle()]] - `contains` [EXTRACTED]
 - [[DotTray()]] - `contains` [EXTRACTED]
-- [[Dots()_1]] - `contains` [EXTRACTED]
+- [[Dots()]] - `contains` [EXTRACTED]
 - [[EASE_IN_OUT]] - `imports` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_87]] - `contains` [EXTRACTED]
 - [[useDot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_67

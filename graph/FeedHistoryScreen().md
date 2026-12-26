@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedHistoryScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 23"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_23
 ---
 
 # FeedHistoryScreen()
@@ -15,7 +15,7 @@ tags:
 - [[FeedHistoryScreen.tsx]] - `contains` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PostSheet()]] - `calls` [EXTRACTED]
-- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[getLikedIds()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_23

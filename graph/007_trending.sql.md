@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/007_trending.sql"
 type: "code"
-community: "Community 156"
+community: "Community 166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_166
 ---
 
 # 007_trending.sql
@@ -15,4 +15,4 @@ tags:
 - [[public.trending_weekly]] - `contains` [EXTRACTED]
 - [[trending_weekly_region_week]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_166

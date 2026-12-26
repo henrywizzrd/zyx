@@ -1,65 +1,66 @@
 ---
 type: community
-members: 52
+members: 53
 ---
 
 # Community 29
 
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-onPress()_3]] - code - src/components/kit/Popup.tsx
-- [[dot-run()_2]] - code - src/components/CenterMenu.tsx
-- [[Btn]] - code - src/components/kit/Popup.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[FeedOptions()]] - code - src/components/feed/SwipeFeed.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[Piece()]] - code - src/components/kit/Popup.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[SPRING_3]] - code - src/components/kit/Popup.tsx
-- [[Sheet()_1]] - code - src/components/GlassWarning.tsx
-- [[Tick()]] - code - src/components/kit/Popup.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[clear()_1]] - code - src/components/kit/Popup.tsx
-- [[close()_5]] - code - src/components/kit/Popup.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()_1]] - code - src/components/kit/Popup.tsx
-- [[fold()]] - code - src/components/CountryPicker.tsx
-- [[gone()]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()_2]] - code - src/components/GlassWarning.tsx
-- [[ref_react_native_qrcode_svg]] - concept
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[set()_4]] - code - src/components/QrSheet.tsx
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[share()]] - code - src/components/QrSheet.tsx
-- [[styles_71]] - code - src/components/CountryPicker.tsx
-- [[styles_72]] - code - src/components/kit/Popup.tsx
-- [[subs_9]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[useOpen()]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Chip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[Dots()]] - code - src/screens/onboarding/kit.tsx
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[H]] - code - src/components/haptics.ts
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
+- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[back()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[h()]] - code - src/components/haptics.ts
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[haptics.ts]] - code - src/components/haptics.ts
+- [[hitAt()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[lum()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[seg()_3]] - code - src/screens/onboarding/LookStep.tsx
+- [[set()_2]] - code - src/components/Slider.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_35]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_36]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_37]] - code - src/screens/onboarding/LookStep.tsx
+- [[toggle()_2]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,46 +70,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 2]]
-- 23 edges to [[_COMMUNITY_Community 7]]
-- 23 edges to [[_COMMUNITY_Community 41]]
-- 21 edges to [[_COMMUNITY_Community 4]]
-- 14 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 38]]
-- 13 edges to [[_COMMUNITY_Community 46]]
-- 11 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 108]]
-- 9 edges to [[_COMMUNITY_Community 137]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 43]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 102]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 23 edges to [[_COMMUNITY_Community 67]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 125]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 68, connects to 20 communities
-- [[QrSheet.tsx]] - degree 41, connects to 14 communities
-- [[PopupSheet()]] - degree 31, connects to 12 communities
-- [[usePopLook()]] - degree 27, connects to 11 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 9 communities
+- [[haptics.ts]] - degree 32, connects to 19 communities
+- [[hapticTick()]] - degree 49, connects to 18 communities
+- [[Onboarding.tsx]] - degree 31, connects to 9 communities
+- [[LookStep.tsx]] - degree 34, connects to 7 communities
+- [[AboutStep.tsx]] - degree 28, connects to 7 communities

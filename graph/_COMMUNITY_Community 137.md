@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 137
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[FindSongSheet()]] - code - src/components/FindSongSheet.tsx
-- [[FindSongSheet.tsx]] - code - src/components/FindSongSheet.tsx
-- [[clock()_1]] - code - src/components/FindSongSheet.tsx
-- [[findClosest()]] - code - src/music/spotifyImport.ts
-- [[hear()]] - code - src/components/FindSongSheet.tsx
-- [[preview()_1]] - code - src/components/FindSongSheet.tsx
-- [[quiet()]] - code - src/components/FindSongSheet.tsx
-- [[searchLine()]] - code - src/music/spotifyImport.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,27 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[FindSongSheet.tsx]] - degree 39, connects to 16 communities
-- [[FindSongSheet()]] - degree 23, connects to 8 communities
-- [[findClosest()]] - degree 7, connects to 2 communities
-- [[preview()_1]] - degree 5, connects to 1 community
-- [[searchLine()]] - degree 4, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

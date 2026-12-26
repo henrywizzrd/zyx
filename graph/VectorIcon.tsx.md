@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_16
 ---
 
 # VectorIcon.tsx
@@ -17,10 +17,10 @@ tags:
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[VectorIcon()]] - `contains` [EXTRACTED]
 - [[VectorOp]] - `contains` [EXTRACTED]
-- [[cache]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[render()]] - `contains` [EXTRACTED]
+- [[render()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_16

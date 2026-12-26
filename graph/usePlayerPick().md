@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 5"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_5
 ---
 
 # usePlayerPick()
@@ -35,7 +35,6 @@ tags:
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
-- [[Drift()]] - `calls` [EXTRACTED]
 - [[FadePage()]] - `calls` [EXTRACTED]
 - [[FeedHistoryScreen()]] - `calls` [EXTRACTED]
 - [[FeedHistoryScreen.tsx]] - `imports` [EXTRACTED]
@@ -62,7 +61,6 @@ tags:
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
-- [[MapBackground.tsx]] - `imports` [EXTRACTED]
 - [[MiniLine()]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
@@ -93,6 +91,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
+- [[Sync()_1]] - `calls` [EXTRACTED]
 - [[Sync()]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
@@ -103,9 +102,10 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[feedSound.tsx]] - `imports` [EXTRACTED]
-- [[get()]] - `contains` [EXTRACTED]
+- [[get()_1]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
+- [[sync.tsx]] - `imports` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
@@ -113,4 +113,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_5

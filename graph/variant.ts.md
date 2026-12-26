@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/variant.ts"
 type: "code"
-community: "Community 66"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_3
 ---
 
 # variant.ts
@@ -19,6 +19,6 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[frames.ts]] - `re_exports` [EXTRACTED]
 - [[isLab()]] - `contains` [EXTRACTED]
-- [[looks.ts]] - `imports_from` [EXTRACTED]
+- [[playerlooks.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_3

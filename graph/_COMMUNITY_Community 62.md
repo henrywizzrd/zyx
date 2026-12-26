@@ -8,36 +8,36 @@ members: 30
 **Members:** 30 nodes
 
 ## Members
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[getCountry()]] - code - src/data/country.ts
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[styles_89]] - code - src/screens/onboarding/Flow.tsx
-- [[subs_22]] - code - src/data/country.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_4]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()_1]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_20]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,29 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 55]]
-- 19 edges to [[_COMMUNITY_Community 34]]
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 4]]
 - 8 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 11 communities
-- [[country.ts]] - degree 28, connects to 9 communities
-- [[AboutFlow()]] - degree 23, connects to 6 communities
-- [[WelcomeStep()]] - degree 10, connects to 4 communities
-- [[useDot()]] - degree 17, connects to 3 communities
+- [[Lens.tsx]] - degree 20, connects to 6 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 5 communities
+- [[engine.ts]] - degree 14, connects to 5 communities
+- [[report()_2]] - degree 4, connects to 2 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community

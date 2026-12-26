@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 22"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_22
 ---
 
 # SearchScreen()
@@ -30,12 +30,12 @@ tags:
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabWords()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]
 - [[blurSearch()]] - `contains` [EXTRACTED]
-- [[clear()]] - `contains` [EXTRACTED]
+- [[clear()_1]] - `contains` [EXTRACTED]
 - [[fmtLong()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
 - [[getSuggest()]] - `calls` [EXTRACTED]
@@ -80,4 +80,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_22

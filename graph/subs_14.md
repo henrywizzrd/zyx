@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 45"
-location: "L42"
+community: "Community 33"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_33
 ---
 
 # subs
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_33

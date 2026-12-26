@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 9"
+community: "Community 25"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_25
 ---
 
 # CODE
@@ -34,5 +34,6 @@ tags:
 - [[Win.tsx]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_25

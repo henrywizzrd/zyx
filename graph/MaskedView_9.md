@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/FadeBottom.tsx"
+source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 32"
-location: "L6"
+community: "Community 61"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_61
 ---
 
 # MaskedView
 
 ## Connections
-- [[FadeBottom()]] - `calls` [EXTRACTED]
-- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
+- [[ArtSlab()]] - `calls` [EXTRACTED]
+- [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_61

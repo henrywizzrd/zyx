@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 8"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_8
 ---
 
 # Card
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[LookShelf.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_8

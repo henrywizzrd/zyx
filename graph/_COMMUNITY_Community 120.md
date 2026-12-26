@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 120
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[assert_3]] - code - scripts/test/song-order.test.js
-- [[fs_3]] - code - scripts/test/song-order.test.js
-- [[list]] - code - scripts/test/song-order.test.js
-- [[mod_3]] - code - scripts/test/song-order.test.js
-- [[names()]] - code - scripts/test/song-order.test.js
-- [[path_4]] - code - scripts/test/song-order.test.js
-- [[ref_node_assert]] - concept
-- [[song-order.test.js]] - code - scripts/test/song-order.test.js
-- [[src_4]] - code - scripts/test/song-order.test.js
-- [[test_3]] - code - scripts/test/song-order.test.js
-- [[ts_3]] - code - scripts/test/song-order.test.js
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[libSubs]] - code - src/nav/homeEvents.ts
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[subs_5]] - code - src/nav/homeEvents.ts
+- [[tabSubs]] - code - src/nav/homeEvents.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +31,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[song-order.test.js]] - degree 14, connects to 4 communities
-- [[ref_node_assert]] - degree 5, connects to 4 communities
+- [[homeEvents.ts]] - degree 20, connects to 6 communities
+- [[requestTab()]] - degree 10, connects to 3 communities
+- [[openLibraryPlaylists()]] - degree 4, connects to 2 communities
+- [[onHomeReselect()]] - degree 3, connects to 2 communities
+- [[onLibraryPlaylists()]] - degree 3, connects to 2 communities

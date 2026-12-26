@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 39"
-location: "L181"
+community: "Community 162"
+location: "L460"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_162
 ---
 
 # .next()
 
 ## Connections
-- [[VinylProps]] - `method` [EXTRACTED]
+- [[Bridge]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_162

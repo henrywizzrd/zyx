@@ -1,19 +1,21 @@
 ---
-source_file: "src/components/UpdatePopup.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 30"
-location: "L66"
+community: "Community 76"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_76
 ---
 
 # Icon()
 
 ## Connections
-- [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
-- [[ref_assets_icon_png]] - `imports_from` [EXTRACTED]
+- [[FeedIcon()]] - `calls` [EXTRACTED]
+- [[ForYouIcon()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[RoomIcon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_76

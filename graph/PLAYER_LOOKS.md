@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/looks.ts"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # PLAYER_LOOKS
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
-- [[looks.ts]] - `contains` [EXTRACTED]
+- [[playerlooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

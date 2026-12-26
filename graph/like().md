@@ -1,21 +1,20 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 35"
-location: "L168"
+community: "Community 68"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_68
 ---
 
 # like()
 
 ## Connections
-- [[PostCard()]] - `contains` [EXTRACTED]
-- [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[setLike()]] - `calls` [EXTRACTED]
-- [[soon()]] - `calls` [EXTRACTED]
-- [[toggleLikePost()]] - `calls` [EXTRACTED]
+- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[patch()]] - `contains` [EXTRACTED]
+- [[row()_9]] - `calls` [EXTRACTED]
+- [[setCommentLike()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_68

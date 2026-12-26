@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codePlayer/CodeStage.tsx"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 60"
-location: "L32"
+community: "Community 101"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_101
 ---
 
 # Data
 
 ## Connections
-- [[CodeStage.tsx]] - `contains` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_101

@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 72
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[ToonFace]] - code - src/theme/toonCover.ts
-- [[build()_3]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_7]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hex()_3]] - code - src/theme/toonCover.ts
-- [[hsl()_2]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[known()_1]] - code - src/theme/toonCover.ts
-- [[line_2]] - code - src/theme/toonCover.ts
-- [[lum()_3]] - code - src/theme/toonCover.ts
-- [[mem_3]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_3]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_24]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_2]] - code - src/theme/coverTint.ts
-- [[toRgb()_1]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_10]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_94]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,27 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 7 communities
-- [[toonCover.ts]] - degree 24, connects to 7 communities
-- [[thumbCandidates()]] - degree 12, connects to 6 communities
-- [[read()_3]] - degree 7, connects to 3 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
+- [[LyricsView.tsx]] - degree 53, connects to 17 communities
+- [[LyricsViewInner()]] - degree 23, connects to 6 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[KText]] - degree 3, connects to 1 community

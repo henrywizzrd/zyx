@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 96
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_12]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[Conf]] - code - src/widgets/layouts.ios.tsx
+- [[LookId]] - code - src/widgets/types.ts
+- [[NowPlaying()]] - code - src/widgets/layouts.android.tsx
+- [[NowPlaying()_1]] - code - src/widgets/layouts.ios.tsx
+- [[NowProps]] - code - src/widgets/types.ts
+- [[Streak()]] - code - src/widgets/layouts.android.tsx
+- [[Streak()_1]] - code - src/widgets/layouts.ios.tsx
+- [[go()_6]] - code - src/widgets/layouts.android.tsx
+- [[go()_7]] - code - src/widgets/layouts.android.tsx
+- [[layouts.android.tsx]] - code - src/widgets/layouts.android.tsx
+- [[layouts.ios.tsx]] - code - src/widgets/layouts.ios.tsx
+- [[nowPlaying_1]] - code - src/widgets/layouts.android.tsx
+- [[nowPlaying_2]] - code - src/widgets/layouts.ios.tsx
+- [[ref_expo_ui]] - concept
+- [[ref_expo_widgets]] - concept
+- [[side()_1]] - code - src/widgets/layouts.android.tsx
+- [[side()_2]] - code - src/widgets/layouts.ios.tsx
+- [[streak_2]] - code - src/widgets/layouts.android.tsx
+- [[streak_3]] - code - src/widgets/layouts.ios.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,25 +36,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 7 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 44, connects to 13 communities
-- [[deletePost()]] - degree 8, connects to 3 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
-- [[toggleLikePost()]] - degree 5, connects to 2 communities
+- [[LookId]] - degree 4, connects to 3 communities
+- [[NowProps]] - degree 5, connects to 2 communities
+- [[layouts.ios.tsx]] - degree 11, connects to 1 community
+- [[layouts.android.tsx]] - degree 9, connects to 1 community
+- [[ref_expo_widgets]] - degree 3, connects to 1 community

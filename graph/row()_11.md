@@ -1,18 +1,26 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 81"
-location: "L108"
+community: "Community 88"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_88
 ---
 
 # row()
 
 ## Connections
-- [[cells()]] - `calls` [EXTRACTED]
-- [[writeCode()]] - `contains` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[followBack()]] - `calls` [EXTRACTED]
+- [[join()_1]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
+- [[pill()_1]] - `calls` [EXTRACTED]
+- [[sentence()]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_88

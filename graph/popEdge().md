@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 19"
+community: "Community 3"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_3
 ---
 
 # popEdge()
@@ -15,7 +15,7 @@ tags:
 - [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
 - [[AdminScreen()]] - `calls` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports` [EXTRACTED]
@@ -27,6 +27,6 @@ tags:
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
-- [[tabBtn()]] - `calls` [EXTRACTED]
+- [[tabBtn()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_3

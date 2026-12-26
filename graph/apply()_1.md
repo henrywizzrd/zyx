@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/fxEngine.ts"
+source_file: "src/data/historyPause.ts"
 type: "code"
-community: "Community 151"
-location: "L656"
+community: "Community 27"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_27
 ---
 
 # apply()
 
 ## Connections
-- [[cents()]] - `calls` [EXTRACTED]
-- [[voiceSource()]] - `contains` [EXTRACTED]
+- [[historyPause.ts]] - `contains` [EXTRACTED]
+- [[setHistoryPaused()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_27

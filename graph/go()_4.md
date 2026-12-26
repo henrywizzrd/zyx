@@ -1,21 +1,19 @@
 ---
-source_file: "src/components/UpdatePopup.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 30"
-location: "L40"
+community: "Community 63"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_63
 ---
 
 # go()
 
 ## Connections
-- [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
-- [[openInstaller()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
-- [[startUpdate()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[close()_6]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_63

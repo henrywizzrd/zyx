@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 16"
-location: "L59"
+community: "Community 103"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_103
 ---
 
 # put()
 
 ## Connections
-- [[Zone()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[asset()]] - `calls` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_103

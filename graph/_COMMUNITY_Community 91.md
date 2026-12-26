@@ -1,33 +1,34 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 91
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getCollection()_1]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
+- [[EYES_1]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()_5]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[subs_31]] - code - src/data/alexEyes.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,18 +38,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[searchPlaylists()]] - degree 7, connects to 4 communities
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 2 communities
-- [[listCard()]] - degree 5, connects to 2 communities
+- [[alexEyes.ts]] - degree 16, connects to 7 communities
+- [[scrollContext.tsx]] - degree 13, connects to 7 communities
+- [[Alex()]] - degree 12, connects to 6 communities
+- [[AlexMood]] - degree 6, connects to 5 communities
+- [[AlexFlat.tsx]] - degree 23, connects to 4 communities

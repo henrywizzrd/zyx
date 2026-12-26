@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 1"
+community: "Community 165"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_165
 ---
 
 # accents.ts
@@ -30,6 +30,6 @@ tags:
 - [[WideButton.tsx]] - `imports_from` [EXTRACTED]
 - [[isAccentId()]] - `contains` [EXTRACTED]
 - [[isLightBg()]] - `contains` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_165

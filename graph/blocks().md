@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 0"
 location: "L1082"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_0
 ---
 
 # blocks()
@@ -16,6 +16,6 @@ tags:
 - [[HomeScreen()]] - `contains` [EXTRACTED]
 - [[enter()]] - `calls` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
-- [[render()_1]] - `calls` [EXTRACTED]
+- [[render()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_0

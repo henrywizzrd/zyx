@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/test/feed-audio.test.js"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 98"
-location: "L10"
+community: "Community 57"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_57
 ---
 
 # song()
 
 ## Connections
-- [[dot-enter()]] - `calls` [EXTRACTED]
-- [[feed-audio.test.js]] - `contains` [EXTRACTED]
+- [[RoomScreen()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_57

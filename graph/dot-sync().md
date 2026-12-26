@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 61"
+community: "Community 116"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_116
 ---
 
 # .sync()
@@ -17,4 +17,4 @@ tags:
 - [[GlobeTexture]] - `method` [EXTRACTED]
 - [[itemKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_116

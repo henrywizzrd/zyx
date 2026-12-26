@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 155
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[LabStamp()]] - code - src/components/LabStamp.tsx
+- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
+- [[STAMP_1]] - code - src/components/LabStamp.tsx
+- [[Stamp]] - code - src/components/LabStamp.tsx
+- [[styles_23]] - code - src/components/LabStamp.tsx
+- [[two()]] - code - src/components/LabStamp.tsx
+- [[when()]] - code - src/components/LabStamp.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community
+- [[LabStamp.tsx]] - degree 16, connects to 6 communities
+- [[LabStamp()]] - degree 6, connects to 2 communities

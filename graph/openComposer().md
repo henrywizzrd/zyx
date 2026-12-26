@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 30"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_30
 ---
 
 # openComposer()
@@ -15,7 +15,7 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[End()_3]] - `calls` [EXTRACTED]
+- [[End()_4]] - `calls` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[PostComposer.tsx]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[openMore()_1]] - `calls` [EXTRACTED]
 - [[songActions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_30

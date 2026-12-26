@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Community 151
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[apply()_1]] - code - src/player/fxEngine.ts
-- [[cents()]] - code - src/player/fxEngine.ts
-- [[raw()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[voiceSource()]] - code - src/player/fxEngine.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_4]] - code - src/theme/effects/snowflakes.ts
+- [[flake()_2]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[voiceSource()]] - degree 7, connects to 2 communities
-- [[cents()]] - degree 3, connects to 1 community
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

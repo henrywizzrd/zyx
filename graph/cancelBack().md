@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 68"
+community: "Community 72"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_72
 ---
 
 # cancelBack()
@@ -17,4 +17,4 @@ tags:
 - [[startBrowse()]] - `calls` [EXTRACTED]
 - [[stopBrowse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_72

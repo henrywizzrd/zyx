@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 152
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[cut()]] - code - src/components/codePlayer/write.ts
-- [[field()]] - code - src/components/codePlayer/write.ts
-- [[row()_1]] - code - src/components/codePlayer/write.ts
-- [[writeInfo()]] - code - src/components/codePlayer/write.ts
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[hex()]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[to255()]] - code - src/theme/smokeTones.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[writeInfo()]] - degree 7, connects to 3 communities
-- [[row()_1]] - degree 3, connects to 1 community
+- [[smokeTones.ts]] - degree 16, connects to 5 communities
+- [[SMOKE_TONES]] - degree 3, connects to 2 communities
+- [[smokePalette()]] - degree 5, connects to 1 community
+- [[hexToRgb01()]] - degree 2, connects to 1 community
+- [[SMOKE_COLORS]] - degree 2, connects to 1 community

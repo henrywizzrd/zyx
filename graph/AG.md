@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/Glass.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 31"
-location: "L31"
+community: "Community 83"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_83
 ---
 
 # AG
 
 ## Connections
-- [[Glass.tsx]] - `contains` [EXTRACTED]
-- [[ref_expo_glass_effect]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[RoomPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_83

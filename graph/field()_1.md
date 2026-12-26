@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 34"
-location: "L214"
+community: "Community 15"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_15
 ---
 
 # field()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[TextInput()]] - `calls` [EXTRACTED]
-- [[dotText()]] - `calls` [EXTRACTED]
+- [[row()_3]] - `calls` [EXTRACTED]
+- [[writeInfo()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_15

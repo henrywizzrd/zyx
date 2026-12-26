@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 50"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_91
 ---
 
 # alexEyes.ts
@@ -16,7 +16,6 @@ tags:
 - [[AlexFlat.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexReaction]] - `contains` [EXTRACTED]
 - [[AlexReactionEvent]] - `contains` [EXTRACTED]
-- [[MapBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[alexReact()]] - `contains` [EXTRACTED]
 - [[alexScroll]] - `contains` [EXTRACTED]
@@ -27,7 +26,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[scrollContext.tsx]] - `imports_from` [EXTRACTED]
-- [[subs_16]] - `contains` [EXTRACTED]
+- [[subs_31]] - `contains` [EXTRACTED]
 - [[useAlexReaction()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_91

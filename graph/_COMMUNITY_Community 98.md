@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 98
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-enter()]] - code - scripts/test/feed-audio.test.js
-- [[dot-on()]] - code - scripts/test/feed-audio.test.js
-- [[dot-start()]] - code - scripts/test/feed-audio.test.js
-- [[assert_5]] - code - scripts/test/feed-audio.test.js
-- [[feed-audio.test.js]] - code - scripts/test/feed-audio.test.js
-- [[file]] - code - scripts/test/feed-audio.test.js
-- [[fs_14]] - code - scripts/test/feed-audio.test.js
-- [[m_2]] - code - scripts/test/feed-audio.test.js
-- [[path_10]] - code - scripts/test/feed-audio.test.js
-- [[ref_assert]] - concept
-- [[ref_typescript]] - concept
-- [[song()_2]] - code - scripts/test/feed-audio.test.js
-- [[ts_5]] - code - scripts/test/feed-audio.test.js
-- [[w]] - code - scripts/test/feed-audio.test.js
-- [[wait()]] - code - scripts/test/feed-audio.test.js
-- [[world()]] - code - scripts/test/feed-audio.test.js
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_5]] - code - src/components/PostComposer.tsx
+- [[add()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[hashOf()_1]] - code - src/data/sharedSync.ts
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
+- [[sb()_12]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +36,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 13 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 108]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ref_typescript]] - degree 6, connects to 5 communities
-- [[feed-audio.test.js]] - degree 13, connects to 2 communities
+- [[getPlaylistTracks()]] - degree 27, connects to 14 communities
+- [[getPlaylists()]] - degree 28, connects to 13 communities
+- [[getLikedTracks()]] - degree 19, connects to 9 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[ListPopup()]] - degree 15, connects to 7 communities

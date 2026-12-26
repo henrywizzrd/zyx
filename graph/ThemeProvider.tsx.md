@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_18
 ---
 
 # ThemeProvider.tsx
@@ -67,7 +67,7 @@ tags:
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGS]] - `contains` [EXTRACTED]
 - [[LIBRARY_LAYOUTS]] - `contains` [EXTRACTED]
-- [[LOOKS]] - `contains` [EXTRACTED]
+- [[LOOKS_1]] - `contains` [EXTRACTED]
 - [[LOOK_FIELDS]] - `contains` [EXTRACTED]
 - [[LabStamp.tsx]] - `imports_from` [EXTRACTED]
 - [[LensMaterial]] - `imports` [EXTRACTED]
@@ -225,13 +225,14 @@ tags:
 - [[skinPalette()]] - `imports` [EXTRACTED]
 - [[smokePalette()]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
+- [[sync.tsx]] - `imports_from` [EXTRACTED]
 - [[systemPreset()]] - `contains` [EXTRACTED]
+- [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[themeBridge]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `contains` [EXTRACTED]
 - [[themeWith()]] - `contains` [EXTRACTED]
 - [[toonDark()]] - `imports` [EXTRACTED]
 - [[toonSeed()]] - `imports` [EXTRACTED]
-- [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
@@ -239,4 +240,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_18

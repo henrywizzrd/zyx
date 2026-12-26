@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/lab-publish.js"
+source_file: "scripts/ci/lab-prune.js"
 type: "code"
-community: "Community 95"
+community: "Community 90"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_90
 ---
 
 # { createClient }
 
 ## Connections
-- [[lab-publish.js]] - `contains` [EXTRACTED]
+- [[lab-prune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_90

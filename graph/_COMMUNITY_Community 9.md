@@ -1,93 +1,91 @@
 ---
 type: community
-members: 80
+members: 78
 ---
 
 # Community 9
 
-**Members:** 80 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[Box()_2]] - code - src/components/drawer/visuals.tsx
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[CODE]] - code - src/theme/skin.ts
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect_1]] - code - src/components/CoverCropper.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[FollowRow.tsx]] - code - src/components/feed/FollowRow.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
-- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Icon_1]] - code - src/components/AccountDrawer.tsx
-- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[LANGUAGES]] - code - src/i18n/strings.ts
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[Person]] - code - src/components/feed/FollowRow.tsx
-- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
-- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
-- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
-- [[Props_7]] - code - src/components/kit/Blur.tsx
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[SPRING_5]] - code - src/components/CoverCropper.tsx
-- [[SPRING_6]] - code - src/components/QueueSheet.tsx
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[TABLES]] - code - src/i18n/index.ts
-- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Translate]] - code - src/i18n/index.ts
-- [[VisualLook]] - code - src/components/drawer/visuals.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[en]] - code - src/i18n/strings.ts
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[i18nindex.ts]] - code - src/i18n/index.ts
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[ref_expo_modules_core]] - concept
-- [[ref_react_native_safe_area_context]] - concept
-- [[set()_7]] - code - src/components/QrScanner.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[styles_105]] - code - src/components/AccountDrawer.tsx
-- [[styles_106]] - code - src/components/AppGateLock.tsx
-- [[styles_107]] - code - src/components/CoverCropper.tsx
-- [[styles_108]] - code - src/components/feed/FollowRow.tsx
-- [[styles_109]] - code - src/components/ProfileEditSheet.tsx
-- [[styles_110]] - code - src/components/QrScanner.tsx
-- [[styles_111]] - code - src/components/QueueSheet.tsx
-- [[styles_112]] - code - src/components/RoomCoverPicker.tsx
-- [[subs_27]] - code - src/components/AccountDrawer.tsx
-- [[subs_28]] - code - src/components/AudioModeSheet.tsx
-- [[subs_29]] - code - src/components/QrScanner.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[useOpen()_1]] - code - src/components/QrScanner.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[vi]] - code - src/i18n/strings.ts
-- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
-- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[dot-onPress()_6]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[AG_1]] - code - src/components/Glass.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[Btn()_5]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_4]] - code - src/debug/GlassLab.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[FrostFill()]] - code - src/components/kit/FrostFill.tsx
+- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassFill()]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[LENS_1]] - code - src/components/glass/materials.ts
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[MaskedView_12]] - code - src/components/FadeBottom.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[Skin_1]] - code - src/components/AlexBubble.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[actionsEl()]] - code - src/screens/ArtistScreen.tsx
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[chip2()]] - code - src/screens/LibraryScreen.tsx
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[ref_expo_glass_effect]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[ref_react_native_svg]] - concept
+- [[rimShadow()]] - code - src/components/glass/materials.ts
+- [[set()_7]] - code - src/theme/a11y.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_4]] - code - src/theme/a11y.ts
+- [[styles_109]] - code - src/components/AlexBubble.tsx
+- [[styles_110]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[styles_111]] - code - src/debug/FpsMeter.tsx
+- [[styles_112]] - code - src/debug/GlassLab.tsx
+- [[subs_30]] - code - src/theme/a11y.ts
+- [[subscribe()_6]] - code - src/theme/a11y.ts
+- [[tile()_4]] - code - src/screens/HomeScreen.tsx
+- [[useBench()]] - code - src/debug/bench.ts
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,82 +95,78 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 125 edges to [[_COMMUNITY_Community 2]]
-- 36 edges to [[_COMMUNITY_Community 4]]
-- 33 edges to [[_COMMUNITY_Community 7]]
-- 30 edges to [[_COMMUNITY_Community 1]]
-- 30 edges to [[_COMMUNITY_Community 0]]
-- 25 edges to [[_COMMUNITY_Community 18]]
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 8]]
-- 14 edges to [[_COMMUNITY_Community 29]]
-- 13 edges to [[_COMMUNITY_Community 43]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 46]]
-- 11 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 80]]
-- 10 edges to [[_COMMUNITY_Community 21]]
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 89]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 63 edges to [[_COMMUNITY_Community 1]]
+- 59 edges to [[_COMMUNITY_Community 4]]
+- 48 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 22]]
+- 19 edges to [[_COMMUNITY_Community 64]]
+- 17 edges to [[_COMMUNITY_Community 3]]
+- 17 edges to [[_COMMUNITY_Community 6]]
+- 16 edges to [[_COMMUNITY_Community 35]]
+- 14 edges to [[_COMMUNITY_Community 50]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 70]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 100]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 8 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 74]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[i18nindex.ts]] - degree 117, connects to 46 communities
-- [[AccountDrawer.tsx]] - degree 82, connects to 23 communities
-- [[FollowRow.tsx]] - degree 61, connects to 21 communities
-- [[QueueSheet.tsx]] - degree 68, connects to 17 communities
-- [[ref_react_native_safe_area_context]] - degree 36, connects to 15 communities
+- [[Glass.tsx]] - degree 113, connects to 30 communities
+- [[FrostFill()]] - degree 78, connects to 25 communities
+- [[FrostFill.tsx]] - degree 55, connects to 25 communities
+- [[ref_react_native_svg]] - degree 32, connects to 24 communities
+- [[GlassFill()]] - degree 76, connects to 22 communities

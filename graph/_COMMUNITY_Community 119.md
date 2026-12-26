@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 119
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
-- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[pick()_1]] - code - src/components/HomeSwitcher.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[toonDark()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,22 +31,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 79]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[selectionAsync()]] - degree 15, connects to 8 communities
-- [[CoverRing()]] - degree 8, connects to 2 communities
-- [[readAll()]] - degree 3, connects to 2 communities
-- [[ringOf()]] - degree 3, connects to 1 community
-- [[toggle()_1]] - degree 2, connects to 1 community
+- [[AppBackground.tsx]] - degree 27, connects to 11 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[PageBackdrop()]] - degree 12, connects to 3 communities
+- [[FallingSnow()]] - degree 5, connects to 3 communities
+- [[isSkin()]] - degree 8, connects to 2 communities

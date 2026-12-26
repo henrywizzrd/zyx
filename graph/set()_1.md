@@ -1,17 +1,20 @@
 ---
-source_file: "src/data/notifications.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 109"
-location: "L30"
+community: "Community 28"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_28
 ---
 
 # set()
 
 ## Connections
-- [[notifications.ts]] - `contains` [EXTRACTED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_28

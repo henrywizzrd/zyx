@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/search/SearchRail.tsx"
 type: "code"
 community: "Community 0"
-location: "L482"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 106"
+community: "Community 59"
 location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_59
 ---
 
 # setRoomCover()
@@ -20,4 +20,4 @@ tags:
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[sb()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/scenes.ts"
 type: "code"
-community: "Community 52"
+community: "Community 158"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_158
 ---
 
 # auroraSkySvg()
@@ -18,4 +18,4 @@ tags:
 - [[scenes.ts]] - `contains` [EXTRACTED]
 - [[seeded()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_158

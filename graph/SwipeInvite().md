@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 89"
-location: "L162"
+community: "Community 30"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_30
 ---
 
 # SwipeInvite()
@@ -16,7 +16,7 @@ tags:
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[setFeedPrefs()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_30

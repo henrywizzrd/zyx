@@ -1,89 +1,88 @@
 ---
 type: community
-members: 76
+members: 75
 ---
 
 # Community 12
 
-**Members:** 76 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
-- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
-- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[Hard()]] - code - src/screens/onboarding/kit.tsx
-- [[Headline()]] - code - src/screens/onboarding/kit.tsx
-- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
-- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
-- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[OB]] - code - src/screens/onboarding/kit.tsx
-- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
-- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[card()]] - code - src/screens/onboarding/LookStep.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[hitAt()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[lum()_1]] - code - src/screens/onboarding/LookStep.tsx
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_expo_font]] - concept
-- [[ref_expo_status_bar]] - concept
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_18]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_19]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_20]] - code - src/screens/onboarding/InsideStep.tsx
-- [[styles_21]] - code - src/screens/onboarding/kit.tsx
-- [[toggle()_3]] - code - src/screens/onboarding/GenresStep.tsx
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[waiting]] - code - src/theme/fonts.ts
+- [[dot-autoplay()]] - code - src/music/feedAudio.ts
+- [[dot-autoplayChanged()]] - code - src/music/feedAudio.ts
+- [[dot-cards()]] - code - src/music/feedAudio.ts
+- [[dot-gate()]] - code - src/music/feedAudio.ts
+- [[dot-get()_3]] - code - src/music/feedAudio.ts
+- [[dot-loading()]] - code - src/music/feedAudio.ts
+- [[dot-log()]] - code - src/music/feedAudio.ts
+- [[dot-mainStarted()]] - code - src/music/feedAudio.ts
+- [[dot-make()]] - code - src/music/feedAudio.ts
+- [[dot-pause()_1]] - code - src/music/feedAudio.ts
+- [[dot-playing()]] - code - src/music/feedAudio.ts
+- [[dot-resume()]] - code - src/music/feedAudio.ts
+- [[dot-seek()]] - code - src/music/feedAudio.ts
+- [[dot-subscribe()]] - code - src/music/feedAudio.ts
+- [[dot-toggle()]] - code - src/music/feedAudio.ts
+- [[dot-url()]] - code - src/music/feedAudio.ts
+- [[dot-volume()]] - code - src/music/feedAudio.ts
+- [[Deck]] - code - src/music/feedAudio.ts
+- [[Deps]] - code - src/music/feedAudio.ts
+- [[FeedAudio]] - code - src/music/feedAudio.ts
+- [[FeedSound]] - code - src/music/feedAudio.ts
+- [[Main]] - code - src/music/feedAudio.ts
+- [[PreviewState]] - code - src/music/previewPlayer.ts
+- [[applyVolume()]] - code - src/music/audioPlayer.ts
+- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
+- [[audioBusy()]] - code - src/music/audioPlayer.ts
+- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
+- [[begin()]] - code - src/music/feedAudio.ts
+- [[begin2()]] - code - src/music/feedAudio.ts
+- [[build()_1]] - code - src/music/feedAudio.ts
+- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
+- [[drop()]] - code - src/music/feedAudio.ts
+- [[dropAhead()]] - code - src/music/feedAudio.ts
+- [[endCrossfade()]] - code - src/music/audioPlayer.ts
+- [[feedAudio.ts]] - code - src/music/feedAudio.ts
+- [[getPlayer()]] - code - src/music/audioPlayer.ts
+- [[getSleepFade()]] - code - src/music/audioPlayer.ts
+- [[getUserVolume()]] - code - src/music/audioPlayer.ts
+- [[hasNext()]] - code - src/music/audioPlayer.ts
+- [[hold()]] - code - src/music/feedAudio.ts
+- [[keys]] - code - src/music/audioPlayer.ts
+- [[look()]] - code - src/music/feedAudio.ts
+- [[makeFeedAudio()]] - code - src/music/feedAudio.ts
+- [[onTrackChange()]] - code - src/music/audioPlayer.ts
+- [[onUserVolume()]] - code - src/music/audioPlayer.ts
+- [[playPreview()]] - code - src/music/previewPlayer.ts
+- [[prepare()]] - code - src/music/feedAudio.ts
+- [[previewPlayer.ts]] - code - src/music/previewPlayer.ts
+- [[quiet]] - code - src/music/feedAudio.ts
+- [[ref_expo_audio]] - concept
+- [[release()]] - code - src/music/feedAudio.ts
+- [[releaseForReload()]] - code - src/music/audioPlayer.ts
+- [[releaseTail()]] - code - src/music/audioPlayer.ts
+- [[say()]] - code - src/music/feedAudio.ts
+- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
+- [[setDuck()]] - code - src/music/audioPlayer.ts
+- [[setFxMix()]] - code - src/music/audioPlayer.ts
+- [[setLoopOne()]] - code - src/music/audioPlayer.ts
+- [[setNext()]] - code - src/music/audioPlayer.ts
+- [[setRate()]] - code - src/music/audioPlayer.ts
+- [[setSleepFade()]] - code - src/music/audioPlayer.ts
+- [[setUserVolume()]] - code - src/music/audioPlayer.ts
+- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
+- [[start()_1]] - code - src/music/feedAudio.ts
+- [[startFade()]] - code - src/music/audioPlayer.ts
+- [[startTrack()]] - code - src/music/audioPlayer.ts
+- [[stepFade()]] - code - src/music/audioPlayer.ts
+- [[stop()]] - code - src/music/feedAudio.ts
+- [[stopPreview()]] - code - src/music/previewPlayer.ts
+- [[togglePreview()]] - code - src/music/previewPlayer.ts
+- [[trimNext()]] - code - src/music/audioPlayer.ts
+- [[uris]] - code - src/music/audioPlayer.ts
+- [[v()]] - code - src/music/audioPlayer.ts
+- [[volListeners]] - code - src/music/audioPlayer.ts
+- [[volumeDebug()]] - code - src/music/audioPlayer.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,34 +92,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 2]]
-- 29 edges to [[_COMMUNITY_Community 4]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 62]]
-- 7 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 32, connects to 13 communities
-- [[Onboarding.tsx]] - degree 31, connects to 10 communities
-- [[AboutStep.tsx]] - degree 28, connects to 7 communities
-- [[kit.tsx]] - degree 39, connects to 6 communities
-- [[GenresStep.tsx]] - degree 24, connects to 6 communities
+- [[audioPlayer.ts]] - degree 35, connects to 3 communities
+- [[feedAudio.ts]] - degree 11, connects to 2 communities
+- [[previewPlayer.ts]] - degree 10, connects to 2 communities
+- [[makeFeedAudio()]] - degree 22, connects to 1 community
+- [[playPreview()]] - degree 5, connects to 1 community

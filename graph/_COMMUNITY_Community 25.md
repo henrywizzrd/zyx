@@ -1,67 +1,68 @@
 ---
 type: community
-members: 54
+members: 55
 ---
 
 # Community 25
 
-**Members:** 54 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[BAND_2]] - code - src/components/codeui/TopPath.tsx
-- [[BAND_END]] - code - src/components/codeui/TopPath.tsx
-- [[BAND_TOP]] - code - src/components/codeui/TopPath.tsx
-- [[Batch]] - code - src/data/downloads.ts
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
-- [[Song]] - code - src/data/songOrder.ts
-- [[SongOrder]] - code - src/data/songOrder.ts
-- [[Stagger()]] - code - src/components/Stagger.tsx
-- [[Stagger.tsx]] - code - src/components/Stagger.tsx
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_2]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[localUri()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setDownload()]] - code - src/data/db.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[songOrder.ts]] - code - src/data/songOrder.ts
-- [[sortSongs()]] - code - src/data/songOrder.ts
-- [[styles_69]] - code - src/screens/CollectionScreen.tsx
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()]] - code - src/data/downloads.ts
+- [[dot-art()]] - code - src/components/codeui/LibraryWins.tsx
+- [[dot-open()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[BAR_H]] - code - src/components/codeui/Win.tsx
+- [[Btn()_2]] - code - src/components/codeui/TopPath.tsx
+- [[CODE]] - code - src/theme/skin.ts
+- [[CellInfo]] - code - src/components/codeui/LibraryWins.tsx
+- [[CodeProfile()]] - code - src/components/codeui/LibraryWins.tsx
+- [[Dash()]] - code - src/components/codeui/LibraryWins.tsx
+- [[DeskItem]] - code - src/components/codeui/HomeWins.tsx
+- [[Dots]] - code - src/components/codeui/Win.tsx
+- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
+- [[FolderBack]] - code - src/components/codeui/Glyph.tsx
+- [[Glyph.tsx]] - code - src/components/codeui/Glyph.tsx
+- [[HomeDesk()]] - code - src/components/codeui/HomeWins.tsx
+- [[HomeWins.tsx]] - code - src/components/codeui/HomeWins.tsx
+- [[IconName_1]] - code - src/components/codeui/Win.tsx
+- [[KIND_ICON]] - code - src/components/codeui/LibraryWins.tsx
+- [[KindButtons()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibCell()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibKind]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibraryWindow()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibraryWins.tsx]] - code - src/components/codeui/LibraryWins.tsx
+- [[MONO]] - code - src/components/codeui/Win.tsx
+- [[MaskedView_5]] - code - src/screens/ArtistScreen.tsx
+- [[Path()]] - code - src/components/codeui/Win.tsx
+- [[PathBar()]] - code - src/components/codeui/LibraryWins.tsx
+- [[RecentRows()]] - code - src/components/codeui/HomeWins.tsx
+- [[Sq()]] - code - src/components/codeui/Win.tsx
+- [[TOP_PATH_H]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath()]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath.tsx]] - code - src/components/codeui/TopPath.tsx
+- [[WIN_GAP]] - code - src/components/codeui/Win.tsx
+- [[Win()]] - code - src/components/codeui/Win.tsx
+- [[Win.tsx]] - code - src/components/codeui/Win.tsx
+- [[WinBar()]] - code - src/components/codeui/Win.tsx
+- [[WinFill()]] - code - src/components/codeui/Win.tsx
+- [[ago()]] - code - src/components/codeui/HomeWins.tsx
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[lastDays()]] - code - src/components/codeui/HomeWins.tsx
+- [[mmss()]] - code - src/components/codeui/HomeWins.tsx
+- [[name()_1]] - code - src/components/codeui/LibraryWins.tsx
+- [[openCard()_2]] - code - src/screens/ArtistScreen.tsx
+- [[openMore()]] - code - src/screens/ArtistScreen.tsx
+- [[ref_assets_code_banner_webp]] - concept
+- [[round()]] - code - src/components/codeui/HomeWins.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[slug()]] - code - src/components/codeui/Win.tsx
+- [[styles_30]] - code - src/components/codeui/HomeWins.tsx
+- [[styles_31]] - code - src/components/codeui/LibraryWins.tsx
+- [[styles_32]] - code - src/components/codeui/Win.tsx
+- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,51 +72,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 32]]
-- 24 edges to [[_COMMUNITY_Community 8]]
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 46 edges to [[_COMMUNITY_Community 0]]
+- 38 edges to [[_COMMUNITY_Community 4]]
+- 26 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 3]]
+- 16 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 56]]
+- 10 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 164, connects to 37 communities
-- [[downloads.ts]] - degree 57, connects to 12 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[getDownloadedTracks()]] - degree 9, connects to 3 communities
-- [[isDownloaded()]] - degree 8, connects to 3 communities
+- [[CODE]] - degree 23, connects to 16 communities
+- [[ArtistScreen()]] - degree 43, connects to 14 communities
+- [[Win.tsx]] - degree 38, connects to 12 communities
+- [[LibraryWins.tsx]] - degree 38, connects to 9 communities
+- [[WinFill()]] - degree 28, connects to 9 communities

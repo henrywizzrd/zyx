@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/LibraryWins.tsx"
+source_file: "src/screens/BordersScreen.tsx"
 type: "code"
-community: "Community 80"
-location: "L215"
+community: "Community 77"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_77
 ---
 
 # styles
 
 ## Connections
-- [[LibraryWins.tsx]] - `contains` [EXTRACTED]
+- [[BordersScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_77

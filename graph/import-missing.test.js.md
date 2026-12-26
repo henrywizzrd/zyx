@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/test/import-missing.test.js"
 type: "code"
-community: "Community 117"
+community: "Community 130"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_130
 ---
 
 # import-missing.test.js
 
 ## Connections
-- [[assert_2]] - `contains` [EXTRACTED]
+- [[assert_3]] - `contains` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[fs_2]] - `contains` [EXTRACTED]
-- [[has()]] - `contains` [EXTRACTED]
+- [[fs_4]] - `contains` [EXTRACTED]
+- [[has()_1]] - `contains` [EXTRACTED]
 - [[mod_2]] - `contains` [EXTRACTED]
-- [[path_3]] - `contains` [EXTRACTED]
+- [[path_5]] - `contains` [EXTRACTED]
 - [[pure]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[ref_typescript]] - `imports_from` [EXTRACTED]
 - [[src_3]] - `contains` [EXTRACTED]
 - [[test_2]] - `contains` [EXTRACTED]
-- [[ts_2]] - `contains` [EXTRACTED]
+- [[ts_3]] - `contains` [EXTRACTED]
 - [[want()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_130

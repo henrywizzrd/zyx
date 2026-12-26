@@ -1,31 +1,33 @@
 ---
 type: community
-members: 18
+members: 20
 ---
 
 # Community 93
 
-**Members:** 18 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[OUT]] - code - scripts/ci/app-source.js
-- [[app-source.js]] - code - scripts/ci/app-source.js
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert_4]] - code - scripts/test/app-update.test.js
-- [[asset()]] - code - scripts/test/app-update.test.js
-- [[entry()_1]] - code - scripts/ci/app-source.js
-- [[fs_11]] - code - scripts/ci/app-source.js
-- [[fs_12]] - code - scripts/test/app-update.test.js
-- [[mod_4]] - code - scripts/test/app-update.test.js
-- [[path_7]] - code - scripts/ci/app-source.js
-- [[path_8]] - code - scripts/test/app-update.test.js
-- [[pure_1]] - code - scripts/test/app-update.test.js
-- [[ref_path]] - concept
-- [[rel_1]] - code - scripts/test/app-update.test.js
-- [[source()]] - code - scripts/ci/app-source.js
-- [[src_5]] - code - scripts/test/app-update.test.js
-- [[test_4]] - code - scripts/test/app-update.test.js
-- [[ts_4]] - code - scripts/test/app-update.test.js
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[close()_9]] - code - src/components/ReactButton.tsx
+- [[pick()_8]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[strip()_1]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +37,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 10, connects to 8 communities
-- [[app-update.test.js]] - degree 17, connects to 4 communities
-- [[app-source.js]] - degree 8, connects to 1 community
+- [[ReactButton.tsx]] - degree 29, connects to 10 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 4 communities
+- [[ReactButton()]] - degree 11, connects to 4 communities
+- [[ReactMenu()]] - degree 7, connects to 3 communities
+- [[ReactionGlyph()]] - degree 6, connects to 2 communities

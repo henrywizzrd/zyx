@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 81"
-location: "L110"
+community: "Community 86"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_86
 ---
 
 # end()
 
 ## Connections
-- [[writeCode()]] - `contains` [EXTRACTED]
+- [[close()_8]] - `calls` [EXTRACTED]
+- [[dismiss()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_86

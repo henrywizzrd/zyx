@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 38"
-location: "L562"
+community: "Community 34"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_34
 ---
 
 # back()
 
 ## Connections
-- [[SwipeFeed()]] - `contains` [EXTRACTED]
-- [[choose()_1]] - `calls` [EXTRACTED]
+- [[QrCard()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_34

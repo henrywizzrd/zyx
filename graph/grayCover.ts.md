@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 44"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_1
 ---
 
 # grayCover.ts
@@ -15,9 +15,9 @@ tags:
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[GREY]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[ROW_4]] - `contains` [EXTRACTED]
+- [[ROW_3]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[cache_6]] - `contains` [EXTRACTED]
+- [[cache]] - `contains` [EXTRACTED]
 - [[draw()_1]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[thumbCandidates()]] - `imports` [EXTRACTED]
 - [[useGrayCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,24 +1,24 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 38"
-location: "L187"
+community: "Community 23"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_23
 ---
 
 # Card
 
 ## Connections
-- [[Bar()_4]] - `calls` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
 - [[PlayDot()]] - `calls` [EXTRACTED]
 - [[PopFace()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SwipeFeed()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[authorOf()]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
@@ -33,4 +33,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_23

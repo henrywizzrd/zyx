@@ -1,72 +1,69 @@
 ---
 type: community
-members: 59
+members: 56
 ---
 
 # Community 21
 
-**Members:** 59 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CODE_SKIN]] - code - src/theme/skin.ts
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[DOT_DARK]] - code - src/theme/skin.ts
-- [[DOT_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
-- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[Icon()_1]] - code - src/components/HomeSwitcher.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[MINIMAL_DARK]] - code - src/theme/skin.ts
-- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
-- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[SkinId]] - code - src/theme/skin.ts
-- [[SkinLook]] - code - src/theme/skin.ts
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[StatusVeil()]] - code - src/components/TabHeader.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[c()]] - code - src/theme/skin.ts
-- [[cache_5]] - code - src/theme/skin.ts
-- [[cartoon()]] - code - src/theme/skin.ts
-- [[haze()]] - code - src/theme/skin.ts
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[isToon()]] - code - src/theme/skin.ts
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[material()]] - code - src/theme/skin.ts
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[ref_material_material_color_utilities]] - concept
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[rng()]] - code - src/components/kit/ToonSnow.tsx
-- [[shadeHex()]] - code - src/theme/skin.ts
-- [[skin.ts]] - code - src/theme/skin.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_62]] - code - src/components/HomeSwitcher.tsx
-- [[styles_63]] - code - src/components/kit/ToonSnow.tsx
-- [[toonDark()]] - code - src/theme/skin.ts
-- [[toonEdge()]] - code - src/theme/skin.ts
-- [[toonSky()]] - code - src/theme/skin.ts
+- [[dot-body()]] - code - src/components/ActionSheet.tsx
+- [[dot-onActivate()]] - code - src/components/feed/TalkPopup.tsx
+- [[dot-onDeactivate()]] - code - src/components/feed/TalkPopup.tsx
+- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
+- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
+- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
+- [[dot-onUpdate()]] - code - src/components/feed/TalkPopup.tsx
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[Input]] - code - src/components/ActionSheet.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[Panels()]] - code - src/components/feed/TalkPopup.tsx
+- [[PopCovers()]] - code - src/components/kit/Popup.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[PopHero()]] - code - src/components/kit/Popup.tsx
+- [[SPRING_6]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[clear()]] - code - src/components/kit/Popup.tsx
+- [[close()_1]] - code - src/components/feed/TalkPopup.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[look()_3]] - code - src/components/touchWatch.ts
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[middle()]] - code - src/components/kit/Popup.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_1]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_1]] - code - src/components/ActionSheet.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[pull()]] - code - src/components/feed/TalkPopup.tsx
+- [[renderHead()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[settle()_2]] - code - src/components/feed/TalkPopup.tsx
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_27]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,52 +73,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 60 edges to [[_COMMUNITY_Community 2]]
-- 29 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 32]]
+- 23 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 70]]
 - 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[skin.ts]] - degree 128, connects to 30 communities
-- [[HomeSwitcher.tsx]] - degree 37, connects to 11 communities
-- [[ToonSnow.tsx]] - degree 32, connects to 11 communities
-- [[toonEdge()]] - degree 16, connects to 8 communities
-- [[AppBackground.tsx]] - degree 27, connects to 7 communities
+- [[ActionSheet.tsx]] - degree 122, connects to 36 communities
+- [[toastBridge.ts]] - degree 17, connects to 13 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 9 communities
+- [[Panels()]] - degree 11, connects to 6 communities
+- [[PopHero()]] - degree 10, connects to 4 communities

@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 157
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[014_donations.sql]] - code - supabase/014_donations.sql
-- [[donations_received_on_idx]] - code - supabase/014_donations.sql
-- [[public.donation_milestones]] - code - supabase/014_donations.sql
-- [[public.donations]] - code - supabase/014_donations.sql
+- [[dot-copyFromChannel()]] - code - src/player/voiceRegister.ts
+- [[Heard]] - code - src/player/voiceRegister.ts
+- [[Pcm]] - code - src/player/voiceRegister.ts
+- [[Register]] - code - src/player/voiceRegister.ts
+- [[hearRegister()]] - code - src/player/voiceRegister.ts
+- [[rest()]] - code - src/player/voiceRegister.ts
+- [[voiceRegister.ts]] - code - src/player/voiceRegister.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +22,12 @@ members: 4
 TABLE source_file, type FROM #community/Community_157
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 7]]
+
+## Top bridge nodes
+- [[voiceRegister.ts]] - degree 6, connects to 1 community
+- [[hearRegister()]] - degree 5, connects to 1 community
+- [[Heard]] - degree 2, connects to 1 community
+- [[Register]] - degree 2, connects to 1 community

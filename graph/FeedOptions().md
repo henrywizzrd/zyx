@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 29"
-location: "L108"
+community: "Community 30"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_30
 ---
 
 # FeedOptions()
@@ -26,4 +26,4 @@ tags:
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,43 +1,44 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 60
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
-- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
-- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
-- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
-- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SPREAD]] - code - src/components/codePlayer/crt.ts
-- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[crt.ts]] - code - src/components/codePlayer/crt.ts
-- [[crtShader()]] - code - src/components/codePlayer/crt.ts
-- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[drop()_4]] - code - src/components/codePlayer/CodeStage.tsx
-- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[made]] - code - src/components/codePlayer/sceneShaders.ts
-- [[picture()_1]] - code - src/components/codePlayer/CodeStage.tsx
-- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
-- [[strip()_1]] - code - src/components/codePlayer/CodeStage.tsx
-- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[MARK()_1]] - code - src/data/backup.ts
+- [[RETRY]] - code - src/data/backup.ts
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[hashOf()]] - code - src/data/backup.ts
+- [[inflight_2]] - code - src/music/genreCache.ts
+- [[key()_2]] - code - src/music/genreCache.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[mem_2]] - code - src/music/genreCache.ts
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_10]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
+- [[warmGenres()]] - code - src/music/genreCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +48,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 16 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 27]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 46, connects to 12 communities
-- [[CodeStage()]] - degree 11, connects to 5 communities
-- [[Scene()]] - degree 11, connects to 2 communities
-- [[sceneShaders.ts]] - degree 12, connects to 1 community
-- [[crt.ts]] - degree 4, connects to 1 community
+- [[cacheGet()]] - degree 40, connects to 14 communities
+- [[genreCache.ts]] - degree 19, connects to 7 communities
+- [[backup.ts]] - degree 29, connects to 6 communities
+- [[loadGenre()]] - degree 8, connects to 4 communities
+- [[prefetchThumbs()]] - degree 6, connects to 4 communities

@@ -1,20 +1,18 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 30"
-location: "L180"
+community: "Community 104"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_104
 ---
 
 # later()
 
 ## Connections
-- [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
+- [[compute()]] - `calls` [EXTRACTED]
+- [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_104

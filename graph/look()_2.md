@@ -1,22 +1,20 @@
 ---
-source_file: "src/music/feedAudio.ts"
+source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 13"
-location: "L174"
+community: "Community 20"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_20
 ---
 
 # look()
 
 ## Connections
-- [[dot-gate()]] - `calls` [EXTRACTED]
-- [[dropAhead()]] - `calls` [EXTRACTED]
-- [[makeFeedAudio()]] - `contains` [EXTRACTED]
-- [[release()]] - `calls` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
-- [[stop()]] - `calls` [EXTRACTED]
+- [[best()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[matchUpload()]] - `contains` [EXTRACTED]
+- [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_20

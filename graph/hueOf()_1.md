@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/collection/globeTexture.ts"
+source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 61"
-location: "L15"
+community: "Community 80"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_80
 ---
 
 # hueOf()
 
 ## Connections
-- [[dot-paintCard()]] - `calls` [EXTRACTED]
-- [[globeTexture.ts]] - `contains` [EXTRACTED]
+- [[deckLook()]] - `calls` [EXTRACTED]
+- [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_80

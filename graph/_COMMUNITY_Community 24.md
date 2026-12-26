@@ -8,61 +8,61 @@ members: 55
 **Members:** 55 nodes
 
 ## Members
-- [[Browse()_1]] - code - src/components/search/SearchDiscover.tsx
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[Discover]] - code - src/components/search/SearchDiscover.tsx
-- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
-- [[DiscoverSide()]] - code - src/components/search/SearchDiscover.tsx
-- [[HeroCard()]] - code - src/components/search/SearchDiscover.tsx
-- [[MoreSongs()]] - code - src/components/search/SearchDiscover.tsx
-- [[NoSongs()]] - code - src/components/search/SearchDiscover.tsx
-- [[PAGE_1]] - code - src/components/search/SearchDiscover.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[Rows()_1]] - code - src/components/search/SearchDiscover.tsx
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
-- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
-- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchSongsScreen()]] - code - src/screens/SearchSongsScreen.tsx
-- [[SearchSongsScreen.tsx]] - code - src/screens/SearchSongsScreen.tsx
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[Shelf()]] - code - src/components/search/SearchDiscover.tsx
-- [[SongRow()]] - code - src/components/search/SearchDiscover.tsx
-- [[TABS_2]] - code - src/components/search/SearchDiscover.tsx
-- [[Tab_3]] - code - src/components/search/SearchDiscover.tsx
-- [[TabWords()]] - code - src/components/search/SearchDiscover.tsx
-- [[Wall()]] - code - src/components/search/SearchDiscover.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cell()_1]] - code - src/components/search/SearchDiscover.tsx
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[clear()]] - code - src/screens/SearchScreen.tsx
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[go()_3]] - code - src/components/search/SearchDiscover.tsx
-- [[long()]] - code - src/components/search/SearchDiscover.tsx
-- [[matChip()]] - code - src/theme/skin.ts
-- [[name()]] - code - src/components/search/SearchDiscover.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onScroll()]] - code - src/screens/SearchSongsScreen.tsx
-- [[one()]] - code - src/components/search/layout.ts
-- [[openCard()_1]] - code - src/screens/SearchScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[opened]] - code - src/components/search/SearchDiscover.tsx
-- [[play()_3]] - code - src/screens/SearchScreen.tsx
-- [[renderTop()]] - code - src/screens/SearchScreen.tsx
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[shelfCard()]] - code - src/components/search/SearchDiscover.tsx
-- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
-- [[styles_68]] - code - src/components/search/SearchDiscover.tsx
-- [[subs_5]] - code - src/components/search/layout.ts
-- [[tasteJob]] - code - src/components/search/SearchDiscover.tsx
-- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
-- [[useSearchLayout()]] - code - src/components/search/layout.ts
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[AlexLook]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES]] - code - src/data/alex.ts
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_5]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[subs_12]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,39 +72,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 4]]
-- 32 edges to [[_COMMUNITY_Community 17]]
-- 30 edges to [[_COMMUNITY_Community 19]]
-- 20 edges to [[_COMMUNITY_Community 3]]
-- 18 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 43]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 44]]
+- 12 edges to [[_COMMUNITY_Community 82]]
 - 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[SearchScreen()]] - degree 67, connects to 19 communities
-- [[SearchDiscover.tsx]] - degree 74, connects to 18 communities
-- [[searchlayout.ts]] - degree 23, connects to 8 communities
-- [[SearchFocus()]] - degree 12, connects to 8 communities
-- [[useDiscover()]] - degree 18, connects to 5 communities
+- [[alex.ts]] - degree 76, connects to 9 communities
+- [[AlexLook]] - degree 2, connects to 1 community

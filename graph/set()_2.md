@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/SearchLayoutScreen.tsx"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 19"
-location: "L30"
+community: "Community 29"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_29
 ---
 
 # set()
 
 ## Connections
-- [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_29

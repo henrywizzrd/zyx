@@ -53,11 +53,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 146]]
-- 7 edges to [[_COMMUNITY_Community 110]]
-- 6 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 159]]
+- 7 edges to [[_COMMUNITY_Community 121]]
+- 6 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 126]]
+- 6 edges to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[public.profiles]] - degree 37, connects to 5 communities

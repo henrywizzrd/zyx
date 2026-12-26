@@ -1,17 +1,17 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 1"
+community: "Community 45"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_45
 ---
 
 # DockPosition
 
 ## Connections
-- [[types.ts]] - `contains` [EXTRACTED]
+- [[themetypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 6"
-location: "L23"
+community: "Community 31"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_31
 ---
 
 # Star()
 
 ## Connections
-- [[WrapPill()]] - `calls` [EXTRACTED]
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
-- [[useStill()]] - `calls` [EXTRACTED]
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[starPath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_31

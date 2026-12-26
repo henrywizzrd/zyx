@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 57
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[ImportFrom]] - code - src/data/importJob.ts
-- [[ImportStep]] - code - src/data/importJob.ts
-- [[Item_3]] - code - src/data/mock.ts
-- [[T]] - code - src/data/importJob.ts
-- [[cancelImport()]] - code - src/data/importJob.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[clearImport()]] - code - src/data/importJob.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[end()_4]] - code - src/data/importJob.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[followers]] - code - src/data/mock.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[gone()_2]] - code - src/data/importJob.ts
-- [[importJob.ts]] - code - src/data/importJob.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[missingOf()]] - code - src/data/importMissing.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[parseYouTubeList()]] - code - src/data/importJob.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[put()_2]] - code - src/data/importJob.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistDescription()]] - code - src/data/db.ts
-- [[startImport()]] - code - src/data/importJob.ts
-- [[step_3]] - code - src/data/importJob.ts
-- [[subs_20]] - code - src/data/importJob.ts
-- [[took()]] - code - src/data/importJob.ts
-- [[tracks]] - code - src/data/mock.ts
-- [[useImport()]] - code - src/data/importJob.ts
-- [[watchImport()]] - code - src/data/importJob.ts
+- [[Avatar()_1]] - code - src/components/PopKit.tsx
+- [[ENDS]] - code - src/screens/RoomScreen.tsx
+- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[Pane]] - code - src/screens/RoomScreen.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
+- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
+- [[Skin]] - code - src/screens/RoomScreen.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[follow()]] - code - src/components/RoomsPanel.tsx
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[landDockStrip()]] - code - src/components/layout.ts
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[send()_3]] - code - src/screens/RoomScreen.tsx
+- [[song()_2]] - code - src/screens/RoomScreen.tsx
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_76]] - code - src/screens/RoomScreen.tsx
+- [[toggle()_4]] - code - src/components/RoomPopups.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,44 +50,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 8]]
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 76]]
+- 28 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 35]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 59]]
+- 10 edges to [[_COMMUNITY_Community 70]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 51, connects to 25 communities
-- [[importJob.ts]] - degree 46, connects to 12 communities
-- [[startImport()]] - degree 24, connects to 9 communities
-- [[fetchSharedPlaylist()]] - degree 9, connects to 5 communities
-- [[setPlaylistCover()]] - degree 8, connects to 2 communities
+- [[RoomScreen.tsx]] - degree 99, connects to 34 communities
+- [[RoomScreen()]] - degree 39, connects to 16 communities
+- [[playClock]] - degree 8, connects to 7 communities
+- [[Avatar()_1]] - degree 16, connects to 6 communities
+- [[ReorderableScrollView()]] - degree 13, connects to 6 communities

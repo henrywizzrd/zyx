@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/historyPause.ts"
+source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 69"
+community: "Community 76"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_76
 ---
 
 # listeners
 
 ## Connections
-- [[historyPause.ts]] - `contains` [EXTRACTED]
+- [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_76

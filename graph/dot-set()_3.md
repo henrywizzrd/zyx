@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 1"
-location: "L50"
+community: "Community 42"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_42
 ---
 
 # .set()
 
 ## Connections
-- [[PaneProps]] - `method` [EXTRACTED]
+- [[Band]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_42

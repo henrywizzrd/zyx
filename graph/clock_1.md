@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/MapBackground.tsx"
 type: "code"
-community: "Community 45"
-location: "L23"
+community: "Community 43"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_43
 ---
 
 # clock
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MapBackground.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_43

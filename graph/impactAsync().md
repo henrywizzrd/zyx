@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 106"
+community: "Community 134"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_134
 ---
 
 # impactAsync()
@@ -27,9 +27,9 @@ tags:
 - [[join()_1]] - `calls` [EXTRACTED]
 - [[longPress()]] - `calls` [EXTRACTED]
 - [[open()_1]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[send()]] - `calls` [EXTRACTED]
-- [[toggle()]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
+- [[send()_1]] - `calls` [EXTRACTED]
+- [[toggle()_4]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_134

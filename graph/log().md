@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 44"
+community: "Community 40"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_40
 ---
 
 # log()
@@ -47,6 +47,7 @@ tags:
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports` [EXTRACTED]
+- [[Panels()]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen()]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
 - [[Prof()]] - `calls` [EXTRACTED]
@@ -58,7 +59,9 @@ tags:
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
+- [[Sync()_1]] - `calls` [EXTRACTED]
 - [[Sync()]] - `calls` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[UpdateNotice()]] - `calls` [EXTRACTED]
@@ -111,7 +114,7 @@ tags:
 - [[fetchSpotifyList()]] - `calls` [EXTRACTED]
 - [[fetchTracks()]] - `calls` [EXTRACTED]
 - [[fillKept()]] - `calls` [EXTRACTED]
-- [[finish()_2]] - `calls` [EXTRACTED]
+- [[finish()_4]] - `calls` [EXTRACTED]
 - [[finish()_3]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[flushLog()]] - `calls` [EXTRACTED]
@@ -132,27 +135,27 @@ tags:
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports` [EXTRACTED]
-- [[load()_5]] - `calls` [EXTRACTED]
+- [[load()_3]] - `calls` [EXTRACTED]
 - [[loadFonts()]] - `calls` [EXTRACTED]
 - [[look()_1]] - `calls` [EXTRACTED]
-- [[look()_3]] - `calls` [EXTRACTED]
-- [[loop()]] - `calls` [EXTRACTED]
+- [[look()_2]] - `calls` [EXTRACTED]
+- [[loop()_1]] - `calls` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[matchUpload()]] - `calls` [EXTRACTED]
 - [[net.ts]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
 - [[notify()]] - `calls` [EXTRACTED]
-- [[open()_11]] - `calls` [EXTRACTED]
-- [[open()_12]] - `calls` [EXTRACTED]
-- [[open()_13]] - `calls` [EXTRACTED]
+- [[open()_8]] - `calls` [EXTRACTED]
 - [[open()_9]] - `calls` [EXTRACTED]
+- [[open()_13]] - `calls` [EXTRACTED]
+- [[open()_10]] - `calls` [EXTRACTED]
 - [[openInstaller()]] - `calls` [EXTRACTED]
 - [[openMyQr()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `imports` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
 - [[pickFor()_1]] - `calls` [EXTRACTED]
-- [[play()_1]] - `calls` [EXTRACTED]
+- [[play()]] - `calls` [EXTRACTED]
 - [[playPreview()]] - `calls` [EXTRACTED]
 - [[previewPlayer.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
@@ -161,7 +164,7 @@ tags:
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[removeAll()]] - `calls` [EXTRACTED]
 - [[report()_1]] - `calls` [EXTRACTED]
-- [[report()]] - `calls` [EXTRACTED]
+- [[report()_2]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 - [[resetPerfFlags()]] - `calls` [EXTRACTED]
 - [[resetVinylFlags()]] - `calls` [EXTRACTED]
@@ -169,11 +172,12 @@ tags:
 - [[restore()]] - `calls` [EXTRACTED]
 - [[restoreShared()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `imports` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[runBench()]] - `calls` [EXTRACTED]
 - [[searchlayout.ts]] - `imports` [EXTRACTED]
 - [[searchMusic()]] - `calls` [EXTRACTED]
 - [[searchSongs()]] - `calls` [EXTRACTED]
-- [[set()_6]] - `calls` [EXTRACTED]
+- [[set()_1]] - `calls` [EXTRACTED]
 - [[setAppIcon()]] - `calls` [EXTRACTED]
 - [[setCrossfade()]] - `calls` [EXTRACTED]
 - [[setLogContext()]] - `calls` [EXTRACTED]
@@ -190,6 +194,7 @@ tags:
 - [[startImport()]] - `calls` [EXTRACTED]
 - [[suggestNext()]] - `calls` [EXTRACTED]
 - [[swipeLog()]] - `calls` [EXTRACTED]
+- [[sync.tsx]] - `imports` [EXTRACTED]
 - [[syncSession()]] - `calls` [EXTRACTED]
 - [[tile()_1]] - `calls` [EXTRACTED]
 - [[touchWatch.ts]] - `imports` [EXTRACTED]
@@ -202,9 +207,10 @@ tags:
 - [[vinylFlags.ts]] - `imports` [EXTRACTED]
 - [[wakeTimers()]] - `calls` [EXTRACTED]
 - [[webInfo()]] - `calls` [EXTRACTED]
+- [[widgets()]] - `calls` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `imports` [EXTRACTED]
 - [[zing.ts]] - `imports` [EXTRACTED]
 - [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_40

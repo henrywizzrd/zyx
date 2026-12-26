@@ -1,22 +1,26 @@
 ---
-source_file: "src/data/importJob.ts"
+source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 57"
-location: "L29"
+community: "Community 17"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_17
 ---
 
 # put()
 
 ## Connections
-- [[cancelImport()]] - `calls` [EXTRACTED]
-- [[clearImport()]] - `calls` [EXTRACTED]
-- [[end()_4]] - `calls` [EXTRACTED]
-- [[importJob.ts]] - `contains` [EXTRACTED]
-- [[startImport()]] - `calls` [EXTRACTED]
-- [[watchImport()]] - `calls` [EXTRACTED]
+- [[appUpdate.ts]] - `contains` [EXTRACTED]
+- [[cancelDownload()]] - `calls` [EXTRACTED]
+- [[checkUpdate()]] - `calls` [EXTRACTED]
+- [[downloadApk()]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [EXTRACTED]
+- [[installApk()]] - `calls` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+- [[later()_1]] - `calls` [EXTRACTED]
+- [[openInstaller()]] - `calls` [EXTRACTED]
+- [[setInstaller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_17

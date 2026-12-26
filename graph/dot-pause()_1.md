@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 13"
+community: "Community 12"
 location: "L13"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_13
+  - community/Community_12
 ---
 
 # .pause()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-mainStarted()]] - `calls` [INFERRED]
 - [[Main]] - `method` [EXTRACTED]
-- [[hold()_1]] - `calls` [INFERRED]
+- [[hold()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_13
+#graphify/code #graphify/INFERRED #community/Community_12

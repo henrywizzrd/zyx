@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # skinMode
@@ -58,6 +58,7 @@ tags:
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
+- [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports` [EXTRACTED]
@@ -69,5 +70,6 @@ tags:
 - [[popupFill.ts]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

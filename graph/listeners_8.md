@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 8"
-location: "L112"
+community: "Community 85"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_85
 ---
 
 # listeners
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
+- [[appGate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_85

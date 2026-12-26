@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 55"
+community: "Community 51"
 location: "L659"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_51
 ---
 
 # kvSet()
@@ -79,14 +79,14 @@ tags:
 - [[pullAbout()]] - `calls` [EXTRACTED]
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
-- [[read()_3]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [EXTRACTED]
+- [[read()_2]] - `calls` [EXTRACTED]
 - [[readPosts.ts]] - `imports` [EXTRACTED]
 - [[removeHistory()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 - [[resetVinylFlags()]] - `calls` [EXTRACTED]
 - [[save()_2]] - `calls` [EXTRACTED]
-- [[save()]] - `calls` [EXTRACTED]
+- [[save()_4]] - `calls` [EXTRACTED]
 - [[saveAbout()]] - `calls` [EXTRACTED]
 - [[searchlayout.ts]] - `imports` [EXTRACTED]
 - [[setAlexLook()]] - `calls` [EXTRACTED]
@@ -101,6 +101,7 @@ tags:
 - [[setSort()]] - `calls` [EXTRACTED]
 - [[setView()]] - `calls` [EXTRACTED]
 - [[setVinylFlag()]] - `calls` [EXTRACTED]
+- [[setWidgetLook()]] - `calls` [EXTRACTED]
 - [[sharedSync.ts]] - `imports` [EXTRACTED]
 - [[signIn()]] - `calls` [EXTRACTED]
 - [[signOut()]] - `calls` [EXTRACTED]
@@ -119,8 +120,9 @@ tags:
 - [[wearBorder()]] - `calls` [EXTRACTED]
 - [[wearFrame()]] - `calls` [EXTRACTED]
 - [[webInfo()]] - `calls` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
 - [[write()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 - [[writePosts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_51

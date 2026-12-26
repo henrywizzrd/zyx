@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/codePlayer/CodeStage.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 60"
-location: "L47"
+community: "Community 5"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_5
 ---
 
 # picture()
 
 ## Connections
-- [[CodeStage.tsx]] - `contains` [EXTRACTED]
-- [[Scene()]] - `calls` [EXTRACTED]
-- [[rowImage()]] - `calls` [EXTRACTED]
-- [[strip()_1]] - `calls` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_5

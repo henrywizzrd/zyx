@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 132
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[close()_1]] - code - src/components/AlexMessage.tsx
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()]] - code - src/components/AlexMessage.tsx
-- [[play()]] - code - src/components/AlexMessage.tsx
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
+- [[dot-updateTimeline()]] - code - src/widgets/types.ts
+- [[Base]] - code - src/widgets/types.ts
+- [[Env]] - code - src/widgets/types.ts
+- [[Handle]] - code - src/widgets/types.ts
+- [[Look]] - code - src/widgets/types.ts
+- [[Looks]] - code - src/widgets/types.ts
+- [[StreakProps]] - code - src/widgets/types.ts
+- [[layouts.ts]] - code - src/widgets/layouts.ts
+- [[nowPlaying]] - code - src/widgets/layouts.ts
+- [[streak_1]] - code - src/widgets/layouts.ts
+- [[widgetstypes.ts]] - code - src/widgets/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[showAlexMessage()]] - degree 6, connects to 3 communities
-- [[AlexMessageHost()]] - degree 4, connects to 2 communities
-- [[reopenAlexMessage()]] - degree 3, connects to 2 communities
-- [[dismiss()]] - degree 3, connects to 1 community
-- [[close()_1]] - degree 3, connects to 1 community
+- [[widgetstypes.ts]] - degree 14, connects to 4 communities
+- [[layouts.ts]] - degree 7, connects to 2 communities
+- [[StreakProps]] - degree 5, connects to 2 communities
+- [[Handle]] - degree 5, connects to 1 community
+- [[Look]] - degree 2, connects to 1 community

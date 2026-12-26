@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PlayerLookScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 8"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_8
 ---
 
 # PlayerLookScreen()
@@ -17,7 +17,7 @@ tags:
 - [[PlayerArt]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `contains` [EXTRACTED]
 - [[StickyButton()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[lookOf()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_8

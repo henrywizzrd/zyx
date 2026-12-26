@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 25"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_25
 ---
 
 # lastDays()
@@ -17,4 +17,4 @@ tags:
 - [[getHoursThisMonth()]] - `calls` [EXTRACTED]
 - [[getMuseumMonth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 70"
+community: "Community 20"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_20
 ---
 
 # matchUpload()
@@ -16,8 +16,8 @@ tags:
 - [[headOf()]] - `calls` [EXTRACTED]
 - [[importJob.ts]] - `imports` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[look()_3]] - `contains` [EXTRACTED]
+- [[look()_2]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_20
