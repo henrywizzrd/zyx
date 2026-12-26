@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 73"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_1
 ---
 
 # Position
@@ -20,4 +20,4 @@ tags:
 - [[types.ts]] - `contains` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_1

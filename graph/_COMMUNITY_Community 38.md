@@ -1,58 +1,59 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 38
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[field()_2]] - code - src/screens/AuthScreen.tsx
-- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_6]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[styles_50]] - code - src/screens/onboarding/Flow.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[dot-fling()]] - code - src/components/feed/SwipeFeed.tsx
+- [[Bar()_4]] - code - src/components/feed/SwipeFeed.tsx
+- [[Book]] - code - src/data/feedSwipe.ts
+- [[Card_1]] - code - src/components/feed/SwipeFeed.tsx
+- [[CardHandle]] - code - src/components/feed/SwipeFeed.tsx
+- [[End()_3]] - code - src/components/feed/SwipeFeed.tsx
+- [[Notice()]] - code - src/components/feed/SwipeFeed.tsx
+- [[PlayDot()]] - code - src/components/feed/SwipeFeed.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SwipeEntry]] - code - src/data/feedSwipe.ts
+- [[SwipeFeed()]] - code - src/components/feed/SwipeFeed.tsx
+- [[SwipeFeed.tsx]] - code - src/components/feed/SwipeFeed.tsx
+- [[SwipeItem]] - code - src/data/feedSwipe.ts
+- [[Way_1]] - code - src/components/feed/SwipeFeed.tsx
+- [[Who]] - code - src/data/feedSwipe.ts
+- [[authorOf()]] - code - src/components/feed/SwipeFeed.tsx
+- [[back()_2]] - code - src/components/feed/SwipeFeed.tsx
+- [[bookSubs]] - code - src/data/feedSwipe.ts
+- [[choose()_1]] - code - src/components/feed/SwipeFeed.tsx
+- [[feedAudio_1]] - code - src/components/feed/feedSound.tsx
+- [[feedPrefs()]] - code - src/data/feedSwipe.ts
+- [[feedSwipe.ts]] - code - src/data/feedSwipe.ts
+- [[gone()_1]] - code - src/components/feed/SwipeFeed.tsx
+- [[itemMusic()]] - code - src/data/feedSwipe.ts
+- [[leave()_1]] - code - src/components/feed/SwipeFeed.tsx
+- [[markSeen()]] - code - src/data/feedSwipe.ts
+- [[open()_10]] - code - src/data/feedSwipe.ts
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()]] - code - src/screens/ArtistScreen.tsx
+- [[prefSubs]] - code - src/data/feedSwipe.ts
+- [[save()_1]] - code - src/data/feedSwipe.ts
+- [[score()_1]] - code - src/data/feedSwipe.ts
+- [[setFeedPrefs()]] - code - src/data/feedSwipe.ts
+- [[share()_2]] - code - src/components/feed/SwipeFeed.tsx
+- [[songOf()]] - code - src/data/feedSwipe.ts
+- [[songs_1]] - code - src/data/feedSwipe.ts
+- [[subBook()]] - code - src/data/feedSwipe.ts
+- [[subPrefs()]] - code - src/data/feedSwipe.ts
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useCardLook()]] - code - src/components/feed/SwipeFeed.tsx
+- [[useFeedPrefs()]] - code - src/data/feedSwipe.ts
+- [[useFeedSound()]] - code - src/components/feed/feedSound.tsx
+- [[useMine()]] - code - src/components/feed/SwipeFeed.tsx
+- [[useSwipeHistory()]] - code - src/data/feedSwipe.ts
+- [[wasSeen()]] - code - src/data/feedSwipe.ts
+- [[whoAmI()]] - code - src/data/feedSwipe.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,32 +63,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 33]]
-- 15 edges to [[_COMMUNITY_Community 8]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 13 edges to [[_COMMUNITY_Community 29]]
-- 9 edges to [[_COMMUNITY_Community 64]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 26 edges to [[_COMMUNITY_Community 7]]
+- 24 edges to [[_COMMUNITY_Community 2]]
+- 21 edges to [[_COMMUNITY_Community 4]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 89]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 13 communities
-- [[AuthGate.tsx]] - degree 29, connects to 10 communities
-- [[about.ts]] - degree 23, connects to 7 communities
-- [[AuthScreen()]] - degree 34, connects to 5 communities
-- [[AboutFlow()]] - degree 23, connects to 5 communities
+- [[SwipeFeed.tsx]] - degree 99, connects to 26 communities
+- [[feedSwipe.ts]] - degree 54, connects to 13 communities
+- [[openComposer()]] - degree 12, connects to 8 communities
+- [[SwipeFeed()]] - degree 25, connects to 7 communities
+- [[Card_1]] - degree 20, connects to 6 communities

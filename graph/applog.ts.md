@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 77"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_53
 ---
 
 # applog.ts
@@ -46,6 +46,7 @@ tags:
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeTransition()]] - `imports_from` [EXTRACTED]
 - [[UpdateNotice.tsx]] - `imports_from` [EXTRACTED]
@@ -80,8 +81,9 @@ tags:
 - [[deviceReport.ts]] - `imports_from` [EXTRACTED]
 - [[discImage.ts]] - `imports_from` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
+- [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[flushLog()]] - `contains` [EXTRACTED]
-- [[fmtTime()]] - `contains` [EXTRACTED]
+- [[fmtTime()_1]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getDayLines()]] - `contains` [EXTRACTED]
@@ -107,7 +109,7 @@ tags:
 - [[markCrash()]] - `contains` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
-- [[notify()_1]] - `contains` [EXTRACTED]
+- [[notify()]] - `contains` [EXTRACTED]
 - [[p2()]] - `contains` [EXTRACTED]
 - [[pad()]] - `contains` [EXTRACTED]
 - [[pending_2]] - `contains` [EXTRACTED]
@@ -131,7 +133,7 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_29]] - `contains` [EXTRACTED]
+- [[subs_18]] - `contains` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
@@ -139,4 +141,4 @@ tags:
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_53

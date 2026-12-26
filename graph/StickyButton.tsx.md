@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StickyButton.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_2
 ---
 
 # StickyButton.tsx
@@ -17,7 +17,7 @@ tags:
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_2

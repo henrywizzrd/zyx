@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 58"
-location: "L66"
+community: "Community 63"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_63
 ---
 
 # subs
 
 ## Connections
-- [[collection.ts]] - `contains` [EXTRACTED]
+- [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_63

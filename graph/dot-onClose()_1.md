@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/CardDeck.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 153"
-location: "L38"
+community: "Community 39"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_39
 ---
 
 # .onClose()
 
 ## Connections
-- [[Props_2]] - `method` [EXTRACTED]
+- [[VinylProps]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_39

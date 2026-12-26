@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 4"
-location: "L1171"
+community: "Community 2"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_2

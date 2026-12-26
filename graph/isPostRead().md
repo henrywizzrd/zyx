@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[comment()]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 - [[openPost()]] - `calls` [EXTRACTED]
 - [[readPosts.ts]] - `contains` [EXTRACTED]
 - [[usePostRead()]] - `calls` [EXTRACTED]

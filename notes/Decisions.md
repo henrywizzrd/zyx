@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-26 (night): Feed gets a swipe view beside the list. Right = like the post (nothing is added to the library), left = skip. A swiped post does not come back; a history page keeps it. Songs start a third in. Posts of words only drop in as a small notice, like a Discord notification. The list stays the default, with one line inviting to try swipe. The dock's music waits while the Feed plays and goes on after; autoplay can be switched off. When new posts run out, the week's chart follows; a heart there adds the song to Liked Songs (chosen while building, for the owner to confirm).
 - 2026-12-26 (night): the dock of theme Code keeps the app's own icons (the coloured taskbar icons and five other sets were turned down). The open tab is mint, the others white.
 - 2026-12-26 (evening): theme Code looks like a polished Linux desktop: windows with paths, mint / green / sky on dark blue, a contour map that drifts slowly at the speed of the approved clip, fixed colours. Own drawings only, no logos or icons of a real system. The dock keeps its form and gets a taskbar look. Artists are three across (84 pt), not large.
 - 2026-12-26 (evening): Voice = the whole song pitched lower or higher, speed unchanged (of four trials the owner chose this one). Male / Original / Female and 1 to 8 semitones, default 4; the app may guess the singer.

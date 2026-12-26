@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 7"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_7
 ---
 
 # PlaylistRows()
@@ -16,8 +16,8 @@ tags:
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_7

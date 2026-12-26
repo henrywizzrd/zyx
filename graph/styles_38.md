@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 23"
-location: "L253"
+community: "Community 2"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 36"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_36
 ---
 
 # usd()
@@ -16,4 +16,4 @@ tags:
 - [[StatementScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_36

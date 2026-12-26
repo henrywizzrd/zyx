@@ -1,18 +1,17 @@
 ---
-source_file: "src/music/ytmusic.ts"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 70"
-location: "L882"
+community: "Community 8"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_8
 ---
 
 # add()
 
 ## Connections
-- [[searchYouTube()]] - `contains` [EXTRACTED]
-- [[videoSong()]] - `calls` [EXTRACTED]
+- [[songItems()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_8

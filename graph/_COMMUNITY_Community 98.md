@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 98
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved_2]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[appId]] - code - src/data/appUpdate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[listeners_8]] - code - src/data/appGate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[setState()_1]] - code - src/data/appGate.ts
-- [[subscribe()_6]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
+- [[dot-enter()]] - code - scripts/test/feed-audio.test.js
+- [[dot-on()]] - code - scripts/test/feed-audio.test.js
+- [[dot-start()]] - code - scripts/test/feed-audio.test.js
+- [[assert_5]] - code - scripts/test/feed-audio.test.js
+- [[feed-audio.test.js]] - code - scripts/test/feed-audio.test.js
+- [[file]] - code - scripts/test/feed-audio.test.js
+- [[fs_14]] - code - scripts/test/feed-audio.test.js
+- [[m_2]] - code - scripts/test/feed-audio.test.js
+- [[path_10]] - code - scripts/test/feed-audio.test.js
+- [[ref_assert]] - concept
+- [[ref_typescript]] - concept
+- [[song()_2]] - code - scripts/test/feed-audio.test.js
+- [[ts_5]] - code - scripts/test/feed-audio.test.js
+- [[w]] - code - scripts/test/feed-audio.test.js
+- [[wait()]] - code - scripts/test/feed-audio.test.js
+- [[world()]] - code - scripts/test/feed-audio.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,22 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[appGate.ts]] - degree 23, connects to 8 communities
-- [[check()]] - degree 7, connects to 3 communities
-- [[ref_expo_application]] - degree 7, connects to 2 communities
-- [[useAppGate()]] - degree 5, connects to 1 community
-- [[appBuildNumber()]] - degree 4, connects to 1 community
+- [[ref_typescript]] - degree 6, connects to 5 communities
+- [[feed-audio.test.js]] - degree 13, connects to 2 communities

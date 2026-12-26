@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 8"
+community: "Community 2"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_2
 ---
 
 # EASE_OUT
@@ -31,7 +31,8 @@ tags:
 - [[Sea.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_2

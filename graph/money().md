@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 36"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_36
 ---
 
 # money()
@@ -15,4 +15,4 @@ tags:
 - [[StatementScreen()]] - `calls` [EXTRACTED]
 - [[StatementScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_36

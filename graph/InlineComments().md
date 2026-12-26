@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # InlineComments()
@@ -15,15 +15,17 @@ tags:
 - [[InlineComments.tsx]] - `contains` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[PostSheet()]] - `calls` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[like()]] - `contains` [EXTRACTED]
-- [[load()_1]] - `contains` [EXTRACTED]
-- [[row()_1]] - `contains` [EXTRACTED]
-- [[send()_1]] - `contains` [EXTRACTED]
+- [[like()_1]] - `contains` [EXTRACTED]
+- [[load()_2]] - `contains` [EXTRACTED]
+- [[row()_8]] - `contains` [EXTRACTED]
+- [[send()_2]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

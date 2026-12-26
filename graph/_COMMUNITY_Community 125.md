@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 125
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[rgbOf()]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[Caret()]] - code - src/screens/CodePlayer.tsx
+- [[CodeNowPlaying()]] - code - src/screens/CodePlayer.tsx
+- [[Mono()]] - code - src/screens/CodePlayer.tsx
+- [[Prompt()]] - code - src/screens/CodePlayer.tsx
+- [[Terminal()]] - code - src/screens/CodePlayer.tsx
+- [[TimeBar()]] - code - src/screens/CodePlayer.tsx
+- [[cmd()]] - code - src/screens/CodePlayer.tsx
+- [[mm()]] - code - src/screens/CodePlayer.tsx
+- [[partAt()]] - code - src/components/codePlayer/write.ts
+- [[read()]] - code - src/screens/CodePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +27,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 38]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 6]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 8 communities
-- [[AlexPixel]] - degree 6, connects to 3 communities
-- [[Alex2D]] - degree 8, connects to 2 communities
+- [[CodeNowPlaying()]] - degree 17, connects to 9 communities
+- [[Terminal()]] - degree 16, connects to 7 communities
+- [[Mono()]] - degree 7, connects to 2 communities
+- [[Prompt()]] - degree 4, connects to 2 communities
+- [[partAt()]] - degree 3, connects to 2 communities

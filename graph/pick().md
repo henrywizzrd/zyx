@@ -1,20 +1,17 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 100"
-location: "L96"
+community: "Community 1"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_1
 ---
 
 # pick()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[sanitizePop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/Lens.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 73"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_73
 ---
 
 # Lens()
@@ -19,4 +19,4 @@ tags:
 - [[useGlassLayer()]] - `calls` [EXTRACTED]
 - [[useGlassScroll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_73

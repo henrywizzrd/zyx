@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 65
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Cell()_3]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_6]] - code - src/components/Reorderable.tsx
-- [[Props_7]] - code - src/components/ReorderableScrollView.tsx
-- [[Rect_1]] - code - src/components/gridLayout.ts
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[begin()]] - code - src/components/Reorderable.tsx
-- [[cell()_4]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_79]] - code - src/components/Reorderable.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()_4]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_4]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()_3]] - code - src/screens/FireplacePlayer.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_fonts_zyxcode_ttf]] - concept
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[release()_3]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,22 +44,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 59]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[Reorderable.tsx]] - degree 30, connects to 10 communities
-- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
-- [[Reorderable()]] - degree 18, connects to 6 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 5 communities
-- [[registerBenchScroll()]] - degree 5, connects to 2 communities
+- [[FireplaceNowPlaying()]] - degree 35, connects to 9 communities
+- [[fireByPull()]] - degree 4, connects to 3 communities
+- [[loadFonts()]] - degree 15, connects to 2 communities
+- [[PillowButton()]] - degree 3, connects to 2 communities
+- [[FACE()]] - degree 4, connects to 1 community

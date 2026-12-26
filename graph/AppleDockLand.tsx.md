@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_11
 ---
 
 # AppleDockLand.tsx
@@ -15,7 +15,7 @@ tags:
 - [[AM]] - `imports` [EXTRACTED]
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[AppleDockLand()]] - `contains` [EXTRACTED]
-- [[Cell()_5]] - `imports` [EXTRACTED]
+- [[Cell()_2]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DockGlyph()]] - `imports` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -24,12 +24,12 @@ tags:
 - [[LAND_COL]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[SNAP]] - `contains` [EXTRACTED]
+- [[SNAP_1]] - `contains` [EXTRACTED]
 - [[SQUISH_1]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
-- [[Tab_2]] - `contains` [EXTRACTED]
-- [[TabId]] - `imports` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tab_1]] - `contains` [EXTRACTED]
+- [[TabId_1]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ViewRef]] - `imports` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[hasLiquidGlass]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[landDockStrip()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[playerOrigin]] - `imports` [EXTRACTED]
 - [[playerProgress]] - `imports` [EXTRACTED]
 - [[prewarmPlayer()]] - `imports` [EXTRACTED]
@@ -54,10 +54,10 @@ tags:
 - [[requestSearchFocus()]] - `imports` [EXTRACTED]
 - [[searchFocus.ts]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_75]] - `contains` [EXTRACTED]
+- [[styles_13]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/Lens.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 31"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_31
 ---
 
 # PEAK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Lens.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_31

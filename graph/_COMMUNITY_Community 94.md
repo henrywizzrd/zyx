@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Attachment]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_11]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[authFetch()]] - code - src/backend/supabase.ts
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_11]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_30]] - code - src/data/presence.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,23 +35,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 41, connects to 12 communities
-- [[deletePost()]] - degree 8, connects to 3 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
-- [[Attachment]] - degree 5, connects to 2 communities
+- [[supabase.ts]] - degree 22, connects to 16 communities
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 157
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[014_donations.sql]] - code - supabase/014_donations.sql
+- [[donations_received_on_idx]] - code - supabase/014_donations.sql
+- [[public.donation_milestones]] - code - supabase/014_donations.sql
+- [[public.donations]] - code - supabase/014_donations.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_157
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 7]]
-
-## Top bridge nodes
-- [[squish()_1]] - degree 3, connects to 1 community

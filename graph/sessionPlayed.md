@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/recommend.ts"
 type: "code"
-community: "Community 31"
+community: "Community 26"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_26
 ---
 
 # sessionPlayed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[recommend.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_26

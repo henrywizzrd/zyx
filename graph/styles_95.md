@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/AboutStep.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L105"
+community: "Community 69"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_69
 ---
 
 # styles
 
 ## Connections
-- [[AboutStep.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,23 +1,23 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 24"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_24
 ---
 
 # Browse()
 
 ## Connections
 - [[NoSongs()]] - `calls` [EXTRACTED]
-- [[Rows()]] - `calls` [EXTRACTED]
+- [[Rows()_1]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_24

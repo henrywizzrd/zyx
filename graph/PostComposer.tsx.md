@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # PostComposer.tsx
@@ -30,8 +30,9 @@ tags:
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer()]] - `contains` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -50,7 +51,7 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[myTracks()]] - `contains` [EXTRACTED]
 - [[openComposer()]] - `contains` [EXTRACTED]
@@ -63,7 +64,7 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_17]] - `contains` [EXTRACTED]
+- [[styles_97]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[trackToAttach()]] - `contains` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -72,4 +73,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

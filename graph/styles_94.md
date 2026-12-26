@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 79"
-location: "L199"
+community: "Community 68"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_68
 ---
 
 # styles
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/backdrop.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 67"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_67
 ---
 
 # backdrop.tsx
@@ -38,4 +38,4 @@ tags:
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 10"
-location: "L36"
+community: "Community 28"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_28
 ---
 
 # state
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[bench.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_28

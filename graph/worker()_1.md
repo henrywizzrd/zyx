@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/downloads.ts"
+source_file: "src/music/spotifyImport.ts"
 type: "code"
 community: "Community 47"
-location: "L282"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # worker()
 
 ## Connections
-- [[download()]] - `calls` [EXTRACTED]
-- [[downloadAll()]] - `contains` [EXTRACTED]
-- [[emit()]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
+- [[matchAll()]] - `contains` [EXTRACTED]
+- [[report()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

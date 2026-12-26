@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 1"
-location: "L37"
+community: "Community 89"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_89
 ---
 
 # FollowRow
 
 ## Connections
-- [[CommunityInline()]] - `calls` [EXTRACTED]
+- [[FeedOptionsButton()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
 - [[FollowRow.tsx]] - `contains` [EXTRACTED]
@@ -21,7 +21,9 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
 - [[PersonPopup()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[PostsInline()]] - `calls` [EXTRACTED]
+- [[SwipeInvite()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WinBar()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]
@@ -32,11 +34,11 @@ tags:
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[openComposer()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_89

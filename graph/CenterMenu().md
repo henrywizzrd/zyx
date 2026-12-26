@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 29"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_29
 ---
 
 # CenterMenu()
@@ -25,7 +25,7 @@ tags:
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_29

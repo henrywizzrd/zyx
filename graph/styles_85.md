@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 7"
-location: "L228"
+community: "Community 51"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_51
 ---
 
 # styles
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
+- [[RecentCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_51

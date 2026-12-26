@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 119"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_119
 ---
 
 # ringOf()
@@ -16,4 +16,4 @@ tags:
 - [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 - [[pointAt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_119

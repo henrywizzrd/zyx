@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_2
 ---
 
 # InlineComments.tsx
@@ -22,8 +22,9 @@ tags:
 - [[MONO]] - `imports` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -31,13 +32,13 @@ tags:
 - [[ThreadComment]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
 - [[addReply()]] - `imports` [EXTRACTED]
-- [[cache]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[emitPostPatch()]] - `imports` [EXTRACTED]
 - [[fetchCommentTree()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -47,10 +48,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_12]] - `contains` [EXTRACTED]
+- [[styles_38]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_2

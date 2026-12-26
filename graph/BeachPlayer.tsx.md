@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_0
 ---
 
 # BeachPlayer.tsx
@@ -22,7 +22,7 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_7]] - `contains` [EXTRACTED]
+- [[Row()]] - `contains` [EXTRACTED]
 - [[SURGE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
@@ -31,11 +31,11 @@ tags:
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Star()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Word()_1]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[Word()]] - `contains` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
 - [[buildBeach()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
@@ -53,11 +53,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[rgb()_1]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_43]] - `contains` [EXTRACTED]
+- [[styles]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -74,4 +74,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useVoiceOn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_0

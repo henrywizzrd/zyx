@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 14"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_14
 ---
 
 # LibraryScreen()
@@ -29,7 +29,7 @@ tags:
 - [[LAND_LEFT()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 - [[PathBar()]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[RepostIcon()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
@@ -60,12 +60,12 @@ tags:
 - [[inWindow()]] - `contains` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()_2]] - `calls` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_6]] - `contains` [EXTRACTED]
+- [[open()_3]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -110,6 +110,6 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[viewIcon()]] - `contains` [EXTRACTED]
-- [[withAlpha()_1]] - `calls` [EXTRACTED]
+- [[withAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_14

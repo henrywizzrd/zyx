@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 18"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_18
 ---
 
 # EditProfileScreen()
@@ -20,17 +20,17 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[cleanTag()]] - `calls` [EXTRACTED]
 - [[cleanUsername()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
+- [[pick()_9]] - `contains` [EXTRACTED]
 - [[releasePortrait()]] - `calls` [EXTRACTED]
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
-- [[save()_1]] - `contains` [EXTRACTED]
+- [[save()_3]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wearBorder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_18

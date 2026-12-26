@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SearchLayoutScreen.tsx"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 18"
+community: "Community 109"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_109
 ---
 
 # set()
 
 ## Connections
-- [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_109

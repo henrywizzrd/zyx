@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchFocus.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 24"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_24
 ---
 
 # SearchFocus()
@@ -17,7 +17,7 @@ tags:
 - [[SearchFocus.tsx]] - `contains` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[getTopArtists()]] - `calls` [EXTRACTED]
 - [[loadTrending()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 96"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_96
 ---
 
 # post()
@@ -15,4 +15,4 @@ tags:
 - [[PostComposer()]] - `contains` [EXTRACTED]
 - [[createPost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_96

@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
+- [[DirCache]] - code - scripts/ci/player-cache.mjs
+- [[cache_1]] - code - scripts/ci/player-cache.mjs
+- [[dir]] - code - scripts/ci/player-cache.mjs
+- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
+- [[ref_node_fs]] - concept
+- [[ref_node_module]] - concept
+- [[ref_node_path]] - concept
+- [[ref_youtubei_js]] - concept
+- [[require]] - code - scripts/ci/player-cache.mjs
+- [[t0]] - code - scripts/ci/player-cache.mjs
+- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
+- [[written]] - code - scripts/ci/player-cache.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[ref_youtubei_js]] - degree 3, connects to 2 communities

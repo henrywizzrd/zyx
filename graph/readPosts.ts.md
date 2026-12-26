@@ -17,10 +17,10 @@ tags:
 - [[isPostRead()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[load()_3]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[markPostRead()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
-- [[subs_4]] - `contains` [EXTRACTED]
+- [[subs_2]] - `contains` [EXTRACTED]
 - [[usePostRead()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

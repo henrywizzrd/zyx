@@ -1,21 +1,22 @@
 ---
-source_file: "src/player/fxEngine.ts"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 32"
-location: "L1821"
+community: "Community 13"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_13
 ---
 
 # hold()
 
 ## Connections
-- [[endHold()]] - `calls` [EXTRACTED]
-- [[engineOn()]] - `calls` [EXTRACTED]
-- [[fxEngine.ts]] - `contains` [EXTRACTED]
-- [[fxTick()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[dot-loading()]] - `calls` [INFERRED]
+- [[dot-pause()_1]] - `calls` [INFERRED]
+- [[dot-playing()]] - `calls` [INFERRED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_13

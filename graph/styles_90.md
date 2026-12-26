@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 71"
-location: "L29"
+community: "Community 63"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_63
 ---
 
 # styles
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_63

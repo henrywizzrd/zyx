@@ -1,24 +1,21 @@
 ---
-source_file: "src/components/SpaceLyrics.tsx"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 96"
-location: "L70"
+community: "Community 72"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_72
 ---
 
 # build()
 
 ## Connections
-- [[SpaceLyrics()]] - `calls` [EXTRACTED]
-- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
-- [[rx()]] - `calls` [EXTRACTED]
-- [[ry()]] - `calls` [EXTRACTED]
-- [[rz()]] - `calls` [EXTRACTED]
-- [[tr()]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hsl()_2]] - `calls` [EXTRACTED]
+- [[rgba()]] - `calls` [EXTRACTED]
+- [[updateCoverTint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 65"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_48
 ---
 
 # Reorderable.tsx
@@ -21,7 +21,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MOVE_SPRING]] - `contains` [EXTRACTED]
 - [[Placeholders]] - `contains` [EXTRACTED]
-- [[Props_6]] - `contains` [EXTRACTED]
+- [[Props_5]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Reorderable()]] - `contains` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
@@ -38,9 +38,9 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[slotIndexAt()]] - `imports` [EXTRACTED]
-- [[styles_79]] - `contains` [EXTRACTED]
+- [[styles_83]] - `contains` [EXTRACTED]
 - [[useReorderContext()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_48

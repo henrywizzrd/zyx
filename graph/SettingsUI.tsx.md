@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_2
 ---
 
 # SettingsUI.tsx
@@ -18,6 +18,7 @@ tags:
 - [[Chevron()]] - `contains` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
+- [[FeedHistoryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `contains` [EXTRACTED]
@@ -31,21 +32,21 @@ tags:
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_5]] - `contains` [EXTRACTED]
+- [[Row()_3]] - `contains` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchSongsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_1]] - `contains` [EXTRACTED]
+- [[Seg()]] - `contains` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatementScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_1]] - `contains` [EXTRACTED]
+- [[Toggle()_4]] - `contains` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
 - [[WinBar()]] - `imports` [EXTRACTED]
@@ -61,7 +62,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_31]] - `contains` [EXTRACTED]
+- [[styles_54]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_2

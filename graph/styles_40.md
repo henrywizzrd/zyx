@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 26"
-location: "L48"
+community: "Community 2"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_2

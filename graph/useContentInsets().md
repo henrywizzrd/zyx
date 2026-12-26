@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 19"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_19
 ---
 
 # useContentInsets()
@@ -32,6 +32,8 @@ tags:
 - [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
+- [[FeedHistoryScreen()]] - `calls` [EXTRACTED]
+- [[FeedHistoryScreen.tsx]] - `imports` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
 - [[FloatingDock.tsx]] - `contains` [EXTRACTED]
@@ -81,6 +83,7 @@ tags:
 - [[StickyButton.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
+- [[SwipeInline()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UpdatesScreen()]] - `calls` [EXTRACTED]
@@ -90,4 +93,4 @@ tags:
 - [[contentInsets()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_19

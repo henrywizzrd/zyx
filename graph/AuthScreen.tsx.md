@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_34
 ---
 
 # AuthScreen.tsx
@@ -27,7 +27,7 @@ tags:
 - [[ResetStart]] - `imports` [EXTRACTED]
 - [[Step_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -51,11 +51,11 @@ tags:
 - [[signInEmail()]] - `imports` [EXTRACTED]
 - [[signInWithGoogle()]] - `imports` [EXTRACTED]
 - [[signUp()]] - `imports` [EXTRACTED]
-- [[styles_47]] - `contains` [EXTRACTED]
+- [[styles_77]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 - [[usernameExists()]] - `imports` [EXTRACTED]
 - [[verifyCode()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_34

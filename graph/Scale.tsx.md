@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_2
 ---
 
 # Scale.tsx
@@ -15,7 +15,7 @@ tags:
 - [[DeckLook]] - `imports` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
-- [[Marks_1]] - `contains` [EXTRACTED]
+- [[Marks]] - `contains` [EXTRACTED]
 - [[Piece]] - `contains` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
 - [[ScaleSpec]] - `contains` [EXTRACTED]
@@ -32,6 +32,6 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_57]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_2

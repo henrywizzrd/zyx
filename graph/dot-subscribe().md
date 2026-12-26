@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/PlayerProvider.tsx"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 31"
-location: "L137"
+community: "Community 13"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_13
 ---
 
 # .subscribe()
 
 ## Connections
-- [[Store]] - `method` [EXTRACTED]
+- [[makeFeedAudio()]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_13

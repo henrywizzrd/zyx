@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 116
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[HOOK]] - code - scripts/test/code-player.test.js
+- [[VERSE]] - code - scripts/test/code-player.test.js
+- [[assert_1]] - code - scripts/test/code-player.test.js
+- [[code-player.test.js]] - code - scripts/test/code-player.test.js
+- [[fs_1]] - code - scripts/test/code-player.test.js
+- [[mod_1]] - code - scripts/test/code-player.test.js
+- [[path_2]] - code - scripts/test/code-player.test.js
+- [[show()]] - code - scripts/test/code-player.test.js
+- [[song()]] - code - scripts/test/code-player.test.js
+- [[src_2]] - code - scripts/test/code-player.test.js
+- [[test_1]] - code - scripts/test/code-player.test.js
+- [[ts_1]] - code - scripts/test/code-player.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[code-player.test.js]] - degree 16, connects to 5 communities

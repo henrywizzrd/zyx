@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_2
 ---
 
 # PopKit.tsx
@@ -37,7 +37,7 @@ tags:
 - [[Modal()]] - `imports` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `contains` [EXTRACTED]
+- [[PopButton()_1]] - `contains` [EXTRACTED]
 - [[PopCard()]] - `contains` [EXTRACTED]
 - [[PopInput()]] - `contains` [EXTRACTED]
 - [[PopupHeader()]] - `contains` [EXTRACTED]
@@ -48,14 +48,14 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapHaptic]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
-- [[alpha()_1]] - `contains` [EXTRACTED]
+- [[alpha()]] - `contains` [EXTRACTED]
 - [[canCopy()]] - `contains` [EXTRACTED]
 - [[colorFor()]] - `contains` [EXTRACTED]
 - [[copyText()]] - `contains` [EXTRACTED]
@@ -71,8 +71,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_23]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_2

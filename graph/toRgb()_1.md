@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 52"
+community: "Community 72"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_72
 ---
 
 # toRgb()
@@ -15,4 +15,4 @@ tags:
 - [[toonCover.ts]] - `contains` [EXTRACTED]
 - [[toonFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_72

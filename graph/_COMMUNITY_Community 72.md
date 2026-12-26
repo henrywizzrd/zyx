@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 72
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_1]] - code - src/components/AvatarFrame.tsx
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[TOON_LIKED]] - code - src/theme/toonCover.ts
+- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
+- [[ToonFace]] - code - src/theme/toonCover.ts
+- [[build()_3]] - code - src/theme/coverTint.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[f()_7]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[hex()_2]] - code - src/theme/coverTint.ts
+- [[hex()_3]] - code - src/theme/toonCover.ts
+- [[hsl()_2]] - code - src/theme/coverTint.ts
+- [[jobs_1]] - code - src/theme/toonCover.ts
+- [[known()_1]] - code - src/theme/toonCover.ts
+- [[line_2]] - code - src/theme/toonCover.ts
+- [[lum()_3]] - code - src/theme/toonCover.ts
+- [[mem_3]] - code - src/theme/toonCover.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[read()_3]] - code - src/theme/toonCover.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_24]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_2]] - code - src/theme/coverTint.ts
+- [[toRgb()_1]] - code - src/theme/toonCover.ts
+- [[toonCover.ts]] - code - src/theme/toonCover.ts
+- [[toonFace()]] - code - src/theme/toonCover.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +43,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
-- [[FrameId]] - degree 5, connects to 4 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[coverTint.ts]] - degree 26, connects to 7 communities
+- [[toonCover.ts]] - degree 24, connects to 7 communities
+- [[thumbCandidates()]] - degree 12, connects to 6 communities
+- [[read()_3]] - degree 7, connects to 3 communities
+- [[updateCoverTint()]] - degree 6, connects to 2 communities

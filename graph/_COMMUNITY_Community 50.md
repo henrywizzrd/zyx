@@ -1,49 +1,48 @@
 ---
 type: community
-members: 36
+members: 35
 ---
 
 # Community 50
 
-**Members:** 36 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/004_community.sql
-- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexMood]] - code - src/data/alex.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[EYES_1]] - code - src/components/AlexFlat.tsx
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()_5]] - code - src/components/AlexFlat.tsx
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
+- [[run()_2]] - code - src/components/Alex.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[subs_16]] - code - src/data/alexEyes.ts
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +52,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 149]]
-- 7 edges to [[_COMMUNITY_Community 116]]
-- 6 edges to [[_COMMUNITY_Community 117]]
-- 6 edges to [[_COMMUNITY_Community 121]]
-- 6 edges to [[_COMMUNITY_Community 35]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 5 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
+- [[Alex.tsx]] - degree 34, connects to 8 communities
+- [[alexEyes.ts]] - degree 17, connects to 6 communities
+- [[fxClock.ts]] - degree 10, connects to 6 communities
+- [[AlexFlat.tsx]] - degree 23, connects to 4 communities
+- [[useAlexLook()]] - degree 7, connects to 3 communities

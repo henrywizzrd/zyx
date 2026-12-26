@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 112
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_2]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
+- [[Ctx]] - code - src/theme/ThemeTransition.tsx
+- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
+- [[Point_1]] - code - src/theme/ThemeTransition.tsx
+- [[Shot]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
+- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
+- [[TransitionContext_1]] - code - src/theme/ThemeTransition.tsx
+- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
+- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
+- [[ref_react_native_view_shot]] - concept
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[useLiquidEpochIf()]] - degree 3, connects to 1 community
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[ThemeTransition.tsx]] - degree 20, connects to 6 communities
+- [[ThemeTransition()]] - degree 8, connects to 4 communities
+- [[loadSkiaImage()]] - degree 4, connects to 2 communities
+- [[useThemeTransition()]] - degree 3, connects to 2 communities
+- [[ThemeEffect]] - degree 2, connects to 1 community

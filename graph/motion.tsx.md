@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_54
 ---
 
 # motion.tsx
@@ -19,7 +19,7 @@ tags:
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
-- [[Who]] - `contains` [EXTRACTED]
+- [[Who_1]] - `contains` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[fxClock.ts]] - `imports_from` [EXTRACTED]
 - [[on]] - `contains` [EXTRACTED]
@@ -29,11 +29,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[runLoop()]] - `contains` [EXTRACTED]
 - [[setSliding()]] - `contains` [EXTRACTED]
-- [[subs_15]] - `contains` [EXTRACTED]
-- [[subscribe()_5]] - `contains` [EXTRACTED]
+- [[subs_19]] - `contains` [EXTRACTED]
+- [[subscribe()_4]] - `contains` [EXTRACTED]
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 - [[usePageSliding()]] - `contains` [EXTRACTED]
 - [[useSliding()]] - `contains` [EXTRACTED]
 - [[useStill()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_54

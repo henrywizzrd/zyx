@@ -17,7 +17,7 @@ tags:
 - [[LibCell()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonTile()]] - `calls` [EXTRACTED]
 - [[dotSunk()]] - `calls` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[popRow()]] - `calls` [EXTRACTED]
 - [[shortSubOf()]] - `calls` [EXTRACTED]
 - [[subtitleOf()]] - `calls` [EXTRACTED]
-- [[tap()_1]] - `contains` [EXTRACTED]
+- [[tap()_2]] - `contains` [EXTRACTED]
 - [[titleOf()]] - `calls` [EXTRACTED]
 - [[whenPlayed()]] - `calls` [EXTRACTED]
 

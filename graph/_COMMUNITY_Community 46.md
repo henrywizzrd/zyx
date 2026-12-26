@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 46
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-run()]] - code - src/components/CenterMenu.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[Sheet()_2]] - code - src/components/GlassWarning.tsx
-- [[Tick()_1]] - code - src/components/kit/Popup.tsx
-- [[back()]] - code - src/components/QrSheet.tsx
-- [[close()_4]] - code - src/components/kit/Popup.tsx
-- [[copy()_1]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()]] - code - src/components/kit/Popup.tsx
-- [[fold()_1]] - code - src/components/CountryPicker.tsx
-- [[gone()_1]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()_3]] - code - src/components/GlassWarning.tsx
-- [[ref_react_native_qrcode_svg]] - concept
-- [[set()_4]] - code - src/components/QrSheet.tsx
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[share()]] - code - src/components/QrSheet.tsx
-- [[styles_60]] - code - src/components/CountryPicker.tsx
-- [[subs_16]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[useOpen()]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[CAPACITY]] - code - src/data/collection.ts
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_2]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[getCollection()]] - code - src/data/collection.ts
+- [[h()]] - code - src/components/haptics.ts
+- [[haptic()]] - code - src/components/Tap.tsx
+- [[hapticPress()]] - code - src/components/haptics.ts
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[landDockStrip()]] - code - src/components/layout.ts
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()_1]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_1]] - code - src/data/collection.ts
+- [[songOf()_1]] - code - src/data/collection.ts
+- [[styles_82]] - code - src/screens/MyCollectionScreen.tsx
+- [[subs_15]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
+- [[trackOf()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,44 +54,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 68]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 109]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 21 edges to [[_COMMUNITY_Community 61]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[QrSheet.tsx]] - degree 41, connects to 18 communities
-- [[PopupSheet()]] - degree 28, connects to 11 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 11 communities
-- [[PopButtons()]] - degree 23, connects to 10 communities
-- [[usePopLook()]] - degree 21, connects to 8 communities
+- [[MyCollectionScreen.tsx]] - degree 83, connects to 26 communities
+- [[hapticTick()]] - degree 49, connects to 20 communities
+- [[hapticSnap()]] - degree 25, connects to 12 communities
+- [[MyCollectionScreen()]] - degree 30, connects to 11 communities
+- [[collection.ts]] - degree 36, connects to 7 communities

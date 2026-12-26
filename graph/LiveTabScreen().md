@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 142"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_142
 ---
 
 # LiveTabScreen()
@@ -16,20 +16,20 @@ tags:
 - [[ClosedSign()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
-- [[Pulse()_2]] - `calls` [EXTRACTED]
+- [[Pulse()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WinBar()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]
 - [[askCode()]] - `contains` [EXTRACTED]
-- [[card()_2]] - `contains` [EXTRACTED]
+- [[card()_4]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[goLive()]] - `contains` [EXTRACTED]
+- [[goLive()_1]] - `contains` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[join()]] - `contains` [EXTRACTED]
 - [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[open()_12]] - `contains` [EXTRACTED]
+- [[open()_2]] - `contains` [EXTRACTED]
 - [[refresh()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useActiveRoom()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_142

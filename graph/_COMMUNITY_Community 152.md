@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 152
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[cut()]] - code - src/components/codePlayer/write.ts
+- [[field()]] - code - src/components/codePlayer/write.ts
+- [[row()_1]] - code - src/components/codePlayer/write.ts
+- [[writeInfo()]] - code - src/components/codePlayer/write.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community
+- [[writeInfo()]] - degree 7, connects to 3 communities
+- [[row()_1]] - degree 3, connects to 1 community

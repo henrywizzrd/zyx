@@ -1,18 +1,21 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 17"
-location: "L995"
+community: "Community 0"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # controls()
 
 ## Connections
-- [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
-- [[controlRow()]] - `calls` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `contains` [EXTRACTED]
+- [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
+- [[SkipGlyph()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_0

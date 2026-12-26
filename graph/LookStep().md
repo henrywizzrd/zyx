@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 12"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_12
 ---
 
 # LookStep()
@@ -19,11 +19,11 @@ tags:
 - [[LookStep.tsx]] - `contains` [EXTRACTED]
 - [[Onboarding()]] - `calls` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
-- [[Preview()_1]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
+- [[Preview()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[seg()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_12

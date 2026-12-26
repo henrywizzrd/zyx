@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 83"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_28
 ---
 
 # vinylFlags.ts
@@ -29,7 +29,7 @@ tags:
 - [[resetVinylFlags()]] - `contains` [EXTRACTED]
 - [[safeGet()_1]] - `contains` [EXTRACTED]
 - [[setVinylFlag()]] - `contains` [EXTRACTED]
-- [[subs_30]] - `contains` [EXTRACTED]
+- [[subs_8]] - `contains` [EXTRACTED]
 - [[useVinylFlags()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_28

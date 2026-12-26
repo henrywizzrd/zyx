@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 13"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_5
 ---
 
 # fxEngine.ts
@@ -66,7 +66,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -76,6 +76,8 @@ tags:
 - [[cancelDip()]] - `contains` [EXTRACTED]
 - [[catchUp()]] - `contains` [EXTRACTED]
 - [[chainKey()]] - `contains` [EXTRACTED]
+- [[clockRuns()]] - `contains` [EXTRACTED]
+- [[clockWas]] - `contains` [EXTRACTED]
 - [[context()]] - `contains` [EXTRACTED]
 - [[crossfadeSource()]] - `contains` [EXTRACTED]
 - [[decodes()]] - `contains` [EXTRACTED]
@@ -99,7 +101,7 @@ tags:
 - [[flushLog()]] - `imports` [EXTRACTED]
 - [[forceVoice()]] - `contains` [EXTRACTED]
 - [[forced]] - `contains` [EXTRACTED]
-- [[fs()]] - `contains` [EXTRACTED]
+- [[fs()_3]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
@@ -117,7 +119,7 @@ tags:
 - [[hearRegister()]] - `imports` [EXTRACTED]
 - [[heard()]] - `contains` [EXTRACTED]
 - [[heardBy]] - `contains` [EXTRACTED]
-- [[hold()_1]] - `contains` [EXTRACTED]
+- [[hold()_2]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
@@ -188,7 +190,7 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[useVoice()]] - `contains` [EXTRACTED]
 - [[useVoiceOn()]] - `contains` [EXTRACTED]
-- [[voice]] - `contains` [EXTRACTED]
+- [[voice_1]] - `contains` [EXTRACTED]
 - [[voiceListeners]] - `contains` [EXTRACTED]
 - [[voiceRegister.ts]] - `imports_from` [EXTRACTED]
 - [[voiceSnap]] - `contains` [EXTRACTED]
@@ -196,4 +198,4 @@ tags:
 - [[voiceTold()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_5

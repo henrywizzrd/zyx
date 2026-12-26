@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 47
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_2]] - code - src/data/downloads.ts
-- [[fs()_3]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_4]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()_1]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hex()]] - code - src/music/spotifyImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[norm()_2]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[report()_2]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()_2]] - code - src/music/spotifyImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
+- [[worker()_1]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,29 +54,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 25]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 13 edges to [[_COMMUNITY_Community 55]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 57, connects to 15 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[known()]] - degree 10, connects to 3 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[setOnlyDownloaded()]] - degree 6, connects to 3 communities
+- [[spotifyImport.ts]] - degree 52, connects to 10 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 2 communities
+- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
+- [[score()_2]] - degree 7, connects to 2 communities
+- [[clientToken()]] - degree 6, connects to 2 communities

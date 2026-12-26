@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_69
 ---
 
 # SettingsScreen.tsx
@@ -35,11 +35,11 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SERVER_USD]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_1]] - `imports` [EXTRACTED]
+- [[Seg()]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -50,7 +50,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_1]] - `imports` [EXTRACTED]
+- [[Toggle()_4]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
 - [[appUpdate.ts]] - `imports_from` [EXTRACTED]
 - [[askInstaller()]] - `imports` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[installerName()]] - `imports` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[presence.ts]] - `imports_from` [EXTRACTED]
@@ -89,7 +89,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_41]] - `contains` [EXTRACTED]
+- [[styles_95]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -117,4 +117,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_69

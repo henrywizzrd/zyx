@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/Glass.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 106"
-location: "L11"
+community: "Community 0"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_0
 ---
 
 # MaskedView
 
 ## Connections
-- [[ArtSlab()]] - `calls` [EXTRACTED]
-- [[Glass.tsx]] - `contains` [EXTRACTED]
+- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_0

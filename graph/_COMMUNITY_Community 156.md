@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[014_donations.sql]] - code - supabase/014_donations.sql
-- [[donations_received_on_idx]] - code - supabase/014_donations.sql
-- [[public.donation_milestones]] - code - supabase/014_donations.sql
-- [[public.donations]] - code - supabase/014_donations.sql
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_77
 ---
 
 # Nav.tsx
@@ -18,7 +18,7 @@ tags:
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[ArtistPage]] - `contains` [EXTRACTED]
+- [[ArtistPage_1]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionPage]] - `contains` [EXTRACTED]
@@ -65,12 +65,14 @@ tags:
 - [[StackContext]] - `contains` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[UserPage]] - `contains` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
 - [[useNav()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,21 +1,19 @@
 ---
-source_file: "src/data/backup.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 55"
-location: "L67"
+community: "Community 32"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_32
 ---
 
 # schedule()
 
 ## Connections
-- [[backup.ts]] - `contains` [EXTRACTED]
-- [[markBackupDirty()]] - `calls` [EXTRACTED]
-- [[quietFor()]] - `calls` [EXTRACTED]
-- [[startBackup()]] - `calls` [EXTRACTED]
-- [[upload()]] - `calls` [EXTRACTED]
+- [[isOnline()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[set()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/GenreScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 84"
-location: "L164"
+community: "Community 9"
+location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_9

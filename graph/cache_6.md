@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/effects/shaders.ts"
+source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 74"
-location: "L138"
+community: "Community 44"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_44
 ---
 
 # cache
 
 ## Connections
-- [[shaders.ts]] - `contains` [EXTRACTED]
+- [[grayCover.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_14
 ---
 
 # LibraryScreen.tsx
@@ -32,7 +32,7 @@ tags:
 - [[Entry_1]] - `contains` [EXTRACTED]
 - [[FOLDER_COLORS]] - `contains` [EXTRACTED]
 - [[FeedIcon()]] - `imports` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[Filter]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack()]] - `imports` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
@@ -48,11 +48,11 @@ tags:
 - [[Image()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
-- [[Item_3]] - `contains` [EXTRACTED]
+- [[Item_2]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KindButtons()]] - `imports` [EXTRACTED]
 - [[LAND_LEFT()]] - `contains` [EXTRACTED]
-- [[LAYOUT_ICON_1]] - `contains` [EXTRACTED]
+- [[LAYOUT_ICON]] - `contains` [EXTRACTED]
 - [[LAYOUT_ORDER]] - `contains` [EXTRACTED]
 - [[LibCell()]] - `imports` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
@@ -64,16 +64,16 @@ tags:
 - [[LibraryWindow()]] - `imports` [EXTRACTED]
 - [[LibraryWins.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_6]] - `contains` [EXTRACTED]
+- [[MaskedView_3]] - `contains` [EXTRACTED]
 - [[NEW_ITEM]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PLANE_D]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PathBar()]] - `imports` [EXTRACTED]
 - [[PickedImage]] - `imports` [EXTRACTED]
-- [[Piece()_1]] - `imports` [EXTRACTED]
+- [[Piece()]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()]] - `imports` [EXTRACTED]
+- [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -95,14 +95,14 @@ tags:
 - [[SegmentSwitch()]] - `imports` [EXTRACTED]
 - [[SheetAction]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
-- [[Sort]] - `contains` [EXTRACTED]
+- [[Sort_1]] - `contains` [EXTRACTED]
 - [[Stretchy.tsx]] - `imports_from` [EXTRACTED]
 - [[StretchyBg()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_GAP]] - `imports` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -153,8 +153,8 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
-- [[lum()_1]] - `contains` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[lum()_2]] - `contains` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `imports` [EXTRACTED]
 - [[openMyQr()]] - `imports` [EXTRACTED]
@@ -188,7 +188,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_23]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -213,6 +213,6 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
 - [[whenPlayed()]] - `imports` [EXTRACTED]
-- [[withAlpha()_1]] - `contains` [EXTRACTED]
+- [[withAlpha()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_14

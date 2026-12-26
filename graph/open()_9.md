@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L785"
+community: "Community 36"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_36
 ---
 
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[SupportScreen()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_36

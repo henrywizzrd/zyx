@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 121
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +28,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 116]]
+- 13 edges to [[_COMMUNITY_Community 58]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[RoomSync.tsx]] - degree 18, connects to 8 communities
+- [[useActiveRoom()]] - degree 14, connects to 7 communities
+- [[playClock]] - degree 8, connects to 7 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 4 communities
+- [[useRoom()]] - degree 7, connects to 3 communities

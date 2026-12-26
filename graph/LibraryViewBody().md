@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 108"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_108
 ---
 
 # LibraryViewBody()
 
 ## Connections
-- [[Cell()_1]] - `calls` [EXTRACTED]
+- [[Cell()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryView.tsx]] - `contains` [EXTRACTED]
 - [[PopSwitch()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[place()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_108

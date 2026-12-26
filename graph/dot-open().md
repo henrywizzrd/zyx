@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/HomeWins.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 4"
-location: "L14"
+community: "Community 3"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_3
 ---
 
 # .open()
 
 ## Connections
-- [[DeskItem]] - `method` [EXTRACTED]
+- [[PlEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,8 +1,11 @@
 # Progress
 
-## Where it stands (2026-12-26, 23:30)
+## Where it stands (2026-12-27, 00:05)
 
 - `a7d71427` (in-app Lab update, no build): theme **Code** and **Voice**. Tried by the owner on an iPhone 16 Pro Max (UI about 118 of 120 fps). The owner has not asked for a v1.5.1 release; work stays on Lab.
+- `629e28ad` (in-app Lab update, no build), not tried on a phone yet:
+  - Feed as a pile of cards, next to the list. `src/components/feed/SwipeFeed.tsx` (pile, notice, options, comments popup), `src/data/feedSwipe.ts` (prefs, seen posts, history, the pile's pages, the song a post plays), `src/music/feedAudio.ts` (who plays and who waits; tested in `scripts/test/feed-audio.test.js`), `src/components/feed/feedSound.tsx` (joins it to the player, tabs, pages; mounted once in `App.tsx`), `src/screens/FeedHistoryScreen.tsx` (page `feedHistory`). Seen posts and history stay on the phone, per account, in the `kv` table (`feed:seen:*`, `feed:history:*`, `feed:prefs`). No server change.
+  - Audio engine: after a pause from outside iOS can leave the library's engine stopped while the context still says "running", so the effects and Voice were silent (owner's log, 23:26). `clockRuns()` in `src/player/fxEngine.ts` watches the context's clock, gives the sound back to the main player and restarts the engine; `resume()` is also asked for at every play after a pause.
 - `dc82c2f8` (in-app Lab update, no build): the Code map no longer stops for a song that is loading, resumes at full speed when the player closes, and keeps drifting while a page scrolls on iPhone (Android still rests for a scroll, now eased). With no song playing it stands still, as decided. New log lines `Code background: moving / resting, <why>`. The dock of Code uses the app's own icons. Checked with tsc, both exports and the web preview; the new version is not tried on a phone.
 - v1.5.0 is public since 2026-12-24 (three files). `main` is at `f2210548`.
 - `lab` is at `49036f21` (version 1.5.1; the code is that of `7e4036a9`): all of v1.5.0 plus the work for v1.5.1 (see the log). Lab build: run 51686754523, Android and iOS. It needs that build: a new native module (`expo-intent-launcher`), the permission to install packages, and the audio library patch of `dd78de5d`.

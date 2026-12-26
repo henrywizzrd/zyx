@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/ReactIcons.tsx"
+source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 86"
-location: "L22"
+community: "Community 60"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_60
 ---
 
 # strip()
 
 ## Connections
-- [[ReactIcons.tsx]] - `contains` [EXTRACTED]
-- [[reactionFromEmoji()]] - `calls` [EXTRACTED]
+- [[CodeStage.tsx]] - `contains` [EXTRACTED]
+- [[Scene()]] - `calls` [EXTRACTED]
+- [[drawTokens()]] - `calls` [EXTRACTED]
+- [[picture()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_60

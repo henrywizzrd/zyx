@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 53"
+community: "Community 67"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_67
 ---
 
 # smokeUniformColors()
@@ -16,8 +16,8 @@ tags:
 - [[GlassBackdropProvider()]] - `calls` [EXTRACTED]
 - [[SmokeSky()]] - `calls` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[draw()_2]] - `calls` [EXTRACTED]
 - [[hexToRgb01()]] - `calls` [EXTRACTED]
 - [[smokeTones.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_67

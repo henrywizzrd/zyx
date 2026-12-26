@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 82"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_82
 ---
 
 # useScreenSize()
@@ -44,6 +44,8 @@ tags:
 - [[Globe.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
+- [[HomeList()]] - `calls` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LeafCanvas()]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports` [EXTRACTED]
@@ -78,7 +80,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[SmokeSky()]] - `calls` [EXTRACTED]
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[StarryDrift()]] - `calls` [EXTRACTED]
@@ -86,6 +88,7 @@ tags:
 - [[SvgScene()]] - `calls` [EXTRACTED]
 - [[SwipeBack()]] - `calls` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
+- [[SwipeInline()]] - `calls` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
@@ -99,4 +102,4 @@ tags:
 - [[componentslayout.ts]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_82

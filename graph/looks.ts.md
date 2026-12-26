@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/looks.ts"
 type: "code"
-community: "Community 18"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_1
 ---
 
 # looks.ts
@@ -25,4 +25,4 @@ tags:
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/gridLayout.ts"
 type: "code"
-community: "Community 65"
+community: "Community 48"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_48
 ---
 
 # Geometry
@@ -15,4 +15,4 @@ tags:
 - [[Reorderable.tsx]] - `imports` [EXTRACTED]
 - [[gridLayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_48

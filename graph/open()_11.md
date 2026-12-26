@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 67"
-location: "L159"
+community: "Community 44"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_44
 ---
 
 # open()
 
 ## Connections
-- [[RoomsPanel()]] - `contains` [EXTRACTED]
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[joinRoomByCode()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_44

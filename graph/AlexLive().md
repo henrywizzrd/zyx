@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 111"
+community: "Community 50"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_50
 ---
 
 # AlexLive()
@@ -18,8 +18,8 @@ tags:
 - [[alexLayers()]] - `calls` [EXTRACTED]
 - [[effectiveLook()]] - `calls` [EXTRACTED]
 - [[newEyes()]] - `contains` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[useAlexLook()]] - `calls` [EXTRACTED]
 - [[useAlexReaction()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_50

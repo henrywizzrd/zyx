@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 130
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[bar()_1]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_1]] - code - src/components/deck/look.ts
-- [[hsl()]] - code - src/components/deck/look.ts
-- [[hueOf()]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
+- [[browse()]] - code - src/music/ytmusic.ts
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +26,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 8 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 22, connects to 11 communities
-- [[deckLook()]] - degree 10, connects to 2 communities
+- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 8 communities
+- [[browse()]] - degree 6, connects to 4 communities
+- [[getAudioOnce()]] - degree 7, connects to 3 communities
+- [[getAudio()]] - degree 5, connects to 3 communities
+- [[withTimeout()]] - degree 5, connects to 2 communities

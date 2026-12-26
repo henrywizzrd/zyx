@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 33"
+community: "Community 34"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_34
 ---
 
 # PASSWORD_MIN
@@ -15,4 +15,4 @@ tags:
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_34

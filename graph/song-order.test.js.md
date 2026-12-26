@@ -1,19 +1,19 @@
 ---
 source_file: "scripts/test/song-order.test.js"
 type: "code"
-community: "Community 126"
+community: "Community 120"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_120
 ---
 
 # song-order.test.js
 
 ## Connections
 - [[assert_3]] - `contains` [EXTRACTED]
-- [[fs_7]] - `contains` [EXTRACTED]
+- [[fs_3]] - `contains` [EXTRACTED]
 - [[list]] - `contains` [EXTRACTED]
 - [[mod_3]] - `contains` [EXTRACTED]
 - [[names()]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_3]] - `contains` [EXTRACTED]
 - [[ts_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_120

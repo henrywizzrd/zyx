@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/components/AppGateLock.tsx"
 type: "code"
-community: "Community 85"
-location: "L339"
+community: "Community 9"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_9

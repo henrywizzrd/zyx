@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchLayoutScreen.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 19"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_19
 ---
 
 # SearchLayoutScreen()
@@ -16,16 +16,16 @@ tags:
 - [[Group()]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
 - [[SearchArt]] - `calls` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `contains` [EXTRACTED]
-- [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[StickyButton()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Toggle()_1]] - `calls` [EXTRACTED]
+- [[Toggle()_4]] - `calls` [EXTRACTED]
 - [[getSearchLayout()]] - `indirect_call` [INFERRED]
 - [[sameLayout()]] - `calls` [EXTRACTED]
-- [[set()_1]] - `contains` [EXTRACTED]
+- [[set()_2]] - `contains` [EXTRACTED]
 - [[setSearchLayout()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_19

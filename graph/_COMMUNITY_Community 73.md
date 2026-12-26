@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 73
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[Edge]] - code - src/theme/types.ts
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Rect_2]] - code - src/components/layout.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[componentslayout.ts]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[out()]] - code - src/components/layout.ts
-- [[place()_2]] - code - src/components/layout.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()_2]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_25]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,26 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 106]]
+- 10 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 55]]
 - 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[componentslayout.ts]] - degree 47, connects to 13 communities
-- [[DropPreview.tsx]] - degree 14, connects to 7 communities
-- [[Position]] - degree 7, connects to 4 communities
-- [[useDrag()]] - degree 5, connects to 3 communities
-- [[Edge]] - degree 4, connects to 3 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[useGlassEngine()]] - degree 7, connects to 2 communities
+- [[Lens()]] - degree 6, connects to 2 communities
+- [[useGlassLayer()]] - degree 4, connects to 2 communities

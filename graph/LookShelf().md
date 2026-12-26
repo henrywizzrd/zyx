@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 19"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_19
 ---
 
 # LookShelf()
 
 ## Connections
-- [[Card_1]] - `calls` [EXTRACTED]
+- [[Card_2]] - `calls` [EXTRACTED]
 - [[LookShelf.tsx]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen()]] - `calls` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_19

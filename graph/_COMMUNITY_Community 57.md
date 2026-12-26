@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 57
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
-- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[Globe]] - code - src/components/collection/Globe.tsx
-- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[PLACES]] - code - src/data/collection.ts
-- [[PLACE_GAP]] - code - src/data/collection.ts
-- [[Place]] - code - src/data/collection.ts
-- [[Props_3]] - code - src/components/collection/Globe.tsx
-- [[RECTS]] - code - src/components/collection/Globe.tsx
-- [[SURF_H]] - code - src/data/collection.ts
-- [[SURF_W]] - code - src/data/collection.ts
-- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
-- [[f()_7]] - code - src/components/collection/globeTexture.ts
-- [[fx()]] - code - src/components/collection/Globe.tsx
-- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
-- [[hsl()_2]] - code - src/components/collection/globeTexture.ts
-- [[hueOf()_1]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[Item_3]] - code - src/data/mock.ts
+- [[T]] - code - src/data/importJob.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[end()_4]] - code - src/data/importJob.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres_1]] - code - src/data/mock.ts
+- [[gone()_2]] - code - src/data/importJob.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[put()_2]] - code - src/data/importJob.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[subs_20]] - code - src/data/importJob.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[useImport()]] - code - src/data/importJob.ts
+- [[watchImport()]] - code - src/data/importJob.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,18 +49,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 19 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 70]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Globe.tsx]] - degree 21, connects to 6 communities
-- [[globeTexture.ts]] - degree 19, connects to 5 communities
-- [[Globe]] - degree 5, connects to 2 communities
-- [[GlobeTexture]] - degree 13, connects to 1 community
-- [[itemKey()]] - degree 9, connects to 1 community
+- [[mock.ts]] - degree 51, connects to 25 communities
+- [[importJob.ts]] - degree 46, connects to 12 communities
+- [[startImport()]] - degree 24, connects to 9 communities
+- [[fetchSharedPlaylist()]] - degree 9, connects to 5 communities
+- [[setPlaylistCover()]] - degree 8, connects to 2 communities

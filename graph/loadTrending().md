@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 39"
+community: "Community 3"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_3
 ---
 
 # loadTrending()
@@ -17,6 +17,8 @@ tags:
 - [[SearchFocus()]] - `calls` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[SwipeFeed()]] - `calls` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[homeData.ts]] - `contains` [EXTRACTED]
 - [[loadTrendingIn()]] - `calls` [EXTRACTED]
@@ -25,4 +27,4 @@ tags:
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_3

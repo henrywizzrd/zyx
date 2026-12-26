@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 68"
+community: "Community 108"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_108
 ---
 
 # ViewItem
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LibraryView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_108

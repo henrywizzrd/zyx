@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_84
 ---
 
 # Room.tsx
@@ -24,8 +24,8 @@ tags:
 - [[RIBS]] - `contains` [EXTRACTED]
 - [[RoomPage()]] - `contains` [EXTRACTED]
 - [[Wall]] - `contains` [EXTRACTED]
-- [[Word()]] - `imports` [EXTRACTED]
-- [[back()_1]] - `contains` [EXTRACTED]
+- [[Word()_1]] - `imports` [EXTRACTED]
+- [[back()_3]] - `contains` [EXTRACTED]
 - [[floor()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -47,9 +47,9 @@ tags:
 - [[roomName()]] - `contains` [EXTRACTED]
 - [[roomSeconds()]] - `imports` [EXTRACTED]
 - [[setRoomSize()]] - `imports` [EXTRACTED]
-- [[styles_94]] - `contains` [EXTRACTED]
+- [[styles_103]] - `contains` [EXTRACTED]
 - [[useReverb()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[wall()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_84

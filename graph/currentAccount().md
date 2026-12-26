@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 41"
+community: "Community 109"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_109
 ---
 
 # currentAccount()
@@ -52,6 +52,7 @@ tags:
 - [[createPost()]] - `calls` [EXTRACTED]
 - [[deletePost()]] - `calls` [EXTRACTED]
 - [[entryToAttach()]] - `calls` [EXTRACTED]
+- [[feedSwipe.ts]] - `imports` [EXTRACTED]
 - [[fetchCommentTree()]] - `calls` [EXTRACTED]
 - [[fetchNotifications()]] - `calls` [EXTRACTED]
 - [[fetchPosts()]] - `calls` [EXTRACTED]
@@ -62,7 +63,7 @@ tags:
 - [[handle()]] - `calls` [EXTRACTED]
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[keepImage()]] - `calls` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_1]] - `calls` [EXTRACTED]
 - [[key()_2]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
@@ -94,5 +95,6 @@ tags:
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[uploadPost()]] - `calls` [EXTRACTED]
 - [[useProfileSyncError()]] - `calls` [EXTRACTED]
+- [[whoAmI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_109

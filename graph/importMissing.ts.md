@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importMissing.ts"
 type: "code"
-community: "Community 22"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_8
 ---
 
 # importMissing.ts
@@ -39,4 +39,4 @@ tags:
 - [[placeFor()]] - `contains` [EXTRACTED]
 - [[putFound()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_8

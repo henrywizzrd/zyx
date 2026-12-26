@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 94"
+community: "Community 96"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_96
 ---
 
 # social.ts
@@ -17,6 +17,7 @@ tags:
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
 - [[Author]] - `contains` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
+- [[FeedHistoryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedList.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -29,6 +30,7 @@ tags:
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
@@ -37,6 +39,7 @@ tags:
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[deletePost()]] - `contains` [EXTRACTED]
+- [[feedSwipe.ts]] - `imports_from` [EXTRACTED]
 - [[isServerId()]] - `contains` [EXTRACTED]
 - [[key()_2]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
@@ -45,7 +48,7 @@ tags:
 - [[readPosts()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[sampleReposts()]] - `contains` [EXTRACTED]
-- [[sb()_11]] - `contains` [EXTRACTED]
+- [[sb()_12]] - `contains` [EXTRACTED]
 - [[syncPosts()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `contains` [EXTRACTED]
 - [[toggleLikePost()]] - `contains` [EXTRACTED]
@@ -54,4 +57,4 @@ tags:
 - [[useMyPosts()]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_96

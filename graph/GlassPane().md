@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 19"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_19
 ---
 
 # GlassPane()
@@ -14,18 +14,18 @@ tags:
 ## Connections
 - [[Accents()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
-- [[Label()_2]] - `calls` [EXTRACTED]
+- [[Label()]] - `calls` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
-- [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[Toggle()_1]] - `calls` [EXTRACTED]
+- [[Toggle()_4]] - `calls` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
-- [[fx()_1]] - `contains` [EXTRACTED]
+- [[fx()]] - `contains` [EXTRACTED]
 - [[glass()]] - `contains` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[systemPreset()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThrottle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_19

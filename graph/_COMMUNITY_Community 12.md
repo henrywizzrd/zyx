@@ -1,91 +1,89 @@
 ---
 type: community
-members: 78
+members: 76
 ---
 
 # Community 12
 
-**Members:** 78 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[dot-set()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
-- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LENS]] - code - src/components/glass/materials.ts
-- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LensRim]] - code - src/components/glass/materials.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Point_1]] - code - src/theme/ThemeTransition.tsx
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[STYLES_28]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Shade]] - code - src/theme/accents.ts
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[materials.ts]] - code - src/components/glass/materials.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[ref_expo_modules_core]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[vi]] - code - src/i18n/strings.ts
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
+- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
+- [[DotPal]] - code - src/screens/onboarding/kit.tsx
+- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[HAND_FONT]] - code - src/theme/fonts.ts
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[OB]] - code - src/screens/onboarding/kit.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()]] - code - src/screens/onboarding/LookStep.tsx
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[hitAt()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
+- [[lum()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_font]] - concept
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_18]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_19]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_20]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_21]] - code - src/screens/onboarding/kit.tsx
+- [[toggle()_3]] - code - src/screens/onboarding/GenresStep.tsx
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,54 +93,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 44]]
-- 31 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 18]]
-- 14 edges to [[_COMMUNITY_Community 82]]
-- 10 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 73]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 39 edges to [[_COMMUNITY_Community 2]]
+- 29 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[ThemeStudioScreen.tsx]] - degree 120, connects to 22 communities
-- [[types.ts]] - degree 62, connects to 21 communities
-- [[accents.ts]] - degree 19, connects to 8 communities
-- [[ThemeTransition.tsx]] - degree 20, connects to 6 communities
-- [[presets.ts]] - degree 17, connects to 6 communities
+- [[fonts.ts]] - degree 32, connects to 13 communities
+- [[Onboarding.tsx]] - degree 31, connects to 10 communities
+- [[AboutStep.tsx]] - degree 28, connects to 7 communities
+- [[kit.tsx]] - degree 39, connects to 6 communities
+- [[GenresStep.tsx]] - degree 24, connects to 6 communities

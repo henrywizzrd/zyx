@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 86"
+community: "Community 104"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_104
 ---
 
 # ReactIcons.tsx
@@ -26,6 +26,6 @@ tags:
 - [[reactionFromEmoji()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[strip()_1]] - `contains` [EXTRACTED]
+- [[strip()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_104

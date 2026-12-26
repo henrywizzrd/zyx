@@ -8,35 +8,35 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[BY_CODE]] - code - src/data/country.ts
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[open()_10]] - code - src/components/MomentsSection.tsx
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[regionLabel()]] - code - src/data/country.ts
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[styles_78]] - code - src/components/MomentsSection.tsx
-- [[subs_26]] - code - src/data/country.ts
+- [[dot-open()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[Btn()_3]] - code - src/components/codeui/TopPath.tsx
+- [[CodeSection()]] - code - src/screens/HomeScreen.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[DeskItem]] - code - src/components/codeui/HomeWins.tsx
+- [[Dots_1]] - code - src/components/codeui/Win.tsx
+- [[HomeDesk()]] - code - src/components/codeui/HomeWins.tsx
+- [[HomeWins.tsx]] - code - src/components/codeui/HomeWins.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[WIN_GAP]] - code - src/components/codeui/Win.tsx
+- [[Win()_1]] - code - src/components/codeui/Win.tsx
+- [[WinBar()]] - code - src/components/codeui/Win.tsx
+- [[WinFill()]] - code - src/components/codeui/Win.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_5]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[lastDays()]] - code - src/components/codeui/HomeWins.tsx
+- [[mmss()]] - code - src/components/codeui/HomeWins.tsx
+- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[round()_2]] - code - src/components/codeui/HomeWins.tsx
+- [[styles_91]] - code - src/components/codeui/HomeWins.tsx
+- [[styles_92]] - code - src/screens/MuseumScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,32 +46,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 29]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 38]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 24 edges to [[_COMMUNITY_Community 4]]
+- 21 edges to [[_COMMUNITY_Community 2]]
+- 20 edges to [[_COMMUNITY_Community 3]]
+- 13 edges to [[_COMMUNITY_Community 80]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 50, connects to 18 communities
-- [[country.ts]] - degree 28, connects to 9 communities
-- [[MomentsSection()]] - degree 22, connects to 9 communities
-- [[Skeleton.tsx]] - degree 13, connects to 7 communities
-- [[EdgeFade.tsx]] - degree 8, connects to 5 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 27 communities
+- [[WinFill()]] - degree 28, connects to 14 communities
+- [[MuseumScreen()]] - degree 31, connects to 12 communities
+- [[WinBar()]] - degree 21, connects to 10 communities
+- [[HomeWins.tsx]] - degree 33, connects to 9 communities

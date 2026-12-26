@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_3
 ---
 
 # HomeScreen.tsx
@@ -71,7 +71,8 @@ tags:
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection()]] - `imports` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
+- [[MyPlaylists()]] - `contains` [EXTRACTED]
+- [[NO_POSTS]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
@@ -79,10 +80,11 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistPicks()]] - `contains` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
+- [[PostsInline()]] - `contains` [EXTRACTED]
 - [[Prof()]] - `imports` [EXTRACTED]
 - [[REGIONS]] - `contains` [EXTRACTED]
 - [[REGION_FLAG]] - `contains` [EXTRACTED]
-- [[Recent()_1]] - `contains` [EXTRACTED]
+- [[Recent()]] - `contains` [EXTRACTED]
 - [[RecentCard()]] - `imports` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
@@ -93,6 +95,7 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanelMemo]] - `contains` [EXTRACTED]
 - [[SEC_ICON]] - `contains` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[ScrollEdge()]] - `imports` [EXTRACTED]
 - [[ScrollViewRef]] - `contains` [EXTRACTED]
 - [[SecIcon]] - `contains` [EXTRACTED]
@@ -106,12 +109,15 @@ tags:
 - [[SplitPane.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar()]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeFeed()]] - `imports` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeInline()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_GAP]] - `imports` [EXTRACTED]
 - [[TUCKED]] - `contains` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -143,8 +149,9 @@ tags:
 - [[dotSunk()]] - `imports` [EXTRACTED]
 - [[explore()]] - `imports` [EXTRACTED]
 - [[feedKey()]] - `imports` [EXTRACTED]
+- [[feedSwipe.ts]] - `imports_from` [EXTRACTED]
 - [[findArtist()]] - `imports` [EXTRACTED]
-- [[fold()_2]] - `contains` [EXTRACTED]
+- [[fold()_1]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getLikedIds()]] - `imports` [EXTRACTED]
@@ -176,7 +183,7 @@ tags:
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popEdge()]] - `imports` [EXTRACTED]
-- [[popIn()_1]] - `contains` [EXTRACTED]
+- [[popIn()]] - `contains` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -205,6 +212,7 @@ tags:
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
 - [[useFeed()]] - `imports` [EXTRACTED]
+- [[useFeedPrefs()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useOffline()]] - `imports` [EXTRACTED]
@@ -213,6 +221,7 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useRemote()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useSongMenu()]] - `imports` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
@@ -220,4 +229,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 7"
-location: "L99"
+community: "Community 57"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_57
 ---
 
 # end()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[gone()_2]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[startImport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_57

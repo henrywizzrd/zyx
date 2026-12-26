@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L150"
+location: "L1515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

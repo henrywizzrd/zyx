@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/lab-prune.js"
+source_file: "scripts/ci/lab-variant.js"
 type: "code"
-community: "Community 141"
-location: "L8"
+community: "Community 83"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_83
 ---
 
 # fs
 
 ## Connections
-- [[lab-prune.js]] - `contains` [EXTRACTED]
+- [[lab-variant.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_83

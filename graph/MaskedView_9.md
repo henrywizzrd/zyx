@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/EdgeFade.tsx"
+source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 64"
-location: "L10"
+community: "Community 32"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_32
 ---
 
 # MaskedView
 
 ## Connections
-- [[EdgeFade()]] - `calls` [EXTRACTED]
-- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
+- [[FadeBottom()]] - `calls` [EXTRACTED]
+- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_32

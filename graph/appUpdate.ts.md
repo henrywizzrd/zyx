@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 24"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_30
 ---
 
 # appUpdate.ts
@@ -16,7 +16,7 @@ tags:
 - [[Asset]] - `contains` [EXTRACTED]
 - [[CAN_INSTALL]] - `contains` [EXTRACTED]
 - [[FOLLOWS_RELEASES]] - `contains` [EXTRACTED]
-- [[IDLE]] - `contains` [EXTRACTED]
+- [[IDLE_1]] - `contains` [EXTRACTED]
 - [[INSTALLERS]] - `contains` [EXTRACTED]
 - [[Installer]] - `contains` [EXTRACTED]
 - [[Job]] - `contains` [EXTRACTED]
@@ -40,8 +40,8 @@ tags:
 - [[downloadApk()]] - `contains` [EXTRACTED]
 - [[freshNow()]] - `contains` [EXTRACTED]
 - [[freshOf()]] - `contains` [EXTRACTED]
-- [[fs()_1]] - `contains` [EXTRACTED]
-- [[get()]] - `contains` [EXTRACTED]
+- [[fs()_2]] - `contains` [EXTRACTED]
+- [[get()_1]] - `contains` [EXTRACTED]
 - [[getInstaller()]] - `contains` [EXTRACTED]
 - [[installApk()]] - `contains` [EXTRACTED]
 - [[installerLink()]] - `contains` [EXTRACTED]
@@ -54,16 +54,16 @@ tags:
 - [[newer()]] - `contains` [EXTRACTED]
 - [[openInstaller()]] - `contains` [EXTRACTED]
 - [[parseRelease()]] - `contains` [EXTRACTED]
-- [[put()]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[ref_expo_modules_core]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[releaseNotes()]] - `contains` [EXTRACTED]
 - [[setInstaller()]] - `contains` [EXTRACTED]
 - [[shouldOffer()]] - `contains` [EXTRACTED]
-- [[subs_7]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `contains` [EXTRACTED]
+- [[subs_10]] - `contains` [EXTRACTED]
+- [[subscribe()_6]] - `contains` [EXTRACTED]
 - [[useInstaller()]] - `contains` [EXTRACTED]
 - [[useUpdate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 58
+members: 59
 ---
 
 # Community 20
 
-**Members:** 58 nodes
+**Members:** 59 nodes
 
 ## Members
 - [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
 - [[native]] - code - src/data/appIcons.ts
 - [[ref_assets_app_icons_previews_aurora_png]] - concept
 - [[ref_assets_app_icons_previews_autumn_png]] - concept
@@ -75,18 +76,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 127]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 123]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 2 edges to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 82, connects to 10 communities
+- [[appIcons.ts]] - degree 82, connects to 9 communities
+- [[appIconsAvailable()]] - degree 3, connects to 2 communities
 - [[ref_expo]] - degree 2, connects to 1 community

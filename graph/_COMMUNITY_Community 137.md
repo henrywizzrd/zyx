@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 137
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[f()_2]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[FindSongSheet()]] - code - src/components/FindSongSheet.tsx
+- [[FindSongSheet.tsx]] - code - src/components/FindSongSheet.tsx
+- [[clock()_1]] - code - src/components/FindSongSheet.tsx
+- [[findClosest()]] - code - src/music/spotifyImport.ts
+- [[hear()]] - code - src/components/FindSongSheet.tsx
+- [[preview()_1]] - code - src/components/FindSongSheet.tsx
+- [[quiet()]] - code - src/components/FindSongSheet.tsx
+- [[searchLine()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +25,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 59]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[FindSongSheet.tsx]] - degree 39, connects to 16 communities
+- [[FindSongSheet()]] - degree 23, connects to 8 communities
+- [[findClosest()]] - degree 7, connects to 2 communities
+- [[preview()_1]] - degree 5, connects to 1 community
+- [[searchLine()]] - degree 4, connects to 1 community

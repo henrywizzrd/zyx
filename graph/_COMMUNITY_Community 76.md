@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[SPRING_6]] - code - src/components/kit/CardDeck.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()_6]] - code - src/screens/MuseumScreen.tsx
-- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
-- [[settle()_2]] - code - src/components/kit/CardDeck.tsx
-- [[styles_92]] - code - src/components/kit/CardDeck.tsx
-- [[styles_93]] - code - src/screens/MuseumScreen.tsx
+- [[apply()_4]] - code - src/nav/upright.ts
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[held]] - code - src/nav/upright.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[keepUpright()]] - code - src/nav/upright.ts
+- [[letTurn()]] - code - src/nav/upright.ts
+- [[pick()_9]] - code - src/screens/EditProfileScreen.tsx
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()_4]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[upright.ts]] - code - src/nav/upright.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,39 +41,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 8 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[MuseumScreen.tsx]] - degree 58, connects to 24 communities
-- [[MuseumScreen()]] - degree 31, connects to 13 communities
-- [[CardDeck.tsx]] - degree 33, connects to 11 communities
-- [[CardDeck()]] - degree 9, connects to 4 communities
-- [[openMyQr()]] - degree 9, connects to 4 communities
+- [[images.ts]] - degree 15, connects to 6 communities
+- [[deleteAppFile()_1]] - degree 8, connects to 5 communities
+- [[pickProfileImage()]] - degree 9, connects to 3 communities
+- [[pickSquareImage()]] - degree 8, connects to 3 communities
+- [[pickRoomFile()]] - degree 5, connects to 3 communities

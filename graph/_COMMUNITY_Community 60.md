@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 60
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[CodeArt()]] - code - src/components/LookArt.tsx
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[LINE_2]] - code - src/components/LookArt.tsx
-- [[Look_2]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[StyleArt()]] - code - src/components/LookArt.tsx
-- [[bit()]] - code - src/components/LookArt.tsx
-- [[box()_1]] - code - src/components/LookArt.tsx
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[one()_1]] - code - src/components/search/layout.ts
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[subs_25]] - code - src/components/search/layout.ts
-- [[useSearchLayout()]] - code - src/components/search/layout.ts
-- [[win()_1]] - code - src/components/LookArt.tsx
+- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
+- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
+- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
+- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
+- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
+- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
+- [[SPREAD]] - code - src/components/codePlayer/crt.ts
+- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[crt.ts]] - code - src/components/codePlayer/crt.ts
+- [[crtShader()]] - code - src/components/codePlayer/crt.ts
+- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[drop()_4]] - code - src/components/codePlayer/CodeStage.tsx
+- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[made]] - code - src/components/codePlayer/sceneShaders.ts
+- [[picture()_1]] - code - src/components/codePlayer/CodeStage.tsx
+- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
+- [[strip()_1]] - code - src/components/codePlayer/CodeStage.tsx
+- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,27 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 118]]
 - 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 44]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[LookArt.tsx]] - degree 33, connects to 9 communities
-- [[searchlayout.ts]] - degree 23, connects to 8 communities
-- [[HomeArt]] - degree 7, connects to 4 communities
-- [[setSearchLayout()]] - degree 6, connects to 3 communities
-- [[useSearchLayout()]] - degree 7, connects to 2 communities
+- [[CodeStage.tsx]] - degree 46, connects to 12 communities
+- [[CodeStage()]] - degree 11, connects to 5 communities
+- [[Scene()]] - degree 11, connects to 2 communities
+- [[sceneShaders.ts]] - degree 12, connects to 1 community
+- [[crt.ts]] - degree 4, connects to 1 community

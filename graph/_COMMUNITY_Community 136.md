@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 136
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_2]] - code - src/data/notifications.ts
-- [[set()]] - code - src/data/notifications.ts
-- [[subs_3]] - code - src/data/notifications.ts
+- [[Marks]] - code - src/components/deck/Scale.tsx
+- [[Piece]] - code - src/components/deck/Scale.tsx
+- [[Scale()]] - code - src/components/deck/Scale.tsx
+- [[clean()_1]] - code - src/components/deck/Scale.tsx
+- [[drop()_1]] - code - src/components/deck/Scale.tsx
+- [[end()_1]] - code - src/components/deck/Scale.tsx
+- [[live()]] - code - src/components/deck/Scale.tsx
+- [[nudge()]] - code - src/components/deck/Scale.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,20 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[notifications.ts]] - degree 20, connects to 8 communities
-- [[markAllRead()]] - degree 7, connects to 4 communities
-- [[fetchNotifications()]] - degree 5, connects to 2 communities
-- [[refreshUnread()]] - degree 4, connects to 2 communities
-- [[sb()_2]] - degree 5, connects to 1 community
+- [[Scale()]] - degree 11, connects to 3 communities
+- [[Marks]] - degree 3, connects to 2 communities
+- [[Piece]] - degree 3, connects to 2 communities
+- [[live()]] - degree 3, connects to 1 community

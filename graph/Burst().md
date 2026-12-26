@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 99"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_99
 ---
 
 # Burst()
 
 ## Connections
-- [[Particle()]] - `calls` [EXTRACTED]
+- [[Particle()_1]] - `calls` [EXTRACTED]
 - [[SquareBox()]] - `calls` [EXTRACTED]
 - [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_99

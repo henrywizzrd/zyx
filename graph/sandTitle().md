@@ -16,6 +16,6 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[lay()]] - `contains` [EXTRACTED]
-- [[rng()]] - `calls` [EXTRACTED]
+- [[rng()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_78

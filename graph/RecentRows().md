@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeWins.tsx]] - `contains` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ago()_1]] - `contains` [EXTRACTED]
 - [[mmss()]] - `calls` [EXTRACTED]

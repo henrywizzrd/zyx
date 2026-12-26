@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_3]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[CommunityInline()]] - code - src/screens/HomeScreen.tsx
+- [[FeedList.tsx]] - code - src/components/FeedList.tsx
+- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
+- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
+- [[FollowRow]] - code - src/components/feed/FollowRow.tsx
+- [[PersonPopup()]] - code - src/components/feed/FollowRow.tsx
+- [[PostsInline()]] - code - src/screens/HomeScreen.tsx
+- [[SwipeInline()]] - code - src/screens/HomeScreen.tsx
+- [[SwipeInvite()]] - code - src/components/feed/SwipeFeed.tsx
+- [[add()_6]] - code - src/data/feedSwipe.ts
+- [[applyPatch()]] - code - src/data/community.ts
+- [[feedKey()]] - code - src/components/FeedList.tsx
+- [[onPostPatch()]] - code - src/data/community.ts
+- [[rankPage()]] - code - src/components/FeedList.tsx
+- [[renderPost()]] - code - src/screens/FeedScreen.tsx
+- [[score()_3]] - code - src/components/FeedList.tsx
+- [[styles_104]] - code - src/screens/FeedScreen.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[useFeed()]] - code - src/components/FeedList.tsx
+- [[useSwipePile()]] - code - src/data/feedSwipe.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +37,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 59]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 16 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 19]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[LeafCanvas()]] - degree 12, connects to 3 communities
-- [[SnowCanvas()]] - degree 11, connects to 3 communities
-- [[OceanCanvas()]] - degree 9, connects to 3 communities
-- [[CoffeeBeans()]] - degree 10, connects to 2 communities
-- [[SakuraPetals()]] - degree 10, connects to 2 communities
+- [[useAnimatedBack()]] - degree 37, connects to 17 communities
+- [[FollowRow]] - degree 28, connects to 13 communities
+- [[FeedScreen.tsx]] - degree 29, connects to 12 communities
+- [[SwipeInvite()]] - degree 12, connects to 7 communities
+- [[PersonPopup()]] - degree 12, connects to 5 communities

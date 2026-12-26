@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 85"
+community: "Community 3"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_3
 ---
 
 # TrendingData
@@ -15,4 +15,4 @@ tags:
 - [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[homeData.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_3

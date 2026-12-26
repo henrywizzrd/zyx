@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 65"
-location: "L293"
+community: "Community 13"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_13
 ---
 
 # begin()
 
 ## Connections
-- [[Reorderable()]] - `contains` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_13

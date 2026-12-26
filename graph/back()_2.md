@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/onboarding/AboutStep.tsx"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 8"
-location: "L69"
+community: "Community 38"
+location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_38
 ---
 
 # back()
 
 ## Connections
-- [[AboutStep()]] - `contains` [EXTRACTED]
+- [[SwipeFeed()]] - `contains` [EXTRACTED]
+- [[choose()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_38

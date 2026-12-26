@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchSongsScreen.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_24
 ---
 
 # SearchSongsScreen.tsx
@@ -16,7 +16,7 @@ tags:
 - [[MoreSongs()]] - `imports` [EXTRACTED]
 - [[NoSongs()]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Rows()]] - `imports` [EXTRACTED]
+- [[Rows()_1]] - `imports` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchSongsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[useDiscover()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_24

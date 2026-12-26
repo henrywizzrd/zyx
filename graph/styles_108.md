@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/kit/ArtistCard.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
 community: "Community 9"
-location: "L78"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

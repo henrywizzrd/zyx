@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 1"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_1
 ---
 
 # StyleArt()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[HomeArt]] - `calls` [EXTRACTED]
 - [[LookArt.tsx]] - `contains` [EXTRACTED]
-- [[box()_1]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[paint()]] - `calls` [EXTRACTED]
 - [[themeWith()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_1

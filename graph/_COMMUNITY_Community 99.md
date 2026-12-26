@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 99
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()_12]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_2]] - code - src/components/TicketPost.tsx
+- [[Look_3]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[styles_113]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,22 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 9 edges to [[_COMMUNITY_Community 77]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 83]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[deviceReport.ts]] - degree 22, connects to 8 communities
-- [[logShare.ts]] - degree 22, connects to 8 communities
-- [[reportDevice()]] - degree 14, connects to 4 communities
-- [[dayText()]] - degree 10, connects to 3 communities
-- [[listLogDays()]] - degree 7, connects to 3 communities
+- [[TicketPost.tsx]] - degree 32, connects to 6 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[Burst()]] - degree 3, connects to 1 community
+- [[useTicketLook()]] - degree 3, connects to 1 community

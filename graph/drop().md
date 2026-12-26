@@ -1,17 +1,21 @@
 ---
-source_file: "src/components/codePlayer/CodeStage.tsx"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 16"
-location: "L236"
+community: "Community 13"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_13
 ---
 
 # drop()
 
 ## Connections
-- [[CodeStage()]] - `contains` [EXTRACTED]
+- [[dropAhead()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
+- [[stop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_13

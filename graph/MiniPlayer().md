@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 106"
+community: "Community 27"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_27
 ---
 
 # MiniPlayer()
@@ -15,7 +15,7 @@ tags:
 - [[ArtSlab()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 - [[clampV()]] - `calls` [EXTRACTED]
-- [[openPlayer()]] - `contains` [EXTRACTED]
+- [[openPlayer()_1]] - `contains` [EXTRACTED]
 - [[pressIn()]] - `contains` [EXTRACTED]
 - [[pressOut()]] - `contains` [EXTRACTED]
 - [[resolveMini()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_27

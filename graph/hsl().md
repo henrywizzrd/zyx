@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 130"
+community: "Community 133"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_133
 ---
 
 # hsl()
@@ -16,7 +16,7 @@ tags:
 - [[dot-keyFace()]] - `calls` [EXTRACTED]
 - [[dot-keyInk()]] - `calls` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
-- [[f()_1]] - `contains` [EXTRACTED]
+- [[f()_2]] - `contains` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_133

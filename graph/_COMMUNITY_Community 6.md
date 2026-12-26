@@ -1,98 +1,104 @@
 ---
 type: community
-members: 85
+members: 91
 ---
 
 # Community 6
 
-**Members:** 85 nodes
+**Members:** 91 nodes
 
 ## Members
-- [[dot-open()_1]] - code - src/screens/HomeScreen.tsx
-- [[dot-retry()]] - code - src/data/homeData.ts
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[ArtistRef]] - code - src/data/homeData.ts
-- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[Card]] - code - src/music/ytmusic.ts
-- [[CodeEdge()]] - code - src/components/TabHeader.tsx
-- [[CodeSection()]] - code - src/screens/HomeScreen.tsx
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[Failed()]] - code - src/screens/HomeScreen.tsx
-- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
-- [[HEADER_H]] - code - src/components/TabHeader.tsx
-- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
-- [[HOME_TABS]] - code - src/screens/HomeScreen.tsx
-- [[HRow()]] - code - src/screens/HomeScreen.tsx
-- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
-- [[HomeScreen.tsx]] - code - src/screens/HomeScreen.tsx
-- [[HomeTab]] - code - src/screens/HomeScreen.tsx
-- [[LabStamp()]] - code - src/components/LabStamp.tsx
-- [[MaskedView_7]] - code - src/components/AlexBubble.tsx
-- [[MaskedView_8]] - code - src/components/TabHeader.tsx
-- [[PlEntry]] - code - src/screens/HomeScreen.tsx
-- [[PlaylistPicks()]] - code - src/screens/HomeScreen.tsx
-- [[REGIONS]] - code - src/screens/HomeScreen.tsx
-- [[REGION_FLAG]] - code - src/screens/HomeScreen.tsx
-- [[Recommended()]] - code - src/screens/HomeScreen.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
-- [[SEC_ICON]] - code - src/screens/HomeScreen.tsx
-- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
-- [[ScrollViewRef]] - code - src/screens/HomeScreen.tsx
-- [[SecIcon]] - code - src/screens/HomeScreen.tsx
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[Skeleton()]] - code - src/screens/HomeScreen.tsx
-- [[Skin]] - code - src/components/AlexBubble.tsx
-- [[SongSections]] - code - src/screens/HomeScreen.tsx
-- [[StatusVeil()]] - code - src/components/TabHeader.tsx
-- [[TUCKED]] - code - src/screens/HomeScreen.tsx
-- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
-- [[Trending()]] - code - src/screens/HomeScreen.tsx
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[blocks()]] - code - src/screens/HomeScreen.tsx
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[circle]] - code - src/components/TabHeader.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[enter()]] - code - src/screens/HomeScreen.tsx
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[fold()_2]] - code - src/screens/HomeScreen.tsx
-- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
-- [[header()]] - code - src/screens/HomeScreen.tsx
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[homeFeed()]] - code - src/data/homeData.ts
-- [[libSubs]] - code - src/nav/homeEvents.ts
-- [[noRefresh()]] - code - src/screens/HomeScreen.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[onTabShown()]] - code - src/nav/homeEvents.ts
-- [[open()_9]] - code - src/screens/HomeScreen.tsx
-- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[popIn()_1]] - code - src/screens/HomeScreen.tsx
-- [[ref_assets_cartoon_zxal_noel_png]] - concept
-- [[ref_assets_zxal_mark_png]] - concept
-- [[render()_1]] - code - src/screens/HomeScreen.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[setTab()]] - code - src/screens/HomeScreen.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_71]] - code - src/components/AlexBubble.tsx
-- [[styles_72]] - code - src/components/TabHeader.tsx
-- [[styles_73]] - code - src/screens/HomeScreen.tsx
-- [[subs_24]] - code - src/nav/homeEvents.ts
-- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
-- [[tabSubs]] - code - src/nav/homeEvents.ts
-- [[toonSky()]] - code - src/theme/skin.ts
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useBuildSteps()]] - code - src/screens/HomeScreen.tsx
-- [[useNav()]] - code - src/nav/Nav.tsx
-- [[useOpenArtist()]] - code - src/screens/HomeScreen.tsx
-- [[useRemote()]] - code - src/data/homeData.ts
+- [[Avatar()]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE_2]] - code - src/screens/WrapScreen.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[Field()_2]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin_1]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()_1]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Star()_1]] - code - src/components/WrapPill.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()_1]] - code - src/screens/WrapScreen.tsx
+- [[open()_14]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()_4]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state_3]] - code - src/screens/WrapScreen.tsx
+- [[styles_88]] - code - src/components/WrapPill.tsx
+- [[subs_21]] - code - src/screens/WrapScreen.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -102,64 +108,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 78 edges to [[_COMMUNITY_Community 2]]
-- 52 edges to [[_COMMUNITY_Community 0]]
-- 45 edges to [[_COMMUNITY_Community 9]]
-- 41 edges to [[_COMMUNITY_Community 39]]
-- 29 edges to [[_COMMUNITY_Community 1]]
-- 21 edges to [[_COMMUNITY_Community 4]]
-- 20 edges to [[_COMMUNITY_Community 5]]
-- 19 edges to [[_COMMUNITY_Community 11]]
-- 18 edges to [[_COMMUNITY_Community 7]]
-- 13 edges to [[_COMMUNITY_Community 26]]
-- 12 edges to [[_COMMUNITY_Community 64]]
-- 12 edges to [[_COMMUNITY_Community 37]]
-- 11 edges to [[_COMMUNITY_Community 84]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 15]]
-- 10 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 119]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[HomeScreen.tsx]] - degree 207, connects to 43 communities
-- [[useNav()]] - degree 99, connects to 25 communities
-- [[AlexBubble.tsx]] - degree 61, connects to 24 communities
-- [[HomeScreen()]] - degree 40, connects to 17 communities
-- [[TabHeader.tsx]] - degree 44, connects to 12 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 19 communities
+- [[WrapPill.tsx]] - degree 31, connects to 10 communities
+- [[useStill()]] - degree 12, connects to 7 communities
+- [[WrapPill()]] - degree 12, connects to 6 communities
+- [[WrapHost()]] - degree 10, connects to 3 communities

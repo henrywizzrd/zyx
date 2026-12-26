@@ -1,17 +1,24 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 61"
-location: "L37"
+community: "Community 11"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_11
 ---
 
 # TabId
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
+- [[DockIcons.tsx]] - `imports` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports` [EXTRACTED]
+- [[TabIcon.tsx]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports` [EXTRACTED]
+- [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_11

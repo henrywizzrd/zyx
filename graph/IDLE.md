@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 24"
-location: "L106"
+community: "Community 26"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # IDLE
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_26

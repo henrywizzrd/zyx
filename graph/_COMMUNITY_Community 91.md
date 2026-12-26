@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 91
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
-- [[Hit]] - code - supabase/functions/trending-sync/index.ts
-- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
-- [[admin]] - code - supabase/functions/reset-password/index.ts
-- [[cors]] - code - supabase/functions/reset-password/index.ts
-- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
-- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
-- [[json()]] - code - supabase/functions/reset-password/index.ts
-- [[mask()]] - code - supabase/functions/reset-password/index.ts
-- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
-- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
-- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
-- [[ref_npm_supabase]] - concept
-- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
-- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
-- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
-- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
-- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
-- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +35,20 @@ members: 19
 TABLE source_file, type FROM #community/Community_91
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 21 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+
+## Top bridge nodes
+- [[searchPlaylists()]] - degree 7, connects to 4 communities
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryWins.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WinBar()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]

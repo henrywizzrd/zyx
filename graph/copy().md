@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/ImportMissingScreen.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 18"
-location: "L32"
+community: "Community 29"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_29
 ---
 
 # copy()
 
 ## Connections
-- [[ImportMissingScreen()]] - `contains` [EXTRACTED]
-- [[copyText()]] - `calls` [EXTRACTED]
+- [[QrCard()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_29

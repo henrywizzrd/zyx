@@ -1,35 +1,36 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 80
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
-- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Origin_1]] - code - src/components/FloatingDock.tsx
-- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
-- [[Rect_3]] - code - src/components/useDraggable.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
-- [[detach()]] - code - src/components/FloatingDock.tsx
-- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
-- [[dockCell()]] - code - src/components/layout.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[open()_14]] - code - src/components/FloatingDock.tsx
-- [[styles_101]] - code - src/components/FloatingDock.tsx
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
-- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
+- [[BAR_H]] - code - src/components/codeui/Win.tsx
+- [[FolderBack]] - code - src/components/codeui/Glyph.tsx
+- [[Glyph.tsx]] - code - src/components/codeui/Glyph.tsx
+- [[IconName_1]] - code - src/components/codeui/Win.tsx
+- [[KIND_ICON]] - code - src/components/codeui/LibraryWins.tsx
+- [[KindButtons()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibKind]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LibraryWins.tsx]] - code - src/components/codeui/LibraryWins.tsx
+- [[MONO]] - code - src/components/codeui/Win.tsx
+- [[Path()]] - code - src/components/codeui/Win.tsx
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[Sq()]] - code - src/components/codeui/Win.tsx
+- [[TOP_PATH_H]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath.tsx]] - code - src/components/codeui/TopPath.tsx
+- [[Win.tsx]] - code - src/components/codeui/Win.tsx
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[ref_react_native_svg]] - concept
+- [[slug()]] - code - src/components/codeui/Win.tsx
+- [[styles_101]] - code - src/components/codeui/LibraryWins.tsx
+- [[styles_102]] - code - src/components/codeui/Win.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,49 +40,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 73]]
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 113]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 106]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 118]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 61]]
+- 34 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 64]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[FloatingDock.tsx]] - degree 93, connects to 37 communities
-- [[useDraggable.ts]] - degree 36, connects to 14 communities
-- [[FloatingDock()]] - degree 17, connects to 7 communities
-- [[MiniAnchor]] - degree 8, connects to 5 communities
-- [[PlayerItem()]] - degree 7, connects to 3 communities
+- [[ref_react_native_svg]] - degree 32, connects to 18 communities
+- [[Win.tsx]] - degree 38, connects to 12 communities
+- [[LibraryWins.tsx]] - degree 38, connects to 8 communities
+- [[TopPath.tsx]] - degree 28, connects to 8 communities
+- [[Path()]] - degree 8, connects to 4 communities

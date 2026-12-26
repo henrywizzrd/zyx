@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 148"
+community: "Community 145"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_145
 ---
 
 # flake()
 
 ## Connections
-- [[arm()_1]] - `calls` [EXTRACTED]
+- [[arm()]] - `calls` [EXTRACTED]
 - [[hexagon()]] - `calls` [EXTRACTED]
 - [[snowflakes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_145

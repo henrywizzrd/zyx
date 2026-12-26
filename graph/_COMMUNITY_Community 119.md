@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 119
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[Icon()]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TABS]] - code - src/components/HomeBento.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[line()]] - code - src/components/ZyxIcons.tsx
-- [[styles_27]] - code - src/components/HomeBento.tsx
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
+- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[nearest()]] - code - src/screens/RoomScreen.tsx
+- [[pick()_1]] - code - src/components/HomeSwitcher.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,27 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[HomeBento.tsx]] - degree 37, connects to 14 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 6 communities
-- [[RoomIcon()]] - degree 10, connects to 3 communities
-- [[FeedIcon()]] - degree 8, connects to 2 communities
-- [[ForYouIcon()]] - degree 6, connects to 1 community
+- [[selectionAsync()]] - degree 15, connects to 8 communities
+- [[CoverRing()]] - degree 8, connects to 2 communities
+- [[readAll()]] - degree 3, connects to 2 communities
+- [[ringOf()]] - degree 3, connects to 1 community
+- [[toggle()_1]] - degree 2, connects to 1 community

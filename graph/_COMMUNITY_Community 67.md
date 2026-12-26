@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
-- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
-- [[apply()_3]] - code - src/components/vibrate.ts
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[create()_2]] - code - src/components/CreateRoomPopup.tsx
-- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
-- [[go()_4]] - code - src/screens/onboarding/Flow.tsx
-- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[impactAsync()]] - code - src/components/vibrate.ts
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[listeners_6]] - code - src/components/vibrate.ts
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[notificationAsync()]] - code - src/components/vibrate.ts
-- [[open()_11]] - code - src/components/RoomsPanel.tsx
-- [[open()_12]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_13]] - code - src/screens/NotificationsScreen.tsx
-- [[pick()_6]] - code - src/components/HomeSwitcher.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[ref_expo_haptics]] - concept
-- [[run()_4]] - code - src/components/vibrate.ts
-- [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[setHaptics()]] - code - src/components/vibrate.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
-- [[vibrate.ts]] - code - src/components/vibrate.ts
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[hex()_1]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[ref_shopify_react_native_skia]] - concept
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,32 +44,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 52]]
 - 7 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[vibrate.ts]] - degree 32, connects to 15 communities
-- [[impactAsync()]] - degree 19, connects to 6 communities
-- [[selectionAsync()]] - degree 15, connects to 5 communities
-- [[goLive()_1]] - degree 9, connects to 5 communities
-- [[setRoomCover()]] - degree 7, connects to 4 communities
+- [[ref_shopify_react_native_skia]] - degree 34, connects to 19 communities
+- [[backdrop.tsx]] - degree 25, connects to 8 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[smokeShader()]] - degree 8, connects to 3 communities
+- [[starryShader()]] - degree 7, connects to 3 communities

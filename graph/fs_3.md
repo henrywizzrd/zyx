@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/set-channel.js"
+source_file: "scripts/test/song-order.test.js"
 type: "code"
-community: "Community 110"
-location: "L2"
+community: "Community 120"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_120
 ---
 
 # fs
 
 ## Connections
-- [[set-channel.js]] - `contains` [EXTRACTED]
+- [[song-order.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_120

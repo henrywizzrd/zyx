@@ -1,25 +1,19 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/components/LabStamp.tsx"
 type: "code"
-community: "Community 58"
-location: "L67"
+community: "Community 66"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_66
 ---
 
 # read()
 
 ## Connections
-- [[addToCollection()]] - `calls` [EXTRACTED]
-- [[collection.ts]] - `contains` [EXTRACTED]
-- [[collectionCount()]] - `calls` [EXTRACTED]
-- [[collectionHas()]] - `calls` [EXTRACTED]
-- [[getCollection()]] - `calls` [EXTRACTED]
-- [[kvGet()]] - `calls` [EXTRACTED]
-- [[removeFromCollection()]] - `calls` [EXTRACTED]
-- [[swapPlaces()]] - `calls` [EXTRACTED]
-- [[useCollection()]] - `indirect_call` [INFERRED]
+- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[ref_expo_application]] - `imports_from` [EXTRACTED]
+- [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_66

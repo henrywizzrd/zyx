@@ -1,20 +1,20 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 6"
+community: "Community 51"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_51
 ---
 
 # openLibraryPlaylists()
 
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()_1]] - `indirect_call` [INFERRED]
+- [[MyPlaylists()]] - `indirect_call` [INFERRED]
 - [[homeEvents.ts]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_51

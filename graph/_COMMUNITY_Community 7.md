@@ -1,97 +1,101 @@
 ---
 type: community
-members: 84
+members: 88
 ---
 
 # Community 7
 
-**Members:** 84 nodes
+**Members:** 88 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[Airplay]] - code - src/components/deck/OutputChip.tsx
-- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
-- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Cell()_5]] - code - src/components/AppleDock.tsx
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect_1]] - code - src/components/CoverCropper.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MaskedView_10]] - code - src/components/QueueSheet.tsx
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
-- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[AttachPicker()]] - code - src/components/PostComposer.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[Avatar()_1]] - code - src/components/PopKit.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[Counts]] - code - src/components/ProfileFeed.tsx
+- [[Cover()_3]] - code - src/components/Cover.tsx
+- [[FeedHistoryScreen()]] - code - src/screens/FeedHistoryScreen.tsx
+- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[Image()]] - code - src/components/kit/Img.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
+- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView_1]] - code - src/components/feed/LoopPost.tsx
+- [[PathBar()]] - code - src/components/codeui/LibraryWins.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
+- [[PopInput()]] - code - src/components/PopKit.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[PostSheet()]] - code - src/components/feed/SwipeFeed.tsx
 - [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
-- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Route]] - code - src/components/deck/OutputChip.tsx
-- [[SPRING_4]] - code - src/components/CoverCropper.tsx
-- [[SPRING_5]] - code - src/components/QueueSheet.tsx
-- [[Sheet()_3]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[TABLES]] - code - src/i18n/index.ts
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[band()]] - code - src/components/CoverCropper.tsx
-- [[begin()_1]] - code - src/components/CoverCropper.tsx
-- [[clamp()]] - code - src/components/CoverCropper.tsx
+- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
+- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
+- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
+- [[Row()_10]] - code - src/screens/FeedHistoryScreen.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[Tab_4]] - code - src/components/ProfileFeed.tsx
+- [[TextInput()]] - code - src/components/T.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[btn()_5]] - code - src/components/QrScanner.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
 - [[cleanTag()_1]] - code - src/components/ProfileEditSheet.tsx
-- [[close()_7]] - code - src/components/RoomCoverPicker.tsx
-- [[dayOf()]] - code - src/components/QueueSheet.tsx
-- [[done()_1]] - code - src/components/CoverCropper.tsx
-- [[draw()_2]] - code - src/components/CoverCropper.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[end()_4]] - code - src/components/CoverCropper.tsx
-- [[fresh()]] - code - src/player/PlayerProvider.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[i18nindex.ts]] - code - src/i18n/index.ts
-- [[loadSavedGate()]] - code - src/data/appGate.ts
-- [[makeT()]] - code - src/i18n/index.ts
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()_3]] - code - src/components/QueueSheet.tsx
-- [[onUpdate()_3]] - code - src/components/QueueSheet.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[phone()]] - code - src/components/deck/OutputChip.tsx
-- [[pick()_7]] - code - src/components/RoomCoverPicker.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[play()_3]] - code - src/screens/MyCollectionScreen.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[ref_react_airplay]] - concept
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[renderPost()]] - code - src/screens/FeedScreen.tsx
-- [[save()_3]] - code - src/components/ProfileEditSheet.tsx
-- [[seg()_3]] - code - src/components/QueueSheet.tsx
-- [[settle()_1]] - code - src/components/CoverCropper.tsx
-- [[startAppGate()]] - code - src/data/appGate.ts
-- [[styles_84]] - code - src/components/AppGateLock.tsx
-- [[styles_85]] - code - src/components/CoverCropper.tsx
-- [[styles_86]] - code - src/components/ProfileEditSheet.tsx
-- [[styles_87]] - code - src/components/QueueSheet.tsx
-- [[styles_88]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_89]] - code - src/screens/FeedScreen.tsx
-- [[subs_28]] - code - src/components/AudioModeSheet.tsx
-- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useT()]] - code - src/i18n/index.ts
-- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[close()_7]] - code - src/components/CommentsPopup.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[face()_1]] - code - src/components/T.tsx
+- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
+- [[followed()]] - code - src/components/RoomsPanel.tsx
+- [[has()_1]] - code - src/components/PostComposer.tsx
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[isLiked()]] - code - src/screens/FeedHistoryScreen.tsx
+- [[like()_1]] - code - src/components/feed/InlineComments.tsx
+- [[liveFor()]] - code - src/components/RoomsPanel.tsx
+- [[mono()_1]] - code - src/theme/skin.ts
+- [[openRoom()]] - code - src/components/RoomsPanel.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[pulse()_2]] - code - src/components/TicketPost.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[ref_expo_camera]] - concept
+- [[roomCover()]] - code - src/components/RoomsPanel.tsx
+- [[row()_8]] - code - src/components/feed/InlineComments.tsx
+- [[row()_9]] - code - src/components/PostComposer.tsx
+- [[save()_4]] - code - src/components/ProfileEditSheet.tsx
+- [[section()]] - code - src/components/PostComposer.tsx
+- [[section()_1]] - code - src/components/RoomsPanel.tsx
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[song()_1]] - code - src/screens/RoomScreen.tsx
+- [[styles_96]] - code - src/components/PostCard.tsx
+- [[styles_97]] - code - src/components/PostComposer.tsx
+- [[styles_98]] - code - src/components/ProfileFeed.tsx
+- [[timeAgo()]] - code - src/data/social.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useHeart()]] - code - src/components/feed/SwipeFeed.tsx
+- [[useNav()]] - code - src/nav/Nav.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[useProfile()]] - code - src/data/profile.ts
+- [[withAlpha()_2]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,83 +105,73 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_Community 2]]
-- 65 edges to [[_COMMUNITY_Community 1]]
-- 59 edges to [[_COMMUNITY_Community 0]]
-- 34 edges to [[_COMMUNITY_Community 11]]
-- 29 edges to [[_COMMUNITY_Community 4]]
-- 29 edges to [[_COMMUNITY_Community 5]]
-- 28 edges to [[_COMMUNITY_Community 3]]
-- 23 edges to [[_COMMUNITY_Community 9]]
-- 20 edges to [[_COMMUNITY_Community 18]]
-- 18 edges to [[_COMMUNITY_Community 6]]
-- 16 edges to [[_COMMUNITY_Community 15]]
-- 15 edges to [[_COMMUNITY_Community 27]]
-- 13 edges to [[_COMMUNITY_Community 36]]
-- 12 edges to [[_COMMUNITY_Community 37]]
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 10 edges to [[_COMMUNITY_Community 26]]
-- 10 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 42]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 8 edges to [[_COMMUNITY_Community 85]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 7 edges to [[_COMMUNITY_Community 98]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 104]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 68]]
+- 125 edges to [[_COMMUNITY_Community 2]]
+- 85 edges to [[_COMMUNITY_Community 4]]
+- 45 edges to [[_COMMUNITY_Community 19]]
+- 33 edges to [[_COMMUNITY_Community 9]]
+- 33 edges to [[_COMMUNITY_Community 23]]
+- 31 edges to [[_COMMUNITY_Community 43]]
+- 30 edges to [[_COMMUNITY_Community 18]]
+- 29 edges to [[_COMMUNITY_Community 35]]
+- 28 edges to [[_COMMUNITY_Community 14]]
+- 27 edges to [[_COMMUNITY_Community 3]]
+- 26 edges to [[_COMMUNITY_Community 38]]
+- 23 edges to [[_COMMUNITY_Community 29]]
+- 23 edges to [[_COMMUNITY_Community 79]]
+- 18 edges to [[_COMMUNITY_Community 8]]
+- 15 edges to [[_COMMUNITY_Community 89]]
+- 14 edges to [[_COMMUNITY_Community 32]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 13 edges to [[_COMMUNITY_Community 11]]
+- 13 edges to [[_COMMUNITY_Community 69]]
+- 12 edges to [[_COMMUNITY_Community 96]]
+- 12 edges to [[_COMMUNITY_Community 24]]
+- 11 edges to [[_COMMUNITY_Community 109]]
+- 11 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 77]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 106]]
+- 7 edges to [[_COMMUNITY_Community 138]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 142]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 99]]
 - 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[useT()]] - degree 280, connects to 53 communities
-- [[i18nindex.ts]] - degree 115, connects to 51 communities
-- [[QueueSheet.tsx]] - degree 68, connects to 19 communities
-- [[Modal.tsx]] - degree 25, connects to 13 communities
-- [[Modal()]] - degree 43, connects to 12 communities
+- [[useNav()]] - degree 103, connects to 29 communities
+- [[PostCard.tsx]] - degree 69, connects to 22 communities
+- [[useActionSheet()]] - degree 63, connects to 22 communities
+- [[mono()_1]] - degree 71, connects to 21 communities
+- [[TextInput()]] - degree 50, connects to 19 communities

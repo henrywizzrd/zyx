@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 117
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[assert_2]] - code - scripts/test/import-missing.test.js
+- [[fill()]] - code - scripts/test/import-missing.test.js
+- [[fs_2]] - code - scripts/test/import-missing.test.js
+- [[has()]] - code - scripts/test/import-missing.test.js
+- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
+- [[mod_2]] - code - scripts/test/import-missing.test.js
+- [[path_3]] - code - scripts/test/import-missing.test.js
+- [[pure]] - code - scripts/test/import-missing.test.js
+- [[src_3]] - code - scripts/test/import-missing.test.js
+- [[test_2]] - code - scripts/test/import-missing.test.js
+- [[ts_2]] - code - scripts/test/import-missing.test.js
+- [[want()]] - code - scripts/test/import-missing.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[import-missing.test.js]] - degree 16, connects to 5 communities

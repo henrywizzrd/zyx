@@ -1,54 +1,52 @@
 ---
 type: community
-members: 41
+members: 39
 ---
 
 # Community 43
 
-**Members:** 41 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[GREY_DARK]] - code - src/components/WrapPill.tsx
-- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[Stage_1]] - code - src/components/playerStage.ts
-- [[Star()_1]] - code - src/components/WrapPill.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[listeners_3]] - code - src/components/playerStage.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[open()_7]] - code - src/components/WrapPill.tsx
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[run()_3]] - code - src/components/fxClock.ts
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_58]] - code - src/components/deck/Cassette.tsx
-- [[styles_59]] - code - src/components/WrapPill.tsx
-- [[subs_15]] - code - src/nav/motion.tsx
-- [[subscribe()_4]] - code - src/components/playerStage.ts
-- [[subscribe()_5]] - code - src/nav/motion.tsx
-- [[toon]] - code - src/components/WrapPill.tsx
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
-- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[CodeProfile()]] - code - src/components/codeui/LibraryWins.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
+- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
+- [[RegionButton()]] - code - src/screens/SectionScreen.tsx
+- [[RegionPicker()]] - code - src/screens/HomeScreen.tsx
+- [[Row()_7]] - code - src/components/HomeMini.tsx
+- [[Seg()_3]] - code - src/screens/LogOverview.tsx
+- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[drop()_2]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[fmt()_5]] - code - src/screens/NowPlayingScreen.tsx
+- [[label()_1]] - code - src/screens/LogScreen.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[ref_assets_code_banner_webp]] - concept
+- [[ref_react_airplay]] - concept
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[settle()_3]] - code - src/components/HomeMini.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
+- [[useT()]] - code - src/i18n/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,28 +56,71 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 49 edges to [[_COMMUNITY_Community 4]]
+- 35 edges to [[_COMMUNITY_Community 19]]
+- 31 edges to [[_COMMUNITY_Community 7]]
+- 29 edges to [[_COMMUNITY_Community 2]]
+- 26 edges to [[_COMMUNITY_Community 3]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 16]]
+- 14 edges to [[_COMMUNITY_Community 24]]
+- 13 edges to [[_COMMUNITY_Community 18]]
+- 13 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 89]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[WrapPill.tsx]] - degree 31, connects to 11 communities
-- [[motion.tsx]] - degree 23, connects to 7 communities
-- [[Cassette.tsx]] - degree 22, connects to 7 communities
-- [[WrapPill()]] - degree 12, connects to 5 communities
-- [[runLoop()]] - degree 12, connects to 4 communities
+- [[useT()]] - degree 295, connects to 55 communities
+- [[LogScreen()]] - degree 37, connects to 11 communities
+- [[LogCalendar()]] - degree 12, connects to 7 communities
+- [[AppGateLock()]] - degree 11, connects to 6 communities
+- [[LogDayList()]] - degree 10, connects to 6 communities

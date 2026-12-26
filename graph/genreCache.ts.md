@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 55"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_17
 ---
 
 # genreCache.ts
@@ -21,15 +21,15 @@ tags:
 - [[cacheSet()]] - `imports` [EXTRACTED]
 - [[cachedGenre()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[inflight_2]] - `contains` [EXTRACTED]
-- [[key()_1]] - `contains` [EXTRACTED]
+- [[inflight_1]] - `contains` [EXTRACTED]
+- [[key()]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadGenre()]] - `contains` [EXTRACTED]
-- [[mem_3]] - `contains` [EXTRACTED]
+- [[mem_1]] - `contains` [EXTRACTED]
 - [[prefetchThumbs()]] - `imports` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[warmGenres()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_17

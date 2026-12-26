@@ -1,22 +1,22 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 24"
+community: "Community 30"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_30
 ---
 
 # getInstaller()
 
 ## Connections
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]
-- [[get()]] - `calls` [EXTRACTED]
+- [[get()_1]] - `calls` [EXTRACTED]
 - [[startUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_30

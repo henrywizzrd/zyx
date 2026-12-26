@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 106
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MaskedView_1]] - code - src/components/Glass.tsx
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[ring()]] - code - src/components/Glass.tsx
-- [[styles_21]] - code - src/components/MiniPlayer.tsx
-- [[useFrame()]] - code - src/components/layout.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[create()]] - code - src/components/CreateRoomPopup.tsx
+- [[follow()]] - code - src/components/RoomsPanel.tsx
+- [[go()]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_1]] - code - src/components/RoomsPanel.tsx
+- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[run()]] - code - src/components/vibrate.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[toggle()]] - code - src/components/RoomPopups.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,33 +31,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 15 communities
-- [[useFrame()]] - degree 12, connects to 7 communities
-- [[MiniPlayer()]] - degree 12, connects to 5 communities
-- [[ArtSlab()]] - degree 10, connects to 5 communities
-- [[prewarmPlayer()]] - degree 9, connects to 5 communities
+- [[impactAsync()]] - degree 19, connects to 7 communities
+- [[goLive()]] - degree 9, connects to 5 communities
+- [[setRoomCover()]] - degree 7, connects to 5 communities
+- [[join()]] - degree 6, connects to 2 communities
+- [[open()_1]] - degree 4, connects to 2 communities

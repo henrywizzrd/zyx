@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/android-signing.js"
 type: "code"
-community: "Community 134"
+community: "Community 131"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_131
 ---
 
 # android-signing.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[app]] - `contains` [EXTRACTED]
 - [[bt]] - `contains` [EXTRACTED]
-- [[fs_8]] - `contains` [EXTRACTED]
+- [[fs_4]] - `contains` [EXTRACTED]
 - [[g]] - `contains` [EXTRACTED]
 - [[gradleFile]] - `contains` [EXTRACTED]
 - [[path_5]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[rel]] - `contains` [EXTRACTED]
 - [[use]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_131

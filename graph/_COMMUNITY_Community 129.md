@@ -1,14 +1,13 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 129
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
 - [[call()]] - code - src/music/zing.ts
 - [[h256()]] - code - src/music/zing.ts
 - [[norm()]] - code - src/music/zing.ts
@@ -27,11 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[zing.ts]] - degree 13, connects to 3 communities
 - [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community

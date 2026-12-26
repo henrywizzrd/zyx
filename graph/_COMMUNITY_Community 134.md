@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_8]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_5]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[apply()]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[clean()]] - code - src/player/crossfade.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners]] - code - src/player/crossfade.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[useCrossfade()]] - code - src/player/crossfade.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[crossfade.ts]] - degree 15, connects to 6 communities
+- [[setCrossfade()]] - degree 5, connects to 2 communities
+- [[audio()]] - degree 3, connects to 1 community
+- [[useCrossfade()]] - degree 3, connects to 1 community
+- [[FADE_MAX]] - degree 2, connects to 1 community

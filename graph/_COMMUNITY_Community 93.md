@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-copyFromChannel()]] - code - src/player/voiceRegister.ts
-- [[Heard]] - code - src/player/voiceRegister.ts
-- [[Pcm]] - code - src/player/voiceRegister.ts
-- [[Register]] - code - src/player/voiceRegister.ts
-- [[apply()_4]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[cents()]] - code - src/player/fxEngine.ts
-- [[hearRegister()]] - code - src/player/voiceRegister.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[raw()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[rest()]] - code - src/player/voiceRegister.ts
-- [[songInMemory()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[stopNode()_1]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[voiceRegister.ts]] - code - src/player/voiceRegister.ts
-- [[voiceSource()]] - code - src/player/fxEngine.ts
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert_4]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()_1]] - code - scripts/ci/app-source.js
+- [[fs_11]] - code - scripts/ci/app-source.js
+- [[fs_12]] - code - scripts/test/app-update.test.js
+- [[mod_4]] - code - scripts/test/app-update.test.js
+- [[path_7]] - code - scripts/ci/app-source.js
+- [[path_8]] - code - scripts/test/app-update.test.js
+- [[pure_1]] - code - scripts/test/app-update.test.js
+- [[ref_path]] - concept
+- [[rel_1]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_5]] - code - scripts/test/app-update.test.js
+- [[test_4]] - code - scripts/test/app-update.test.js
+- [[ts_4]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[songInMemory()]] - degree 8, connects to 2 communities
-- [[lib()]] - degree 7, connects to 2 communities
-- [[voiceSource()]] - degree 7, connects to 2 communities
-- [[bufferSource()]] - degree 4, connects to 2 communities
-- [[streamSource()]] - degree 3, connects to 2 communities
+- [[ref_path]] - degree 10, connects to 8 communities
+- [[app-update.test.js]] - degree 17, connects to 4 communities
+- [[app-source.js]] - degree 8, connects to 1 community

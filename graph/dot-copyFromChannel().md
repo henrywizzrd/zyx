@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/voiceRegister.ts"
 type: "code"
-community: "Community 93"
+community: "Community 5"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_5
 ---
 
 # .copyFromChannel()
@@ -15,4 +15,4 @@ tags:
 - [[Pcm]] - `method` [EXTRACTED]
 - [[hearRegister()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_5

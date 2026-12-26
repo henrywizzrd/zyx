@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 132
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[close()_1]] - code - src/components/AlexMessage.tsx
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()]] - code - src/components/AlexMessage.tsx
+- [[end()]] - code - src/components/AlexMessage.tsx
+- [[play()]] - code - src/components/AlexMessage.tsx
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +26,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[showAlexMessage()]] - degree 6, connects to 3 communities
+- [[AlexMessageHost()]] - degree 4, connects to 2 communities
+- [[reopenAlexMessage()]] - degree 3, connects to 2 communities
+- [[dismiss()]] - degree 3, connects to 1 community
+- [[close()_1]] - degree 3, connects to 1 community

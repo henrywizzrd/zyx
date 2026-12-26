@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 16"
+community: "Community 118"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_118
 ---
 
 # sceneMath.ts
@@ -25,4 +25,4 @@ tags:
 - [[waveUniforms()]] - `contains` [EXTRACTED]
 - [[waves()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_118

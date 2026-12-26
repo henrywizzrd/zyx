@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_16
 ---
 
 # DeckSheet.tsx
@@ -51,20 +51,20 @@ tags:
 - [[SleepValue()]] - `imports` [EXTRACTED]
 - [[SnowCap]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
-- [[VOICE_1]] - `contains` [EXTRACTED]
+- [[VOICE]] - `contains` [EXTRACTED]
 - [[VOICE_MAX]] - `imports` [EXTRACTED]
 - [[VOICE_MIN]] - `imports` [EXTRACTED]
 - [[VoiceHeard()]] - `imports` [EXTRACTED]
 - [[VoicePage()]] - `imports` [EXTRACTED]
 - [[WATER_DEFAULT]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
-- [[Word()]] - `imports` [EXTRACTED]
+- [[Word()_1]] - `imports` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[deckLook()]] - `imports` [EXTRACTED]
@@ -98,7 +98,7 @@ tags:
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_69]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[useCrossfade()]] - `imports` [EXTRACTED]
 - [[useDepth()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -110,4 +110,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useVoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_16

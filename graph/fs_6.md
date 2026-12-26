@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/import-missing.test.js"
+source_file: "scripts/ci/beta-variant.js"
 type: "code"
-community: "Community 124"
-location: "L4"
+community: "Community 83"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_83
 ---
 
 # fs
 
 ## Connections
-- [[import-missing.test.js]] - `contains` [EXTRACTED]
+- [[beta-variant.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_83

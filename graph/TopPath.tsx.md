@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/TopPath.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 80"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_80
 ---
 
 # TopPath.tsx
@@ -16,7 +16,7 @@ tags:
 - [[BAND_2]] - `contains` [EXTRACTED]
 - [[BAND_END]] - `contains` [EXTRACTED]
 - [[BAND_TOP]] - `contains` [EXTRACTED]
-- [[Btn()_4]] - `contains` [EXTRACTED]
+- [[Btn()_3]] - `contains` [EXTRACTED]
 - [[CODE]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[IconName_1]] - `imports` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TOP_PATH_H]] - `contains` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TopPath()]] - `contains` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[slug()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_80

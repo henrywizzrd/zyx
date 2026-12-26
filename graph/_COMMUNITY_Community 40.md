@@ -1,56 +1,58 @@
 ---
 type: community
-members: 43
+members: 45
 ---
 
 # Community 40
 
-**Members:** 43 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[BANKS]] - code - src/screens/SupportScreen.tsx
-- [[BILLS]] - code - src/data/donations.ts
-- [[Bill]] - code - src/data/donations.ts
-- [[Block()]] - code - src/screens/SupportScreen.tsx
-- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[FILTERS_1]] - code - src/screens/StatementScreen.tsx
-- [[Filter_2]] - code - src/screens/StatementScreen.tsx
-- [[Funding]] - code - src/data/donations.ts
-- [[Goal()]] - code - src/screens/SupportScreen.tsx
-- [[Goals]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SERVER_USD]] - code - src/data/donations.ts
-- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
-- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Way]] - code - src/data/donations.ts
-- [[amount()]] - code - src/screens/StatementScreen.tsx
-- [[build()_1]] - code - src/data/donations.ts
-- [[count()_1]] - code - src/screens/StatementScreen.tsx
-- [[day()_1]] - code - src/screens/StatementScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[giftHint()]] - code - src/screens/StatementScreen.tsx
-- [[goals()]] - code - src/data/donations.ts
-- [[iso()]] - code - src/data/donations.ts
-- [[money()]] - code - src/screens/StatementScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[ranking()]] - code - src/data/donations.ts
-- [[ref_assets_support_qr_momo_png]] - concept
-- [[ref_assets_support_qr_tcb_png]] - concept
-- [[ref_assets_support_qr_vcb_png]] - concept
-- [[sb()_7]] - code - src/data/donations.ts
-- [[serverMonth()]] - code - src/data/donations.ts
-- [[shortDay()]] - code - src/screens/SupportScreen.tsx
-- [[styles_55]] - code - src/screens/StatementScreen.tsx
-- [[styles_56]] - code - src/screens/SupportScreen.tsx
-- [[usd()]] - code - src/screens/SupportScreen.tsx
-- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
-- [[wayOf()]] - code - src/data/donations.ts
+- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
+- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
+- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
+- [[anon]] - code
+- [[host]] - code
+- [[m]] - code
+- [[me_1]] - code
+- [[pl]] - code
+- [[pos]] - code
+- [[prev]] - code
+- [[public.create_room()]] - code - supabase/015_music_rooms.sql
+- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.end_room()]] - code - supabase/015_music_rooms.sql
+- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
+- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
+- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
+- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
+- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
+- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
+- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
+- [[public.room_json()]] - code - supabase/015_music_rooms.sql
+- [[public.room_members]] - code - supabase/015_music_rooms.sql
+- [[public.room_messages]] - code - supabase/015_music_rooms.sql
+- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
+- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
+- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
+- [[public.rooms]] - code - supabase/015_music_rooms.sql
+- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
+- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
+- [[r]] - code
+- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
+- [[room_members_seen]] - code - supabase/015_music_rooms.sql
+- [[room_messages_room]] - code - supabase/015_music_rooms.sql
+- [[room_messages_user]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
+- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
+- [[row_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,27 +62,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 18]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 53, connects to 14 communities
-- [[StatementScreen.tsx]] - degree 38, connects to 8 communities
-- [[donations.ts]] - degree 26, connects to 3 communities
-- [[StatementScreen()]] - degree 20, connects to 3 communities
-- [[useFundingPage()]] - degree 7, connects to 3 communities
+- [[anon]] - degree 7, connects to 3 communities
+- [[public.rooms]] - degree 25, connects to 2 communities
+- [[015_music_rooms.sql]] - degree 27, connects to 1 community
+- [[public.room_members]] - degree 17, connects to 1 community
+- [[public.room_messages]] - degree 12, connects to 1 community

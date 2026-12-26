@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 26"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_26
 ---
 
 # Store
 
 ## Connections
-- [[dot-subscribe()]] - `method` [EXTRACTED]
+- [[dot-subscribe()_1]] - `method` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_26

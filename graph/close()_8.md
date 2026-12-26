@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 86"
-location: "L58"
+community: "Community 81"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_81
 ---
 
 # close()
 
 ## Connections
-- [[ReactMenu()]] - `contains` [EXTRACTED]
+- [[split()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_81

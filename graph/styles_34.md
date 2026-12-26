@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
 community: "Community 2"
-location: "L42"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

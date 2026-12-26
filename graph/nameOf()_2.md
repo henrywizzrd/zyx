@@ -1,21 +1,17 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 16"
-location: "L46"
+community: "Community 29"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_29
 ---
 
 # nameOf()
 
 ## Connections
-- [[camel()]] - `calls` [EXTRACTED]
-- [[wordsOf()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
-- [[writeCode()]] - `calls` [EXTRACTED]
-- [[writeInfo()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_29

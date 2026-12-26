@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 6"
+community: "Community 51"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_51
 ---
 
 # homeEvents.ts
@@ -21,6 +21,7 @@ tags:
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[emitHomeReselect()]] - `contains` [EXTRACTED]
 - [[emitTabShown()]] - `contains` [EXTRACTED]
+- [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[libSubs]] - `contains` [EXTRACTED]
 - [[onHomeReselect()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `contains` [EXTRACTED]
@@ -29,7 +30,7 @@ tags:
 - [[openLibraryPlaylists()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `contains` [EXTRACTED]
 - [[shownSubs]] - `contains` [EXTRACTED]
-- [[subs_24]] - `contains` [EXTRACTED]
+- [[subs_17]] - `contains` [EXTRACTED]
 - [[tabSubs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_51
