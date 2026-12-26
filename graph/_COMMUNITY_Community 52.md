@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 52
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[ImportFrom]] - code - src/data/importJob.ts
-- [[ImportStep]] - code - src/data/importJob.ts
-- [[Item_3]] - code - src/data/mock.ts
-- [[MissingList]] - code - src/data/importMissing.ts
-- [[T]] - code - src/data/importJob.ts
-- [[afterFound()]] - code - src/data/importMissing.ts
-- [[cancelImport()]] - code - src/data/importJob.ts
-- [[end()_3]] - code - src/data/importJob.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[followers]] - code - src/data/mock.ts
-- [[forgetMissing()]] - code - src/data/importMissing.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[getMissing()]] - code - src/data/importMissing.ts
-- [[gone()_1]] - code - src/data/importJob.ts
-- [[importJob.ts]] - code - src/data/importJob.ts
-- [[importMissing.ts]] - code - src/data/importMissing.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepMissing()]] - code - src/data/importMissing.ts
-- [[leaveOut()]] - code - src/data/importMissing.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[missingOf()]] - code - src/data/importMissing.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[parseYouTubeList()]] - code - src/data/importJob.ts
-- [[placeFor()]] - code - src/data/importMissing.ts
-- [[put()_2]] - code - src/data/importJob.ts
-- [[putFound()]] - code - src/data/importMissing.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[startImport()]] - code - src/data/importJob.ts
-- [[step_3]] - code - src/data/importJob.ts
-- [[subs_24]] - code - src/data/importJob.ts
-- [[took()]] - code - src/data/importJob.ts
-- [[tracks]] - code - src/data/mock.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[cache_6]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[f()_6]] - code - src/theme/effects/leaves.ts
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,43 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 10]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 22]]
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 69]]
-- 7 edges to [[_COMMUNITY_Community 133]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 48, connects to 24 communities
-- [[importJob.ts]] - degree 46, connects to 15 communities
-- [[importMissing.ts]] - degree 26, connects to 9 communities
-- [[startImport()]] - degree 24, connects to 8 communities
-- [[putFound()]] - degree 10, connects to 3 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[EffectOverlay()]] - degree 11, connects to 2 communities
+- [[drawLeaf()]] - degree 5, connects to 2 communities
+- [[makeLeafPaths()]] - degree 5, connects to 2 communities
+- [[leaves.ts]] - degree 11, connects to 1 community

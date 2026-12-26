@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 58"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_58
 ---
 
 # squish()
 
 ## Connections
-- [[dot-onPressIn()_1]] - `method` [EXTRACTED]
-- [[dot-onPressOut()_1]] - `method` [EXTRACTED]
+- [[dot-onPressIn()]] - `method` [EXTRACTED]
+- [[dot-onPressOut()]] - `method` [EXTRACTED]
 - [[AppleDockLand()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_58

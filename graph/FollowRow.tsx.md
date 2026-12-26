@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # FollowRow.tsx
@@ -46,7 +46,7 @@ tags:
 - [[isLightBg()]] - `imports` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[onPostPatch()]] - `imports` [EXTRACTED]
 - [[openComposer()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
@@ -60,10 +60,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_4]] - `contains` [EXTRACTED]
+- [[styles_97]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

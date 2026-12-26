@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 136
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[subs_6]] - code - src/components/AudioModeSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,20 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 18, connects to 8 communities
-- [[SoundSheet.tsx]] - degree 10, connects to 4 communities
-- [[openAudioMode()]] - degree 5, connects to 2 communities
-- [[AudioModeHost()]] - degree 4, connects to 2 communities
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

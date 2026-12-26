@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 63"
-location: "L64"
+community: "Community 69"
+location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_63
+  - community/Community_69
 ---
 
 # subscribe()
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
-- [[useBlurLevel()]] - `indirect_call` [INFERRED]
-- [[useBlurPick()]] - `indirect_call` [INFERRED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[usePageSliding()]] - `indirect_call` [INFERRED]
+- [[useSliding()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_63
+#graphify/code #graphify/INFERRED #community/Community_69

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 97"
-location: "L283"
+community: "Community 95"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_95
 ---
 
 # styles
 
 ## Connections
-- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_95

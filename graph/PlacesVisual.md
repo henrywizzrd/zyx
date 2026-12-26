@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 105"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_105
 ---
 
 # PlacesVisual
@@ -16,4 +16,4 @@ tags:
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
 - [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_105

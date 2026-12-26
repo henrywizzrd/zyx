@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[EYES]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +31,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 115]]
+- 10 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
+- [[fxClock.ts]] - degree 10, connects to 6 communities
+- [[tabFade.ts]] - degree 7, connects to 4 communities
+- [[TabFadeCtx]] - degree 5, connects to 2 communities
+- [[Alex2D]] - degree 8, connects to 1 community

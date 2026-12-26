@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 62"
+community: "Community 47"
 location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_47
 ---
 
 # leaveRoom()
@@ -18,9 +18,9 @@ tags:
 - [[getActiveRoom()]] - `calls` [EXTRACTED]
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[release()_1]] - `calls` [EXTRACTED]
+- [[release()_2]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[sb()_7]] - `calls` [EXTRACTED]
 - [[setActive()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_47

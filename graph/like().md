@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 27"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_27
 ---
 
 # like()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[InlineComments()]] - `contains` [EXTRACTED]
 - [[patch()]] - `contains` [EXTRACTED]
-- [[row()_1]] - `calls` [EXTRACTED]
+- [[row()_9]] - `calls` [EXTRACTED]
 - [[setCommentLike()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_27

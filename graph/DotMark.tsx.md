@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/DotMark.tsx"
 type: "code"
-community: "Community 155"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_19
 ---
 
 # DotMark.tsx
@@ -21,4 +21,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_19

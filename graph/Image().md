@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # Image()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
@@ -69,10 +69,10 @@ tags:
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
+- [[cover()_3]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
-- [[row()_1]] - `calls` [EXTRACTED]
-- [[row()_5]] - `calls` [EXTRACTED]
+- [[row()_9]] - `calls` [EXTRACTED]
+- [[row()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

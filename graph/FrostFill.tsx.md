@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/FrostFill.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # FrostFill.tsx
@@ -17,7 +17,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[EDGE_1]] - `contains` [EXTRACTED]
+- [[EDGE_2]] - `contains` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill()]] - `contains` [EXTRACTED]
@@ -45,7 +45,6 @@ tags:
 - [[SkinFill()]] - `imports` [EXTRACTED]
 - [[SkinFill.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UpdatesScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -68,4 +67,4 @@ tags:
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

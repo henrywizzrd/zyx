@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 42
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-run()_3]] - code - src/components/CenterMenu.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[Sheet()_3]] - code - src/components/GlassWarning.tsx
-- [[add()_4]] - code - src/components/QrSheet.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[close()_3]] - code - src/components/kit/Popup.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()_1]] - code - src/components/kit/Popup.tsx
-- [[find()]] - code - src/components/QrSheet.tsx
-- [[fold()]] - code - src/components/CountryPicker.tsx
-- [[gone()]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()_3]] - code - src/components/GlassWarning.tsx
-- [[ref_react_native_qrcode_svg]] - concept
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[set()_5]] - code - src/components/QrSheet.tsx
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[share()_1]] - code - src/components/QrSheet.tsx
-- [[styles_68]] - code - src/components/CountryPicker.tsx
-- [[subs_17]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[Origin_1]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[setState()_1]] - code - src/screens/WrapScreen.tsx
+- [[state_3]] - code - src/screens/WrapScreen.tsx
+- [[subs_17]] - code - src/screens/WrapScreen.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,41 +54,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 77]]
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 133]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 102]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 33 edges to [[_COMMUNITY_Community 61]]
+- 14 edges to [[_COMMUNITY_Community 108]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[QrSheet.tsx]] - degree 41, connects to 17 communities
-- [[PopupSheet()]] - degree 28, connects to 9 communities
-- [[PopButtons()]] - degree 23, connects to 9 communities
-- [[CenterMenu.tsx]] - degree 19, connects to 9 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 8 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 18 communities
+- [[fontsLoaded()]] - degree 9, connects to 5 communities
+- [[WrapHost()]] - degree 10, connects to 4 communities
+- [[openWrap()]] - degree 4, connects to 2 communities
+- [[wrapYear()]] - degree 4, connects to 1 community

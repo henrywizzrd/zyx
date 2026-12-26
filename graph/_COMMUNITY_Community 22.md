@@ -1,70 +1,72 @@
 ---
 type: community
-members: 57
+members: 59
 ---
 
 # Community 22
 
-**Members:** 57 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[dot-run()]] - code - src/components/useSongMenu.ts
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[ArtistPage]] - code - src/nav/Nav.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[Song]] - code - src/data/songOrder.ts
-- [[SongOrder]] - code - src/data/songOrder.ts
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[Translate]] - code - src/i18n/index.ts
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[ZyxList]] - code - src/data/shareLink.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[deleteAppFile()]] - code - src/data/images.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[popRow()]] - code - src/theme/pop.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
-- [[roundGlass()_1]] - code - src/screens/CollectionScreen.tsx
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[songOrder.ts]] - code - src/data/songOrder.ts
-- [[sortSongs()]] - code - src/data/songOrder.ts
-- [[styles_43]] - code - src/screens/CollectionScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[useSongMenu()]] - code - src/components/useSongMenu.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
-- [[zyxListIn()]] - code - src/data/shareLink.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,60 +76,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 7]]
-- 25 edges to [[_COMMUNITY_Community 10]]
-- 24 edges to [[_COMMUNITY_Community 6]]
-- 24 edges to [[_COMMUNITY_Community 2]]
-- 18 edges to [[_COMMUNITY_Community 41]]
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 59]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 3]]
-- 11 edges to [[_COMMUNITY_Community 74]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 36]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 8 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 3 edges to [[_COMMUNITY_Community 155]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 10 edges to [[_COMMUNITY_Community 129]]
+- 4 edges to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 154, connects to 37 communities
-- [[Nav.tsx]] - degree 58, connects to 20 communities
-- [[CollectionScreen()]] - degree 72, connects to 19 communities
-- [[useSongMenu.ts]] - degree 23, connects to 14 communities
-- [[MoreDots.tsx]] - degree 21, connects to 12 communities
+- [[appIcons.ts]] - degree 82, connects to 10 communities
+- [[appIconsAvailable()]] - degree 3, connects to 1 community
+- [[ref_expo]] - degree 2, connects to 1 community

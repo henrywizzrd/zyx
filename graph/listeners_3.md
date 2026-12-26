@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/data/db.ts"
 type: "code"
 community: "Community 23"
-location: "L263"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # listeners
 
 ## Connections
-- [[community.ts]] - `contains` [EXTRACTED]
+- [[db.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

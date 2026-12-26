@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 23"
+community: "Community 8"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_8
 ---
 
 # timeAgo()
@@ -21,9 +21,9 @@ tags:
 - [[PostCard()]] - `calls` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[row()_1]] - `calls` [EXTRACTED]
-- [[row()_5]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
+- [[row()_9]] - `calls` [EXTRACTED]
+- [[row()_10]] - `calls` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_8

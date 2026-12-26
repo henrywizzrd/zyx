@@ -1,18 +1,18 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 10"
-location: "L48"
+community: "Community 109"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_109
 ---
 
 # open()
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_109

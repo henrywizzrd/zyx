@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 96"
+community: "Community 77"
 location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_77
 ---
 
 # toggle()
@@ -16,4 +16,4 @@ tags:
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_77

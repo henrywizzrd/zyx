@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 8"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_8
 ---
 
 # cam()
@@ -16,4 +16,4 @@ tags:
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ref_expo_camera]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_8

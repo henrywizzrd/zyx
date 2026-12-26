@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 24"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_24
 ---
 
 # GlassPane()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Accents()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
-- [[Label()]] - `calls` [EXTRACTED]
+- [[Label()_3]] - `calls` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[Seg()]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThrottle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_24

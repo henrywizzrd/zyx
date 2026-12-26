@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_4
 ---
 
 # pages.tsx
@@ -47,7 +47,7 @@ tags:
 - [[Zone()]] - `contains` [EXTRACTED]
 - [[at()_4]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_2]] - `contains` [EXTRACTED]
+- [[clock()_3]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -68,11 +68,11 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_63]] - `contains` [EXTRACTED]
+- [[styles_69]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_4

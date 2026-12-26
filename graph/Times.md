@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 17"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_17
 ---
 
 # Times
@@ -15,8 +15,8 @@ tags:
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmt()_1]] - `calls` [EXTRACTED]
+- [[fmt()_2]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 - [[useScrubSec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_17

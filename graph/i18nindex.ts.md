@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # i18n/index.ts
@@ -96,6 +96,7 @@ tags:
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
+- [[StatementScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[StringKey]] - `re_exports` [EXTRACTED]
@@ -124,4 +125,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

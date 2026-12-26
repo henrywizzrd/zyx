@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/starry.ts"
 type: "code"
-community: "Community 68"
+community: "Community 62"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_62
 ---
 
 # STARRY_SKSL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[starry.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_62

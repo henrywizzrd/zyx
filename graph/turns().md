@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/looks.ts"
 type: "code"
-community: "Community 21"
+community: "Community 14"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_14
 ---
 
 # turns()
@@ -16,4 +16,4 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[looks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_14

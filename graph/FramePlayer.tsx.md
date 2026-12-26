@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_17
 ---
 
 # FramePlayer.tsx
@@ -27,7 +27,7 @@ tags:
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal]] - `imports` [EXTRACTED]
+- [[Pal_1]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerDots()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -50,14 +50,14 @@ tags:
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverGradient.ts]] - `imports_from` [EXTRACTED]
 - [[css()_1]] - `contains` [EXTRACTED]
-- [[fmt()_1]] - `contains` [EXTRACTED]
+- [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lineWidth()]] - `contains` [EXTRACTED]
-- [[lum()_2]] - `contains` [EXTRACTED]
+- [[lum()]] - `contains` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[ringFraction()]] - `imports` [EXTRACTED]
 - [[sceneOf()]] - `contains` [EXTRACTED]
 - [[setScrubSec()]] - `imports` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_43]] - `contains` [EXTRACTED]
 - [[tame()]] - `contains` [EXTRACTED]
 - [[toHsl()_1]] - `contains` [EXTRACTED]
 - [[toRgb()]] - `contains` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_17

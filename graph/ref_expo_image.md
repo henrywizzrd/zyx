@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 108"
+community: "Community 70"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_70
 ---
 
 # ref_expo_image
@@ -20,4 +20,4 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonBackground()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_108
+#graphify/concept #graphify/EXTRACTED #community/Community_70

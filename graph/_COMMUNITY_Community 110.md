@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_2]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/build-number.js
+- [[fs_2]] - code - scripts/ci/lab-variant.js
+- [[fs_3]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/build-number.js
+- [[j_2]] - code - scripts/ci/lab-variant.js
+- [[j_3]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[n]] - code - scripts/ci/build-number.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[useLiquidEpochIf()]] - degree 3, connects to 2 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[ref_fs]] - degree 14, connects to 9 communities

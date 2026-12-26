@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 11"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_11
 ---
 
 # BeachNowPlaying()
@@ -17,17 +17,17 @@ tags:
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
-- [[Row()_7]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Star()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[audio()]] - `calls` [EXTRACTED]
-- [[btn()_3]] - `contains` [EXTRACTED]
+- [[btn()]] - `contains` [EXTRACTED]
 - [[buildBeach()]] - `calls` [EXTRACTED]
 - [[getLiveRate()]] - `calls` [EXTRACTED]
-- [[line()_1]] - `contains` [EXTRACTED]
+- [[line()]] - `contains` [EXTRACTED]
 - [[onVolume()]] - `contains` [EXTRACTED]
 - [[ref_assets_fonts_zyxhand_ttf]] - `imports_from` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_11

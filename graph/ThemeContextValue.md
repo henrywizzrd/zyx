@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 54"
 location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_54
 ---
 
 # ThemeContextValue
@@ -25,4 +25,4 @@ tags:
 - [[ThemePresetId]] - `references` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 80"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_80
 ---
 
 # Scale.tsx
@@ -32,6 +32,6 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_94]] - `contains` [EXTRACTED]
+- [[styles_104]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_80

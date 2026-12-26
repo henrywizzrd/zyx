@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L27"
+community: "Community 32"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_32
 ---
 
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[SupportScreen()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_32

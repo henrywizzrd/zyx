@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 88"
+community: "Community 74"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_74
 ---
 
 # AlexLook
@@ -15,4 +15,4 @@ tags:
 - [[Alex.tsx]] - `imports` [EXTRACTED]
 - [[alex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_74

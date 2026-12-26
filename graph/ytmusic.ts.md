@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 24"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_64
 ---
 
 # ytmusic.ts
@@ -33,7 +33,7 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Shelf]] - `contains` [EXTRACTED]
-- [[Song_1]] - `contains` [EXTRACTED]
+- [[Song]] - `contains` [EXTRACTED]
 - [[SuggestItem]] - `contains` [EXTRACTED]
 - [[SuggestKind]] - `contains` [EXTRACTED]
 - [[Suggestions]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[argb()]] - `contains` [EXTRACTED]
 - [[artistsOf()]] - `contains` [EXTRACTED]
-- [[browse()_1]] - `contains` [EXTRACTED]
+- [[browse()]] - `contains` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
 - [[coreTitle()]] - `contains` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_64

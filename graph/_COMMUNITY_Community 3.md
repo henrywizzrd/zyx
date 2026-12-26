@@ -1,116 +1,109 @@
 ---
 type: community
-members: 103
+members: 96
 ---
 
 # Community 3
 
-**Members:** 103 nodes
+**Members:** 96 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[Cover()_1]] - code - src/components/Cover.tsx
-- [[Cover.tsx]] - code - src/components/Cover.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DARK]] - code - src/screens/MinimalPlayer.tsx
-- [[DOTS]] - code - src/components/MoreDots.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[EASY]] - code - src/screens/FramePlayer.tsx
-- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
-- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[Hsl]] - code - src/screens/FramePlayer.tsx
-- [[LIGHT]] - code - src/screens/MinimalPlayer.tsx
-- [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
-- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_3]] - code - src/screens/MinimalPlayer.tsx
-- [[MaskedView_6]] - code - src/screens/HaloPlayer.tsx
-- [[MinimalNowPlaying()]] - code - src/screens/MinimalPlayer.tsx
-- [[MinimalPlayer.tsx]] - code - src/screens/MinimalPlayer.tsx
-- [[Pal]] - code - src/screens/HaloPlayer.tsx
-- [[Pal_1]] - code - src/screens/MinimalPlayer.tsx
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[Row()_7]] - code - src/screens/BeachPlayer.tsx
-- [[Scene]] - code - src/screens/FramePlayer.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[SmartImage()]] - code - src/components/Cover.tsx
-- [[Star()]] - code - src/screens/BeachPlayer.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Timeline]] - code - src/screens/MinimalPlayer.tsx
-- [[Times]] - code - src/screens/FramePlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
-- [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[at()_1]] - code - src/components/Slider.tsx
-- [[at()_2]] - code - src/screens/FramePlayer.tsx
-- [[audio()]] - code - src/music/lazy.ts
-- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[css()_1]] - code - src/screens/FramePlayer.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[f()_4]] - code - src/screens/FramePlayer.tsx
-- [[fmt()_1]] - code - src/screens/FramePlayer.tsx
-- [[fmt()_2]] - code - src/screens/HaloPlayer.tsx
-- [[fmt()_3]] - code - src/screens/MinimalPlayer.tsx
-- [[gap()]] - code - src/screens/MinimalPlayer.tsx
-- [[getOffline()]] - code - src/data/net.ts
-- [[hold()_1]] - code - src/components/Slider.tsx
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()_1]] - code - src/screens/BeachPlayer.tsx
-- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
-- [[localCover()]] - code - src/data/downloads.ts
-- [[lum()_2]] - code - src/screens/FramePlayer.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[picture()_1]] - code - src/screens/MinimalPlayer.tsx
-- [[rgb()]] - code - src/screens/BeachPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[small()]] - code - src/screens/FramePlayer.tsx
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[step()]] - code - src/screens/FramePlayer.tsx
-- [[styles_53]] - code - src/screens/BeachPlayer.tsx
-- [[styles_54]] - code - src/screens/FramePlayer.tsx
-- [[styles_55]] - code - src/screens/HaloPlayer.tsx
-- [[styles_56]] - code - src/screens/MinimalPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[tile()_2]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
-- [[toRgb()]] - code - src/screens/FramePlayer.tsx
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useLyrics()]] - code - src/music/lyrics.ts
-- [[usePal()]] - code - src/screens/HaloPlayer.tsx
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[useReverb()]] - code - src/player/fxEngine.ts
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
+- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
+- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
+- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
+- [[Filter_2]] - code - src/screens/LibraryScreen.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
+- [[Item_3]] - code - src/screens/LibraryScreen.tsx
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ICON_1]] - code - src/screens/SearchScreen.tsx
+- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
+- [[LibraryEntry]] - code - src/data/library.ts
+- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
+- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
+- [[MINIMAL_DARK]] - code - src/theme/skin.ts
+- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
+- [[MaskedView_5]] - code - src/components/TabHeader.tsx
+- [[MaskedView_6]] - code - src/screens/LibraryScreen.tsx
+- [[MaskedView_7]] - code - src/screens/SearchScreen.tsx
+- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
+- [[OfflineBanner()]] - code - src/components/OfflineBanner.tsx
+- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
+- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[Sort]] - code - src/screens/LibraryScreen.tsx
+- [[Stagger()]] - code - src/components/Stagger.tsx
+- [[Stagger.tsx]] - code - src/components/Stagger.tsx
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cache_3]] - code - src/theme/skin.ts
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[card()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[clear()]] - code - src/screens/SearchScreen.tsx
+- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
+- [[isToon()]] - code - src/theme/skin.ts
+- [[matChip()]] - code - src/theme/skin.ts
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[norm()_1]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[openCard()_2]] - code - src/screens/SearchScreen.tsx
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[play()_2]] - code - src/screens/SearchScreen.tsx
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[ref_expo_blur]] - concept
+- [[ref_material_material_color_utilities]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[rgbOf()_1]] - code - src/screens/SearchScreen.tsx
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[solidChrome()]] - code - src/theme/skin.ts
+- [[styles_61]] - code - src/components/TabHeader.tsx
+- [[styles_62]] - code - src/screens/LibraryScreen.tsx
+- [[styles_63]] - code - src/screens/LiveTabScreen.tsx
+- [[styles_64]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[useOffline()]] - code - src/data/net.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -120,71 +113,81 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 1]]
-- 44 edges to [[_COMMUNITY_Community 21]]
-- 33 edges to [[_COMMUNITY_Community 18]]
-- 31 edges to [[_COMMUNITY_Community 67]]
-- 25 edges to [[_COMMUNITY_Community 9]]
-- 21 edges to [[_COMMUNITY_Community 26]]
-- 20 edges to [[_COMMUNITY_Community 25]]
-- 20 edges to [[_COMMUNITY_Community 5]]
-- 18 edges to [[_COMMUNITY_Community 7]]
-- 14 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 53]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 83]]
-- 10 edges to [[_COMMUNITY_Community 61]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 64]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 136]]
-- 6 edges to [[_COMMUNITY_Community 8]]
+- 70 edges to [[_COMMUNITY_Community 1]]
+- 58 edges to [[_COMMUNITY_Community 0]]
+- 55 edges to [[_COMMUNITY_Community 2]]
+- 42 edges to [[_COMMUNITY_Community 12]]
+- 40 edges to [[_COMMUNITY_Community 8]]
+- 39 edges to [[_COMMUNITY_Community 5]]
+- 28 edges to [[_COMMUNITY_Community 19]]
+- 22 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 72]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 25]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 94]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 78]]
 - 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[Cover.tsx]] - degree 75, connects to 39 communities
-- [[SmartImage()]] - degree 121, connects to 32 communities
-- [[HaloPlayer.tsx]] - degree 83, connects to 25 communities
-- [[MinimalPlayer.tsx]] - degree 62, connects to 22 communities
-- [[FramePlayer.tsx]] - degree 75, connects to 20 communities
+- [[LibraryScreen.tsx]] - degree 191, connects to 41 communities
+- [[skin.ts]] - degree 115, connects to 35 communities
+- [[SearchScreen.tsx]] - degree 141, connects to 27 communities
+- [[LiveTabScreen.tsx]] - degree 60, connects to 20 communities
+- [[SearchScreen()]] - degree 65, connects to 15 communities

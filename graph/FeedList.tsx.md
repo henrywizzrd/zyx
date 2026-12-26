@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_8
 ---
 
 # FeedList.tsx
@@ -22,8 +22,8 @@ tags:
 - [[onPostPatch()]] - `imports` [EXTRACTED]
 - [[rankPage()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
-- [[score()]] - `contains` [EXTRACTED]
+- [[score()_2]] - `contains` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[useFeed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_8

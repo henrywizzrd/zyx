@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
+- [[DirCache]] - code - scripts/ci/player-cache.mjs
+- [[cache]] - code - scripts/ci/player-cache.mjs
+- [[dir]] - code - scripts/ci/player-cache.mjs
+- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
+- [[ref_node_fs]] - concept
+- [[ref_node_module]] - concept
+- [[ref_node_path]] - concept
+- [[ref_youtubei_js]] - concept
+- [[require]] - code - scripts/ci/player-cache.mjs
+- [[t0]] - code - scripts/ci/player-cache.mjs
+- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
+- [[written]] - code - scripts/ci/player-cache.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,26 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
-- [[fxClock.ts]] - degree 10, connects to 7 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[tabFade.ts]] - degree 7, connects to 4 communities
-- [[Alex2D]] - degree 8, connects to 2 communities
+- [[ref_youtubei_js]] - degree 3, connects to 2 communities

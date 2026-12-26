@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/code-scene.test.js"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 116"
-location: "L14"
+community: "Community 11"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_11
 ---
 
 # at()
 
 ## Connections
-- [[code-scene.test.js]] - `contains` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]

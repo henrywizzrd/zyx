@@ -32,6 +32,7 @@ tags:
 - [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
+- [[StatementScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]

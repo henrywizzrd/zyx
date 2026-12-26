@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 119
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[HOOK]] - code - scripts/test/code-player.test.js
-- [[VERSE]] - code - scripts/test/code-player.test.js
-- [[assert_1]] - code - scripts/test/code-player.test.js
-- [[code-player.test.js]] - code - scripts/test/code-player.test.js
-- [[fs_5]] - code - scripts/test/code-player.test.js
-- [[mod_1]] - code - scripts/test/code-player.test.js
-- [[path_2]] - code - scripts/test/code-player.test.js
-- [[show()]] - code - scripts/test/code-player.test.js
-- [[song()]] - code - scripts/test/code-player.test.js
-- [[src_2]] - code - scripts/test/code-player.test.js
-- [[test_1]] - code - scripts/test/code-player.test.js
-- [[ts_1]] - code - scripts/test/code-player.test.js
+- [[DEFAULT]] - code - src/components/search/layout.ts
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[one()]] - code - src/components/search/layout.ts
+- [[sameLayout()]] - code - src/components/search/layout.ts
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[subs_3]] - code - src/components/search/layout.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[code-player.test.js]] - degree 16, connects to 4 communities
+- [[searchlayout.ts]] - degree 23, connects to 9 communities
+- [[getSearchLayout()]] - degree 6, connects to 3 communities
+- [[setSearchLayout()]] - degree 6, connects to 3 communities
+- [[SearchLayout]] - degree 3, connects to 2 communities
+- [[sameLayout()]] - degree 3, connects to 1 community

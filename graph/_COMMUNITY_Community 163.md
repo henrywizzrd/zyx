@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # Community 163
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +18,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_163
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 8]]
+
+## Top bridge nodes
+- [[InlineHandle]] - degree 4, connects to 1 community

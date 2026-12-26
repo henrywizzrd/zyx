@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 61"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_61
 ---
 
 # useLand()
@@ -21,4 +21,4 @@ tags:
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 2"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_2
 ---
 
 # SearchDiscover()
 
 ## Connections
-- [[Browse()]] - `calls` [EXTRACTED]
+- [[Browse()_1]] - `calls` [EXTRACTED]
 - [[MoreSongs()]] - `calls` [EXTRACTED]
 - [[NoSongs()]] - `calls` [EXTRACTED]
 - [[Rows()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Wall()]] - `calls` [EXTRACTED]
 - [[useSearchLayout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_2

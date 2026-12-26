@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_19
 ---
 
 # ArtistScreen.tsx
@@ -27,7 +27,7 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
-- [[MaskedView_10]] - `contains` [EXTRACTED]
+- [[MaskedView_4]] - `contains` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
@@ -80,7 +80,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_67]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -100,4 +100,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_19

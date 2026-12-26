@@ -2,7 +2,7 @@
 source_file: "src/data/donations.ts"
 type: "code"
 community: "Community 0"
-location: "L44"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[donations.ts]] - `contains` [EXTRACTED]
 - [[useFunding()]] - `calls` [EXTRACTED]
+- [[useFundingPage()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

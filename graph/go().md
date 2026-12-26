@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 124"
-location: "L470"
+community: "Community 105"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_105
 ---
 
 # go()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[close()]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_105

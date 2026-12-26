@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 172"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_172
 ---
 
 # HeroPage
@@ -15,4 +15,4 @@ tags:
 - [[dot-onPress()]] - `method` [EXTRACTED]
 - [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_172

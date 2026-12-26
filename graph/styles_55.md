@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L540"
+community: "Community 28"
+location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_28
 ---
 
 # styles
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_28

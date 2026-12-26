@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/images.ts"
 type: "code"
-community: "Community 72"
+community: "Community 29"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_29
 ---
 
 # releasePortrait()
@@ -20,6 +20,6 @@ tags:
 - [[letTurn()]] - `calls` [EXTRACTED]
 - [[pick()_5]] - `calls` [EXTRACTED]
 - [[pickSquareImage()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 123
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[assert_3]] - code - scripts/test/song-order.test.js
-- [[fs_7]] - code - scripts/test/song-order.test.js
-- [[list]] - code - scripts/test/song-order.test.js
-- [[mod_3]] - code - scripts/test/song-order.test.js
-- [[names()]] - code - scripts/test/song-order.test.js
-- [[path_4]] - code - scripts/test/song-order.test.js
-- [[ref_typescript]] - concept
-- [[song-order.test.js]] - code - scripts/test/song-order.test.js
-- [[src_4]] - code - scripts/test/song-order.test.js
-- [[test_3]] - code - scripts/test/song-order.test.js
-- [[ts_3]] - code - scripts/test/song-order.test.js
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[FALLBACK]] - code - src/components/DockIcons.tsx
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[circle()]] - code - src/components/TabIcon.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +29,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 8 edges to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[ref_typescript]] - degree 5, connects to 4 communities
-- [[song-order.test.js]] - degree 14, connects to 3 communities
+- [[DockIcons.tsx]] - degree 25, connects to 11 communities
+- [[TabId]] - degree 8, connects to 5 communities
+- [[TabIcon.tsx]] - degree 13, connects to 4 communities
+- [[DockGlyph()]] - degree 12, connects to 4 communities
+- [[LiveGlyph()]] - degree 4, connects to 2 communities

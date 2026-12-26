@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchFocus.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 18"
-location: "L103"
+community: "Community 12"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_12
 ---
 
 # styles
 
 ## Connections
-- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_12

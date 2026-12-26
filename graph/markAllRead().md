@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 93"
+community: "Community 85"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_85
 ---
 
 # markAllRead()
@@ -18,6 +18,6 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `contains` [EXTRACTED]
 - [[readAll()]] - `calls` [EXTRACTED]
-- [[sb()_11]] - `calls` [EXTRACTED]
+- [[sb()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_85

@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 113
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[Place]] - code - src/data/collection.ts
-- [[itemKey()]] - code - src/data/collection.ts
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_2]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[listeners]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[setState()]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[subscribe()_1]] - code - src/data/appGate.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[GlobeTexture]] - degree 13, connects to 2 communities
-- [[itemKey()]] - degree 9, connects to 2 communities
-- [[CollectionItem]] - degree 8, connects to 2 communities
-- [[Place]] - degree 4, connects to 2 communities
-- [[dot-paintCard()]] - degree 8, connects to 1 community
+- [[appGate.ts]] - degree 23, connects to 6 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadSavedGate()]] - degree 6, connects to 2 communities
+- [[channelName()]] - degree 4, connects to 2 communities
+- [[startAppGate()]] - degree 5, connects to 1 community

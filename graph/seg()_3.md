@@ -1,20 +1,19 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 14"
-location: "L65"
+community: "Community 15"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_15
 ---
 
 # seg()
 
 ## Connections
-- [[LookStep()]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_15

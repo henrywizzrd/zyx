@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 34"
+community: "Community 50"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_50
 ---
 
 # clearBench()
@@ -15,4 +15,4 @@ tags:
 - [[FpsMeter.tsx]] - `imports` [EXTRACTED]
 - [[bench.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_50

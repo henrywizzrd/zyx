@@ -1,17 +1,26 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 6"
-location: "L704"
+community: "Community 47"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_47
 ---
 
 # open()
 
 ## Connections
-- [[usePicksModel()]] - `contains` [EXTRACTED]
+- [[isReaction()]] - `calls` [EXTRACTED]
+- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[notify()_1]] - `calls` [EXTRACTED]
+- [[roomEnded()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
+- [[setActive()]] - `calls` [EXTRACTED]
+- [[toMessage()]] - `indirect_call` [INFERRED]
+- [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_47

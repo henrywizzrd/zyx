@@ -1,22 +1,17 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L38"
+community: "Community 24"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_24
 ---
 
 # nameOf()
 
 ## Connections
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_24

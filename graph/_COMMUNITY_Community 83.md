@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 83
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()_1]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()_1]] - code - src/screens/beachFlat.ts
-- [[rng()_1]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 21 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[beachFlat.ts]] - degree 19, connects to 2 communities
-- [[buildBeach()]] - degree 14, connects to 1 community
-- [[rng()_1]] - degree 3, connects to 1 community
-- [[SURGE]] - degree 2, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[searchPlaylists()]] - degree 7, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

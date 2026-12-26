@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 56"
-location: "L360"
+community: "Community 6"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

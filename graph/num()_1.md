@@ -1,23 +1,18 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 8"
-location: "L57"
+community: "Community 91"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_91
 ---
 
 # num()
 
 ## Connections
-- [[Boarding()]] - `calls` [EXTRACTED]
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[CountUp()]] - `calls` [EXTRACTED]
-- [[Destinations()]] - `calls` [EXTRACTED]
-- [[Landed()]] - `calls` [EXTRACTED]
-- [[MostFlown()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[donations.ts]] - `contains` [EXTRACTED]
+- [[fetchFunding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_91

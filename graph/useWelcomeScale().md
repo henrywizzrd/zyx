@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Onboarding.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 35"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_35
 ---
 
 # useWelcomeScale()
@@ -21,4 +21,4 @@ tags:
 - [[Onboarding.tsx]] - `contains` [EXTRACTED]
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_35

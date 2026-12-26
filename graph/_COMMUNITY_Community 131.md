@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[f()_1]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[norm()]] - code - src/music/zing.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[zing.ts]] - degree 13, connects to 3 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[LyricLine]] - degree 2, connects to 1 community

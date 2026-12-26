@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 105"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_105
 ---
 
 # AccountDrawer()
@@ -21,27 +21,27 @@ tags:
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[PlacesVisual]] - `calls` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
-- [[Sweep()_1]] - `calls` [EXTRACTED]
+- [[Sweep()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeVisual()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_4]] - `contains` [EXTRACTED]
-- [[close()_6]] - `contains` [EXTRACTED]
-- [[fade()_1]] - `contains` [EXTRACTED]
-- [[finish()_2]] - `contains` [EXTRACTED]
+- [[card()]] - `contains` [EXTRACTED]
+- [[close()]] - `contains` [EXTRACTED]
+- [[fade()]] - `contains` [EXTRACTED]
+- [[finish()]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
-- [[go()_2]] - `contains` [EXTRACTED]
+- [[go()]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[mini()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_3]] - `contains` [EXTRACTED]
-- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[onDeactivate()]] - `contains` [EXTRACTED]
+- [[onUpdate()]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[row()_9]] - `contains` [EXTRACTED]
+- [[row()_2]] - `contains` [EXTRACTED]
 - [[see()]] - `contains` [EXTRACTED]
-- [[tile()_3]] - `contains` [EXTRACTED]
+- [[tile()]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
 - [[useFrame()_1]] - `calls` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_105

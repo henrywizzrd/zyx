@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 58"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_58
 ---
 
 # amBottom()
@@ -18,4 +18,4 @@ tags:
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[amEndPadding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_58

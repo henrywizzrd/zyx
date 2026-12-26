@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 127
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[norm()]] - code - src/music/zing.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
+- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[nearest()]] - code - src/screens/RoomScreen.tsx
+- [[pick()_1]] - code - src/components/HomeSwitcher.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +28,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[zing.ts]] - degree 13, connects to 3 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[selectionAsync()]] - degree 15, connects to 6 communities
+- [[CoverRing()]] - degree 8, connects to 3 communities
+- [[ringOf()]] - degree 3, connects to 1 community
+- [[toggle()_1]] - degree 2, connects to 1 community
+- [[pick()_1]] - degree 2, connects to 1 community

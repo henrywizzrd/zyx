@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 93
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_11]] - code - src/data/notifications.ts
-- [[set()_7]] - code - src/data/notifications.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_108]] - code - src/components/TopCluster.tsx
-- [[subs_31]] - code - src/data/notifications.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[Box()_1]] - code - src/components/drawer/visuals.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[styles_108]] - code - src/components/AccountDrawer.tsx
+- [[subs_30]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,23 +34,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 18]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 105]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[TopCluster.tsx]] - degree 20, connects to 8 communities
-- [[notifications.ts]] - degree 20, connects to 8 communities
-- [[markAllRead()]] - degree 7, connects to 3 communities
-- [[TopCluster()]] - degree 7, connects to 2 communities
-- [[useUnreadCount()]] - degree 7, connects to 2 communities
+- [[AccountDrawer.tsx]] - degree 80, connects to 27 communities
+- [[visuals.tsx]] - degree 14, connects to 4 communities
+- [[HistoryVisual()]] - degree 5, connects to 1 community
+- [[ImportVisual()]] - degree 5, connects to 1 community
+- [[HomeVisual()]] - degree 4, connects to 1 community

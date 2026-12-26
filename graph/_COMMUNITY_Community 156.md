@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Community 156
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[pick()_1]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_1]] - degree 2, connects to 1 community
-- [[rename()]] - degree 2, connects to 1 community
+- [[Bridge]] - degree 5, connects to 1 community

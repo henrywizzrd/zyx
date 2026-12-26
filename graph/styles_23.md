@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/components/search/SearchRail.tsx"
 type: "code"
-community: "Community 16"
-location: "L350"
+community: "Community 1"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[LogScreen.tsx]] - `contains` [EXTRACTED]
+- [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_1

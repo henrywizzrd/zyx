@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 23"
-location: "L239"
+community: "Community 17"
+location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_17
 ---
 
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_17

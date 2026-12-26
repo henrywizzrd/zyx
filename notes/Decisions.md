@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-26 (afternoon): Supabase Pro is paid for by the owner, with help from donations. Donations fill the running server month first, the rest goes to the App Store. Support page: QR first (layout 2), Vietcombank, Techcombank and MoMo for Vietnam, Ko-fi and PayPal for abroad, kept as two separate ways. Statement split by Vietnam, Ko-fi and PayPal, with a list of who gave the most. No account numbers as text.
 - 2026-12-26 (later): the Code player's music notes are dropped: a tidal wave made of characters for music between lines, a galaxy for songs without lyrics.
 - 2026-12-26: ZYX Android (Kotlin, Jetpack Compose, Media3, Coil): Default theme first. Order: Classic player with dock and mini player, Search (like the List layout), Queue, Home, Library. No sign-in and no Vinyl for now. Stream links: Lab's own JavaScript link code run in quickjs-kt (Apache 2.0, one pinned version). Lab on Android gets bug fixes only, plus four speed-ups.
 - 2026-12-26: ZYX Android: the owner asked for the listening features, the Feed and the Minimal lyric screen. Decided while building, for him to confirm: likes and history stay on the phone; the Feed is read only until there is sign-in; no Zing lyrics; upright only; no Hall, Underwater, equalizer or crossfade yet; the player look is chosen in Settings, not by holding the player.

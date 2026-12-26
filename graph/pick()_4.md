@@ -1,22 +1,19 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 44"
-location: "L68"
+community: "Community 28"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_28
 ---
 
 # pick()
 
 ## Connections
-- [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[iconTile()_1]] - `calls` [EXTRACTED]
-- [[pickColor()]] - `calls` [EXTRACTED]
-- [[pickShape()]] - `calls` [EXTRACTED]
-- [[setAppIcon()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[errText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_28

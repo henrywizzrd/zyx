@@ -1,19 +1,20 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 51"
-location: "L249"
+community: "Community 16"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_16
 ---
 
 # fade()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[mini()]] - `calls` [EXTRACTED]
-- [[tile()_3]] - `calls` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[galaxyUniforms()]] - `calls` [EXTRACTED]
+- [[sceneMath.ts]] - `contains` [EXTRACTED]
+- [[waveUniforms()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_16

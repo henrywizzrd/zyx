@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 41
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
-- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
-- [[MaskedView_8]] - code - src/components/FadeBottom.tsx
-- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
-- [[MaskedView_10]] - code - src/screens/ArtistScreen.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard()]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
-- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
-- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
-- [[TRAY_PAD]] - code - src/components/kit/pill.ts
-- [[coverEdge()]] - code - src/components/kit/pill.ts
-- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
-- [[coverTray()]] - code - src/components/kit/pill.ts
-- [[dotSunk()]] - code - src/components/kit/pill.ts
-- [[greyTile()]] - code - src/theme/skin.ts
-- [[isMinimal()]] - code - src/theme/skin.ts
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[openCard()]] - code - src/screens/ArtistScreen.tsx
-- [[pageCache]] - code - src/screens/ArtistScreen.tsx
-- [[pill.ts]] - code - src/components/kit/pill.ts
-- [[ref_expo_linear_gradient]] - concept
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[styles_65]] - code - src/components/kit/PickCard.tsx
-- [[styles_66]] - code - src/components/kit/RecentCard.tsx
-- [[styles_67]] - code - src/screens/ArtistScreen.tsx
-- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
-- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[MissingList]] - code - src/data/importMissing.ts
+- [[MissingSong]] - code - src/data/importMissing.ts
+- [[T]] - code - src/data/importJob.ts
+- [[afterFound()]] - code - src/data/importMissing.ts
+- [[all()]] - code - src/data/importMissing.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[end()_3]] - code - src/data/importJob.ts
+- [[forgetMissing()]] - code - src/data/importMissing.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[getMissing()]] - code - src/data/importMissing.ts
+- [[gone()_1]] - code - src/data/importJob.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[importMissing.ts]] - code - src/data/importMissing.ts
+- [[keepMissing()]] - code - src/data/importMissing.ts
+- [[leaveOut()]] - code - src/data/importMissing.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[paste()]] - code - src/screens/ImportScreen.tsx
+- [[placeFor()]] - code - src/data/importMissing.ts
+- [[put()_2]] - code - src/data/importJob.ts
+- [[putFound()]] - code - src/data/importMissing.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[subs_16]] - code - src/data/importJob.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[useImport()]] - code - src/data/importJob.ts
+- [[watchImport()]] - code - src/data/importJob.ts
+- [[worker()_1]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,58 +54,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 6]]
-- 30 edges to [[_COMMUNITY_Community 18]]
-- 27 edges to [[_COMMUNITY_Community 7]]
-- 22 edges to [[_COMMUNITY_Community 1]]
-- 19 edges to [[_COMMUNITY_Community 12]]
-- 18 edges to [[_COMMUNITY_Community 22]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 58]]
-- 10 edges to [[_COMMUNITY_Community 92]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 76]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 19 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 63]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 141]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[ref_expo_linear_gradient]] - degree 47, connects to 34 communities
-- [[ArtistScreen.tsx]] - degree 87, connects to 26 communities
-- [[ArtistScreen()]] - degree 38, connects to 14 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
-- [[pill.ts]] - degree 24, connects to 9 communities
+- [[importJob.ts]] - degree 46, connects to 15 communities
+- [[importMissing.ts]] - degree 26, connects to 9 communities
+- [[startImport()]] - degree 24, connects to 7 communities
+- [[deleteAppFile()_1]] - degree 8, connects to 6 communities
+- [[putFound()]] - degree 10, connects to 4 communities

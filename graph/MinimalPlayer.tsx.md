@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_11
 ---
 
 # MinimalPlayer.tsx
@@ -19,10 +19,10 @@ tags:
 - [[LIGHT]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE_3]] - `contains` [EXTRACTED]
+- [[MOVE]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal_1]] - `contains` [EXTRACTED]
+- [[Pal]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[Volume_1]] - `contains` [EXTRACTED]
 - [[audio()]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_3]] - `contains` [EXTRACTED]
+- [[fmt()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[grayCover.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
-- [[styles_56]] - `contains` [EXTRACTED]
+- [[styles_27]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useFxSpeed()]] - `imports` [EXTRACTED]
 - [[useGrayCover()]] - `imports` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_11

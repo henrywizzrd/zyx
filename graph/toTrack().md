@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 7"
+community: "Community 2"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_2
 ---
 
 # toTrack()
@@ -44,7 +44,7 @@ tags:
 - [[openCard()]] - `calls` [EXTRACTED]
 - [[openCard()_1]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
-- [[play()_3]] - `indirect_call` [INFERRED]
+- [[play()]] - `indirect_call` [INFERRED]
 - [[playGenre()]] - `indirect_call` [INFERRED]
 - [[renderTop()]] - `calls` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useForYouModel()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_2

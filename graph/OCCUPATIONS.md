@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/about.ts"
 type: "code"
-community: "Community 66"
+community: "Community 35"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_35
 ---
 
 # OCCUPATIONS
@@ -15,4 +15,4 @@ tags:
 - [[Flow.tsx]] - `imports` [EXTRACTED]
 - [[about.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_35

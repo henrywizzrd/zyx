@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 44"
-location: "L139"
+community: "Community 4"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[Room.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

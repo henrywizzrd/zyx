@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "scripts/test/code-player.test.js"
 type: "code"
-community: "Community 31"
-location: "L113"
+community: "Community 122"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_122
 ---
 
 # show()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
-- [[press()]] - `calls` [EXTRACTED]
+- [[code-player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_122

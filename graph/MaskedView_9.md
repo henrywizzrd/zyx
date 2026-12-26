@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/EdgeFade.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 41"
-location: "L10"
+community: "Community 5"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_5
 ---
 
 # MaskedView
 
 ## Connections
-- [[EdgeFade()]] - `calls` [EXTRACTED]
-- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[BubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_5

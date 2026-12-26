@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 2"
+community: "Community 25"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_25
 ---
 
 # useAlexSay()
@@ -17,8 +17,8 @@ tags:
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 - [[dayKey()_1]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[useAlexNow()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_25

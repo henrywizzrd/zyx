@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/gridLayout.ts"
 type: "code"
-community: "Community 25"
+community: "Community 15"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_15
 ---
 
 # computeSlots()
@@ -16,4 +16,4 @@ tags:
 - [[Reorderable.tsx]] - `imports` [EXTRACTED]
 - [[gridLayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_15

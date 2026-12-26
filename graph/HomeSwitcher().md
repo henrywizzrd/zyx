@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 78"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_78
 ---
 
 # HomeSwitcher()
@@ -23,11 +23,11 @@ tags:
 - [[expand()]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[header()]] - `calls` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[segStyle()]] - `contains` [EXTRACTED]
 - [[selW()]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_78

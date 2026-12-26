@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_14
 ---
 
 # NowPlayingScreen.tsx
@@ -43,7 +43,7 @@ tags:
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_2]] - `contains` [EXTRACTED]
+- [[MaskedView]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NONE]] - `contains` [EXTRACTED]
@@ -93,7 +93,7 @@ tags:
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()_5]] - `contains` [EXTRACTED]
+- [[fmt()_1]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[keepUpright()]] - `imports` [EXTRACTED]
@@ -136,7 +136,7 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_42]] - `contains` [EXTRACTED]
+- [[styles_40]] - `contains` [EXTRACTED]
 - [[turns()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[upright.ts]] - `imports_from` [EXTRACTED]
@@ -167,4 +167,4 @@ tags:
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_14

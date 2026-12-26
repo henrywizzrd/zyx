@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 41"
+community: "Community 12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_12
 ---
 
 # ref_expo_linear_gradient
@@ -51,7 +51,6 @@ tags:
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
-- [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -59,4 +58,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_41
+#graphify/concept #graphify/EXTRACTED #community/Community_12

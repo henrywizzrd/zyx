@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 22"
-location: "L940"
+community: "Community 17"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_17
 ---
 
 # styles
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_17

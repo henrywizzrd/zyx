@@ -18,6 +18,6 @@ tags:
 - [[google()]] - `calls` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
 - [[ref_expo_web_browser]] - `imports_from` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

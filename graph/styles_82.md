@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 56"
-location: "L290"
+community: "Community 6"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[PostCard.tsx]] - `contains` [EXTRACTED]
+- [[GenresStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 64
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Data_1]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_2]] - code - src/components/SpaceLyrics.tsx
-- [[cache_5]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight_1]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[ArtistPage_1]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_2]] - code - src/music/ytmusic.ts
+- [[clean()_1]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,28 +44,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 21 edges to [[_COMMUNITY_Community 83]]
+- 8 edges to [[_COMMUNITY_Community 137]]
+- 7 edges to [[_COMMUNITY_Community 136]]
+- 7 edges to [[_COMMUNITY_Community 146]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 11 communities
-- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
-- [[fetchLyrics()]] - degree 9, connects to 3 communities
-- [[SpaceLyrics()]] - degree 13, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 1 community
+- [[ytmusic.ts]] - degree 88, connects to 18 communities
+- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[SuggestItem]] - degree 2, connects to 1 community
+- [[SearchResults]] - degree 2, connects to 1 community

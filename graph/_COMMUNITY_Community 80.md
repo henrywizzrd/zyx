@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 80
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[dot-say()]] - code - src/components/deck/Scale.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[Marks_1]] - code - src/components/deck/Scale.tsx
+- [[Piece]] - code - src/components/deck/Scale.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[Scale()]] - code - src/components/deck/Scale.tsx
+- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
+- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
+- [[clean()_2]] - code - src/components/deck/Scale.tsx
+- [[drop()_3]] - code - src/components/deck/Scale.tsx
+- [[end()_4]] - code - src/components/deck/Scale.tsx
+- [[live()]] - code - src/components/deck/Scale.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[styles_104]] - code - src/components/deck/Scale.tsx
+- [[timing]] - code - src/theme/motion.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +37,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 37]]
-- 9 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 13 communities
-- [[useFxClock()]] - degree 10, connects to 4 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
-- [[LayeredFrameView()]] - degree 5, connects to 1 community
+- [[motion.ts]] - degree 30, connects to 14 communities
+- [[Scale.tsx]] - degree 21, connects to 9 communities
+- [[Scale()]] - degree 11, connects to 2 communities
+- [[EASE_SHEET]] - degree 3, connects to 2 communities
+- [[SPRING_SETTLE]] - degree 3, connects to 2 communities

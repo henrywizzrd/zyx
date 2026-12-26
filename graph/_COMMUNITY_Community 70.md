@@ -1,38 +1,36 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # Community 70
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[styles_93]] - code - src/screens/onboarding/Flow.tsx
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[LINE_2]] - code - src/components/LookArt.tsx
+- [[Look_2]] - code - src/theme/ThemeProvider.tsx
+- [[LookArt.tsx]] - code - src/components/LookArt.tsx
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[SCENES]] - code - src/components/LookArt.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[toonDark()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,28 +40,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 66]]
-- 19 edges to [[_COMMUNITY_Community 28]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 13 communities
-- [[AboutFlow()]] - degree 23, connects to 5 communities
-- [[deviceRegion.ts]] - degree 9, connects to 5 communities
-- [[useDot()]] - degree 17, connects to 3 communities
-- [[LanguageStep()]] - degree 15, connects to 3 communities
+- [[AppBackground.tsx]] - degree 26, connects to 9 communities
+- [[LookArt.tsx]] - degree 29, connects to 8 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[PageBackdrop()]] - degree 12, connects to 5 communities
+- [[isSkin()]] - degree 8, connects to 3 communities

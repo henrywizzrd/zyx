@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 65"
-location: "L12"
+community: "Community 71"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_71
 ---
 
 # read()
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
-- [[ref_expo_application]] - `imports_from` [EXTRACTED]
-- [[ref_expo_updates]] - `imports_from` [EXTRACTED]
+- [[TimeBar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_71

@@ -12,7 +12,7 @@ tags:
 # getInstaller()
 
 ## Connections
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]

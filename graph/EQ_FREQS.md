@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 39"
+community: "Community 4"
 location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_4
 ---
 
 # EQ_FREQS
@@ -15,4 +15,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_4

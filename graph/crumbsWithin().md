@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 43"
+community: "Community 44"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_44
 ---
 
 # crumbsWithin()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[checkFrameLoop()]] - `calls` [EXTRACTED]
-- [[loop()]] - `calls` [EXTRACTED]
+- [[loop()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_44

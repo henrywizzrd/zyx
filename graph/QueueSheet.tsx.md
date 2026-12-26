@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_15
 ---
 
 # QueueSheet.tsx
@@ -26,7 +26,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeardItem]] - `imports` [EXTRACTED]
 - [[LIGHT_OPEN]] - `imports` [EXTRACTED]
-- [[MaskedView_4]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
@@ -38,8 +38,8 @@ tags:
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView()]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_1]] - `contains` [EXTRACTED]
-- [[Sheet()_2]] - `indirect_call` [INFERRED]
+- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `indirect_call` [INFERRED]
 - [[SheetProps]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_47]] - `contains` [EXTRACTED]
+- [[styles_41]] - `contains` [EXTRACTED]
 - [[subscribeOpen()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_15

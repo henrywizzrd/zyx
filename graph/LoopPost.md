@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # LoopPost
@@ -23,7 +23,7 @@ tags:
 - [[Image()]] - `calls` [EXTRACTED]
 - [[InlineComments()]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `contains` [EXTRACTED]
-- [[MaskView]] - `calls` [EXTRACTED]
+- [[MaskView_1]] - `calls` [EXTRACTED]
 - [[PersonPopup()]] - `calls` [EXTRACTED]
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[emitPostPatch()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 - [[notchPath()]] - `calls` [EXTRACTED]
 - [[renderPost()]] - `calls` [EXTRACTED]
 - [[setLike()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

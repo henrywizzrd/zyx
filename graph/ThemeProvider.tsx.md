@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # ThemeProvider.tsx
@@ -76,7 +76,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Look_1]] - `contains` [EXTRACTED]
+- [[Look_2]] - `contains` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
@@ -139,15 +139,16 @@ tags:
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[SmokeTone]] - `imports` [EXTRACTED]
 - [[SplitPane.tsx]] - `imports_from` [EXTRACTED]
+- [[StatementScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[TabId_1]] - `imports` [EXTRACTED]
+- [[TabId]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
 - [[ThemeContext]] - `contains` [EXTRACTED]
@@ -236,4 +237,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

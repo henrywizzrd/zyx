@@ -1,23 +1,20 @@
 ---
-source_file: "src/data/profile.ts"
+source_file: "src/data/about.ts"
 type: "code"
-community: "Community 38"
-location: "L53"
+community: "Community 35"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_35
 ---
 
 # sb()
 
 ## Connections
-- [[checkNameTag()]] - `calls` [EXTRACTED]
-- [[profile.ts]] - `contains` [EXTRACTED]
-- [[pushProfile()]] - `calls` [EXTRACTED]
-- [[removeRemote()]] - `calls` [EXTRACTED]
+- [[about.ts]] - `contains` [EXTRACTED]
+- [[pullAbout()]] - `calls` [EXTRACTED]
+- [[pushAbout()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncProfile()]] - `calls` [EXTRACTED]
-- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_35

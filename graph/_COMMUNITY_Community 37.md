@@ -1,53 +1,52 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Community 37
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_16]] - code - src/data/frames.ts
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_1]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()_2]] - code - src/data/downloads.ts
+- [[fs()_3]] - code - src/data/rangeDownload.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_5]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[quick()_1]] - code - src/components/ActionSheet.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,22 +56,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 89]]
+- 16 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 39]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 12 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
-- [[current_1]] - degree 2, connects to 1 community
+- [[downloads.ts]] - degree 57, connects to 13 communities
+- [[download()]] - degree 12, connects to 4 communities
+- [[setOnlyDownloaded()]] - degree 6, connects to 4 communities
+- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[localCover()]] - degree 8, connects to 3 communities

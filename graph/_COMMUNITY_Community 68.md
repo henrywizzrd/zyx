@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 68
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[Rgb_1]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_2]] - code - src/components/glass/backdrop.tsx
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[hex()_3]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[to255()]] - code - src/theme/smokeTones.ts
-- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[Edge]] - code - src/theme/types.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[Rect_3]] - code - src/components/useDraggable.ts
+- [[Target_1]] - code - src/components/useDraggable.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[finish()_5]] - code - src/components/useDraggable.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[pick()_6]] - code - src/components/useDraggable.ts
+- [[reset()_1]] - code - src/components/useDraggable.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,26 +42,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 46]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 15 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 134]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[backdrop.tsx]] - degree 25, connects to 9 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
-- [[smokeTones.ts]] - degree 16, connects to 3 communities
-- [[backdropContext.ts]] - degree 8, connects to 3 communities
-- [[smokeShader()]] - degree 8, connects to 2 communities
+- [[useDraggable.ts]] - degree 36, connects to 12 communities
+- [[MiniAnchor]] - degree 8, connects to 5 communities
+- [[useDraggable()]] - degree 21, connects to 4 communities
+- [[Edge]] - degree 4, connects to 3 communities
+- [[dockCell()]] - degree 6, connects to 2 communities

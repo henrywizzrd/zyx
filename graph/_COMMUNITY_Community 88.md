@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 88
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[run()_3]] - code - src/components/Alex.tsx
-- [[subs_30]] - code - src/data/alexEyes.ts
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert_4]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()_1]] - code - scripts/ci/app-source.js
+- [[fs_11]] - code - scripts/ci/app-source.js
+- [[fs_12]] - code - scripts/test/app-update.test.js
+- [[mod_4]] - code - scripts/test/app-update.test.js
+- [[path_7]] - code - scripts/ci/app-source.js
+- [[path_8]] - code - scripts/test/app-update.test.js
+- [[pure_1]] - code - scripts/test/app-update.test.js
+- [[ref_path]] - concept
+- [[rel_1]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_5]] - code - scripts/test/app-update.test.js
+- [[test_4]] - code - scripts/test/app-update.test.js
+- [[ts_4]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,28 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 104]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 13 communities
-- [[alexEyes.ts]] - degree 16, connects to 8 communities
-- [[useAlexLook()]] - degree 7, connects to 3 communities
-- [[AlexChoice()]] - degree 7, connects to 2 communities
-- [[alexGlow()]] - degree 6, connects to 2 communities
+- [[ref_path]] - degree 9, connects to 7 communities
+- [[app-update.test.js]] - degree 17, connects to 4 communities
+- [[app-source.js]] - degree 8, connects to 1 community

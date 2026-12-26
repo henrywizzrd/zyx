@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 126"
+community: "Community 130"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_130
 ---
 
 # accentOf()
@@ -18,4 +18,4 @@ tags:
 - [[gradientOf()]] - `calls` [EXTRACTED]
 - [[toHsl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_130

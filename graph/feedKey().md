@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # feedKey()
@@ -18,4 +18,4 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[useFeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

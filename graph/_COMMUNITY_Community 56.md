@@ -1,44 +1,43 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 56
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView]] - code - src/components/feed/LoopPost.tsx
-- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_81]] - code - src/components/feed/LoopPost.tsx
-- [[styles_82]] - code - src/components/PostCard.tsx
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_1]] - code - src/components/PostCard.tsx
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_1]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[place()]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[withAlpha()]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,39 +47,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 1]]
-- 29 edges to [[_COMMUNITY_Community 23]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 114]]
-- 7 edges to [[_COMMUNITY_Community 91]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 76]]
+- 15 edges to [[_COMMUNITY_Community 68]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 134]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 68, connects to 24 communities
-- [[LoopPost.tsx]] - degree 71, connects to 23 communities
-- [[PostCard()]] - degree 29, connects to 8 communities
-- [[AttachThumb()]] - degree 9, connects to 5 communities
-- [[useOpenAttachment()]] - degree 10, connects to 4 communities
+- [[componentslayout.ts]] - degree 47, connects to 12 communities
+- [[FloatingDock()]] - degree 17, connects to 8 communities
+- [[DropPreview.tsx]] - degree 14, connects to 5 communities
+- [[Position]] - degree 7, connects to 4 communities
+- [[useDrag()]] - degree 5, connects to 2 communities

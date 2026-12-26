@@ -1,21 +1,19 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L298"
+community: "Community 8"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_8
 ---
 
 # cover()
 
 ## Connections
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[greyTile()]] - `calls` [EXTRACTED]
-- [[iconCover()]] - `calls` [EXTRACTED]
-- [[popThumb()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
+- [[MaskedView_11]] - `calls` [EXTRACTED]
+- [[UserScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_8

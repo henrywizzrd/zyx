@@ -12,6 +12,6 @@ tags:
 # mb()
 
 ## Connections
-- [[Sheet()]] - `contains` [EXTRACTED]
+- [[Sheet()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

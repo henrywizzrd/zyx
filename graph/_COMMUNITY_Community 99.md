@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-get()_2]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-remove()_2]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[dot-set()_2]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look_3]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[styles_110]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 2 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[TicketPost.tsx]] - degree 32, connects to 8 communities
+- [[TicketShell()]] - degree 8, connects to 3 communities
+- [[Burst()]] - degree 3, connects to 1 community
+- [[useTicketLook()]] - degree 3, connects to 1 community

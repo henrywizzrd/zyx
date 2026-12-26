@@ -15,7 +15,7 @@ tags:
 - [[CardFrame.tsx]] - `contains` [EXTRACTED]
 - [[CardFrameOverlay()]] - `calls` [EXTRACTED]
 - [[LayeredCardView()]] - `calls` [EXTRACTED]
-- [[MaskView_1]] - `calls` [EXTRACTED]
+- [[MaskView_2]] - `calls` [EXTRACTED]
 - [[notchPath()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

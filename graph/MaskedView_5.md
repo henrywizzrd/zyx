@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/Glass.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 27"
-location: "L11"
+community: "Community 3"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_3
 ---
 
 # MaskedView
 
 ## Connections
-- [[ArtSlab()]] - `calls` [EXTRACTED]
-- [[Glass.tsx]] - `contains` [EXTRACTED]
+- [[ScrollEdge()]] - `calls` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_3

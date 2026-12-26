@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 122
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcode_ttf]] - concept
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[HOOK]] - code - scripts/test/code-player.test.js
+- [[VERSE]] - code - scripts/test/code-player.test.js
+- [[assert_2]] - code - scripts/test/code-player.test.js
+- [[code-player.test.js]] - code - scripts/test/code-player.test.js
+- [[fs_6]] - code - scripts/test/code-player.test.js
+- [[mod_2]] - code - scripts/test/code-player.test.js
+- [[path_3]] - code - scripts/test/code-player.test.js
+- [[show()_1]] - code - scripts/test/code-player.test.js
+- [[song()]] - code - scripts/test/code-player.test.js
+- [[src_3]] - code - scripts/test/code-player.test.js
+- [[test_2]] - code - scripts/test/code-player.test.js
+- [[ts_2]] - code - scripts/test/code-player.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 13, connects to 3 communities
-- [[ref_assets_fonts_zyxcode_ttf]] - degree 2, connects to 1 community
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community
+- [[code-player.test.js]] - degree 16, connects to 5 communities

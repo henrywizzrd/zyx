@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BordersScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 29"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_29
 ---
 
 # BordersScreen()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Alex()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `contains` [EXTRACTED]
-- [[Count()_1]] - `calls` [EXTRACTED]
+- [[Count()_2]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[wearBorder()]] - `calls` [EXTRACTED]
 - [[wearFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_29

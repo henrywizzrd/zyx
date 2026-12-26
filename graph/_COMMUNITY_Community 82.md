@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 82
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_7]] - code - src/components/ReactButton.tsx
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[pick()_7]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()_1]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_4]] - code - src/data/mock.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres_1]] - code - src/data/mock.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[tracks]] - code - src/data/mock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,26 +37,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 29, connects to 11 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
-- [[ReactButton()]] - degree 11, connects to 3 communities
-- [[ReactMenu()]] - degree 7, connects to 2 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
+- [[mock.ts]] - degree 48, connects to 27 communities
+- [[Track]] - degree 49, connects to 25 communities
+- [[Attachment]] - degree 5, connects to 4 communities
+- [[PlayContext]] - degree 6, connects to 3 communities
+- [[RecentItem]] - degree 7, connects to 2 communities

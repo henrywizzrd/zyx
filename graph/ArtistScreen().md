@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 19"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_19
 ---
 
 # ArtistScreen()
@@ -16,7 +16,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
-- [[MaskedView_10]] - `calls` [EXTRACTED]
+- [[MaskedView_4]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
@@ -29,12 +29,12 @@ tags:
 - [[isSaved()]] - `calls` [EXTRACTED]
 - [[lastDay()]] - `contains` [EXTRACTED]
 - [[openCard()]] - `contains` [EXTRACTED]
-- [[openMore()_1]] - `contains` [EXTRACTED]
+- [[openMore()]] - `contains` [EXTRACTED]
 - [[shelfKind()]] - `contains` [EXTRACTED]
 - [[shelvesEl()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
-- [[toggleFollow()_1]] - `contains` [EXTRACTED]
+- [[toggleFollow()]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_19

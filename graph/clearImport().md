@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 0"
+community: "Community 41"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_41
 ---
 
 # clearImport()
@@ -17,4 +17,4 @@ tags:
 - [[importJob.ts]] - `contains` [EXTRACTED]
 - [[put()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_41

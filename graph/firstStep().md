@@ -12,7 +12,7 @@ tags:
 # firstStep()
 
 ## Connections
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
 - [[getInstaller()]] - `calls` [EXTRACTED]
 - [[startUpdate()]] - `calls` [EXTRACTED]

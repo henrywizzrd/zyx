@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 152
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[apply()_2]] - code - src/data/historyPause.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[historyPaused()]] - code - src/data/historyPause.ts
+- [[listeners_2]] - code - src/data/historyPause.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[useHistoryPaused()]] - code - src/data/historyPause.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community
+- [[historyPause.ts]] - degree 9, connects to 4 communities
+- [[historyPaused()]] - degree 3, connects to 1 community
+- [[setHistoryPaused()]] - degree 3, connects to 1 community
+- [[useHistoryPaused()]] - degree 3, connects to 1 community

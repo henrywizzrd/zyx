@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_6
 ---
 
 # InsideStep.tsx
@@ -19,7 +19,7 @@ tags:
 - [[BandView()]] - `contains` [EXTRACTED]
 - [[Bar()_4]] - `contains` [EXTRACTED]
 - [[CONDENSED_FONT]] - `imports` [EXTRACTED]
-- [[Dots()]] - `imports` [EXTRACTED]
+- [[Dots()_1]] - `imports` [EXTRACTED]
 - [[EASE_IN_OUT]] - `imports` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
@@ -44,6 +44,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_95]] - `contains` [EXTRACTED]
+- [[styles_83]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_6

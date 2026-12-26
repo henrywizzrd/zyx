@@ -4,7 +4,10 @@
 - Expo update quota: move stable's updates to our own server like Lab, or upgrade. Undecided.
 - iPhone: one stall of about 1.3 s on the first hold of the player picker after an install. Cause unknown.
 - Bring `dd78de5d`, `dd77afc9` and `211531cd` to `lab`.
-- Supabase organization over the free quota (egress, logs, storage) with a grace period to 2027-01-13; database 433 of 500 MB. Upgrade or trim is the owner's call.
+- Supabase is on Pro since 2026-12-26. To confirm: the billing date (the app assumes the 26th).
+- Techcombank and MoMo QR codes: payload equals the owner's originals, but not scanned with a banking app yet.
+- Next native build: a "save QR to photos" button (needs `NSPhotoLibraryAddUsageDescription`).
+- Stable needs the 402 sign-in fix (`authFetch`, `c21305cf`).
 - Cause of the 2026-12-19 Supabase outage is unknown.
 - What happens to people who installed the old ZYX Beta app.
 - Glass for all on iOS: check Search, Live and Settings on the phone after `84f9961`; measure fps with every tab kept live; test whether hidden tabs can be frozen again without losing the glass.

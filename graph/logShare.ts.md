@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/logShare.ts"
 type: "code"
-community: "Community 16"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_13
 ---
 
 # logShare.ts
@@ -35,4 +35,4 @@ tags:
 - [[sendDayFile()]] - `contains` [EXTRACTED]
 - [[sendDayToDeveloper()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_13

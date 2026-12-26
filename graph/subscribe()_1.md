@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/playerStage.ts"
+source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 138"
-location: "L18"
+community: "Community 113"
+location: "L130"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_138
+  - graphify/EXTRACTED
+  - community/Community_113
 ---
 
 # subscribe()
 
 ## Connections
-- [[playerStage.ts]] - `contains` [EXTRACTED]
-- [[useAmbientOff()]] - `indirect_call` [INFERRED]
-- [[usePlayerUp()]] - `indirect_call` [INFERRED]
+- [[appGate.ts]] - `contains` [EXTRACTED]
+- [[useAppGate()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_113

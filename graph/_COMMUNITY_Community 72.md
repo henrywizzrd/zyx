@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[apply()_3]] - code - src/nav/upright.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[held]] - code - src/nav/upright.ts
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[keepUpright()]] - code - src/nav/upright.ts
-- [[letTurn()]] - code - src/nav/upright.ts
-- [[pick()_5]] - code - src/screens/EditProfileScreen.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[ref_expo_screen_orientation]] - concept
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[run()_2]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[upright.ts]] - code - src/nav/upright.ts
+- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
+- [[chip2()]] - code - src/screens/LibraryScreen.tsx
+- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
+- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
+- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
+- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
+- [[lum()_3]] - code - src/screens/LibraryScreen.tsx
+- [[matches()]] - code - src/screens/LibraryScreen.tsx
+- [[open()_9]] - code - src/screens/LibraryScreen.tsx
+- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
+- [[openMyQr()]] - code - src/components/QrSheet.tsx
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
+- [[savedView()]] - code - src/screens/LibraryScreen.tsx
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[setSort()]] - code - src/screens/LibraryScreen.tsx
+- [[showSection()]] - code - src/screens/LibraryScreen.tsx
+- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
+- [[withAlpha()_1]] - code - src/screens/LibraryScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +40,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 147]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[images.ts]] - degree 15, connects to 6 communities
-- [[setBgPick()]] - degree 7, connects to 4 communities
-- [[editImage()]] - degree 4, connects to 3 communities
-- [[releasePortrait()]] - degree 9, connects to 2 communities
-- [[pickSquareImage()]] - degree 8, connects to 2 communities
+- [[LibraryScreen()]] - degree 93, connects to 27 communities
+- [[openMyQr()]] - degree 9, connects to 6 communities
+- [[chip2()]] - degree 6, connects to 3 communities
+- [[dismissPublicSwitchNotice()]] - degree 4, connects to 3 communities
+- [[publicSwitchNotice()]] - degree 4, connects to 3 communities

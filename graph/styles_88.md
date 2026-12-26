@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/CodePlayer.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
 community: "Community 67"
-location: "L374"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CodePlayer.tsx]] - `contains` [EXTRACTED]
+- [[Popup.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

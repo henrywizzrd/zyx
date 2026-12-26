@@ -1,56 +1,57 @@
 ---
 type: community
-members: 43
+members: 44
 ---
 
 # Community 33
 
-**Members:** 43 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_3]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_4]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[release()]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_58]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_8]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[Status_1]] - code - src/music/lyrics.ts
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cache_4]] - code - src/music/lyrics.ts
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[crumb()]] - code - src/data/applog.ts
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[finish()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[inflight]] - code - src/music/lyrics.ts
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_66]] - code - src/components/LyricsView.tsx
+- [[useHeavyReady()]] - code - src/components/lightOpen.ts
+- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[useLyrics()]] - code - src/music/lyrics.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,31 +61,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 15 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 14]]
+- 12 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 74, connects to 19 communities
-- [[FireplaceNowPlaying()]] - degree 35, connects to 9 communities
-- [[getLiveRate()]] - degree 14, connects to 6 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
-- [[btn()_4]] - degree 4, connects to 1 community
+- [[LyricsView.tsx]] - degree 53, connects to 17 communities
+- [[lyrics.ts]] - degree 27, connects to 11 communities
+- [[useLyrics()]] - degree 20, connects to 7 communities
+- [[playClock]] - degree 8, connects to 7 communities
+- [[LyricsViewInner()]] - degree 23, connects to 5 communities

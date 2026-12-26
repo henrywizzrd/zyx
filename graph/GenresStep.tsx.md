@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_6
 ---
 
 # GenresStep.tsx
 
 ## Connections
-- [[Dots()]] - `imports` [EXTRACTED]
+- [[Dots()_1]] - `imports` [EXTRACTED]
 - [[GENRES]] - `contains` [EXTRACTED]
 - [[GenresStep()]] - `contains` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
@@ -35,6 +35,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[rows()_1]] - `contains` [EXTRACTED]
-- [[styles_18]] - `contains` [EXTRACTED]
+- [[styles_82]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_6

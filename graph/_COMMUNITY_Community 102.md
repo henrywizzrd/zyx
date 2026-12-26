@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 102
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Ask_1]] - code - src/components/GlassWarning.tsx
-- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
-- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
-- [[PICKS]] - code - src/components/GlassWarning.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[memoryGb()]] - code - src/components/GlassWarning.tsx
-- [[open()_1]] - code - src/components/GlassWarning.tsx
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
-- [[styles_10]] - code - src/components/GlassWarning.tsx
+- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
+- [[Layer()]] - code - src/theme/effects/Ambient.tsx
+- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
+- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
+- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
+- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
+- [[rnd()]] - code - src/theme/effects/Ambient.tsx
+- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
+- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,25 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 23 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[GlassWarning.tsx]] - degree 38, connects to 14 communities
-- [[shouldWarn()]] - degree 6, connects to 2 communities
-- [[beforeGlass()]] - degree 4, connects to 2 communities
-- [[GlassWarningHost()]] - degree 4, connects to 2 communities
-- [[memoryGb()]] - degree 3, connects to 1 community
+- [[LeafCanvas()]] - degree 12, connects to 3 communities
+- [[SnowCanvas()]] - degree 11, connects to 3 communities
+- [[StarryDrift()]] - degree 9, connects to 3 communities
+- [[CoffeeBeans()]] - degree 10, connects to 2 communities
+- [[SakuraPetals()]] - degree 10, connects to 2 communities

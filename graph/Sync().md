@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomSync.tsx"
 type: "code"
-community: "Community 134"
+community: "Community 135"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_135
 ---
 
 # Sync()
@@ -23,4 +23,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_135

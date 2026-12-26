@@ -1,54 +1,52 @@
 ---
 type: community
-members: 41
+members: 39
 ---
 
 # Community 36
 
-**Members:** 41 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[dot-body()]] - code - src/components/ActionSheet.tsx
-- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
-- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
-- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[Confirm]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[Input]] - code - src/components/ActionSheet.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[Quick()]] - code - src/components/ActionSheet.tsx
-- [[SPRING_2]] - code - src/components/ActionSheet.tsx
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
-- [[WordsRow()]] - code - src/components/ActionSheet.tsx
-- [[afterWindow()]] - code - src/components/touchWatch.ts
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
-- [[openComposer()]] - code - src/components/PostComposer.tsx
-- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_62]] - code - src/components/ActionSheet.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
+- [[CardFrame]] - code - src/data/frames.ts
+- [[FRAMES_ON]] - code - src/data/frames.ts
+- [[FRAME_IDS]] - code - src/data/frames.ts
+- [[FREE_FRAMES]] - code - src/data/frames.ts
+- [[FrameFx]] - code - src/data/frames.ts
+- [[IMG]] - code - src/data/frames.ts
+- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
+- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
+- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
+- [[current_1]] - code - src/data/frames.ts
+- [[frames.ts]] - code - src/data/frames.ts
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[ref_assets_frames_christmas_216_webp]] - concept
+- [[ref_assets_frames_christmas_486_webp]] - concept
+- [[ref_assets_frames_christmas_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
+- [[ref_assets_frames_christmas_card_mid_webp]] - concept
+- [[ref_assets_frames_christmas_card_sock_webp]] - concept
+- [[ref_assets_frames_christmas_card_top_webp]] - concept
+- [[ref_assets_frames_fx_butterfly_webp]] - concept
+- [[ref_assets_frames_fx_glow_png]] - concept
+- [[ref_assets_frames_fx_petal_png]] - concept
+- [[ref_assets_frames_fx_sleigh_webp]] - concept
+- [[ref_assets_frames_fx_star_png]] - concept
+- [[ref_assets_frames_golden_laurel_192_webp]] - concept
+- [[ref_assets_frames_golden_laurel_432_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
+- [[ref_assets_frames_white_rose_216_webp]] - concept
+- [[ref_assets_frames_white_rose_486_webp]] - concept
+- [[subs_13]] - code - src/data/frames.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,53 +56,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 10]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 77]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 11 edges to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 118, connects to 36 communities
-- [[ActionSheetProvider()]] - degree 24, connects to 11 communities
-- [[toastBridge.ts]] - degree 17, connects to 11 communities
-- [[openComposer()]] - degree 9, connects to 4 communities
-- [[PopLook]] - degree 6, connects to 4 communities
+- [[frames.ts]] - degree 69, connects to 11 communities
+- [[wearFrame()]] - degree 4, connects to 2 communities
+- [[hasCardFrame()]] - degree 3, connects to 1 community
+- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community

@@ -1,58 +1,57 @@
 ---
 type: community
-members: 45
+members: 44
 ---
 
 # Community 32
 
-**Members:** 45 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[anon]] - code
-- [[host]] - code
-- [[m]] - code
-- [[me_1]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[finish()_1]] - code - src/screens/onboarding/Onboarding.tsx
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hex()]] - code - src/music/spotifyImport.ts
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[log()]] - code - src/data/applog.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[norm()_2]] - code - src/music/spotifyImport.ts
+- [[open()_6]] - code - src/components/AlexBubble.tsx
+- [[open()_7]] - code - src/screens/SupportScreen.tsx
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()]] - code - src/music/spotifyImport.ts
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,14 +61,74 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 115]]
-- 6 edges to [[_COMMUNITY_Community 47]]
+- 17 edges to [[_COMMUNITY_Community 25]]
+- 14 edges to [[_COMMUNITY_Community 44]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 46]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Community 63]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 141]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[anon]] - degree 7, connects to 3 communities
-- [[public.rooms]] - degree 25, connects to 2 communities
-- [[015_music_rooms.sql]] - degree 27, connects to 1 community
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
+- [[log()]] - degree 187, connects to 61 communities
+- [[spotifyImport.ts]] - degree 52, connects to 11 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 4 communities
+- [[finish()_1]] - degree 3, connects to 2 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 1 community

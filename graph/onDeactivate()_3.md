@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 51"
-location: "L210"
+community: "Community 86"
+location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_86
 ---
 
 # onDeactivate()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[ActionSheetProvider()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_86

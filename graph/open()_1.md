@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 102"
-location: "L49"
+community: "Community 15"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_15
 ---
 
 # open()
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_15

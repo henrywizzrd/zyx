@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 72"
+community: "Community 14"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_14
 ---
 
 # keepUpright()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[apply()_3]] - `calls` [EXTRACTED]
+- [[apply()]] - `calls` [EXTRACTED]
 - [[holdPortrait()]] - `calls` [EXTRACTED]
 - [[images.ts]] - `imports` [EXTRACTED]
 - [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_14

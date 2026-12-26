@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 8"
+community: "Community 9"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_9
 ---
 
 # hapticSnap()
@@ -21,7 +21,7 @@ tags:
 - [[PillowButton()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `indirect_call` [INFERRED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
-- [[Row()_10]] - `indirect_call` [INFERRED]
+- [[Row()_7]] - `indirect_call` [INFERRED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onBubbleHold()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[open()_10]] - `calls` [EXTRACTED]
-- [[release()_2]] - `indirect_call` [INFERRED]
+- [[open()_14]] - `calls` [EXTRACTED]
+- [[release()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_9

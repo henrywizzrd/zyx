@@ -16,6 +16,6 @@ tags:
 - [[auth.ts]] - `contains` [EXTRACTED]
 - [[checkUsername()]] - `calls` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

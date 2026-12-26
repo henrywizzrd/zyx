@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # Community 164
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[squish()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +18,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_164
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 5]]
+
+## Top bridge nodes
+- [[squish()]] - degree 3, connects to 1 community

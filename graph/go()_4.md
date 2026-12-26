@@ -1,18 +1,21 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 81"
-location: "L129"
+community: "Community 20"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_20
 ---
 
 # go()
 
 ## Connections
-- [[RoomPage()]] - `contains` [EXTRACTED]
-- [[setRoomSize()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
+- [[openInstaller()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[startUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_20

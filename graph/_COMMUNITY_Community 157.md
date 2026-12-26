@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 157
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[dot-body()]] - code - src/components/ActionSheet.tsx
+- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
+- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
+- [[Confirm]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[setAppIcon()]] - degree 6, connects to 3 communities
-- [[applyOnLeave()]] - degree 3, connects to 2 communities
-- [[nativeIcon()]] - degree 3, connects to 2 communities
+- [[Confirm]] - degree 4, connects to 1 community

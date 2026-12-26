@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 59"
+community: "Community 37"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_37
 ---
 
 # useOnlyDownloaded()
@@ -19,4 +19,4 @@ tags:
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[getOnlyDownloaded()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_37

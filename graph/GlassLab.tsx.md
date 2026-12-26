@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Btn()_1]] - `contains` [EXTRACTED]
 - [[Busy()]] - `contains` [EXTRACTED]
-- [[Card()]] - `contains` [EXTRACTED]
+- [[Card()_1]] - `contains` [EXTRACTED]
 - [[CroppedGlass()]] - `contains` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
@@ -30,6 +30,6 @@ tags:
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_14]] - `contains` [EXTRACTED]
+- [[styles_35]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

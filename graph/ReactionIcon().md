@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 79"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_79
 ---
 
 # ReactionIcon()
@@ -18,4 +18,4 @@ tags:
 - [[ReactIcons.tsx]] - `contains` [EXTRACTED]
 - [[ReactionGlyph()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_79

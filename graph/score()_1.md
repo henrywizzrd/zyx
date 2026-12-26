@@ -1,23 +1,17 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 45"
-location: "L439"
+community: "Community 43"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_43
 ---
 
 # score()
 
 ## Connections
-- [[core()]] - `calls` [EXTRACTED]
-- [[findClosest()]] - `calls` [EXTRACTED]
-- [[matchTrack()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
-- [[overlap()]] - `calls` [EXTRACTED]
-- [[spotifyImport.ts]] - `contains` [EXTRACTED]
-- [[versionOf()]] - `calls` [EXTRACTED]
+- [[loadTrendingIn()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_43

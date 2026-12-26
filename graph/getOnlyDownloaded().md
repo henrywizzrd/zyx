@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 59"
+community: "Community 37"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_37
 ---
 
 # getOnlyDownloaded()
@@ -16,4 +16,4 @@ tags:
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[useOnlyDownloaded()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_37

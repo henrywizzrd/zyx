@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 81
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AG_1]] - code - src/components/deck/Room.tsx
-- [[APath_2]] - code - src/components/deck/Room.tsx
-- [[Mic]] - code - src/components/deck/Room.tsx
-- [[PICKS_1]] - code - src/components/deck/Room.tsx
-- [[RIBS]] - code - src/components/deck/Room.tsx
-- [[Room.tsx]] - code - src/components/deck/Room.tsx
-- [[RoomPage()]] - code - src/components/deck/Room.tsx
-- [[Wall]] - code - src/components/deck/Room.tsx
-- [[back()_2]] - code - src/components/deck/Room.tsx
-- [[floor()]] - code - src/components/deck/Room.tsx
-- [[go()_4]] - code - src/components/deck/Room.tsx
-- [[hear()_1]] - code - src/components/deck/Room.tsx
-- [[isHex()]] - code - src/components/deck/Room.tsx
-- [[mix()_1]] - code - src/components/deck/Room.tsx
-- [[n1()]] - code - src/components/deck/Room.tsx
-- [[rgb()_2]] - code - src/components/deck/Room.tsx
-- [[roomName()]] - code - src/components/deck/Room.tsx
-- [[roomSeconds()]] - code - src/player/fxEngine.ts
-- [[setRoomSize()]] - code - src/player/fxEngine.ts
-- [[styles_98]] - code - src/components/deck/Room.tsx
-- [[wall()_1]] - code - src/components/deck/Room.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_27]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,24 +37,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[Room.tsx]] - degree 39, connects to 13 communities
-- [[RoomPage()]] - degree 18, connects to 4 communities
-- [[roomSeconds()]] - degree 7, connects to 2 communities
-- [[setRoomSize()]] - degree 7, connects to 2 communities
-- [[roomName()]] - degree 4, connects to 1 community
+- [[GlassLayer.tsx]] - degree 22, connects to 9 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[report()_2]] - degree 4, connects to 2 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community
+- [[getGlassEngine()]] - degree 4, connects to 1 community

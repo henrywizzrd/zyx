@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 43"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_43
 ---
 
 # settle()
 
 ## Connections
-- [[Row()_10]] - `contains` [EXTRACTED]
+- [[Row()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_43

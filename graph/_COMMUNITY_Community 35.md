@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[MotionCache()]] - code - src/nav/motion.tsx
-- [[Point_1]] - code - src/components/touchWatch.ts
-- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
-- [[SLIDE]] - code - src/nav/SwipeBack.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[Who]] - code - src/nav/motion.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[changed()_1]] - code - src/components/touchWatch.ts
-- [[down_1]] - code - src/components/touchWatch.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[finish()_1]] - code - src/nav/SwipeBack.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_1]] - code - src/nav/SwipeBack.tsx
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[onUpdate()_1]] - code - src/nav/SwipeBack.tsx
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[setSliding()]] - code - src/nav/motion.tsx
-- [[since]] - code - src/components/touchWatch.ts
-- [[styles_61]] - code - src/nav/SwipeBack.tsx
-- [[subs_15]] - code - src/nav/motion.tsx
-- [[subscribe()_4]] - code - src/nav/motion.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[finish()_3]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_6]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_67]] - code - src/screens/onboarding/Flow.tsx
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,38 +59,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 43]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 108]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 31 edges to [[_COMMUNITY_Community 28]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 55]]
+- 11 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 59, connects to 21 communities
-- [[motion.tsx]] - degree 23, connects to 9 communities
-- [[touchWatch.ts]] - degree 22, connects to 5 communities
-- [[endMotion()]] - degree 16, connects to 5 communities
-- [[SwipeBack()]] - degree 15, connects to 4 communities
+- [[Flow.tsx]] - degree 49, connects to 11 communities
+- [[AuthGate.tsx]] - degree 29, connects to 8 communities
+- [[about.ts]] - degree 23, connects to 7 communities
+- [[AuthScreen()]] - degree 34, connects to 6 communities
+- [[AboutFlow()]] - degree 23, connects to 5 communities

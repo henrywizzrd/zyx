@@ -1,35 +1,34 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 78
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Edge]] - code - src/theme/types.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Rect_3]] - code - src/components/useDraggable.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[finish()_5]] - code - src/components/useDraggable.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[pick()_6]] - code - src/components/useDraggable.ts
-- [[reset()_1]] - code - src/components/useDraggable.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[EASE_2]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[styles_96]] - code - src/components/HomeSwitcher.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,23 +38,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 97]]
-- 7 edges to [[_COMMUNITY_Community 129]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 14 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 13 communities
-- [[useDraggable()]] - degree 21, connects to 5 communities
-- [[MiniAnchor]] - degree 8, connects to 5 communities
-- [[Edge]] - degree 4, connects to 3 communities
-- [[dockCell()]] - degree 6, connects to 2 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 11 communities
+- [[toonEdge()]] - degree 16, connects to 7 communities
+- [[HomeSwitcher()]] - degree 17, connects to 6 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[FeedIcon()]] - degree 8, connects to 3 communities

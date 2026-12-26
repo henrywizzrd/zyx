@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 138
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Stage]] - code - src/components/playerStage.ts
-- [[listeners_1]] - code - src/components/playerStage.ts
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[subscribe()_1]] - code - src/components/playerStage.ts
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_8]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_5]] - code - scripts/ci/android-signing.js
+- [[rel]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[useAmbientOff()]] - degree 6, connects to 4 communities
-- [[playerStage.ts]] - degree 10, connects to 3 communities
+- [[android-signing.js]] - degree 10, connects to 2 communities

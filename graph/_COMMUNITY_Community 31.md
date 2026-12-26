@@ -1,60 +1,57 @@
 ---
 type: community
-members: 47
+members: 44
 ---
 
 # Community 31
 
-**Members:** 47 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[FADE]] - code - src/components/deck/DeckSheet.tsx
-- [[FADE_MAX]] - code - src/player/crossfade.ts
-- [[FADE_STEP]] - code - src/player/crossfade.ts
-- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED_MAX]] - code - src/player/fxEngine.ts
-- [[SPEED_MIN]] - code - src/player/fxEngine.ts
-- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
-- [[SPEED_STEP]] - code - src/player/fxEngine.ts
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
-- [[apply()_1]] - code - src/player/crossfade.ts
-- [[audio()_1]] - code - src/player/crossfade.ts
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[clean()_1]] - code - src/player/crossfade.ts
-- [[close()_2]] - code - src/components/deck/DeckSheet.tsx
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[emit()]] - code - src/player/sleepTimer.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[listeners_4]] - code - src/player/crossfade.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[press()]] - code - src/components/deck/DeckSheet.tsx
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[show()_1]] - code - src/components/deck/DeckSheet.tsx
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_2]] - code - src/player/sleepTimer.ts
-- [[styles_57]] - code - src/components/deck/DeckSheet.tsx
-- [[subs_12]] - code - src/player/sleepTimer.ts
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()_3]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_3]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[getLiveRate()]] - code - src/player/fxEngine.ts
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[release()]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_65]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
+- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,40 +61,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 39]]
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 21]]
-- 8 edges to [[_COMMUNITY_Community 73]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 81]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 136]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[DeckSheet.tsx]] - degree 88, connects to 18 communities
-- [[DeckSheet()]] - degree 46, connects to 11 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
-- [[sleepTimer.ts]] - degree 21, connects to 6 communities
-- [[crossfade.ts]] - degree 15, connects to 6 communities
+- [[FireplacePlayer.tsx]] - degree 74, connects to 16 communities
+- [[FireplaceNowPlaying()]] - degree 35, connects to 12 communities
+- [[getLiveRate()]] - degree 14, connects to 6 communities
+- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
+- [[btn()_3]] - degree 4, connects to 1 community

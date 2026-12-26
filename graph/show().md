@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/code-player.test.js"
+source_file: "src/components/glass/Lens.tsx"
 type: "code"
-community: "Community 119"
-location: "L12"
+community: "Community 106"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_106
 ---
 
 # show()
 
 ## Connections
-- [[code-player.test.js]] - `contains` [EXTRACTED]
+- [[Lens()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_106

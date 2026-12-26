@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/021_one_room_at_a_time.sql"
 type: "code"
-community: "Community 32"
+community: "Community 30"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_30
 ---
 
 # public.join_room()
@@ -20,4 +20,4 @@ tags:
 - [[public.rooms]] - `reads_from` [EXTRACTED]
 - [[r]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_30

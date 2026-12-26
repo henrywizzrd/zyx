@@ -1,82 +1,84 @@
 ---
 type: community
-members: 69
+members: 71
 ---
 
 # Community 13
 
-**Members:** 69 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
-- [[BR]] - code - src/components/codePlayer/write.ts
-- [[C]] - code - src/components/codePlayer/write.ts
-- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
-- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeRow]] - code - src/components/codePlayer/write.ts
-- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
-- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
-- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
-- [[Line]] - code - src/components/codePlayer/write.ts
-- [[Part]] - code - src/components/codePlayer/write.ts
-- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SPREAD]] - code - src/components/codePlayer/crt.ts
-- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SceneAt]] - code - src/components/codePlayer/sceneMath.ts
-- [[Token]] - code - src/components/codePlayer/write.ts
-- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[c()]] - code - src/components/codePlayer/write.ts
-- [[call()_1]] - code - src/components/codePlayer/write.ts
-- [[camel()]] - code - src/components/codePlayer/write.ts
-- [[cell()_2]] - code - src/components/codePlayer/write.ts
-- [[cells()]] - code - src/components/codePlayer/write.ts
-- [[close()_1]] - code - src/components/codePlayer/write.ts
-- [[crt.ts]] - code - src/components/codePlayer/crt.ts
-- [[crtShader()]] - code - src/components/codePlayer/crt.ts
-- [[cut()]] - code - src/components/codePlayer/write.ts
-- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[drop()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ease()]] - code - src/components/codePlayer/sceneMath.ts
-- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[end()]] - code - src/components/codePlayer/write.ts
-- [[fade()]] - code - src/components/codePlayer/sceneMath.ts
-- [[field()]] - code - src/components/codePlayer/write.ts
-- [[flash()]] - code - src/components/codePlayer/sceneMath.ts
-- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[galaxyUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[hitAt()]] - code - src/components/codePlayer/sceneMath.ts
-- [[made]] - code - src/components/codePlayer/sceneShaders.ts
-- [[nameOf()_1]] - code - src/components/codePlayer/write.ts
-- [[pairs()]] - code - src/components/codePlayer/write.ts
-- [[picture()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[rnd()_1]] - code - src/components/codePlayer/sceneMath.ts
-- [[row()_3]] - code - src/components/codePlayer/write.ts
-- [[row()_4]] - code - src/components/codePlayer/write.ts
-- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[sceneMath.ts]] - code - src/components/codePlayer/sceneMath.ts
-- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
-- [[shake()]] - code - src/components/codePlayer/sceneMath.ts
-- [[sinceHit()]] - code - src/components/codePlayer/sceneMath.ts
-- [[split()]] - code - src/components/codePlayer/write.ts
-- [[strip()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[time()]] - code - src/components/codePlayer/write.ts
-- [[typing()]] - code - src/components/codePlayer/write.ts
-- [[up()]] - code - src/components/codePlayer/write.ts
-- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[waveUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[waves()]] - code - src/components/codePlayer/sceneMath.ts
-- [[wordsOf()]] - code - src/components/codePlayer/write.ts
-- [[write.ts]] - code - src/components/codePlayer/write.ts
-- [[writeCode()]] - code - src/components/codePlayer/write.ts
-- [[writeInfo()]] - code - src/components/codePlayer/write.ts
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
+- [[Filter_1]] - code - src/screens/LogScreen.tsx
+- [[Flags]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[flags_2]] - code - src/debug/vinylFlags.ts
+- [[fmtTime()_1]] - code - src/data/applog.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()_2]] - code - src/screens/LogScreen.tsx
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[pad()]] - code - src/data/applog.ts
+- [[read()]] - code - src/components/LabStamp.tsx
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[sb()_2]] - code - src/data/deviceReport.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[styles_37]] - code - src/screens/LogScreen.tsx
+- [[subs_5]] - code - src/data/crashReports.ts
+- [[subs_6]] - code - src/debug/vinylFlags.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useVersionText()]] - code - src/screens/UpdatesScreen.tsx
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,21 +88,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 37 edges to [[_COMMUNITY_Community 44]]
+- 27 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 25]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 50]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 46, connects to 11 communities
-- [[CodeStage()]] - degree 11, connects to 3 communities
-- [[write.ts]] - degree 22, connects to 1 community
-- [[sceneShaders.ts]] - degree 12, connects to 1 community
-- [[Scene()]] - degree 11, connects to 1 community
+- [[LogScreen.tsx]] - degree 72, connects to 16 communities
+- [[LogScreen()]] - degree 37, connects to 12 communities
+- [[vinylFlags.ts]] - degree 19, connects to 7 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[logShare.ts]] - degree 22, connects to 5 communities

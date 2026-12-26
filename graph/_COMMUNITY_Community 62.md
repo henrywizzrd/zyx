@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 62
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Active]] - code - src/data/rooms.ts
-- [[Entry]] - code - src/data/rooms.ts
-- [[Status_1]] - code - src/data/rooms.ts
-- [[activeSubs]] - code - src/data/rooms.ts
-- [[createRoom()]] - code - src/data/rooms.ts
-- [[endLive()]] - code - src/data/rooms.ts
-- [[entries]] - code - src/data/rooms.ts
-- [[entry()]] - code - src/data/rooms.ts
-- [[getActiveRoom()]] - code - src/data/rooms.ts
-- [[joinRoomByCode()]] - code - src/data/rooms.ts
-- [[learnClock()]] - code - src/data/rooms.ts
-- [[leaveRoom()]] - code - src/data/rooms.ts
-- [[loadMembers()]] - code - src/data/rooms.ts
-- [[notify()_1]] - code - src/data/rooms.ts
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[open()_9]] - code - src/data/rooms.ts
-- [[release()_1]] - code - src/data/rooms.ts
-- [[roomEnded()]] - code - src/data/rooms.ts
-- [[rooms.ts]] - code - src/data/rooms.ts
-- [[sb()_7]] - code - src/data/rooms.ts
-- [[send()_3]] - code - src/components/RoomPopups.tsx
-- [[send()_4]] - code - src/screens/RoomScreen.tsx
-- [[sendMessage()]] - code - src/data/rooms.ts
-- [[setActive()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[toMember()]] - code - src/data/rooms.ts
-- [[toMessage()]] - code - src/data/rooms.ts
-- [[toRoom()]] - code - src/data/rooms.ts
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[hex()_3]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,29 +44,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 134]]
-- 8 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 140]]
+- 10 edges to [[_COMMUNITY_Community 48]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[rooms.ts]] - degree 68, connects to 18 communities
-- [[sb()_7]] - degree 16, connects to 4 communities
-- [[joinRoomByCode()]] - degree 14, connects to 4 communities
-- [[createRoom()]] - degree 14, connects to 3 communities
-- [[leaveRoom()]] - degree 10, connects to 2 communities
+- [[backdrop.tsx]] - degree 25, connects to 7 communities
+- [[smokeTones.ts]] - degree 16, connects to 4 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[backdropContext.ts]] - degree 8, connects to 3 communities
+- [[smokeShader()]] - degree 8, connects to 2 communities

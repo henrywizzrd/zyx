@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 40"
+community: "Community 38"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_38
 ---
 
 # onTrackChange()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[audioPlayer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_38

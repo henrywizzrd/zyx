@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 45"
+community: "Community 32"
 location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_32
 ---
 
 # fetchSpotifyList()
@@ -23,4 +23,4 @@ tags:
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 - [[startImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_32

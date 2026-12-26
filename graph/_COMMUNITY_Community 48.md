@@ -1,48 +1,47 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 48
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[show()_2]] - code - src/components/glass/Lens.tsx
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_19]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,25 +51,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 23 edges to [[_COMMUNITY_Community 102]]
+- 10 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
-- [[Lens.tsx]] - degree 20, connects to 7 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[ToonBlock.tsx]] - degree 10, connects to 5 communities
-- [[pressScale.ts]] - degree 7, connects to 3 communities
+- [[Ambient.tsx]] - degree 76, connects to 13 communities
+- [[SmokeSky()]] - degree 9, connects to 5 communities
+- [[Canvas]] - degree 7, connects to 2 communities
+- [[StarrySky()]] - degree 5, connects to 2 communities
+- [[SvgScene()]] - degree 5, connects to 2 communities

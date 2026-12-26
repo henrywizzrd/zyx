@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[OUT]] - code - scripts/ci/app-source.js
-- [[app-source.js]] - code - scripts/ci/app-source.js
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert_4]] - code - scripts/test/app-update.test.js
-- [[asset()]] - code - scripts/test/app-update.test.js
-- [[entry()_1]] - code - scripts/ci/app-source.js
-- [[fs_11]] - code - scripts/ci/app-source.js
-- [[fs_12]] - code - scripts/test/app-update.test.js
-- [[mod_4]] - code - scripts/test/app-update.test.js
-- [[path_7]] - code - scripts/ci/app-source.js
-- [[path_8]] - code - scripts/test/app-update.test.js
-- [[pure_1]] - code - scripts/test/app-update.test.js
-- [[ref_node_assert]] - concept
-- [[ref_path]] - concept
-- [[rel_1]] - code - scripts/test/app-update.test.js
-- [[source()]] - code - scripts/ci/app-source.js
-- [[src_5]] - code - scripts/test/app-update.test.js
-- [[test_4]] - code - scripts/test/app-update.test.js
-- [[ts_4]] - code - scripts/test/app-update.test.js
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[InputBody()]] - code - src/components/ActionSheet.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_3]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_3]] - code - src/components/ActionSheet.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[renderHead()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[submit()]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +36,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 9, connects to 7 communities
-- [[ref_node_assert]] - degree 5, connects to 4 communities
-- [[app-update.test.js]] - degree 17, connects to 3 communities
-- [[app-source.js]] - degree 8, connects to 1 community
+- [[toastBridge.ts]] - degree 17, connects to 12 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 8 communities
+- [[renderBody()]] - degree 17, connects to 8 communities
+- [[InputBody()]] - degree 7, connects to 4 communities
+- [[useDownloads()]] - degree 6, connects to 4 communities

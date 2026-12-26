@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_87
 ---
 
 # MomentsSection.tsx
@@ -25,7 +25,7 @@ tags:
 - [[MomentsSection()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[OFFICE]] - `contains` [EXTRACTED]
-- [[Pulse()]] - `imports` [EXTRACTED]
+- [[Pulse()_3]] - `imports` [EXTRACTED]
 - [[STUDENT]] - `contains` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[Slot]] - `contains` [EXTRACTED]
@@ -45,7 +45,7 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[mono()]] - `imports` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
 - [[queryFor()]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -56,11 +56,11 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[slotNow()]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_83]] - `contains` [EXTRACTED]
+- [[styles_106]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_87

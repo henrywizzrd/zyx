@@ -2,7 +2,7 @@
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L39"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,24 +12,24 @@ tags:
 # SupportScreen()
 
 ## Connections
+- [[Block()]] - `calls` [EXTRACTED]
+- [[DonorRow()]] - `calls` [EXTRACTED]
+- [[Goal()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[ToonFill()]] - `calls` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[note()]] - `contains` [EXTRACTED]
-- [[readFundingCache()]] - `calls` [EXTRACTED]
-- [[ref_assets_support_vcb_qr_only_png]] - `imports_from` [EXTRACTED]
-- [[skin()]] - `contains` [EXTRACTED]
-- [[statementHint()]] - `contains` [EXTRACTED]
-- [[title()]] - `contains` [EXTRACTED]
-- [[usd()_1]] - `calls` [EXTRACTED]
+- [[goals()]] - `calls` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
+- [[ranking()]] - `calls` [EXTRACTED]
+- [[shortDay()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
+- [[useFundingPage()]] - `calls` [EXTRACTED]
+- [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
-- [[wayTile()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

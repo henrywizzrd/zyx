@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 8"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_8
 ---
 
 # rankPage()
 
 ## Connections
 - [[FeedList.tsx]] - `contains` [EXTRACTED]
-- [[score()]] - `calls` [EXTRACTED]
+- [[score()_2]] - `calls` [EXTRACTED]
 - [[useFeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/screens/ImportScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L89"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # note()
 
 ## Connections
-- [[SupportScreen()]] - `contains` [EXTRACTED]
+- [[ImportScreen()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 38"
+community: "Community 34"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_34
 ---
 
 # currentAccount()
@@ -69,7 +69,7 @@ tags:
 - [[markAllRead()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
 - [[onCode()]] - `calls` [EXTRACTED]
-- [[openMore()]] - `calls` [EXTRACTED]
+- [[openMore()_1]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pullAbout()]] - `calls` [EXTRACTED]
@@ -95,4 +95,4 @@ tags:
 - [[uploadPost()]] - `calls` [EXTRACTED]
 - [[useProfileSyncError()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_34

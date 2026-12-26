@@ -15,7 +15,7 @@ tags:
 - [[UpdateHost()]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[fs()_2]] - `calls` [EXTRACTED]
+- [[fs()_1]] - `calls` [EXTRACTED]
 - [[newer()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

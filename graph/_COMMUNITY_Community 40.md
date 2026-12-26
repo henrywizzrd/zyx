@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 40
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[PreviewState]] - code - src/music/previewPlayer.ts
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[playPreview()]] - code - src/music/previewPlayer.ts
-- [[previewPlayer.ts]] - code - src/music/previewPlayer.ts
-- [[ref_expo_audio]] - concept
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[startFade()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[stopPreview()]] - code - src/music/previewPlayer.ts
-- [[togglePreview()]] - code - src/music/previewPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[dot-run()_3]] - code - src/components/CenterMenu.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
+- [[Me]] - code - src/components/CenterMenu.tsx
+- [[Picker()]] - code - src/components/CountryPicker.tsx
+- [[PopButtons()]] - code - src/components/kit/Popup.tsx
+- [[PopFace()]] - code - src/components/kit/Popup.tsx
+- [[PopTitle()]] - code - src/components/kit/Popup.tsx
+- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[Sheet()_3]] - code - src/components/GlassWarning.tsx
+- [[back()_1]] - code - src/components/QrSheet.tsx
+- [[close()_5]] - code - src/components/kit/Popup.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[done()_1]] - code - src/components/kit/Popup.tsx
+- [[fold()_2]] - code - src/components/CountryPicker.tsx
+- [[gone()]] - code - src/components/kit/Popup.tsx
+- [[leave()]] - code - src/components/kit/Popup.tsx
+- [[nameOf()_4]] - code - src/components/GlassWarning.tsx
+- [[one()_1]] - code - src/components/kit/Popup.tsx
+- [[ref_react_native_qrcode_svg]] - concept
+- [[set()_4]] - code - src/components/QrSheet.tsx
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[share()_1]] - code - src/components/QrSheet.tsx
+- [[styles_71]] - code - src/components/CountryPicker.tsx
+- [[subs_15]] - code - src/components/QrSheet.tsx
+- [[swiped()]] - code - src/components/kit/Popup.tsx
+- [[useCountry()]] - code - src/data/country.ts
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[usePopLook()]] - code - src/components/kit/Popup.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,14 +54,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 23 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 67]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 141]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 145]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 35, connects to 3 communities
-- [[previewPlayer.ts]] - degree 10, connects to 3 communities
-- [[playPreview()]] - degree 5, connects to 1 community
+- [[QrSheet.tsx]] - degree 41, connects to 17 communities
+- [[PopupSheet()]] - degree 28, connects to 12 communities
+- [[CountryPicker.tsx]] - degree 26, connects to 9 communities
+- [[PopButtons()]] - degree 23, connects to 9 communities
+- [[usePopLook()]] - degree 21, connects to 9 communities

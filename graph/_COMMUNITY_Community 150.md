@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 150
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[rangeDownload.ts]] - degree 6, connects to 3 communities
-- [[rangeDownload()]] - degree 5, connects to 1 community
-- [[fs()]] - degree 3, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

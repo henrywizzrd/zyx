@@ -1,65 +1,63 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # Community 25
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[Cell()_4]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[MaskedView_4]] - code - src/components/QueueSheet.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_5]] - code - src/components/Reorderable.tsx
-- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[Rect]] - code - src/components/gridLayout.ts
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[SPRING_1]] - code - src/components/QueueSheet.tsx
-- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
-- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[Sheet()_2]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[Size]] - code - src/components/ScreenSize.tsx
-- [[SizeContext]] - code - src/components/ScreenSize.tsx
-- [[begin()_1]] - code - src/components/Reorderable.tsx
-- [[cell()_5]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[dayOf()]] - code - src/components/QueueSheet.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[fresh()]] - code - src/player/PlayerProvider.tsx
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()]] - code - src/components/QueueSheet.tsx
-- [[onUpdate()]] - code - src/components/QueueSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[row()_6]] - code - src/components/QueueSheet.tsx
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_47]] - code - src/components/QueueSheet.tsx
-- [[styles_48]] - code - src/components/Reorderable.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_3]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()_1]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()]] - code - src/components/AlexMessage.tsx
+- [[end()_1]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[hits]] - code - src/components/glass/autoLens.ts
+- [[kvGet()]] - code - src/data/db.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[later()_1]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[openSort()]] - code - src/screens/CollectionScreen.tsx
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_1]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
+- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_53]] - code - src/components/AlexMessage.tsx
+- [[subs_11]] - code - src/components/AlexMessage.tsx
+- [[subs_12]] - code - src/data/streak.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,55 +67,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 3]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 100]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 49]]
+- 21 edges to [[_COMMUNITY_Community 13]]
+- 18 edges to [[_COMMUNITY_Community 55]]
+- 17 edges to [[_COMMUNITY_Community 32]]
+- 16 edges to [[_COMMUNITY_Community 29]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 59]]
 - 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 113]]
+- 4 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 116]]
 - 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 86, connects to 30 communities
-- [[ScreenSize.tsx]] - degree 41, connects to 28 communities
-- [[QueueSheet.tsx]] - degree 62, connects to 25 communities
-- [[Sheet()_2]] - degree 25, connects to 10 communities
-- [[Reorderable.tsx]] - degree 30, connects to 8 communities
+- [[kvGet()]] - degree 104, connects to 38 communities
+- [[kvSet()]] - degree 110, connects to 36 communities
+- [[AlexMessage.tsx]] - degree 59, connects to 22 communities
+- [[streak.ts]] - degree 33, connects to 8 communities
+- [[AlexPopup()]] - degree 16, connects to 8 communities

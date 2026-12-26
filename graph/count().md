@@ -1,17 +1,18 @@
 ---
-source_file: "src/music/ytmusic.ts"
+source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 125"
-location: "L914"
+community: "Community 0"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_0
 ---
 
 # count()
 
 ## Connections
-- [[searchMusic()]] - `contains` [EXTRACTED]
+- [[StatementScreen()]] - `contains` [EXTRACTED]
+- [[wayOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_0

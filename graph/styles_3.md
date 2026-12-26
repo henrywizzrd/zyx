@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L298"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 102"
+community: "Community 109"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_109
 ---
 
 # GlassWarning.tsx
@@ -35,7 +35,7 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[memoryGb()]] - `contains` [EXTRACTED]
-- [[open()_1]] - `contains` [EXTRACTED]
+- [[open()]] - `contains` [EXTRACTED]
 - [[ref_assets_themes_dot_dark_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_dot_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_material_dark_webp]] - `imports_from` [EXTRACTED]
@@ -45,10 +45,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shouldWarn()]] - `contains` [EXTRACTED]
-- [[styles_10]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_109

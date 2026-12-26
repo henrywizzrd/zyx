@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
 community: "Community 1"
-location: "L186"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

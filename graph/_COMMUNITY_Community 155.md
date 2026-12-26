@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Community 155
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[dot-go()]] - code - src/components/LookShelf.tsx
+- [[Card_1]] - code - src/components/LookShelf.tsx
+- [[LookShelf()]] - code - src/components/LookShelf.tsx
+- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
+- [[ShelfHandle]] - code - src/components/LookShelf.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,15 +22,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[DotMark.tsx]] - degree 8, connects to 6 communities
-- [[DOT_RED()]] - degree 5, connects to 2 communities
-- [[DotMark()]] - degree 4, connects to 1 community
+- [[LookShelf.tsx]] - degree 16, connects to 6 communities
+- [[LookShelf()]] - degree 10, connects to 4 communities
+- [[ShelfHandle]] - degree 3, connects to 1 community
+- [[Card_1]] - degree 3, connects to 1 community

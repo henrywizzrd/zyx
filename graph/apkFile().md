@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[downloadApk()]] - `calls` [EXTRACTED]
-- [[fs()_2]] - `calls` [EXTRACTED]
+- [[fs()_1]] - `calls` [EXTRACTED]
 - [[installApk()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

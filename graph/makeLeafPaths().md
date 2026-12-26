@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 79"
+community: "Community 52"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_52
 ---
 
 # makeLeafPaths()
@@ -18,4 +18,4 @@ tags:
 - [[LeafCanvas()]] - `calls` [EXTRACTED]
 - [[leaves.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_52

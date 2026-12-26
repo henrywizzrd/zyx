@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 58"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_1
 ---
 
 # ref_react
@@ -173,6 +173,7 @@ tags:
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[SplitPane.tsx]] - `imports_from` [EXTRACTED]
 - [[Stagger.tsx]] - `imports_from` [EXTRACTED]
+- [[StatementScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
@@ -265,4 +266,4 @@ tags:
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_58
+#graphify/concept #graphify/EXTRACTED #community/Community_1

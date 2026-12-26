@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 129
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[styles_15]] - code - src/components/MiniPlayer.tsx
-- [[useFrame()]] - code - src/components/layout.ts
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[styles_36]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,29 +28,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 15 communities
-- [[useFrame()]] - degree 12, connects to 6 communities
-- [[MiniPlayer()]] - degree 12, connects to 6 communities
-- [[MP_THICKNESS]] - degree 3, connects to 2 communities
-- [[pressIn()]] - degree 2, connects to 1 community
+- [[AppIconScreen.tsx]] - degree 38, connects to 9 communities
+- [[APP_ICONS]] - degree 3, connects to 2 communities
+- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
+- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community

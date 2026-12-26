@@ -12,7 +12,7 @@ tags:
 # installApk()
 
 ## Connections
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[apkFile()]] - `calls` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]

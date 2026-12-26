@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 71"
+community: "Community 56"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_56
 ---
 
 # dockSize()
@@ -19,4 +19,4 @@ tags:
 - [[dockRect()]] - `calls` [EXTRACTED]
 - [[isVertical()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_56

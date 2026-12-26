@@ -1,19 +1,26 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 3"
-location: "L94"
+community: "Community 43"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_43
 ---
 
 # Row()
 
 ## Connections
-- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Word()]] - `calls` [EXTRACTED]
+- [[EditHome()]] - `calls` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Mini]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[hapticSnap()]] - `indirect_call` [INFERRED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[settle()_3]] - `contains` [EXTRACTED]
+- [[topOf()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_43

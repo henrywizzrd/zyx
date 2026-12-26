@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 116
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[assert]] - code - scripts/test/code-scene.test.js
-- [[at()]] - code - scripts/test/code-scene.test.js
-- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
-- [[floats()]] - code - scripts/test/code-scene.test.js
-- [[fs_4]] - code - scripts/test/code-scene.test.js
-- [[mod]] - code - scripts/test/code-scene.test.js
-- [[path_1]] - code - scripts/test/code-scene.test.js
-- [[ref_node_test]] - concept
-- [[shaders]] - code - scripts/test/code-scene.test.js
-- [[src_1]] - code - scripts/test/code-scene.test.js
-- [[test]] - code - scripts/test/code-scene.test.js
-- [[ts]] - code - scripts/test/code-scene.test.js
+- [[close()_1]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[saveToApp()]] - code - src/data/images.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[ref_node_test]] - degree 5, connects to 4 communities
-- [[code-scene.test.js]] - degree 15, connects to 3 communities
+- [[setBgPick()]] - degree 7, connects to 3 communities
+- [[saveToApp()]] - degree 5, connects to 3 communities
+- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
+- [[pickRoomFile()]] - degree 5, connects to 1 community
+- [[pickRoomPhoto()]] - degree 5, connects to 1 community

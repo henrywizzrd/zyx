@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 91
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look_3]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[pulse()_3]] - code - src/components/TicketPost.tsx
-- [[styles_106]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[BILLS]] - code - src/data/donations.ts
+- [[Bill]] - code - src/data/donations.ts
+- [[Donation]] - code - src/data/donations.ts
+- [[Funding]] - code - src/data/donations.ts
+- [[Goals]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SERVER_USD]] - code - src/data/donations.ts
+- [[TopDonor]] - code - src/data/donations.ts
+- [[Way]] - code - src/data/donations.ts
+- [[build()_3]] - code - src/data/donations.ts
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[goals()]] - code - src/data/donations.ts
+- [[iso()]] - code - src/data/donations.ts
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[sb()_11]] - code - src/data/donations.ts
+- [[serverMonth()]] - code - src/data/donations.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,21 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 24 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 10 communities
-- [[ActionBox()]] - degree 8, connects to 4 communities
-- [[SquareBox()]] - degree 8, connects to 4 communities
-- [[TicketShell()]] - degree 8, connects to 2 communities
-- [[useTicketLook()]] - degree 3, connects to 1 community
+- [[donations.ts]] - degree 26, connects to 3 communities
+- [[fetchFunding()]] - degree 10, connects to 2 communities
+- [[goals()]] - degree 7, connects to 1 community
+- [[Funding]] - degree 3, connects to 1 community
+- [[Goals]] - degree 3, connects to 1 community

@@ -17,6 +17,6 @@ tags:
 - [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
 - [[firstStep()]] - `calls` [EXTRACTED]
 - [[getInstaller()]] - `calls` [EXTRACTED]
-- [[go()_1]] - `calls` [EXTRACTED]
+- [[go()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

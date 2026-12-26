@@ -54,6 +54,7 @@ tags:
 - [[Slider.tsx]] - `imports` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
+- [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]

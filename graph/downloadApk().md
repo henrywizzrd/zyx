@@ -12,11 +12,11 @@ tags:
 # downloadApk()
 
 ## Connections
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
 - [[apkFile()]] - `calls` [EXTRACTED]
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[fs()_2]] - `calls` [EXTRACTED]
+- [[fs()_1]] - `calls` [EXTRACTED]
 - [[get()]] - `calls` [EXTRACTED]
 - [[is32()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Bulb()]] - `calls` [EXTRACTED]
 - [[CardFrame.tsx]] - `contains` [EXTRACTED]
-- [[Flake()_2]] - `calls` [EXTRACTED]
+- [[Flake()_1]] - `calls` [EXTRACTED]
 - [[FlyingSleigh()]] - `calls` [EXTRACTED]
 - [[Inside()]] - `calls` [EXTRACTED]
 - [[LayeredCardView()]] - `calls` [EXTRACTED]

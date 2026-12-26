@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/search/layout.ts"
 type: "code"
-community: "Community 43"
+community: "Community 119"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_119
 ---
 
 # search/layout.ts
 
 ## Connections
-- [[DEFAULT_1]] - `contains` [EXTRACTED]
+- [[DEFAULT]] - `contains` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[SEARCH_LAYOUTS]] - `contains` [EXTRACTED]
 - [[SEARCH_TABS]] - `contains` [EXTRACTED]
@@ -29,11 +29,11 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[one()_1]] - `contains` [EXTRACTED]
+- [[one()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[sameLayout()]] - `contains` [EXTRACTED]
 - [[setSearchLayout()]] - `contains` [EXTRACTED]
-- [[subs_18]] - `contains` [EXTRACTED]
+- [[subs_3]] - `contains` [EXTRACTED]
 - [[useSearchLayout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_119

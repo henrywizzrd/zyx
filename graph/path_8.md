@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/test/app-update.test.js"
 type: "code"
-community: "Community 86"
+community: "Community 88"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_88
 ---
 
 # path
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[app-update.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_88

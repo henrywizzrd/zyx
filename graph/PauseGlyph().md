@@ -15,6 +15,6 @@ tags:
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `contains` [EXTRACTED]
 - [[Shape()]] - `calls` [EXTRACTED]
-- [[bar()_2]] - `contains` [EXTRACTED]
+- [[bar()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

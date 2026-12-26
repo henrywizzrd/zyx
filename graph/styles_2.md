@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SettingsScreen.tsx"
+source_file: "src/components/SettingsUI.tsx"
 type: "code"
 community: "Community 0"
-location: "L300"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
+- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

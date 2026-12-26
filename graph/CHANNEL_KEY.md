@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/screens/StatementScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L32"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # CHANNEL_KEY
 
 ## Connections
-- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[StatementScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

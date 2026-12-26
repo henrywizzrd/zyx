@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 81"
-location: "L26"
+community: "Community 6"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_6
 ---
 
 # back()
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
-- [[floor()]] - `calls` [EXTRACTED]
-- [[wall()_1]] - `calls` [EXTRACTED]
+- [[AboutStep()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_6

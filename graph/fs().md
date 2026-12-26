@@ -1,19 +1,20 @@
 ---
-source_file: "src/data/rangeDownload.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 150"
-location: "L8"
+community: "Community 18"
+location: "L745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_18
 ---
 
 # fs()
 
 ## Connections
-- [[rangeDownload()]] - `calls` [EXTRACTED]
-- [[rangeDownload.ts]] - `contains` [EXTRACTED]
+- [[cacheDir()]] - `calls` [EXTRACTED]
+- [[fileFor()]] - `calls` [EXTRACTED]
+- [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -26,7 +26,7 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[controlRow()]] - `calls` [EXTRACTED]
-- [[controls()_1]] - `calls` [EXTRACTED]
+- [[controls()]] - `calls` [EXTRACTED]
 - [[tri()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

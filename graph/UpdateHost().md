@@ -12,7 +12,7 @@ tags:
 # UpdateHost()
 
 ## Connections
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
 - [[checkIsDue()]] - `calls` [EXTRACTED]
 - [[checkUpdate()]] - `calls` [EXTRACTED]

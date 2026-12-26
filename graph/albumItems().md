@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 23"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_23
 ---
 
 # albumItems()
@@ -16,4 +16,4 @@ tags:
 - [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 - [[getSaved()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_23

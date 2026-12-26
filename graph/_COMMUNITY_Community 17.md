@@ -1,77 +1,79 @@
 ---
 type: community
-members: 64
+members: 66
 ---
 
 # Community 17
 
-**Members:** 64 nodes
+**Members:** 66 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[RoomState]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()_1]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[getDepth()]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[holeAt]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[limit]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[oldReverb()]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[room_1]] - code - src/player/fxEngine.ts
-- [[roomBufs]] - code - src/player/fxEngine.ts
-- [[roomChanged()]] - code - src/player/fxEngine.ts
-- [[roomImpulse()]] - code - src/player/fxEngine.ts
-- [[roomListeners]] - code - src/player/fxEngine.ts
-- [[roundSpeed()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setReverbOn()]] - code - src/player/fxEngine.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[solo()]] - code - src/components/deck/DeckSheet.tsx
-- [[stuck]] - code - src/player/fxEngine.ts
+- [[dot-run()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_1]] - code - src/components/useSongMenu.ts
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath]] - code - src/screens/HaloPlayer.tsx
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
+- [[DOTS]] - code - src/components/MoreDots.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[EASY]] - code - src/screens/FramePlayer.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
+- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[Hsl]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
+- [[MaskedView_2]] - code - src/screens/HaloPlayer.tsx
+- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
+- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
+- [[PlayerDots()]] - code - src/components/MoreDots.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[SPRING_4]] - code - src/components/Slider.tsx
+- [[Scene]] - code - src/screens/FramePlayer.tsx
+- [[Slider.tsx]] - code - src/components/Slider.tsx
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[Times]] - code - src/screens/FramePlayer.tsx
+- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
+- [[at()_2]] - code - src/screens/FramePlayer.tsx
+- [[c()_1]] - code - src/theme/skin.ts
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[css()_1]] - code - src/screens/FramePlayer.tsx
+- [[f()_4]] - code - src/screens/FramePlayer.tsx
+- [[fmt()_2]] - code - src/screens/FramePlayer.tsx
+- [[fmt()_3]] - code - src/screens/HaloPlayer.tsx
+- [[haze()]] - code - src/theme/skin.ts
+- [[lum()]] - code - src/screens/FramePlayer.tsx
+- [[material()]] - code - src/theme/skin.ts
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[ref_react_native_gesture_handler]] - concept
+- [[ref_react_native_svg]] - concept
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[small()]] - code - src/screens/FramePlayer.tsx
+- [[step()]] - code - src/screens/FramePlayer.tsx
+- [[styles_43]] - code - src/screens/FramePlayer.tsx
+- [[styles_44]] - code - src/screens/HaloPlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[tile()_1]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
+- [[toRgb()]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[usePal()]] - code - src/screens/HaloPlayer.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,39 +83,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 29]]
-- 17 edges to [[_COMMUNITY_Community 39]]
-- 15 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 67]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 55]]
+- 43 edges to [[_COMMUNITY_Community 11]]
+- 33 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 71]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 14 edges to [[_COMMUNITY_Community 26]]
+- 14 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 155, connects to 21 communities
-- [[showToast()]] - degree 22, connects to 10 communities
-- [[fxSupported()]] - degree 11, connects to 2 communities
-- [[setFxMode()]] - degree 9, connects to 2 communities
-- [[fileFor()]] - degree 8, connects to 2 communities
+- [[ref_react_native_svg]] - degree 29, connects to 22 communities
+- [[ref_react_native_gesture_handler]] - degree 30, connects to 21 communities
+- [[HaloPlayer.tsx]] - degree 83, connects to 19 communities
+- [[FramePlayer.tsx]] - degree 75, connects to 15 communities
+- [[HaloNowPlaying()]] - degree 33, connects to 11 communities

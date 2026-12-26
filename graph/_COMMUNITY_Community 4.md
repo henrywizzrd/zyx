@@ -1,112 +1,107 @@
 ---
 type: community
-members: 99
+members: 94
 ---
 
 # Community 4
 
-**Members:** 99 nodes
+**Members:** 94 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-set()_4]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LINE_1]] - code - src/components/LookArt.tsx
-- [[LOOKS]] - code - src/theme/ThemeProvider.tsx
-- [[LOOK_FIELDS]] - code - src/theme/ThemeProvider.tsx
-- [[Look_1]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[STYLES_64]] - code - src/screens/ThemeStudioScreen.tsx
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[Shade]] - code - src/theme/accents.ts
-- [[TABS_1]] - code - src/theme/ThemeProvider.tsx
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[light()]] - code - src/theme/pop.ts
-- [[lookKey()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[pick()_3]] - code - src/theme/ThemeProvider.tsx
-- [[pickLook()]] - code - src/theme/ThemeProvider.tsx
-- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[dot-set()_4]] - code - src/components/deck/pages.tsx
+- [[AG_1]] - code - src/components/deck/Room.tsx
+- [[APath_1]] - code - src/components/deck/pages.tsx
+- [[APath_2]] - code - src/components/deck/Room.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[Mic]] - code - src/components/deck/Room.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[PICKS_1]] - code - src/components/deck/Room.tsx
+- [[RIBS]] - code - src/components/deck/Room.tsx
+- [[Room.tsx]] - code - src/components/deck/Room.tsx
+- [[RoomPage()]] - code - src/components/deck/Room.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED_MAX]] - code - src/player/fxEngine.ts
+- [[SPEED_MIN]] - code - src/player/fxEngine.ts
+- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
+- [[SPEED_STEP]] - code - src/player/fxEngine.ts
+- [[SideButton()]] - code - src/components/deck/DeckSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[Wall]] - code - src/components/deck/Room.tsx
+- [[Word()_1]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_4]] - code - src/components/deck/pages.tsx
+- [[back()]] - code - src/components/deck/Room.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[clock()_3]] - code - src/components/deck/pages.tsx
+- [[close()_4]] - code - src/components/deck/DeckSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[floor()]] - code - src/components/deck/Room.tsx
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[isHex()]] - code - src/components/deck/Room.tsx
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[mix()_1]] - code - src/components/deck/Room.tsx
+- [[n1()]] - code - src/components/deck/Room.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[put()_1]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[rgb()_2]] - code - src/components/deck/Room.tsx
+- [[roomName()]] - code - src/components/deck/Room.tsx
+- [[roomSeconds()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[show()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[state_2]] - code - src/player/sleepTimer.ts
+- [[styles_68]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_69]] - code - src/components/deck/pages.tsx
+- [[styles_70]] - code - src/components/deck/Room.tsx
+- [[subs_14]] - code - src/player/sleepTimer.ts
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[wall()_1]] - code - src/components/deck/Room.tsx
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -116,77 +111,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 75 edges to [[_COMMUNITY_Community 0]]
-- 34 edges to [[_COMMUNITY_Community 57]]
-- 29 edges to [[_COMMUNITY_Community 2]]
-- 22 edges to [[_COMMUNITY_Community 18]]
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 44]]
-- 11 edges to [[_COMMUNITY_Community 76]]
-- 11 edges to [[_COMMUNITY_Community 108]]
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 9 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 63]]
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 33 edges to [[_COMMUNITY_Community 18]]
+- 21 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 66]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 71]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 80]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 140]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 132]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 223, connects to 60 communities
-- [[pop.ts]] - degree 87, connects to 29 communities
-- [[ThemeStudioScreen.tsx]] - degree 120, connects to 23 communities
-- [[ThemeProvider()]] - degree 31, connects to 10 communities
-- [[LookArt.tsx]] - degree 29, connects to 7 communities
+- [[DeckSheet.tsx]] - degree 88, connects to 15 communities
+- [[pages.tsx]] - degree 62, connects to 13 communities
+- [[DeckSheet()]] - degree 46, connects to 12 communities
+- [[Room.tsx]] - degree 39, connects to 10 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
