@@ -56,7 +56,7 @@ function BaseCell({ i, tw, lensX, lensOn, children }: { i: number; tw: number; l
 export function Cell({ id, on, labels, width, height = AM.H, icon }: { id: Tab; on: boolean; labels: boolean; width: number; height?: number; icon?: number }) {
   const { theme } = useTheme();
   const t = useT();
-  const color = on ? (skinMode.id === 'material' || skinMode.id === 'cartoon' ? theme.colors.onAccent : skinMode.id === 'dot' || isCode() ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
+  const color = on ? (skinMode.id === 'material' || skinMode.id === 'cartoon' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
   return (
     <View style={{ width, height, alignItems: 'center', justifyContent: 'center' }}>
       {isCode() ? <Mark on={on} /> : null}

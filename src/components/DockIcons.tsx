@@ -8,8 +8,6 @@ import { Text } from './T';
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
 import { LinearGradient } from 'expo-linear-gradient';
 import { RoomIcon } from './ZyxIcons';
-import { isCode } from '../theme/skin';
-import { CodeGlyph } from './codeui/Glyph';
 import { Ionicons } from '@expo/vector-icons';
 import { VectorIcon, type VectorOp } from './VectorIcon';
 import type { TabId } from '../theme/types';
@@ -100,7 +98,6 @@ function LiveGlyph({ size, color }: { size: number; color: string }) {
 }
 
 export function DockGlyph({ id, size, color }: { id: Id; size: number; color: string }) {
-  if (isCode()) return <CodeGlyph id={id} size={size} />; // Code: coloured taskbar icons
   if (id === 'live') return <LiveGlyph size={size} color={color} />;
   const ic = ICONS[id];
   const s = Math.round(size * ic.scale);
