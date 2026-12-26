@@ -9,7 +9,9 @@ const line = (m) => H.log('music', m);
 const calls = {
   search: (q, kind) => music.searchMusic(q, kind),
   suggest: (q) => music.getSuggestions(q),
-  audio: (id) => music.getAudio(id, line),
+  // true: the mp4 with picture and sound, as ZYX Lab plays (src/player/PlayerProvider.tsx resolveUrl). YouTube serves
+  // only the first megabyte of the sound-only file and answers 403 after it (log of 26/12, 0.1.12)
+  audio: (id) => music.getAudio(id, line, true),
   upNext: (id) => music.getUpNext(id),
   collection: (kind, id) => music.getCollection(kind, id),
   home: () => music.getHomeShelves(),

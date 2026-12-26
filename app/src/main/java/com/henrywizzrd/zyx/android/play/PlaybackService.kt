@@ -52,7 +52,7 @@ class PlaybackService : MediaSessionService() {
         super.onCreate()
         val http = DefaultHttpDataSource.Factory().setConnectTimeoutMs(15_000).setReadTimeoutMs(15_000).setAllowCrossProtocolRedirects(true)
         // The queue holds song ids. The link is looked up when the player opens the song, on the player's loading thread
-        val source = ResolvingDataSource.Factory(Pieces.Factory(http)) { spec ->
+        val source = ResolvingDataSource.Factory(http) { spec ->
             if (spec.uri.scheme != SCHEME) return@Factory spec
             val id = spec.uri.lastPathSegment ?: throw IOException("No song id")
             val url = try {
@@ -76,6 +76,8 @@ class PlaybackService : MediaSessionService() {
             .setHandleAudioBecomingNoisy(true)
             .setWakeMode(C.WAKE_MODE_NETWORK)
             .build()
+        // the file holds a picture too: never decode it
+        player.trackSelectionParameters = player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
         val watch = Watch(player)
         player.addListener(watch)
         refill = watch::refill

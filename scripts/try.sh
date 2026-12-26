@@ -14,8 +14,9 @@ timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" !
 sleep 15
 adb install -r app/build/outputs/apk/release/app-x86_64-release.apk || exit 1
 command -v ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; } > /dev/null 2>&1
-mkdir -p /tmp/serve; ffmpeg -v error -y -f lavfi -i "sine=330:duration=263" -f lavfi -i "sine=440:duration=263" -filter_complex "[0][1]amerge=inputs=2,tremolo=f=2:d=0.8,volume=0.3" -ac 2 -c:a aac -b:a 128k -movflags +faststart /tmp/serve/sound.m4a
-python3 scripts/serve.py /tmp/serve/sound.m4a > /dev/null 2>&1 &
+# picture and sound in one file, like the ones the app plays
+mkdir -p /tmp/serve; ffmpeg -v error -y -f lavfi -i "sine=330:duration=263" -f lavfi -i "sine=440:duration=263" -f lavfi -i "testsrc=size=640x360:rate=25:duration=263" -filter_complex "[0][1]amerge=inputs=2,tremolo=f=2:d=0.8,volume=0.3[a]" -map "[a]" -map 2:v -c:v libx264 -preset ultrafast -pix_fmt yuv420p -ac 2 -c:a aac -b:a 128k -movflags +faststart /tmp/serve/sound.m4a
+(cd /tmp/serve && python3 -m http.server 8123 > /dev/null 2>&1 &)
 adb logcat -c
 shot() { adb exec-out screencap -p > "/tmp/$1.png"; convert "/tmp/$1.png" -resize 360x -quality 60 "/tmp/$1.jpg" && echo "PICTURE $1 $(base64 -w0 "/tmp/$1.jpg")"; }
 command -v convert > /dev/null || { sudo apt-get install -y -qq imagemagick > /dev/null 2>&1; }
