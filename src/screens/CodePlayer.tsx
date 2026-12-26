@@ -33,7 +33,7 @@ const STAY = 4500; // the terminal leaves this long after the last touch while a
 const EASE = Easing.bezier(0.23, 1, 0.32, 1);
 const G = '#38D39F', D = '#7C8296', Y = '#FFB13D', B = '#4DB5FF', W = '#E8E9EE';
 const mm = (s: number) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, '0')}`;
-const FX_NAME: Record<FxMode, string> = { off: 'off', '8d': '8D', hall: 'hall', water: 'water' };
+const FX_NAME: Record<FxMode, string> = { off: 'off', '8d': '8D', hall: 'hall', water: 'water', epic: 'epic' };
 type TabId = 'term' | 'queue' | 'audio';
 
 export function CodeNowPlaying({ onClose }: { onClose: () => void }) {

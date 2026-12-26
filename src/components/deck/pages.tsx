@@ -2,8 +2,8 @@
 // changes size: a 44 pt top line, 184 pt of content and a 48 pt bottom line (Screen in DeckSheet.tsx draws the frame).
 //   EqPage     Simple: a curve through 6 points. Advanced: 10 faders. Drag a band up or down; presets below
 //   HallPage   the same curve through Music, Voice, Reverb
+//   EpicPage   the singer and the rows of the band around her; Cinema or Epic
 //   EightPage  a wave
-//   VoicePage  the notes the singer sings, and where they are heard; Male, Original, Female
 //   SleepPage  the time left; the minutes are picked on the scale under the display
 //   FadePage   this song and the next one, overlapping by the seconds picked on the scale
 // Only the page that is shown is mounted, and only the pages with a clock redraw by themselves.
@@ -19,7 +19,7 @@ import { hapticTick } from '../haptics';
 import { useT } from '../../i18n';
 import { usePlayerPick, useProgress } from '../../player/PlayerProvider';
 import { cancelSleepTimer, sleepAtEndOfTrack, type SleepTimer } from '../../player/sleepTimer';
-import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setHallLevel, forceVoice, setVoice, useEq, useHall, useVoice, type VoiceTo } from '../../player/fxEngine';
+import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setEpicSize, setHallLevel, useEpicSize, useEq, useHall } from '../../player/fxEngine';
 import { Cassette } from './Cassette';
 import type { DeckLook } from './look';
 
@@ -195,64 +195,41 @@ export function EightPage({ look, w }: { look: DeckLook; w: number }) {
   );
 }
 
-// ---- voice. Two rows of dots: the notes measured in the song (player/voiceRegister.ts) and the same notes where they are
-// heard now. shown: the semitones under the needle while the scale is being pulled
-const V_H = 124;
-const VOICES: VoiceTo[] = ['male', 'off', 'female'];
-export function VoicePage({ look, w, shown }: { look: DeckLook; w: number; shown: number }) {
+// ---- Epic: the singer in the middle, the band around her. The bigger hall has more rows
+const SIZES = ['cinema', 'epic'] as const;
+export function EpicPage({ look, w }: { look: DeckLook; w: number }) {
   const t = useT();
-  const v = useVoice();
-  const line = v.heard?.line;
-  const change = v.to === 'off' || v.same ? 0 : v.to === 'male' ? -shown : shown;
-  const [sung, heard] = useMemo(() => {
-    const top = Math.log2(700);
-    const span = top - Math.log2(65);
-    const n = line?.length ?? 0;
-    const y = (hz: number, k: number) => 8 + ((top - Math.log2(hz) - k / 12) / span) * (V_H - 16);
-    let a = '';
-    let b = '';
-    line?.forEach((hz, i) => {
-      if (!hz) return;
-      const x = (16 + ((w - 32) * (i + 0.5)) / n).toFixed(1);
-      a += `M${x} ${y(hz, 0).toFixed(1)}h0.01`;
-      b += `M${x} ${Math.max(6, Math.min(V_H - 6, y(hz, change))).toFixed(1)}h0.01`;
-    });
-    return [a, b];
-  }, [line, w, change]);
-  const note = v.same ? t(v.to === 'male' ? 'deck.voice.sameMale' : 'deck.voice.sameFemale') : t('deck.voice.note');
+  const size = useEpicSize();
+  const [rows, seats] = useMemo(() => {
+    const n = size === 'epic' ? 5 : 3;
+    let d = '';
+    for (let i = 0; i < n; i++) {
+      const rx = 44 + i * ((Math.min(w, 380) / 2 - 62) / 4);
+      const ry = 26 + i * 21;
+      const k = 7 + i * 2;
+      for (let j = 0; j < k; j++) {
+        const a = Math.PI * (0.04 + (0.92 * j) / (k - 1));
+        d += `M${(w / 2 - rx * Math.cos(a)).toFixed(1)} ${(136 - ry * Math.sin(a)).toFixed(1)}h0.01`;
+      }
+    }
+    return [n, d];
+  }, [w, size]);
   return (
     <>
       <View style={{ height: PAGE_H }}>
-        <View style={{ height: V_H }}>
-          {line ? (
-            <Svg width={w} height={V_H}>
-              <Path d={sung} stroke={look.soft} strokeOpacity={change ? 0.45 : 0} strokeWidth={4} strokeLinecap="round" />
-              <Path d={heard} stroke={look.line} strokeWidth={5} strokeLinecap="round" />
-            </Svg>
-          ) : (
-            <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold }}>{t(v.to === 'off' ? 'deck.voice.pick' : 'deck.voice.wait')}</Text>
-            </View>
-          )}
-        </View>
-        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingHorizontal: 16, minHeight: 40 }}>
-          <Text numberOfLines={2} style={{ color: look.soft, fontSize: 13, textAlign: 'center', flexShrink: 1 }}>{note}</Text>
-          {v.same && <Word look={look} label={t('deck.voice.force')} onPress={forceVoice} />}
-        </View>
+        <Svg width={w} height={150}>
+          <Path d={seats} stroke={look.soft} strokeWidth={rows > 3 ? 6 : 7} strokeLinecap="round" />
+          <Path d={`M${w / 2} 132h0.01`} stroke={look.line} strokeWidth={18} strokeLinecap="round" />
+        </Svg>
+        <Text numberOfLines={2} style={{ color: look.soft, fontSize: 13, textAlign: 'center', alignSelf: 'center', maxWidth: 236 }}>{t('deck.epic.note')}</Text>
       </View>
-      <View style={styles.foot}>
-        {VOICES.map((k) => (
-          <Word key={k} look={look} und label={t(`deck.voice.${k}` as const)} on={v.to === k} onPress={() => setVoice(k)} />
+      <View style={[styles.foot, { justifyContent: 'center', gap: 32 }]}>
+        {SIZES.map((k) => (
+          <Word key={k} look={look} und label={t(`deck.epic.${k}` as const)} on={size === k} onPress={() => setEpicSize(k)} />
         ))}
       </View>
     </>
   );
-}
-export function VoiceHeard({ look }: { look: DeckLook }) {
-  const t = useT();
-  const { heard } = useVoice();
-  if (!heard) return null;
-  return <Text numberOfLines={1} style={{ color: look.soft, fontSize: 13, fontWeight: look.bold, flexShrink: 1 }}>{t(heard.who === 'male' ? 'deck.voice.heardMale' : heard.who === 'female' ? 'deck.voice.heardFemale' : 'deck.voice.heardNone')}</Text>;
 }
 
 // ---- nothing on: the song as a tape. The only page that follows the song's position

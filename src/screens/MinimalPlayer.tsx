@@ -25,7 +25,7 @@ import { useSoundSheet } from '../components/SoundSheet';
 import { useSongMenu } from '../components/useSongMenu';
 import { useScreenSize } from '../components/ScreenSize';
 import { CloseZone, usePlayerActive } from '../components/PlayerTransition';
-import { useFxMode, useFxSpeed, useReverb, useVoiceOn } from '../player/fxEngine';
+import { useFxMode, useFxSpeed, useReverb } from '../player/fxEngine';
 import { usePlayerPick, useProgress } from '../player/PlayerProvider';
 import { useLyrics } from '../music/lyrics';
 import { localCover } from '../data/downloads';
@@ -115,8 +115,7 @@ export function MinimalNowPlaying({
   const fxMode = useFxMode();
   const fxSpeed = useFxSpeed();
   const reverb = useReverb();
-  const voiced = useVoiceOn();
-  const fxOn = fxMode !== 'off' || fxSpeed !== 1 || reverb.on || voiced;
+  const fxOn = fxMode !== 'off' || fxSpeed !== 1 || reverb.on;
   const { track, isPlaying, duration, loading, togglePlay, next, prev, seekTo, shuffle, repeat, toggleShuffle, cycleRepeat, liked, toggleLike } = usePlayerPick(
     'track', 'isPlaying', 'duration', 'loading', 'togglePlay', 'next', 'prev', 'seekTo', 'shuffle', 'repeat', 'toggleShuffle', 'cycleRepeat', 'liked', 'toggleLike'
   );
