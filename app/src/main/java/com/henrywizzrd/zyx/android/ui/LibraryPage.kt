@@ -1,5 +1,16 @@
 package com.henrywizzrd.zyx.android.ui
 
+import com.henrywizzrd.zyx.android.link.Account
+import coil3.request.ImageRequest
+import coil3.compose.AsyncImage
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.runtime.produceState
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -58,6 +69,9 @@ private data class Shelved(val key: String, val kind: String, val title: String,
 private const val NEW = "new"
 private val gridState = LazyGridState()
 
+/** Which kind is shown: "playlist", "album", "artist", or "all". */
+private var kind by mutableStateOf("playlist")
+
 val LIKED = Color(0xFF5B3CC4)
 val ONPHONE = Color(0xFF1F7A5C)
 val HEARD = Color(0xFF2F5FA8)
@@ -82,8 +96,8 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
 fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Modifier = Modifier, end: @Composable () -> Unit = {}) {
     val c = LocalColors.current
     val focus = LocalFocusManager.current
-    Row(modifier.height(42.dp).background(if (c.dark) c.card else c.sunk, CircleShape).padding(start = 14.dp, end = 5.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-        Icon(Glyphs.search, 17.dp, c.soft)
+    Row(modifier.height(40.dp).background(c.card, CircleShape).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+        Icon(Glyphs.find, 17.dp, c.soft)
         BasicTextField(
             text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp), singleLine = true, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
@@ -93,7 +107,7 @@ fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Mo
                 inner()
             }
         }
-        if (text.isNotEmpty()) Box(Modifier.size(32.dp).tap(say("Xoá", "Clear")) { onText(""); focus.clearFocus() }, Alignment.Center) { Icon(Glyphs.close, 15.dp, c.soft) }
+        if (text.isNotEmpty()) Box(Modifier.size(32.dp).tap(say("Xoá", "Clear")) { onText(""); focus.clearFocus() }, Alignment.Center) { Icon(Glyphs.clear, 18.dp, c.soft) }
         end()
     }
 }
@@ -113,13 +127,13 @@ fun LibraryPage() {
         Library.playlists.forEach { add(Shelved("local:${it.id}", "local", it.title, songCount(it.count), it.thumb)) }
         Library.saved.forEach { add(Shelved("${it.kind}:${it.id}", it.kind, it.title, it.sub.ifEmpty { if (it.kind == "artist") say("Nghệ sĩ", "Artist") else "" }, it.thumb)) }
     }
-    val real = remember(all, Kept.order, Kept.byName, find, only, filled) {
+    val real = remember(all, Kept.order, Kept.byName, find, only, filled, kind) {
         // the listener's own order; what is not in it yet stands first
         val place = Kept.order.withIndex().associate { (i, k) -> k to i.toFloat() }
         val own = all.withIndex().sortedBy { (i, s) -> place[s.key] ?: if (s.key == "downloads") (place["liked"] ?: -all.size.toFloat()) + 0.5f else (i - all.size).toFloat() }.map { it.value }
         val phone = Library.downloaded.mapTo(HashSet()) { it.id }
         val seen = own.filter { s ->
-            (find.isBlank() || s.title.contains(find.trim(), true)) && (!only || s.key == "downloads" || (s.key == "liked" && Library.liked.any { it.id in phone }) || s.key.removePrefix("local:") in filled)
+            (kind == "all" || kind == (if (s.kind == "album" || s.kind == "artist") s.kind else "playlist")) && (find.isBlank() || s.title.contains(find.trim(), true)) && (!only || s.key == "downloads" || (s.key == "liked" && Library.liked.any { it.id in phone }) || s.key.removePrefix("local:") in filled)
         }
         if (Kept.byName) seen.sortedWith(compareBy(Collator.getInstance()) { it.title }) else seen
     }
@@ -131,42 +145,77 @@ fun LibraryPage() {
             val to = indexOfFirst { it.key == over }
             if (at >= 0 && to >= 0) add(to, removeAt(at))
         }
-    }) { Kept.reorder(shown.map { it.key }) }
+    }) { shown.map { it.key }.let { now -> Kept.reorder(now + Kept.order.filter { it !in now }) } }
 
-    val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    val top = tabTop()
     val layout = Kept.layout
     val many = when (layout) { "list" -> 1; "covers3" -> 3; else -> 2 }
     val gap = when (layout) { "list" -> 0.dp; "columns" -> 8.dp; else -> 14.dp }
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val w = (maxWidth - 32.dp - gap * (many - 1)) / many
         LazyVerticalGrid(
-            GridCells.Fixed(many), Modifier.fillMaxSize().nestedScroll(DockState.watch), gridState, PaddingValues(16.dp, top + 14.dp, 16.dp, dockSpace()),
+            GridCells.Fixed(many), Modifier.fillMaxSize().nestedScroll(DockState.watch), gridState, PaddingValues(16.dp, top, 16.dp, dockSpace()),
             horizontalArrangement = Arrangement.spacedBy(gap), verticalArrangement = Arrangement.spacedBy(if (layout == "list") 4.dp else gap),
         ) {
             item("head", { GridItemSpan(maxLineSpan) }, "head") {
                 Column {
-                    TabHead(nameOf(Tab.Library))
-                    if (!Net.online) Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 4.dp), color = c.soft, lines = 2)
+                    Profile()
+                    if (!Net.online) Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 8.dp), color = c.soft, lines = 2)
                     Row(Modifier.padding(top = 14.dp, bottom = if (layout == "list") 6.dp else 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         FindField(find, nameOf(Tab.Search), { find = it }, Modifier.weight(1f)) {
-                            Box(Modifier.size(34.dp).tap(say("Kiểu xem", "Library view")) { openView() }, Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
+                            Box(Modifier.size(32.dp).tap(say("Kiểu xem", "Library view")) { openView() }, Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
                         }
-                        Box(Modifier.size(42.dp).tap(say("Playlist mới", "New playlist")) { openNewPlaylist() }.background(if (c.dark) c.card else c.sunk, CircleShape), Alignment.Center) { Icon(Glyphs.plus, 20.dp, c.text) }
+                        for ((k, sign, name) in listOf(Triple("playlist", Glyphs.playlists, "Playlist"), Triple("album", Glyphs.albums, "Album"), Triple("artist", Glyphs.artists, say("Nghệ sĩ", "Artists")))) {
+                            val on = kind == k
+                            Box(Modifier.size(40.dp).semantics { selected = on }.tap(name) { kind = if (on) "all" else k }.background(if (on) c.accent else c.card, CircleShape), Alignment.Center) { Icon(sign, 21.dp, if (on) c.onAccent else c.text) }
+                        }
                     }
                 }
             }
-            if (shown.isEmpty()) item("none", { GridItemSpan(maxLineSpan) }, "none") { Note(if (find.isNotBlank()) say("Không có kết quả", "No results") else say("Chưa tải bài nào về máy", "Nothing is downloaded yet")) }
+            if (shown.isEmpty()) item("none", { GridItemSpan(maxLineSpan) }, "none") { Note(if (find.isNotBlank()) say("Không có kết quả", "No results") else if (kind == "album" && !only) say("Chưa giữ album nào", "No albums kept yet") else if (kind == "artist" && !only) say("Chưa theo dõi nghệ sĩ nào", "You follow no artists yet") else say("Chưa tải bài nào về máy", "Nothing is downloaded yet")) }
             items(shown, { it.key }, contentType = { layout }) { s ->
                 Box((if (order.held == s.key) Modifier else Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null)).carried(order, s.key)) {
                     Shelf(s, layout, w, Modifier.tap(s.title, 0.97f) { Pages.open(if (s.kind == "liked" || s.kind == "downloads") Place(s.kind) else Place(s.kind, s.key.substringAfter(':')).named(s.title, s.thumb)) }.lifts(order, s.key, movable))
                 }
             }
-            if (find.isBlank() && !only) item(NEW, contentType = layout) {
+            if (find.isBlank() && !only && (kind == "playlist" || kind == "all")) item(NEW, contentType = layout) {
                 Box(Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null)) {
                     Shelf(Shelved(NEW, NEW, say("Playlist mới", "New playlist"), say("Tạo mới", "Create"), null), layout, w, Modifier.tap(say("Playlist mới", "New playlist"), 0.97f) { openNewPlaylist() })
                 }
             }
         }
+        val looks = Account.looks
+        TabTop(looks?.let { "${it.name} #${it.tag}" } ?: Account.me?.username ?: nameOf(Tab.Library), { if (gridState.firstVisibleItemIndex > 0) 100_000 else gridState.firstVisibleItemScrollOffset })
+    }
+}
+
+/** The listener's own cover and picture on top of Library, the hours of this month and who follows whom. */
+@Composable
+private fun Profile() {
+    val c = LocalColors.current
+    val context = LocalContext.current
+    val looks = Account.looks
+    val hours by produceState(0f, Library.recent) { value = Library.hoursThisMonth() }
+    LaunchedEffect(Account.me, Net.online) { if (Net.online) Account.readFollows() }
+    Box(Modifier.padding(top = 2.dp).fillMaxWidth()) {
+        Column {
+            Box(Modifier.fillMaxWidth().height(150.dp).clip(RoundedCornerShape(28.dp)).background(Color(looks?.wall ?: 0xFF3B2E8F))) {
+                if (looks?.cover != null) {
+                    AsyncImage(remember(looks.cover) { ImageRequest.Builder(context).data(looks.cover).size(1080).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                    Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.45f to Color.Transparent, 1f to Color(0x80000000))))
+                }
+                val n = Math.round(hours * 10) / 10f
+                val shown = if (n % 1f == 0f) "${n.toInt()}" else "$n"
+                Words(say("$shown giờ nghe tháng này", "$shown hours this month"), 14.sp, Modifier.align(Alignment.BottomStart).padding(start = 132.dp, end = 14.dp, bottom = 12.dp), color = Color.White, weight = FontWeight.SemiBold)
+            }
+            Row(Modifier.padding(top = 8.dp, end = 14.dp).fillMaxWidth().height(44.dp), Arrangement.spacedBy(22.dp, Alignment.End)) {
+                for ((n, name) in listOf(Account.follows?.first to say("người theo dõi", "followers"), Account.follows?.second to say("đang theo dõi", "following"))) Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Words(n?.toString() ?: "–", 17.sp, weight = FontWeight.ExtraBold)
+                    Words(name, 12.sp, color = c.soft)
+                }
+            }
+        }
+        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Pages.open(Place("account")) }) { Avatar(96.dp, rememberStreak().ring) }
     }
 }
 
@@ -213,7 +262,7 @@ private fun Face(s: Shelved, size: Dp, round: Dp) {
 private fun openView() = Popup.open {
     val c = LocalColors.current
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp), Arrangement.spacedBy(10.dp)) {
-        Words(say("Kiểu xem", "Library view"), 21.sp, weight = FontWeight.ExtraBold)
+        Title(say("Kiểu xem", "Library view"))
         Words(say("Sắp xếp", "Sort"), 14.sp, color = c.soft, weight = FontWeight.SemiBold)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Choice(say("Thứ tự của bạn", "My order"), !Kept.byName, Modifier.weight(1f)) { Kept.sortByName(false) }

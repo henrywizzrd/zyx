@@ -51,6 +51,10 @@ on Artists; sleep 8; shot artists; at 40 36; sleep 1; sleep 10; shot artist; on 
 link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on "Keep in Library"; shot playlist_yt; on Play; sleep 4; back
 swipe 30 85; on Home; adb shell am start -n $PKG/.MainActivity -a android.intent.action.VIEW -d "zyx-android://try-library" > /dev/null; sleep 6; on Library; shot library; on "From the account" last; shot restored; back; on Home; sleep 6; shot home_after; swipe 75 30; shot home2; swipe 75 30; shot home3
 swipe 30 85; on Search; on Clear; on "For you"; sleep 14; shot for_you; swipe 30 85; on Account; shot account2; back
+on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back
+adb shell cmd uimode night yes; sleep 5; on Home; sleep 5; shot home_dark; swipe 75 30; shot home_dark2; swipe 75 30; shot home_dark3; swipe 30 85; swipe 30 85; swipe 30 85
+on Library; shot library_dark; on Artists; shot library_artists; on Settings; shot settings; swipe 75 30; shot settings2; swipe 30 85; on Home; on Account; shot account_dark; back
+on "Open the player"; shot player; on Queue; shot queue; back; back
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16

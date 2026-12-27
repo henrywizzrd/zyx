@@ -136,7 +136,7 @@ private fun Slid(place: Place, top: Boolean) {
     if (panel) Box(Modifier.fillMaxSize(), Alignment.CenterEnd) {
         Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 1f - x.value }.background(Color(0x73000000)).pointerInput(Unit) { detectTapGestures { leave() } })
         Box(
-            Modifier.fillMaxHeight().fillMaxWidth(0.86f).widthIn(max = 360.dp).graphicsLayer { translationX = x.value * size.width }.background(c.page, RoundedCornerShape(topStart = 28.dp, bottomStart = 28.dp))
+            Modifier.fillMaxHeight().fillMaxWidth(0.86f).widthIn(max = 360.dp).graphicsLayer { translationX = x.value * size.width }.background(c.card, RoundedCornerShape(topStart = 28.dp, bottomStart = 28.dp))
                 .pointerInput(Unit) {
                     detectHorizontalDragGestures(onDragEnd = { if (x.value > 0.25f) leave() else scope.launch { x.animateTo(0f, spring(1f, 460f)) } }) { change, by ->
                         change.consume()

@@ -178,16 +178,16 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
 private fun openRemoteMenu(place: Place, title: String, got: Collected) = Popup.open { close ->
     val context = LocalContext.current
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Words(title, 21.sp, Modifier.padding(bottom = 6.dp), weight = FontWeight.ExtraBold)
+        Title(title)
         if (got.songs.isNotEmpty()) {
-            Act(Glyphs.queue, say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) { Now.addAll(got.songs); context.toast(say("Đã thêm vào hàng đợi", "Added to the queue")); close() }
-            Act(Glyphs.plus, say("Chép thành playlist của tôi", "Copy to a playlist of mine")) {
+            Act(say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) { Now.addAll(got.songs); context.toast(say("Đã thêm vào hàng đợi", "Added to the queue")); close() }
+            Act(say("Chép thành playlist của tôi", "Copy to a playlist of mine")) {
                 val id = Library.copy(title, null, got.thumb, got.songs)
                 close()
                 Pages.open(Place("local", id))
             }
         }
-        Act(Glyphs.share, say("Chia sẻ", "Share")) {
+        Act(say("Chia sẻ", "Share")) {
             val web = when (place.kind) { "album" -> "https://music.youtube.com/browse/${place.id}\n"; "playlist" -> "https://music.youtube.com/playlist?list=${place.id}\n"; else -> "" }
             context.shareText("$title\n$web" + if (place.kind == "shared") "zyx://s/${place.id}" else say("Mở trong ZYX: ", "In ZYX: ") + "zyx://yt/${place.kind}/${place.id}")
             close()

@@ -1,7 +1,13 @@
 package com.henrywizzrd.zyx.android.ui
 
+import coil3.request.ImageRequest
+import coil3.compose.AsyncImage
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.layout
 import android.content.Context
-import android.content.Intent
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
@@ -57,7 +63,12 @@ object Popup {
     internal var body by mutableStateOf<(@Composable (close: () -> Unit) -> Unit)?>(null)
         private set
 
-    fun open(content: @Composable (close: () -> Unit) -> Unit) {
+    /** A picture fills the top of the sheet, the grip lies on it. */
+    internal var picture by mutableStateOf(false)
+        private set
+
+    fun open(withPicture: Boolean = false, content: @Composable (close: () -> Unit) -> Unit) {
+        picture = withPicture
         body = content
     }
 
@@ -85,10 +96,10 @@ fun PopupHost() {
     CompositionLocalProvider(LocalColors provides c) {
         Box(Modifier.fillMaxSize(), Alignment.BottomCenter) {
             Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.45f * (1f - down.value).coerceIn(0f, 1f) }.background(Color.Black).pointerInput(body) { detectTapGestures { close() } })
-            Column(
+            Box(
                 Modifier.padding(8.dp).fillMaxWidth().imePadding()
                     .graphicsLayer { translationY = down.value * (size.height + 120.dp.toPx()) }
-                    .clip(RoundedCornerShape(32.dp)).background(if (c.dark) Color(0xFF1E1F23) else c.card)
+                    .clip(RoundedCornerShape(if (Popup.picture) 46.dp else 40.dp)).background(if (c.dark) SHEET else c.card)
                     .pointerInput(body) {
                         val speed = VelocityTracker()
                         detectVerticalDragGestures(
@@ -102,53 +113,76 @@ fun PopupHost() {
                     }
                     .navigationBarsPadding()
             ) {
-                Spacer(Modifier.padding(top = 8.dp, bottom = 12.dp).size(44.dp, 5.dp).background(c.soft.copy(alpha = 0.4f), CircleShape).align(Alignment.CenterHorizontally))
-                body(close)
+                Column(Modifier.padding(top = if (Popup.picture) 0.dp else 24.dp)) { body(close) }
+                Spacer(Modifier.align(Alignment.TopCenter).padding(top = 9.dp).size(38.dp, 5.dp).background(if (Popup.picture) Color(0x99FFFFFF) else c.soft.copy(alpha = 0.4f), CircleShape))
             }
         }
     }
 }
 
-/** What can be done with a song: the three dots in the player, or holding a song in a list. */
-fun openSongMenu(song: Song, onRemove: (() -> Unit)? = null) = Popup.open { close ->
+private val SHEET = Color(0xFF1B1C20)
+
+/** The name of a popup, in the middle. */
+@Composable
+fun Title(text: String) = Words(text, 20.sp, Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 10.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
+
+/** What can be done with a song: the three dots in the player, or holding a song in a list (ZYX Lab, src/components/ActionSheet.tsx). */
+fun openSongMenu(song: Song, onRemove: (() -> Unit)? = null) = Popup.open(song.thumb != null) { close ->
     val c = LocalColors.current
     val context = LocalContext.current
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Row(Modifier.fillMaxWidth().padding(bottom = 10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-            Cover(song.thumb, 54.dp, 13.dp)
-            Column(Modifier.weight(1f)) {
-                Words(song.title, 16.sp, weight = FontWeight.Bold)
-                Words(song.artist, 13.5.sp, color = c.soft)
+    val sheet = if (c.dark) SHEET else c.card
+    var next by remember { mutableStateOf(false) }
+    var last by remember { mutableStateOf(false) }
+    Column(Modifier.padding(bottom = 14.dp)) {
+        if (song.thumb != null) Box(Modifier.fillMaxWidth().height(190.dp)) {
+            AsyncImage(remember(song.thumb) { ImageRequest.Builder(context).data(Downloads.picture(song.thumb, 544)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+            Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.38f to sheet.copy(alpha = 0f), 0.76f to sheet.copy(alpha = 0.74f), 1f to sheet)))
+        }
+        // the words lie on the foot of the picture
+        Column(Modifier.fillMaxWidth().padding(horizontal = 32.dp).then(if (song.thumb != null) Modifier.layout { m, k -> m.measure(k).let { p -> val up = 18.dp.roundToPx(); layout(p.width, p.height - up) { p.place(0, -up) } } } else Modifier), horizontalAlignment = Alignment.CenterHorizontally) {
+            Words(song.title, 20.sp, weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
+            Words(song.artist, 15.sp, Modifier.padding(top = 4.dp), color = c.soft, align = TextAlign.Center)
+        }
+        Row(Modifier.fillMaxWidth().padding(horizontal = 14.dp).padding(top = 24.dp, bottom = 16.dp)) {
+            val liked = Library.likes(song)
+            val part = Downloads.part(song.id)
+            val has = Downloads.has(song.id)
+            Quick(Glyphs.next, if (next) say("Sẽ phát tiếp", "Up next") else say("Phát tiếp theo", "Play next"), next) { if (!next) { next = true; Now.playNext(song) } }
+            Quick(Glyphs.list, if (last) say("Đã vào hàng đợi", "In the queue") else say("Thêm vào hàng đợi", "Add to queue"), last) { if (!last) { last = true; Now.addLast(song) } }
+            Quick(if (liked) Glyphs.heartFull else Glyphs.heart, if (liked) say("Đã thích", "Liked") else say("Thích", "Like"), liked) { Library.toggleLike(song) }
+            Quick(if (has) Glyphs.inFull else Glyphs.into, if (has) say("Đã tải", "Downloaded") else if (part != null) say("Đang tải", "Downloading") else say("Tải về", "Download"), has, part != null) {
+                when {
+                    has -> Downloads.remove(listOf(song.id))
+                    part != null -> Downloads.stop(listOf(song.id))
+                    Net.online -> Downloads.add(listOf(song))
+                    else -> context.toast(say("Đang mất mạng, chưa tải được", "You're offline, can't download now"))
+                }
             }
         }
-        val liked = Library.likes(song)
-        Act(if (liked) Glyphs.saved else Glyphs.save, if (liked) say("Bỏ thích", "Unlike") else say("Thích", "Like")) { Library.toggleLike(song); close() }
-        Act(Glyphs.next, say("Phát tiếp theo", "Play next")) { Now.playNext(song); context.toast(say("Sẽ phát ngay sau bài này", "Plays after this song")); close() }
-        Act(Glyphs.queue, say("Thêm vào hàng đợi", "Add to queue")) { Now.addLast(song); context.toast(say("Đã thêm vào hàng đợi", "Added to the queue")); close() }
-        Act(Glyphs.plus, say("Thêm vào playlist", "Add to playlist")) { openAddTo(listOf(song)) }
-        val part = Downloads.part(song.id)
-        when {
-            Downloads.has(song.id) -> Act(Glyphs.inFull, say("Đã tải về (bấm để xoá)", "Downloaded (tap to remove)")) { Downloads.remove(listOf(song.id)); close() }
-            part != null -> Act(Glyphs.close, say("Dừng tải", "Stop downloading")) { Downloads.stop(listOf(song.id)); close() }
-            else -> Act(Glyphs.into, say("Tải về", "Download")) {
-                if (Net.online) Downloads.add(listOf(song)) else context.toast(say("Đang mất mạng, chưa tải được", "You're offline, can't download now"))
-                close()
-            }
+        Column(Modifier.padding(horizontal = 16.dp)) {
+            Act(say("Thêm vào playlist", "Add to playlist")) { openAddTo(listOf(song)) }
+            if (song.artist.isNotBlank()) Act(say("Xem nghệ sĩ", "Go to artist"), value = song.artist.substringBefore(',')) { openArtist(context.applicationContext, song.artist); close() }
+            Act(say("Chia sẻ", "Share")) { context.shareText("${song.title} - ${song.artist}\nhttps://music.youtube.com/watch?v=${song.id}"); close() }
+            if (onRemove != null) Act(say("Xoá khỏi playlist", "Remove from playlist"), if (c.dark) Color(0xFFFF7A74) else Color(0xFFC62F38)) { onRemove(); close() }
         }
-        if (onRemove != null) Act(Glyphs.minus, say("Xoá khỏi playlist", "Remove from playlist")) { onRemove(); close() }
-        if (song.artist.isNotBlank()) Act(Glyphs.person, say("Tới trang nghệ sĩ", "Go to artist")) { openArtist(context.applicationContext, song.artist); close() }
-        Act(Glyphs.share, say("Chia sẻ", "Share")) {
-            val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "${song.title} · ${song.artist}\nhttps://music.youtube.com/watch?v=${song.id}")
-            context.startActivity(Intent.createChooser(send, null))
-            close()
-        }
+    }
+}
+
+/** One of the four things done most: it stays open and says what it did. */
+@Composable
+private fun RowScope.Quick(glyph: Glyph, label: String, on: Boolean, busy: Boolean = false, onTap: () -> Unit) {
+    val c = LocalColors.current
+    val ink = if (on) c.accent else c.text
+    Column(Modifier.weight(1f).tap(label, onClick = onTap).padding(horizontal = 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
+        Box(Modifier.height(28.dp), Alignment.Center) { if (busy) Waiting(22.dp, ink) else Icon(glyph, 26.dp, ink) }
+        Words(label, 12.sp, color = ink, weight = if (on) FontWeight.SemiBold else FontWeight.Medium, lines = 2, align = TextAlign.Center)
     }
 }
 
 @Composable
-fun Act(glyph: Glyph, label: String, color: Color = LocalColors.current.text, onTap: () -> Unit) {
-    Row(Modifier.fillMaxWidth().height(52.dp).tap(null, 0.98f, onClick = onTap), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
-        Icon(glyph, 23.dp, color)
+fun Act(label: String, color: Color = LocalColors.current.text, value: String = "", onTap: () -> Unit) {
+    Row(Modifier.fillMaxWidth().height(50.dp).tap(null, 0.98f, onClick = onTap).padding(horizontal = 10.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
         Words(label, 16.sp, color = color, weight = FontWeight.Medium)
+        if (value.isNotEmpty()) Words(value, 15.sp, Modifier.weight(1f), color = LocalColors.current.soft, align = TextAlign.End)
     }
 }

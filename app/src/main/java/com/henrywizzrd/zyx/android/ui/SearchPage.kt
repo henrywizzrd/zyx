@@ -149,10 +149,9 @@ fun SearchPage() {
         }
     }
 
-    val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    val top = tabTop()
     val end = dockSpace()
-    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top + 14.dp, 16.dp, end)) {
-        item("title", "title") { TabHead(nameOf(Tab.Search)) }
+    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top, 16.dp, end)) {
         item("field", "field") { Field(focused) { focused = it } }
         when {
             s.asked != null -> {
@@ -223,6 +222,7 @@ fun SearchPage() {
             }
         }
     }
+    TabTop(nameOf(Tab.Search), s.list::far, { AvatarButton() })
 }
 
 /** Songs that come from the network: grey while they are on their way. */
@@ -312,10 +312,10 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
     val s = Search
     val shape = RoundedCornerShape(16.dp)
     Row(
-        Modifier.padding(top = 16.dp).fillMaxWidth().height(48.dp).background(c.sunk, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
+        Modifier.fillMaxWidth().height(48.dp).background(c.sunk, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
-        Icon(Glyphs.search, 20.dp, c.text)
+        Icon(Glyphs.find, 20.dp, c.text)
         BasicTextField(
             s.text, s::type, Modifier.weight(1f).onFocusChanged { onFocus(it.isFocused) },
             textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium),
@@ -346,7 +346,7 @@ private fun <T> WordTabs(tabs: List<Pair<T, String>>, at: T, onPick: (T) -> Unit
 private fun WordRow(text: String, onRemove: (() -> Unit)? = null, onPick: () -> Unit) {
     val c = LocalColors.current
     Row(Modifier.fillMaxWidth().height(46.dp).tap(null, 0.98f, onClick = onPick), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
-        Icon(Glyphs.search, 17.dp, c.soft)
+        Icon(Glyphs.find, 17.dp, c.soft)
         Words(text, 15.5.sp, Modifier.weight(1f), weight = FontWeight.Medium)
         if (onRemove != null) Box(Modifier.size(40.dp).tap(say("Xoá", "Remove"), onClick = onRemove), Alignment.Center) { Icon(Glyphs.close, 15.dp, c.soft) }
     }

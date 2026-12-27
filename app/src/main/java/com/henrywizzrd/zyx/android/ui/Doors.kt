@@ -1,5 +1,7 @@
 package com.henrywizzrd.zyx.android.ui
 
+import com.henrywizzrd.zyx.android.R
+import androidx.compose.ui.res.painterResource
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.spring
@@ -87,6 +89,7 @@ fun Context.shareText(text: String) = startActivity(Intent.createChooser(Intent(
 object Artists {
     private val known = mutableStateMapOf<String, Pair<String, String?>>()
     fun picture(name: String): String? = known[name.lowercase()]?.second
+    fun id(name: String): String? = known[name.lowercase()]?.first
 
     suspend fun find(name: String): Pair<String, String?>? {
         val key = name.lowercase()
@@ -169,11 +172,28 @@ fun AvatarButton(modifier: Modifier = Modifier) {
     }
 }
 
-/** The name of a tab with the account beside it. */
+/** From the clock to the row on top of a tab, and that row's height. */
+private val TOP_GAP = 12.dp
+private val TOP_ROW = 52.dp
+
+/** How far down the first thing of a tab starts, under the row that stays on top. */
 @Composable
-fun TabHead(name: String) = Row(Modifier.fillMaxWidth().padding(bottom = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-    Words(name, 30.sp, Modifier.weight(1f), weight = FontWeight.ExtraBold)
-    AvatarButton()
+fun tabTop(): Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP + TOP_ROW + 12.dp
+
+/** The ZX AL lettering, the tab's name in the middle and something at the right; it stays while the page scrolls under it (ZYX Lab, src/components/TabHeader.tsx). */
+@Composable
+fun TabTop(title: String, y: () -> Int, right: @Composable () -> Unit = {}, center: (@Composable () -> Unit)? = null) {
+    val c = LocalColors.current
+    val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP
+    Spacer(
+        Modifier.fillMaxWidth().height(top + TOP_ROW + 22.dp).graphicsLayer { alpha = (y() / 24.dp.toPx()).coerceIn(0f, 1f) }
+            .background(Brush.verticalGradient(0f to c.page, 0.7f to c.page, 1f to c.page.copy(alpha = 0f)))
+    )
+    Box(Modifier.padding(top = top, start = PAGE_SIDE, end = PAGE_SIDE).fillMaxWidth().height(TOP_ROW)) {
+        Image(painterResource(R.drawable.zxal_mark), "ZYX", Modifier.align(Alignment.CenterStart).size(44.dp))
+        Box(Modifier.align(Alignment.Center).padding(horizontal = 56.dp)) { if (center != null) center() else Words(title, 20.sp, weight = FontWeight.ExtraBold) }
+        Box(Modifier.align(Alignment.CenterEnd)) { right() }
+    }
 }
 
 /** Keeps a page from running through the clock once its top has scrolled away; [y] says how far, in pixels. */
@@ -198,26 +218,23 @@ fun Modifier.wide(): Modifier = layout { content, limits ->
 
 /** An artist is round, everything else a rounded square. */
 @Composable
-fun CardTile(card: Card, size: Dp = 132.dp) {
+fun CardTile(card: Card, size: Dp = 132.dp, corner: Dp = 16.dp) {
     val c = LocalColors.current
     val round = card.kind == "artist"
     Column(Modifier.width(size).tap(card.title, 0.96f, onHold = card.song?.let { s -> { openSongMenu(s) } }) { openCard(card) }, horizontalAlignment = if (round) Alignment.CenterHorizontally else Alignment.Start) {
-        Cover(card.thumb, size, if (round) size / 2 else 16.dp)
-        Words(card.title, 14.sp, Modifier.padding(top = 8.dp), weight = FontWeight.SemiBold, lines = if (round) 1 else 2)
-        if (card.sub.isNotEmpty()) Words(card.sub, 12.5.sp, color = c.soft)
+        Cover(card.thumb, size, if (round) size / 2 else corner)
+        Words(card.title, 14.sp, Modifier.padding(top = 8.dp), weight = FontWeight.Bold)
+        if (card.sub.isNotEmpty()) Words(card.sub, 12.sp, color = c.soft)
     }
 }
 
 @Composable
-fun CardRow(cards: List<Card>, size: Dp = 132.dp) = LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-    items(cards, { "${it.kind}:${it.id}" }) { CardTile(it, size) }
+fun CardRow(cards: List<Card>, size: Dp = 132.dp, corner: Dp = 16.dp) = LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+    items(cards, { "${it.kind}:${it.id}" }) { CardTile(it, size, corner) }
 }
 
 @Composable
-fun Head(text: String, onTap: (() -> Unit)? = null) = Row(Modifier.padding(top = 24.dp, bottom = 10.dp).then(if (onTap != null) Modifier.tap(null, 0.97f, onClick = onTap) else Modifier), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
-    Words(text, 20.sp, weight = FontWeight.Bold)
-    if (onTap != null) Icon(Glyphs.back, 15.dp, LocalColors.current.soft, Modifier.graphicsLayer { rotationZ = 180f })
-}
+fun Head(text: String, onTap: (() -> Unit)? = null) = Words(text, 20.sp, Modifier.padding(top = 30.dp, bottom = 12.dp).then(if (onTap != null) Modifier.tap(null, 0.97f, onClick = onTap) else Modifier), weight = FontWeight.ExtraBold)
 
 /** Shelves of YouTube Music, one under the other. */
 @Composable

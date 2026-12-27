@@ -130,7 +130,7 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
             Column(
                 Modifier.align(Alignment.BottomCenter).padding(horizontal = 8.dp).padding(bottom = 8.dp).fillMaxWidth().height(tall)
                     .graphicsLayer { translationY = y.value }
-                    .clip(RoundedCornerShape(32.dp)).background(Color(0xFF1E1F23)).nestedScroll(share)
+                    .clip(RoundedCornerShape(32.dp)).background(Color(0xFF1B1C20)).nestedScroll(share)
             ) {
                 var history by remember { mutableStateOf(false) }
                 Column(Modifier.fillMaxWidth().pointerInput(Unit) {
@@ -151,9 +151,9 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
                         Words(auto, 14.sp, Modifier.padding(end = 10.dp), color = c.soft, weight = FontWeight.Bold)
                         Switch(auto, Kept.autoplay) { Kept.switchAutoplay(it) }
                     }
-                    Row(Modifier.padding(top = 8.dp).fillMaxWidth().background(Color(0x47000000), RoundedCornerShape(20.dp)).padding(3.dp)) {
+                    Row(Modifier.padding(top = 12.dp).fillMaxWidth().background(Color(0x47000000), RoundedCornerShape(20.dp)).padding(3.dp)) {
                         for ((id, name) in listOf(false to say("Tiếp theo", "Next up"), true to say("Lịch sử", "History"))) Box(
-                            Modifier.weight(1f).height(38.dp).tap(null, 0.98f) { history = id }.background(if (history == id) Color(0x38FFFFFF) else Color.Transparent, CircleShape),
+                            Modifier.weight(1f).height(34.dp).tap(null, 0.98f) { history = id }.background(if (history == id) Color(0x38FFFFFF) else Color.Transparent, CircleShape),
                             Alignment.Center,
                         ) { Words(name, 13.sp, color = if (history == id) c.text else c.soft, weight = FontWeight.Bold) }
                     }
@@ -172,7 +172,10 @@ private fun Playing(song: Song) {
     Row(Modifier.padding(bottom = 10.dp).fillMaxWidth().background(TILE, RoundedCornerShape(26.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Cover(song.thumb, 58.dp, 18.dp)
         Column(Modifier.weight(1f)) {
-            Words(say("Đang phát", "Now playing"), 11.sp, color = c.accent, weight = FontWeight.ExtraBold)
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Icon(Glyphs.bars, 10.dp, c.soft)
+                Words(say("Đang phát", "Now playing"), 11.sp, color = c.soft, weight = FontWeight.ExtraBold)
+            }
             Words(song.title, 16.sp, weight = FontWeight.ExtraBold)
             Words(song.artist, 12.5.sp, color = c.soft)
         }
@@ -201,8 +204,11 @@ private fun Coming() {
     LazyColumn(Modifier.fillMaxSize(), list, bottomRoom()) {
         Now.song?.let { item("now") { Playing(it) } }
         if (shown.isEmpty()) item("none") { Note(if (Kept.autoplay) say("Hết hàng đợi. Bài liên quan sẽ được thêm tự động.", "End of queue. Related songs will be added automatically.") else say("Hết hàng đợi.", "End of queue.")) }
-        itemsIndexed(shown, key = { _, s -> s.key }, contentType = { _, _ -> "song" }) { _, slot ->
+        if (shown.isNotEmpty()) item("head") { Words(say("Tiếp theo", "Next up"), 12.sp, Modifier.fillMaxWidth().background(TILE, RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp)).padding(start = 18.dp, top = 12.dp, bottom = 4.dp), color = c.soft, weight = FontWeight.SemiBold) }
+        itemsIndexed(shown, key = { _, s -> s.key }, contentType = { _, _ -> "song" }) { i, slot ->
             val up = held == slot.key
+            // one tile behind all the songs: the last one rounds its foot
+            val foot = if (i == shown.lastIndex) 26.dp else 0.dp
             Row(
                 Modifier.fillMaxWidth().height(ROW).zIndex(if (up) 1f else 0f)
                     .then(if (up) Modifier else Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null))
@@ -213,7 +219,7 @@ private fun Coming() {
                             scaleY = 1.02f
                         }
                     }
-                    .background(if (up) Color(0xFF2E3038) else Color.Transparent, RoundedCornerShape(14.dp))
+                    .background(if (up) Color(0xFF2E3038) else TILE, if (up) RoundedCornerShape(14.dp) else RoundedCornerShape(bottomStart = foot, bottomEnd = foot))
                     .tap(null, 0.98f) { Now.jump(slot.at) }
                     // inside the tap: a song lifted and put back does not start to play
                     .pointerInput(slot.key) {
@@ -239,7 +245,7 @@ private fun Coming() {
                             }
                         }
                     }
-                    .padding(horizontal = 8.dp),
+                    .padding(start = 10.dp, end = 8.dp),
                 Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
             ) {
                 Cover(slot.song.thumb, 46.dp, 12.dp)
@@ -247,7 +253,7 @@ private fun Coming() {
                     Words(slot.song.title, 14.5.sp, weight = FontWeight.Bold)
                     Words(slot.song.artist, 12.sp, color = c.soft)
                 }
-                Box(Modifier.size(44.dp).tap(say("Bỏ khỏi hàng chờ", "Remove from queue")) { Now.remove(slot.at) }, Alignment.Center) { Icon(Glyphs.close, 16.dp, c.soft) }
+                Box(Modifier.size(46.dp).tap(say("Bỏ khỏi hàng chờ", "Remove from queue")) { Now.remove(slot.at) }.background(Color(0x1FFFFFFF), RoundedCornerShape(14.dp)), Alignment.Center) { Icon(Glyphs.close, 17.dp, c.text) }
             }
         }
         if (shown.size > 1) item("tip") { Words(say("Nhấn giữ một bài để kéo đổi thứ tự.", "Hold a song to drag it to another place."), 12.sp, Modifier.padding(8.dp, 12.dp), color = c.soft, lines = 2) }

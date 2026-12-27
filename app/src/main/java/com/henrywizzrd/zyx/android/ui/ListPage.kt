@@ -240,16 +240,16 @@ fun Tool(glyph: Glyph, label: String, color: Color, onTap: () -> Unit) {
 private fun openListMenu(place: Place, title: String, about: String, songs: List<Song>, onGone: () -> Unit) = Popup.open { close ->
     val context = LocalContext.current
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Words(title, 21.sp, Modifier.padding(bottom = 6.dp), weight = FontWeight.ExtraBold)
-        if (songs.isNotEmpty()) Act(Glyphs.queue, say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) {
+        Title(title)
+        if (songs.isNotEmpty()) Act(say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) {
             Now.addAll(songs)
             context.toast(say("Đã thêm vào hàng đợi", "Added to the queue"))
             close()
         }
         if (place.kind == "local") {
-            Act(Glyphs.pencil, say("Đổi tên", "Rename")) { openInput(say("Đổi tên playlist", "Rename playlist"), title, say("Lưu", "Save")) { Library.rename(place.id, it) } }
-            Act(Glyphs.note, if (about.isEmpty()) say("Thêm mô tả", "Add a description") else say("Sửa mô tả", "Edit the description")) { openInput(say("Mô tả playlist", "Playlist description"), about, say("Lưu", "Save"), true) { Library.describe(place.id, it) } }
-            Act(Glyphs.bin, say("Xoá playlist", "Delete playlist"), RED) {
+            Act(say("Đổi tên", "Rename")) { openInput(say("Đổi tên playlist", "Rename playlist"), title, say("Lưu", "Save")) { Library.rename(place.id, it) } }
+            Act(if (about.isEmpty()) say("Thêm mô tả", "Add a description") else say("Sửa mô tả", "Edit the description")) { openInput(say("Mô tả playlist", "Playlist description"), about, say("Lưu", "Save"), true) { Library.describe(place.id, it) } }
+            Act(say("Xoá playlist", "Delete playlist"), RED) {
                 openConfirm(say("Xoá $title?", "Delete $title?"), say("${songs.size} bài, sẽ bị xoá khỏi máy này.", "${songCount(songs.size)}, removed from this device."), say("Giữ lại", "Keep it"), say("Xoá", "Delete")) {
                     Library.delete(place.id)
                     onGone()

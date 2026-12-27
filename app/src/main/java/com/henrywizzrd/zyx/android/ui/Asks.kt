@@ -1,5 +1,10 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -11,8 +16,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
@@ -50,9 +54,9 @@ fun songCount(n: Int) = say("$n bài", if (n == 1) "1 song" else "$n songs")
 private fun Answers(no: String, yes: String, danger: Boolean, onNo: () -> Unit, onYes: () -> Unit) {
     val c = LocalColors.current
     Row(Modifier.padding(top = 20.dp).fillMaxWidth(), Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.weight(1f).height(50.dp).tap(null, 0.97f, onClick = onNo).background(c.chosen, RoundedCornerShape(25.dp)), Alignment.Center) { Words(no, 15.5.sp, weight = FontWeight.SemiBold) }
-        Box(Modifier.weight(1f).height(50.dp).tap(null, 0.97f, onClick = onYes).background(if (danger) RED else c.accent, RoundedCornerShape(25.dp)), Alignment.Center) {
-            Words(yes, 15.5.sp, color = if (danger) Color.White else c.onAccent, weight = FontWeight.SemiBold)
+        Box(Modifier.weight(1f).height(52.dp).tap(null, 0.97f, onClick = onNo).background(c.chosen, RoundedCornerShape(26.dp)), Alignment.Center) { Words(no, 16.sp, weight = FontWeight.SemiBold) }
+        Box(Modifier.weight(1f).height(52.dp).tap(null, 0.97f, onClick = onYes).background(if (danger) RED else c.accent, RoundedCornerShape(26.dp)), Alignment.Center) {
+            Words(yes, 16.sp, color = if (danger) Color.White else c.onAccent, weight = FontWeight.SemiBold)
         }
     }
 }
@@ -69,7 +73,7 @@ fun openInput(title: String, was: String, yes: String, long: Boolean = false, on
     }
     LaunchedEffect(Unit) { focus.requestFocus() }
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
-        Words(title, 21.sp, weight = FontWeight.ExtraBold)
+        Title(title)
         BasicTextField(
             text, { if (it.text.length <= if (long) 300 else 80) text = it },
             Modifier.padding(top = 16.dp).fillMaxWidth().background(c.chosen, RoundedCornerShape(16.dp)).padding(16.dp, 14.dp).focusRequester(focus),
@@ -82,8 +86,8 @@ fun openInput(title: String, was: String, yes: String, long: Boolean = false, on
 
 fun openConfirm(title: String, sub: String, no: String, yes: String, danger: Boolean = true, onYes: () -> Unit) = Popup.open { close ->
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
-        Words(title, 21.sp, weight = FontWeight.ExtraBold, lines = 2)
-        Words(sub, 15.sp, Modifier.padding(top = 6.dp), color = LocalColors.current.soft, lines = 3)
+        Title(title)
+        Words(sub, 15.sp, Modifier.fillMaxWidth().padding(horizontal = 14.dp), color = LocalColors.current.soft, lines = 3, align = TextAlign.Center)
         Answers(no, yes, danger, close) { onYes(); close() }
     }
 }
@@ -101,37 +105,35 @@ fun openAddTo(songs: List<Song>) = Popup.open { close ->
     var holding by remember { mutableStateOf<Set<String>>(emptySet()) }
     LaunchedEffect(Unit) { holding = Library.holding(song) }
     Column(Modifier.padding(horizontal = 16.dp)) {
-        Words(say("Thêm vào playlist", "Add to playlist"), 21.sp, Modifier.padding(bottom = 8.dp), weight = FontWeight.ExtraBold)
-        LazyColumn(Modifier.heightIn(max = 420.dp).padding(bottom = 12.dp)) {
-            item("new") {
-                Row(Modifier.fillMaxWidth().tap(null, 0.98f) {
-                    openInput(say("Playlist mới", "New playlist"), newName(), say("Tạo", "Create")) { name ->
-                        Library.create(name, song)
-                        context.toast(say("Đã thêm vào $name", "Added to $name"))
-                    }
-                }.padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    Box(Modifier.size(52.dp).background(c.chosen, RoundedCornerShape(13.dp)), Alignment.Center) { Icon(Glyphs.plus, 22.dp, c.text) }
-                    Words(say("Playlist mới", "New playlist"), 16.sp, weight = FontWeight.SemiBold)
-                }
-            }
+        Title(say("Thêm vào playlist", "Add to playlist"))
+        // three covers in a row; a tick lies over a playlist that has the song already
+        LazyVerticalGrid(GridCells.Fixed(3), Modifier.heightIn(max = 420.dp).padding(horizontal = 8.dp), contentPadding = PaddingValues(top = 10.dp, bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             items(Library.playlists, { it.id }) { p ->
                 val has = p.id in holding
-                Row(Modifier.fillMaxWidth().tap(null, 0.98f) {
+                Column(Modifier.tap(p.title, 0.96f) {
                     if (has) context.toast(say("Bài này đã có trong ${p.title}", "Already in ${p.title}"))
                     else {
                         Library.add(p.id, song)
+                        holding = holding + p.id
                         context.toast(say("Đã thêm vào ${p.title}", "Added to ${p.title}"))
-                        close()
                     }
-                }.padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    ListCover(p.thumb, "local", 52.dp, 13.dp)
-                    Column(Modifier.weight(1f)) {
-                        Words(p.title, 16.sp, weight = FontWeight.SemiBold)
-                        Words(songCount(p.count), 13.5.sp, color = c.soft)
+                }) {
+                    BoxWithConstraints {
+                        ListCover(p.thumb, "local", maxWidth, 18.dp)
+                        if (has) Box(Modifier.size(maxWidth).background(Color(0x80000000), RoundedCornerShape(18.dp)), Alignment.Center) { Icon(Glyphs.tick, 36.dp, Color.White) }
                     }
-                    if (has) Icon(Glyphs.saved, 22.dp, c.accent) else Spacer(Modifier.size(22.dp))
+                    Words(p.title, 14.sp, Modifier.padding(top = 7.dp), weight = FontWeight.Medium)
                 }
             }
+        }
+        Row(Modifier.padding(bottom = 16.dp).fillMaxWidth(), Arrangement.spacedBy(10.dp)) {
+            Box(Modifier.weight(1f).height(52.dp).tap(null, 0.97f) {
+                openInput(say("Playlist mới", "New playlist"), newName(), say("Tạo", "Create")) { name ->
+                    Library.create(name, song)
+                    context.toast(say("Đã thêm vào $name", "Added to $name"))
+                }
+            }.background(c.chosen, RoundedCornerShape(26.dp)), Alignment.Center) { Words(say("Playlist mới", "New playlist"), 16.sp, weight = FontWeight.SemiBold) }
+            Box(Modifier.weight(1f).height(52.dp).tap(null, 0.97f, onClick = close).background(c.accent, RoundedCornerShape(26.dp)), Alignment.Center) { Words(say("Xong", "Done"), 16.sp, color = c.onAccent, weight = FontWeight.SemiBold) }
         }
     }
 }
@@ -140,10 +142,10 @@ fun openAddTo(songs: List<Song>) = Popup.open { close ->
 fun <T> openChoice(title: String, ways: List<Pair<T, String>>, at: T, onPick: (T) -> Unit) = Popup.open { close ->
     val c = LocalColors.current
     Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Words(title, 21.sp, Modifier.padding(bottom = 6.dp), weight = FontWeight.ExtraBold)
-        for ((way, name) in ways) Row(Modifier.fillMaxWidth().height(52.dp).tap(null, 0.98f) { onPick(way); close() }, verticalAlignment = Alignment.CenterVertically) {
-            Words(name, 16.sp, Modifier.weight(1f), color = if (way == at) c.accent else c.text, weight = FontWeight.Medium)
-            if (way == at) Icon(Glyphs.tick, 22.dp, c.accent)
+        Title(title)
+        for ((way, name) in ways) Row(Modifier.fillMaxWidth().height(50.dp).tap(null, 0.98f) { onPick(way); close() }.padding(horizontal = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+            Words(name, 16.sp, Modifier.weight(1f), weight = if (way == at) FontWeight.SemiBold else FontWeight.Medium)
+            if (way == at) Icon(Glyphs.tick, 22.dp, c.text)
         }
     }
 }

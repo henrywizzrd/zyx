@@ -132,6 +132,7 @@ object Account {
         session = null
         me = null
         looks = null
+        follows = null
         choosing = false
         bringing = Bringing.No
         kept.edit().remove("session").remove("username").remove("looks").remove("verifier").apply()
@@ -347,6 +348,25 @@ object Account {
             AppLog.add("account", "profile not read: ${e.message?.take(60)} · link/Account.kt readLooks()")
         } catch (e: JSONException) {
             AppLog.add("account", "profile not understood · link/Account.kt readLooks()")
+        }
+    }
+
+    /** Followers and followed, once the account is read; null for a guest. */
+    var follows by mutableStateOf<Pair<Int, Int>?>(null); private set
+
+    suspend fun readFollows() {
+        val who = me ?: return
+        try {
+            val key = token()
+            val counts = withContext(Dispatchers.IO) {
+                fun count(side: String, other: String) = JSONArray(Server.ask("follows?$side=eq.${who.id}&select=$other&limit=1000", null, key)).length()
+                count("followee", "follower") to count("follower", "followee")
+            }
+            if (me?.id == who.id) follows = counts
+        } catch (e: IOException) {
+            AppLog.add("account", "follow counts not read: ${e.message?.take(60)} · link/Account.kt readFollows()")
+        } catch (e: JSONException) {
+            AppLog.add("account", "follow counts not understood · link/Account.kt readFollows()")
         }
     }
 

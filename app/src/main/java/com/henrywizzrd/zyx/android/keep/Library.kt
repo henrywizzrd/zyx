@@ -266,6 +266,12 @@ object Library {
 
     fun recount() = act("favourites") { readFavourites() }
 
+    /** Hours heard since the first of this month: each play counts as the whole song, like in ZYX Lab. */
+    suspend fun hoursThisMonth(): Float = read(0f) {
+        val since = java.time.LocalDate.now().withDayOfMonth(1).atStartOfDay(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()
+        (number("SELECT CAST(SUM(t.duration) AS INTEGER) FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ?", "$since") ?: 0L) / 3600f
+    }
+
     // ---- small things other parts keep
 
     suspend fun remembered(key: String): String? = read(null) { noted(key) }
