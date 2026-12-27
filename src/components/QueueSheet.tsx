@@ -26,6 +26,9 @@ import { Tap } from './Tap';
 import { DarkGlass } from './AudioModeSheet';
 import { getPlayHistory, HeardItem, useDbVersion } from '../data/db';
 import { timeAgo } from '../data/social';
+import { PAPER } from '../theme/skin';
+import { PAPER_FONT, fontsLoaded } from '../theme/fonts';
+import { INTO, NOW_H, Paper, PaperHem, QueueEdge, queueColor, QueueSheets, ROW, STEP } from './paper/Sheets';
 
 const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 
@@ -77,8 +80,11 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
   const accent = theme.colors.accent;
   const code = isCode();
   POP = theme.style === 'pop';
-  FG = POP ? theme.colors.text : '#FFFFFF';
-  SOFT = POP ? theme.colors.textSecondary : 'rgba(255,255,255,0.6)';
+  // Paper (27/12, Tyson: Queue A of the mock): the songs lie on sheets of paper, deeper and darker downwards
+  const scene = theme.paper?.scene ?? 'sea';
+  const paper = theme.style === 'paper' || theme.player.look === 'paper' ? PAPER[scene] : null;
+  FG = POP ? theme.colors.text : paper ? paper.cream : '#FFFFFF';
+  SOFT = POP ? theme.colors.textSecondary : paper ? `${paper.cream}D9` : 'rgba(255,255,255,0.6)';
 
   const [box, setBox] = useState({ width: 0, height: 0 });
   // Tấm luôn cao gần hết màn hình, chỉ trượt lên xuống:
@@ -239,14 +245,26 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
   const allNext = queue.length - index - 1;
   const upNext = useMemo(() => queue.slice(index + 1, index + 1 + (wide ? limit : FIRST_ROWS)).map((q) => ({ id: q.qid, item: q })), [queue, index, limit, wide]);
   // sheet width minus the list's side padding (10) and the Next up tile's padding (8): the × no longer runs off the edge
-  const listW = Math.max(0, Math.min(box.width - 16, 520) - 10 * 2 - 8 * 2);
+  const paperW = Math.min(box.width, 520);
+  const listW = paper ? Math.max(0, paperW - 40) : Math.max(0, Math.min(box.width - 16, 520) - 10 * 2 - 8 * 2);
   // 08/12 (Tyson): rows scrolled up under the header blur out instead of being cut by a hard line. The strip is a static
   // BlurView faded in by the scroll position (opacity only; animating blur intensity re-renders the blur each frame)
   const edgeStyle = useAnimatedStyle(() => ({ opacity: interpolate(listY.value, [0, 24], [0, 1], 'clamp') }));
 
   // Queue redesign 07/12 (same logic, new look): the song playing sits in its own tile, the songs after it in one
   // tile under it; rounder covers, the "why" of a suggested song as a pill, × as a small round button
-  const row = (q: QueueItem, current: boolean) => (
+  const row = (q: QueueItem, current: boolean) => paper ? (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, height: current ? 72 : ROW }}>
+      <Cover track={q} size={current ? 220 : 150} style={{ width: current ? 72 : ROW, height: current ? 72 : ROW, borderRadius: 6, borderWidth: current ? 4 : 3, borderColor: paper.rim, boxShadow: '0px 1px 1px rgba(0,0,0,0.33), 0px 3px 6px rgba(0,0,0,0.4)' }}>
+        <Ionicons name="musical-notes" size={18} color={paper.cream} />
+      </Cover>
+      <View style={{ flex: 1 }}>
+        {current && <Text maxFontSizeMultiplier={1.2} style={{ color: SOFT, fontSize: 13 }}>{t('queue.nowPlaying')}</Text>}
+        <Text numberOfLines={1} maxFontSizeMultiplier={1.2} style={current ? { color: paper.sung, fontSize: 21, lineHeight: 28, ...(fontsLoaded() ? { fontFamily: PAPER_FONT } : { fontWeight: '800' }) } : { color: FG, fontSize: 15.5, lineHeight: 21, fontWeight: '700' }}>{q.title}</Text>
+        <Text numberOfLines={1} maxFontSizeMultiplier={1.2} style={{ color: SOFT, fontSize: 13 }}>{q.auto ? '✦ ' : ''}{q.artist}</Text>
+      </View>
+    </View>
+  ) : (
     <View style={[styles.row, current && { paddingVertical: 0 }, code && current ? { paddingRight: 8 } : skinMode.id === 'material' && !current ? { backgroundColor: 'rgba(255,255,255,0.07)', borderRadius: 14, paddingHorizontal: 8, marginVertical: 1.5 } : null]}>
       <Cover track={q} size={180} style={[{ width: current ? 58 : 46, height: current ? 58 : 46, borderRadius: code ? 10 : current ? 18 : 12 }, POP && { borderWidth: 2, borderColor: theme.colors.border }]}>
         <Ionicons name="musical-notes" size={18} color="rgba(255,255,255,0.8)" />
@@ -288,12 +306,89 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
   const seg = (id: 'next' | 'history', label: string) => {
     const on = tab === id;
     return (
-      <Tap kind="row" radius={17} onPress={() => setTab(id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={[styles.seg, code && { borderRadius: 10 }, on && code ? { backgroundColor: CODE.mint } : on && (POP ? { backgroundColor: accent, borderWidth: 2, borderColor: theme.colors.border } : { backgroundColor: 'rgba(255,255,255,0.22)' })]}>
-        <Text style={{ color: on ? (code ? CODE.ink : POP ? theme.colors.onAccent : FG) : SOFT, fontSize: 13, fontWeight: '700' }}>{label}</Text>
+      <Tap kind="row" radius={17} onPress={() => setTab(id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={[styles.seg, code && { borderRadius: 10 }, on && paper ? { backgroundColor: paper.sung } : on && code ? { backgroundColor: CODE.mint } : on && (POP ? { backgroundColor: accent, borderWidth: 2, borderColor: theme.colors.border } : { backgroundColor: 'rgba(255,255,255,0.22)' })]}>
+        <Text style={{ color: paper ? (on ? paper.past : paper.deepInk) : on ? (code ? CODE.ink : POP ? theme.colors.onAccent : FG) : SOFT, fontSize: 13, fontWeight: '700' }}>{label}</Text>
       </Tap>
     );
   };
   const tileSkin = POP ? { backgroundColor: theme.colors.surface, borderWidth: 2.5, borderColor: theme.colors.border } : code ? { backgroundColor: 'transparent' } : { backgroundColor: popupFill(false) };
+  const note = { color: SOFT, fontSize: 13, lineHeight: 18, textAlign: 'center', paddingHorizontal: 40, paddingTop: 16 } as const;
+  const paperList = paper ? (
+    <View style={{ paddingBottom: insets.bottom + 40 }}>
+      <QueueSheets scene={scene} w={paperW} songs={tab === 'history' ? 0 : Math.max(1, upNext.length)} now={!!current} on={visible} />
+      <View style={{ height: NOW_H, paddingTop: 27, paddingLeft: 24, paddingRight: 112 }}>
+        {current ? row(current, true) : <Text style={{ color: SOFT, fontSize: 15, marginTop: 14 }}>{t('queue.nothing')}</Text>}
+      </View>
+      {tab === 'history' ? (
+        <>
+          {(heardRows.length ? heardRows : [null]).map((h, i) => {
+            const day = h ? dayOf(h.playedAt) : '';
+            const head = !!h && (i === 0 || dayOf(heardRows[i - 1].playedAt) !== day);
+            const tall = STEP + (head ? 24 : 0);
+            return (
+              <View key={h ? `${h.playedAt}-${h.track.id}` : 'none'} style={{ height: tall }}>
+                <QueueEdge scene={scene} i={i + 2} w={paperW} top={0} h={tall + 40} />
+                {h ? (
+                  <View style={{ position: 'absolute', left: 20, width: listW, top: INTO }}>
+                    {head && <Text maxFontSizeMultiplier={1.2} style={{ color: SOFT, fontSize: 13, lineHeight: 18, fontWeight: '600', height: 24 }}>{day}</Text>}
+                    <Tap kind="row" radius={10} onPress={() => playNow(h.track, h.ctx)}>
+                      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                        <View style={{ flex: 1 }}>{row(h.track as QueueItem, false)}</View>
+                        <Text style={{ color: SOFT, fontSize: 13, marginLeft: 8, fontVariant: ['tabular-nums'] }}>{timeAgo(h.playedAt, theme.language)}</Text>
+                      </View>
+                    </Tap>
+                  </View>
+                ) : (
+                  <Text style={[note, { paddingTop: INTO + 14 }]}>{t('queue.history.empty')}</Text>
+                )}
+              </View>
+            );
+          })}
+          {heard.length > HISTORY_MAX && <Text style={note}>{t('queue.history.older')}</Text>}
+        </>
+      ) : null}
+      {/* kept while History shows, as in the other styles, so going back does not build it again */}
+      <View style={[{ paddingTop: INTO, minHeight: STEP + INTO }, tab === 'history' && { display: 'none' }]}>
+        {upNext.length === 0 && !radioLoading && <Text style={[note, { paddingTop: 10 }]}>{t(autoplay ? 'queue.endAuto' : 'queue.end')}</Text>}
+        {listW > 0 && upNext.length > 0 && (
+          <View style={{ marginLeft: 20 }}>
+            <Reorderable
+              key={`p${Math.round(listW)}`}
+              data={upNext}
+              enabled
+              columns={1}
+              cellWidth={listW}
+              gapX={0}
+              gapY={STEP - ROW}
+              onReorder={reorderUpNext}
+              estimatedHeight={ROW}
+              lift={{ color: paper.tones[0], border: 'rgba(255,250,240,0.5)', scale: 1.02 }}
+              renderItem={({ item }) => (
+                <View style={{ flexDirection: 'row', height: ROW }}>
+                  <Tap kind="row" radius={10} style={{ flex: 1 }} onPress={() => jumpTo(item.qid)}>{row(item, false)}</Tap>
+                  <Tap kind="button" radius={12} onPress={() => removeFromQueue(item.qid)} hitSlop={8} accessibilityLabel={t('queue.remove')} style={{ width: 46, height: ROW, marginLeft: 8, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.2)', boxShadow: 'inset 0px 1px 0px rgba(255,255,255,0.14), 0px 2px 4px rgba(0,0,0,0.27)' }}>
+                    <Ionicons name="close" size={17} color={FG} />
+                  </Tap>
+                </View>
+              )}
+            />
+          </View>
+        )}
+        {glass && allNext > upNext.length && (
+          <Tap kind="row" radius={12} onPress={() => setLimit((l) => l + PAGE)} style={{ paddingVertical: 14, marginTop: 8, alignItems: 'center' }}>
+            <Text style={{ color: SOFT, fontSize: 14, fontWeight: '700' }}>{t('queue.more', { n: allNext - upNext.length })}</Text>
+          </Tap>
+        )}
+        {radioLoading && (
+          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10, marginTop: 18 }}>
+            <ActivityIndicator color={SOFT} />
+            <Text style={{ color: SOFT, fontSize: 13 }}>{t('queue.finding')}</Text>
+          </View>
+        )}
+        {upNext.some((x) => x.item.auto) && <Text style={note}>{t('queue.note')}</Text>}
+      </View>
+    </View>
+  ) : null;
   if (!armed && !inModal) return <View pointerEvents="none" style={StyleSheet.absoluteFill} onLayout={(e) => setBox(e.nativeEvent.layout)} />;
   if (inModal && !visible && !glass) return null;
 
@@ -306,21 +401,21 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
       </Animated.View>
 
       <GestureDetector gesture={bodyPan}>
-      <Animated.View style={[styles.sheet, code && { borderRadius: 22, borderWidth: 1, borderColor: '#23907F' }, { height: sheetH, width: Math.min(box.width - 16, 520) }, sheetStyle]}>
+      <Animated.View style={[styles.sheet, code && { borderRadius: 22, borderWidth: 1, borderColor: '#23907F' }, { height: sheetH, width: Math.min(box.width - 16, 520) }, paper && { width: paperW, bottom: 0, borderRadius: 0, overflow: 'visible' }, sheetStyle]}>
         {/* Kính trong suốt, mờ nhẹ phần player phía sau */}
         {/* 20/12 (Tyson): in Glass the sheet was too see-through (the player's buttons showed between the songs): it gets
             the Audio mode sheet's dark glass panel. Pop, Dot and Material keep their own fill */}
-        {POP || skinMode.id ? <FrostFill radius={code ? 22 : 32} wash={0.72} dark={!POP} /> : <DarkGlass radius={32} />}
+        {paper ? <Paper n={5} w={paperW} h={sheetH + 60} color={paper.deep[0]} /> : POP || skinMode.id ? <FrostFill radius={code ? 22 : 32} wash={0.72} dark={!POP} /> : <DarkGlass radius={32} />}
         {/* Thanh trên: kéo lên / xuống */}
         <GestureDetector gesture={headerPan}>
         <View collapsable={false} style={{ paddingHorizontal: PAD, paddingBottom: 8 }}>
-          <View style={[styles.grab, POP && { backgroundColor: SOFT }]} />
+          <View style={[styles.grab, POP && { backgroundColor: SOFT }, paper && { marginTop: 24, marginBottom: 8, backgroundColor: `${paper.deepInk}66` }]} />
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-            {code ? <View accessible accessibilityLabel={t('queue.title')} style={{ flex: 1 }}><Path name={t('queue.title')} size={16} /></View> : <Text style={{ flex: 1, color: FG, fontSize: 26, fontWeight: '800', letterSpacing: -0.5 }}>{t('queue.title')}</Text>}
-            <Text style={{ color: SOFT, fontSize: 14, fontWeight: '700', marginRight: 10 }}>{t('queue.autoplay')}</Text>
-            <Switch value={autoplay} onValueChange={setAutoplay} trackColor={{ true: accent, false: POP ? theme.colors.switchOff : '#3A3A3A' }} />
+            {code ? <View accessible accessibilityLabel={t('queue.title')} style={{ flex: 1 }}><Path name={t('queue.title')} size={16} /></View> : <Text style={{ flex: 1, color: paper ? paper.deepInk : FG, fontSize: 26, fontWeight: '800', letterSpacing: -0.5 }}>{t('queue.title')}</Text>}
+            <Text style={{ color: paper ? paper.deepInk : SOFT, fontSize: 14, fontWeight: '700', marginRight: 10 }}>{t('queue.autoplay')}</Text>
+            <Switch value={autoplay} onValueChange={setAutoplay} trackColor={{ true: paper ? paper.sung : accent, false: paper ? paper.field : POP ? theme.colors.switchOff : '#3A3A3A' }} />
           </View>
-          <View style={[styles.segs, POP ? { borderWidth: 2, borderColor: theme.colors.border } : code ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 13 } : { backgroundColor: 'rgba(0,0,0,0.28)' }]}>
+          <View style={[styles.segs, POP ? { borderWidth: 2, borderColor: theme.colors.border } : code ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 13 } : { backgroundColor: paper ? 'rgba(0,0,0,0.14)' : 'rgba(0,0,0,0.28)' }]}>
             {seg('next', t('queue.next'))}
             {seg('history', t('queue.tab.history'))}
           </View>
@@ -328,13 +423,16 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
         </GestureDetector>
 
         <View style={{ flex: 1 }}>
+        {/* Paper: what shows past the list's end is its last sheet */}
+        {paper ? <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 150, bottom: -60, backgroundColor: queueColor(scene, 1 + Math.max(1, tab === 'history' ? heardRows.length : upNext.length)) }} /> : null}
         <ReorderableScrollView
           scrollEnabled={full}
           scrollYOut={listY}
           reorderingOut={reordering}
           nativeGesture={listNative}
           // Scrolled to the bottom: show the next page of the queue, or (at the very end) load more suggestions
-          onNearEnd={() => (tab === 'history' ? undefined : allNext > upNext.length ? setLimit((l) => l + PAGE) : loadMoreSuggestions())} contentContainerStyle={{ paddingHorizontal: 10, paddingBottom: insets.bottom + 32 }}>
+          onNearEnd={() => (tab === 'history' ? undefined : allNext > upNext.length ? setLimit((l) => l + PAGE) : loadMoreSuggestions())} contentContainerStyle={paper ? undefined : { paddingHorizontal: 10, paddingBottom: insets.bottom + 32 }}>
+          {paper ? paperList : <>
           <View style={[styles.tile, tileSkin, { paddingVertical: 10, paddingLeft: 10 }, code && { backgroundColor: CODE.on + 'B3', borderRadius: 13, paddingVertical: 8 }]}>
             {current ? row(current, true) : <Text style={{ color: SOFT, padding: 6 }}>{t('queue.nothing')}</Text>}
           </View>
@@ -409,8 +507,14 @@ function Sheet({ visible, onClose, inModal }: SheetProps) {
             <Text style={{ color: SOFT, fontSize: 11.5, lineHeight: 16, paddingHorizontal: 8, paddingTop: 8 }}>{t('queue.note')}</Text>
           )}
           </View>
+          </>}
         </ReorderableScrollView>
-        {Platform.OS !== 'web' && (
+        {/* Paper: songs scrolled up go under the header's own sheet, whose lower edge is a wave too */}
+        {paper ? (
+          <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: -1, width: paperW, height: 34 }, edgeStyle]}>
+            <PaperHem w={paperW} color={paper.deep[0]} />
+          </Animated.View>
+        ) : Platform.OS !== 'web' && (
           <Animated.View pointerEvents="none" style={[styles.edgeBlur, edgeStyle]}>
             <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.45, 1]} style={{ flex: 1 }} />}>
               <BlurView flat="none" intensity={28} tint={POP ? 'light' : 'dark'} style={StyleSheet.absoluteFill} />

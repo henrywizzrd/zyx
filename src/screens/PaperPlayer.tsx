@@ -28,6 +28,7 @@ import { CloseZone, usePlayerActive, usePlayerTransition } from '../components/P
 import { hapticTick } from '../components/haptics';
 import { Land, Mark, PaperLayers, PAPER_W, usePaperStageClock, type Clock } from '../components/paper/Scene';
 import { PAPER_PAGES } from '../components/paper/layers';
+import { Paper } from '../components/paper/Sheets';
 import { getLiveRate, useFxMode, useFxSpeed, useReverb } from '../player/fxEngine';
 import { playClock, usePlayerPick, useProgress } from '../player/PlayerProvider';
 import { useLyrics, type Lyrics } from '../music/lyrics';
@@ -285,27 +286,6 @@ const parts = (line: string, max = 44) => {
   }
   return [...out, a];
 };
-
-const edge = (n: number, w: number) => {
-  let d = '';
-  for (let x = 0; x <= w + 8; x += 8) d += `${d ? 'L' : 'M'}${x} ${(14 + Math.sin(x * 0.017 + n * 2.1) * 6 + Math.sin(x * 0.038 + n * 3.7) * 3).toFixed(1)}`;
-  return d;
-};
-const Paper = React.memo(function Paper({ n, w, h, color }: { n: number; w: number; h: number; color: string }) {
-  const d = useMemo(() => edge(n, w), [n, w]);
-  const shape = `${d}V40H0Z`; // the edge ends past the screen, so no gap is left at the right
-  return (
-    <>
-      <View style={{ position: 'absolute', left: 0, right: 0, top: 39, height: h - 39, backgroundColor: color }} />
-      <Svg width={w} height={48} viewBox={`0 -8 ${w} 48`} style={{ position: 'absolute', top: -8 }}>
-        <Path d={shape} transform="translate(0,-7)" fill="#000000" fillOpacity={0.13} />
-        <Path d={shape} transform="translate(0,-3)" fill="#000000" fillOpacity={0.33} />
-        <Path d={shape} fill={color} />
-        <Path d={d} fill="none" stroke="#FFFAF0" strokeOpacity={0.5} strokeWidth={0.9} />
-      </Svg>
-    </>
-  );
-});
 
 // One line on its sheet. at: how many lines from the one being sung
 const LyricSheet = React.memo(function LyricSheet({ text, i, at, top, W, H, s, P, n, size, font, onPress }: { text: string; i: number; at: number; top: number; W: number; H: number; s: number; P: Ink; n: number; size: number; font: TextStyle; onPress: (i: number) => void }) {
