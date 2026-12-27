@@ -24,21 +24,35 @@ adb shell am start -n $PKG/.MainActivity
 sleep 25; shot home
 SIZE=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+'); W=${SIZE%x*}; H=${SIZE#*x}
 at() { adb shell input tap $((W * $1 / 100)) $((H * $2 / 100)); }
-# account, sign-in and the pages of batches 3 and 4
+# account, sign-in and the pages of batches 3 and 4. on "words": taps the first thing that says it (field 2: the last)
+on() {
+  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > /tmp/ui.xml
+  P=$(python3 - "$1" "${2:-first}" <<'P'
+import re,sys
+t=open('/tmp/ui.xml',encoding='utf-8',errors='ignore').read()
+hits=[m for m in re.finditer(r'<node [^>]*?(?:text|content-desc)="([^"]*)"[^>]*>',t)]
+out=[]
+for n in re.findall(r'<node [^>]*>',t):
+    if any(v==sys.argv[1] for v in re.findall(r'(?:text|content-desc)="([^"]*)"',n)):
+        x1,y1,x2,y2=map(int,re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n).groups()); out.append(((x1+x2)//2,(y1+y2)//2))
+if out: print(*out[0 if sys.argv[2]=='first' else -1])
+P
+)
+  if [ -n "$P" ]; then adb shell input tap $P; else echo "NOT FOUND: $1"; fi; sleep 4
+}
 swipe() { adb shell input swipe $((W / 2)) $((H * $1 / 100)) $((W / 2)) $((H * $2 / 100)) 400; sleep 3; }
 back() { adb shell input keyevent 4; sleep 3; }
-swipe 75 30; shot home2; swipe 75 30; shot home3; swipe 75 30; shot home4; swipe 30 85; swipe 30 85; swipe 30 85
-at 91 7; sleep 4; shot account; at 55 32; sleep 4; shot signin
-at 40 50; sleep 2; adb shell input text nobody_here_zz; at 40 57; sleep 2; adb shell input text wrongpass1; adb shell input keyevent 66; sleep 8; shot signin_wrong; back; back
-at 91 7; sleep 3; at 75 57; sleep 4; shot import
-adb shell am start -a android.intent.action.VIEW -d "zyx://yt/album/MPREb_4pL8gzRtw1p" $PKG; sleep 14; shot album; back
-adb shell am start -a android.intent.action.VIEW -d "zyx-android://auth-callback?error=access_denied" $PKG; sleep 4; shot google_back; back
-at 87 94; sleep 5; shot search_hot; at 62 27; sleep 1; at 85 27; sleep 8; shot genres; at 25 38; sleep 10; shot genre; at 25 50; sleep 12; shot from_genre; back; back
-at 50 17; sleep 2; adb shell input text "adele%shello"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85
-at 66 27; sleep 10; shot artists; at 40 36; sleep 12; shot artist; swipe 75 30; swipe 75 30; shot artist2; back
-adb shell am start -a android.intent.action.VIEW -d "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" $PKG; sleep 14; shot playlist_yt
-at 50 60; sleep 4; back; at 50 87; sleep 5; shot player; back; at 41 94; sleep 3; shot library; at 17 94; sleep 4; shot home_after
-adb shell cmd uimode night yes; sleep 5; shot dark_home; at 91 7; sleep 4; shot dark_account; back
+link() { adb shell am start -a android.intent.action.VIEW -d "$1" $PKG > /dev/null; sleep ${2:-12}; }
+on Account; shot account; on "Sign in"; on "Username or email"; adb shell input text nobody_here_zz; on Password; adb shell input text wrongpass1; adb shell input keyevent 66; sleep 8; shot signin_wrong
+back; swipe 30 80; on "Create a ZYX account"; shot create; back; back; shot after_signin
+on Account; on "Listening streak"; shot streak; back; on Country; sleep 2; shot countries; back; on Import; shot import; on "Playlist or album link"
+adb shell input text "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M"; back; on "Import playlist"; sleep 15; shot importing; sleep 60; shot imported; on "Open playlist"; shot imported_list; back; back
+on Search; on "What do you want to listen to?"; adb shell input text "coldplay"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85; swipe 30 85
+on Artists; sleep 8; shot artists; on Coldplay last; sleep 10; shot artist; on Follow; swipe 75 30; swipe 75 30; shot artist2; back
+link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on "Keep in Library"; shot playlist_yt; on Play; sleep 4; back
+on Library; shot library; on Home; sleep 6; shot home_after; swipe 75 30; shot home2; swipe 75 30; shot home3
+on Search; on "For you"; sleep 12; shot for_you; on Home
+adb shell cmd uimode night yes; sleep 5; on Account; shot dark_account; back
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
