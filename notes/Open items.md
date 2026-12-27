@@ -35,6 +35,6 @@
 - On a phone after `95a85199`: play a downloaded song in airplane mode from a cold start; Android: leave and reopen the app on the next build.
 - ZYX Android, Google sign-in: the owner has to add `zyx-android://auth-callback` under Supabase, Authentication, URL Configuration, Redirect URLs.
 - ZYX Android, left out of batches 3 and 4: changing the avatar and cover, the weekly keep-streak, choosing a ring, month and year Trending, sharing one's own playlist (it writes to the server).
-- Lab, search "All": YouTube Music's mixed page lacks songs (24 of 33 searches in 25 recent logs). ZYX Android asks for the missing kinds (`js/src/music.ts searchMusic`, also plain-text artists); the same fix belongs in Lab's `src/music/ytmusic.ts`, waiting for the owner's yes.
+- Lab, search "All": YouTube Music's mixed page lacks songs (24 of 33 searches in 25 recent logs). ZYX Android asks for the missing kinds (`js/src/music.ts searchMusic`, also plain-text artists); the same fix belongs in Lab's `src/music/ytmusic.ts`. The owner agreed (2026-12-27) but wants it pushed later, together with other changes: do it with the next Lab update.
 - Theme idea from the owner (2026-12-27): layered paper art in a frame (shadow box), each layer moving on its own.
 - ZYX Android: the new-build notice reads the release `android-native-latest`, files `zyx-android-0.1.<run>-<abi>.apk`. No such release exists: making one is public, so it waits for the owner's yes. The owner says Lab on Android has many bugs; no log of his phones on Lab reached the server, asked for one.
