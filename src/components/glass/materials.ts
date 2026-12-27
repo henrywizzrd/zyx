@@ -51,6 +51,9 @@ export const LENS: Record<LensMaterial, LensLook> = {
   thin: { strength: 8, bezel: 8, chroma: 0, frost: 0.5, tintDark: 'rgba(255,255,255,0.04)', tintLight: 'rgba(255,255,255,0.16)', rim: 'hair', mag: 1 },
 };
 
+// the look a glass is drawn with. A saved or picked name without one (27/12: "Glass for all" could be picked for cards, and
+// the app closed: 17 of 162 iPhones on v1.5.0) gets the first look, never nothing
+export const lookOfGlass = (m: string | undefined): LensLook => LENS[m as LensMaterial] ?? LENS.ios;
 export const isLens = (m: GlassMaterial | undefined): m is LensMaterial => !!m && m !== 'neon' && m !== 'liquid' && m !== 'all';
 
 // Saved themes from before 05/12: Glow (stored as 'clear') → glow, Frosted ('frost', and the even older 'matte'/'smoke') → frosted

@@ -39,7 +39,7 @@ import { useActionSheet } from './ActionSheet';
 import { SmartImage } from './Cover';
 import { Tap } from './Tap';
 import { useGlass } from './Glass';
-import { isLens, LENS } from './glass/materials';
+import { isLens, lookOfGlass } from './glass/materials';
 import { useGlassA11y } from '../theme/a11y';
 
 const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
@@ -106,7 +106,7 @@ function BubbleSkin({ skin, w, h }: { skin: Skin; w: number; h: number }) {
   }
   const neon = skin === 'neon';
   const material = theme.glass.material ?? 'glow';
-  const look = LENS[isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow'];
+  const look = lookOfGlass(isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow');
   const liquid = material === 'liquid';
   const col = theme.glass.neon || theme.colors.accent;
   const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency;

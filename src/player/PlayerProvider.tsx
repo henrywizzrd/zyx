@@ -1,4 +1,5 @@
 import React, { createContext, startTransition, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { follow, fresh, type Memo } from './pausedSpot';
 import { AppState, Image, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { Track } from '../data/mock';
@@ -251,7 +252,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     loadAtRef.current = 0;
     flog(`tải bài: ${t.title}${t.artist ? ` — ${t.artist}` : ''}`, 'music');
     loadStartedAt.current = Date.now();
-    pausedAt.current = null; // a new song never inherits where another one was paused
+    paused.current = fresh(); // a new song never inherits where another one was paused
     try {
       // First song while the YouTube player is not analysed yet: the analysis can block the app for 10-15 s on Android.
       // Tell the user first and give the toast a moment to show before the JS thread gets busy (30/11)
@@ -761,7 +762,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (!musicSupported || queueRef.current.length === 0) return;
     const p = audio().getPlayer();
     flog('bấm Bài trước', 'music');
-    pausedAt.current = null; // back to the start on purpose
+    paused.current = { ...paused.current, spot: null }; // back to the start on purpose
     if (p.currentTime > 3) {
       p.seekTo(0);
       return;
@@ -814,7 +815,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       setProgress(resumeAt.current);
       return;
     }
-    pausedAt.current = null; // the user picked a new position
+    paused.current = { ...paused.current, spot: null }; // the user picked a new position
     stallRef.current = { t: -1, at: Date.now() }; // a seek moves the clock on purpose, so it is not "stuck"
     audio().getPlayer().seekTo(Math.max(0, s));
   }, []);
@@ -881,7 +882,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const lastStatus = useRef<{ playing: boolean; isBuffering: boolean; isLoaded: boolean; currentTime: number; qid: string | null } | null>(null);
   const userToggleAt = useRef(0); // when the user last pressed play / pause inside the app
   // Where the song was when it was paused (cleared by any seek or song change)
-  const pausedAt = useRef<{ qid: string | null; t: number; dur: number } | null>(null);
+  const paused = useRef<Memo>(fresh()); // player/pausedSpot.ts
   const loadStartedAt = useRef(0); // when the current song started loading
   // Theo dõi trạng thái thật của trình phát
   useEffect(() => {
@@ -934,19 +935,12 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       // starts again from 0 (logs 28/11: paused at 9.7 s → play at 0.0 s; user report from TikTok 30/11). Remember where
       // it was paused and, when the same song resumes near 0, seek back there. Works for the lock screen too.
       const qidNow = queueRef.current[indexRef.current]?.qid ?? null;
-      // 12/12 (user report + log 16908): with a downloaded song the link is ready in ~60 ms, so `loading` is already off
-      // when the OLD song reports its stop. That stop was stored under the NEW song's id, and the new song then jumped to
-      // the old song's second ("A at 1:30 → B starts at 1:30"). A stop right after a song change is not a pause, and the
-      // length is kept so a position can only go back to a song of that same length.
-      if (prev?.playing && !s.playing && s.isLoaded && !loadingRef.current && Date.now() - loadStartedAt.current > 2500 && s.currentTime > 3 && !(s.duration > 0 && s.currentTime >= s.duration - 2)) {
-        pausedAt.current = { qid: qidNow, t: s.currentTime, dur: s.duration ?? 0 };
-      } else if (prev && !prev.playing && s.playing) {
-        const pa = pausedAt.current;
-        pausedAt.current = null;
-        if (pa && pa.qid === qidNow && s.currentTime < 1 && !loadingRef.current && Math.abs((s.duration ?? 0) - pa.dur) < 1.5) {
-          flog(`tự tua (phát lại bị về đầu bài) ${queueRef.current[indexRef.current]?.title ?? '?'} [${pa.qid}]: ${s.currentTime.toFixed(1)} → ${pa.t.toFixed(1)}s`, 'music');
-          p.seekTo(pa.t).catch(() => {});
-        }
+      // The stop of the song before must never count as a pause of the new one (12/12 log 16908, 27/12): pausedSpot.ts
+      const step = follow(paused.current, prev, { playing: s.playing, isLoaded: s.isLoaded, currentTime: s.currentTime, duration: s.duration ?? 0 }, { qid: qidNow, loading: loadingRef.current, sinceLoad: Date.now() - loadStartedAt.current });
+      paused.current = step.memo;
+      if (step.back != null) {
+        flog(`went back to where it was paused, the player had started it again: ${queueRef.current[indexRef.current]?.title ?? '?'} [${qidNow}] ${s.currentTime.toFixed(1)} → ${step.back.toFixed(1)}s · src/player/pausedSpot.ts (follow)`, 'music');
+        p.seekTo(step.back).catch(() => {});
       }
       lastStatus.current = { playing: s.playing, isBuffering: s.isBuffering, isLoaded: s.isLoaded, currentTime: s.currentTime, qid: qidNow };
       if (s.isLoaded) loadAtRef.current = 0; // bài đã nạp xong

@@ -15,7 +15,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from './Cover';
 import { skinMode, mono } from '../theme/skin';
 import { SkinFill } from './kit/SkinFill';
-import { isLens, LENS, rimShadow, type GlassMaterial } from './glass/materials';
+import { isLens, lookOfGlass, rimShadow, type GlassMaterial } from './glass/materials';
 import { useGlassBackdrop } from './glass/backdropContext';
 import { useGlassA11y } from '../theme/a11y';
 import { useLiquidEpochIf } from './glass/liquidEpoch';
@@ -378,7 +378,7 @@ export function GlassFill({ sunk,
   // Liquid on the dock only and draws in-page glass as Clean, to check whether the dock then sees the cards
   // Liquid: cards (and everything when iOS glass is unavailable) use the look picked for cards
   // Liquid: cards use the look picked for cards; the dock, mini player and other floating glass use ColorOS 17 (16/12)
-  const look = LENS[isLens(material) ? material : material === 'liquid' ? ((dock || chrome) && !forceMaterial ? 'coloros' : theme.glass.cardLook ?? 'ios') : 'glow'];
+  const look = lookOfGlass(isLens(material) ? material : material === 'liquid' ? ((dock || chrome) && !forceMaterial ? 'coloros' : theme.glass.cardLook ?? 'ios') : 'glow');
   const frost = look.frost + 6 * g.level;
   const ios = Platform.OS === 'ios';
   // ColorOS 17 on floating controls (dock, mini player, top bars and buttons), 09/12: these float over lists, and the
