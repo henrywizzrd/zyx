@@ -2,6 +2,8 @@
 
 ## Where it stands (2026-12-27, 20:35)
 
+- `228a97b3` (in-app Lab update, no build), not tried on a phone yet: Paper theme, Queue A (owner's choice). `src/components/QueueSheet.tsx` (`paperList`), sheets in `src/components/paper/Sheets.tsx`. The sheets belong to the places, not to the songs, so they stay still while a song is dragged. Dragging itself was not tried in the preview.
+- Galaxy A51, owner says Lab is very slow there. No log from that phone reached the server. Two other SM-A515F on v1.5.0, Default theme, already show about 7-13 of 60 fps in the player and 7-14 fps while a tab changes, mostly with nothing redrawn by React. Not proven: Reanimated's `ANDROID_SYNCHRONOUSLY_UPDATE_UI_PROPS` is off (needs a native build), and Paper moves about 16 large layers on top. On Android "Copy" and "Send" hand the whole log to the share sheet as text (`src/data/logShare.ts`) and swallow any error.
 - `8f7ec77f` (in-app Lab update, no build), not tried on a phone yet, speed on the Galaxy A51 not measured:
   - Theme **Paper**, scenes sea and forest (Appearance; `theme.paper.scene`). Approved mock 2026-12-27. Colours and rules in `src/theme/skin.ts` (`PAPER`, skin id `paper`). The pictures are the mock's own paper sheets, exported one by one (`assets/paper`, places and depths in `src/components/paper/layers.ts`) and only moved: `Scene.tsx` (`HomeScene`, `PaperLayers`, `PaperGround`, `Fish`, `Mark`), clock in steps of 1/30 s. A new sheet starts at every section of Home (`markSection`). Cards: `paper/Card.tsx`.
   - Player **Paper**, `src/screens/PaperPlayer.tsx`, comes with the theme and can be picked alone. Upright only. Lyrics in Baloo 2 (`ZyxPaper.ttf`, OFL).
