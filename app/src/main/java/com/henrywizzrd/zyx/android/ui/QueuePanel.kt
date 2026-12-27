@@ -59,6 +59,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import com.henrywizzrd.zyx.android.link.Song
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.play.Now
 import kotlinx.coroutines.launch
 import java.util.Calendar
@@ -213,6 +214,8 @@ private fun Coming() {
                         }
                     }
                     .background(if (up) Color(0xFF2E3038) else Color.Transparent, RoundedCornerShape(14.dp))
+                    .tap(null, 0.98f) { Now.jump(slot.at) }
+                    // inside the tap: a song lifted and put back does not start to play
                     .pointerInput(slot.key) {
                         detectDragGesturesAfterLongPress(
                             onDragStart = { held = slot.key; pull = 0f; touch.performHapticFeedback(HapticFeedbackType.LongPress) },
@@ -236,7 +239,7 @@ private fun Coming() {
                             }
                         }
                     }
-                    .tap(null, 0.98f) { Now.jump(slot.at) }.padding(horizontal = 8.dp),
+                    .padding(horizontal = 8.dp),
                 Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
             ) {
                 Cover(slot.song.thumb, 46.dp, 12.dp)
@@ -254,7 +257,7 @@ private fun Coming() {
 @Composable
 private fun Heard() {
     val c = LocalColors.current
-    val list = Kept.history
+    val list = Library.history
     LazyColumn(Modifier.fillMaxSize(), contentPadding = bottomRoom()) {
         if (list.isEmpty()) item("none") { Note(say("Chưa nghe bài nào", "Nothing played yet")) }
         itemsIndexed(list, key = { _, h -> h.at }) { i, h ->

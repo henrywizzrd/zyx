@@ -29,6 +29,9 @@ import java.util.Locale
 @Immutable
 class Colors(val dark: Boolean, val page: Color, val card: Color, val sunk: Color, val text: Color, val soft: Color, val accent: Color, val line: Color, val wait: Color, val float: Color, val chosen: Color)
 
+/** What is written on the accent colour. */
+val Colors.onAccent: Color get() = if (dark) Color.Black else Color.White
+
 val Dark = Colors(true, Color(0xFF0C0D0F), Color(0xFF1A1B1F), Color(0xFF222328), Color(0xFFF4F4F6), Color(0xFFA3A4AB), Color(0xFF1DB954), Color(0xFF2B2C32), Color(0x14FFFFFF), Color(0xF51E1F23), Color(0x24FFFFFF))
 val Light = Colors(false, Color(0xFFF4F4F6), Color(0xFFFFFFFF), Color(0xFFE6E7EB), Color(0xFF141518), Color(0xFF62646B), Color(0xFF12833A), Color(0xFFDFE0E5), Color(0x14141518), Color(0xF5F8F8FA), Color(0x1A141518))
 val LocalColors = staticCompositionLocalOf { Dark }

@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.play.Fx
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.play.Now
 import com.henrywizzrd.zyx.android.play.Repeat
 import kotlinx.coroutines.delay
@@ -171,8 +172,8 @@ fun ClassicPlayer() {
 
 @Composable
 private fun Save(song: Song, live: Boolean) {
-    val on = Kept.likes(song)
-    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Kept.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else Ink) }
+    val on = Library.likes(song)
+    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else Ink) }
 }
 
 @Composable

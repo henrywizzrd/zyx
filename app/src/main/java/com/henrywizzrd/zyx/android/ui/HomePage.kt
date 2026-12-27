@@ -43,13 +43,12 @@ import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.link.Hot
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.play.Now
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import java.util.Calendar
 import java.util.Locale
-
-private fun songs(n: Int) = if (n == 1) "1 song" else "$n songs"
 
 private object Home {
     var feed by mutableStateOf(false)
@@ -60,7 +59,7 @@ private object Home {
 
 /** Home: Song and Feed under one switch, as in ZYX Lab. */
 @Composable
-fun HomePage(onLiked: () -> Unit) {
+fun HomePage() {
     val scope = rememberCoroutineScope()
     val h = Home
     LaunchedEffect(h.feed) {
@@ -92,13 +91,13 @@ fun HomePage(onLiked: () -> Unit) {
             return@LazyColumn
         }
         item("hello") { Words(hello(), 30.sp, Modifier.padding(bottom = 14.dp), weight = FontWeight.ExtraBold) }
-        item("liked") { LikedTile(onLiked) }
-        if (Kept.recent.isNotEmpty()) item("recent") {
+        item("liked") { LikedTile { Pages.open(Place("liked")) } }
+        if (Library.recent.isNotEmpty()) item("recent") {
             Column {
                 Head(say("Nghe gần đây", "Recently played"))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    itemsIndexed(Kept.recent.take(20), key = { _, s -> s.id }) { i, s ->
-                        Column(Modifier.width(128.dp).tap(null, 0.96f, onHold = { openSongMenu(s) }) { Now.play(Kept.recent, i) }) {
+                    itemsIndexed(Library.recent.take(20), key = { _, s -> s.id }) { i, s ->
+                        Column(Modifier.width(128.dp).tap(null, 0.96f, onHold = { openSongMenu(s) }) { Now.play(Library.recent, i) }) {
                             Cover(s.thumb, 128.dp, 18.dp)
                             Words(s.title, 14.5.sp, Modifier.padding(top = 8.dp), color = if (Now.song?.id == s.id) LocalColors.current.accent else LocalColors.current.text, weight = FontWeight.SemiBold)
                             Words(s.artist, 13.sp, color = LocalColors.current.soft)
@@ -146,33 +145,10 @@ private fun LikedTile(onTap: () -> Unit) {
         Heart(56, 14)
         Column(Modifier.weight(1f)) {
             Words(say("Bài hát đã thích", "Liked Songs"), 16.sp, weight = FontWeight.Bold)
-            Words(say("${Kept.liked.size} bài", songs(Kept.liked.size)), 13.5.sp, color = c.soft)
+            Words(songCount(Library.liked.size), 13.5.sp, color = c.soft)
         }
     }
 }
 
 @Composable
 private fun Heart(size: Int, round: Int) = Box(Modifier.size(size.dp).background(Color(0xFF5B3CC4), RoundedCornerShape(round.dp)), Alignment.Center) { Icon(Glyphs.heartFull, (size * 0.42f).dp, Color(0xD9FFFFFF)) }
-
-/** Library: until playlists arrive, the songs liked on this phone. */
-@Composable
-fun LibraryPage() {
-    val c = LocalColors.current
-    val liked = Kept.liked
-    val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
-    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), contentPadding = PaddingValues(16.dp, top + 14.dp, 16.dp, dockSpace())) {
-        item("title") { Words(nameOf(Tab.Library), 30.sp, Modifier.padding(bottom = 14.dp), weight = FontWeight.ExtraBold) }
-        item("liked") {
-            Row(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(24.dp)).padding(14.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
-                Heart(76, 18)
-                Column(Modifier.weight(1f)) {
-                    Words(say("Bài hát đã thích", "Liked Songs"), 18.sp, weight = FontWeight.Bold, lines = 2)
-                    Words(say("${liked.size} bài", songs(liked.size)), 14.sp, color = c.soft)
-                }
-                if (liked.isNotEmpty()) Box(Modifier.size(52.dp).tap(say("Phát", "Play")) { Now.play(liked, 0) }.background(c.accent, CircleShape), Alignment.Center) { PlayPauseIcon(false, 22.dp, if (c.dark) Color.Black else Color.White) }
-            }
-        }
-        if (liked.isEmpty()) item("none") { Note(say("Bấm dấu cộng trong trình phát để lưu bài vào đây", "Tap the plus in the player to keep a song here")) }
-        itemsIndexed(liked, key = { _, s -> s.id }, contentType = { _, _ -> "song" }) { i, s -> SongRow(s, null) { Now.play(liked, i) } }
-    }
-}

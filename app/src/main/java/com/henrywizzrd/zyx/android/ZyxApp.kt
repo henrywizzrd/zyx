@@ -8,18 +8,27 @@ import coil3.SingletonImageLoader
 import coil3.disk.DiskCache
 import coil3.disk.directory
 import coil3.memory.MemoryCache
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.log.Report
+import com.henrywizzrd.zyx.android.play.Downloads
 import com.henrywizzrd.zyx.android.play.Fx
 import com.henrywizzrd.zyx.android.ui.Kept
 
 class ZyxApp : Application(), SingletonImageLoader.Factory {
     override fun onCreate() {
         super.onCreate()
+        AppLog.open(this)
         AppLog.add("app", "ZYX Android ${BuildConfig.VERSION_NAME} (${BuildConfig.COMMIT}) on ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} · ZyxApp.kt")
         Kept.open(this)
+        Library.open(this)
+        Net.open(this)
+        Downloads.open(this)
         Fx.open(this)
         Engine.start(this)
+        Report.open(this)
     }
 
     override fun newImageLoader(context: PlatformContext): ImageLoader = ImageLoader.Builder(context)

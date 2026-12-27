@@ -10,8 +10,10 @@ import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.Timeline
 import androidx.media3.common.audio.AudioProcessor
 import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DefaultDataSource
 import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.exoplayer.DefaultRenderersFactory
@@ -26,9 +28,11 @@ import androidx.media3.session.MediaSessionService
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.henrywizzrd.zyx.android.MainActivity
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.LinkError
 import com.henrywizzrd.zyx.android.link.Links
+import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.ui.Kept
 import kotlinx.coroutines.CoroutineScope
@@ -47,14 +51,16 @@ class PlaybackService : MediaSessionService() {
     private var session: MediaSession? = null
     private var again: String? = null // the song already tried a second time with a new link
     private var radio: Job? = null
+    private var radioFor: String? = null
 
     override fun onCreate() {
         super.onCreate()
         val http = DefaultHttpDataSource.Factory().setConnectTimeoutMs(15_000).setReadTimeoutMs(15_000).setAllowCrossProtocolRedirects(true)
         // The queue holds song ids. The link is looked up when the player opens the song, on the player's loading thread
-        val source = ResolvingDataSource.Factory(http) { spec ->
+        val source = ResolvingDataSource.Factory(DefaultDataSource.Factory(this, http)) { spec ->
             if (spec.uri.scheme != SCHEME) return@Factory spec
             val id = spec.uri.lastPathSegment ?: throw IOException("No song id")
+            Downloads.file(id)?.let { return@Factory spec.withUri(Uri.fromFile(it)) }
             val url = try {
                 runBlocking { Links.get(id) }
             } catch (e: InterruptedException) {
@@ -80,7 +86,7 @@ class PlaybackService : MediaSessionService() {
         player.trackSelectionParameters = player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
         val watch = Watch(player)
         player.addListener(watch)
-        refill = watch::refill
+        refill = { radioFor = null; watch.refill() }
         Fx.player = player
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         session = MediaSession.Builder(this, player).setSessionActivity(open).setCallback(Fill).build()
@@ -113,15 +119,45 @@ class PlaybackService : MediaSessionService() {
     }
 
     private inner class Watch(private val player: ExoPlayer) : Player.Listener {
+        private var counted = false // this play is in the history
+
+        private fun count() {
+            val item = player.currentMediaItem ?: return
+            if (counted) return
+            counted = true
+            Library.heard(songOf(item))
+        }
+
+        override fun onIsPlayingChanged(isPlaying: Boolean) {
+            if (isPlaying) count() else Library.keepPlace(player.currentPosition)
+        }
+
+        override fun onPositionDiscontinuity(oldPosition: Player.PositionInfo, newPosition: Player.PositionInfo, reason: Int) {
+            val id = oldPosition.mediaItem?.mediaId ?: return
+            if (reason == Player.DISCONTINUITY_REASON_AUTO_TRANSITION || oldPosition.mediaItemIndex != newPosition.mediaItemIndex) Library.listened(id, oldPosition.positionMs / 1000)
+        }
+
+        override fun onTimelineChanged(timeline: Timeline, reason: Int) {
+            if (reason == Player.TIMELINE_CHANGE_REASON_PLAYLIST_CHANGED) keep()
+        }
+
+        private fun keep() {
+            if (player.mediaItemCount == 0) return
+            Library.keepQueue((0 until player.mediaItemCount).map { songOf(player.getMediaItemAt(it)) }, player.currentMediaItemIndex, player.currentPosition.coerceAtLeast(0))
+        }
+
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
+            counted = false
             val id = mediaItem?.mediaId ?: return
             AppLog.add("music", "song $id, reason $reason · play/PlaybackService.kt")
-            Kept.heard(songOf(mediaItem))
+            if (player.isPlaying) count()
+            if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED) keep()
             if (Fx.sleepAtEnd && reason == Player.MEDIA_ITEM_TRANSITION_REASON_SEEK) Fx.wake() // moved on by hand
             refill()
         }
 
         fun refill() {
+            if (player.playbackState == Player.STATE_IDLE) return // a queue brought back: nothing is asked for yet
             val id = player.currentMediaItem?.mediaId ?: return
             if (player.currentMediaItemIndex >= player.mediaItemCount - 1 && Kept.autoplay) addRadio(id) else ahead()
         }
@@ -133,13 +169,20 @@ class PlaybackService : MediaSessionService() {
         override fun onPlaybackStateChanged(state: Int) {
             if (state == Player.STATE_READY) {
                 again = null
-                ahead()
+                refill()
             }
         }
 
         override fun onPlayerError(error: PlaybackException) {
             val id = player.currentMediaItem?.mediaId ?: return
             AppLog.add("music", "song $id failed: ${error.errorCodeName} ${error.cause?.message?.take(300)} · play/PlaybackService.kt")
+            if (!Net.online && Downloads.file(id) == null) {
+                // no network: on with the next song that is on the phone
+                val next = (player.currentMediaItemIndex + 1 until player.mediaItemCount).firstOrNull { Downloads.file(player.getMediaItemAt(it).mediaId) != null } ?: return
+                player.seekTo(next, 0L)
+                player.prepare()
+                return
+            }
             Links.forget(id)
             val no = refusal(error)
             if (no != null) {
@@ -158,11 +201,14 @@ class PlaybackService : MediaSessionService() {
         private fun ahead() {
             if (player.playbackState != Player.STATE_READY) return // one song at a time while links are hard to get
             val next = player.nextMediaItemIndex
-            if (next != C.INDEX_UNSET) Links.ahead(player.getMediaItemAt(next).mediaId)
+            val id = if (next != C.INDEX_UNSET) player.getMediaItemAt(next).mediaId else return
+            if (!Downloads.has(id)) Links.ahead(id)
         }
 
         /** The last song of the queue: go on with songs like it. */
         private fun addRadio(id: String) {
+            if (radioFor == id || !Net.online) return
+            radioFor = id
             radio?.cancel()
             radio = scope.launch {
                 runCatching { Engine.upNext(id) }
@@ -174,7 +220,7 @@ class PlaybackService : MediaSessionService() {
                         AppLog.add("music", "radio: ${more.size} songs added · play/PlaybackService.kt")
                         ahead()
                     }
-                    .onFailure { AppLog.add("music", "radio failed: ${it.message?.take(200)} · play/PlaybackService.kt") }
+                    .onFailure { radioFor = null; AppLog.add("music", "radio failed: ${it.message?.take(200)} · play/PlaybackService.kt") }
             }
         }
     }

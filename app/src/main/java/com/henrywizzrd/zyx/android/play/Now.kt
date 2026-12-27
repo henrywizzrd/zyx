@@ -5,6 +5,7 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.net.Uri
 import android.os.Bundle
+import android.widget.Toast
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
@@ -24,9 +25,12 @@ import coil3.request.ImageRequest
 import coil3.request.SuccessResult
 import coil3.request.allowHardware
 import coil3.toBitmap
+import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.link.picture
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.ui.say
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -79,32 +83,64 @@ object Now {
     private var player: MediaController? = null
     private var early: (() -> Unit)? = null // asked before the player was there
     private var art: Job? = null
+    private var joining = false
 
     fun connect(context: Context) {
         app = context.applicationContext
-        if (player != null) return
+        if (player != null || joining) return
+        joining = true
         val token = SessionToken(app, ComponentName(app, PlaybackService::class.java))
-        val job = MediaController.Builder(app, token).buildAsync()
+        val job = MediaController.Builder(app, token).setListener(Gone).buildAsync()
         job.addListener({
             runCatching { job.get() }
                 .onSuccess {
-                    player = it
-                    it.addListener(Watch)
-                    line(it)
-                    read(it)
-                    early?.invoke()
-                    early = null
+                    scope.launch {
+                        bringBack(it)
+                        joining = false
+                        player = it
+                        it.addListener(Watch)
+                        line(it)
+                        read(it)
+                        early?.invoke()
+                        early = null
+                    }
                 }
-                .onFailure { e -> AppLog.add("music", "player not reachable: ${e.message} · play/Now.kt connect()") }
+                .onFailure { e -> joining = false; AppLog.add("error", "player not reachable: ${e.message} · play/Now.kt connect()") }
         }, app.mainExecutor)
     }
 
-    fun play(list: List<Song>, at: Int) {
-        val p = player
-        if (p == null) {
-            early = { play(list, at) }
-            return
+    /** The songs of last time, paused where they were; no link is asked for until play is pressed. */
+    private suspend fun bringBack(to: MediaController) {
+        if (to.mediaItemCount > 0) return
+        val last = Library.lastQueue() ?: return
+        if (to.mediaItemCount == 0) to.setMediaItems(last.songs.map(::itemOf), last.index, last.at)
+    }
+
+    /** The system ended the player while the app was away: it is started again when it is needed. */
+    private object Gone : MediaController.Listener {
+        override fun onDisconnected(controller: MediaController) {
+            if (player !== controller) return
+            player = null
+            playing = false
+            loading = false
+            AppLog.add("music", "player ended by the system · play/Now.kt onDisconnected()")
         }
+    }
+
+    fun keepPlace() {
+        player?.let { if (it.mediaItemCount > 0) Library.keepPlace(it.currentPosition) }
+    }
+
+    fun play(list: List<Song>, at: Int) {
+        if (Net.online) return start(list, at)
+        // no network: the songs that are on the phone, from the one asked for on
+        val can = list.filter { Downloads.has(it.id) }
+        val from = list.drop(at).firstOrNull { Downloads.has(it.id) }?.let(can::indexOf) ?: 0
+        if (can.isEmpty()) Toast.makeText(app, say("Không có mạng. Chỉ phát được bài đã tải", "You're offline. Only downloaded songs can play"), Toast.LENGTH_SHORT).show()
+        else start(can, from)
+    }
+
+    private fun start(list: List<Song>, at: Int) = with { p ->
         side = 1
         failed = false
         shuffle = false
@@ -114,13 +150,18 @@ object Now {
         p.play()
     }
 
-    fun toggle() = with { if (it.playWhenReady && it.playbackState != Player.STATE_IDLE) it.pause() else { if (it.playbackState == Player.STATE_IDLE) it.prepare(); it.play() } }
-    fun next() = with { side = 1; it.seekToNextMediaItem(); it.play() }
+    private fun start(p: MediaController) {
+        if (p.playbackState == Player.STATE_IDLE) p.prepare() // after a failure, or a queue brought back
+        p.play()
+    }
+
+    fun toggle() = with { if (it.playWhenReady && it.playbackState != Player.STATE_IDLE) it.pause() else start(it) }
+    fun next() = with { side = 1; it.seekToNextMediaItem(); start(it) }
 
     /** Back to the start of the song; within its first 3 seconds, to the song before. */
     fun previous() = with {
         if (it.currentPosition > 3000 || !it.hasPreviousMediaItem()) it.seekTo(0) else { side = -1; it.seekToPreviousMediaItem() }
-        it.play()
+        start(it)
     }
 
     fun seek(part: Float) = with { it.seekTo((part * lengthMs).toLong()) }
@@ -144,11 +185,12 @@ object Now {
         }
     }
 
-    fun jump(at: Int) = with { side = if (at < index) -1 else 1; it.seekTo(at, 0L); it.play() }
+    fun jump(at: Int) = with { side = if (at < index) -1 else 1; it.seekTo(at, 0L); start(it) }
     fun remove(at: Int) = with { it.removeMediaItem(at) }
     fun move(from: Int, to: Int) = with { if (from != to) it.moveMediaItem(from, to) }
     fun playNext(song: Song) = with { if (it.mediaItemCount == 0) play(listOf(song), 0) else it.addMediaItem(it.currentMediaItemIndex + 1, itemOf(song)) }
     fun addLast(song: Song) = with { if (it.mediaItemCount == 0) play(listOf(song), 0) else it.addMediaItem(itemOf(song)) }
+    fun addAll(songs: List<Song>) = with { if (it.mediaItemCount == 0) play(songs, 0) else it.addMediaItems(songs.map(::itemOf)) }
     fun turnRepeat() = with {
         it.repeatMode = when (repeat) {
             Repeat.Off -> Player.REPEAT_MODE_ALL
@@ -164,8 +206,11 @@ object Now {
     /** Milliseconds into the song. Asked for by whoever draws the time; nothing is redrawn because of it otherwise. */
     fun atMs(): Long = player?.currentPosition?.coerceAtLeast(0) ?: 0L
 
-    private inline fun with(work: (MediaController) -> Unit) {
-        player?.let(work)
+    private fun with(work: (MediaController) -> Unit) {
+        val p = player
+        if (p != null) return work(p)
+        early = { player?.let(work) }
+        if (::app.isInitialized) connect(app)
     }
 
     private object Watch : Player.Listener {
@@ -211,20 +256,23 @@ object Now {
             return
         }
         art = scope.launch {
-            val small = bitmap(picture(thumb, 120), 48, false)
+            val small = bitmap(Downloads.picture(thumb, 120), 48, false)
             if (small != null) {
                 val soft = withContext(Dispatchers.Default) { soften(small) }
                 haze = soft.first.asImageBitmap()
                 tone = Color(soft.second)
             }
-            cover = bitmap(picture(thumb, 1000), 1000, true)?.asImageBitmap()
+            cover = bitmap(Downloads.picture(thumb, 1000), 1000, true)?.asImageBitmap()
         }
     }
 
-    private suspend fun bitmap(url: String, px: Int, hardware: Boolean): Bitmap? {
-        val ask = ImageRequest.Builder(app).data(url).size(px).allowHardware(hardware).build()
+    private suspend fun bitmap(from: Any, px: Int, hardware: Boolean): Bitmap? {
+        val ask = ImageRequest.Builder(app).data(from).size(px).allowHardware(hardware).build()
         return (SingletonImageLoader.get(app).execute(ask) as? SuccessResult)?.image?.toBitmap()
     }
+
+    /** A cover as soft patches of its colours, for behind a page. */
+    suspend fun soft(thumb: String): ImageBitmap? = bitmap(Downloads.picture(thumb, 120), 48, false)?.let { small -> withContext(Dispatchers.Default) { soften(small).first.asImageBitmap() } }
 
     /** 32 x 32 points, blurred three times and darkened once; stretched over the screen this costs one picture. */
     private fun soften(from: Bitmap): Pair<Bitmap, Int> {

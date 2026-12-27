@@ -35,6 +35,7 @@ class Stutter(private val activity: Activity) {
 
     private fun flush(now: Long) {
         for ((name, c) in counts) {
+            if (c.worst > 1_000_000_000L) AppLog.add("freeze", "$name: the screen stood still for ${c.worst / 1_000_000} ms · log/Stutter.kt")
             if (c.late > 0) AppLog.add("frames", "$name: ${c.late} of ${c.frames} frames late, worst ${c.worst / 1_000_000} ms · log/Stutter.kt")
             totalFrames += c.frames
             totalLate += c.late

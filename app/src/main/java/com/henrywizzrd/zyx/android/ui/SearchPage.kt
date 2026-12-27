@@ -54,10 +54,12 @@ import coil3.request.ImageRequest
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Found
 import com.henrywizzrd.zyx.android.link.Hot
+import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.link.Typing
-import com.henrywizzrd.zyx.android.link.picture
 import com.henrywizzrd.zyx.android.log.AppLog
+import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.play.Downloads
 import com.henrywizzrd.zyx.android.play.Now
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
@@ -192,8 +194,8 @@ fun SearchPage() {
                         hot.isEmpty() -> item("none", "note") { Note(say("Chưa có bảng nhạc hot", "No chart yet")) { s.hot = null; s.turn++ } }
                         else -> rows("h", hot, true) { list, i -> Now.play(list, i) }
                     }
-                } else if (Kept.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }
-                else rows("r", Kept.recent, true) { list, i -> Now.play(list, i) }
+                } else if (Library.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }
+                else rows("r", Library.recent, true) { list, i -> Now.play(list, i) }
             }
         }
     }
@@ -218,7 +220,7 @@ private fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType 
 fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val px = with(LocalDensity.current) { size.roundToPx() }
-    val ask = remember(url, px) { url?.let { ImageRequest.Builder(context).data(picture(it, if (px <= 226) 226 else 544)).size(px).build() } }
+    val ask = remember(url, px, Net.online) { url?.let { ImageRequest.Builder(context).data(Downloads.picture(it, if (px <= 226) 226 else 544)).size(px).build() } }
     Box(modifier.size(size).clip(RoundedCornerShape(round)).background(LocalColors.current.wait)) {
         if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
     }
@@ -232,7 +234,10 @@ fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
         Cover(song.thumb, 54.dp, 13.dp)
         Column(Modifier.weight(1f)) {
             Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.accent else c.text, weight = FontWeight.SemiBold)
-            Words(song.artist, 13.5.sp, color = c.soft)
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                DownloadMark(song.id)
+                Words(song.artist, 13.5.sp, color = c.soft)
+            }
         }
         Box(Modifier.size(44.dp).tap(say("Thêm về bài này", "More about this song")) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 20.dp, c.soft) }
     }

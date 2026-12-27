@@ -2,57 +2,40 @@ package com.henrywizzrd.zyx.android.ui
 
 import android.content.Context
 import android.content.SharedPreferences
-import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import com.henrywizzrd.zyx.android.link.Song
-import com.henrywizzrd.zyx.android.link.songOf
-import com.henrywizzrd.zyx.android.link.songsOf
 import com.henrywizzrd.zyx.android.play.PlaybackService
 import org.json.JSONArray
 
-@Immutable
-data class Heard(val song: Song, val at: Long)
-
-/** The few things this first build remembers on the phone. */
+/** The choices this app remembers. Songs, playlists and history are keep/Library.kt's. */
 object Kept {
     private lateinit var store: SharedPreferences
-    var recent by mutableStateOf<List<Song>>(emptyList()); private set
     var searched by mutableStateOf<List<String>>(emptyList()); private set
-
-    var liked by mutableStateOf<List<Song>>(emptyList()); private set
-    var history by mutableStateOf<List<Heard>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
 
     /** The player's look: "classic" or "minimal". */
     var look by mutableStateOf("classic"); private set
 
+    /** Library: how it is laid out ("covers2", "covers3", "columns", "list"), by name or in the listener's own order. */
+    var layout by mutableStateOf("covers2"); private set
+    var byName by mutableStateOf(false); private set
+    var order by mutableStateOf<List<String>>(emptyList()); private set
+    var onlyDownloaded by mutableStateOf(false); private set
+
+    /** Counts and problem logs for the developer (log/Report.kt); no names, no songs one listens to in the counts. */
+    var report by mutableStateOf(true); private set
+
     fun open(context: Context) {
         store = context.getSharedPreferences("kept", Context.MODE_PRIVATE)
-        recent = runCatching { songsOf(JSONArray(store.getString("recent", "[]"))) }.getOrDefault(emptyList())
-        liked = runCatching { songsOf(JSONArray(store.getString("liked", "[]"))) }.getOrDefault(emptyList())
-        history = runCatching {
-            JSONArray(store.getString("history", "[]")).let { a -> (0 until a.length()).mapNotNull { i -> a.getJSONObject(i).let { o -> songOf(o)?.let { Heard(it, o.getLong("at")) } } } }
-        }.getOrDefault(emptyList())
         autoplay = store.getBoolean("autoplay", true)
         look = store.getString("look", null) ?: "classic"
-        searched = runCatching { JSONArray(store.getString("searched", "[]")).let { a -> List(a.length()) { a.getString(it) } } }.getOrDefault(emptyList())
-    }
-
-    fun heard(song: Song) {
-        recent = (listOf(song) + recent.filter { it.id != song.id }).take(100)
-        history = (listOf(Heard(song, System.currentTimeMillis())) + history).take(50)
-        store.edit()
-            .putString("recent", JSONArray(recent.map { it.json() }).toString())
-            .putString("history", JSONArray(history.map { it.song.json().put("at", it.at) }).toString())
-            .apply()
-    }
-
-    fun likes(song: Song) = liked.any { it.id == song.id }
-    fun toggleLike(song: Song) {
-        liked = if (likes(song)) liked.filter { it.id != song.id } else listOf(song) + liked
-        store.edit().putString("liked", JSONArray(liked.map { it.json() }).toString()).apply()
+        layout = store.getString("layout", null) ?: "covers2"
+        byName = store.getBoolean("byName", false)
+        order = words(store.getString("order", null))
+        onlyDownloaded = store.getBoolean("onlyDownloaded", false)
+        report = store.getBoolean("report", true)
+        searched = words(store.getString("searched", null))
     }
 
     fun switchAutoplay(on: Boolean) {
@@ -66,10 +49,41 @@ object Kept {
         store.edit().putString("look", id).apply()
     }
 
-    fun searchedFor(text: String) = words((listOf(text) + searched.filter { !it.equals(text, true) }).take(12))
-    fun forget(text: String) = words(searched - text)
+    fun chooseLayout(id: String) {
+        layout = id
+        store.edit().putString("layout", id).apply()
+    }
 
-    private fun words(list: List<String>) {
+    fun sortByName(on: Boolean) {
+        byName = on
+        store.edit().putBoolean("byName", on).apply()
+    }
+
+    fun reorder(keys: List<String>) {
+        order = keys
+        store.edit().putString("order", JSONArray(keys).toString()).apply()
+    }
+
+    fun showDownloaded(on: Boolean) {
+        onlyDownloaded = on
+        store.edit().putBoolean("onlyDownloaded", on).apply()
+    }
+
+    fun switchReport(on: Boolean) {
+        report = on
+        store.edit().putBoolean("report", on).apply()
+    }
+
+    /** How the songs of a list are shown: "own", "new", "old" or "az"; null until chosen. */
+    fun sortOf(list: String): String? = store.getString("sort:$list", null)
+    fun sort(list: String, by: String) = store.edit().putString("sort:$list", by).apply()
+
+    fun searchedFor(text: String) = keepWords((listOf(text) + searched.filter { !it.equals(text, true) }).take(12))
+    fun forget(text: String) = keepWords(searched - text)
+
+    private fun words(json: String?): List<String> = runCatching { JSONArray(json ?: "[]").let { a -> List(a.length()) { a.getString(it) } } }.getOrDefault(emptyList())
+
+    private fun keepWords(list: List<String>) {
         searched = list
         store.edit().putString("searched", JSONArray(list).toString()).apply()
     }

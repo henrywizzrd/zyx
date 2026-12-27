@@ -50,6 +50,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.play.Fx
+import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.play.Now
 import com.henrywizzrd.zyx.android.play.Repeat
 import kotlinx.coroutines.launch
@@ -215,8 +216,8 @@ fun MinimalPlayer() = BoxWithConstraints(Modifier.fillMaxSize()) {
     Box(Modifier.offset(y = volTop.dp).padding(horizontal = SIDE.dp)) { Loudness(pal.ink, pal.track, pal.ink, knob = true) }
     Row(Modifier.offset(y = iconsTop.dp).padding(horizontal = (SIDE - 12).dp).fillMaxWidth(), Arrangement.SpaceBetween, Alignment.CenterVertically) {
         Press(if (full) say("Trở lại ảnh bìa", "Back to the cover") else say("Lời bài hát", "Lyrics"), { if (!none) open(!full) }) { Icon(Glyphs.lyrics, 24.dp, if (none) pal.track else if (full) pal.ink else pal.soft) }
-        val liked = Kept.likes(song)
-        Press(if (liked) say("Bỏ thích", "Unlike") else say("Thích", "Like"), { Kept.toggleLike(song) }) { Icon(if (liked) Glyphs.heartFull else Glyphs.heart, 25.dp, pal.ink) }
+        val liked = Library.likes(song)
+        Press(if (liked) say("Bỏ thích", "Unlike") else say("Thích", "Like"), { Library.toggleLike(song) }) { Icon(if (liked) Glyphs.heartFull else Glyphs.heart, 25.dp, pal.ink) }
         Press(say("Chế độ âm thanh", "Audio mode"), { openSound() }) {
             Icon(Glyphs.headphones, 24.dp, pal.ink)
             if (Fx.on || Fx.sleepAt > 0 || Fx.sleepAtEnd) Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 3.dp).size(4.dp).background(pal.ink, CircleShape))
