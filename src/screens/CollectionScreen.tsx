@@ -268,7 +268,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const local = page.source === 'local';
   const missing = useMemo(() => (page.source === 'local' ? (getMissing(page.id)?.songs.length ?? 0) : 0), [page, dbv]); // eslint-disable-line react-hooks/exhaustive-deps
   // pages with no picture of their own: a colour and an icon
-  const tint: [string, string] | null = page.source === 'liked' || page.source === 'downloads' ? (isMinimal() ? [skinMode.look.tonal, skinMode.look.tonal] : page.source === 'liked' ? ['#5B3CC4', '#8E6CF0'] : ['#1F7A5C', '#3FA883']) : null;
+  const tint: [string, string] | null = page.source === 'liked' || page.source === 'downloads' ? (isMinimal() ? [skinMode.look.tonal, skinMode.look.tonal] : page.source === 'liked' ? (isPaper() ? ['#A24F4F', '#CF8E81'] : ['#5B3CC4', '#8E6CF0']) : ['#1F7A5C', '#3FA883']) : null;
   const tintIcon = page.source === 'downloads' ? 'arrow-down' : 'heart';
   const yt = page.source === 'yt';
   const isAlbum = yt && page.kind === 'album';

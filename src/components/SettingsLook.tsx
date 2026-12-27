@@ -15,7 +15,7 @@ import { Chevron, Row } from './SettingsUI';
 import { isCode } from '../theme/skin';
 import { WinBar, WinFill } from './codeui/Win';
 import { Tap } from './Tap';
-import { APP_ICONS, SEASONAL_ICONS, WORD_PREVIEWS, appIconsAvailable, currentAppIcon, parseWordIcon } from '../data/appIcons';
+import { APP_ICONS, PAPER_ICONS, PARTNER_ICONS, SEASONAL_ICONS, WORD_PREVIEWS, appIconsAvailable, currentAppIcon, parseWordIcon } from '../data/appIcons';
 import { useNavStack } from '../nav/Nav';
 
 type ThemeT = ReturnType<typeof useTheme>['theme'];
@@ -74,7 +74,7 @@ function useIconNow(dark: boolean) {
   const id = React.useMemo(() => currentAppIcon(), [stack]); // eslint-disable-line react-hooks/exhaustive-deps
   const word = WORD_PREVIEWS[id ?? 'ZxalTeal'];
   if (word) return { src: dark ? word.dark : word.light, label: parseWordIcon(id)?.color ?? 'Teal' };
-  const other = [...APP_ICONS, ...SEASONAL_ICONS].find((i) => i.id === id);
+  const other = [...APP_ICONS, ...SEASONAL_ICONS, ...PAPER_ICONS, ...PARTNER_ICONS].find((i) => i.id === id);
   return { src: other?.preview ?? WORD_PREVIEWS.ZxalTeal.light, label: other?.label ?? 'Teal' };
 }
 

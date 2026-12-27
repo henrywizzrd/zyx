@@ -517,6 +517,22 @@
               "foregroundImage": "./assets/app-icons/zxal-christmas-android-fg.png",
               "backgroundColor": "#C61D47"
             }
+          },
+          {
+            "name": "PaperSea",
+            "ios": "./assets/app-icons/paper-sea.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/paper-sea-android-fg.png",
+              "backgroundColor": "#4F7796"
+            }
+          },
+          {
+            "name": "PaperForest",
+            "ios": "./assets/app-icons/paper-forest.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/paper-forest-android-fg.png",
+              "backgroundColor": "#2A6A5A"
+            }
           }
         ]
       ],

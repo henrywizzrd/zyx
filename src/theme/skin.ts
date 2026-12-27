@@ -25,7 +25,8 @@ export const isCode = () => skinMode.id === 'code';
 export const isMinimal = () => skinMode.id === 'minimal';
 // Coloured boxes in Minimal. likedBox: Liked Songs and Downloaded, everywhere else their own colour with a white icon.
 // mono: a person's or a cover's own colour as the grey of the same lightness
-export const greyTile = (bg: string, fg = '#FFFFFF'): [string, string] => (isMinimal() ? [skinMode.look.tonal, skinMode.dark ? '#FFFFFF' : '#111111'] : [bg, fg]);
+export const greyTile = (bg: string, fg = '#FFFFFF'): [string, string] => (isMinimal() ? [skinMode.look.tonal, skinMode.dark ? '#FFFFFF' : '#111111'] : isPaper() && (!bg || bg === '#5B3CC4') ? ['#EBCDC2', '#A24F4F'] : [bg, fg]);
+// (Paper: Liked Songs is a dark red heart on pink paper, as in the mock; an empty bg means Liked Songs too)
 export const mono = <T extends string | undefined>(c: T): T | string => {
   if (!c || !isMinimal() || !/^#[0-9a-f]{6}/i.test(c)) return c;
   const l = Math.round(parseInt(c.slice(1, 3), 16) * 0.299 + parseInt(c.slice(3, 5), 16) * 0.587 + parseInt(c.slice(5, 7), 16) * 0.114).toString(16).padStart(2, '0');

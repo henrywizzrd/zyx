@@ -93,6 +93,20 @@ export const PARTNER_ICONS: AppIcon[] = [
   { id: 'PartnerRain', label: 'Rainy glass', by: 'z4nex', preview: require('../../assets/app-icons/previews/z4nex-rain.png') },
 ];
 
+// Paper icons (28/12): the two scenes of the Paper theme, the sea and the forest, drawn with the app's own paper sheets.
+// Native too: they are in builds after 711 only, so an older build does not show what it cannot set
+export const PAPER_ICONS: AppIcon[] = [
+  { id: 'PaperSea', label: 'Sea', labelKey: 'appIcon.sea', preview: require('../../assets/app-icons/previews/paper-sea.png') },
+  { id: 'PaperForest', label: 'Forest', labelKey: 'appIcon.forest', preview: require('../../assets/app-icons/previews/paper-forest.png') },
+];
+export function paperIconsIn(): boolean {
+  try {
+    return Number((require('expo-application') as typeof import('expo-application')).nativeBuildVersion ?? 0) > 711;
+  } catch {
+    return false;
+  }
+}
+
 type NativeIcons = {
   supportsAlternateIcons: boolean;
   getAppIconName(): string | null;

@@ -7,7 +7,7 @@ import { useOffline } from '../data/net';
 import { downloadedCount, isDownloaded, setOnlyDownloaded, useDownloads, useOnlyDownloaded } from '../data/downloads';
 import { keptHasDownloads } from '../data/keptCollections';
 import { getLikedTracks, getPlaylistTracks } from '../data/db';
-import { Alert, PixelRatio, Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { Alert, AppState, PixelRatio, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { Image } from '../components/kit/Img';
 import { LibraryViewBody } from '../components/LibraryView';
 import { Piece, type PopLook } from '../components/kit/Popup';
@@ -60,6 +60,7 @@ import { POP_ACCENTS, popEdge, popMode, popRow, popThumb } from '../theme/pop';
 import { PopButton, PopCard, PopInput } from '../components/PopKit';
 import { CreateRoomPopup } from '../components/CreateRoomPopup';
 import { currentAccount } from '../data/auth';
+import { log } from '../data/applog';
 import { ProfileHeroCard } from '../components/kit/ProfileHeroCard';
 import { openMyQr, scanQr } from '../components/QrSheet';
 import { CenterMenu } from '../components/CenterMenu';
@@ -133,7 +134,8 @@ function CoverBox({ item, size, radius }: { item: Entry; size: number; radius: n
   const icon: keyof typeof Ionicons.glyphMap = liked ? 'heart' : onPhone ? 'arrow-down' : item.kind === 'album' ? 'disc' : item.kind === 'artist' ? 'person' : 'musical-notes';
   return (
     <View style={[{ width: size, height: size, borderRadius: r, backgroundColor: liked || onPhone ? greyTile(liked ? '#5B3CC4' : DOWNLOADS_BG)[0] : theme.colors.surface, alignItems: 'center', justifyContent: 'center' }, popThumb(r)]}>
-      <Ionicons name={icon} size={Math.max(16, size * 0.38)} color={liked || onPhone ? greyTile('', 'rgba(255,255,255,0.85)')[1] : theme.colors.textSecondary} />
+      {liked && isPaper() ? <Ionicons name="heart" size={size * 0.7} color="#CF8E81" style={{ position: 'absolute' }} /> : null}
+      <Ionicons name={icon} size={Math.max(16, size * 0.38)} color={liked || onPhone ? greyTile(liked ? '' : DOWNLOADS_BG, 'rgba(255,255,255,0.85)')[1] : theme.colors.textSecondary} />
     </View>
   );
 }
@@ -240,10 +242,35 @@ export function LibraryScreen() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const played = useMemo(() => (isCode() && theme.library.layout === 'list' ? getLastPlayed() : null), [theme.style, theme.library.layout, libDbv]);
   const hoursMonth = useMemo(() => getHoursThisMonth(), [libDbv]);
+  // Asked once when the app opened, a failed answer left "–" until the next start (28/12): asked again when the app comes
+  // back, when the account changes, and a few seconds after an answer that did not come
+  const meId = currentAccount()?.id;
   useEffect(() => {
-    getMyFollowers(1).then((r) => setMyFollowers(r?.total ?? null)).catch(() => {});
-    getMyFollowingCount().then(setMyFollowing).catch(() => {});
-  }, []);
+    setMyFollowers(null);
+    setMyFollowing(null);
+    if (!meId) return;
+    let dead = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const ask = async (left: number) => {
+      clearTimeout(timer);
+      const [a, b] = await Promise.all([getMyFollowers(1).catch(() => null), getMyFollowingCount().catch(() => null)]);
+      if (dead) return;
+      if (a) setMyFollowers(a.total);
+      if (b != null) setMyFollowing(b);
+      if (a && b != null) return;
+      if (left > 0) timer = setTimeout(() => void ask(left - 1), 5000);
+      else log('ui', 'follower numbers did not load · src/screens/LibraryScreen.tsx');
+    };
+    void ask(3);
+    const sub = AppState.addEventListener('change', (st) => {
+      if (st === 'active') void ask(1);
+    });
+    return () => {
+      dead = true;
+      clearTimeout(timer);
+      sub.remove();
+    };
+  }, [meId]);
   const { track: nowTrack, isPlaying: nowPlaying } = usePlayerPick('track', 'isPlaying');
   const showListening = useShowListening();
   const myListening = showListening && nowPlaying && nowTrack.id !== 'none' ? nowTrack : null;
