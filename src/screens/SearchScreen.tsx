@@ -1,5 +1,6 @@
 import { CookieAvatar } from '../components/kit/Cookie';
-import { skinMode, isMat, matChip, greyTile, mono, CODE, isCode } from '../theme/skin';
+import { skinMode, isMat, matChip, greyTile, mono, CODE, isCode, isPaper } from '../theme/skin';
+import { HOME_TOP, PageScene, usePaperScale } from '../components/paper/Scene';
 import { MONO, WinFill } from '../components/codeui/Win';
 import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
@@ -695,11 +696,23 @@ export function SearchScreen() {
   const historyList = <SearchFocus history={history} onPick={(q) => runSearch(q)} onRemove={removeHistory} onClear={() => kvSet(HISTORY, [])} />;
   const showHistory = focused && !searching;
   const discovering = !searching && !showHistory;
+  // Paper (27/12): the picture stands over the search box while there is nothing being looked for; it is put away as soon
+  // as the box is used, so the results get the whole screen
+  const paper = isPaper() && winH >= winW;
+  const ps = usePaperScale();
+  const paperDy = pad.top + HEADER_GAP + 2 - HOME_TOP * ps;
+  const picRoom = Math.max(0, Math.round(262 * ps + paperDy - (pad.top + HEADER_GAP + HEADER_H) - 14));
+  const picOpen = useRShared(discovering ? 1 : 0);
+  useEffect(() => {
+    picOpen.value = withTiming(discovering ? 1 : 0, { duration: 260, easing: REasing.bezier(0.23, 1, 0.32, 1) });
+  }, [discovering]); // eslint-disable-line react-hooks/exhaustive-deps
+  const picStyle = useAnimatedStyle(() => ({ opacity: picOpen.value }));
+  const roomStyle = useAnimatedStyle(() => ({ height: picRoom * picOpen.value }));
   moreRef.current = () => {
     if (discovering && barOn) void disc.showMore();
   };
   // the tabs scrolled out of sight: they stand at the top of the screen instead (TabWords below the page)
-  const barAt = pad.top + HEADER_GAP + HEADER_H + 62 + (layout.kind === 'shelf' && layout.rail === 'side' ? shelfCard(winW, winH, false).h + 18 : 54);
+  const barAt = (paper ? picRoom : 0) + pad.top + HEADER_GAP + HEADER_H + 62 + (layout.kind === 'shelf' && layout.rail === 'side' ? shelfCard(winW, winH, false).h + 18 : 54);
   const barSt = useAnimatedStyle(() => {
     const on = searchY.value > barAt - pad.top;
     return { opacity: on ? 1 : 0, transform: [{ translateY: on ? 0 : -200 }] };
@@ -917,6 +930,7 @@ export function SearchScreen() {
 
   return (
     <View style={{ flex: 1 }}>
+    {paper ? <RAnimated.View pointerEvents="none" style={[StyleSheet.absoluteFill, picStyle]}><PageScene view="search" y={searchY} dy={paperDy} on={discovering} /></RAnimated.View> : null}
     <RAnimated.ScrollView
       ref={page}
       onScroll={dockScroll}
@@ -930,10 +944,11 @@ export function SearchScreen() {
       <RAnimated.View entering={rotEnter(0, 'up')} style={{ width: '100%', paddingHorizontal: H_PAD }}>
         {/* 08/12 header: Alex left, the title centred (it scrolls with the page here, the search box sits right under it) */}
         <View style={{ marginTop: pad.top + HEADER_GAP, height: HEADER_H, marginHorizontal: -H_PAD }}>
-          <TabHeader top={0} title={tr('search.title')} right={discovering ? <HeaderCircle icon={LAYOUT_ICON[layout.kind]} label={tr('search.layout')} onPress={() => push({ type: 'searchLayout' })} /> : <View />} />
+          <TabHeader top={0} pic={paper && discovering ? 'ink' : undefined} title={tr('search.title')} right={discovering ? <HeaderCircle pic icon={LAYOUT_ICON[layout.kind]} label={tr('search.layout')} onPress={() => push({ type: 'searchLayout' })} /> : <View />} />
         </View>
 
         {isCode() ? <View pointerEvents="none" style={{ position: 'absolute', left: 8, right: 8, top: pad.top + HEADER_GAP + HEADER_H + 4, bottom: 0 }}><WinFill on /></View> : null}
+        {paper ? <RAnimated.View style={roomStyle} /> : null}
         {searchBox}
 
         {/* chạm vào chỗ trống bên dưới ô tìm kiếm → thôi tìm (cất bàn phím, lịch sử thu lại) */}

@@ -4,7 +4,7 @@
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Text } from '../T';
-import { CODE, isCode } from '../../theme/skin';
+import { CODE, isCode, isPaper } from '../../theme/skin';
 import { useTheme } from '../../theme/ThemeProvider';
 import { Tap } from '../Tap';
 
@@ -26,7 +26,7 @@ export function SearchRail<T extends string>({ items, value, onChange }: { items
               numberOfLines={1}
               style={[
                 styles.label,
-                { width: h, left: (RAIL_W - h) / 2, top: h / 2 - 10, color: on ? (isCode() ? CODE.ink : text) : textSecondary, opacity: on ? 1 : 0.75 },
+                { width: h, left: (RAIL_W - h) / 2, top: h / 2 - 10, color: on ? (isCode() ? CODE.ink : isPaper() ? accent : text) : textSecondary, opacity: on ? 1 : 0.75 },
               ]}
             >
               {it.label}

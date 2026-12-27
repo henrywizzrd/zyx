@@ -5,7 +5,8 @@
 //    lines, the song playing, the host and the listener count); two columns upright, more columns sideways
 //  - nothing live: a short invitation and the button to open a room
 // Pull down to refresh. Colours come from the active theme; red is only the "live" mark.
-import { mono, skinMode, isCode } from '../theme/skin';
+import { mono, skinMode, isCode, isPaper } from '../theme/skin';
+import { HOME_TOP, HungSign, PageScene, usePaperScale } from '../components/paper/Scene';
 import { WinBar, WinFill } from '../components/codeui/Win';
 import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, RefreshControl, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
@@ -150,6 +151,21 @@ export function LiveTabScreen() {
     </Tap>
   );
 
+  const ps = usePaperScale();
+  const paperDy = pad.top + HEADER_GAP + 2 - HOME_TOP * ps;
+  if (LIVE_CLOSED && isPaper() && !landscape) {
+    // Paper (27/12, approved mock): the sign hangs in the picture, over the sea or before the waterfall
+    return (
+      <View style={{ flex: 1 }}>
+        <PageScene view="live" y={scrollY} dy={paperDy}><HungSign /></PageScene>
+        <View style={{ position: 'absolute', left: 34, right: 34, top: Math.min(474 * ps + paperDy, height - pad.bottom - pad.endPadding - 92) /* a short phone: still above the mini player */, alignItems: 'center' }}>
+          <Text style={{ color: text, fontSize: 21, fontWeight: '800', textAlign: 'center' }}>{t('live.closedTitle')}</Text>
+          <Text style={{ color: textSecondary, fontSize: 15, lineHeight: 22, textAlign: 'center', marginTop: 6 }}>{t('live.closedMsg')}</Text>
+        </View>
+        <TabHeader top={pad.top + HEADER_GAP} title={t('tab.live')} y={scrollY} pic="ink" />
+      </View>
+    );
+  }
   if (LIVE_CLOSED) {
     return (
       <View style={{ flex: 1 }}>

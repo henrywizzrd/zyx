@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 // it — once the list has scrolled a little, the content passing under the row is blurred and faded out towards the
 // status bar, so titles and cards never collide with Alex, the title, the avatar or the clock (HIG: scroll edge
 // effect instead of a solid bar).
-import { isCode, skinMode, solidChrome, toonSky } from '../theme/skin';
+import { PAPER, isCode, skinMode, solidChrome, toonSky } from '../theme/skin';
 import { usePerfFlags } from '../debug/perfFlags';
 import React from 'react';
 import { Image, Platform, StyleSheet, View } from 'react-native';
@@ -34,11 +34,11 @@ const EDGE_TAIL = 22; // how far below the row the fade runs out
 // The fade behind the row. y = the list's scroll offset; it appears over the first 24 pt of scrolling.
 // `top` = the row's top on screen. inRow: drawn inside the row (offsets cancel the row's position); otherwise it is
 // placed from the screen's top-left — Home uses that form so the fade sits UNDER its Song / Feed switch, not over it.
-export function ScrollEdge({ y, top, inRow }: { y: SharedValue<number>; top: number; inRow?: boolean }) {
+export function ScrollEdge({ y, top, inRow, pic }: { y: SharedValue<number>; top: number; inRow?: boolean; pic?: boolean }) {
   const { theme } = useTheme();
   const dark = theme.colors.glassTint === 'dark';
   // Paper: Home's picture is light, the page under it dark. The veil comes when the dark sheets reach the header
-  const late = inRow || skinMode.id !== 'paper' ? 0 : 150;
+  const late = (inRow && !pic) || skinMode.id !== 'paper' ? 0 : 150;
   const style = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, (y.value - late) / (late ? 60 : 24))) }));
   const perf = usePerfFlags();
   if (!perf.headerBlur) return null; // Lab fps hunt
@@ -79,17 +79,27 @@ function CodeEdge({ style, frame }: { style: object; frame: object }) {
   );
 }
 
-export function TabHeader({ top, title, right, center, y }: { top: number; title?: string; right?: React.ReactNode; center?: React.ReactNode; y?: SharedValue<number> }) {
+// pic (Paper): the title lies on the page's picture. 'ink' = on a light sky, 'light' = under water. It turns light once
+// the dark sheets have come up under it
+export function TabHeader({ top, title, right, center, y, pic }: { top: number; title?: string; right?: React.ReactNode; center?: React.ReactNode; y?: SharedValue<number>; pic?: 'ink' | 'light' }) {
   const { theme } = useTheme();
+  const ink = skinMode.id === 'paper' && pic === 'ink' ? PAPER[skinMode.look.scene ?? 'sea'].deepInk : null;
+  const up = useAnimatedStyle(() => ({ opacity: y ? Math.max(0, Math.min(1, 1 - (y.value - 120) / 40)) : 1 }));
+  const down = useAnimatedStyle(() => ({ opacity: y ? Math.max(0, Math.min(1, (y.value - 120) / 40)) : 0 }));
   return (
     <View pointerEvents="box-none" style={[styles.row, { top }]}>
-      {y && <ScrollEdge y={y} top={top} inRow />}
+      {y && <ScrollEdge y={y} top={top} inRow pic={!!pic} />}
       {/* the title is centred on the screen, whatever the widths of the two sides */}
       <View pointerEvents="box-none" style={styles.center}>
         {center ?? (isCode() ? (
           <View style={{ height: 42, borderRadius: 16, paddingHorizontal: 18, alignItems: 'center', justifyContent: 'center' }}>
             <GlassFill radius={16} />
             <Text numberOfLines={1} allowFontScaling={false} accessibilityRole="header" style={{ color: theme.colors.text, fontSize: 17, fontWeight: '600' }}>{title}</Text>
+          </View>
+        ) : ink ? (
+          <View>
+            <Animated.View style={up}><Text numberOfLines={1} allowFontScaling={false} accessibilityRole="header" style={[styles.title, { color: ink }]}>{title}</Text></Animated.View>
+            <Animated.View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={[StyleSheet.absoluteFill, down]}><Text numberOfLines={1} allowFontScaling={false} style={[styles.title, { color: theme.colors.text }]}>{title}</Text></Animated.View>
           </View>
         ) : (
           <Text numberOfLines={1} allowFontScaling={false} accessibilityRole="header" style={[styles.title, { color: popMode.on ? popMode.ink : theme.colors.text }]}>
@@ -112,14 +122,15 @@ const styles = StyleSheet.create({
 });
 
 // A round glass button for the right side of the header (Library's filter, Live's options)
-export function HeaderCircle({ icon, label, onPress, active }: { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; onPress: () => void; active?: boolean }) {
+export function HeaderCircle({ icon, label, onPress, active, pic }: { pic?: boolean; icon: React.ComponentProps<typeof Ionicons>['name']; label: string; onPress: () => void; active?: boolean }) {
   const { theme } = useTheme();
   const dark = theme.colors.glassTint === 'dark';
   const r = isCode() ? 15 : 22;
+  const paper = pic && skinMode.id === 'paper' ? PAPER[skinMode.look.scene ?? 'sea'] : null; // a round of cream paper on the picture
   return (
-    <Tap kind="button" radius={r} haptic="select" onPress={onPress} hitSlop={6} accessibilityLabel={label} style={[circle.btn, { borderRadius: r }, glassShadow(0.6, !dark)]}>
-      <GlassFill radius={r} solid={0.5} slab dock={!isCode()} />
-      <Ionicons name={icon} size={21} color={active ? theme.colors.accentText : theme.colors.text} />
+    <Tap kind="button" radius={r} haptic="select" onPress={onPress} hitSlop={6} accessibilityLabel={label} style={[circle.btn, { borderRadius: r }, paper ? { backgroundColor: paper.card, boxShadow: '0px 3px 6px rgba(0,0,0,0.4)' } : glassShadow(0.6, !dark)]}>
+      {paper ? null : <GlassFill radius={r} solid={0.5} slab dock={!isCode()} />}
+      <Ionicons name={icon} size={21} color={paper ? paper.ink : active ? theme.colors.accentText : theme.colors.text} />
     </Tap>
   );
 }

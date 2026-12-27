@@ -226,7 +226,8 @@ const styles = StyleSheet.create({
 });
 
 // Back button + big title for pages opened from Settings (Theme Studio, Dock)
-export function PageHeader({ title, right }: { title: string; right?: React.ReactNode }) {
+// ink, paper: over the Paper style's picture (dark letters, a round of cream paper)
+export function PageHeader({ title, right, ink, paper }: { title: string; right?: React.ReactNode; ink?: string; paper?: string }) {
   const { theme } = useTheme();
   const { useNav } = require('../nav/Nav') as typeof import('../nav/Nav');
   const { useAnimatedBack } = require('../nav/SwipeBack') as typeof import('../nav/SwipeBack');
@@ -244,13 +245,13 @@ export function PageHeader({ title, right }: { title: string; right?: React.Reac
         hitSlop={10}
         style={[
           { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: isCode() ? 14 : pop ? 12 : 21, borderCurve: 'continuous' },
-          pop ? glassShadow(0.75) : { overflow: 'hidden' },
+          pop ? glassShadow(0.75) : paper ? { backgroundColor: paper, boxShadow: '0px 3px 6px rgba(0,0,0,0.4)' } : { overflow: 'hidden' },
         ]}
       >
-        {pop ? <GlassFill radius={12} /> : <FrostFill radius={isCode() ? 14 : 21} />}
-        <Ionicons name="chevron-back" size={24} color={theme.colors.text} />
+        {pop ? <GlassFill radius={12} /> : paper ? null : <FrostFill radius={isCode() ? 14 : 21} />}
+        <Ionicons name="chevron-back" size={24} color={ink ?? theme.colors.text} />
       </Tap>
-      <Text numberOfLines={1} style={[{ flex: 1, color: theme.colors.text, fontSize: 26, fontWeight: '600' }, df]}>{title}</Text>
+      <Text numberOfLines={1} style={[{ flex: 1, color: ink ?? theme.colors.text, fontSize: 26, fontWeight: '600' }, df]}>{title}</Text>
       {right}
     </View>
   );

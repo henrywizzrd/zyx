@@ -2,7 +2,9 @@ import { getMissing } from '../data/importMissing';
 import { ToonFill } from '../components/kit/ToonTile';
 import { SnowLayer } from '../components/kit/ToonSnow';
 import { TOON_PLAIN, useToonFace } from '../theme/toonCover';
-import { skinMode, isMinimal, CODE, isCode } from '../theme/skin';
+import { PAPER, skinMode, isMinimal, CODE, isCode, isPaper } from '../theme/skin';
+import { HOME_TOP, HungCover, PageScene, usePaperScale } from '../components/paper/Scene';
+import { ScrollEdge } from '../components/TabHeader';
 import { WinFill } from '../components/codeui/Win';
 import { BAND, BAND_END, BAND_TOP, Playing, TopPath } from '../components/codeui/TopPath';
 import { DotMark } from '../components/kit/DotMark';
@@ -406,6 +408,10 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   // landscape keep their own layouts.
   const lux = !popMode.on && !landscape;
   const coverSide = Math.min(Math.round(width * 0.56), 240);
+  // Paper (27/12, approved mock): the cover hangs in a cream frame in the page's picture
+  const paper = lux && isPaper() ? PAPER[skinMode.look.scene ?? 'sea'] : null;
+  const ps = usePaperScale();
+  const paperDy = pad.top + 6 - HOME_TOP * ps;
   const heroH = Math.min(Math.round(width * 1.05), 480);
   const { scrollY, onScroll } = useStretchScroll(); // ảnh bìa giãn ra khi kéo quá đầu trang
   useDockCollapse(scrollY); // dock Apple Music: cuộn xuống thì thu dock
@@ -416,7 +422,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const infoBlock = (
     <>
       {/* Tên, nghệ sĩ, loại • năm: nằm đè lên phần ảnh đã tan vào nền */}
-      <View style={{ alignItems: 'center', marginTop: landscape ? 14 : lux ? 24 : -96, paddingHorizontal: 8 }}>
+      <View style={{ alignItems: 'center', marginTop: landscape ? 14 : paper ? 0 : lux ? 24 : -96, paddingHorizontal: 8 }}>
         <Text numberOfLines={2} style={[styles.title, { color: text }, lux && { fontWeight: '600', letterSpacing: -0.3 }]}>{info.title}</Text>
         {!!info.owner && (
           <Tap kind="button" radius={12} onPress={openOwner} disabled={!info.owner.id} style={styles.owner}>
@@ -449,8 +455,8 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const allGlass = theme.glass.material === 'all' && theme.style === 'glass' && !skinMode.id; // Glass for all: the field is glass too
   const plainEdge = { borderWidth: 1, borderColor: textSecondary + '66' };
   // Material: a second-rank button is tonal (no outline); a chip is outlined until it is on, then tonal with a tick
-  const tonal = toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 14 } : flat ? { backgroundColor: skinMode.look.tonal, borderRadius: 17 } : mat ? { backgroundColor: skinMode.look.tonal, borderRadius: 26 } : plainEdge;
-  const chipSkin = (on: boolean) => (toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: on ? CODE.mint : CODE.blockEdge } : flat ? { backgroundColor: on ? skinMode.look.tonal : 'transparent' } : mat ? (on ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 } : { borderWidth: 1, borderColor: theme.colors.border, borderRadius: 10 }) : plainEdge);
+  const tonal = toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 14 } : paper ? { backgroundColor: paper.dock, boxShadow: PAPER_BTN } : flat ? { backgroundColor: skinMode.look.tonal, borderRadius: 17 } : mat ? { backgroundColor: skinMode.look.tonal, borderRadius: 26 } : plainEdge;
+  const chipSkin = (on: boolean) => (toon ? {} : isCode() ? { backgroundColor: CODE.block, borderWidth: 1, borderColor: on ? CODE.mint : CODE.blockEdge } : paper ? { backgroundColor: paper.dock, boxShadow: PAPER_BTN } : flat ? { backgroundColor: on ? skinMode.look.tonal : 'transparent' } : mat ? (on ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 } : { borderWidth: 1, borderColor: theme.colors.border, borderRadius: 10 }) : plainEdge);
   const chip = { height: 36, paddingHorizontal: 14, borderRadius: 18, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' } as const;
   const code = isCode();
   const luxPlay = (
@@ -475,7 +481,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const luxTools = (
       // 20/12 (Tyson's mock): a search field on the left, then A–Z and Download as round icon buttons
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: toon ? 10 : code ? 5 : 8, marginTop: toon ? 26 : code ? 9 : 12, marginBottom: toon ? 18 : code ? 6 : 12 }}>
-        <View style={[styles.find, toon && { height: 46, paddingTop: 6 }, allGlass || toon ? null : code ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 12 } : flat ? { backgroundColor: skinMode.look.dn, borderRadius: 13 } : mat ? { backgroundColor: skinMode.look.tonal } : plainEdge]}>
+        <View style={[styles.find, toon && { height: 46, paddingTop: 6 }, allGlass || toon ? null : code ? { backgroundColor: CODE.field, borderWidth: 1, borderColor: CODE.blockEdge, borderRadius: 12 } : paper ? { backgroundColor: 'rgba(0,0,0,0.2)', boxShadow: skinMode.look.dnShadow } : flat ? { backgroundColor: skinMode.look.dn, borderRadius: 13 } : mat ? { backgroundColor: skinMode.look.tonal } : plainEdge]}>
           {toon ? <ToonFill radius={18} snow={0.55} edge={4} /> : null}
           {allGlass && <GlassFill radius={20} solid={0.5} slab />}
           <Ionicons name="search" size={17} color={textSecondary} />
@@ -630,7 +636,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
     </View>
   ) : (
     <View>
-      {lux ? (
+      {paper ? <View style={{ height: 368 * ps + paperDy }} /> : lux ? (
         <View style={{ marginHorizontal: -(pad.left + 16), paddingTop: pad.top + 64, alignItems: 'center' }}>
           {/* the cover's own colours, blurred and faded, glowing behind it */}
           {/* it starts far above the page so pulling the list down past the top never shows its upper edge (10/12) */}
@@ -685,19 +691,19 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       )}
       <View style={{ position: 'absolute', left: -(pad.left + 16), right: -(pad.left + 16), top: 0, height: pad.top + 60 }} pointerEvents="box-none">
         <View style={[styles.topBar, { top: pad.top + 6, left: pad.left + 16, right: pad.right + 16 }]}>
-          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
+          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, paper && { backgroundColor: paper.card, boxShadow: '0px 3px 6px rgba(0,0,0,0.4)' }]}>
             {(p) => (
               <>
-                {toon ? <ToonFill radius={21} snow={0} edge={4} /> : <FrostFill radius={TOP_R} dark={!flat} wash={0.22} />}
-                <Ionicons name="chevron-back" size={24} color={toon || flat ? text : '#FFFFFF'} />
+                {toon ? <ToonFill radius={21} snow={0} edge={4} /> : paper ? null : <FrostFill radius={TOP_R} dark={!flat} wash={0.22} />}
+                <Ionicons name="chevron-back" size={24} color={paper ? paper.ink : toon || flat ? text : '#FFFFFF'} />
               </>
             )}
           </Tap>
-          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
+          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, paper && { backgroundColor: paper.card, boxShadow: '0px 3px 6px rgba(0,0,0,0.4)' }]}>
             {(p) => (
               <>
-                {toon ? <ToonFill radius={21} snow={0} edge={4} /> : <FrostFill radius={TOP_R} dark={!flat} wash={0.22} />}
-                <Ionicons name="ellipsis-horizontal" size={22} color={toon || flat ? text : '#FFFFFF'} />
+                {toon ? <ToonFill radius={21} snow={0} edge={4} /> : paper ? null : <FrostFill radius={TOP_R} dark={!flat} wash={0.22} />}
+                <Ionicons name="ellipsis-horizontal" size={22} color={paper ? paper.ink : toon || flat ? text : '#FFFFFF'} />
               </>
             )}
           </Tap>
@@ -709,6 +715,16 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       {statusBlock}
     </View>
   );
+
+  const paperPic = paper ? (
+    <PageScene view="list" y={scrollY} dy={paperDy} page>
+      <HungCover>
+        {info.thumb ? <SmartImage url={info.thumb} size={Math.round(170 * ps * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : tint ? (
+          <LinearGradient colors={tint} style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={tintIcon} size={Math.round(78 * ps)} color="rgba(255,255,255,0.9)" /></LinearGradient>
+        ) : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name="musical-notes" size={Math.round(70 * ps)} color={paper.light} /></View>}
+      </HungCover>
+    </PageScene>
+  ) : null;
 
   const Footer = code ? (
     <View style={BAND_END}>
@@ -831,6 +847,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
     const trackOf = new Map(items.map((it) => [it.id, it.row.id]));
     return (
       <View style={StyleSheet.absoluteFill}>
+        {paperPic}
         <ReorderableScrollView bounces scrollYOut={scrollY} contentContainerStyle={{ paddingHorizontal: pad.left + 16, paddingBottom: pad.bottom + pad.endPadding }}>
           {Header}
           <Reorderable
@@ -853,13 +870,14 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           />
           {Footer}
         </ReorderableScrollView>
-        {code ? pathBar : null}
+        {code ? pathBar : paper ? <ScrollEdge y={scrollY} top={pad.top - 40} /> : null}
       </View>
     );
   }
 
   return (
     <View style={StyleSheet.absoluteFill}>
+      {paperPic}
       <GlassScroll y={scrollY}>
       <Animated.FlatList showsVerticalScrollIndicator={false}
         data={entered ? rows : rows.slice(0, landscape ? 6 : 5)}
@@ -879,7 +897,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       </GlassScroll>
       {/* Dot / Material: no glass up here, so the title used to scroll into the clock and the battery. A fixed strip
           of the page colour under the status bar, fading out below it */}
-      {code ? pathBar : !!skinMode.id && <LinearGradient pointerEvents="none" colors={[theme.colors.bg, theme.colors.bg, theme.colors.bg + '00']} locations={[0, 0.7, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 20 }} />}
+      {code ? pathBar : paper ? <ScrollEdge y={scrollY} top={pad.top - 40} /> : !!skinMode.id && <LinearGradient pointerEvents="none" colors={[theme.colors.bg, theme.colors.bg, theme.colors.bg + '00']} locations={[0, 0.7, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 20 }} />}
     </View>
   );
 }
@@ -887,6 +905,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 // With windowed rows the limit is no longer about mounted rows but about the per-swap work on the UI thread while
 // dragging (slot maths over the whole list), which stays small up to a few thousand songs
 const REORDER_MAX = 2000;
+const PAPER_BTN = '0px 1px 1px rgba(0,0,0,0.3), 0px 6px 10px rgba(0,0,0,0.4), inset 0px 1px 0px rgba(255,255,255,0.2)';
 
 type Handlers = React.MutableRefObject<{ play: (r: Row) => void; menu: (r: Row) => void; like: (r: Row) => void }>;
 
@@ -923,7 +942,7 @@ const SongRow = React.memo(function SongRow({
       {showThumb &&
         (item.thumb ? (
           // SmartImage: with no network it falls back to the cover saved beside a downloaded song
-          <SmartImage url={item.thumb} size={144} style={[styles.thumb, { backgroundColor: colors.surface }, popThumb()]} />
+          <SmartImage url={item.thumb} size={144} style={[styles.thumb, { backgroundColor: colors.surface }, popThumb(), isPaper() && { borderWidth: 2.5, borderColor: PAPER[skinMode.look.scene ?? 'sea'].rim }]} />
         ) : (
           <View style={[styles.thumb, { backgroundColor: colors.surface }, popThumb()]} />
         ))}

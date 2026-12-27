@@ -1,4 +1,6 @@
-import { skinMode, mono, isCode } from '../theme/skin';
+import { PAPER, skinMode, mono, isCode, isPaper } from '../theme/skin';
+import { HOME_TOP, PageScene, usePaperScale } from '../components/paper/Scene';
+import { PaperTone } from '../components/paper/Card';
 import { useEntered } from '../nav/SwipeBack';
 import { SplitPane } from '../components/SplitPane';
 import { IS_LAB } from '../data/variant';
@@ -239,7 +241,14 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </Group>
   );
 
-  const title = asPage ? (
+  // Paper (27/12, approved mock): the page's name lies on the picture, the profile on the first sheet under it
+  const paper = isPaper() && !landscape ? PAPER[skinMode.look.scene ?? 'sea'] : null;
+  const ps = usePaperScale();
+  const paperDy = pad.top + 14 - HOME_TOP * ps;
+  const tone = (n: number, el: React.ReactNode) => (paper ? <PaperTone.Provider value={n}>{el}</PaperTone.Provider> : el);
+  const title = paper ? (
+    <View style={{ height: 240 * ps + paperDy - pad.top - 4 }}>{asPage ? <PageHeader title={t('settings.title')} ink={paper.deepInk} paper={paper.card} /> : <Text style={[styles.title, { color: paper.deepInk }, df]}>{t('settings.title')}</Text>}</View>
+  ) : asPage ? (
     <>
       <PageHeader title={t('settings.title')} />
       <View style={{ height: 14 }} />
@@ -279,6 +288,8 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   }
 
   return (
+    <View style={{ flex: 1 }}>
+    {paper ? <PageScene view="search" y={scrollY} dy={paperDy} page={asPage} /> : null}
     <GlassScroll y={scrollY}>
     <Animated.ScrollView
       showsVerticalScrollIndicator={false}
@@ -297,16 +308,17 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         {accountCard}
         {syncRow}
         {appearance}
-        {general}
+        {tone(1, general)}
         {/* below the first screen: built once the page has slid in, so it starts to move sooner (23/12) */}
-        {entered && widgets}
-        {entered && privacy}
-        {entered && updates}
-        {entered && more}
+        {entered && tone(2, widgets)}
+        {entered && tone(3, privacy)}
+        {entered && tone(1, updates)}
+        {entered && tone(2, more)}
         {entered && last}
       </Animated.View>
     </Animated.ScrollView>
     </GlassScroll>
+    </View>
   );
 }
 

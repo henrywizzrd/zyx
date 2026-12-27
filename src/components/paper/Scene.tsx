@@ -2,6 +2,7 @@
 // over another. Every sheet is a finished picture with its own shadow (layers.ts, assets/paper), so nothing is drawn while
 // it moves: only transforms change, on the UI thread. The mock is 368 wide; everything here is in its numbers times s.
 //   HomeScene    the top of Home, and the sheets under it that the page goes on over
+//   PageScene    the same for Library, a playlist, Search, Settings and Live, each with its own picture (27/12)
 //   PaperGround  the still sheets behind every other page
 //   PaperLayers  the picture alone (HomeScene, PaperPlayer)
 //   Fish, Mark   the fish of the sea scene; the boat or the bird
@@ -14,8 +15,8 @@ import { useNavStack } from '../../nav/Nav';
 import { TabFadeCtx } from '../tabFade';
 import { useFxClock } from '../fxClock';
 import { useScreenSize } from '../ScreenSize';
-import { PAPER, type PaperScene } from '../../theme/skin';
-import { PAPER_IMG, PAPER_PAGES, type PaperLand, type PaperLayer } from './layers';
+import { PAPER, skinMode, type PaperScene } from '../../theme/skin';
+import { PAPER_IMG, PAPER_LANDS, PAPER_PAGES, PAPER_VIEWS, type PaperLand, type PaperLayer, type PaperView } from './layers';
 
 export const PAPER_W = 368;
 export const HOME_TOP = 52; // where the mock's header row starts
@@ -68,7 +69,7 @@ function Water({ l, s, t }: { l: PaperLayer; s: number; t: Clock }) {
 
 const FW = 112;
 const FH = 72;
-export function Fish({ kind, x, y, k, s, t, p }: { kind: 'a' | 'b'; x: number; y: number; k: number; s: number; t: Clock; p: number }) {
+export function Fish({ kind, x, y, k, s, t, p }: { kind: string; x: number; y: number; k: number; s: number; t: Clock; p: number }) {
   const w = FW * k * s;
   const h = FH * k * s;
   const swim = useAnimatedStyle(() => ({ transform: [{ translateX: Math.sin(t.value * 0.8 + p) * 12 * s }, { translateY: Math.sin(t.value * 1.15 + p * 1.7) * 2.5 * s }] }));
@@ -83,25 +84,38 @@ export function Fish({ kind, x, y, k, s, t, p }: { kind: 'a' | 'b'; x: number; y
   );
 }
 
+// a fish of the picture itself (Library): it goes up with its sheet when the page scrolls
+function Drift({ l, s, dy, t, y }: { l: PaperLayer; s: number; dy: number; t: Clock; y?: SharedValue<number> }) {
+  const st = useAnimatedStyle(() => {
+    const sc = y ? y.value : 0;
+    return { transform: [{ translateY: dy + Math.max(0, -sc) + Math.max(0, sc) * (1 - l.z) * 0.32 }] };
+  });
+  return (
+    <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, st]}>
+      <Fish kind={l.fish!} x={l.x!} y={l.y!} k={l.k!} s={s} t={t} p={l.p} />
+    </Animated.View>
+  );
+}
+
 // children: what hangs in the picture (the player's cover), at its place between the sheets
-export function PaperLayers({ scene, page, s, dy, t, y, lift, children }: { scene: PaperScene; page: 'home' | 'play'; s: number; dy: number; t: Clock; y?: SharedValue<number>; lift?: SharedValue<number>; children?: React.ReactNode }) {
+export function PaperLayers({ scene, page, s, dy, t, y, lift, children }: { scene: PaperScene; page: PaperView; s: number; dy: number; t: Clock; y?: SharedValue<number>; lift?: SharedValue<number>; children?: React.ReactNode }) {
   const c = PAPER[scene];
-  const all = PAPER_PAGES[scene][page].layers;
+  const { layers: all, tall: high } = PAPER_VIEWS[scene][page];
   const roll = useAnimatedStyle(() => ({ transform: [{ translateY: y ? -Math.max(0, y.value) : 0 }] }));
-  const tall = (page === 'home' ? 296 : 470) * s + Math.max(0, dy) + 400;
+  const tall = high * s + Math.max(0, dy) + 400;
   return (
     <>
       <Animated.View pointerEvents="box-none" style={[{ position: 'absolute', left: 0, right: 0, top: 0, height: tall }, roll]}>
         <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: -900, bottom: 0, backgroundColor: c.mat }} />
         <View pointerEvents="box-none" style={{ position: 'absolute', left: 14, right: 14, top: 14, bottom: 0, borderTopLeftRadius: 38, borderTopRightRadius: 38, overflow: 'hidden', backgroundColor: c.sky }}>
           <View pointerEvents="box-none" style={{ position: 'absolute', left: -14, top: -14, right: -14, bottom: 0 }}>
-            {all.map((l, i) => (l.page ? null : l.cover ? <React.Fragment key={i}>{children}</React.Fragment> : <View key={i} pointerEvents="none" style={StyleSheet.absoluteFill}><Sheet l={l} s={s} dy={dy} t={t} y={y} lift={lift} /></View>))}
+            {all.map((l, i) => (l.page ? null : l.cover ? <React.Fragment key="cover">{children}</React.Fragment> : l.fish ? <Drift key={`fish${i}`} l={l} s={s} dy={dy} t={t} y={y} /> : <View key={l.f} pointerEvents="none" style={StyleSheet.absoluteFill}><Sheet l={l} s={s} dy={dy} t={t} y={y} lift={lift} /></View>))}
           </View>
           <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderTopLeftRadius: 38, borderTopRightRadius: 38, boxShadow: 'inset 0px 10px 14px -4px rgba(0,0,0,0.42), inset 8px 0px 12px -6px rgba(0,0,0,0.3), inset -5px 0px 9px -5px rgba(0,0,0,0.2)' }]} />
         </View>
       </Animated.View>
       <View pointerEvents="none" style={StyleSheet.absoluteFill}>
-        {all.map((l, i) => (l.page ? <Sheet key={i} l={l} s={s} dy={dy} t={t} y={y} lift={lift} /> : null))}
+        {all.map((l, i) => (l.page ? <Sheet key={l.f} l={l} s={s} dy={dy} t={t} y={y} lift={lift} /> : null))}
       </View>
     </>
   );
@@ -150,6 +164,79 @@ export const usePaperScale = () => {
   return Math.min(width, height) / PAPER_W;
 };
 
+// The phone's clock lies on the cream frame: dark letters, until the dark sheets come up under it
+function DarkClock({ y, until, page }: { y: SharedValue<number>; until: number; page?: boolean }) {
+  const fade = useContext(TabFadeCtx);
+  const under = useNavStack().length > 0; // a page lies over the tab
+  const [dark, setDark] = useState(false);
+  useAnimatedReaction(
+    () => y.value < until && (!fade || fade.value > 0.5),
+    (v, was) => {
+      if (v !== was) scheduleOnRN(setDark, v);
+    }
+  );
+  return dark && (page || !under) ? <StatusBar barStyle="dark-content" /> : null;
+}
+
+// The picture of another page and the sheets below it. dy: how far the page's header row stands under the mock's.
+// page: it is a page of the stack, not a tab. on: false while the picture is put away (Search while you type)
+export function PageScene({ view, y, dy, page, on = true, children }: { view: Exclude<PaperView, 'home' | 'play' | 'feed'>; y: SharedValue<number>; dy: number; page?: boolean; on?: boolean; children?: React.ReactNode }) {
+  const scene = skinMode.look.scene ?? 'sea';
+  const s = usePaperScale();
+  const { height: H } = useScreenSize();
+  const t = usePaperClock(on);
+  const { tops, tall } = PAPER_VIEWS[scene][view];
+  const lands = PAPER_LANDS[scene];
+  const away = tall * s + dy + 40;
+  const hide = useAnimatedStyle(() => ({ opacity: y.value > away ? 0 : 1 }));
+  return (
+    <View pointerEvents="none" style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: lands[tops.length - 1].c }]}>
+      {on && !(view === 'lib' && scene === 'sea') ? <DarkClock y={y} until={tall * s - 110} page={page} /> : null}
+      <Animated.View style={[StyleSheet.absoluteFill, hide]}>
+        <PaperLayers scene={scene} page={view} s={s} dy={dy} t={t} y={y}>{children ? <Hung t={t} y={y} s={s} dy={dy} swing={view === 'live'}>{children}</Hung> : null}</PaperLayers>
+      </Animated.View>
+      {tops.map((v, i) => (
+        <Land key={i} l={lands[i]} s={s} top={v * s + dy} below={i + 1 < tops.length ? (tops[i + 1] - v + 120) * s : H * 1.6} t={t} y={y} />
+      ))}
+    </View>
+  );
+}
+
+// What hangs between the sheets: a playlist's cover (it sways) or Live's sign (it swings from its ropes)
+function Hung({ t, y, s, dy, swing, children }: { t: Clock; y: SharedValue<number>; s: number; dy: number; swing: boolean; children: React.ReactNode }) {
+  const st = useAnimatedStyle(() => ({
+    transform: [
+      { translateX: swing ? 0 : Math.sin(t.value * 0.8 + 1) * 3 * s },
+      { translateY: dy + Math.max(0, -y.value) + Math.max(0, y.value) * 0.16 + (swing ? 0 : Math.sin(t.value * 1.15 + 1.7) * 3 * s) },
+      { rotate: swing ? `${Math.sin(t.value * 0.9) * 1.6}deg` : '0deg' },
+    ],
+  }));
+  return <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { transformOrigin: '50% 0%' }, st]}>{children}</Animated.View>;
+}
+
+// A picture in a cream frame, hung in the page's own (a playlist)
+export function HungCover({ children }: { children: React.ReactNode }) {
+  const s = usePaperScale();
+  const c = PAPER[skinMode.look.scene ?? 'sea'];
+  return (
+    <View style={{ position: 'absolute', left: 89 * s, top: 70 * s, width: 190 * s, height: 190 * s, padding: 11 * s, borderRadius: 3 * s, backgroundColor: c.card, boxShadow: '0px 1px 1px rgba(0,0,0,0.3), 0px 9px 16px rgba(0,0,0,0.45)' }}>
+      <View style={{ flex: 1, overflow: 'hidden', backgroundColor: c.land[1] }}>
+        {children}
+        <View style={[StyleSheet.absoluteFill, { boxShadow: 'inset 0px 5px 9px rgba(0,0,0,0.5), inset 3px 0px 6px rgba(0,0,0,0.3)' }]} />
+      </View>
+    </View>
+  );
+}
+export function HungSign() {
+  const s = usePaperScale();
+  return (
+    <>
+      {[104, 260].map((x) => <View key={x} style={{ position: 'absolute', left: x * s, top: -700, width: 4 * s, height: 700 - 118 * s, backgroundColor: '#6b4a2c' }} />)}
+      <Image source={pic('sign')} fadeDuration={0} style={{ position: 'absolute', left: 54 * s, top: -120 * s, width: 260 * s, height: 449.6 * s }} />
+    </>
+  );
+}
+
 // y: Home's scroll. rowTop: where the page's header row starts. sections: false on the Feed, which has none
 export function HomeScene({ scene, y, rowTop, sections, on }: { scene: PaperScene; y: SharedValue<number>; rowTop: number; sections: boolean; on: boolean }) {
   const s = usePaperScale();
@@ -157,28 +244,20 @@ export function HomeScene({ scene, y, rowTop, sections, on }: { scene: PaperScen
   const t = usePaperClock(on);
   const dy = rowTop - HOME_TOP * s;
   const rows = useSyncExternalStore(watch, () => sorted);
-  const lands = PAPER_PAGES[scene].home.lands;
+  const lands = sections ? PAPER_PAGES[scene].home.lands : PAPER_LANDS[scene];
+  const view: PaperView = sections ? 'home' : 'feed'; // the Feed has a lighthouse and paper boats, or birds with letters
+  const plain = PAPER_VIEWS[scene][view].tops;
   const body = HOME_BODY * s + dy;
-  const tops = lands.map((l, i) => (i === 0 ? l.y * s + dy : sections ? (rows[i] !== undefined ? body + rows[i] - 27 * s : -1) : l.y * s + dy));
+  const tops = lands.map((l, i) => (i === 0 ? l.y * s + dy : sections ? (rows[i] !== undefined ? body + rows[i] - 27 * s : -1) : plain[i] * s + dy));
   const shown = tops.map((v, i) => ({ v, i })).filter((x) => x.v >= 0);
   const last = lands[shown[shown.length - 1].i];
   const away = body + 40; // the picture is off the screen: not drawn any more
   const hide = useAnimatedStyle(() => ({ opacity: y.value > away ? 0 : 1 }));
-  // the phone's clock lies on the cream frame: dark letters, until the dark sheets come up under it
-  const fade = useContext(TabFadeCtx);
-  const top = useNavStack().length === 0;
-  const [dark, setDark] = useState(false);
-  useAnimatedReaction(
-    () => y.value < 170 && (!fade || fade.value > 0.5),
-    (v, was) => {
-      if (v !== was) scheduleOnRN(setDark, v);
-    }
-  );
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: last.c }]}>
-      {dark && top ? <StatusBar barStyle="dark-content" /> : null}
+      <DarkClock y={y} until={170} />
       <Animated.View style={[StyleSheet.absoluteFill, hide]}>
-        <PaperLayers scene={scene} page="home" s={s} dy={dy} t={t} y={y} />
+        <PaperLayers scene={scene} page={view} s={s} dy={dy} t={t} y={y} />
       </Animated.View>
       {shown.map(({ v, i }, n) => {
         const next = shown[n + 1];
@@ -209,7 +288,7 @@ function Swim({ y, children }: { y: SharedValue<number>; children: React.ReactNo
 export const PaperGround = React.memo(function PaperGround({ scene }: { scene: PaperScene }) {
   const { width: W, height: H } = useScreenSize();
   const s = Math.max(W / PAPER_W, 1);
-  const L = PAPER_PAGES[scene].home.lands;
+  const L = PAPER_LANDS[scene];
   const at: [number, number][] = [[1, 0.13], [3, 0.42], [5, 0.72]];
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: L[0].c }]}>

@@ -3,7 +3,7 @@
 // screen with their last-24-hours posts in the Loop layout (header fades to blur, bottom fades out), with Profile and
 // close buttons. The first tile writes a new post.
 import { FrostFill } from '../kit/FrostFill';
-import { skinMode, mono, CODE, isCode } from '../../theme/skin';
+import { PAPER, skinMode, mono, CODE, isCode, isPaper } from '../../theme/skin';
 import { WinBar, WinFill } from '../codeui/Win';
 import React, { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
@@ -58,6 +58,7 @@ export const FollowRow = React.memo(function FollowRow() {
   const me = useProfile();
   const light = isLightBg(theme.colors.bg);
   const code = isCode();
+  const paper = isPaper() ? PAPER[skinMode.look.scene ?? 'sea'] : null;
   return (
     <View style={code ? { marginBottom: 6, marginHorizontal: -8 } : { marginBottom: 18 }}>
       {/* direction A (07/12): post from the top of the Feed — a glass "What's new?" field with a Post pill */}
@@ -71,8 +72,8 @@ export const FollowRow = React.memo(function FollowRow() {
             {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
           </View>
           <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 14, fontWeight: '600' }}>{t('feed.whatsNew')}</Text>
-          <View style={[styles.postPill, code ? { backgroundColor: accent, borderRadius: 12 } : toon ? { backgroundColor: accent, borderRadius: 11 } : light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
-            <Text style={{ color: code ? CODE.ink : toon ? '#FFFFFF' : text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
+          <View style={[styles.postPill, code ? { backgroundColor: accent, borderRadius: 12 } : isPaper() ? { backgroundColor: accent, borderRadius: 19, boxShadow: '0px 1px 1px rgba(0,0,0,0.3), 0px 3px 5px rgba(0,0,0,0.25)' } : toon ? { backgroundColor: accent, borderRadius: 11 } : light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
+            <Text style={{ color: code ? CODE.ink : isPaper() ? theme.colors.onAccent : toon ? '#FFFFFF' : text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
           </View>
         </Tap>
         <FeedOptionsButton size={50} />
@@ -109,8 +110,9 @@ export const FollowRow = React.memo(function FollowRow() {
               }}
               style={{ width: W, alignItems: 'center', gap: 6 }}
             >
-              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? (pop || code ? accent : '#E5484D') : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }]}>
-                <View style={[styles.inner, { backgroundColor: mono(p.user.color) }]}>
+              {/* Paper: a round picture in a rim of paper, the fresh ones in an amber ring */}
+              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? (pop || code || paper ? accent : '#E5484D') : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }, paper && { height: W, borderRadius: W / 2, borderWidth: 0 }]}>
+                <View style={[styles.inner, paper && { borderRadius: W / 2, borderWidth: 2.5, borderColor: paper.rim }, { backgroundColor: mono(p.user.color) }]}>
                   {p.user.avatar ? <Image source={{ uri: p.user.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{p.user.name.slice(0, 1).toUpperCase()}</Text>}
                 </View>
               </View>

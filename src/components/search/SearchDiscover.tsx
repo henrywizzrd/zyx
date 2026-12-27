@@ -16,7 +16,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { Extrapolation, FadeIn, interpolate, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, type SharedValue } from 'react-native-reanimated';
 import { useTheme } from '../../theme/ThemeProvider';
-import { skinMode } from '../../theme/skin';
+import { PAPER, isPaper, skinMode } from '../../theme/skin';
 import { useT } from '../../i18n';
 import { usePlayerPick } from '../../player/PlayerProvider';
 import { useSongMenu } from '../useSongMenu';
@@ -226,7 +226,7 @@ function SongRow({ d, item, n, compact }: { d: Discover; item: Item; n?: number;
   return (
     <Tap kind="row" radius={14} onPress={() => d.go(item)} onLongPress={d.long(item)} accessibilityLabel={item.title} style={[styles.row, { gap: 12, paddingVertical: compact ? 4 : 7 }, skinMode.id === 'material' && { backgroundColor: skinMode.look.up, borderRadius: 14, paddingHorizontal: 10, marginVertical: 1.5 }]}>
       {n != null && <Text numberOfLines={1} adjustsFontSizeToFit style={{ width: 26, textAlign: 'center', color: text, fontSize: 15, fontWeight: '600', fontVariant: ['tabular-nums'] }}>{n}</Text>}
-      <View style={[styles.rowCover, { width: c, height: c, borderRadius: compact ? 10 : 13, backgroundColor: theme.colors.skeleton }]}>{!!item.thumb && <Image source={{ uri: item.thumb }} style={StyleSheet.absoluteFill} />}</View>
+      <View style={[styles.rowCover, { width: c, height: c, borderRadius: compact ? 10 : 13, backgroundColor: theme.colors.skeleton }, isPaper() && { borderWidth: 2.5, borderColor: PAPER[skinMode.look.scene ?? 'sea'].rim }]}>{!!item.thumb && <Image source={{ uri: item.thumb }} style={StyleSheet.absoluteFill} />}</View>
       <View style={{ flex: 1, minWidth: 0 }}>
         <Text numberOfLines={1} style={{ color: text, fontSize: compact ? 14.5 : 15.5, fontWeight: '600' }}>{item.title}</Text>
         <Text numberOfLines={1} style={{ color: textSecondary, fontSize: compact ? 12.5 : 13.5, marginTop: 1 }}>{item.sub}</Text>
@@ -528,10 +528,11 @@ function HeroCard({ item, index, x, step, w, h, reduced, onPlay, onLong }: { ite
           )}
           <Text numberOfLines={2} style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700', lineHeight: 26 }}>{item.title}</Text>
           <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 14.5, marginTop: 2 }}>{item.sub}</Text>
-          <View style={[styles.play, MAT && { borderWidth: 0, borderRadius: 14, backgroundColor: theme.colors.accent }]} accessibilityLabel={t('col.play')}>
-            <Ionicons name={item.track ? 'play' : 'arrow-forward'} size={20} color={MAT ? theme.colors.onAccent : '#FFFFFF'} style={{ marginLeft: item.track ? 2 : 0 }} />
+          <View style={[styles.play, (MAT || isPaper()) && { borderWidth: 0, borderRadius: MAT ? 14 : 22, backgroundColor: theme.colors.accent }]} accessibilityLabel={t('col.play')}>
+            <Ionicons name={item.track ? 'play' : 'arrow-forward'} size={20} color={MAT || isPaper() ? theme.colors.onAccent : '#FFFFFF'} style={{ marginLeft: item.track ? 2 : 0 }} />
           </View>
         </View>
+        {isPaper() ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 28, borderCurve: 'continuous', borderWidth: 5, borderColor: PAPER[skinMode.look.scene ?? 'sea'].rim }]} /> : null}
       </Tap>
     </Animated.View>
   );

@@ -14,13 +14,18 @@ import { Piece, type PopLook } from '../components/kit/Popup';
 import { Text, TextInput } from '../components/T';
 import { holdPortrait, releasePortrait } from '../data/images';
 import RNMaskedView from '@react-native-masked-view/masked-view';
+// Paper: a button of the dock's paper; and the cards of the list take turns in the scene's four papers
+const PAPER_BTN = '0px 1px 1px rgba(0,0,0,0.3), 0px 6px 10px rgba(0,0,0,0.4), inset 0px 1px 0px rgba(255,255,255,0.2)';
+const TURN = [0, 1, 2, 3, 1, 0, 3, 2];
 const TILE_R = 16; // Home's playlist box corner (HomeScreen CHIP_R)
 const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 import { Ionicons, MaterialCommunityIcons, MaterialIcons } from '@expo/vector-icons';
 import { CodeProfile, KindButtons, LibCell, LibraryWindow, PathBar, whenPlayed, type CellInfo } from '../components/codeui/LibraryWins';
 import { isCode } from '../components/codeui/Win';
 import { getLastPlayed } from '../data/db';
-import { skinMode, isMinimal, greyTile, mono } from '../theme/skin';
+import { PAPER, skinMode, isMinimal, isPaper, greyTile, mono } from '../theme/skin';
+import { HOME_TOP, PageScene, usePaperScale } from '../components/paper/Scene';
+import { PaperTone } from '../components/paper/Card';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
@@ -567,6 +572,7 @@ export function LibraryScreen() {
       // redrawn every frame (suspected cause: Library was the last page dropping to 60 fps on a 16 Pro Max)
       // 19/12 (Tyson: "why aren't the Library playlists like the playlist cards on Home?"): the same tile as Home's
       // playlist boxes (HomeScreen MyPlaylists): a raised glass card, the cover, the name and the number of songs
+      const place = new Map(items.map((x, n) => [x.key, n])); // Paper: whose turn it is
       const tileShadow = glassShadow(0.8, theme.colors.glassTint !== 'dark');
       renderItem = (it) =>
         it.id === NEW_ID ? (
@@ -587,6 +593,7 @@ export function LibraryScreen() {
             )}
           </Tap>
         ) : (
+          <PaperTone.Provider value={TURN[(place.get(it.key) ?? 0) % 8]}>
           <Tap kind="card" radius={TILE_R} shadow="fill" onPress={() => open(it)} onLongPress={() => {}} delayLongPress={300} accessibilityLabel={titleOf(it)} style={[styles.tile, tileShadow]}>
             {toon ? (
               <ToonTile thumb={it.thumb} liked={it.kind === 'liked'} title={titleOf(it)} sub={shortSubOf(it)} cover={<CoverBox item={it} size={50} radius={TILE_R - 6} />} />
@@ -601,6 +608,7 @@ export function LibraryScreen() {
               </>
             )}
           </Tap>
+          </PaperTone.Provider>
         );
     } else if (pop) {
       // Pop (approved cards mockup 27/11): playlists as folder cards — a coloured tab on top, the cover in the corner,
@@ -814,6 +822,33 @@ export function LibraryScreen() {
   const COVER2_H = 150;
   // 20/12 (Tyson's approved mock, option A): the three kinds are round icon buttons, so the search field can be long
   // and always on show. The one that is picked is filled with the accent
+  // Paper (27/12, approved mock): the profile stands where the picture meets the first sheet, no cover photo
+  const paper = isPaper() && !landscape ? PAPER[skinMode.look.scene ?? 'sea'] : null;
+  const ps = usePaperScale();
+  const paperDy = pad.top + HEADER_GAP + 2 - HOME_TOP * ps;
+  const paperHead = paper ? (
+    <View style={{ marginTop: 200 * ps + paperDy, paddingHorizontal: H_PAD, flexDirection: 'row', height: 90 * ps }}>
+      <Tap kind="button" radius={46} onPress={() => setMeOpen(true)} accessibilityLabel={profile.name} style={{ width: 86 * ps, height: 86 * ps }}>
+        <View style={{ flex: 1, borderRadius: 43 * ps, borderWidth: avatarFrame ? 0 : 5 * ps, borderColor: paper.card, backgroundColor: profile.avatarColor, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
+          {profile.avatar ? <Image source={{ uri: profile.avatar }} resizeMode="cover" style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 34, fontWeight: '800' }}>{profile.name.slice(0, 1).toUpperCase()}</Text>}
+        </View>
+        <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 43 * ps, boxShadow: '0px 1px 1px rgba(0,0,0,0.3), 0px 6px 10px rgba(0,0,0,0.4)', zIndex: -1 }]} />
+        {avatarFrame && <View pointerEvents="none" style={StyleSheet.absoluteFill}><AvatarFrame id={avatarFrame} size={86 * ps} animated /></View>}
+      </Tap>
+      <View style={{ flex: 1, flexDirection: 'row', justifyContent: 'space-between', paddingLeft: 14, paddingTop: 44 * ps }}>
+        <Text style={{ color: text, fontSize: 14, lineHeight: 21 }}>
+          <Text style={{ fontSize: 16, fontWeight: '700' }}>{t('lib.paperHours', { n: String(hoursMonth) })}</Text>
+          {`\n${t('lib.paperMonth')}`}
+        </Text>
+        <Text style={{ color: text, fontSize: 14, lineHeight: 21, textAlign: 'right' }}>
+          <Text style={{ fontSize: 16, fontWeight: '700' }}>{myFollowers == null ? '–' : String(myFollowers)}</Text>
+          {` ${t('community.followers')}\n`}
+          <Text style={{ fontSize: 16, fontWeight: '700' }}>{myFollowing == null ? '–' : String(myFollowing)}</Text>
+          {` ${t('community.followingCount')}`}
+        </Text>
+      </View>
+    </View>
+  ) : null;
   const chip2 = (f: 'playlist' | 'album' | 'artist', label: string) => {
     const on = filter === f;
     const flat = isMinimal(); // no button around the icon; the picked one stands on a grey block
@@ -833,10 +868,10 @@ export function LibraryScreen() {
         }}
         accessibilityLabel={label}
         accessibilityState={{ selected: on }}
-        style={[styles.round2, { borderRadius: r }]}
+        style={[styles.round2, { borderRadius: r }, paper && { width: 46, height: 46, borderRadius: 17, borderCurve: 'continuous', backgroundColor: on ? theme.colors.accent : paper.dock, boxShadow: PAPER_BTN }]}
       >
-        {flat ? null : <GlassFill radius={r} solid={0.5} slab />}
-        {on && <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r }, onFill]} />}
+        {flat || paper ? null : <GlassFill radius={r} solid={0.5} slab />}
+        {on && !paper && <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r }, onFill]} />}
         {f === 'artist' ? <MaterialCommunityIcons name="account-music" size={21} color={fg} /> : <MaterialIcons name={f === 'playlist' ? 'queue-music' : 'library-music'} size={21} color={fg} />}
       </Tap>
     );
@@ -861,7 +896,7 @@ export function LibraryScreen() {
     </View>
   ) : (
     <>
-      <View style={{ paddingTop: pad.top + HEADER_GAP, paddingHorizontal: H_PAD }}>
+      {paperHead ?? <View style={{ paddingTop: pad.top + HEADER_GAP, paddingHorizontal: H_PAD }}>
         {/* the page title (the name) floats over this spot: TabHeader below */}
         <View style={{ height: HEADER_H }} />
         <View style={{ marginTop: skinMode.id === 'cartoon' ? 24 : 14 }}>
@@ -903,11 +938,11 @@ export function LibraryScreen() {
             ))}
           </View>
         </View>
-      </View>
+      </View>}
       <View style={{ paddingHorizontal: H_PAD, marginTop: skinMode.id === 'cartoon' ? 22 : 14, flexDirection: 'row', alignItems: 'center', gap: popMode.on ? 14 : 8, marginBottom: popMode.on ? 6 : 0 }}>
-        <View style={[styles.field2, { flex: 1, minWidth: 0, height: 40, borderRadius: isMinimal() ? 13 : 20, paddingRight: 4 }]}>
+        <View style={[styles.field2, { flex: 1, minWidth: 0, height: 40, borderRadius: isMinimal() ? 13 : 20, paddingRight: 4 }, paper && { height: 46, borderRadius: 23, backgroundColor: 'rgba(0,0,0,0.2)', boxShadow: skinMode.look.dnShadow }]}>
           {/* Dot: a field is pressed in, the round buttons beside it are raised */}
-          <GlassFill radius={isMinimal() ? 13 : 20} solid={0.5} slab sunk={skinMode.id === 'dot' || isMinimal()} />
+          {paper ? null : <GlassFill radius={isMinimal() ? 13 : 20} solid={0.5} slab sunk={skinMode.id === 'dot' || isMinimal()} />}
           <Ionicons name="search" size={17} color={textSecondary} />
           <TextInput
             value={query}
@@ -1096,6 +1131,7 @@ export function LibraryScreen() {
 
   return (
     <View style={{ flex: 1 }}>
+    {paper ? <PageScene view="lib" y={scrollY} dy={paperDy} /> : null}
     <GlassScroll y={scrollY}>
     <ReorderableScrollView bounces benchName="library" scrollYOut={scrollY} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
       {/* vừa xoay về dọc: trượt từ dưới lên vào chỗ (rotateEnter.ts) */}
@@ -1163,7 +1199,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TabHeader top={pad.top + HEADER_GAP} title={lib2 && isCode() ? `${profile.name}@zyx` : lib2 ? (profile.tag ? `${profile.name} #${profile.tag}` : profile.name) : t('tab.library')} y={scrollY} right={undefined} />
+    <TabHeader top={pad.top + HEADER_GAP} pic={paper ? (skinMode.look.scene === 'forest' ? 'ink' : 'light') : undefined} title={lib2 && isCode() ? `${profile.name}@zyx` : lib2 ? (profile.tag ? `${profile.name} #${profile.tag}` : profile.name) : t('tab.library')} y={scrollY} right={undefined} />
     </View>
   );
 }
