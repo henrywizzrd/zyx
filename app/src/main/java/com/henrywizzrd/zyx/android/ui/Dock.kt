@@ -69,7 +69,7 @@ import com.henrywizzrd.zyx.android.play.Now
 import kotlinx.coroutines.launch
 import kotlin.math.max
 
-enum class Tab { Home, Library, Settings, Search }
+enum class Tab { Home, Library, Live, Search }
 
 // Measures of ZYX Lab's dock (src/components/AppleDock.tsx, AM)
 private val SIDE = 20.dp
@@ -143,7 +143,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
         }
 
         // The bar
-        val tabs = remember { listOf(Tab.Home, Tab.Library, Tab.Settings) }
+        val tabs = remember { listOf(Tab.Home, Tab.Library, Tab.Live) }
         val cell = (barW - 8.dp) / tabs.size
         val cellPx = with(d) { cell.toPx() }
         val at = tabs.indexOf(tab)
@@ -253,14 +253,14 @@ private fun Modifier.floating(shape: androidx.compose.ui.graphics.Shape, c: Colo
 private fun glyphOf(t: Tab) = when (t) {
     Tab.Home -> Glyphs.home
     Tab.Library -> Glyphs.library
-    Tab.Settings -> Glyphs.settings
+    Tab.Live -> Glyphs.live
     Tab.Search -> Glyphs.search
 }
 
 fun nameOf(t: Tab) = when (t) {
     Tab.Home -> say("Trang chủ", "Home")
     Tab.Library -> say("Thư viện", "Library")
-    Tab.Settings -> say("Cài đặt", "Settings")
+    Tab.Live -> "Live"
     Tab.Search -> say("Tìm kiếm", "Search")
 }
 

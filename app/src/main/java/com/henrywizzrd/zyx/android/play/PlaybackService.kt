@@ -125,7 +125,7 @@ class PlaybackService : MediaSessionService() {
             val item = player.currentMediaItem ?: return
             if (counted) return
             counted = true
-            Library.heard(songOf(item))
+            if (!Kept.paused) Library.heard(songOf(item))
         }
 
         override fun onIsPlayingChanged(isPlaying: Boolean) {

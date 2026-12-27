@@ -116,7 +116,7 @@ fun AccountPanel(close: () -> Unit) {
         }
 
         Column(Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
-            Line(say("Quốc gia", "Country"), Locale.Builder().setRegion(Kept.country).build().displayCountry) { openCountries() }
+            Line(say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
             if (me != null) {
                 Line(say("Tên hiển thị và tag", "Name and tag"), "") { openNames() }
                 Line(
@@ -130,7 +130,7 @@ fun AccountPanel(close: () -> Unit) {
                     },
                 ) { Account.bring(true) }
             }
-            Line(nameOf(Tab.Settings), "") { close(); Tabs.go(Tab.Settings) }
+            Line(say("Cài đặt", "Settings"), "") { close(); Pages.open(Place("settings")) }
         }
         val got = Account.brought
         if (me != null && got != null && Account.bringing == Bringing.Done) Words(
@@ -228,7 +228,7 @@ private fun openStreak() = Popup.open {
 fun openCountries() = Popup.open { close ->
     val c = LocalColors.current
     var find by remember { mutableStateOf("") }
-    val all = remember { Locale.getISOCountries().map { it to Locale.Builder().setRegion(it).build().displayCountry }.sortedWith(compareBy(java.text.Collator.getInstance()) { it.second }) }
+    val all = remember { Locale.getISOCountries().map { it to countryName(it) }.sortedWith(compareBy(java.text.Collator.getInstance()) { it.second }) }
     val shown = remember(find) { all.filter { find.isBlank() || it.second.contains(find.trim(), true) || it.first.equals(find.trim(), true) } }
     Column(Modifier.padding(horizontal = 16.dp)) {
         Title(say("Bạn nghe nhạc ở đâu?", "Where are you listening?"))

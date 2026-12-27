@@ -36,8 +36,10 @@ val Dark = Colors(true, Color(0xFF0C0D0F), Color(0xFF1A1B1F), Color(0xFF222328),
 val Light = Colors(false, Color(0xFFF4F4F6), Color(0xFFFFFFFF), Color(0xFFE6E7EB), Color(0xFF141518), Color(0xFF62646B), Color(0xFF12833A), Color(0xFFDFE0E5), Color(0x14141518), Color(0xF5F8F8FA), Color(0x1A141518))
 val LocalColors = staticCompositionLocalOf { Dark }
 
-/** Vietnamese on a Vietnamese phone, English on any other. */
-fun say(vi: String, en: String): String = if (Locale.getDefault().language == "vi") vi else en
+/** As chosen in Settings; until then Vietnamese on a Vietnamese phone, English on any other. */
+fun say(vi: String, en: String): String = if (Kept.tongue.ifEmpty { Locale.getDefault().language } == "vi") vi else en
+
+fun countryName(code: String): String = Locale.Builder().setRegion(code).build().getDisplayCountry(if (Kept.tongue.isEmpty()) Locale.getDefault() else Locale.forLanguageTag(Kept.tongue))
 
 @Composable
 fun Words(text: String, size: TextUnit, modifier: Modifier = Modifier, color: Color = LocalColors.current.text, weight: FontWeight = FontWeight.Normal, lines: Int = 1, align: TextAlign = TextAlign.Unspecified) {

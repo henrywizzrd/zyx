@@ -158,7 +158,7 @@ fun PlayerSheet() {
             translationX = box.left
             translationY = box.top
             alpha = ((v - 0.1f) / 0.35f).coerceIn(0f, 1f)
-        }) { if (minimal) MinimalPlayer() else ClassicPlayer() }
+        }) { when (Kept.look) { "minimal" -> MinimalPlayer(); "classic" -> ClassicPlayer(); else -> FramePlayer() } }
 
         Spacer(Modifier.fillMaxSize().drawBehind {
             val v = Sheet.p.value

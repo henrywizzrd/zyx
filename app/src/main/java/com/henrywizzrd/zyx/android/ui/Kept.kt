@@ -15,8 +15,8 @@ object Kept {
     var searched by mutableStateOf<List<String>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
 
-    /** The player's look: "classic" or "minimal". */
-    var look by mutableStateOf("classic"); private set
+    /** The player's look: "frame", "classic" or "minimal". */
+    var look by mutableStateOf("frame"); private set
 
     /** Library: how it is laid out ("covers2", "covers3", "columns", "list"), by name or in the listener's own order. */
     var layout by mutableStateOf("covers2"); private set
@@ -27,6 +27,15 @@ object Kept {
     /** The question about renewing itself comes once by itself; later it stands in Settings. */
     val leaveAsked: Boolean get() = store.getBoolean("leaveAsked", false)
     fun askedLeave() = store.edit().putBoolean("leaveAsked", true).apply()
+
+    /** "vi" or "en"; empty: as the phone says. */
+    var tongue by mutableStateOf(""); private set
+
+    /** The phone answers touches with a small tick. */
+    var buzz by mutableStateOf(true); private set
+
+    /** Songs played now leave no trace in the history, the counts and the streak. */
+    var paused by mutableStateOf(false); private set
 
     /** Counts and problem logs for the developer (log/Report.kt); no names, no songs one listens to in the counts. */
     var report by mutableStateOf(true); private set
@@ -39,7 +48,10 @@ object Kept {
         store = context.getSharedPreferences("kept", Context.MODE_PRIVATE)
         picked = store.getString("country", null).orEmpty()
         autoplay = store.getBoolean("autoplay", true)
-        look = store.getString("look", null) ?: "classic"
+        look = store.getString("look", null) ?: "frame"
+        tongue = store.getString("tongue", null).orEmpty()
+        buzz = store.getBoolean("buzz", true)
+        paused = store.getBoolean("paused", false)
         layout = store.getString("layout", null) ?: "covers2"
         byName = store.getBoolean("byName", false)
         order = words(store.getString("order", null))
@@ -57,6 +69,21 @@ object Kept {
     fun chooseCountry(code: String) {
         picked = code
         store.edit().putString("country", code).apply()
+    }
+
+    fun speak(id: String) {
+        tongue = id
+        store.edit().putString("tongue", id).apply()
+    }
+
+    fun switchBuzz(on: Boolean) {
+        buzz = on
+        store.edit().putBoolean("buzz", on).apply()
+    }
+
+    fun pause(on: Boolean) {
+        paused = on
+        store.edit().putBoolean("paused", on).apply()
     }
 
     fun chooseLook(id: String) {

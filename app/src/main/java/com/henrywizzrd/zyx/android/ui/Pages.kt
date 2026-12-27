@@ -36,7 +36,7 @@ import kotlinx.coroutines.launch
 
 /**
  * A page over the tabs. Songs: "liked", "downloads", "history", "local" (own playlist, by id), "playlist" and "album" (YouTube
- * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "import", "missing", "account", "signin".
+ * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "import", "missing", "settings", "account", "signin".
  */
 @Immutable
 data class Place(val kind: String, val id: String = kind) {
@@ -91,6 +91,7 @@ private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
     "genre" -> GenrePage(place, leave)
     "playlist", "album", "shared", "trending" -> RemotePage(place, leave)
     "import" -> ImportPage(leave)
+    "settings" -> SettingsPage(leave)
     "missing" -> MissingPage(place, leave)
     "signin" -> SignInPage(leave)
     else -> ListPage(place, leave)

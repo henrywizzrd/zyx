@@ -72,6 +72,8 @@ object Now {
     /** The cover as a few soft patches of colour, darkened: the background of the Classic player. */
     var haze by mutableStateOf<ImageBitmap?>(null); private set
     var tone by mutableStateOf(Color(0xFF26272D)); private set
+    /** The colours of the Frame player. */
+    var shades by mutableStateOf(Shades.None); private set
 
     /** The whole queue in playing order, and the place of the song playing. */
     var queue by mutableStateOf<List<Song>>(emptyList()); private set
@@ -253,6 +255,7 @@ object Now {
         if (thumb == null) {
             cover = null
             haze = null
+            shades = Shades.None
             return
         }
         art = scope.launch {
@@ -261,6 +264,7 @@ object Now {
                 val soft = withContext(Dispatchers.Default) { soften(small) }
                 haze = soft.first.asImageBitmap()
                 tone = Color(soft.second)
+                shades = withContext(Dispatchers.Default) { Shades.from(small) }
             }
             cover = bitmap(Downloads.picture(thumb, 1000), 1000, true)?.asImageBitmap()
         }

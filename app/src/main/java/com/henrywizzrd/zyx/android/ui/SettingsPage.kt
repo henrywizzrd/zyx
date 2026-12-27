@@ -53,7 +53,7 @@ import kotlinx.coroutines.withContext
 
 /** Settings (ZYX Lab, src/screens/SettingsScreen.tsx), with the rows this app can already do. */
 @Composable
-fun SettingsPage() {
+fun SettingsPage(onBack: () -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var frames by remember { mutableStateOf("") }
@@ -70,18 +70,24 @@ fun SettingsPage() {
     }
     val scroll = rememberScrollState()
     Box(Modifier.fillMaxSize()) {
-        Column(Modifier.fillMaxSize().nestedScroll(DockState.watch).verticalScroll(scroll).statusBarsPadding().padding(horizontal = 16.dp).padding(top = 16.dp, bottom = dockSpace())) {
-            Words(nameOf(Tab.Settings), 30.sp, Modifier.padding(bottom = 14.dp), weight = FontWeight.Bold)
+        Column(Modifier.fillMaxSize().nestedScroll(DockState.watch).verticalScroll(scroll).statusBarsPadding().padding(horizontal = 16.dp).padding(top = 6.dp, bottom = dockSpace())) {
+            Box(Modifier.padding(bottom = 14.dp)) { TopButton(Glyphs.back, say("Quay lại", "Back"), onBack) }
+            Words(say("Cài đặt", "Settings"), 30.sp, Modifier.padding(bottom = 14.dp), weight = FontWeight.Bold)
             Me()
             Looks()
             Group(say("Chung", "General")) {
-                Line(Glyphs.download, say("Nhập playlist", "Import playlists"), first = true) { Pages.open(Place("import")) }
+                Line(Glyphs.language, say("Ngôn ngữ", "Language"), first = true, end = { Tongues() })
+                val ticks = say("Rung khi chạm", "Haptics")
+                Line(Glyphs.phone, ticks, end = { Switch(ticks, Kept.buzz) { Kept.switchBuzz(it) } })
+                Line(Glyphs.download, say("Nhập playlist", "Import playlists")) { Pages.open(Place("import")) }
                 Line(Glyphs.time, say("Lịch sử nghe", "Listening history")) { Pages.open(Place("history")) }
-                Line(Glyphs.globe, say("Quốc gia", "Country"), Locale.Builder().setRegion(Kept.country).build().displayCountry) { openCountries() }
+                Line(Glyphs.globe, say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
             }
-            Group(say("Riêng tư", "Privacy"), say("Báo cáo gồm kiểu máy, số lần lỗi và nhật ký của ngày app bị văng hoặc bị đứng.", "Reports hold the phone model, counts, and the log of a day the app crashed or froze.")) {
+            Group(say("Riêng tư", "Privacy"), say("Khi không lưu lịch sử, bài bạn nghe không vào Nghe gần đây, thống kê và chuỗi ngày. Báo cáo gồm kiểu máy, số lần lỗi và nhật ký của ngày app bị văng hoặc bị đứng.", "While history is paused, songs you play stay out of Recently played, the counts and your streak. Reports hold the phone model, counts, and the log of a day the app crashed or froze.")) {
                 val name = say("Gửi dữ liệu chẩn đoán", "Send diagnostics")
-                Line(Glyphs.bug, name, first = true, end = { Switch(name, Kept.report) { Kept.switchReport(it) } })
+                val quiet = say("Không lưu lịch sử nghe", "Pause listening history")
+                Line(Glyphs.unseen, quiet, first = true, end = { Switch(quiet, Kept.paused) { Kept.pause(it) } })
+                Line(Glyphs.bug, name, end = { Switch(name, Kept.report) { Kept.switchReport(it) } })
             }
             Group(say("Cập nhật", "Updates"), "ZYX Android ${BuildConfig.VERSION_NAME}, ${BuildConfig.COMMIT}. $frames") {
                 val fresh = Update.fresh
@@ -150,7 +156,7 @@ private fun Me() {
 @Composable
 private fun Looks() {
     val c = LocalColors.current
-    val looks = listOf("classic" to say("Mặc định", "Classic"), "minimal" to say("Tối giản", "Minimal"))
+    val looks = listOf("frame" to say("Khung vuông", "Frame"), "classic" to say("Cổ điển", "Classic"), "minimal" to say("Tối giản", "Minimal"))
     Group(say("Giao diện", "Appearance")) {
         Row(Modifier.padding(vertical = 14.dp), Arrangement.spacedBy(16.dp)) {
             Spacer(Modifier.size(88.dp, 158.dp).drawBehind {
@@ -191,7 +197,20 @@ private fun Group(name: String?, foot: String = "", content: @Composable ColumnS
     Column(Modifier.padding(top = if (name == null) 14.dp else 26.dp)) {
         if (name != null) Words(name, 14.sp, Modifier.padding(start = 14.dp, bottom = 8.dp), color = c.soft, weight = FontWeight.Medium)
         Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), content = content)
-        if (foot.isNotBlank()) Words(foot, 13.sp, Modifier.padding(horizontal = 14.dp).padding(top = 8.dp), color = c.soft, lines = 4)
+        if (foot.isNotBlank()) Words(foot, 13.sp, Modifier.padding(horizontal = 14.dp).padding(top = 8.dp), color = c.soft, lines = 8)
+    }
+}
+
+/** The two languages side by side; a tap switches. */
+@Composable
+private fun Tongues() {
+    val c = LocalColors.current
+    val now = say("vi", "en")
+    Row(Modifier.background(c.sunk, RoundedCornerShape(11.dp)).padding(3.dp)) {
+        for ((id, name) in listOf("vi" to "Tiếng Việt", "en" to "English")) Box(
+            Modifier.height(32.dp).tap(name, 0.96f) { Kept.speak(id) }.then(if (id == now) Modifier.background(if (c.dark) c.line else c.card, RoundedCornerShape(9.dp)) else Modifier).padding(horizontal = 11.dp),
+            Alignment.Center,
+        ) { Words(name, 14.sp, color = if (id == now) c.text else c.soft, weight = if (id == now) FontWeight.SemiBold else FontWeight.Medium) }
     }
 }
 
