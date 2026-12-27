@@ -24,6 +24,10 @@ object Kept {
     var order by mutableStateOf<List<String>>(emptyList()); private set
     var onlyDownloaded by mutableStateOf(false); private set
 
+    /** The question about renewing itself comes once by itself; later it stands in Settings. */
+    val leaveAsked: Boolean get() = store.getBoolean("leaveAsked", false)
+    fun askedLeave() = store.edit().putBoolean("leaveAsked", true).apply()
+
     /** Counts and problem logs for the developer (log/Report.kt); no names, no songs one listens to in the counts. */
     var report by mutableStateOf(true); private set
 

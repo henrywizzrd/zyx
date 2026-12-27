@@ -85,7 +85,10 @@ fun SettingsPage() {
             }
             Group(say("Cập nhật", "Updates"), "ZYX Android ${BuildConfig.VERSION_NAME}, ${BuildConfig.COMMIT}. $frames") {
                 val fresh = Update.fresh
-                if (fresh != null) Line(Glyphs.update, say("Cập nhật lên ${fresh.name}", "Update to ${fresh.name}"), first = true) { Update.open(context, fresh) }
+                if (fresh != null) Line(
+                    Glyphs.update, say("Cập nhật lên ${fresh.name}", "Update to ${fresh.name}"),
+                    when (Update.stage) { Update.Stage.Fetching -> say("Đang tải", "Fetching"); Update.Stage.Installing -> say("Đang cài", "Installing"); else -> "" }, first = true,
+                ) { scope.launch { if (Update.fetch(context)) Update.install(context, true) } }
                 else Line(Glyphs.update, say("Kiểm tra bản mới", "Check for updates"), looked ?: BuildConfig.VERSION_NAME, first = true) {
                     looked = say("Đang tìm…", "Looking…")
                     scope.launch {
@@ -95,7 +98,8 @@ fun SettingsPage() {
                 }
             }
             Group(null) {
-                Line(Glyphs.mail, say("Gửi nhật ký hôm nay", "Send today's log"), mailed.orEmpty(), first = true) {
+                if (!Update.allowed(context)) Line(Glyphs.download, say("Cho ZYX tự cập nhật", "Let ZYX renew itself"), first = true) { Update.askLeave(context) }
+                Line(Glyphs.mail, say("Gửi nhật ký hôm nay", "Send today's log"), mailed.orEmpty(), first = Update.allowed(context)) {
                     mailed = say("Đang gửi…", "Sending…")
                     scope.launch {
                         mailed = when (Report.mail()) {

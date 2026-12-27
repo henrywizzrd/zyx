@@ -51,9 +51,18 @@ fun Main() {
     val context = LocalContext.current
     LaunchedEffect(Unit) {
         delay(8000)
-        Update.look()
-        val fresh = Update.fresh ?: return@LaunchedEffect
-        if (Popup.body == null) openConfirm(say("Có bản mới ${fresh.name}", "New build ${fresh.name}"), say("Trình duyệt sẽ tải file về, rồi máy hỏi cậu có cài không.", "Your browser downloads the file, then the phone asks whether to install it."), say("Để sau", "Later"), say("Tải bản mới", "Get it"), false) { Update.open(context, fresh) }
+        while (true) {
+            Update.look()
+            if (Update.fresh != null && Update.fetch(context) && Popup.body == null && !Kept.leaveAsked && !Update.allowed(context)) {
+                Kept.askedLeave()
+                openConfirm(
+                    say("Tự cập nhật ZYX?", "Let ZYX renew itself?"),
+                    say("Bật quyền cài ứng dụng cho ZYX một lần. Từ đó bản mới tự vào khi bạn thoát app.", "Turn on installing for ZYX once. From then on a new build goes in when you leave the app."),
+                    say("Để sau", "Later"), say("Bật quyền", "Turn on"), false,
+                ) { Update.askLeave(context) }
+            }
+            delay(6 * 3_600_000L)
+        }
     }
     LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
     // Google came back while the sign-in page was gone (the system had ended the app meanwhile)

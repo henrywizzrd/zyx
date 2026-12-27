@@ -1,5 +1,12 @@
 package com.henrywizzrd.zyx.android
 
+import com.henrywizzrd.zyx.android.link.Update
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -47,6 +54,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onStart() {
         super.onStart()
+        going?.cancel()
         Now.connect(this)
         stutter.start()
     }
@@ -54,11 +62,18 @@ class MainActivity : ComponentActivity() {
     override fun onStop() {
         stutter.stop()
         Now.keepPlace()
+        // a fetched build goes in now that nobody looks and nothing plays; coming back within three seconds calls it off
+        going = goodbye.launch {
+            delay(3000)
+            if (!Now.playing) Update.install(applicationContext, false)
+        }
         Report.later()
         super.onStop()
     }
 
     private companion object {
         var first = true
+        var going: Job? = null
+        val goodbye = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     }
 }

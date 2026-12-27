@@ -7,6 +7,9 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- the app puts its own new builds in place (link/Update.kt) -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
     <application
         android:usesCleartextTraffic="${cleartext}"
@@ -42,6 +45,9 @@
                 <data android:host="yt" />
             </intent-filter>
         </activity>
+        <receiver
+            android:name=".link.UpdateAnswer"
+            android:exported="false" />
         <service
             android:name=".play.PlaybackService"
             android:exported="true"
