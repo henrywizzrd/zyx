@@ -248,3 +248,6 @@
 ### 2026-12-19
 - graphify SQL reader installed (owner approved); graph rebuilt with the Supabase migrations.
 - Notes branch created: code map from the files' own comments, graph exported from `lab@3187245`.
+- Lab, Paper theme: Library, Feed, Live, Search, Settings and the playlist page follow the mock, pushed as `a7f996fe` (2026-12-27). Checked in the web preview only.
+- ZYX Android 0.1.24 to 0.1.26 (2026-12-27): Lab's icons and layouts (`ui/Glyphs.kt`, `ui/Doors.kt`, Home, Library, Settings, menus, account panel, queue), then self-update (`link/Update.kt`, `MainActivity.kt`).
+- ZYX Android 0.1.27 (2026-12-27): with the owner's yes, `.github/workflows/android-native.yml` has a `publish` job that replaces the public pre-release `android-native-latest`. Only builds signed with the real key go there, and only when the trial run did not fail. The app looks every half hour.

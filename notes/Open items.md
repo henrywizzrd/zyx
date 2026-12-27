@@ -37,4 +37,5 @@
 - ZYX Android, left out of batches 3 and 4: changing the avatar and cover, the weekly keep-streak, choosing a ring, month and year Trending, sharing one's own playlist (it writes to the server).
 - Theme Paper: Queue A is on Lab; speed of Home and the player on the Galaxy A51; then the remaining screens of the mock.
 - Theme idea from the owner (2026-12-27): layered paper art in a frame (shadow box), each layer moving on its own.
-- ZYX Android: the new-build notice reads the release `android-native-latest`, files `zyx-android-0.1.<run>-<abi>.apk`. No such release exists: making one is public, so it waits for the owner's yes. The owner says Lab on Android has many bugs; no log of his phones on Lab reached the server, asked for one.
+- ZYX Android self-update: the owner still has to install 0.1.27 by hand once and allow "Install unknown apps"; the first renewal by itself (0.1.28 or later) has not been seen on a real phone yet.
+- Paper app icons (sea, forest): style A, no sun, drawn like the app's scenes; the revised mock waits for the owner. Real icon files need a native build.
