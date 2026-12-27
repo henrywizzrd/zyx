@@ -71,6 +71,7 @@ object Pages {
         if (stack.lastOrNull() == to) return
         stack.remove(to)
         still = false
+        DockState.small = false // a new page starts at its top
         stack.add(to)
     }
 
@@ -118,6 +119,7 @@ private fun Slid(place: Place, top: Boolean) {
     }
     val leave: () -> Unit = {
         Pages.still = false
+        DockState.small = false
         scope.launch {
             x.animateTo(1f, spring(1f, 520f))
             Pages.stack.remove(place)

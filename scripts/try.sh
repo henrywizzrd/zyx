@@ -61,6 +61,7 @@ on "Open the player"; sleep 8; shot player; on Lyrics; shot player_words; on "Ba
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
-adb shell pidof $PKG && echo "== still running"
 # a build that crashed does not go on the public page (the job "publish" waits for this one)
 if adb logcat -d -s AndroidRuntime:E | grep -A3 "FATAL EXCEPTION" | grep -q "$PKG"; then echo "== it crashed"; exit 1; fi
+# the emulator itself can die half way: then nothing was proven, and nothing is published
+if adb shell pidof $PKG | grep -qE "^[0-9]+"; then echo "== still running"; else echo "== the app or the emulator is gone"; exit 1; fi
