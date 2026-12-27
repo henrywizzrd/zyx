@@ -6,6 +6,7 @@
 //   sides ─┬─ louder ───────────────────────────────────────────────────────→ far left and right
 //          ├─ 13 and 19 ms later, duller, the other way round ──────────────→ behind
 //          └─ + a little of the middle → 40 ms → a big hall, no bass ───────→ all around
+//          (Cinema also throws the singer's words back from wall to wall: "symphonyyyy", 27/12)
 //   below 150 Hz ─┬─ louder ────────────────────────────────────────────────→ in the middle
 //                 └─ overtones of the bass, so small earphones have it too ─→ in the middle
 type Api = typeof import('react-native-audio-api');
@@ -13,15 +14,20 @@ type Ctx = InstanceType<Api['AudioContext']>;
 type Buf = InstanceType<Api['AudioBuffer']>;
 type Node = ReturnType<Ctx['createGain']>;
 export type EpicSize = 'cinema' | 'epic';
-interface Dose { out: number; voice: number; side: number; behind: number; hall: number; send: number; sec: number; low: number; bite: number }
-export const EPIC: Record<EpicSize, Dose> = {
-  cinema: { out: 0.62, voice: 1.12, side: 1.55, behind: 0.5, hall: 0.5, send: 0.28, sec: 2.6, low: 0.98, bite: 0.16 },
-  epic: { out: 0.54, voice: 1.2, side: 1.85, behind: 0.7, hall: 0.8, send: 0.4, sec: 4, low: 1.2, bite: 0.28 },
+export interface Dose { out: number; voice: number; side: number; behind: number; hall: number; send: number; sec: number; low: number; bite: number; echo?: { gap: number; times: number; fall: number; amp: number } }
+export type EchoTimes = 8 | 9 | 10;
+export const ECHO_TIMES: EchoTimes[] = [8, 9, 10];
+const GRAND: Dose = { out: 0.54, voice: 1.2, side: 1.85, behind: 0.7, hall: 0.8, send: 0.4, sec: 4, low: 1.2, bite: 0.28 };
+// Cinema: how often the walls throw a word back, and with it how long it rings (27/12, his pick: the listener chooses)
+const CINEMA: Record<EchoTimes, Dose> = {
+  8: { out: 0.51, voice: 1.0, side: 1.55, behind: 0.5, hall: 1.15, send: 0.62, sec: 4.6, low: 0.98, bite: 0.16, echo: { gap: 0.27, times: 8, fall: 0.8, amp: 0.62 } },
+  9: { out: 0.38, voice: 1.0, side: 1.55, behind: 0.5, hall: 1.6, send: 0.78, sec: 5.4, low: 0.98, bite: 0.16, echo: { gap: 0.31, times: 9, fall: 0.855, amp: 0.78 } },
+  10: { out: 0.31, voice: 1.0, side: 1.55, behind: 0.5, hall: 2, send: 0.9, sec: 6, low: 0.98, bite: 0.16, echo: { gap: 0.35, times: 10, fall: 0.89, amp: 0.9 } },
 };
+export const epicDose = (size: EpicSize, echoes: EchoTimes): Dose => (size === 'epic' ? GRAND : CINEMA[echoes]);
 
 // hall: makes the tail of a room (it takes a moment; until then the song plays without it). gone: this chain was stopped
-export function epicChain(c: Ctx, inp: Node, out: Node, keep: <T extends { disconnect: () => void }>(n: T) => T, size: EpicSize, hall: (sec: number) => Promise<Buf | null>, gone: () => boolean) {
-  const d = EPIC[size];
+export function epicChain(c: Ctx, inp: Node, out: Node, keep: <T extends { disconnect: () => void }>(n: T) => T, d: Dose, hall: (sec: number) => Promise<Buf | null>, gone: () => boolean) {
   const g = (v: number) => {
     const n = keep(c.createGain());
     n.gain.value = v;
@@ -36,7 +42,7 @@ export function epicChain(c: Ctx, inp: Node, out: Node, keep: <T extends { disco
     return n;
   };
   const wait = (sec: number) => {
-    const n = keep(c.createDelay(0.2));
+    const n = keep(c.createDelay(Math.max(0.2, sec + 0.05)));
     n.delayTime.value = sec;
     return n;
   };
@@ -135,6 +141,25 @@ export function epicChain(c: Ctx, inp: Node, out: Node, keep: <T extends { disco
   vSend.connect(send, 0, 1);
   const pre = wait(0.04);
   send.connect(pre);
+  // wall to wall: each echo is later, softer and duller than the one before, now left, now right. A row of delays, one
+  // after the other, and not a loop: it cannot build up
+  if (d.echo) {
+    let from: Node = h2 as unknown as Node;
+    for (let k = 0; k < d.echo.times; k++) {
+      const far = wait(d.echo.gap * (k % 2 ? 0.93 : 1.06)); // not quite even, as in a real room
+      const wall = bq('lowpass', 5200);
+      const near = g(d.echo.amp * Math.pow(d.echo.fall, k));
+      const other = g(d.echo.amp * Math.pow(d.echo.fall, k) * 0.35);
+      from.connect(far);
+      far.connect(wall);
+      wall.connect(near);
+      wall.connect(other);
+      near.connect(merge, 0, k % 2);
+      other.connect(merge, 0, 1 - (k % 2));
+      near.connect(send, 0, k % 2); // the hall hears them too, that joins them into one long "yyyy"
+      from = wall as unknown as Node;
+    }
+  }
   hall(d.sec).then((buf) => {
     if (!buf || gone()) return;
     const room = keep(c.createConvolver());

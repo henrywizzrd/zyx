@@ -4,7 +4,7 @@ import { AppState, Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { audio } from '../music/lazy';
 import { showToast } from '../components/toastBridge';
-import { EPIC, epicChain, type EpicSize } from './epicChain';
+import { ECHO_TIMES, epicChain, epicDose, type EchoTimes, type EpicSize } from './epicChain';
 
 // ---- Chế độ âm thanh: 8D (tiếng xoay quanh đầu) và Phòng hoà nhạc (tiếng vang như trong khán phòng lớn)
 //
@@ -576,17 +576,51 @@ export function useEpicSize(): EpicSize {
     () => epicSize
   );
 }
+const ECHO_KEY = 'zyx:echoes';
+let echoes: EchoTimes = 8;
+AsyncStorage.getItem(ECHO_KEY)
+  .then((v) => {
+    const n = ECHO_TIMES.find((k) => String(k) === v);
+    if (!n || n === echoes) return;
+    echoes = n;
+    hallListeners.forEach((l) => l());
+    if (mode === 'epic' && epicSize === 'cinema' && chain) applyMode();
+  })
+  .catch(() => {});
+export function useEchoes(): EchoTimes {
+  return useSyncExternalStore(
+    (l) => {
+      hallListeners.add(l);
+      return () => {
+        hallListeners.delete(l);
+      };
+    },
+    () => echoes
+  );
+}
+export function setEchoes(n: EchoTimes) {
+  if (n === echoes) return;
+  echoes = n;
+  hallListeners.forEach((l) => l());
+  AsyncStorage.setItem(ECHO_KEY, String(n)).catch(() => {});
+  epicSoon();
+}
+const epicKey = () => `epic|${epicSize}|${epicSize === 'cinema' ? echoes : ''}`;
 let epicTimer: ReturnType<typeof setTimeout> | null = null;
 export function setEpicSize(v: EpicSize) {
   if (v === epicSize) return;
   epicSize = v;
   hallListeners.forEach((l) => l());
   AsyncStorage.setItem(EPIC_KEY, v).catch(() => {});
+  epicSoon();
+}
+// Several taps in a row build the sound once
+function epicSoon() {
   if (epicTimer) clearTimeout(epicTimer);
   epicTimer = setTimeout(() => {
     epicTimer = null;
     if (mode !== 'epic') return;
-    flog(`epic: ${epicSize} (hall ${EPIC[epicSize].sec} s) · src/player/fxEngine.ts (setEpicSize)`);
+    flog(`epic: ${epicSize}${epicSize === 'cinema' ? `, ${echoes} echoes` : ''} (hall ${epicDose(epicSize, echoes).sec} s) · src/player/fxEngine.ts (epicSoon)`);
     if (chain) applyMode(); // fades from one to the other
   }, SETTLE_MS);
 }
@@ -850,7 +884,7 @@ let feed: Node | null = null; // what every effect chain reads from: the equaliz
 let master: Node | null = null;
 let duckNode: Node | null = null;
 let chain: { key: string; exit: Node; stop: () => void } | null = null;
-const chainKey = () => (mode === 'epic' ? `epic|${epicSize}` : `${mode}|${reverbOn() ? 'reverb' : ''}`);
+const chainKey = () => (mode === 'epic' ? epicKey() : `${mode}|${reverbOn() ? 'reverb' : ''}`);
 
 // Loud songs through an effect can go over full scale. The library answers that by turning each block of 128 samples down
 // on its own (AudioPlayer.h, renderNormalizedQuantum), and a volume that jumps 375 times a second is a crackle: Tyson's
@@ -1334,13 +1368,13 @@ function buildChain(c: Ctx, m: FxMode, reverb: boolean, startGain = 1) {
   } else if (m === 'epic') {
     let gone = false;
     sources.push({ stop: () => (gone = true) });
-    epicChain(c, inp, out, keep, epicSize, (sec) => roomImpulse(c, sec), () => gone);
+    epicChain(c, inp, out, keep, epicDose(epicSize, echoes), (sec) => roomImpulse(c, sec), () => gone);
   } else {
     inp.connect(out);
   }
 
   return {
-    key: m === 'epic' ? `epic|${epicSize}` : `${m}|${reverb ? 'reverb' : ''}`,
+    key: m === 'epic' ? epicKey() : `${m}|${reverb ? 'reverb' : ''}`,
     exit,
     stop: () => {
       sources.forEach((s) => {

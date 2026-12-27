@@ -151,7 +151,8 @@ export function DeckSheet({ onClosed }: { onClosed: () => void }) {
       {wet && <Sea look={look} w={w} h={SCREEN_H} label={t('deck.water')} />}
       <View pointerEvents="box-none" style={styles.top}>
         <Text numberOfLines={1} accessibilityLiveRegion="polite" style={{ color: look.on, fontSize: 15, fontWeight: look.bold, flexShrink: 1 }}>{title}</Text>
-        {(page === 'tape' || page === '8d' || page === 'epic') && <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, fontVariant: ['tabular-nums'] }}>{`${live ?? speed}x`}</Text>}
+        {/* The speed, only when it is not the normal one: a "1x" beside the name of a sound read as part of it (27/12) */}
+        {(page === 'tape' || page === '8d' || page === 'epic') && (live ?? speed) !== 1 && <Text style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, fontVariant: ['tabular-nums'] }}>{`${live ?? speed}x`}</Text>}
         {page === 'reverb' && <Text numberOfLines={1} style={{ color: look.soft, fontSize: 14, fontWeight: look.bold, fontVariant: ['tabular-nums'] }}>{`${t(roomName(room.size))}, ${t('deck.sec', { n: roomSeconds(room.size).toFixed(1) })}`}</Text>}
         {page === 'sleep' && sleep.kind !== 'off' && <SleepOff look={look} />}
         {page === 'eq' && (

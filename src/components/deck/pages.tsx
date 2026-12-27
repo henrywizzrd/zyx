@@ -19,7 +19,8 @@ import { hapticTick } from '../haptics';
 import { useT } from '../../i18n';
 import { usePlayerPick, useProgress } from '../../player/PlayerProvider';
 import { cancelSleepTimer, sleepAtEndOfTrack, type SleepTimer } from '../../player/sleepTimer';
-import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setEpicSize, setHallLevel, useEpicSize, useEq, useHall } from '../../player/fxEngine';
+import { EQ_FREQS, EQ_MAX, EQ_PRESETS, HALL_KEYS, eqGains, setEqBand, setEqPreset, setEchoes, setEpicSize, setHallLevel, useEchoes, useEpicSize, useEq, useHall } from '../../player/fxEngine';
+import { ECHO_TIMES } from '../../player/epicChain';
 import { Cassette } from './Cassette';
 import type { DeckLook } from './look';
 
@@ -200,6 +201,7 @@ const SIZES = ['cinema', 'epic'] as const;
 export function EpicPage({ look, w }: { look: DeckLook; w: number }) {
   const t = useT();
   const size = useEpicSize();
+  const echoes = useEchoes();
   const [rows, seats] = useMemo(() => {
     const n = size === 'epic' ? 5 : 3;
     let d = '';
@@ -217,11 +219,20 @@ export function EpicPage({ look, w }: { look: DeckLook; w: number }) {
   return (
     <>
       <View style={{ height: PAGE_H }}>
-        <Svg width={w} height={150}>
+        <Svg width={w} height={150} style={{ flexShrink: 0 }}>
           <Path d={seats} stroke={look.soft} strokeWidth={rows > 3 ? 6 : 7} strokeLinecap="round" />
           <Path d={`M${w / 2} 132h0.01`} stroke={look.line} strokeWidth={18} strokeLinecap="round" />
         </Svg>
-        <Text numberOfLines={2} style={{ color: look.soft, fontSize: 13, textAlign: 'center', alignSelf: 'center', maxWidth: 236 }}>{t('deck.epic.note')}</Text>
+        {size === 'epic' ? (
+          <Text numberOfLines={2} style={{ color: look.soft, fontSize: 13, textAlign: 'center', alignSelf: 'center', maxWidth: 236 }}>{t('deck.epic.note')}</Text>
+        ) : (
+          <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 22, height: 32 }}>
+            <Text style={{ color: look.soft, fontSize: 13 }}>{t('deck.epic.echo')}</Text>
+            {ECHO_TIMES.map((n) => (
+              <Word key={n} look={look} und label={t('deck.epic.times', { n })} on={echoes === n} onPress={() => setEchoes(n)} />
+            ))}
+          </View>
+        )}
       </View>
       <View style={[styles.foot, { justifyContent: 'center', gap: 32 }]}>
         {SIZES.map((k) => (
