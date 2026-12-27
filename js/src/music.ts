@@ -957,8 +957,11 @@ async function searchOnce(yt: Innertube, query: string, kind: SearchKind): Promi
   const res: any = await yt.music.search(query);
   for (const section of (res.contents ?? []) as any[]) {
     if (section?.type === 'MusicCardShelf') {
-      out.top = out.top ?? topCard(section);
+      const card = topCard(section);
+      out.top = out.top ?? card;
       collect(section.contents ?? [], out);
+      // Not in ZYX Lab yet: songs listed under an artist's own card do not repeat the name
+      if (card?.kind === 'artist') for (const x of out.songs) x.artist = x.artist || card.title;
     } else if (section?.type === 'MusicShelf') {
       collect(section.contents ?? [], out);
     }
