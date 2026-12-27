@@ -25,12 +25,12 @@ export type Side = 'left' | 'right';
 // 'space' (test, 12/12): words hanging in a starry sky with a travelling camera; only the Halo player draws it for now
 export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space';
 // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
-export type PlayerLook = 'classic' | 'vinyl' | 'halo' | 'beach' | 'fireplace' | 'frame' | 'minimal' | 'code'; // code: the song as a file in a code editor, its lyrics typed on a curved television (CodePlayer, Lab) // minimal: black, white and one grey, the cover too (MinimalPlayer, Lab) // frame: the cover in a square time line, its colours as the background, lyrics between volume and buttons (FramePlayer, Lab) // fireplace: the Cartoon style's Christmas room (FireplacePlayer, Lab) // beach: the cover as sand, a live sea, the lyric afloat (BeachPlayer, Lab)
+export type PlayerLook = 'classic' | 'vinyl' | 'halo' | 'beach' | 'fireplace' | 'frame' | 'minimal' | 'code' | 'paper'; // paper: the cover hung in a box of cut paper, a boat on the time line (PaperPlayer, Lab) // code: the song as a file in a code editor, its lyrics typed on a curved television (CodePlayer, Lab) // minimal: black, white and one grey, the cover too (MinimalPlayer, Lab) // frame: the cover in a square time line, its colours as the background, lyrics between volume and buttons (FramePlayer, Lab) // fireplace: the Cartoon style's Christmas room (FireplacePlayer, Lab) // beach: the cover as sand, a live sea, the lyric afloat (BeachPlayer, Lab)
 // // halo: small cover with the time as a ring around it (HaloPlayer)
 // What the Halo player lies on: the cover's colours, the Dot / Material / Pop looks, or plain black / white
 export type HaloBg = 'album' | 'dot' | 'material' | 'pop' | 'black' | 'white';
 // Look of the whole app: glass (blur, the original ZYX look) or pop (neo-brutalism: flat colours, thick outlines, no blur)
-export type UiStyle = 'glass' | 'pop' | 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal' | 'code'; // code: a Linux desktop, windows over a drifting map (26/12); minimal: black, white and one grey, pictures too (23/12); haze: the default, flat cards under blurred chrome (kit/HazeFill.tsx, 23/12); cartoon: chubby cards with snow on them (theme/skin.ts, 22/12)
+export type UiStyle = 'glass' | 'pop' | 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal' | 'code' | 'paper'; // paper: a box of cut paper, sea or forest (27/12); code: a Linux desktop, windows over a drifting map (26/12); minimal: black, white and one grey, pictures too (23/12); haze: the default, flat cards under blurred chrome (kit/HazeFill.tsx, 23/12); cartoon: chubby cards with snow on them (theme/skin.ts, 22/12)
 // What the Cartoon style lies on: a flat light or dark colour, the drawn scenes, or the user's own photo / video
 export type CartoonBg = 'plain' | 'ice' | 'night' | 'palette' | 'image' | 'video'; // dot, material: flat styles (theme/skin.ts)
 
@@ -59,6 +59,7 @@ export interface Theme {
   pop: PopSettings; // Pop's own theme + look options (glass keeps preset / glass / effects)
   material: { dark: boolean; accent: AccentId }; // Material's own light / dark and seed colour
   dot: { dark: boolean }; // Dot's own light / dark, not tied to the Default themes (11/12)
+  paper?: { scene: 'sea' | 'forest' }; // Paper's picture
   minimal?: { dark: boolean }; // Minimal keeps its own light / dark
   // dark: light or dark version of every background; tone: the colour band of 'palette' (0..5); accent: a TOON_ACCENTS id
   cartoon?: { bg: CartoonBg; dark?: boolean; tone?: number; accent?: string }; // Cartoon's background (Appearance); tone: the colour band picked for 'palette'

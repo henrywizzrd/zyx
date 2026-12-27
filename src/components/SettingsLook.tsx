@@ -86,7 +86,7 @@ export function LookCard({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =>
   const pop = theme.style === 'pop';
   const icon = useIconNow(theme.colors.glassTint === 'dark');
   const look = React.useMemo(() => lookOfTheme(theme), [theme]);
-  const names: Record<ThemeT['style'], string> = { code: 'Code', haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' };
+  const names: Record<ThemeT['style'], string> = { paper: t('settings.playerPaper'), code: 'Code', haze: t('studio.kind.default'), minimal: t('settings.playerMinimal'), cartoon: 'Cartoon', pop: 'Pop', dot: 'Dot', material: 'Material', glass: 'Glass' };
   const rows: { key: string; title: string; value: string; onPress: () => void }[] = [
     { key: 'theme', title: t('settings.theme'), value: names[theme.style], onPress: onTheme },
     { key: 'player', title: t('settings.tile.player'), value: t(LOOK_NAME[lookOf(theme.player.look)]), onPress: onPlayer },

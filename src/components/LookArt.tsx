@@ -12,6 +12,7 @@ import { POP_SHADOW_OFFSET } from '../theme/pop';
 import type { PlayerLook, Theme } from '../theme/types';
 import { CODE } from '../theme/skin';
 import { isLightBg } from '../theme/accents';
+import { PaperArt } from './paper/Scene';
 
 const SCENES = {
   ice: [require('../../assets/cartoon/bg-ice-light.jpg'), require('../../assets/cartoon/bg-ice-dark.jpg')],
@@ -64,6 +65,7 @@ const CodeArt = ({ width, height, radius }: { width: number; height: number; rad
 };
 
 export const HomeArt = React.memo(function HomeArt(p: { theme: Theme; look: Look; style: Theme['style']; width: number; height: number; radius: number; quiet?: boolean }) {
+  if (p.style === 'paper') return <PaperArt scene={p.look.paper?.scene ?? 'sea'} width={p.width} height={p.height} radius={p.radius} />;
   return p.style === 'code' ? <CodeArt width={p.width} height={p.height} radius={p.radius} /> : <StyleArt {...p} />;
 });
 function StyleArt({ theme, look, style, width, height, radius, quiet }: {
@@ -198,6 +200,16 @@ export const PlayerArt = React.memo(function PlayerArt({ look, width, ink, paper
       <Rect key="term" x={0} y={158} width={100} height={58} fill="#12151D" />, bar(10, 168, 8, 3.6, '#38D39F'), bar(21, 168, 14, 3.6, '#4DB5FF'), bar(38, 168, 26, 3.6, '#E8E9EE'),
       ...Array.from({ length: 12 }, (_, i) => <Rect key={`b${i}`} x={10 + i * 6.8} y={181} width={5.2} height={7} fill={i < 5 ? '#FFD84A' : '#262C3B'} />),
       bar(10, 198, 13, 3.6, '#FFB13D'), bar(28, 198, 16, 3.6, '#E8E9EE'), bar(49, 198, 13, 3.6, '#FFB13D'),
+    ],
+    // the cover hung in its frame over the waves, the boat on the time line, the buttons at the right
+    paper: () => [
+      <Rect key="f" x={5} y={5} width={90} height={110} rx={10} fill={low} />, <Circle key="sun" cx={78} cy={30} r={9} fill={mid} />,
+      <Rect key="c" x={22} y={30} width={56} height={56} rx={2} fill={pic} stroke={paper} strokeWidth={3} />,
+      <Path key="w1" d="M5 92q11-9 22 0t23 0 22 0 23 0V122H5Z" fill={mid} />, <Path key="w2" d="M0 104q12-8 25 0t25 0 25 0 25 0V216H0Z" fill={low} />,
+      bar(9, 128, 40, 5.5, ink), bar(9, 138, 26, 4, mid),
+      <Path key="t" d="M9 156q7-5 14 0t14 0 14 0 14 0" fill="none" stroke={mid} strokeWidth={3} strokeLinecap="round" />, <Path key="b" d="M24 152h14l-3 5h-8zM31 150v-11l8 11z" fill={ink} />,
+      bar(9, 172, 50, 4.5, ink), bar(9, 182, 38, 4, mid),
+      dot(80, 128, 3.2, mid), dot(80, 141, 3.8, mid), dot(80, 157, 7.5, ink), dot(80, 173, 3.8, mid), dot(80, 186, 3.2, mid), bar(93, 130, 2.4, 50, pic), bar(93, 150, 2.4, 30, mid), bar(28, 198, 44, 10, pic),
     ],
     halo: () => [
       <Circle key="r" cx={50} cy={76} r={36} fill="none" stroke={low} strokeWidth={2.6} />,

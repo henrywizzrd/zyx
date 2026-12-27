@@ -148,7 +148,7 @@ export async function searchSongs(query: string, log?: Log): Promise<Song[]> {
     songs.push({
       id: it.id,
       title: it.title ?? '—',
-      artist: it.artists?.map((a) => a.name).join(', ') ?? it.author?.name ?? '',
+      artist: artistsOf(it) || plainArtist(it),
       album: it.album?.name,
       duration: it.duration?.seconds,
       thumb: it.thumbnails?.[it.thumbnails.length - 1]?.url,
@@ -494,6 +494,8 @@ const lastThumb = (v: any): string | undefined => {
   const arr: any[] = Array.isArray(v) ? v : v?.contents ?? [];
   return arr[arr.length - 1]?.url;
 };
+// an artist without a page of their own is plain text, "Artist • Album • 3:12"
+const plainArtist = (n: any): string => str(n?.flex_columns?.[1]?.title).split(' • ').filter((x) => !/^(song|video|bài hát|n\/a)$/i.test(x) && !/^[\d:]+$/.test(x) && !/^[\d.,]+\s?\S*\s(views?|plays?|lượt xem|lượt phát)$/i.test(x))[0] ?? '';
 const artistsOf = (n: any): string =>
   n?.artists?.map((a: { name: string }) => a.name).join(', ') || n?.author?.name || n?.authors?.map((a: { name: string }) => a.name).join(', ') || '';
 
@@ -689,7 +691,7 @@ function songsFrom(items: any[] | undefined): Song[] {
     out.push({
       id: n.id,
       title: str(n.title),
-      artist: artistsOf(n),
+      artist: artistsOf(n) || plainArtist(n),
       album: n.album?.name,
       duration: n.duration?.seconds,
       thumb: lastThumb(n.thumbnails),
@@ -792,7 +794,7 @@ function listCard(n: any): Card | null {
 const toSong = (n: any): Song => ({
   id: n.id,
   title: str(n.title) || '—',
-  artist: artistsOf(n),
+  artist: artistsOf(n) || plainArtist(n),
   album: n.album?.name,
   duration: n.duration?.seconds,
   thumb: lastThumb(n.thumbnails),
@@ -921,6 +923,15 @@ export async function searchMusic(query: string, kind: SearchKind): Promise<Sear
       return out;
     });
   }
+  // The mixed page often leaves songs, albums or artists out (24 of 33 searches without a song in the logs of 26-27/12).
+  // What is missing is asked for by its own kind
+  if (kind === 'all' && (r.songs.length < 4 || !r.artists.length || !r.albums.length)) {
+    const lacking = (['song', 'album', 'artist'] as const).filter((k) => (k === 'song' ? r.songs.length < 4 : !(k === 'album' ? r.albums : r.artists).length));
+    await browse('search what is missing', 10000, async (yt) => {
+      await Promise.all(lacking.map((k) => searchFiltered(yt, query, k, r).catch(() => {})));
+      return true;
+    }).catch(() => {});
+  }
   note('music', `search ${kind}: ${r.songs.length} songs, ${r.videos.length} videos, ${r.albums.length} albums, ${r.artists.length} artists in ${Date.now() - t0} ms`);
   return r;
 }
@@ -950,8 +961,11 @@ async function searchOnce(yt: Innertube, query: string, kind: SearchKind): Promi
   const res: any = await yt.music.search(query);
   for (const section of (res.contents ?? []) as any[]) {
     if (section?.type === 'MusicCardShelf') {
-      out.top = out.top ?? topCard(section);
+      const card = topCard(section);
+      out.top = out.top ?? card;
       collect(section.contents ?? [], out);
+      // songs listed under an artist's own card do not repeat the name
+      if (card?.kind === 'artist') for (const x of out.songs) x.artist = x.artist || card.title;
     } else if (section?.type === 'MusicShelf') {
       collect(section.contents ?? [], out);
     }

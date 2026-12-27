@@ -37,7 +37,9 @@ const EDGE_TAIL = 22; // how far below the row the fade runs out
 export function ScrollEdge({ y, top, inRow }: { y: SharedValue<number>; top: number; inRow?: boolean }) {
   const { theme } = useTheme();
   const dark = theme.colors.glassTint === 'dark';
-  const style = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, y.value / 24)) }));
+  // Paper: Home's picture is light, the page under it dark. The veil comes when the dark sheets reach the header
+  const late = inRow || skinMode.id !== 'paper' ? 0 : 150;
+  const style = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, (y.value - late) / (late ? 60 : 24))) }));
   const perf = usePerfFlags();
   if (!perf.headerBlur) return null; // Lab fps hunt
   const frame = { position: 'absolute' as const, left: inRow ? -16 : 0, right: inRow ? -16 : 0, top: inRow ? -top : 0, height: top + HEADER_H + EDGE_TAIL };

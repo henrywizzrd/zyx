@@ -37,7 +37,7 @@ export function LabStamp({ children }: { children: React.ReactNode }) {
     <View>
       <View pointerEvents="none" accessible accessibilityLabel={`ZYX Lab ${lines.join(', ')}`} style={styles.box}>
         {lines.map((l, i) => (
-          <Text key={i} numberOfLines={1} allowFontScaling={false} style={[styles.line, { color: i ? theme.colors.textSecondary : theme.colors.text }]}>{l}</Text>
+          <Text key={i} numberOfLines={1} allowFontScaling={false} style={[styles.line, { color: i && theme.style !== 'paper' ? theme.colors.textSecondary : theme.colors.text }, theme.style === 'paper' && { textShadowColor: 'rgba(8,24,34,0.9)', textShadowRadius: 3, textShadowOffset: { width: 0, height: 0 } }]}>{l}</Text>
         ))}
       </View>
       {children}

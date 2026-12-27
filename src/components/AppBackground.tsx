@@ -1,4 +1,5 @@
 import { isSkin, toonDark } from '../theme/skin';
+import { PaperGround } from './paper/Scene';
 import { FallingSnow } from './kit/ToonSnow';
 import React, { useEffect } from 'react';
 import Animated, { Easing, interpolateColor, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -25,6 +26,7 @@ export function AppBackground() {
         {landscape ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(12,20,34,0.82)' }]} /> : null}
       </>
     ) : null;
+  if (theme.style === 'paper') return <PaperGround scene={theme.paper?.scene ?? 'sea'} />;
   if (isSkin(theme.style)) return null; // Dot / Material: plain colour
   if (theme.style === 'pop') return <PopPattern />; // Pop: plain colour, or the dots / grid pattern
   if (type === 'preset' || !uri) return theme.preset === 'cover' ? <CoverBackdrop /> : null;
@@ -76,6 +78,7 @@ export function PageBackdrop({ live = false }: { live?: boolean }) {
   const media = type !== 'preset' && !!uri;
   if (theme.style === 'cartoon') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}><ToonBackground still /></View>;
   if (theme.style === 'code') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}>{codeMap ? <codeMap.MapBackground /> : null}</View>;
+  if (theme.style === 'paper') return <PaperGround scene={theme.paper?.scene ?? 'sea'} />;
   if (isSkin(theme.style)) return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]} />;
   if (theme.style === 'pop') return <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: theme.background.color }]}><PopPattern /></View>;
   return (

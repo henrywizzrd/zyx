@@ -9,6 +9,7 @@ import { skinMode } from '../../theme/skin';
 import { ToonBlock } from './ToonBlock';
 import { SnowLayer } from './ToonSnow';
 import { HazeFill } from './HazeFill';
+import { PaperCard } from '../paper/Card';
 
 export type SkinKind = 'up' | 'dn' | 'float';
 // panelDark: a whole sheet that is dark in every theme — a solid dark surface
@@ -47,5 +48,7 @@ export function SkinFill({ radius, kind = 'up', dark, panelDark }: { radius: num
       {toon ? <SnowLayer minW={70} minH={50} /> : null}
     </>
   );
+  // Paper: a raised card is a piece of paper. Small round buttons stay plain
+  if (skinMode.id === 'paper' && kind === 'up' && !dark && !panelDark && radius < 21) return <PaperCard radius={radius} />;
   return fill;
 }

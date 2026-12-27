@@ -12,6 +12,7 @@ export const CONDENSED_FONT = 'ZyxCondensed';
 // Hand-drawn face of the Beach player (21/12): Itim Regular as published (SIL OFL 1.1, licence in
 // assets/fonts/OFL-Itim.txt), under our own name. Has Vietnamese.
 export const HAND_FONT = 'ZyxHand';
+export const PAPER_FONT = 'ZyxPaper';
 
 let ready = false;
 export const fontsLoaded = () => ready;
@@ -50,6 +51,8 @@ export function loadFonts() {
     // Cartoon (22/12): Nunito (SIL OFL 1.1, licence in assets/fonts/OFL-Nunito.txt) at weights 700 and 900
     'ZyxToon-Bold': require('../../assets/fonts/ZyxToon-Bold.ttf'),
     'ZyxToon-Black': require('../../assets/fonts/ZyxToon-Black.ttf'),
+    // Paper style (27/12): Baloo 2 (SIL OFL 1.1, licence in assets/fonts/OFL-Baloo2.txt) at weight 800, for its lyrics
+    [PAPER_FONT]: require('../../assets/fonts/ZyxPaper.ttf'),
     // Code style (26/12): Fira Sans (SIL OFL 1.1, licence in assets/fonts/OFL-FiraSans.txt) at weights 400 and 600
     'ZyxLin-Regular': require('../../assets/fonts/ZyxLin-Regular.ttf'),
     'ZyxLin-Bold': require('../../assets/fonts/ZyxLin-Bold.ttf'),

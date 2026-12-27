@@ -8,7 +8,7 @@ import type { TextStyle, ViewStyle } from 'react-native';
 import type { Theme } from '../../theme/types';
 import type { Palette } from '../../theme/presets';
 import { popMode } from '../../theme/pop';
-import { CODE, skinMode } from '../../theme/skin';
+import { CODE, PAPER, skinMode } from '../../theme/skin';
 
 export interface DeckLook {
   id: 'default' | 'dot' | 'material' | 'pop' | 'cartoon' | 'minimal' | 'code';
@@ -121,6 +121,25 @@ export function deckLook(C: Palette, style: Theme['style']): DeckLook {
       side: { bg: CODE.block, bgOn: CODE.mint, ink: C.text, inkOn: CODE.ink },
       tape: { shell: '#182545', raised: '#24365C', metal: '#5D7299', label: '#DDF7F1', stripes: [CODE.mint, CODE.green, CODE.sky], ink: CODE.ink, pack: '#0B1120' },
       sea: { swells: ['#82DCCC', '#00AA84', '#0E6E7A', '#0B3B55'], deep: '#0B1120', foam: '#E6FFF8', phones: '#F1F7FA' },
+    };
+  }
+  // Paper: a dark sheet, keys of cream paper that turn to the scene's yellow
+  if (style === 'paper') {
+    const P = PAPER[L.scene ?? 'sea'];
+    return {
+      id: 'default', ink: P.cream, on: P.cream, soft: C.textSecondary, bold: '700',
+      sheet: { backgroundColor: L.panelDark, borderRadius: 34, boxShadow: 'inset 0px 0px 0px 1px rgba(255,250,240,0.3)' },
+      screen: { borderRadius: 18, boxShadow: 'inset 0px 4px 10px rgba(0,0,0,0.5)' }, screenBg: P.field,
+      line: P.sung, lineW: 4, dotted: false, dot: { r: 8, fill: P.sung },
+      grid: 'rgba(255,250,240,0.12)', rail: P.field, railW: 5, knob: P.sung, knobInk: P.past,
+      tick: P.land[0], tickBig: C.textSecondary, needle: '#EC6A45',
+      tray: { gap: 4, borderRadius: 18, backgroundColor: 'rgba(0,0,0,0.33)', padding: 4, paddingBottom: 9 },
+      key: (on) => ({ height: 84, borderRadius: 13, backgroundColor: on ? P.sung : P.rim, boxShadow: on ? 'inset 0px 3px 5px rgba(0,0,0,0.27)' : '0px 5px 0px rgba(0,0,0,0.27), inset 0px 1px 0px rgba(255,255,255,0.45)', transform: on ? [{ translateY: 4 }] : [] }),
+      keyInk: () => P.past,
+      lamp: (_, lit) => ({ ...bar(), backgroundColor: lit ? '#EC6A45' : 'rgba(0,0,0,0.2)' }),
+      side: { bg: L.tonal, bgOn: P.sung, ink: P.cream, inkOn: P.past },
+      tape: { shell: P.land[0], raised: P.tones[0], metal: P.unsung, label: P.cream, stripes: [P.sung, P.acc, P.tones[1]], ink: P.past, pack: P.field },
+      sea: { swells: [P.deep[0], P.deep[1], P.deep[2], P.deep[4]], deep: P.field, foam: '#FBF7EC', phones: P.cream },
     };
   }
   // Minimal: one grey sheet, darker grey keys, ink for what is on; no colour and no shadow

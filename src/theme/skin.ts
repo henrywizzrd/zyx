@@ -12,11 +12,15 @@ import type { Palette } from './presets';
 // colour (kit/Img.tsx). Made to go with the Minimal player
 // Code (26/12): the app as a Linux desktop. Every group is a window with a path in its title bar (components/codeui), the
 // dock is a taskbar, a contour map drifts behind; one fixed set of colours, dark only. Made to go with the Code player
-export type SkinId = 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal' | 'code';
-export const isSkin = (s: string | undefined): s is SkinId => s === 'dot' || s === 'material' || s === 'cartoon' || s === 'haze' || s === 'minimal' || s === 'code';
+// Paper (27/12): the app as a shadow box of cut paper. Home's top is a picture made of many sheets, each one moving on its
+// own (components/paper), and the page goes on below it sheet under sheet, a step deeper each time. Two scenes, sea and
+// forest; the colours belong to the scene. Made to go with the Paper player
+export type SkinId = 'dot' | 'material' | 'cartoon' | 'haze' | 'minimal' | 'code' | 'paper';
+export const isSkin = (s: string | undefined): s is SkinId => s === 'dot' || s === 'material' || s === 'cartoon' || s === 'haze' || s === 'minimal' || s === 'code' || s === 'paper';
 export const isHaze = () => skinMode.id === 'haze';
 // the styles whose chrome is a solid block (their buttons on it are filled); Haze keeps bare icons on its blur
 export const solidChrome = () => !!skinMode.id && skinMode.id !== 'haze';
+export const isPaper = () => skinMode.id === 'paper';
 export const isCode = () => skinMode.id === 'code';
 export const isMinimal = () => skinMode.id === 'minimal';
 // Coloured boxes in Minimal. likedBox: Liked Songs and Downloaded, everywhere else their own colour with a white icon.
@@ -45,6 +49,7 @@ export interface SkinLook {
   tonal: string; // a secondary button
   knob: string; // the chosen side of a switch: a raised knob in the track (Dot) or the tonal fill (Material)
   knobShadow?: string;
+  scene?: PaperScene; // Paper: the scene in use
 }
 export const skinMode: { id: SkinId | null; dark: boolean; look: SkinLook } = {
   id: null,
@@ -244,12 +249,36 @@ const CODE_SKIN: { colors: Palette; look: SkinLook } = {
   },
 };
 
+// Paper: the numbers of the approved mock. land: the sheets of the page from the top down; deep: the lyric sheets, light to
+// dark; tones: the papers of the cards; sung / unsung / past: the lyric
+export type PaperScene = 'sea' | 'forest';
+export const PAPER = {
+  sea: { mat: '#efe9dc', well: '#d9d0be', card: '#fbf8f0', ink: '#22303f', light: '#f7f1e2', dim: '#b9c9cf', acc: '#c4532f', glow: '#ffc48a', dock: '#1d4568', sky: '#cdb987', land: ['#325d80', '#2d5475', '#254867', '#1f3b56', '#183047', '#16283b'], bar: ['#4f86a8', '#f3cf92', '#345e82'], cream: '#f6e3bb', rim: '#d9c391', sung: '#f6b765', past: '#1d4763', unsung: '#93c0ce', tones: ['#2f6580', '#28706f', '#3f5c8c', '#365d70'], deep: ['#5b93ae', '#33698c', '#2a5a80', '#234c70', '#1c3f60', '#173452', '#132c47'], field: '#122a40' },
+  forest: { mat: '#e8f3ea', well: '#cfe0cf', card: '#f0f6ea', ink: '#163f36', light: '#f0f8ee', dim: '#b3cdbf', acc: '#d2784a', glow: '#ffe09a', dock: '#1f5a4d', sky: '#a5d5c1', land: ['#367668', '#2e695b', '#275b4f', '#214f46', '#193f38', '#17362f'], bar: ['#4f9683', '#f1d68c', '#34705f'], cream: '#f1e9c0', rim: '#b9dcc6', sung: '#f3cb6b', past: '#17493d', unsung: '#a3d3bb', tones: ['#2f7561', '#3f7a52', '#276b6a', '#3d6d5b'], deep: ['#5fa892', '#357a67', '#2c6a5a', '#255b4d', '#1f4e42', '#1a4238', '#153830'], field: '#12302a' },
+} as const;
+const rgbOf = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)).join(',');
+export const PAPER_EDGE = 'inset 0px 0px 0px 1px rgba(255,250,240,0.36), 0px 1px 1px rgba(0,0,0,0.4), 0px 5px 9px rgba(0,0,0,0.36)';
+function paper(id: PaperScene): { colors: Palette; look: SkinLook } {
+  const P = PAPER[id];
+  return {
+    colors: { bg: P.land[4], surface: P.tones[0], card: P.tones[0], text: P.light, textSecondary: P.dim, accent: P.sung, accentText: P.glow, onAccent: P.past, border: P.land[0], skeleton: 'rgba(255,250,240,0.14)', glass: P.dock, glassRgb: rgbOf(P.dock), glassTint: 'dark', statusBar: 'light-content', switchOff: P.field },
+    look: {
+      up: P.tones[0], upShadow: PAPER_EDGE,
+      dn: P.field, dnShadow: 'inset 0px 3px 7px rgba(0,0,0,0.45), 0px 1px 0px rgba(255,255,255,0.13)',
+      float: P.dock, floatShadow: 'inset 0px 1px 0px rgba(255,255,255,0.2), 0px 2px 2px rgba(0,0,0,0.27), 0px 10px 20px rgba(0,0,0,0.45)',
+      onImage: 'rgba(8,24,34,0.55)', panelDark: P.land[2], tint: P.tones[0], tonal: P.land[0], knob: P.deep[1], knobShadow: '0px 1px 3px rgba(0,0,0,0.4)',
+      well: 'rgba(0,0,0,0.27)', wellShadow: 'inset 0px 2px 5px rgba(0,0,0,0.4)', scene: id,
+    },
+  };
+}
+
 // The palette of a flat style. dark: taken from the Glass theme the user has (a light theme gives the light version).
 // seed: the button colour picked in Appearance (Material only)
 export function skinPalette(id: SkinId, dark: boolean, seed: string): { colors: Palette; look: SkinLook } {
   if (id === 'cartoon') return cartoon(dark, seed);
   if (id === 'haze') return haze(dark, seed);
   if (id === 'code') return CODE_SKIN;
+  if (id === 'paper') return paper(seed === 'forest' ? 'forest' : 'sea');
   if (id === 'minimal') return dark ? MINIMAL_DARK : MINIMAL_LIGHT;
   if (id === 'dot') return dark ? { colors: DOT_DARK, look: DOT_LOOK_DARK } : { colors: DOT_LIGHT, look: DOT_LOOK_LIGHT };
   return material(seed, dark);

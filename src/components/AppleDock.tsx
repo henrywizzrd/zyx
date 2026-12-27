@@ -23,7 +23,7 @@ import { TabId } from '../theme/types';
 import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
 import { LABELS } from './FloatingDock';
-import { CODE, isCode, skinMode, toonEdge, toonSky, solidChrome, isMinimal, mono } from '../theme/skin';
+import { CODE, isCode, skinMode, toonEdge, toonSky, solidChrome, isMinimal, isPaper, mono } from '../theme/skin';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { SmartImage } from './Cover';
 import { usePlayerPick, useProgress, ViewRef } from '../player/PlayerProvider';
@@ -100,7 +100,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
   const code = isCode(); // Code: a floating taskbar — square-ish blocks, a mark under every icon, the time as a line
   const RB = code ? 16 : flat ? 24 : H / 2;
   const RM = code ? 16 : flat ? 20 : MH / 2;
-  const filled = solidChrome() && !flat && !code; // the play button stands on a disc of its own
+  const filled = solidChrome() && !flat && !code && !isPaper(); // the play button stands on a disc of its own
   const bottom = amBottom(insets.bottom);
   const labels = theme.dock.labels;
 

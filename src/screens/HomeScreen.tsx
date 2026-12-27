@@ -1,4 +1,4 @@
-import { isCode, skinMode, isMinimal, greyTile } from '../theme/skin';
+import { isCode, skinMode, isMinimal, isPaper, greyTile } from '../theme/skin';
 import { WinBar, WinFill, type IconName } from '../components/codeui/Win';
 import { HomeDesk, RecentRows } from '../components/codeui/HomeWins';
 import { TOON_GAP, ToonTile } from '../components/kit/ToonTile';
@@ -67,6 +67,8 @@ import { useDisplayFont } from '../theme/fonts';
 import { useOpenContext } from './openContext';
 import { scheduleOnRN } from 'react-native-worklets';
 import { popEdge, popMode, popThumb } from '../theme/pop';
+import { HOME_BODY, HOME_TOP, HomeScene, markSection, usePaperScale } from '../components/paper/Scene';
+import { PaperTone } from '../components/paper/Card';
 
 const PAD = 16;
 type ScrollViewRef = React.ComponentRef<typeof ScrollView>;
@@ -308,8 +310,9 @@ function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
   const toon = skinMode.id === 'cartoon';
   const bare = isMinimal(); // Minimal: no card, a bigger cover and the words lie on the page
   const chipPic = bare ? styles.chipBare : null;
+  let nth = 0; // Paper: the cards take turns in the scene's four papers
   const tile = (key: string, title: string, sub: string | undefined, onPress: () => void, cover: React.ReactNode, wide?: boolean, thumb?: string) => (
-    <Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} accessibilityLabel={title} style={[styles.chip, toon && !wide && { width: '47%' }, wide && styles.chipWide, bare ? { padding: 0 } : glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
+    <PaperTone.Provider key={key} value={[0, 1, 2, 3, 1, 0, 3, 2][nth++ % 8]}><Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} accessibilityLabel={title} style={[styles.chip, toon && !wide && { width: '47%' }, wide && styles.chipWide, bare ? { padding: 0 } : glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
       {toon ? (
         <ToonTile thumb={thumb} liked={key === 'liked'} title={title} sub={sub} cover={cover} />
       ) : (p) => (
@@ -322,7 +325,7 @@ function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
           </View>
         </>
       )}
-    </Tap>
+    </Tap></PaperTone.Provider>
   );
   const iconCover = (name: keyof typeof Ionicons.glyphMap, bg: string, fg = '#FFFFFF') => (
     <View style={[styles.chipCover, { backgroundColor: bg, alignItems: 'center', justifyContent: 'center' }, popThumb(CHIP_R - 6), chipPic]}>
@@ -892,10 +895,14 @@ const SongSections = React.memo(function SongSections({ sections, landscape }: {
     }
   };
   const built = useBuildSteps(sections.length);
+  // Paper: a new sheet of the page starts at every section, with room above its title for what swims or grows there
+  const paper = isPaper() && !landscape;
+  const names = sections.join();
+  useEffect(() => () => names.split(',').forEach((s) => markSection(s, null)), [names]);
   return (
     <>
       {sections.slice(0, built).map((s, i) => (
-        <View key={s} style={{ marginTop: i === 0 ? 0 : isCode() ? 6 : 30 }}>
+        <View key={s} onLayout={landscape ? undefined : (e) => markSection(s, e.nativeEvent.layout.y)} style={{ marginTop: i === 0 ? 0 : isCode() ? 6 : paper ? 78 : 30 }}>
           {isCode() && s !== 'myPlaylists' ? <CodeSection id={s}>{one(s)}</CodeSection> : one(s)}
         </View>
       ))}
@@ -1058,10 +1065,13 @@ export function HomeScreen() {
   // Portrait: the Live / Song / Feed bar floats over the list (HomeSwitcher); the header keeps an empty slot for it and
   // tells it where that slot is. Landscape: the bar sits in the left column like any other row
   const openSupport = useCallback(() => push({ type: 'support' }), [push]);
+  // Paper: the picture stands between the header row and the first cards
+  const paperS = usePaperScale();
+  const paperTall = isPaper() && !landscape ? Math.round((HOME_BODY - HOME_TOP) * paperS) : 0;
   const header = (from: 'up' | 'left') => (
     <Animated.View
       entering={enter(0, from)}
-      style={{ marginBottom: isCode() ? 12 : 22 }}
+      style={paperTall ? { height: paperTall } : { marginBottom: isCode() ? 12 : 22 }}
       onLayout={(e) => {
         // portrait: the list's top padding comes before its header and is not counted in y
         if (!landscape) swAnchor.value = e.nativeEvent.layout.y + rowTop;
@@ -1148,7 +1158,10 @@ export function HomeScreen() {
       )}
       {/* Wrap (15/12): the foil bar that opens the year's Wrap; draws nothing outside December / January or with too little history */}
       {!landscape && <WrapPill />}
-      <SongSections sections={visibleStable} landscape={landscape} />
+      {/* one box, so that a section knows how far down the page it stands (Paper) */}
+      <View onLayout={(e) => markSection(null, e.nativeEvent.layout.y)}>
+        <SongSections sections={visibleStable} landscape={landscape} />
+      </View>
     </Animated.View>
     </View>
   );
@@ -1168,6 +1181,7 @@ export function HomeScreen() {
   );
   return (
     <View style={{ flex: 1 }}>
+      {paperTall ? <HomeScene scene={theme.paper?.scene ?? 'sea'} y={homeY} rowTop={rowTop} sections={forYouShown} on /> : null}
       <GlassScroll y={homeY}>
         <Prof id="Home.list">
           <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} swapStyle={swapStyle} />

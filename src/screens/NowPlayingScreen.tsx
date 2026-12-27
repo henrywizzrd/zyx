@@ -44,6 +44,7 @@ import { BeachNowPlaying } from './BeachPlayer';
 import { FrameNowPlaying } from './FramePlayer';
 import { MinimalNowPlaying } from './MinimalPlayer';
 import { CodeNowPlaying } from './CodePlayer';
+import { PaperNowPlaying } from './PaperPlayer';
 import { FireplaceNowPlaying } from './FireplacePlayer';
 import { LOOK_NAME, PLAYER_LOOKS, lookOf, turns } from '../player/looks';
 import { keepUpright, letTurn } from '../nav/upright';
@@ -294,7 +295,7 @@ const PICK_SPRING = { duration: 420, dampingRatio: 0.86 };
 // next card), so two looks side by side each get their own ink.
 function setInk(theme: PlayerTheme & { colors: { glassTint: string } }, look: Look, tint: ReturnType<typeof useCoverTint>) {
   // vinyl and beach are always dark scenes with white ink, whatever the style
-  const scene = look === 'vinyl' || look === 'beach' || look === 'fireplace' || look === 'frame' || look === 'minimal' || look === 'code';
+  const scene = look === 'vinyl' || look === 'beach' || look === 'fireplace' || look === 'frame' || look === 'minimal' || look === 'code' || look === 'paper';
   const th = { ...theme, player: { ...theme.player, look: scene ? 'vinyl' : look } };
   POP = theme.style === 'pop' && !scene;
   POP_DARK = POP && (tint ? tint.pop.dark : theme.colors.glassTint === 'dark');
@@ -328,6 +329,14 @@ const LookBody = React.memo(function LookBody({ look, onClose }: { look: Look; o
           />
         ) : look === 'minimal' ? (
           <MinimalNowPlaying
+            onClose={onClose}
+            lyricsIcon={(c) => <LyricsIcon on={false} color={c} />}
+            queueIcon={(c) => <QueueIcon color={c} />}
+            shuffleIcon={(c) => <Ionicons name="shuffle" size={ICON} color={c} />}
+            repeatIcon={(mode, c) => <RepeatIcon mode={mode} color={c} />}
+          />
+        ) : look === 'paper' ? (
+          <PaperNowPlaying
             onClose={onClose}
             lyricsIcon={(c) => <LyricsIcon on={false} color={c} />}
             queueIcon={(c) => <QueueIcon color={c} />}

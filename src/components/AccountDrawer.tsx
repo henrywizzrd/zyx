@@ -89,7 +89,7 @@ export function DrawerPush({ children }: { children: React.ReactNode }) {
     return () => void pushSubs.delete(setOn);
   }, []);
   const dark = theme.colors.glassTint === 'dark';
-  const flat = theme.style === 'dot' || theme.style === 'material' || theme.style === 'cartoon' || theme.style === 'pop' || theme.style === 'minimal';
+  const flat = theme.style === 'dot' || theme.style === 'material' || theme.style === 'cartoon' || theme.style === 'pop' || theme.style === 'minimal' || theme.style === 'paper';
   const moved = useAnimatedStyle(() => {
     const d = drawerShift.get();
     const r = interpolate(d, [0, 40], [0, 34], 'clamp');
@@ -144,7 +144,7 @@ export function AccountDrawer() {
   const mat = style === 'material';
   const pop = style === 'pop';
   const toon = style === 'cartoon';
-  const flat = dot || mat || pop || toon || style === 'minimal' || style === 'code'; // a solid panel; Glass keeps the frosted one
+  const flat = dot || mat || pop || toon || style === 'minimal' || style === 'code' || style === 'paper'; // a solid panel; Glass keeps the frosted one
   const text = flat ? theme.colors.text : dark ? '#F2F3F5' : '#15171B';
   const soft = flat ? theme.colors.textSecondary : dark ? 'rgba(255,255,255,0.65)' : 'rgba(0,0,0,0.55)';
   const [open, setOpen] = useState(false);
@@ -277,7 +277,7 @@ export function AccountDrawer() {
 
   if (!open) return null;
 
-  const styleName = style === 'code' ? 'Code' : style === 'haze' ? t('studio.kind.default') : style === 'glass' ? 'In development' : style === 'pop' ? 'Pop' : style === 'dot' ? 'Dot' : toon ? 'Cartoon' : style === 'minimal' ? t('settings.playerMinimal') : 'Material';
+  const styleName = style === 'code' ? 'Code' : style === 'paper' ? t('settings.playerPaper') : style === 'haze' ? t('studio.kind.default') : style === 'glass' ? 'In development' : style === 'pop' ? 'Pop' : style === 'dot' ? 'Dot' : toon ? 'Cartoon' : style === 'minimal' ? t('settings.playerMinimal') : 'Material';
   const meEl = (
     <View style={styles.me}>
       <Tap kind="card" radius={30} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name}>
@@ -312,13 +312,13 @@ export function AccountDrawer() {
   const C = theme.colors;
   const see = (a: number) => (dark ? `rgba(255,255,255,${a})` : `rgba(0,0,0,${a})`);
   const look: VisualLook = {
-    tile: dot ? (dark ? DOT_WELL_DARK.backgroundColor : skinMode.look.dn) : pop ? C.surface : mat ? skinMode.look.float : style === 'code' ? CODE.field : toon || style === 'minimal' ? skinMode.look.up : dark ? '#26272C' : '#F1F1F3',
+    tile: style === 'paper' ? skinMode.look.up : dot ? (dark ? DOT_WELL_DARK.backgroundColor : skinMode.look.dn) : pop ? C.surface : mat ? skinMode.look.float : style === 'code' ? CODE.field : toon || style === 'minimal' ? skinMode.look.up : dark ? '#26272C' : '#F1F1F3',
     solid: text,
     mid: pop ? '#CFCFC9' : see(0.32),
     low: pop ? '#FFFFFF' : see(0.17),
     accent: dot ? RED : C.accent,
     bg: C.bg,
-    card: style === 'code' ? CODE.block : style === 'minimal' ? skinMode.look.tonal : dark ? '#3A3B42' : pop ? '#111111' : '#D9DADF',
+    card: style === 'code' ? CODE.block : style === 'paper' ? skinMode.look.tonal : style === 'minimal' ? skinMode.look.tonal : dark ? '#3A3B42' : pop ? '#111111' : '#D9DADF',
     ink: pop ? '#111111' : undefined,
   };
 

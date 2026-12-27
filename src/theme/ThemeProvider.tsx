@@ -56,7 +56,7 @@ function derive(t: Theme): Theme {
   // palette from the button colour picked in Appearance (green when a cover theme has no fixed colour)
   if (isSkin(t.style)) {
     const seed = ACCENTS[isAccentId(t.material?.accent) ? t.material.accent : 'green'].dark.accent;
-    const skin = t.style === 'haze' ? skinPalette('haze', hazeDark(preset), hazeSeed(t, hazeDark(preset))) : t.style === 'cartoon' ? skinPalette('cartoon', toonDark(t.cartoon), toonSeed(t.cartoon)) : skinPalette(t.style, t.style === 'dot' ? t.dot?.dark === true : t.style === 'minimal' ? t.minimal?.dark === true : t.material?.dark === true, seed);
+    const skin = t.style === 'paper' ? skinPalette('paper', true, t.paper?.scene ?? 'sea') : t.style === 'haze' ? skinPalette('haze', hazeDark(preset), hazeSeed(t, hazeDark(preset))) : t.style === 'cartoon' ? skinPalette('cartoon', toonDark(t.cartoon), toonSeed(t.cartoon)) : skinPalette(t.style, t.style === 'dot' ? t.dot?.dark === true : t.style === 'minimal' ? t.minimal?.dark === true : t.material?.dark === true, seed);
     // Cartoon on a colour band: the page colour is the band's (light or dark)
     const band = t.style === 'cartoon' && t.cartoon?.bg === 'palette' ? TOON_BANDS[t.cartoon.tone ?? 2]?.[toonDark(t.cartoon) ? 1 : 0] : undefined;
     // on the light ice the page's grey second line was lost in the blue: a deep navy instead
@@ -122,7 +122,7 @@ function migrate(saved: unknown): unknown {
   return anchor ? { ...saved, miniPlayer: { ...mp, anchor } } : saved;
 }
 
-const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code'];
+const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code', 'paper'];
 const isLook = (v: unknown): v is PlayerLook => LOOKS.includes(v as PlayerLook);
 
 // Cartoon is the Christmas style: putting it on opens the songs in the fireplace room (Lab, upright). Taking it off gives
@@ -131,11 +131,12 @@ const isLook = (v: unknown): v is PlayerLook => LOOKS.includes(v as PlayerLook);
 function playerFor(t: Theme, style: Theme['style']): Theme['player'] {
   const p = t.player;
   // Code comes with the Code player, and gives back the one used before it (26/12)
-  if (style === 'code' && t.style !== 'code') {
-    const own = (t.style === 'cartoon' && p.look === 'fireplace') || (t.style === 'minimal' && p.look === 'minimal');
-    return { ...p, before: own ? p.before ?? 'frame' : p.look ?? 'classic', look: 'code' };
+  // and Paper with the Paper player (27/12)
+  if ((style === 'code' || style === 'paper') && t.style !== style) {
+    const own = (t.style === 'cartoon' && p.look === 'fireplace') || ((t.style === 'minimal' || t.style === 'code' || t.style === 'paper') && p.look === t.style);
+    return { ...p, before: own ? p.before ?? 'frame' : p.look ?? 'classic', look: style };
   }
-  if (t.style === 'code' && style !== 'code' && p.look === 'code') return playerFor({ ...t, style: 'haze', player: { ...p, look: p.before && p.before !== 'code' ? p.before : 'frame' } }, style);
+  if ((t.style === 'code' || t.style === 'paper') && style !== t.style && p.look === t.style) return playerFor({ ...t, style: 'haze', player: { ...p, look: p.before && p.before !== t.style ? p.before : 'frame' } }, style);
   if (style === 'cartoon' && t.style !== 'cartoon') return { ...p, before: p.look === 'minimal' && t.style === 'minimal' ? p.before ?? 'frame' : p.look ?? 'classic', look: 'fireplace' };
   // Minimal comes with its own player the same way
   const back = (p.look === 'fireplace' && t.style === 'cartoon') || (p.look === 'minimal' && t.style === 'minimal') ? (p.before && p.before !== p.look ? p.before : 'frame') : p.look;
@@ -265,7 +266,7 @@ function sanitize(t: Theme): Theme {
 // ---- trying a look on before using it (Appearance, 25/12)
 // Everything a style lets you pick. Appearance changes a copy of these, draws its small picture from that copy, and hands
 // it over in one go when "Use" is pressed: until then the app does not change.
-export type Look = Pick<Theme, 'preset' | 'followSystem' | 'accent' | 'background' | 'pop' | 'material' | 'dot' | 'minimal' | 'cartoon' | 'glass' | 'buttonShape' | 'effects'>;
+export type Look = Pick<Theme, 'preset' | 'followSystem' | 'accent' | 'background' | 'pop' | 'material' | 'dot' | 'minimal' | 'paper' | 'cartoon' | 'glass' | 'buttonShape' | 'effects'>;
 const LOOK_FIELDS: Record<Theme['style'], (keyof Look)[]> = {
   haze: ['preset', 'followSystem', 'accent'],
   glass: ['preset', 'followSystem', 'accent', 'background', 'glass', 'buttonShape', 'effects'],
@@ -273,12 +274,13 @@ const LOOK_FIELDS: Record<Theme['style'], (keyof Look)[]> = {
   dot: ['dot'],
   minimal: ['minimal'],
   code: [],
+  paper: ['paper'],
   material: ['material'],
   cartoon: ['cartoon', 'background'],
 };
 export const lookOfTheme = (t: Theme): Look => ({
   preset: t.preset, followSystem: t.followSystem, accent: t.accent, background: t.background, pop: t.pop, material: t.material,
-  dot: t.dot, minimal: t.minimal, cartoon: t.cartoon, glass: t.glass, buttonShape: t.buttonShape, effects: t.effects,
+  dot: t.dot, minimal: t.minimal, paper: t.paper, cartoon: t.cartoon, glass: t.glass, buttonShape: t.buttonShape, effects: t.effects,
 });
 // only what belongs to this style: options tried on another one are not carried along
 export function pickLook(style: Theme['style'], look: Look): Partial<Look> {
@@ -464,7 +466,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setPopMode(theme.style === 'pop', theme.colors, theme.pop);
     if (isSkin(theme.style)) {
       const dark = !isLightBg(theme.colors.bg);
-      setSkinMode(theme.style, dark, skinPalette(theme.style, dark, theme.style === 'haze' ? hazeSeed(theme, dark) : theme.style === 'cartoon' ? toonSeed(theme.cartoon) : ACCENTS[theme.material.accent].dark.accent).look);
+      setSkinMode(theme.style, dark, skinPalette(theme.style, dark, theme.style === 'haze' ? hazeSeed(theme, dark) : theme.style === 'cartoon' ? toonSeed(theme.cartoon) : theme.style === 'paper' ? theme.paper?.scene ?? 'sea' : ACCENTS[theme.material.accent].dark.accent).look);
     } else setSkinMode(null, false, null);
     if (styleSeen.current !== theme.style) {
       styleSeen.current = theme.style;

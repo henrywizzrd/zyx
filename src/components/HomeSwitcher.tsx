@@ -15,7 +15,7 @@ import * as Haptics from './vibrate';
 import { useTheme } from '../theme/ThemeProvider';
 import { popMode } from '../theme/pop';
 import { useT } from '../i18n';
-import { skinMode, toonEdge } from '../theme/skin';
+import { skinMode, toonEdge, isPaper, PAPER } from '../theme/skin';
 import { GlassFill, glassShadow } from './Glass';
 import { Tap } from './Tap';
 import { FeedIcon, ForYouIcon, RoomIcon } from './ZyxIcons';
@@ -63,7 +63,8 @@ export function HomeSwitcher({
   const code = skinMode.id === 'code';
   const R = code ? 16 : H / 2;
   const bare = skinMode.id === 'minimal'; // no track: only the chosen side has a grey block
-  const ink = pop ? popMode.ink : theme.colors.text;
+  const paper = isPaper() ? PAPER[skinMode.look.scene ?? 'sea'] : null; // Paper: a piece of cream paper on the picture
+  const ink = pop ? popMode.ink : paper ? paper.ink : theme.colors.text;
   const [labelW, setLabelW] = useState<Record<HomeTabId, number>>({ rooms: 40, forYou: 44, community: 40 });
   // top row (slot): a little tighter so the open bar fits between Donate and the capsule without scaling
   const iconW = slot ? 46 : ICON_W;
@@ -175,7 +176,7 @@ export function HomeSwitcher({
 
   const bar = (
     <GestureDetector gesture={pan}>
-      <Animated.View style={[styles.bar, shell, barStyle]}>
+      <Animated.View style={[styles.bar, shell, paper && { borderRadius: R, boxShadow: '0px 3px 4px rgba(0,0,0,0.33), 0px 9px 14px rgba(0,0,0,0.2)' }, barStyle]}>
         {pop && (
           <>
             {!!popMode.offset && <View pointerEvents="none" style={{ position: 'absolute', left: popMode.offset, top: popMode.offset, right: -popMode.offset, bottom: -popMode.offset, borderRadius: H / 2, backgroundColor: popMode.shadow }} />}
@@ -184,11 +185,11 @@ export function HomeSwitcher({
         )}
         {!pop && !mat && !bare && (
           <View style={[StyleSheet.absoluteFill, { borderRadius: R, overflow: toon ? 'visible' : 'hidden' }]}>
-            <GlassFill radius={R} solid={0.5} slab dock={!code} sunk={!toon && !code && skinMode.id !== 'haze'} />
+            {paper ? <View style={[StyleSheet.absoluteFill, { borderRadius: R, backgroundColor: paper.card }]} /> : <GlassFill radius={R} solid={0.5} slab dock={!code} sunk={!toon && !code && skinMode.id !== 'haze'} />}
           </View>
         )}
         <View style={[StyleSheet.absoluteFill, { borderRadius: R, overflow: 'hidden' }]} pointerEvents="box-none">
-          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: toon ? theme.colors.accent : skinMode.id === 'haze' ? skinMode.look.well : skinMode.id ? skinMode.look.knob : hi }, code && { borderRadius: 12 }, bare && { borderRadius: 14, borderCurve: 'continuous' }, toon ? { bottom: PAD + 3, boxShadow: `0px 3px 0px ${toonEdge(theme.colors.accent)}` } : skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null, hiStyle]} />
+          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: toon ? theme.colors.accent : skinMode.id === 'haze' ? skinMode.look.well : skinMode.id ? skinMode.look.knob : hi }, code && { borderRadius: 12 }, bare && { borderRadius: 14, borderCurve: 'continuous' }, paper ? { backgroundColor: paper.well, boxShadow: 'inset 0px 2px 4px rgba(0,0,0,0.33)' } : toon ? { bottom: PAD + 3, boxShadow: `0px 3px 0px ${toonEdge(theme.colors.accent)}` } : skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null, hiStyle]} />
           <Animated.View style={[styles.row, rowStyle]}>
             {ORDER.map((id, i) => {
               const on = i === sel;

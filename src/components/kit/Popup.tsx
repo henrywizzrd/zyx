@@ -64,6 +64,7 @@ export function usePopLook(force?: boolean): PopLook {
   }
   // black and white styles: on a dark popup over a light theme the ink button turns white
   if (over && (id === 'dot' || id === 'minimal')) return { ...base, sheet: L.panelDark, fill: '#2E2E2E', accent: '#F4F4F4', onAccent: '#111111' };
+  if (id === 'paper') return { ...base, sheet: L.panelDark, fill: L.tonal, danger: '#FF9A86', dangerFill: '#C4532F', radius: 30, frame: { boxShadow: 'inset 0px 0px 0px 1px rgba(255,250,240,0.3), 0px -6px 40px rgba(0,0,0,0.4)' } };
   if (over && id) return { ...base, sheet: L.panelDark, fill: '#34343A' };
   if (id === 'code') return { ...base, sheet: L.up, fill: L.tonal, danger: '#FF6B6B', dangerFill: '#D6454F', radius: 22, btnR: 14, frame: { borderWidth: 1, borderColor: '#23907F', boxShadow: '0px -6px 40px rgba(3,8,16,0.6)' } };
   if (id === 'dot') return { ...base, sheet: L.float, fill: dark ? '#2B2B2B' : L.dn, radius: 40 };
