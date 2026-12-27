@@ -293,7 +293,7 @@ private fun Moment(card: Card) = Box(Modifier.size(150.dp, 170.dp).tap(card.titl
 
 // ---- a part of the day (ZYX Lab, src/components/MomentsSection.tsx: the day of somebody who works)
 
-private enum class Slot(val from: Double, val titleVi: String, val titleEn: String, val vi: String, val en: String) {
+private enum class PartOfDay(val from: Double, val titleVi: String, val titleEn: String, val vi: String, val en: String) {
     Wake(5.0, "Thức dậy", "Waking up", "playlist nhạc buổi sáng nhẹ nhàng", "soft morning music playlist"),
     Before(6.5, "Trước giờ làm", "Before work", "playlist nhạc trước giờ đi làm", "getting ready for work music playlist"),
     Work(8.0, "Giờ làm việc", "At work", "playlist nhạc làm việc văn phòng tập trung", "office focus music playlist"),
@@ -306,16 +306,16 @@ private enum class Slot(val from: Double, val titleVi: String, val titleEn: Stri
     fun title() = say(titleVi, titleEn)
 }
 
-private fun slotNow(): Slot = LocalTime.now().let { it.hour + it.minute / 60.0 }.let { h -> Slot.entries.lastOrNull { h >= it.from } ?: Slot.Sleep }
+private fun slotNow(): PartOfDay = LocalTime.now().let { it.hour + it.minute / 60.0 }.let { h -> PartOfDay.entries.lastOrNull { h >= it.from } ?: PartOfDay.Sleep }
 
 /** Home stays for days: the clock is looked at again each minute it is on screen. */
 @Composable
-private fun rememberSlot(): Slot {
+private fun rememberSlot(): PartOfDay {
     val slot by produceState(slotNow()) { while (true) { value = slotNow(); delay(60_000) } }
     return slot
 }
 
-private fun momentOf(slot: Slot, country: String): com.henrywizzrd.zyx.android.keep.Fetched<List<Card>> {
+private fun momentOf(slot: PartOfDay, country: String): com.henrywizzrd.zyx.android.keep.Fetched<List<Card>> {
     // Vietnam in Vietnamese, where English is spoken in English, anywhere else in English with the country's name
     val ask = when (country) {
         "VN" -> slot.vi

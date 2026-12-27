@@ -207,11 +207,12 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
     val mine by produceState<com.henrywizzrd.zyx.android.keep.Listening?>(null, name, Library.recent) { value = if (name.isEmpty()) null else Library.listening(name) }
     val list = rememberLazyListState()
     BoxWithConstraints(Modifier.fillMaxSize()) {
-        val tall = maxWidth * 1.05f
+        val full = maxWidth
+        val tall = full * 1.05f
         LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), list, PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace())) {
             item("photo", "photo") {
                 Box(Modifier.wide().height(tall)) {
-                    Cover(thumb, maxWidth, 0.dp, Modifier.fillMaxSize().graphicsLayer { translationY = if (list.firstVisibleItemIndex == 0) list.firstVisibleItemScrollOffset * 0.4f else 0f }, true)
+                    Cover(thumb, full, 0.dp, Modifier.fillMaxSize().graphicsLayer { translationY = if (list.firstVisibleItemIndex == 0) list.firstVisibleItemScrollOffset * 0.4f else 0f }, true)
                     Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to Color(0x59000000), 0.25f to Color.Transparent, 0.55f to c.page.copy(alpha = 0.1f), 1f to c.page)))
                     Column(Modifier.align(Alignment.BottomStart).padding(horizontal = PAGE_SIDE)) {
                         Words(name, 36.sp, weight = FontWeight.ExtraBold, lines = 2)
