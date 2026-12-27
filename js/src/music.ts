@@ -491,7 +491,7 @@ const lastThumb = (v: any): string | undefined => {
   return arr[arr.length - 1]?.url;
 };
 // Not in ZYX Lab yet: an artist without a page of their own is plain text, "Artist • Album • 3:12"
-const plainArtist = (n: any): string => str(n?.flex_columns?.[1]?.title).split(' • ').filter((x) => !/^(song|video|bài hát|n\/a)$/i.test(x) && !/^[\d:]+$/.test(x))[0] ?? '';
+const plainArtist = (n: any): string => str(n?.flex_columns?.[1]?.title).split(' • ').filter((x) => !/^(song|video|bài hát|n\/a)$/i.test(x) && !/^[\d:]+$/.test(x) && !/^[\d.,]+\s?\S*\s(views?|plays?|lượt xem|lượt phát)$/i.test(x))[0] ?? '';
 const artistsOf = (n: any): string =>
   n?.artists?.map((a: { name: string }) => a.name).join(', ') || n?.author?.name || n?.authors?.map((a: { name: string }) => a.name).join(', ') || '';
 
@@ -921,8 +921,8 @@ export async function searchMusic(query: string, kind: SearchKind): Promise<Sear
   }
   // Not in ZYX Lab yet: the mixed page often leaves songs, albums or artists out (24 of 33 searches without a song in
   // the logs of 26-27/12). What is missing is asked for by its own kind
-  if (kind === 'all' && (!r.songs.length || !r.artists.length || !r.albums.length)) {
-    const lacking = (['song', 'album', 'artist'] as const).filter((k) => !(k === 'song' ? r.songs : k === 'album' ? r.albums : r.artists).length);
+  if (kind === 'all' && (r.songs.length < 4 || !r.artists.length || !r.albums.length)) {
+    const lacking = (['song', 'album', 'artist'] as const).filter((k) => (k === 'song' ? r.songs.length < 4 : !(k === 'album' ? r.albums : r.artists).length));
     await browse('search what is missing', 10000, async (yt) => {
       await Promise.all(lacking.map((k) => searchFiltered(yt, query, k, r).catch(() => {})));
       return true;

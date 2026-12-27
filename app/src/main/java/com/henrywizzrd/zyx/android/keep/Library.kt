@@ -98,12 +98,8 @@ object Library {
 
     private fun readFavourites() {
         val since = "${System.currentTimeMillis() - 30L * 86_400_000}"
-        favourites = rows(
-            """SELECT t.artist AS artist_name, COUNT(*) AS plays, (SELECT h2.track_id FROM play_history h2 JOIN tracks t2 ON t2.id = h2.track_id
-               WHERE t2.artist = t.artist GROUP BY h2.track_id ORDER BY COUNT(*) DESC LIMIT 1) AS seed
-               FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND t.artist <> '' GROUP BY t.artist ORDER BY plays DESC LIMIT 8""", since,
-        ) { Triple(it.getString(0), it.getInt(1), it.getString(2)) }.mapNotNull { (name, plays, seed) ->
-            rows("SELECT * FROM tracks WHERE id = ?", seed) { song(it) }.firstOrNull()?.let { Favourite(name.substringBefore(',').trim(), plays, it) }
+        favourites = rows("SELECT t.artist, COUNT(*) AS plays FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND t.artist <> '' GROUP BY t.artist ORDER BY plays DESC LIMIT 8", since) { it.getString(0) to it.getInt(1) }.mapNotNull { (name, plays) ->
+            rows("SELECT t.*, COUNT(*) AS n FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE t.artist = ? GROUP BY t.id ORDER BY n DESC LIMIT 1", name) { song(it) }.firstOrNull()?.let { Favourite(name.substringBefore(',').trim(), plays, it) }
         }.distinctBy { it.name.lowercase() }
     }
 
@@ -256,6 +252,7 @@ object Library {
         act("history") {
             save(song)
             db.insert("play_history", null, values("track_id" to song.id, "played_at" to now, "ctx_kind" to "search", "ctx_id" to song.id, "ctx_title" to song.title))
+            if (favourites.isEmpty()) readFavourites()
         }
     }
 

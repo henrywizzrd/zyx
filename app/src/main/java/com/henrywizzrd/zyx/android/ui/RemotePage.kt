@@ -157,6 +157,7 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
                 else -> waiting()
             }
         }
+        ClockShade { list.far() }
         Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.spacedBy(8.dp)) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
             Spacer(Modifier.weight(1f))
@@ -258,6 +259,7 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
                 else -> waiting()
             }
         }
+        ClockShade { list.far() }
         Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
             TopButton(Glyphs.share, say("Chia sẻ", "Share")) { context.shareText("$name\nhttps://music.youtube.com/channel/${place.id}") }
@@ -273,21 +275,22 @@ fun GenrePage(place: Place, onBack: () -> Unit) {
     val scope = rememberCoroutineScope()
     val source = remember(place) { Hot.genre(place.id) }
     LaunchedEffect(place, Net.online) { source.load() }
+    val list = rememberLazyListState()
     var starting by remember { mutableStateOf(false) }
     val rows = source.value
     val first: Card? = rows?.firstNotNullOfOrNull { r: Shelf -> r.cards.firstOrNull { it.kind == "playlist" || it.kind == "album" } }
     Box(Modifier.fillMaxSize()) {
-        LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), contentPadding = PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace())) {
+        LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), list, PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace())) {
             item("head", "head") {
                 Box(Modifier.wide().height(top() + 190.dp).background(Brush.verticalGradient(0f to Color(place.color), 0.5f to Color(place.color).copy(alpha = 0.67f), 1f to Color(place.color).copy(alpha = 0f)))) {
                     Row(Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(horizontal = PAGE_SIDE, vertical = 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                         Words(place.title, 36.sp, Modifier.weight(1f), weight = FontWeight.Black, lines = 2)
                         Box(Modifier.size(56.dp).graphicsLayer { alpha = if (first != null && !starting) 1f else 0.4f }.tap(say("Trộn bài", "Shuffle"), enabled = first != null && !starting) {
                             starting = true
-                            val list = Hot.list(first!!.kind, first.id)
+                            val from = Hot.list(first!!.kind, first.id)
                             scope.launch {
                                 try {
-                                    val songs = withContext(Dispatchers.IO) { list.now() }.songs
+                                    val songs = withContext(Dispatchers.IO) { from.now() }.songs
                                     if (songs.isNotEmpty()) Now.play(songs.shuffled(), 0)
                                 } catch (e: CancellationException) {
                                     throw e
@@ -306,6 +309,7 @@ fun GenrePage(place: Place, onBack: () -> Unit) {
                 else -> items(3, { it }) { Column { Head("…"); WaitRow() } }
             }
         }
+        ClockShade { list.far() }
         Box(Modifier.padding(top = top() + 6.dp, start = PAGE_SIDE)) { TopButton(Glyphs.back, say("Quay lại", "Back"), onBack) }
     }
 }

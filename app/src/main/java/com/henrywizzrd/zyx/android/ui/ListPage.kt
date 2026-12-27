@@ -218,6 +218,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                 Words(songCount(songs.size) + if (time > 0) " • ${lasting(time)}" else "", 14.sp, Modifier.padding(top = 18.dp), color = c.soft)
             }
         }
+        ClockShade { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
         Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
             if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), songs, onBack) }

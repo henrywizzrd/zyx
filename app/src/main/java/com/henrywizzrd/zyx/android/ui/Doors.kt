@@ -176,6 +176,15 @@ fun TabHead(name: String) = Row(Modifier.fillMaxWidth().padding(bottom = 4.dp), 
     AvatarButton()
 }
 
+/** Keeps a page from running through the clock once its top has scrolled away; [y] says how far, in pixels. */
+@Composable
+fun ClockShade(y: () -> Int) {
+    val c = LocalColors.current
+    Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).graphicsLayer { alpha = ((y() - 60.dp.toPx()) / 120.dp.toPx()).coerceIn(0f, 0.94f) }.background(c.page))
+}
+
+fun LazyListState.far() = if (firstVisibleItemIndex > 0) 100_000 else firstVisibleItemScrollOffset
+
 // ---- rows of cards
 
 val PAGE_SIDE = 16.dp

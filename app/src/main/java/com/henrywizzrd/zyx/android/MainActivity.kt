@@ -41,7 +41,8 @@ class MainActivity : ComponentActivity() {
 
     /** A zyx:// link tapped somewhere, or the browser coming back from Google. */
     private fun opened(link: Uri) {
-        if (link.scheme == "zyx-android") Account.back(link) else if (!openLink(link.toString())) toast(say("Link này chưa mở được ở đây", "This link can't be opened here yet"))
+        if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-library") Account.tryBring()
+        else if (link.scheme == "zyx-android") Account.back(link) else if (!openLink(link.toString())) toast(say("Link này chưa mở được ở đây", "This link can't be opened here yet"))
     }
 
     override fun onStart() {

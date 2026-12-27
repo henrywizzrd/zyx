@@ -10,6 +10,7 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.henrywizzrd.zyx.android.BuildConfig
 import com.henrywizzrd.zyx.android.keep.Brought
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.log.AppLog
@@ -396,6 +397,23 @@ object Account {
                 Bringing.Failed
             }
             if (bringing != Bringing.Failed && me?.id == who.id) kept.edit().putLong("brought:${who.id}", System.currentTimeMillis()).putString("owner", who.id).apply()
+        }
+    }
+
+    /** Emulator builds only: a made-up copy with the odd things real ones hold, taken in twice. */
+    fun tryBring() {
+        if (BuildConfig.TRY_SOUND.isEmpty()) return
+        val day = 86_400_000L
+        val now = System.currentTimeMillis()
+        val copy = JSONObject(
+            """{"v":1,"theme":{},"tracks":[["dQw4w9WgXcQ","First","One, Two","Album",212.5,"https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg"],["fOT0BUpITw8","Second","One",null,0,null],["8fIUkINS1uo","Third","Three",null,100,"file:///gone.jpg"]],
+            "playlists":[["pl_a","From the account",1,1,${now},"file:///cover.jpg",null],["pl_b","Empty one",0,1,2,null,"About it"]],
+            "items":[["pl_a","dQw4w9WgXcQ",0,1],["pl_a","fOT0BUpITw8",1,1],["pl_a","dQw4w9WgXcQ",5,1],["pl_gone","fOT0BUpITw8",0,1]],
+            "liked":[["fOT0BUpITw8",${now}],["8fIUkINS1uo",5]],"saved":[["artist","UCx","An artist","",null,3],["album","MPREb_x","An album","One",null,2]],
+            "history":[["dQw4w9WgXcQ",${now - day},"playlist","pl_a","x",null,200],["dQw4w9WgXcQ",${now - 2 * day},"search","dQw4w9WgXcQ","First",null,null],["fOT0BUpITw8",${now - 4 * day},"search","y","Second",null,12.5]]}"""
+        )
+        scope.launch {
+            repeat(2) { AppLog.add("account", "made-up library: ${Library.bring(copy)}, ${Library.entries("pl_a").size} songs in the list, ${Library.liked.size} liked, ${Library.saved.size} kept, days ${Library.days} · link/Account.kt tryBring()") }
         }
     }
 
