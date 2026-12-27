@@ -38,4 +38,4 @@
 - Theme Paper: Queue A is on Lab; speed of Home and the player on the Galaxy A51; then the remaining screens of the mock.
 - Theme idea from the owner (2026-12-27): layered paper art in a frame (shadow box), each layer moving on its own.
 - ZYX Android self-update: the owner still has to install 0.1.27 by hand once and allow "Install unknown apps"; the first renewal by itself (0.1.28 or later) has not been seen on a real phone yet.
-- Paper app icons (sea, forest): style A, no sun, drawn like the app's scenes; the owner approved the sea (junk boat, lettering behind the waves) and the forest (waterfall behind the lettering, green deer). Open: which one each app wears. Real icon files need a native build. Generator: `icon6.py` in the paper mock folder.
+- Paper app icons: DONE 2026-12-28. ZYX Android wears the forest; Lab offers Sea and Forest in Settings, App icon, on builds after 711 (default icon unchanged).
