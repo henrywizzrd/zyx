@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 12"
+community: "Community 13"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_13
 ---
 
 # makeFeedAudio()
@@ -22,17 +22,17 @@ tags:
 - [[dot-toggle()]] - `method` [EXTRACTED]
 - [[begin()]] - `contains` [EXTRACTED]
 - [[begin2()]] - `contains` [EXTRACTED]
-- [[build()_1]] - `contains` [EXTRACTED]
+- [[build()]] - `contains` [EXTRACTED]
 - [[drop()]] - `contains` [EXTRACTED]
 - [[dropAhead()]] - `contains` [EXTRACTED]
 - [[feedAudio.ts]] - `contains` [EXTRACTED]
 - [[feedSound.tsx]] - `imports` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
-- [[look()]] - `contains` [EXTRACTED]
+- [[look()_2]] - `contains` [EXTRACTED]
 - [[prepare()]] - `contains` [EXTRACTED]
 - [[release()]] - `contains` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
-- [[start()_1]] - `contains` [EXTRACTED]
+- [[start()]] - `contains` [EXTRACTED]
 - [[stop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_13

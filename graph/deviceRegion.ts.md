@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/deviceRegion.ts"
 type: "code"
-community: "Community 18"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_15
 ---
 
 # deviceRegion.ts
@@ -22,4 +22,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 51
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step_2]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[finish()_3]] - code - src/screens/onboarding/Onboarding.tsx
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[ref_expo_web_browser]] - concept
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[sb()_7]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_74]] - code - src/screens/AuthScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[dot-onPress()_3]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_1]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Grey()]] - code - src/components/kit/Img.tsx
+- [[Icon]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()]] - code - src/components/kit/notch.ts
+- [[onImagePill()]] - code - src/components/kit/pill.ts
+- [[onImageText()]] - code - src/components/kit/pill.ts
+- [[styles_81]] - code - src/components/kit/ProfileHeroCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,69 +53,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 36]]
-- 17 edges to [[_COMMUNITY_Community 94]]
-- 11 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 14]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 82]]
 - 10 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 23]]
 - 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 112, connects to 42 communities
-- [[auth.ts]] - degree 70, connects to 30 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 10 communities
-- [[changeUsername()]] - degree 7, connects to 3 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
+- [[ProfileHeroCard.tsx]] - degree 52, connects to 18 communities
+- [[CardFrame.tsx]] - degree 32, connects to 8 communities
+- [[ProfileHeroCard()]] - degree 22, connects to 8 communities
+- [[AvatarFrame()]] - degree 10, connects to 4 communities
+- [[onImagePill()]] - degree 7, connects to 4 communities

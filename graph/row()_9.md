@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 68"
+community: "Community 7"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_7
 ---
 
 # row()
@@ -17,9 +17,9 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
-- [[like()]] - `calls` [EXTRACTED]
+- [[like()_1]] - `calls` [EXTRACTED]
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[row()_9]] - `calls` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_7

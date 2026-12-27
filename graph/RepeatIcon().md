@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 24"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_24
 ---
 
 # RepeatIcon()
@@ -19,4 +19,4 @@ tags:
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 - [[controlRow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_24

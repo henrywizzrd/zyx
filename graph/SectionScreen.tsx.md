@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_8
 ---
 
 # SectionScreen.tsx
@@ -39,7 +39,7 @@ tags:
 - [[RangeChips()]] - `contains` [EXTRACTED]
 - [[RegionButton()]] - `contains` [EXTRACTED]
 - [[RegionPicker()]] - `imports` [EXTRACTED]
-- [[RoundGlass()]] - `contains` [EXTRACTED]
+- [[RoundGlass()_1]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionKind]] - `imports` [EXTRACTED]
 - [[SectionPage]] - `imports` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[setSaved()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[songItem()]] - `contains` [EXTRACTED]
-- [[styles_26]] - `contains` [EXTRACTED]
+- [[styles_107]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -114,4 +114,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_8

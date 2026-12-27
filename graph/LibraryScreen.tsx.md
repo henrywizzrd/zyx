@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_23
 ---
 
 # LibraryScreen.tsx
@@ -23,7 +23,7 @@ tags:
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CodeProfile()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()_1]] - `contains` [EXTRACTED]
+- [[CoverBox()]] - `contains` [EXTRACTED]
 - [[CoverCropper()]] - `imports` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup()]] - `imports` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[Entry_1]] - `contains` [EXTRACTED]
 - [[FOLDER_COLORS]] - `contains` [EXTRACTED]
 - [[FeedIcon()]] - `imports` [EXTRACTED]
-- [[Filter_4]] - `contains` [EXTRACTED]
+- [[Filter_2]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack()]] - `imports` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
@@ -48,11 +48,11 @@ tags:
 - [[Image()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
-- [[Item_4]] - `contains` [EXTRACTED]
+- [[Item_3]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KindButtons()]] - `imports` [EXTRACTED]
 - [[LAND_LEFT()]] - `contains` [EXTRACTED]
-- [[LAYOUT_ICON_1]] - `contains` [EXTRACTED]
+- [[LAYOUT_ICON]] - `contains` [EXTRACTED]
 - [[LAYOUT_ORDER]] - `contains` [EXTRACTED]
 - [[LibCell()]] - `imports` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[LibraryWindow()]] - `imports` [EXTRACTED]
 - [[LibraryWins.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_11]] - `contains` [EXTRACTED]
+- [[MaskedView_4]] - `contains` [EXTRACTED]
 - [[NEW_ITEM]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PLANE_D]] - `imports` [EXTRACTED]
@@ -73,7 +73,7 @@ tags:
 - [[PickedImage]] - `imports` [EXTRACTED]
 - [[Piece()]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -153,7 +153,7 @@ tags:
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
-- [[lum()_2]] - `contains` [EXTRACTED]
+- [[lum()_1]] - `contains` [EXTRACTED]
 - [[mono()_1]] - `imports` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `imports` [EXTRACTED]
@@ -163,7 +163,7 @@ tags:
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popEdge()]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
-- [[popRow()]] - `imports` [EXTRACTED]
+- [[popRow()_1]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[presence.ts]] - `imports_from` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
@@ -183,12 +183,12 @@ tags:
 - [[scrollContext.tsx]] - `imports_from` [EXTRACTED]
 - [[setOnlyDownloaded()]] - `imports` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
-- [[sheet()_3]] - `imports` [EXTRACTED]
+- [[sheet()_1]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_96]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -197,8 +197,8 @@ tags:
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
 - [[useDownloads()]] - `imports` [EXTRACTED]
-- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOffline()]] - `imports` [EXTRACTED]
@@ -215,4 +215,4 @@ tags:
 - [[whenPlayed()]] - `imports` [EXTRACTED]
 - [[withAlpha()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_23

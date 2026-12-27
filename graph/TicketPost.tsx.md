@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_42
 ---
 
 # TicketPost.tsx
@@ -15,7 +15,7 @@ tags:
 - [[ActionBox()]] - `contains` [EXTRACTED]
 - [[Burst()]] - `contains` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName_2]] - `contains` [EXTRACTED]
+- [[IconName]] - `contains` [EXTRACTED]
 - [[Look_3]] - `contains` [EXTRACTED]
 - [[PARTICLE_COLORS]] - `contains` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
@@ -38,11 +38,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[styles_104]] - `contains` [EXTRACTED]
+- [[styles_70]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useTicketLook()]] - `contains` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[zig()]] - `contains` [EXTRACTED]
 - [[zigPoints()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_42

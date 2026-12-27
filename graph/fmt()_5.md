@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/MinimalPlayer.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 5"
-location: "L44"
+community: "Community 3"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_3
 ---
 
 # fmt()
 
 ## Connections
-- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Timeline]] - `calls` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[card()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_3

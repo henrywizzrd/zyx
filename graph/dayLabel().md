@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 5"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_5
 ---
 
 # dayLabel()
@@ -16,4 +16,4 @@ tags:
 - [[dayOf()_1]] - `calls` [EXTRACTED]
 - [[openSend()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,21 +1,17 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 15"
-location: "L46"
+community: "Community 17"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_17
 ---
 
 # nameOf()
 
 ## Connections
-- [[camel()]] - `calls` [EXTRACTED]
-- [[wordsOf()]] - `calls` [EXTRACTED]
-- [[write.ts]] - `contains` [EXTRACTED]
-- [[writeCode()]] - `calls` [EXTRACTED]
-- [[writeInfo()]] - `calls` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_17

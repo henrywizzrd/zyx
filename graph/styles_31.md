@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/LibraryWins.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 25"
-location: "L215"
+community: "Community 14"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[LibraryWins.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_14

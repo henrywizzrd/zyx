@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/data/crashReports.ts"
 type: "code"
-community: "Community 43"
-location: "L42"
+community: "Community 5"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_5
 ---
 
 # subs
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[crashReports.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_5

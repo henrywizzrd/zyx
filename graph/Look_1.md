@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/widgets/types.ts"
 type: "code"
-community: "Community 16"
-location: "L285"
+community: "Community 18"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_18
 ---
 
 # Look
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
+- [[widgetstypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_18

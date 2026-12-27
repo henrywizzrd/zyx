@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 42"
-location: "L323"
+community: "Community 1"
+location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_1
 ---
 
 # SleepValue()
@@ -16,8 +16,8 @@ tags:
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Left()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[clock()_4]] - `calls` [EXTRACTED]
+- [[clock()_3]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_1

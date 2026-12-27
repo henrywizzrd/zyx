@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 45"
+community: "Community 15"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_15
 ---
 
 # _DockModeNote
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[themetypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_15

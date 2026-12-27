@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 148"
+community: "Community 54"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_54
 ---
 
 # nudge()
@@ -15,4 +15,4 @@ tags:
 - [[Scale()]] - `contains` [EXTRACTED]
 - [[clean()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_54

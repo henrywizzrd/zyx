@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchLayoutScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 20"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_20
 ---
 
 # Choice()
@@ -17,4 +17,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_20

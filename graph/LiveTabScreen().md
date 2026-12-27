@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 3"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_3
 ---
 
 # LiveTabScreen()
@@ -25,11 +25,11 @@ tags:
 - [[askCode()]] - `contains` [EXTRACTED]
 - [[card()_1]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[goLive()_1]] - `contains` [EXTRACTED]
+- [[goLive()]] - `contains` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[join()]] - `contains` [EXTRACTED]
 - [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[open()_2]] - `contains` [EXTRACTED]
+- [[open()_8]] - `contains` [EXTRACTED]
 - [[refresh()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useActiveRoom()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_3

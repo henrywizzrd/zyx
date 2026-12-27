@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 52
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[day()_1]] - code - src/components/codeui/LibraryWins.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[inWindow()]] - code - src/screens/LibraryScreen.tsx
-- [[lum()_2]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[open()_11]] - code - src/screens/LibraryScreen.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[publicSwitchNotice()]] - code - src/data/db.ts
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[savedView()]] - code - src/screens/LibraryScreen.tsx
-- [[setFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[setSort()]] - code - src/screens/LibraryScreen.tsx
-- [[sheet()_3]] - code - src/components/useSongMenu.ts
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[side()]] - code - src/screens/LibraryScreen.tsx
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tap()_1]] - code - src/screens/LibraryScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[whenPlayed()]] - code - src/components/codeui/LibraryWins.tsx
-- [[withAlpha()_1]] - code - src/screens/LibraryScreen.tsx
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/004_community.sql
+- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,48 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 146]]
+- 7 edges to [[_COMMUNITY_Community 113]]
+- 6 edges to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 120]]
+- 6 edges to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[LibraryScreen()]] - degree 99, connects to 33 communities
-- [[renderItems()]] - degree 19, connects to 8 communities
-- [[dismissPublicSwitchNotice()]] - degree 4, connects to 3 communities
-- [[publicSwitchNotice()]] - degree 4, connects to 3 communities
-- [[openLib2Menu()]] - degree 5, connects to 2 communities
+- [[public.profiles]] - degree 37, connects to 5 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities

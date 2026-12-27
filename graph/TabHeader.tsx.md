@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_2
 ---
 
 # TabHeader.tsx
@@ -22,7 +22,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `contains` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatusVeil()]] - `contains` [EXTRACTED]
@@ -52,9 +52,9 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
-- [[styles_73]] - `contains` [EXTRACTED]
+- [[styles_43]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_2

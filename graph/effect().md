@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/sceneShaders.ts"
 type: "code"
-community: "Community 15"
+community: "Community 19"
 location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_19
 ---
 
 # effect()
@@ -17,4 +17,4 @@ tags:
 - [[sceneShaders.ts]] - `contains` [EXTRACTED]
 - [[waveShader()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_19

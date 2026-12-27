@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 43"
+community: "Community 95"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_95
 ---
 
 # BLUR_PICKS
@@ -15,4 +15,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[blurLevel.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_95

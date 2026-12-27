@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 130
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[assert_3]] - code - scripts/test/import-missing.test.js
-- [[fill()]] - code - scripts/test/import-missing.test.js
-- [[fs_4]] - code - scripts/test/import-missing.test.js
-- [[has()_1]] - code - scripts/test/import-missing.test.js
-- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
-- [[mod_2]] - code - scripts/test/import-missing.test.js
-- [[path_5]] - code - scripts/test/import-missing.test.js
-- [[pure]] - code - scripts/test/import-missing.test.js
-- [[src_3]] - code - scripts/test/import-missing.test.js
-- [[test_2]] - code - scripts/test/import-missing.test.js
-- [[ts_3]] - code - scripts/test/import-missing.test.js
-- [[want()]] - code - scripts/test/import-missing.test.js
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app]] - code - scripts/ci/android-release-tuning.js
+- [[fs_6]] - code - scripts/ci/android-release-tuning.js
+- [[g]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile]] - code - scripts/ci/android-release-tuning.js
+- [[more]] - code - scripts/ci/android-release-tuning.js
+- [[path_7]] - code - scripts/ci/android-release-tuning.js
+- [[props_8]] - code - scripts/ci/android-release-tuning.js
+- [[propsFile]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[import-missing.test.js]] - degree 16, connects to 5 communities
+- [[android-release-tuning.js]] - degree 11, connects to 2 communities

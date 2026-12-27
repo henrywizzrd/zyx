@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 39"
-location: "L720"
+community: "Community 24"
+location: "L1514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_24
 ---
 
 # styles
 
 ## Connections
-- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/android-release-tuning.js"
 type: "code"
-community: "Community 154"
+community: "Community 130"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_130
 ---
 
 # rulesFile
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[android-release-tuning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_130

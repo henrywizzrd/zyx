@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 23"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_23
 ---
 
 # openLibMore()
@@ -15,4 +15,4 @@ tags:
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_23

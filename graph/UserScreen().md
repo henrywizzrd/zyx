@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 60"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_60
 ---
 
 # UserScreen()
@@ -28,12 +28,12 @@ tags:
 - [[getMutuals()]] - `calls` [EXTRACTED]
 - [[isMat()]] - `calls` [EXTRACTED]
 - [[listenTogether()]] - `contains` [EXTRACTED]
-- [[load()_2]] - `contains` [EXTRACTED]
+- [[load()_1]] - `contains` [EXTRACTED]
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[shareProfile()]] - `contains` [EXTRACTED]
-- [[tabBtn()_1]] - `contains` [EXTRACTED]
-- [[toggleFollow()_1]] - `contains` [EXTRACTED]
+- [[tabBtn()_2]] - `contains` [EXTRACTED]
+- [[toggleFollow()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_60

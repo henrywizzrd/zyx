@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 63
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[Box()]] - code - src/components/drawer/visuals.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
-- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Icon]] - code - src/components/AccountDrawer.tsx
-- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Pic()_1]] - code - src/components/drawer/visuals.tsx
-- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
-- [[Sweep()]] - code - src/components/AccountDrawer.tsx
-- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[VisualLook]] - code - src/components/drawer/visuals.tsx
-- [[close()_6]] - code - src/components/AccountDrawer.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[finish()_5]] - code - src/components/AccountDrawer.tsx
-- [[go()_4]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[row()_8]] - code - src/components/AccountDrawer.tsx
-- [[see()]] - code - src/components/AccountDrawer.tsx
-- [[styles_83]] - code - src/components/AccountDrawer.tsx
-- [[subs_21]] - code - src/components/AccountDrawer.tsx
-- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[Step_2]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[ref_expo_web_browser]] - concept
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_10]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_95]] - code - src/screens/AuthScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,38 +47,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 52]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 92]]
+- 13 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 82, connects to 25 communities
-- [[AccountDrawer()]] - degree 40, connects to 13 communities
-- [[openMyQr()]] - degree 9, connects to 6 communities
-- [[visuals.tsx]] - degree 14, connects to 3 communities
-- [[Pic()_1]] - degree 4, connects to 1 community
+- [[auth.ts]] - degree 70, connects to 26 communities
+- [[AuthScreen.tsx]] - degree 45, connects to 8 communities
+- [[sb()_10]] - degree 15, connects to 2 communities
+- [[signIn()]] - degree 8, connects to 2 communities
+- [[changeUsername()]] - degree 7, connects to 2 communities

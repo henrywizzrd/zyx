@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 80"
+community: "Community 135"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_135
 ---
 
 # .lamp()
 
 ## Connections
-- [[bar()_4]] - `calls` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 - [[deckLook()]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_135

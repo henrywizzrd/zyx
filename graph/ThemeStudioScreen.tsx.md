@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_17
 ---
 
 # ThemeStudioScreen.tsx
@@ -40,8 +40,7 @@ tags:
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LIGHT_DARK]] - `contains` [EXTRACTED]
 - [[Label()_3]] - `contains` [EXTRACTED]
-- [[LensMaterial]] - `imports` [EXTRACTED]
-- [[Look_2]] - `imports` [EXTRACTED]
+- [[Look]] - `imports` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf()]] - `imports` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
@@ -59,12 +58,12 @@ tags:
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[PaneProps]] - `contains` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
-- [[STYLES_102]] - `contains` [EXTRACTED]
+- [[STYLES_37]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_4]] - `imports` [EXTRACTED]
+- [[Seg()_2]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
@@ -84,7 +83,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_3]] - `imports` [EXTRACTED]
+- [[Toggle()]] - `imports` [EXTRACTED]
 - [[ToneChip()]] - `contains` [EXTRACTED]
 - [[ToonAccent]] - `imports` [EXTRACTED]
 - [[ToonMini()]] - `contains` [EXTRACTED]
@@ -97,6 +96,7 @@ tags:
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[hasLiquidGlass]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isLens()]] - `imports` [EXTRACTED]
 - [[isLightBg()]] - `imports` [EXTRACTED]
 - [[lookKey()]] - `imports` [EXTRACTED]
 - [[lookOfTheme()]] - `imports` [EXTRACTED]
@@ -133,4 +133,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_17

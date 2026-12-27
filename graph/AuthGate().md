@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthGate.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 38"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_38
 ---
 
 # AuthGate()
@@ -28,4 +28,4 @@ tags:
 - [[useDot()]] - `calls` [EXTRACTED]
 - [[useSession()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_38

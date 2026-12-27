@@ -1,17 +1,18 @@
 ---
-source_file: "src/widgets/layouts.android.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 96"
-location: "L66"
+community: "Community 79"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_79
 ---
 
 # go()
 
 ## Connections
-- [[Streak()]] - `contains` [EXTRACTED]
+- [[RoomPage()]] - `contains` [EXTRACTED]
+- [[setRoomSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_79

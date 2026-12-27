@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 6"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_6
 ---
 
 # playerProgress
@@ -21,4 +21,4 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_6

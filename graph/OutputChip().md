@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 1"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_1
 ---
 
 # OutputChip()
@@ -21,4 +21,4 @@ tags:
 - [[phone()]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_1

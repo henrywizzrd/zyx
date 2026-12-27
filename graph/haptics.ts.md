@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 29"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_32
 ---
 
 # haptics.ts
@@ -45,4 +45,4 @@ tags:
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_32

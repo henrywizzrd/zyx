@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 30"
-location: "L379"
+community: "Community 11"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_11
 ---
 
 # clock()
 
 ## Connections
-- [[Bar()_3]] - `calls` [EXTRACTED]
-- [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
+- [[FindSongSheet()]] - `calls` [EXTRACTED]
+- [[FindSongSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_11

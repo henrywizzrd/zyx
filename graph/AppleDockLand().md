@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_6]] - `calls` [EXTRACTED]
 - [[DockGlyph()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]

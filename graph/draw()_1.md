@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 43"
+community: "Community 59"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_59
 ---
 
 # draw()
@@ -17,4 +17,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[useGrayCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_59

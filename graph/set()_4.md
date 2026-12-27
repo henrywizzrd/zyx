@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 75"
-location: "L24"
+community: "Community 21"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_21
 ---
 
 # set()
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_21

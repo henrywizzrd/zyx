@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 14"
-location: "L350"
+community: "Community 10"
+location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[LogScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostComposer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_10

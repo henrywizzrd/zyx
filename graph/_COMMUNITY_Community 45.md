@@ -1,51 +1,53 @@
 ---
 type: community
-members: 38
+members: 40
 ---
 
 # Community 45
 
-**Members:** 38 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
-- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LANGUAGES]] - code - src/i18n/strings.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LensRim]] - code - src/components/glass/materials.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[materials.ts]] - code - src/components/glass/materials.ts
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[themetypes.ts]] - code - src/theme/types.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[dot-art()]] - code - src/components/codeui/LibraryWins.tsx
+- [[dot-open()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[BAND_2]] - code - src/components/codeui/TopPath.tsx
+- [[BAND_END]] - code - src/components/codeui/TopPath.tsx
+- [[BAND_TOP]] - code - src/components/codeui/TopPath.tsx
+- [[BAR_H]] - code - src/components/codeui/Win.tsx
+- [[CODE]] - code - src/theme/skin.ts
+- [[CellInfo]] - code - src/components/codeui/LibraryWins.tsx
+- [[Dash()]] - code - src/components/codeui/LibraryWins.tsx
+- [[DeskItem]] - code - src/components/codeui/HomeWins.tsx
+- [[Dots_1]] - code - src/components/codeui/Win.tsx
+- [[FolderBack]] - code - src/components/codeui/Glyph.tsx
+- [[Glyph.tsx]] - code - src/components/codeui/Glyph.tsx
+- [[HomeDesk()]] - code - src/components/codeui/HomeWins.tsx
+- [[HomeWins.tsx]] - code - src/components/codeui/HomeWins.tsx
+- [[IconName_2]] - code - src/components/codeui/Win.tsx
+- [[KIND_ICON]] - code - src/components/codeui/LibraryWins.tsx
+- [[KindButtons()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibCell()]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibKind]] - code - src/components/codeui/LibraryWins.tsx
+- [[LibraryWins.tsx]] - code - src/components/codeui/LibraryWins.tsx
+- [[MONO]] - code - src/components/codeui/Win.tsx
+- [[Path()]] - code - src/components/codeui/Win.tsx
+- [[RecentRows()]] - code - src/components/codeui/HomeWins.tsx
+- [[Sq()]] - code - src/components/codeui/Win.tsx
+- [[TOP_PATH_H]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath.tsx]] - code - src/components/codeui/TopPath.tsx
+- [[WIN_GAP]] - code - src/components/codeui/Win.tsx
+- [[Win.tsx]] - code - src/components/codeui/Win.tsx
+- [[ago()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[lastDays()]] - code - src/components/codeui/HomeWins.tsx
+- [[mmss()]] - code - src/components/codeui/HomeWins.tsx
+- [[name()_1]] - code - src/components/codeui/LibraryWins.tsx
+- [[round()_2]] - code - src/components/codeui/HomeWins.tsx
+- [[slug()]] - code - src/components/codeui/Win.tsx
+- [[styles_73]] - code - src/components/codeui/HomeWins.tsx
+- [[styles_74]] - code - src/components/codeui/LibraryWins.tsx
+- [[styles_75]] - code - src/components/codeui/Win.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,40 +57,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 18]]
-- 18 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 33 edges to [[_COMMUNITY_Community 0]]
+- 28 edges to [[_COMMUNITY_Community 1]]
+- 28 edges to [[_COMMUNITY_Community 9]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 70]]
 - 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 165]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[themetypes.ts]] - degree 62, connects to 16 communities
-- [[presets.ts]] - degree 18, connects to 10 communities
-- [[Palette]] - degree 9, connects to 6 communities
-- [[strings.ts]] - degree 10, connects to 5 communities
-- [[Theme]] - degree 18, connects to 4 communities
+- [[CODE]] - degree 23, connects to 15 communities
+- [[Win.tsx]] - degree 38, connects to 12 communities
+- [[LibraryWins.tsx]] - degree 38, connects to 8 communities
+- [[HomeWins.tsx]] - degree 33, connects to 7 communities
+- [[TopPath.tsx]] - degree 28, connects to 5 communities

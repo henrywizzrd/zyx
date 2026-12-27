@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/015_music_rooms.sql"
 type: "code"
-community: "Community 38"
+community: "Community 40"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_40
 ---
 
 # public.room_epoch_ms()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[015_music_rooms.sql]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_40

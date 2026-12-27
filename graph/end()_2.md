@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 15"
-location: "L110"
+community: "Community 36"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_36
 ---
 
 # end()
 
 ## Connections
-- [[writeCode()]] - `contains` [EXTRACTED]
+- [[gone()_1]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[startImport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_36

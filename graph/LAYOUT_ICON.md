@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 22"
-location: "L66"
+community: "Community 23"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_23
 ---
 
 # LAYOUT_ICON
 
 ## Connections
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_23

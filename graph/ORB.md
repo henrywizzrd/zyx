@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 24"
+community: "Community 34"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_34
 ---
 
 # ORB
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[alex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_34

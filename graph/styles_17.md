@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/components/search/SearchFocus.tsx"
 type: "code"
-community: "Community 113"
-location: "L123"
+community: "Community 0"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_0

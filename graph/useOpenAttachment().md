@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 7"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_7
 ---
 
 # useOpenAttachment()
 
 ## Connections
-- [[Card_1]] - `calls` [EXTRACTED]
+- [[Card_2]] - `calls` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
 - [[PostCard()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_7

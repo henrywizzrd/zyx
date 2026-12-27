@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 95"
+community: "Community 18"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_18
 ---
 
 # TOON_ACCENTS
@@ -16,4 +16,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_18

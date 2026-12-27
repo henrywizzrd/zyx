@@ -1,20 +1,21 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 35"
-location: "L123"
+community: "Community 22"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_22
 ---
 
 # pick()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[close()_5]] - `calls` [EXTRACTED]
-- [[fromFile()]] - `calls` [EXTRACTED]
-- [[fromPhone()]] - `calls` [EXTRACTED]
+- [[ReactButton()]] - `contains` [EXTRACTED]
+- [[cacheSet()]] - `calls` [EXTRACTED]
+- [[popIcon()]] - `calls` [EXTRACTED]
+- [[reactionEmoji()]] - `calls` [EXTRACTED]
+- [[sendReaction()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_22

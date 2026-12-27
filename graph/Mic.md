@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 79"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_79
 ---
 
 # Mic
@@ -15,4 +15,4 @@ tags:
 - [[Room.tsx]] - `contains` [EXTRACTED]
 - [[RoomPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_79

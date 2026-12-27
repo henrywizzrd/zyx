@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_43
 ---
 
 # BeachPlayer.tsx
@@ -16,13 +16,13 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[HAND_FONT]] - `imports` [EXTRACTED]
-- [[Letter()_1]] - `contains` [EXTRACTED]
+- [[Letter()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_7]] - `contains` [EXTRACTED]
+- [[Row()_6]] - `contains` [EXTRACTED]
 - [[SURGE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
@@ -53,11 +53,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[rgb()_1]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_42]] - `contains` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -72,6 +72,5 @@ tags:
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
-- [[useVoiceOn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_43

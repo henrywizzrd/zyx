@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/Stretchy.tsx"
 type: "code"
 community: "Community 9"
-location: "L319"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

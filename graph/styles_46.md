@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 35"
-location: "L404"
+community: "Community 20"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_20
 ---
 
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[StatementScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_20

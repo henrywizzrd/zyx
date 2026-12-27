@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 7"
-location: "L1186"
+community: "Community 25"
+location: "L1028"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_25
 ---
 
 # buildChain()
@@ -14,10 +14,13 @@ tags:
 ## Connections
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[applyMode()]] - `calls` [EXTRACTED]
+- [[epicChain()]] - `calls` [EXTRACTED]
+- [[epicDose()]] - `calls` [EXTRACTED]
+- [[epicKey()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[impulse()]] - `calls` [EXTRACTED]
-- [[keep()_1]] - `contains` [EXTRACTED]
+- [[keep()]] - `contains` [EXTRACTED]
 - [[roomImpulse()]] - `calls` [EXTRACTED]
 - [[roomSeconds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_25

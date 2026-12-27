@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 22"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_22
 ---
 
 # real()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PeoplePopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_22

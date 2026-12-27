@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/kit/ArtistCard.tsx"
 type: "code"
-community: "Community 3"
-location: "L150"
+community: "Community 2"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

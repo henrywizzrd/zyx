@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/motion.tsx"
+source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 33"
-location: "L14"
+community: "Community 42"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_42
 ---
 
 # subs
 
 ## Connections
-- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_42

@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 42"
-location: "L31"
+community: "Community 7"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_7
 ---
 
 # clock()
 
 ## Connections
-- [[SleepPage()]] - `calls` [EXTRACTED]
-- [[SleepValue()]] - `calls` [EXTRACTED]
-- [[pages.tsx]] - `contains` [EXTRACTED]
+- [[Bar()_4]] - `calls` [EXTRACTED]
+- [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_7

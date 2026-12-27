@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/LibraryWins.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 1"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_1
 ---
 
 # CodeProfile()
@@ -22,4 +22,4 @@ tags:
 - [[ref_assets_code_banner_webp]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_1

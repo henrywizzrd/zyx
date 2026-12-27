@@ -1,62 +1,71 @@
 ---
 type: community
-members: 49
+members: 58
 ---
 
 # Community 31
 
-**Members:** 49 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[Letter()_1]] - code - src/screens/BeachPlayer.tsx
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[Row()_7]] - code - src/screens/BeachPlayer.tsx
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
-- [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[at()_2]] - code - src/components/Slider.tsx
-- [[audio()]] - code - src/music/lazy.ts
-- [[band()_1]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[hold()_1]] - code - src/components/Slider.tsx
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()]] - code - src/screens/BeachPlayer.tsx
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()]] - code - src/screens/beachFlat.ts
-- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[rgb()_1]] - code - src/screens/BeachPlayer.tsx
-- [[rng()]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_42]] - code - src/screens/BeachPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,34 +75,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 5]]
-- 14 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 11 edges to [[_COMMUNITY_Community 124]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[BeachPlayer.tsx]] - degree 61, connects to 16 communities
-- [[audio()]] - degree 30, connects to 10 communities
-- [[BeachNowPlaying()]] - degree 35, connects to 7 communities
-- [[Slider()]] - degree 21, connects to 6 communities
-- [[beachFlat.ts]] - degree 19, connects to 1 community
+- [[appIcons.ts]] - degree 82, connects to 10 communities
+- [[ref_expo]] - degree 2, connects to 1 community

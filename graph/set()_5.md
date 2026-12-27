@@ -1,17 +1,20 @@
 ---
-source_file: "src/screens/SearchLayoutScreen.tsx"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 8"
-location: "L30"
+community: "Community 29"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_29
 ---
 
 # set()
 
 ## Connections
-- [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_29

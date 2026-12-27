@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/AboutStep.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 29"
-location: "L105"
+community: "Community 16"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_16
 ---
 
 # styles
 
 ## Connections
-- [[AboutStep.tsx]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_16

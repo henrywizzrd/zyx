@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 82"
-location: "L194"
+community: "Community 77"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_77
 ---
 
 # styles
 
 ## Connections
-- [[AlexScreen.tsx]] - `contains` [EXTRACTED]
+- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_77

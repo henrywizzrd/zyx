@@ -1,19 +1,17 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 3"
-location: "L35"
+community: "Community 45"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_45
 ---
 
 # ago()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[RecentRows()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_45

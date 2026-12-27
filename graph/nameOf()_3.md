@@ -1,22 +1,21 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 26"
-location: "L38"
+community: "Community 19"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_19
 ---
 
 # nameOf()
 
 ## Connections
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
+- [[camel()]] - `calls` [EXTRACTED]
+- [[wordsOf()]] - `calls` [EXTRACTED]
+- [[write.ts]] - `contains` [EXTRACTED]
+- [[writeCode()]] - `calls` [EXTRACTED]
+- [[writeInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_19

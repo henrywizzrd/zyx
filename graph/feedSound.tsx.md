@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/feedSound.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_3
 ---
 
 # feedSound.tsx
@@ -41,4 +41,4 @@ tags:
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_3

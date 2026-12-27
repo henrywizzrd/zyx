@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 0"
-location: "L30"
+community: "Community 14"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_14
 ---
 
 # MaskedView
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_14

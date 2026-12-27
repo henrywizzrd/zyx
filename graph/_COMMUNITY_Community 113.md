@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 113
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Ask_1]] - code - src/components/GlassWarning.tsx
-- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
-- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
-- [[PICKS]] - code - src/components/GlassWarning.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[memoryGb()]] - code - src/components/GlassWarning.tsx
-- [[open()]] - code - src/components/GlassWarning.tsx
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
-- [[styles_17]] - code - src/components/GlassWarning.tsx
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,24 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[GlassWarning.tsx]] - degree 38, connects to 13 communities
-- [[shouldWarn()]] - degree 6, connects to 2 communities
-- [[beforeGlass()]] - degree 4, connects to 1 community
-- [[GlassWarningHost()]] - degree 4, connects to 1 community
-- [[memoryGb()]] - degree 3, connects to 1 community
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/types.ts"
 type: "code"
-community: "Community 132"
+community: "Community 18"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_18
 ---
 
 # .updateSnapshot()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Handle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_18

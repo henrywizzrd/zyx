@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchLayoutScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_20
 ---
 
 # SearchLayoutScreen.tsx
@@ -22,14 +22,14 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SEARCH_LAYOUTS]] - `imports` [EXTRACTED]
 - [[SEARCH_TABS]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchArt]] - `imports` [EXTRACTED]
 - [[SearchLayout]] - `imports` [EXTRACTED]
 - [[SearchLayoutScreen()]] - `contains` [EXTRACTED]
-- [[Seg()_4]] - `imports` [EXTRACTED]
+- [[Seg()_2]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton()]] - `imports` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_3]] - `imports` [EXTRACTED]
+- [[Toggle()]] - `imports` [EXTRACTED]
 - [[getSearchLayout()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 76
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[EASE_2]] - code - src/components/HomeSwitcher.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[Icon()_2]] - code - src/components/HomeSwitcher.tsx
-- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
-- [[ORDER_1]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TABS_2]] - code - src/components/HomeBento.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[apply()_4]] - code - src/components/vibrate.ts
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[listeners_7]] - code - src/components/vibrate.ts
-- [[ref_expo_haptics]] - concept
-- [[setHaptics()]] - code - src/components/vibrate.ts
-- [[styles_97]] - code - src/components/HomeBento.tsx
-- [[styles_98]] - code - src/components/HomeSwitcher.tsx
-- [[vibrate.ts]] - code - src/components/vibrate.ts
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_9]] - code - src/components/deck/DeckSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[show()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[state_4]] - code - src/player/sleepTimer.ts
+- [[subs_28]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,38 +41,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 35]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 15 edges to [[_COMMUNITY_Community 48]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[vibrate.ts]] - degree 32, connects to 16 communities
-- [[HomeBento.tsx]] - degree 37, connects to 11 communities
-- [[HomeSwitcher.tsx]] - degree 37, connects to 11 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
-- [[TabTile()]] - degree 9, connects to 5 communities
+- [[DeckSheet()]] - degree 48, connects to 12 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 21, connects to 7 communities
+- [[useSleepTimerSheet()]] - degree 14, connects to 6 communities
+- [[cancelSleepTimer()]] - degree 8, connects to 2 communities

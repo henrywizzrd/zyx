@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_72
 ---
 
 # PlayerTransition.tsx
@@ -47,7 +47,7 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition()]] - `contains` [EXTRACTED]
-- [[Rect_2]] - `contains` [EXTRACTED]
+- [[Rect_3]] - `contains` [EXTRACTED]
 - [[RestingPlayer()]] - `contains` [EXTRACTED]
 - [[SPRING_7]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
@@ -77,7 +77,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_82]] - `contains` [EXTRACTED]
+- [[styles_103]] - `contains` [EXTRACTED]
 - [[usePlayerActive()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `contains` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vinylArt]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_72

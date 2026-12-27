@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_45
 ---
 
 # Win.tsx
@@ -17,11 +17,11 @@ tags:
 - [[CODE]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Dots]] - `contains` [EXTRACTED]
+- [[Dots_1]] - `contains` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeWins.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName_1]] - `contains` [EXTRACTED]
+- [[IconName_2]] - `contains` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryWins.tsx]] - `imports_from` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TopPath.tsx]] - `imports_from` [EXTRACTED]
 - [[WIN_GAP]] - `contains` [EXTRACTED]
-- [[Win()]] - `contains` [EXTRACTED]
+- [[Win()_1]] - `contains` [EXTRACTED]
 - [[WinBar()]] - `contains` [EXTRACTED]
 - [[WinFill()]] - `contains` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
@@ -49,6 +49,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `re_exports` [EXTRACTED]
 - [[slug()]] - `contains` [EXTRACTED]
-- [[styles_32]] - `contains` [EXTRACTED]
+- [[styles_75]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_45

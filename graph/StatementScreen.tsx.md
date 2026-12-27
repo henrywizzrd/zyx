@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_20
 ---
 
 # StatementScreen.tsx
@@ -16,15 +16,15 @@ tags:
 - [[CHANNEL_KEY]] - `contains` [EXTRACTED]
 - [[Donation]] - `imports` [EXTRACTED]
 - [[DonorRow()]] - `imports` [EXTRACTED]
-- [[FILTERS_2]] - `contains` [EXTRACTED]
-- [[Filter_2]] - `contains` [EXTRACTED]
+- [[FILTERS_1]] - `contains` [EXTRACTED]
+- [[Filter_1]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
-- [[Seg()_4]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
+- [[Seg()_2]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StatementScreen()]] - `contains` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Way_1]] - `imports` [EXTRACTED]
+- [[Way]] - `imports` [EXTRACTED]
 - [[donations.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[money()]] - `contains` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shortDay()]] - `imports` [EXTRACTED]
-- [[styles_49]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[usd()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFundingPage()]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wayOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_20

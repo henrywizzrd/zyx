@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 81"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_81
 ---
 
 # onTap()
@@ -17,4 +17,4 @@ tags:
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[swapPlaces()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_81

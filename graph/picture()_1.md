@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 5"
-location: "L230"
+community: "Community 2"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_2
 ---
 
 # picture()
@@ -15,4 +15,4 @@ tags:
 - [[MinimalNowPlaying()]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 28"
-location: "L1181"
+community: "Community 27"
+location: "L1175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_27
 ---
 
 # fresh()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[usePlayerPickLater()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 17"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_26
 ---
 
 # appUpdate.ts
@@ -40,7 +40,7 @@ tags:
 - [[downloadApk()]] - `contains` [EXTRACTED]
 - [[freshNow()]] - `contains` [EXTRACTED]
 - [[freshOf()]] - `contains` [EXTRACTED]
-- [[fs()]] - `contains` [EXTRACTED]
+- [[fs()_2]] - `contains` [EXTRACTED]
 - [[get()]] - `contains` [EXTRACTED]
 - [[getInstaller()]] - `contains` [EXTRACTED]
 - [[installApk()]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[is32()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[later()_1]] - `contains` [EXTRACTED]
+- [[later()]] - `contains` [EXTRACTED]
 - [[latestNow()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[newer()]] - `contains` [EXTRACTED]
@@ -61,9 +61,9 @@ tags:
 - [[releaseNotes()]] - `contains` [EXTRACTED]
 - [[setInstaller()]] - `contains` [EXTRACTED]
 - [[shouldOffer()]] - `contains` [EXTRACTED]
-- [[subs_9]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `contains` [EXTRACTED]
+- [[subs_7]] - `contains` [EXTRACTED]
+- [[subscribe()_2]] - `contains` [EXTRACTED]
 - [[useInstaller()]] - `contains` [EXTRACTED]
 - [[useUpdate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_26

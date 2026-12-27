@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 146
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 8 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[walk()]] - degree 6, connects to 1 community
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

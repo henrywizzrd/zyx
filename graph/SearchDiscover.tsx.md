@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_33
 ---
 
 # SearchDiscover.tsx
@@ -39,7 +39,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SongRow()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS_2]] - `contains` [EXTRACTED]
 - [[Tab_1]] - `contains` [EXTRACTED]
 - [[TabWords()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
@@ -72,7 +72,7 @@ tags:
 - [[shelfCard()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_75]] - `contains` [EXTRACTED]
+- [[styles_60]] - `contains` [EXTRACTED]
 - [[tasteJob]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
@@ -87,4 +87,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_33

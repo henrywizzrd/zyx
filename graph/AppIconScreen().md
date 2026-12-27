@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 149"
+community: "Community 143"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_143
 ---
 
 # AppIconScreen()
@@ -30,4 +30,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wordIconId()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_143

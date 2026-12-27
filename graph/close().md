@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/components/feed/TalkPopup.tsx"
 type: "code"
-community: "Community 15"
-location: "L69"
+community: "Community 11"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_11
 ---
 
 # close()
 
 ## Connections
-- [[split()_1]] - `contains` [EXTRACTED]
+- [[Panels()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_11

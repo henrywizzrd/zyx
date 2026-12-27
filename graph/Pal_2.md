@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MinimalPlayer.tsx"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 5"
-location: "L40"
+community: "Community 4"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # Pal
 
 ## Connections
-- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_4

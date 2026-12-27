@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 138"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_18
 ---
 
 # sync.tsx
@@ -24,6 +24,8 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[bigThumb()]] - `imports` [EXTRACTED]
 - [[buildLooks()]] - `imports` [EXTRACTED]
+- [[check.ts]] - `imports_from` [EXTRACTED]
+- [[checkSigning()]] - `imports` [EXTRACTED]
 - [[cover()]] - `contains` [EXTRACTED]
 - [[hasWidgets]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -43,4 +45,4 @@ tags:
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_18

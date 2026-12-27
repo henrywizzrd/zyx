@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_0
 ---
 
 # LiveTabScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[Bone()]] - `imports` [EXTRACTED]
 - [[ClosedSign()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -47,9 +47,9 @@ tags:
 - [[WinFill()]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
-- [[cover()_1]] - `contains` [EXTRACTED]
+- [[cover()_3]] - `contains` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_2]] - `contains` [EXTRACTED]
+- [[fmt()_5]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_92]] - `contains` [EXTRACTED]
+- [[styles_18]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -77,4 +77,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 11"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_11
 ---
 
 # PopupSheet()
@@ -36,12 +36,12 @@ tags:
 - [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports` [EXTRACTED]
-- [[close()_3]] - `contains` [EXTRACTED]
-- [[gone()_3]] - `contains` [EXTRACTED]
-- [[leave()_1]] - `contains` [EXTRACTED]
+- [[close()_1]] - `contains` [EXTRACTED]
+- [[gone()]] - `contains` [EXTRACTED]
+- [[leave()]] - `contains` [EXTRACTED]
 - [[swiped()]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_11

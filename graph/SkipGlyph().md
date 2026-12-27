@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 28"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_28
 ---
 
 # SkipGlyph()
@@ -26,7 +26,7 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[controlRow()]] - `calls` [EXTRACTED]
-- [[controls()]] - `calls` [EXTRACTED]
+- [[controls()_1]] - `calls` [EXTRACTED]
 - [[tri()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_28

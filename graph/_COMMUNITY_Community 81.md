@@ -1,37 +1,36 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 81
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[IconName_2]] - code - src/components/TicketPost.tsx
-- [[Look_3]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[styles_104]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_6]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[getCollection()_1]] - code - src/data/collection.ts
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
+- [[paste()]] - code - src/screens/ImportScreen.tsx
+- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()_4]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[songOf()_1]] - code - src/data/collection.ts
+- [[styles_108]] - code - src/screens/MyCollectionScreen.tsx
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
+- [[useCollection()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,41 +40,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 35]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 86]]
+- 13 edges to [[_COMMUNITY_Community 99]]
+- 12 edges to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 89, connects to 31 communities
-- [[TicketPost.tsx]] - degree 32, connects to 8 communities
-- [[RoomTicket.tsx]] - degree 9, connects to 5 communities
-- [[shapeMode]] - degree 3, connects to 2 communities
-- [[RoomTicket()]] - degree 4, connects to 1 community
+- [[MyCollectionScreen.tsx]] - degree 83, connects to 26 communities
+- [[showToast()]] - degree 22, connects to 12 communities
+- [[ListPopup()]] - degree 15, connects to 7 communities
+- [[LibrarySheet()]] - degree 18, connects to 5 communities
+- [[useCollection()]] - degree 7, connects to 3 communities

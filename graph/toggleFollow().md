@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 25"
-location: "L117"
+community: "Community 60"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_60
 ---
 
 # toggleFollow()
 
 ## Connections
-- [[ArtistScreen()]] - `contains` [EXTRACTED]
-- [[setSaved()]] - `calls` [EXTRACTED]
+- [[UserScreen()]] - `contains` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -1,71 +1,83 @@
 ---
 type: community
-members: 58
+members: 70
 ---
 
 # Community 19
 
-**Members:** 58 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[native]] - code - src/data/appIcons.ts
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
+- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
+- [[BR]] - code - src/components/codePlayer/write.ts
+- [[C]] - code - src/components/codePlayer/write.ts
+- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
+- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeRow]] - code - src/components/codePlayer/write.ts
+- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
+- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
+- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
+- [[Line]] - code - src/components/codePlayer/write.ts
+- [[Part]] - code - src/components/codePlayer/write.ts
+- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
+- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
+- [[SPREAD]] - code - src/components/codePlayer/crt.ts
+- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[SceneAt]] - code - src/components/codePlayer/sceneMath.ts
+- [[Token]] - code - src/components/codePlayer/write.ts
+- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[c()]] - code - src/components/codePlayer/write.ts
+- [[call()]] - code - src/components/codePlayer/write.ts
+- [[camel()]] - code - src/components/codePlayer/write.ts
+- [[cell()_2]] - code - src/components/codePlayer/write.ts
+- [[cells()]] - code - src/components/codePlayer/write.ts
+- [[close()_2]] - code - src/components/codePlayer/write.ts
+- [[crt.ts]] - code - src/components/codePlayer/crt.ts
+- [[crtShader()]] - code - src/components/codePlayer/crt.ts
+- [[cut()]] - code - src/components/codePlayer/write.ts
+- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[drop()_1]] - code - src/components/codePlayer/CodeStage.tsx
+- [[ease()]] - code - src/components/codePlayer/sceneMath.ts
+- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[end()_1]] - code - src/components/codePlayer/write.ts
+- [[fade()]] - code - src/components/codePlayer/sceneMath.ts
+- [[field()]] - code - src/components/codePlayer/write.ts
+- [[flash()]] - code - src/components/codePlayer/sceneMath.ts
+- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[galaxyUniforms()]] - code - src/components/codePlayer/sceneMath.ts
+- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[hitAt()]] - code - src/components/codePlayer/sceneMath.ts
+- [[made]] - code - src/components/codePlayer/sceneShaders.ts
+- [[nameOf()_3]] - code - src/components/codePlayer/write.ts
+- [[pairs()]] - code - src/components/codePlayer/write.ts
+- [[partAt()]] - code - src/components/codePlayer/write.ts
+- [[picture()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[rnd()_1]] - code - src/components/codePlayer/sceneMath.ts
+- [[row()_1]] - code - src/components/codePlayer/write.ts
+- [[row()_2]] - code - src/components/codePlayer/write.ts
+- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[sceneMath.ts]] - code - src/components/codePlayer/sceneMath.ts
+- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
+- [[shake()]] - code - src/components/codePlayer/sceneMath.ts
+- [[sinceHit()]] - code - src/components/codePlayer/sceneMath.ts
+- [[split()]] - code - src/components/codePlayer/write.ts
+- [[strip()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[time()]] - code - src/components/codePlayer/write.ts
+- [[typing()]] - code - src/components/codePlayer/write.ts
+- [[up()]] - code - src/components/codePlayer/write.ts
+- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[waveUniforms()]] - code - src/components/codePlayer/sceneMath.ts
+- [[waves()]] - code - src/components/codePlayer/sceneMath.ts
+- [[wordsOf()]] - code - src/components/codePlayer/write.ts
+- [[write.ts]] - code - src/components/codePlayer/write.ts
+- [[writeCode()]] - code - src/components/codePlayer/write.ts
+- [[writeInfo()]] - code - src/components/codePlayer/write.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,17 +87,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 136]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 168]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 12 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 82, connects to 9 communities
-- [[ref_expo]] - degree 2, connects to 1 community
+- [[CodeStage.tsx]] - degree 46, connects to 9 communities
+- [[CodeStage()]] - degree 11, connects to 3 communities
+- [[write.ts]] - degree 22, connects to 1 community
+- [[sceneShaders.ts]] - degree 12, connects to 1 community
+- [[Scene()]] - degree 11, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/HeroPager.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 4"
-location: "L19"
+community: "Community 8"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_8
 ---
 
 # .onPress()
 
 ## Connections
-- [[HeroPage]] - `method` [EXTRACTED]
+- [[Btn_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_8

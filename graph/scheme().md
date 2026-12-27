@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 138"
-location: "L32"
+community: "Community 18"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_18
 ---
 
 # scheme()
@@ -16,4 +16,4 @@ tags:
 - [[ref_expo_constants]] - `imports_from` [EXTRACTED]
 - [[sync.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_18

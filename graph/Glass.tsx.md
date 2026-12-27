@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_21
 ---
 
 # Glass.tsx
 
 ## Connections
-- [[AG_1]] - `contains` [EXTRACTED]
+- [[AG]] - `contains` [EXTRACTED]
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -44,7 +44,6 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[InsideBlurTargetCtx]] - `imports` [EXTRACTED]
-- [[LENS_1]] - `imports` [EXTRACTED]
 - [[LG]] - `contains` [EXTRACTED]
 - [[LGModule]] - `contains` [EXTRACTED]
 - [[Lens.tsx]] - `imports_from` [EXTRACTED]
@@ -52,7 +51,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_9]] - `contains` [EXTRACTED]
+- [[MaskedView_3]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NoLens()]] - `contains` [EXTRACTED]
@@ -97,6 +96,7 @@ tags:
 - [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[liquidGlassModule]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
+- [[lookOfGlass()]] - `imports` [EXTRACTED]
 - [[materials.ts]] - `re_exports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[mono()_1]] - `imports` [EXTRACTED]
@@ -126,4 +126,4 @@ tags:
 - [[useLiquidEpochIf()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_21

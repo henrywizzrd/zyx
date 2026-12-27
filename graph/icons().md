@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 153"
-location: "L82"
+community: "Community 18"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_18
 ---
 
 # icons()
@@ -22,4 +22,4 @@ tags:
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[sync.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_18

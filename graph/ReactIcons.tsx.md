@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_22
 ---
 
 # ReactIcons.tsx
@@ -28,4 +28,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[strip()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_22

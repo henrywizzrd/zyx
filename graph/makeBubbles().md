@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 83"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_83
 ---
 
 # makeBubbles()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EffectOverlay()]] - `calls` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_83

@@ -1,43 +1,44 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 61
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[MaskedView_9]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_2]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_7]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ring()_1]] - code - src/components/Glass.tsx
-- [[styles_82]] - code - src/components/PlayerTransition.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[Caret()]] - code - src/screens/CodePlayer.tsx
+- [[CodeNowPlaying()]] - code - src/screens/CodePlayer.tsx
+- [[CodePlayer.tsx]] - code - src/screens/CodePlayer.tsx
+- [[EASE_2]] - code - src/screens/CodePlayer.tsx
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FX_NAME]] - code - src/screens/CodePlayer.tsx
+- [[Files]] - code - src/screens/CodePlayer.tsx
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[Mono()]] - code - src/screens/CodePlayer.tsx
+- [[Prompt()]] - code - src/screens/CodePlayer.tsx
+- [[TabId_1]] - code - src/screens/CodePlayer.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[Terminal()]] - code - src/screens/CodePlayer.tsx
+- [[TimeBar()]] - code - src/screens/CodePlayer.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[cmd()]] - code - src/screens/CodePlayer.tsx
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[get()_1]] - code - src/player/PlayerProvider.tsx
+- [[mm()]] - code - src/screens/CodePlayer.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[read()_3]] - code - src/screens/CodePlayer.tsx
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[styles_93]] - code - src/screens/CodePlayer.tsx
+- [[subs_25]] - code - src/components/AudioModeSheet.tsx
+- [[usePlayerPick()]] - code - src/player/PlayerProvider.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,32 +48,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 23 edges to [[_COMMUNITY_Community 14]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 72, connects to 21 communities
-- [[PlayerTransition()]] - degree 20, connects to 8 communities
-- [[ArtSlab()]] - degree 10, connects to 5 communities
-- [[useHeavyReady()]] - degree 5, connects to 4 communities
-- [[lightOpen.ts]] - degree 9, connects to 3 communities
+- [[usePlayerPick()]] - degree 100, connects to 32 communities
+- [[CodePlayer.tsx]] - degree 55, connects to 14 communities
+- [[CodeNowPlaying()]] - degree 17, connects to 6 communities
+- [[AudioModeSheet.tsx]] - degree 18, connects to 5 communities
+- [[fontsLoaded()]] - degree 9, connects to 5 communities

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/MomentsSection.tsx"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 40"
-location: "L121"
+community: "Community 30"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_30
 ---
 
 # open()
 
 ## Connections
-- [[MomentsSection()]] - `contains` [EXTRACTED]
+- [[SupportScreen()]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_30

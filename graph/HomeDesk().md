@@ -1,31 +1,31 @@
 ---
 source_file: "src/components/codeui/HomeWins.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 45"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_45
 ---
 
 # HomeDesk()
 
 ## Connections
-- [[Dots]] - `calls` [EXTRACTED]
+- [[Dots_1]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeWins.tsx]] - `contains` [EXTRACTED]
 - [[MyPlaylists()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Win()]] - `calls` [EXTRACTED]
+- [[Win()_1]] - `calls` [EXTRACTED]
 - [[WinBar()]] - `calls` [EXTRACTED]
 - [[WinFill()]] - `calls` [EXTRACTED]
 - [[lastDays()]] - `indirect_call` [INFERRED]
-- [[round()]] - `contains` [EXTRACTED]
+- [[round()_2]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_45

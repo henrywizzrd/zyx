@@ -1,19 +1,21 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 30"
-location: "L47"
+community: "Community 57"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_57
 ---
 
 # save()
 
 ## Connections
-- [[cacheSet()]] - `calls` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[markSeen()]] - `calls` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+- [[perfFlags.ts]] - `contains` [EXTRACTED]
+- [[resetPerfFlags()]] - `calls` [EXTRACTED]
+- [[setPerfFlag()]] - `calls` [EXTRACTED]
+- [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 83"
-location: "L129"
+community: "Community 33"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_33
 ---
 
 # go()
 
 ## Connections
-- [[RoomPage()]] - `contains` [EXTRACTED]
-- [[setRoomSize()]] - `calls` [EXTRACTED]
+- [[useDiscover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_33

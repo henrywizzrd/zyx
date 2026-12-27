@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/components/search/layout.ts"
 type: "code"
-community: "Community 17"
-location: "L108"
+community: "Community 33"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_33
 ---
 
 # subs
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
+- [[searchlayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_33

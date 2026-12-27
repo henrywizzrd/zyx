@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 141
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Status]] - code - src/music/lyrics.ts
-- [[cache_3]] - code - src/music/lyrics.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[inflight_1]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[h()]] - code - src/components/haptics.ts
+- [[haptic()]] - code - src/components/Tap.tsx
+- [[hapticPress()]] - code - src/components/haptics.ts
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +24,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 11 communities
-- [[fetchLyrics()]] - degree 9, connects to 3 communities
+- [[hapticSnap()]] - degree 25, connects to 11 communities
+- [[hapticPress()]] - degree 8, connects to 4 communities
+- [[haptic()]] - degree 5, connects to 3 communities
+- [[h()]] - degree 5, connects to 2 communities
+- [[onBubbleHold()]] - degree 2, connects to 1 community

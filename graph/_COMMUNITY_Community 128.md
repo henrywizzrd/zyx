@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 128
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point_1]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 7 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[loadSkiaImage()]] - degree 4, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

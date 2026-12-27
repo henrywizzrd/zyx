@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BordersScreen.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 66"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_66
 ---
 
 # BordersScreen()
@@ -23,7 +23,7 @@ tags:
 - [[ownedFrames()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useStreak()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[wearBorder()]] - `calls` [EXTRACTED]
 - [[wearFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_66

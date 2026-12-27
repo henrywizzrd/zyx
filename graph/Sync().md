@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 138"
-location: "L107"
+community: "Community 18"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_18
 ---
 
 # Sync()
@@ -17,7 +17,7 @@ tags:
 - [[cover()]] - `calls` [EXTRACTED]
 - [[icons()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[scheme()]] - `calls` [EXTRACTED]
 - [[streakAhead()]] - `calls` [EXTRACTED]
 - [[sync.tsx]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[useWidgetLooks()]] - `calls` [EXTRACTED]
 - [[widgets()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_18

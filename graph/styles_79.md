@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L283"
+community: "Community 5"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_5

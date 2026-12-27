@@ -1,17 +1,18 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 131"
-location: "L166"
+community: "Community 1"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_1
 ---
 
 # add()
 
 ## Connections
-- [[useSwipePile()]] - `contains` [EXTRACTED]
+- [[Scanner()]] - `contains` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_1

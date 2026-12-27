@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 70"
+community: "Community 7"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_7
 ---
 
 # mono()
@@ -17,18 +17,18 @@ tags:
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[ArtSlab()]] - `calls` [EXTRACTED]
-- [[Card_1]] - `calls` [EXTRACTED]
+- [[Card_2]] - `calls` [EXTRACTED]
 - [[CardTalk()]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ClosedSign()]] - `calls` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_3]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
-- [[End()_4]] - `calls` [EXTRACTED]
+- [[End()_5]] - `calls` [EXTRACTED]
 - [[FeedHistoryScreen.tsx]] - `imports` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[RoomCard()]] - `calls` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
+- [[Row()_10]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
@@ -83,7 +83,7 @@ tags:
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[names()_1]] - `calls` [EXTRACTED]
 - [[row()_9]] - `calls` [EXTRACTED]
-- [[row()_11]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_7

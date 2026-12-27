@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 19"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_19
 ---
 
 # CODE_FONT
@@ -15,4 +15,4 @@ tags:
 - [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[CodeStage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_19

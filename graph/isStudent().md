@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 102"
+community: "Community 49"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_49
 ---
 
 # isStudent()
@@ -15,4 +15,4 @@ tags:
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_49

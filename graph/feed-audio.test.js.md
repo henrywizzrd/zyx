@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/test/feed-audio.test.js"
 type: "code"
-community: "Community 107"
+community: "Community 102"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_102
 ---
 
 # feed-audio.test.js
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[assert]] - `contains` [EXTRACTED]
 - [[file]] - `contains` [EXTRACTED]
-- [[fs_1]] - `contains` [EXTRACTED]
+- [[fs]] - `contains` [EXTRACTED]
 - [[m]] - `contains` [EXTRACTED]
-- [[path_2]] - `contains` [EXTRACTED]
+- [[path_1]] - `contains` [EXTRACTED]
 - [[ref_assert]] - `imports_from` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_path]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[wait()]] - `contains` [EXTRACTED]
 - [[world()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_102

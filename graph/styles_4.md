@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 1"
-location: "L174"
+community: "Community 0"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[Scale.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_9
 ---
 
 # CollectionScreen.tsx
@@ -48,7 +48,7 @@ tags:
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView()]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[Row]] - `contains` [EXTRACTED]
+- [[Row_2]] - `contains` [EXTRACTED]
 - [[RowDots()]] - `imports` [EXTRACTED]
 - [[SORT_ICON]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
@@ -109,7 +109,7 @@ tags:
 - [[isDownloaded()]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
-- [[keep()]] - `imports` [EXTRACTED]
+- [[keep()_1]] - `imports` [EXTRACTED]
 - [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
@@ -124,7 +124,7 @@ tags:
 - [[pickSquareImage()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
-- [[popRow()]] - `imports` [EXTRACTED]
+- [[popRow()_1]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -150,7 +150,7 @@ tags:
 - [[songOrder.ts]] - `imports_from` [EXTRACTED]
 - [[sortSongs()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_43]] - `contains` [EXTRACTED]
+- [[styles_111]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `imports_from` [EXTRACTED]
@@ -177,4 +177,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_9

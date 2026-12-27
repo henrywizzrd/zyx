@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 53"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_16
 ---
 
 # components/layout.ts
@@ -49,7 +49,7 @@ tags:
 - [[isVertical()]] - `contains` [EXTRACTED]
 - [[landDockStrip()]] - `contains` [EXTRACTED]
 - [[miniSize()]] - `contains` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[resolveMini()]] - `contains` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[targetPosition()]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
-- [[useFrame()]] - `contains` [EXTRACTED]
+- [[useFrame()_1]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_16

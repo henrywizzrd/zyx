@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 155"
-location: "L48"
+community: "Community 108"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_108
 ---
 
 # styles
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_108

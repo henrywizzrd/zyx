@@ -1,45 +1,19 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 3"
-location: "L59"
+community: "Community 43"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_43
 ---
 
 # Row()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `imports` [EXTRACTED]
-- [[DockSettingsScreen()]] - `calls` [EXTRACTED]
-- [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[DonorRow()]] - `calls` [EXTRACTED]
-- [[GlassPane()]] - `calls` [EXTRACTED]
-- [[ImportMissingScreen()]] - `calls` [EXTRACTED]
-- [[ImportMissingScreen.tsx]] - `imports` [EXTRACTED]
-- [[ImportScreen()]] - `calls` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
-- [[PopPane()]] - `calls` [EXTRACTED]
-- [[SearchLayoutScreen()]] - `calls` [EXTRACTED]
-- [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
-- [[SettingsLook.tsx]] - `imports` [EXTRACTED]
-- [[SettingsScreen()]] - `calls` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
-- [[StatementScreen()]] - `calls` [EXTRACTED]
-- [[StatementScreen.tsx]] - `imports` [EXTRACTED]
-- [[SupportRow()]] - `calls` [EXTRACTED]
-- [[SupportScreen()]] - `calls` [EXTRACTED]
-- [[SupportScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[UpdatesScreen()]] - `calls` [EXTRACTED]
-- [[UpdatesScreen.tsx]] - `imports` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Word()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_43

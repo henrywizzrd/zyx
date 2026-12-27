@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 73
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[ArtistPage_1]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Collection]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()_4]] - code - src/music/ytmusic.ts
-- [[clean()_2]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[timedFetch]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[clampN()]] - code - src/theme/ThemeProvider.tsx
+- [[derive()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
+- [[isAccentId()]] - code - src/theme/accents.ts
+- [[isLook()]] - code - src/theme/ThemeProvider.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[migrateMaterial()]] - code - src/components/glass/materials.ts
+- [[pick()_7]] - code - src/theme/ThemeProvider.tsx
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[toonDark()]] - code - src/theme/skin.ts
+- [[toonSeed()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,28 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 110]]
-- 12 edges to [[_COMMUNITY_Community 137]]
-- 8 edges to [[_COMMUNITY_Community 143]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 146]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 19 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 88, connects to 18 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[searchYouTube()]] - degree 4, connects to 1 community
-- [[SuggestItem]] - degree 2, connects to 1 community
-- [[SearchResults]] - degree 2, connects to 1 community
+- [[AppBackground.tsx]] - degree 27, connects to 11 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[derive()]] - degree 13, connects to 3 communities
+- [[PageBackdrop()]] - degree 12, connects to 3 communities
+- [[sanitize()]] - degree 11, connects to 3 communities

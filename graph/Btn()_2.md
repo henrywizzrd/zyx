@@ -1,20 +1,20 @@
 ---
-source_file: "src/components/codeui/TopPath.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 25"
-location: "L14"
+community: "Community 28"
+location: "L947"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_28
 ---
 
 # Btn()
 
 ## Connections
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[TopPath()]] - `calls` [EXTRACTED]
-- [[TopPath.tsx]] - `contains` [EXTRACTED]
-- [[WinFill()]] - `calls` [EXTRACTED]
+- [[LandPanel()]] - `calls` [EXTRACTED]
+- [[VinylPlayer]] - `calls` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[useBounce()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_28

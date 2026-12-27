@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 70"
-location: "L361"
+community: "Community 6"
+location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_6

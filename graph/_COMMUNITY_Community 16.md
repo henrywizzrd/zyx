@@ -1,78 +1,89 @@
 ---
 type: community
-members: 65
+members: 76
 ---
 
 # Community 16
 
-**Members:** 65 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[CardWait()]] - code - src/screens/NowPlayingScreen.tsx
-- [[ClassicNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
-- [[LYRICS_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[LikePop()]] - code - src/screens/NowPlayingScreen.tsx
-- [[Look_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[LookBody]] - code - src/screens/NowPlayingScreen.tsx
-- [[LookCard]] - code - src/screens/NowPlayingScreen.tsx
-- [[LyricsIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[MaskedView_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[NONE]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen.tsx]] - code - src/screens/NowPlayingScreen.tsx
-- [[PICK_SPRING]] - code - src/screens/NowPlayingScreen.tsx
-- [[POP_INK_SHADOW]] - code - src/screens/NowPlayingScreen.tsx
-- [[Particle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[PlayerLookScope()]] - code - src/theme/ThemeProvider.tsx
-- [[PlayerTheme]] - code - src/screens/NowPlayingScreen.tsx
-- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[QUEUE_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[QueueIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[REPEAT_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[RestingPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[TrackSwap()]] - code - src/screens/NowPlayingScreen.tsx
-- [[V_ICON]] - code - src/screens/NowPlayingScreen.tsx
-- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
-- [[VectorIcon.tsx]] - code - src/components/VectorIcon.tsx
-- [[VectorOp]] - code - src/components/VectorIcon.tsx
-- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[cache_4]] - code - src/components/VectorIcon.tsx
-- [[choose()]] - code - src/screens/NowPlayingScreen.tsx
-- [[controlRow()]] - code - src/screens/NowPlayingScreen.tsx
-- [[controls()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[crumb()]] - code - src/data/applog.ts
-- [[finish()]] - code - src/screens/NowPlayingScreen.tsx
-- [[fmt()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[layoutMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[matSide()]] - code - src/screens/NowPlayingScreen.tsx
-- [[onColor()]] - code - src/screens/NowPlayingScreen.tsx
-- [[playerSkin()]] - code - src/screens/NowPlayingScreen.tsx
-- [[playerSkinDark()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlay()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlayInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popRound()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popSkip()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popToggle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[posMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[remember()]] - code - src/screens/NowPlayingScreen.tsx
-- [[render()_1]] - code - src/components/VectorIcon.tsx
-- [[setInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[setShowLyrics()]] - code - src/screens/NowPlayingScreen.tsx
-- [[settle()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[styles_24]] - code - src/screens/NowPlayingScreen.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[turns()]] - code - src/player/looks.ts
-- [[updatePos()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
-- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[ICONS]] - code - src/components/FloatingDock.tsx
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[Rect]] - code - src/components/layout.ts
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[TabIcon()_1]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[circle()]] - code - src/components/TabIcon.tsx
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[finish()]] - code - src/components/useDraggable.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[open()_3]] - code - src/components/FloatingDock.tsx
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_2]] - code - src/components/useDraggable.ts
+- [[place()_1]] - code - src/components/layout.ts
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[reset()]] - code - src/components/useDraggable.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[styles_35]] - code - src/components/FloatingDock.tsx
+- [[styles_36]] - code - src/components/MiniPlayer.tsx
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,49 +93,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 56 edges to [[_COMMUNITY_Community 5]]
-- 19 edges to [[_COMMUNITY_Community 13]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 31]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 23]]
+- 27 edges to [[_COMMUNITY_Community 6]]
+- 25 edges to [[_COMMUNITY_Community 0]]
+- 23 edges to [[_COMMUNITY_Community 15]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 165]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[NowPlayingScreen.tsx]] - degree 155, connects to 34 communities
-- [[ClassicNowPlaying()]] - degree 43, connects to 9 communities
-- [[NowPlayingScreen()]] - degree 20, connects to 8 communities
-- [[useCoverTint()]] - degree 14, connects to 6 communities
-- [[crumb()]] - degree 12, connects to 6 communities
+- [[FloatingDock.tsx]] - degree 94, connects to 35 communities
+- [[componentslayout.ts]] - degree 47, connects to 12 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 11 communities
+- [[useDraggable.ts]] - degree 36, connects to 9 communities
+- [[solidShadow()]] - degree 11, connects to 6 communities

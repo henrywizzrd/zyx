@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 24"
+community: "Community 34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_34
 ---
 
 # ref_assets_alex_orb_ocean_510_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[alex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_34

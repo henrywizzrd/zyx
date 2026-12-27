@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 127
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[assert_1]] - code - scripts/test/code-scene.test.js
-- [[at()]] - code - scripts/test/code-scene.test.js
-- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
-- [[floats()]] - code - scripts/test/code-scene.test.js
-- [[fs_2]] - code - scripts/test/code-scene.test.js
-- [[mod]] - code - scripts/test/code-scene.test.js
-- [[path_3]] - code - scripts/test/code-scene.test.js
-- [[ref_node_test]] - concept
-- [[shaders]] - code - scripts/test/code-scene.test.js
-- [[src_1]] - code - scripts/test/code-scene.test.js
-- [[test]] - code - scripts/test/code-scene.test.js
-- [[ts_1]] - code - scripts/test/code-scene.test.js
+- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
+- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
+- [[NAMES]] - code - src/screens/ImportScreen.tsx
+- [[ORDER_1]] - code - src/screens/ImportScreen.tsx
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[head()]] - code - src/screens/ImportScreen.tsx
+- [[note()]] - code - src/screens/ImportScreen.tsx
+- [[put()]] - code - src/data/importJob.ts
+- [[useImport()]] - code - src/data/importJob.ts
+- [[watchImport()]] - code - src/data/importJob.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +28,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 13 edges to [[_COMMUNITY_Community 36]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[code-scene.test.js]] - degree 15, connects to 4 communities
-- [[ref_node_test]] - degree 5, connects to 4 communities
+- [[ImportScreen.tsx]] - degree 50, connects to 16 communities
+- [[ImportScreen()]] - degree 24, connects to 10 communities
+- [[cancelImport()]] - degree 4, connects to 2 communities
+- [[head()]] - degree 3, connects to 2 communities
+- [[put()]] - degree 6, connects to 1 community

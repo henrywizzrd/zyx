@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 123
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_6]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[assert_3]] - code - scripts/test/import-missing.test.js
+- [[fill()]] - code - scripts/test/import-missing.test.js
+- [[fs_3]] - code - scripts/test/import-missing.test.js
+- [[has()_1]] - code - scripts/test/import-missing.test.js
+- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
+- [[mod_2]] - code - scripts/test/import-missing.test.js
+- [[path_4]] - code - scripts/test/import-missing.test.js
+- [[pure]] - code - scripts/test/import-missing.test.js
+- [[src_3]] - code - scripts/test/import-missing.test.js
+- [[test_2]] - code - scripts/test/import-missing.test.js
+- [[ts_3]] - code - scripts/test/import-missing.test.js
+- [[want()]] - code - scripts/test/import-missing.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 3 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[import-missing.test.js]] - degree 16, connects to 5 communities

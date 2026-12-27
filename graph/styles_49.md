@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/StatementScreen.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 37"
-location: "L141"
+community: "Community 21"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[StatementScreen.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_21

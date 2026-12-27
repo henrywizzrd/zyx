@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 23"
-location: "L667"
+community: "Community 36"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_36
 ---
 
 # gone()
 
 ## Connections
-- [[SwipeFeed()]] - `contains` [EXTRACTED]
-- [[markSeen()]] - `calls` [EXTRACTED]
-- [[setLiked()]] - `calls` [EXTRACTED]
+- [[end()_2]] - `calls` [EXTRACTED]
+- [[startImport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_36

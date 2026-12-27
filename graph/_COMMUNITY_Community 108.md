@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 108
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[getLibrary()]] - code - src/data/library.ts
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[section()]] - code - src/components/PostComposer.tsx
-- [[styles_16]] - code - src/components/PostComposer.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[useLibrary()]] - code - src/data/library.ts
+- [[Ask_1]] - code - src/components/GlassWarning.tsx
+- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
+- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
+- [[PICKS]] - code - src/components/GlassWarning.tsx
+- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
+- [[memoryGb()]] - code - src/components/GlassWarning.tsx
+- [[open()_2]] - code - src/components/GlassWarning.tsx
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_minimal_dark_webp]] - concept
+- [[ref_assets_themes_minimal_light_webp]] - concept
+- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
+- [[styles_23]] - code - src/components/GlassWarning.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,37 +32,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 98]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 60, connects to 22 communities
-- [[library.ts]] - degree 16, connects to 8 communities
-- [[AttachPicker()]] - degree 16, connects to 6 communities
-- [[useLibrary()]] - degree 11, connects to 4 communities
-- [[subscribeDb()]] - degree 6, connects to 4 communities
+- [[GlassWarning.tsx]] - degree 38, connects to 10 communities
+- [[shouldWarn()]] - degree 6, connects to 1 community
+- [[beforeGlass()]] - degree 4, connects to 1 community
+- [[GlassWarningHost()]] - degree 4, connects to 1 community
+- [[memoryGb()]] - degree 3, connects to 1 community

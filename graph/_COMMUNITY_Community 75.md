@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 75
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_4]] - code - src/debug/perfFlags.ts
-- [[set()_4]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_2]] - code - src/debug/bench.ts
-- [[subs_24]] - code - src/debug/bench.ts
-- [[subs_25]] - code - src/debug/perfFlags.ts
-- [[sweep()_1]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[crest()]] - code - src/components/deck/Sea.tsx
+- [[run()_5]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_104]] - code - src/components/deck/Cassette.tsx
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +41,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 9 communities
-- [[bench.ts]] - degree 26, connects to 6 communities
-- [[runBench()]] - degree 8, connects to 2 communities
-- [[setPerfFlag()]] - degree 5, connects to 2 communities
-- [[resetPerfFlags()]] - degree 4, connects to 2 communities
+- [[Sea.tsx]] - degree 25, connects to 9 communities
+- [[Cassette.tsx]] - degree 22, connects to 7 communities
+- [[runLoop()]] - degree 12, connects to 4 communities
+- [[setDepth()]] - degree 6, connects to 4 communities
+- [[Sea]] - degree 9, connects to 3 communities

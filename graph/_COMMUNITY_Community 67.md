@@ -8,34 +8,34 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[OB]] - code - src/screens/onboarding/kit.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[open()_14]] - code - src/components/WrapPill.tsx
-- [[ref_expo_font]] - concept
-- [[release()_3]] - code - src/components/AppleDock.tsx
-- [[styles_87]] - code - src/screens/onboarding/kit.tsx
-- [[styles_88]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[waiting]] - code - src/theme/fonts.ts
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_10]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_100]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,37 +45,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 29]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 125]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 43]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 32, connects to 14 communities
-- [[hapticSnap()]] - degree 25, connects to 11 communities
-- [[kit.tsx]] - degree 39, connects to 8 communities
-- [[EASE_IN_OUT]] - degree 6, connects to 4 communities
-- [[haptic()]] - degree 5, connects to 4 communities
+- [[LyricsView.tsx]] - degree 53, connects to 17 communities
+- [[crumb()]] - degree 12, connects to 6 communities
+- [[LyricsViewInner()]] - degree 23, connects to 5 communities
+- [[markRender()]] - degree 7, connects to 3 communities
+- [[KText]] - degree 3, connects to 1 community

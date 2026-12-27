@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 105"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_4
 ---
 
 # WrapPill.tsx
@@ -37,11 +37,11 @@ tags:
 - [[runLoop()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_15]] - `contains` [EXTRACTED]
-- [[toon]] - `contains` [EXTRACTED]
+- [[styles_67]] - `contains` [EXTRACTED]
+- [[toon_1]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
 - [[useStill()]] - `imports` [EXTRACTED]
 - [[wrapReady()]] - `imports` [EXTRACTED]
 - [[wrapYear()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_4

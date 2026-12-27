@@ -1,26 +1,27 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/screens/FeedHistoryScreen.tsx"
 type: "code"
-community: "Community 87"
-location: "L157"
+community: "Community 7"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_7
 ---
 
 # Row()
 
 ## Connections
-- [[EditHome()]] - `calls` [EXTRACTED]
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
-- [[Mini]] - `calls` [EXTRACTED]
+- [[FeedHistoryScreen()]] - `calls` [EXTRACTED]
+- [[FeedHistoryScreen.tsx]] - `contains` [EXTRACTED]
+- [[PopFace()]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[hapticSnap()]] - `indirect_call` [INFERRED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
-- [[settle()_4]] - `contains` [EXTRACTED]
-- [[topOf()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
+- [[useAttachCover()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_7

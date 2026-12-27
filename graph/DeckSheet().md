@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 79"
-location: "L46"
+community: "Community 76"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_76
 ---
 
 # DeckSheet()
@@ -18,6 +18,7 @@ tags:
 - [[DeckSheet.tsx]] - `contains` [EXTRACTED]
 - [[Depth()]] - `calls` [EXTRACTED]
 - [[EightPage()]] - `calls` [EXTRACTED]
+- [[EpicPage()]] - `calls` [EXTRACTED]
 - [[EqPage()]] - `calls` [EXTRACTED]
 - [[FadePage()]] - `calls` [EXTRACTED]
 - [[HallPage()]] - `calls` [EXTRACTED]
@@ -33,11 +34,9 @@ tags:
 - [[SnowCap]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[VoiceHeard()]] - `calls` [EXTRACTED]
-- [[VoicePage()]] - `calls` [EXTRACTED]
 - [[Word()_1]] - `calls` [EXTRACTED]
 - [[cancelSleepTimer()]] - `calls` [EXTRACTED]
-- [[close()_7]] - `contains` [EXTRACTED]
+- [[close()_9]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
@@ -61,6 +60,5 @@ tags:
 - [[useSleepTimer()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
-- [[useVoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_76

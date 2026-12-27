@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FindSongSheet.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 11"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_11
 ---
 
 # FindSongSheet()
@@ -22,12 +22,12 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[clock()_1]] - `calls` [EXTRACTED]
+- [[clock()]] - `calls` [EXTRACTED]
 - [[findClosest()]] - `calls` [EXTRACTED]
 - [[hear()]] - `contains` [EXTRACTED]
 - [[leaveOut()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[preview()_1]] - `calls` [EXTRACTED]
+- [[preview()]] - `calls` [EXTRACTED]
 - [[putFound()]] - `calls` [EXTRACTED]
 - [[quiet()]] - `contains` [EXTRACTED]
 - [[searchLine()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -46,21 +46,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 111]]
-- 11 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 158]]
-- 4 edges to [[_COMMUNITY_Community 142]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 20 edges to [[_COMMUNITY_Community 106]]
+- 6 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 5 edges to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
 - [[Ambient.tsx]] - degree 76, connects to 15 communities

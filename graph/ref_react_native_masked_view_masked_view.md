@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 9"
+community: "Community 27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_27
 ---
 
 # ref_react_native_masked_view_masked_view
@@ -28,4 +28,4 @@ tags:
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_27

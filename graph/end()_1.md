@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 148"
-location: "L146"
+community: "Community 19"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_19
 ---
 
 # end()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
+- [[writeCode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_19

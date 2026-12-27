@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 39"
-location: "L142"
+community: "Community 54"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_54
 ---
 
 # drop()
 
 ## Connections
-- [[candle()]] - `contains` [EXTRACTED]
+- [[Scale()]] - `contains` [EXTRACTED]
+- [[clean()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_54

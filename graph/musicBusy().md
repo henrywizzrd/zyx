@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppUpdater.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 5"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_5
 ---
 
 # musicBusy()
@@ -16,4 +16,4 @@ tags:
 - [[AppUpdater.tsx]] - `contains` [EXTRACTED]
 - [[audio()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_5

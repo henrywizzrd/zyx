@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 144
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_6]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_7]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[VinylProps]] - degree 7, connects to 1 community

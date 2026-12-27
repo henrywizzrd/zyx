@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/MapBackground.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 93"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_93
 ---
 
 # MapBackground()
@@ -19,4 +19,4 @@ tags:
 - [[ref_assets_code_map_png]] - `imports_from` [EXTRACTED]
 - [[useBlurLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_93

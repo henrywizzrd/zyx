@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UpdatesScreen.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 26"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_26
 ---
 
 # tryIt()
@@ -17,4 +17,4 @@ tags:
 - [[latestNow()]] - `calls` [EXTRACTED]
 - [[offerUpdate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 15"
+community: "Community 19"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_19
 ---
 
 # waveUniforms()
@@ -15,9 +15,9 @@ tags:
 - [[CodeStage.tsx]] - `imports` [EXTRACTED]
 - [[Scene()]] - `calls` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
-- [[fade()_1]] - `calls` [EXTRACTED]
+- [[fade()]] - `calls` [EXTRACTED]
 - [[hitAt()]] - `calls` [EXTRACTED]
 - [[sceneMath.ts]] - `contains` [EXTRACTED]
 - [[waves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 70
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[FILTERS_3]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_3]] - code - src/screens/NotificationsScreen.tsx
-- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
-- [[HEADER_H]] - code - src/components/TabHeader.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[mono()_1]] - code - src/theme/skin.ts
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[styles_91]] - code - src/components/RoomsPanel.tsx
-- [[styles_92]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_93]] - code - src/screens/NotificationsScreen.tsx
+- [[CODE_SKIN]] - code - src/theme/skin.ts
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[MINIMAL_DARK]] - code - src/theme/skin.ts
+- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[TOON_BANDS]] - code - src/theme/skin.ts
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[c()_1]] - code - src/theme/skin.ts
+- [[cache_5]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[haze()]] - code - src/theme/skin.ts
+- [[isHaze()]] - code - src/theme/skin.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[settle()_3]] - code - src/components/kit/CardDeck.tsx
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,55 +43,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 0]]
-- 31 edges to [[_COMMUNITY_Community 4]]
-- 24 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 35]]
-- 14 edges to [[_COMMUNITY_Community 26]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 23]]
-- 13 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 57]]
-- 10 edges to [[_COMMUNITY_Community 59]]
-- 9 edges to [[_COMMUNITY_Community 88]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 140]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 20]]
 - 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 172]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 66, connects to 26 communities
-- [[mono()_1]] - degree 73, connects to 23 communities
-- [[RoomsPanel.tsx]] - degree 70, connects to 23 communities
-- [[LiveTabScreen.tsx]] - degree 64, connects to 23 communities
-- [[RoomsPanel()]] - degree 31, connects to 14 communities
+- [[skin.ts]] - degree 130, connects to 43 communities
+- [[Deck()]] - degree 10, connects to 3 communities
+- [[TOON_BANDS]] - degree 3, connects to 2 communities
+- [[material()]] - degree 4, connects to 1 community
+- [[mod()]] - degree 3, connects to 1 community

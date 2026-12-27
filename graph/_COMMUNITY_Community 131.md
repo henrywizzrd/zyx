@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 131
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[FollowRow]] - code - src/components/feed/FollowRow.tsx
-- [[HomeList()]] - code - src/screens/HomeScreen.tsx
-- [[PersonPopup()]] - code - src/components/feed/FollowRow.tsx
-- [[add()]] - code - src/data/feedSwipe.ts
-- [[applyPatch()]] - code - src/data/community.ts
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[score()]] - code - src/components/FeedList.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
-- [[useSwipePile()]] - code - src/data/feedSwipe.ts
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[markAllRead()]] - code - src/data/notifications.ts
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[sb()_3]] - code - src/data/notifications.ts
+- [[set()_2]] - code - src/data/notifications.ts
+- [[subs_4]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,31 +27,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[FollowRow]] - degree 28, connects to 15 communities
-- [[HomeList()]] - degree 13, connects to 8 communities
-- [[FeedList.tsx]] - degree 13, connects to 5 communities
-- [[applyPatch()]] - degree 12, connects to 5 communities
-- [[onPostPatch()]] - degree 12, connects to 5 communities
+- [[notifications.ts]] - degree 20, connects to 7 communities
+- [[markAllRead()]] - degree 7, connects to 4 communities
+- [[fetchNotifications()]] - degree 5, connects to 3 communities
+- [[refreshUnread()]] - degree 4, connects to 2 communities
+- [[readAll()]] - degree 3, connects to 2 communities

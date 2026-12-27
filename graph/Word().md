@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 43"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_43
 ---
 
 # Word()
 
 ## Connections
 - [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Letter()_1]] - `calls` [EXTRACTED]
-- [[Row()_7]] - `calls` [EXTRACTED]
+- [[Letter()]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,21 +1,21 @@
 ---
 source_file: "src/screens/FeedHistoryScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_7
 ---
 
 # FeedHistoryScreen.tsx
 
 ## Connections
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[FILTERS_1]] - `contains` [EXTRACTED]
+- [[FILTERS_3]] - `contains` [EXTRACTED]
 - [[FeedHistoryScreen()]] - `contains` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[Filter_4]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
 - [[PostSheet()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `contains` [EXTRACTED]
+- [[Row()_10]] - `contains` [EXTRACTED]
 - [[SegmentSwitch()]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_7

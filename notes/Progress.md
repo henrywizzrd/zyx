@@ -1,7 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-27, 03:10)
+## Where it stands (2026-12-27, 13:30)
 
+- `927c24eb` (in-app Lab update, no build), not tried on a phone yet: cards whose glass has no look of its own fall back to the iOS look (`lookOfGlass` in `src/components/glass/materials.ts`; it closed the app), and a new song no longer takes over the second of the song before (`src/player/pausedSpot.ts`, tested in `scripts/test/paused-spot.test.js`).
 - Epic in Audio mode (in-app Lab update, no build), not heard on a phone yet: `src/player/epicChain.ts`, mode `epic` in `fxEngine.ts`, `EpicPage` in `src/components/deck/pages.tsx`, a flat button beside 8D (one or the other). Two sizes: Cinema and Grand hall. Works on the middle and the sides of the stereo picture, live; it does NOT take the singer out as the owner's trial clips did (too slow on a phone). Songs that are nearly mono change little. Reverb rests while it is on. Measured with the app's own code in a browser on three songs: as loud as the song, sides wider.
 - Voice is taken out of the app (engine, sheet, players, strings, `voiceRegister.ts`).
 - Widget builds: Android from `f2725910`, run 51995809822 (`Zyx-android`; the first try ran out of memory, Gradle now has 6 GB). iPhone from `a871e016`, run 51990611093 (`Zyx-ios`, build 708); the iPhone job of the second run never got a Mac and was cancelled.

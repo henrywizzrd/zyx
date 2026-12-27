@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 142
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[f()_2]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[LabStamp()]] - code - src/components/LabStamp.tsx
+- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
+- [[STAMP_1]] - code - src/components/LabStamp.tsx
+- [[Stamp]] - code - src/components/LabStamp.tsx
+- [[styles_34]] - code - src/components/LabStamp.tsx
+- [[two()]] - code - src/components/LabStamp.tsx
+- [[when()]] - code - src/components/LabStamp.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[LabStamp.tsx]] - degree 16, connects to 6 communities
+- [[LabStamp()]] - degree 6, connects to 2 communities

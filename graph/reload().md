@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Recent()]] - `contains` [EXTRACTED]
 - [[getRecent()]] - `calls` [EXTRACTED]
-- [[sig()_1]] - `calls` [EXTRACTED]
+- [[sig()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

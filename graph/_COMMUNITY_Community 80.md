@@ -1,37 +1,36 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 80
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[bar()_4]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_7]] - code - src/components/deck/look.ts
-- [[hsl()_2]] - code - src/components/deck/look.ts
-- [[hueOf()_1]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_103]] - code - src/components/deck/Cassette.tsx
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_2]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[TIMER]] - code - src/components/jsTimers.ts
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTimers.ts]] - code - src/components/jsTimers.ts
+- [[justResumed()]] - code - src/data/applog.ts
+- [[lastTick]] - code - src/components/jsTimers.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[marks_1]] - code - src/components/JankMonitor.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[report()_2]] - code - src/components/JankMonitor.tsx
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[timerTick()]] - code - src/components/jsTimers.ts
+- [[wakeTimers()]] - code - src/components/jsTimers.ts
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,25 +40,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 10 edges to [[_COMMUNITY_Community 64]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 22, connects to 9 communities
-- [[Cassette.tsx]] - degree 22, connects to 6 communities
-- [[DeckLook]] - degree 8, connects to 4 communities
-- [[TapePage()]] - degree 6, connects to 4 communities
-- [[Cassette()]] - degree 8, connects to 3 communities
+- [[JankMonitor.tsx]] - degree 45, connects to 16 communities
+- [[jsTimers.ts]] - degree 9, connects to 4 communities
+- [[getLogContext()]] - degree 9, connects to 3 communities
+- [[checkFrameLoop()]] - degree 8, connects to 3 communities
+- [[Prof()]] - degree 6, connects to 3 communities

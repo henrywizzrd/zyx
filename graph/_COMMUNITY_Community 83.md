@@ -1,36 +1,35 @@
 ---
 type: community
-members: 23
+members: 22
 ---
 
 # Community 83
 
-**Members:** 23 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AG]] - code - src/components/deck/Room.tsx
-- [[APath_2]] - code - src/components/deck/Room.tsx
-- [[FOOT_H]] - code - src/components/deck/pages.tsx
-- [[Mic]] - code - src/components/deck/Room.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[PICKS_1]] - code - src/components/deck/Room.tsx
-- [[RIBS]] - code - src/components/deck/Room.tsx
-- [[Room.tsx]] - code - src/components/deck/Room.tsx
-- [[RoomPage()]] - code - src/components/deck/Room.tsx
-- [[Wall]] - code - src/components/deck/Room.tsx
-- [[back()_3]] - code - src/components/deck/Room.tsx
-- [[floor()]] - code - src/components/deck/Room.tsx
-- [[go()_5]] - code - src/components/deck/Room.tsx
-- [[hear()_1]] - code - src/components/deck/Room.tsx
-- [[isHex()]] - code - src/components/deck/Room.tsx
-- [[mix()_1]] - code - src/components/deck/Room.tsx
-- [[n1()]] - code - src/components/deck/Room.tsx
-- [[rgb()_2]] - code - src/components/deck/Room.tsx
-- [[roomName()]] - code - src/components/deck/Room.tsx
-- [[roomSeconds()]] - code - src/player/fxEngine.ts
-- [[setRoomSize()]] - code - src/player/fxEngine.ts
-- [[styles_106]] - code - src/components/deck/Room.tsx
-- [[wall()_1]] - code - src/components/deck/Room.tsx
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_6]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,21 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 139]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[Room.tsx]] - degree 39, connects to 9 communities
-- [[RoomPage()]] - degree 18, connects to 5 communities
-- [[roomSeconds()]] - degree 7, connects to 3 communities
-- [[setRoomSize()]] - degree 7, connects to 2 communities
-- [[roomName()]] - degree 4, connects to 2 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[EffectOverlay()]] - degree 11, connects to 4 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[shaders.ts]] - degree 10, connects to 1 community

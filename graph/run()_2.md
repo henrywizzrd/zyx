@@ -1,18 +1,20 @@
 ---
-source_file: "src/widgets/sync.tsx"
+source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 138"
-location: "L179"
+community: "Community 22"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_22
 ---
 
 # run()
 
 ## Connections
-- [[Sync()]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[notificationAsync()]] - `calls` [EXTRACTED]
+- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_22

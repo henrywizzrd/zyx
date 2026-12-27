@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Cassette.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 80"
-location: "L134"
+community: "Community 72"
+location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[Cassette.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_72

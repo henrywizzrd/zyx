@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 21"
+community: "Community 44"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_44
 ---
 
 # afterWindow()
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
-- [[look()_3]] - `contains` [EXTRACTED]
+- [[look()]] - `contains` [EXTRACTED]
 - [[songActions()]] - `calls` [EXTRACTED]
 - [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_44

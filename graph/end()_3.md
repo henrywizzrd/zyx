@@ -1,20 +1,18 @@
 ---
-source_file: "src/data/importJob.ts"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 20"
-location: "L70"
+community: "Community 50"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_50
 ---
 
 # end()
 
 ## Connections
-- [[gone()]] - `calls` [EXTRACTED]
-- [[put()_3]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
-- [[startImport()]] - `contains` [EXTRACTED]
+- [[close()_7]] - `calls` [EXTRACTED]
+- [[dismiss()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_50

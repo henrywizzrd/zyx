@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 148
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Marks]] - code - src/components/deck/Scale.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[clean()]] - code - src/components/deck/Scale.tsx
-- [[drop()_1]] - code - src/components/deck/Scale.tsx
-- [[end()_1]] - code - src/components/deck/Scale.tsx
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +22,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 106]]
 - 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[Scale()]] - degree 11, connects to 4 communities
-- [[Marks]] - degree 3, connects to 2 communities
-- [[Piece]] - degree 3, connects to 2 communities
-- [[live()]] - degree 3, connects to 1 community
+- [[SmokeSky()]] - degree 9, connects to 6 communities
+- [[Canvas]] - degree 7, connects to 3 communities
+- [[StarrySky()]] - degree 5, connects to 3 communities
+- [[SvgScene()]] - degree 5, connects to 3 communities
+- [[ThemeScene()]] - degree 5, connects to 2 communities

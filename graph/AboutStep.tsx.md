@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_32
 ---
 
 # AboutStep.tsx
@@ -16,8 +16,8 @@ tags:
 - [[AGE_IDS]] - `contains` [EXTRACTED]
 - [[AboutStep()]] - `contains` [EXTRACTED]
 - [[BackButton()]] - `imports` [EXTRACTED]
-- [[Chip()]] - `contains` [EXTRACTED]
-- [[Dots()]] - `imports` [EXTRACTED]
+- [[Chip()_1]] - `contains` [EXTRACTED]
+- [[Dots()_1]] - `imports` [EXTRACTED]
 - [[Hard()]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
 - [[JOBS]] - `contains` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[OB]] - `imports` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()]] - `imports` [EXTRACTED]
+- [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_35]] - `contains` [EXTRACTED]
+- [[styles_57]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_32

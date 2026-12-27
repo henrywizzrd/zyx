@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 137
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()_1]] - code - src/components/CoverCropper.tsx
+- [[clamp()]] - code - src/components/CoverCropper.tsx
+- [[done()_1]] - code - src/components/CoverCropper.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[end()]] - code - src/components/CoverCropper.tsx
+- [[settle()_1]] - code - src/components/CoverCropper.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 4 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[CoverCropper()]] - degree 17, connects to 5 communities
+- [[clamp()]] - degree 2, connects to 1 community

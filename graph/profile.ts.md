@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 55"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_56
 ---
 
 # profile.ts
@@ -69,7 +69,7 @@ tags:
 - [[removeRemote()]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `contains` [EXTRACTED]
 - [[saveImage()]] - `contains` [EXTRACTED]
-- [[sb()_8]] - `contains` [EXTRACTED]
+- [[sb()_9]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `contains` [EXTRACTED]
 - [[toRow()]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `contains` [EXTRACTED]
@@ -79,4 +79,4 @@ tags:
 - [[useProfileSyncError()]] - `contains` [EXTRACTED]
 - [[writeLocal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_56

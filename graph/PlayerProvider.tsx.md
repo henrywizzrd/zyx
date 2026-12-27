@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_29
 ---
 
 # PlayerProvider.tsx
@@ -39,6 +39,7 @@ tags:
 - [[IDLE_1]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
+- [[Memo]] - `imports` [EXTRACTED]
 - [[MiniAnchor]] - `imports` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -88,6 +89,8 @@ tags:
 - [[enqueue()]] - `contains` [EXTRACTED]
 - [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[flog()]] - `imports` [EXTRACTED]
+- [[follow()_1]] - `imports` [EXTRACTED]
+- [[fresh()_1]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[fxPrefetch()]] - `imports` [EXTRACTED]
 - [[fxTick()]] - `imports` [EXTRACTED]
@@ -106,6 +109,7 @@ tags:
 - [[nowPlayingMeta()]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
+- [[pausedSpot.ts]] - `imports_from` [EXTRACTED]
 - [[playClock]] - `contains` [EXTRACTED]
 - [[recommend.ts]] - `imports_from` [EXTRACTED]
 - [[recordPlay()]] - `imports` [EXTRACTED]
@@ -139,4 +143,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_29

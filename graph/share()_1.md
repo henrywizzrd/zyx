@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L677"
+community: "Community 5"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_5
 ---
 
 # share()
 
 ## Connections
-- [[SwipeFeed()]] - `contains` [EXTRACTED]
+- [[LogScreen()]] - `contains` [EXTRACTED]
+- [[openSend()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_5

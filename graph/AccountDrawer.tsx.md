@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_53
 ---
 
 # AccountDrawer.tsx
@@ -26,7 +26,7 @@ tags:
 - [[GlassNow()]] - `imports` [EXTRACTED]
 - [[HistoryVisual()]] - `imports` [EXTRACTED]
 - [[HomeVisual()]] - `imports` [EXTRACTED]
-- [[Icon]] - `contains` [EXTRACTED]
+- [[Icon_1]] - `contains` [EXTRACTED]
 - [[ImportVisual()]] - `imports` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
@@ -82,11 +82,11 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_83]] - `contains` [EXTRACTED]
+- [[styles_82]] - `contains` [EXTRACTED]
 - [[subs_21]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `imports` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `imports` [EXTRACTED]
@@ -95,4 +95,4 @@ tags:
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_53

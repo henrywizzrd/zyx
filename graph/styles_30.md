@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/HomeWins.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 25"
-location: "L114"
+community: "Community 124"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_124
 ---
 
 # styles
 
 ## Connections
-- [[HomeWins.tsx]] - `contains` [EXTRACTED]
+- [[AppIconScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_124

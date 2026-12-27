@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 90
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[db_2]] - code - scripts/ci/lab-prune.js
-- [[fs_8]] - code - scripts/ci/beta-variant.js
-- [[fs_9]] - code - scripts/ci/build-number.js
-- [[fs_10]] - code - scripts/ci/lab-prune.js
-- [[fs_11]] - code - scripts/ci/lab-variant.js
-- [[fs_12]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/build-number.js
-- [[j_2]] - code - scripts/ci/lab-variant.js
-- [[j_3]] - code - scripts/ci/set-channel.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[n]] - code - scripts/ci/build-number.js
-- [[ref_fs]] - concept
-- [[ref_supabase_supabase_js]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-prune.js
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +36,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 9 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 15, connects to 9 communities
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[manifest()]] - degree 2, connects to 1 community
+- [[backdrop.tsx]] - degree 25, connects to 8 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[smokeShader()]] - degree 8, connects to 3 communities
+- [[backdropContext.ts]] - degree 8, connects to 3 communities
+- [[starryShader()]] - degree 7, connects to 3 communities

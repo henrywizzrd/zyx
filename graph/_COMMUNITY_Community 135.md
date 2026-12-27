@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 135
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
-- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[selectionAsync()]] - code - src/components/vibrate.ts
-- [[toggle()]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[bar()]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_2]] - code - src/components/deck/look.ts
+- [[hsl()]] - code - src/components/deck/look.ts
+- [[hueOf()]] - code - src/components/deck/look.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,21 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[selectionAsync()]] - degree 15, connects to 7 communities
-- [[CoverRing()]] - degree 8, connects to 3 communities
-- [[readAll()]] - degree 3, connects to 1 community
-- [[ringOf()]] - degree 3, connects to 1 community
-- [[toggle()]] - degree 2, connects to 1 community
+- [[deckLook()]] - degree 10, connects to 3 communities
+- [[hsl()]] - degree 6, connects to 1 community
+- [[bar()]] - degree 3, connects to 1 community
+- [[hueOf()]] - degree 2, connects to 1 community

@@ -1,19 +1,26 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 30"
-location: "L41"
+community: "Community 3"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_3
 ---
 
 # open()
 
 ## Connections
-- [[cacheGet()]] - `calls` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[whoAmI()]] - `calls` [EXTRACTED]
+- [[isReaction()]] - `calls` [EXTRACTED]
+- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[notify()]] - `calls` [EXTRACTED]
+- [[roomEnded()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[sb()_5]] - `calls` [EXTRACTED]
+- [[setActive()]] - `calls` [EXTRACTED]
+- [[toMessage()]] - `indirect_call` [INFERRED]
+- [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_3

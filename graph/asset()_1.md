@@ -1,17 +1,20 @@
 ---
-source_file: "scripts/test/app-update.test.js"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 99"
-location: "L16"
+community: "Community 97"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_97
 ---
 
 # asset()
 
 ## Connections
-- [[app-update.test.js]] - `contains` [EXTRACTED]
+- [[b64url()]] - `calls` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
+- [[publicUrl()]] - `calls` [EXTRACTED]
+- [[put()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_97

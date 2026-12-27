@@ -1,18 +1,17 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 30"
-location: "L116"
+community: "Community 64"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_64
 ---
 
 # Who
 
 ## Connections
-- [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_64

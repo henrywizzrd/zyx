@@ -1,19 +1,21 @@
 ---
 type: community
-members: 37
+members: 39
 ---
 
 # Community 46
 
-**Members:** 37 nodes
+**Members:** 39 nodes
 
 ## Members
 - [[CardFrame]] - code - src/data/frames.ts
 - [[FRAMES_ON]] - code - src/data/frames.ts
+- [[FRAME_FX]] - code - src/data/frames.ts
 - [[FRAME_IDS]] - code - src/data/frames.ts
 - [[FREE_FRAMES]] - code - src/data/frames.ts
 - [[FrameFx]] - code - src/data/frames.ts
 - [[IMG]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
 - [[PREMIUM_FRAMES]] - code - src/data/frames.ts
 - [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
 - [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
@@ -44,7 +46,7 @@ members: 37
 - [[ref_assets_frames_sakura_breeze_432_webp]] - concept
 - [[ref_assets_frames_white_rose_216_webp]] - concept
 - [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_19]] - code - src/data/frames.ts
+- [[subs_15]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,23 +56,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 78]]
-- 7 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 13 communities
+- [[frames.ts]] - degree 69, connects to 11 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
 - [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
 - [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
 - [[current_1]] - degree 2, connects to 1 community
-- [[FRAMES_ON]] - degree 2, connects to 1 community

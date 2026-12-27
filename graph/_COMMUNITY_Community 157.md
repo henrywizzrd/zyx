@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 157
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dot-copyFromChannel()]] - code - src/player/voiceRegister.ts
-- [[Heard]] - code - src/player/voiceRegister.ts
-- [[Pcm]] - code - src/player/voiceRegister.ts
-- [[Register]] - code - src/player/voiceRegister.ts
-- [[hearRegister()]] - code - src/player/voiceRegister.ts
-- [[rest()]] - code - src/player/voiceRegister.ts
-- [[voiceRegister.ts]] - code - src/player/voiceRegister.ts
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[setAppIcon()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +20,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[voiceRegister.ts]] - degree 6, connects to 1 community
-- [[hearRegister()]] - degree 5, connects to 1 community
-- [[Heard]] - degree 2, connects to 1 community
-- [[Register]] - degree 2, connects to 1 community
+- [[setAppIcon()]] - degree 6, connects to 4 communities
+- [[applyOnLeave()]] - degree 3, connects to 2 communities
+- [[nativeIcon()]] - degree 3, connects to 2 communities

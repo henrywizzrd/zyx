@@ -1,22 +1,22 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 22"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_22
 ---
 
 # alpha()
 
 ## Connections
 - [[ChatPanel()]] - `calls` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[inner()]] - `calls` [EXTRACTED]
 - [[row()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,0 +1,23 @@
+---
+source_file: "src/player/epicChain.ts"
+type: "code"
+community: "Community 105"
+location: "L30"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_105
+---
+
+# epicChain()
+
+## Connections
+- [[both()]] - `contains` [EXTRACTED]
+- [[bq()]] - `contains` [EXTRACTED]
+- [[buildChain()]] - `calls` [EXTRACTED]
+- [[epicChain.ts]] - `contains` [EXTRACTED]
+- [[fxEngine.ts]] - `imports` [EXTRACTED]
+- [[g()]] - `contains` [EXTRACTED]
+- [[wait()_1]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_105

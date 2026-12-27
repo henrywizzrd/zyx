@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 6"
-location: "L150"
+community: "Community 7"
+location: "L634"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # choose()
 
 ## Connections
-- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[SwipeFeed()]] - `contains` [EXTRACTED]
+- [[back()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_7

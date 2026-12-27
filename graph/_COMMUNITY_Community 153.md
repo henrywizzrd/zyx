@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 153
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[icons()]] - code - src/widgets/sync.tsx
-- [[put()_1]] - code - src/widgets/sync.tsx
-- [[ref_assets_widget_next_png]] - concept
-- [[ref_assets_widget_pause_png]] - concept
-- [[ref_assets_widget_play_png]] - concept
-- [[ref_assets_widget_prev_png]] - concept
-- [[ref_expo_asset]] - concept
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[icons()]] - degree 9, connects to 2 communities
+- [[matchAll()]] - degree 6, connects to 2 communities

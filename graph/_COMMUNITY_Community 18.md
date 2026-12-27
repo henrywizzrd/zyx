@@ -1,72 +1,88 @@
 ---
 type: community
-members: 59
+members: 75
 ---
 
 # Community 18
 
-**Members:** 59 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LOOKS_1]] - code - src/theme/ThemeProvider.tsx
-- [[LOOK_FIELDS]] - code - src/theme/ThemeProvider.tsx
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[deleteAppFile()]] - code - src/data/files.ts
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[haze()]] - code - src/theme/skin.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[lookKey()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[noteOrientation()]] - code - src/components/rotateEnter.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()_2]] - code - src/theme/ThemeProvider.tsx
-- [[pickLook()]] - code - src/theme/ThemeProvider.tsx
-- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[skinPalette()]] - code - src/theme/skin.ts
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
+- [[dot-updateTimeline()]] - code - src/widgets/types.ts
+- [[Base]] - code - src/widgets/types.ts
+- [[Conf]] - code - src/widgets/layouts.ios.tsx
+- [[DOT_1]] - code - src/widgets/looks.ts
+- [[Env]] - code - src/widgets/types.ts
+- [[Handle]] - code - src/widgets/types.ts
+- [[LOOK_IDS]] - code - src/widgets/looks.ts
+- [[Lib]] - code - src/widgets/sync.tsx
+- [[Look_1]] - code - src/widgets/types.ts
+- [[LookId]] - code - src/widgets/types.ts
+- [[Looks]] - code - src/widgets/types.ts
+- [[MINIMAL]] - code - src/widgets/looks.ts
+- [[NowPlaying()]] - code - src/widgets/layouts.android.tsx
+- [[NowPlaying()_1]] - code - src/widgets/layouts.ios.tsx
+- [[NowProps]] - code - src/widgets/types.ts
+- [[POP]] - code - src/widgets/looks.ts
+- [[Picked]] - code - src/widgets/looks.ts
+- [[Signed]] - code - src/widgets/check.ts
+- [[Streak()]] - code - src/widgets/layouts.android.tsx
+- [[Streak()_1]] - code - src/widgets/layouts.ios.tsx
+- [[StreakProps]] - code - src/widgets/types.ts
+- [[Sync()]] - code - src/widgets/sync.tsx
+- [[TOON]] - code - src/widgets/looks.ts
+- [[TOON_ACCENTS]] - code - src/theme/skin.ts
+- [[Test()]] - code - src/widgets/layouts.ios.tsx
+- [[WidgetSync()]] - code - src/widgets/sync.tsx
+- [[both()_1]] - code - src/widgets/looks.ts
+- [[buildLooks()]] - code - src/widgets/looks.ts
+- [[check.ts]] - code - src/widgets/check.ts
+- [[checkSigning()]] - code - src/widgets/check.ts
+- [[code()]] - code - src/widgets/looks.ts
+- [[cover()]] - code - src/widgets/sync.tsx
+- [[from()]] - code - src/widgets/looks.ts
+- [[getWidgetLooks()]] - code - src/widgets/looks.ts
+- [[go()]] - code - src/widgets/layouts.android.tsx
+- [[go()_1]] - code - src/widgets/layouts.android.tsx
+- [[hasWidgets]] - code - src/widgets/looks.ts
+- [[hex()_1]] - code - src/widgets/looks.ts
+- [[icons()]] - code - src/widgets/sync.tsx
+- [[layouts.android.tsx]] - code - src/widgets/layouts.android.tsx
+- [[layouts.ios.tsx]] - code - src/widgets/layouts.ios.tsx
+- [[layouts.ts]] - code - src/widgets/layouts.ts
+- [[nowPlaying]] - code - src/widgets/layouts.android.tsx
+- [[nowPlaying_1]] - code - src/widgets/layouts.ios.tsx
+- [[nowPlaying_2]] - code - src/widgets/layouts.ts
+- [[parseProfile()]] - code - src/widgets/check.ts
+- [[put()_1]] - code - src/widgets/sync.tsx
+- [[read()]] - code - src/widgets/check.ts
+- [[ref_assets_widget_next_png]] - concept
+- [[ref_assets_widget_pause_png]] - concept
+- [[ref_assets_widget_play_png]] - concept
+- [[ref_assets_widget_prev_png]] - concept
+- [[ref_expo_asset]] - concept
+- [[ref_expo_constants]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[ref_expo_ui]] - concept
+- [[ref_expo_widgets]] - concept
+- [[run()_1]] - code - src/widgets/sync.tsx
+- [[scheme()]] - code - src/widgets/sync.tsx
+- [[setWidgetLook()]] - code - src/widgets/looks.ts
+- [[shape]] - code - src/widgets/looks.ts
+- [[side()]] - code - src/widgets/layouts.android.tsx
+- [[side()_1]] - code - src/widgets/layouts.ios.tsx
+- [[skin()]] - code - src/widgets/looks.ts
+- [[streak_1]] - code - src/widgets/layouts.android.tsx
+- [[streak_2]] - code - src/widgets/layouts.ios.tsx
+- [[streak_3]] - code - src/widgets/layouts.ts
+- [[sync.tsx]] - code - src/widgets/sync.tsx
+- [[test_5]] - code - src/widgets/layouts.ios.tsx
+- [[useWidgetLooks()]] - code - src/widgets/looks.ts
+- [[verdict()]] - code - src/widgets/check.ts
+- [[widgets()]] - code - src/widgets/sync.tsx
+- [[widgetslooks.ts]] - code - src/widgets/looks.ts
+- [[widgetstypes.ts]] - code - src/widgets/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,82 +92,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 8]]
-- 19 edges to [[_COMMUNITY_Community 45]]
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 3]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 81]]
-- 9 edges to [[_COMMUNITY_Community 50]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 119]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 165]]
-- 3 edges to [[_COMMUNITY_Community 95]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 129]]
 - 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 227, connects to 65 communities
-- [[ThemeProvider()]] - degree 31, connects to 8 communities
-- [[skinPalette()]] - degree 16, connects to 6 communities
-- [[autoLens.ts]] - degree 10, connects to 5 communities
-- [[files.ts]] - degree 8, connects to 5 communities
+- [[sync.tsx]] - degree 32, connects to 10 communities
+- [[widgetslooks.ts]] - degree 37, connects to 9 communities
+- [[Sync()]] - degree 15, connects to 5 communities
+- [[checkSigning()]] - degree 9, connects to 3 communities
+- [[cover()]] - degree 5, connects to 3 communities

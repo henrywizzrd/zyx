@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 17"
+community: "Community 26"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_26
 ---
 
 # checkIsDue()
@@ -17,4 +17,4 @@ tags:
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[get()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 125
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Bar()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[styles_18]] - code - src/screens/onboarding/InsideStep.tsx
+- [[assert_4]] - code - scripts/test/song-order.test.js
+- [[fs_4]] - code - scripts/test/song-order.test.js
+- [[list]] - code - scripts/test/song-order.test.js
+- [[mod_3]] - code - scripts/test/song-order.test.js
+- [[names()]] - code - scripts/test/song-order.test.js
+- [[path_5]] - code - scripts/test/song-order.test.js
+- [[ref_node_assert]] - concept
+- [[song-order.test.js]] - code - scripts/test/song-order.test.js
+- [[src_4]] - code - scripts/test/song-order.test.js
+- [[test_3]] - code - scripts/test/song-order.test.js
+- [[ts_4]] - code - scripts/test/song-order.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 
 ## Top bridge nodes
-- [[InsideStep.tsx]] - degree 33, connects to 5 communities
-- [[BandView()]] - degree 8, connects to 2 communities
-- [[StatsDemo()]] - degree 4, connects to 1 community
-- [[LyricsDemo()]] - degree 3, connects to 1 community
-- [[PeopleDemo()]] - degree 3, connects to 1 community
+- [[ref_node_assert]] - degree 6, connects to 5 communities
+- [[song-order.test.js]] - degree 14, connects to 4 communities

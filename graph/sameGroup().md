@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 161"
+community: "Community 22"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_22
 ---
 
 # sameGroup()
@@ -15,4 +15,4 @@ tags:
 - [[ChatPanel()]] - `contains` [EXTRACTED]
 - [[row()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_22

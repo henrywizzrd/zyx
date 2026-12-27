@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 9"
-location: "L54"
+community: "Community 21"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_21
 ---
 
 # isLens()
@@ -18,8 +18,10 @@ tags:
 - [[FrostFill.tsx]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `imports` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
+- [[GlassPane()]] - `indirect_call` [INFERRED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[materials.ts]] - `contains` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_21

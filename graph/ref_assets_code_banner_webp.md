@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 25"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_1
 ---
 
 # ref_assets_code_banner_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CodeProfile()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_25
+#graphify/concept #graphify/EXTRACTED #community/Community_1

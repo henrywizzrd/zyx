@@ -1,32 +1,23 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 59"
-location: "L15"
+community: "Community 56"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_56
 ---
 
 # sb()
 
 ## Connections
-- [[createRoom()]] - `calls` [EXTRACTED]
-- [[endLive()]] - `calls` [EXTRACTED]
-- [[joinRoomByCode()]] - `calls` [EXTRACTED]
-- [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
-- [[open()_13]] - `calls` [EXTRACTED]
-- [[publishNowPlaying()]] - `calls` [EXTRACTED]
-- [[release()_2]] - `calls` [EXTRACTED]
-- [[reserveRoomCode()]] - `calls` [EXTRACTED]
-- [[roomPlaylistTracks()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sendMessage()]] - `calls` [EXTRACTED]
-- [[setRoomCover()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[pushProfile()]] - `calls` [EXTRACTED]
+- [[removeRemote()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[uploadTracks()]] - `calls` [EXTRACTED]
+- [[syncProfile()]] - `calls` [EXTRACTED]
+- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_56

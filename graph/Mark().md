@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AppleDock()]] - `calls` [EXTRACTED]
 - [[AppleDock.tsx]] - `contains` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

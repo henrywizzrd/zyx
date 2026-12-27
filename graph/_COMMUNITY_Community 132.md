@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 132
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
-- [[dot-updateTimeline()]] - code - src/widgets/types.ts
-- [[Base]] - code - src/widgets/types.ts
-- [[Env]] - code - src/widgets/types.ts
-- [[Handle]] - code - src/widgets/types.ts
-- [[Look]] - code - src/widgets/types.ts
-- [[Looks]] - code - src/widgets/types.ts
-- [[StreakProps]] - code - src/widgets/types.ts
-- [[layouts.ts]] - code - src/widgets/layouts.ts
-- [[nowPlaying]] - code - src/widgets/layouts.ts
-- [[streak_1]] - code - src/widgets/layouts.ts
-- [[widgetstypes.ts]] - code - src/widgets/types.ts
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[f()_1]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[widgetstypes.ts]] - degree 14, connects to 4 communities
-- [[layouts.ts]] - degree 7, connects to 2 communities
-- [[StreakProps]] - degree 5, connects to 2 communities
-- [[Handle]] - degree 5, connects to 1 community
-- [[Look]] - degree 2, connects to 1 community
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

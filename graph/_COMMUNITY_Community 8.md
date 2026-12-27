@@ -1,94 +1,95 @@
 ---
 type: community
-members: 81
+members: 82
 ---
 
 # Community 8
 
-**Members:** 81 nodes
+**Members:** 82 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-go()]] - code - src/components/LookShelf.tsx
-- [[dot-set()_4]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Card_2]] - code - src/components/LookShelf.tsx
-- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[CodeArt()]] - code - src/components/LookArt.tsx
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LINE_2]] - code - src/components/LookArt.tsx
-- [[LOOK_NAME]] - code - src/player/looks.ts
-- [[Label()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Look_2]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[LookShelf()]] - code - src/components/LookShelf.tsx
-- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
-- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
-- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PLAYER_LOOKS]] - code - src/player/looks.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PlayerArt]] - code - src/components/LookArt.tsx
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[PlayerLookScreen()]] - code - src/screens/PlayerLookScreen.tsx
-- [[PlayerLookScreen.tsx]] - code - src/screens/PlayerLookScreen.tsx
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SIDEWAYS]] - code - src/player/looks.ts
-- [[STYLES_102]] - code - src/screens/ThemeStudioScreen.tsx
-- [[SearchArt]] - code - src/components/LookArt.tsx
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[ShelfHandle]] - code - src/components/LookShelf.tsx
-- [[StickyButton()]] - code - src/components/StickyButton.tsx
-- [[StickyButton.tsx]] - code - src/components/StickyButton.tsx
-- [[StyleArt()]] - code - src/components/LookArt.tsx
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[bit()]] - code - src/components/LookArt.tsx
-- [[box()_1]] - code - src/components/LookArt.tsx
-- [[box()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[isLightBg()]] - code - src/theme/accents.ts
-- [[lookOf()]] - code - src/player/looks.ts
-- [[nameOf()_4]] - code - src/screens/ThemeStudioScreen.tsx
-- [[one()_1]] - code - src/components/search/layout.ts
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[playerlooks.ts]] - code - src/player/looks.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sameLayout()]] - code - src/components/search/layout.ts
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[set()_5]] - code - src/screens/SearchLayoutScreen.tsx
-- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[subs_27]] - code - src/components/search/layout.ts
-- [[tile()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[win()_1]] - code - src/components/LookArt.tsx
+- [[dot-onPress()_4]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_5]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_6]] - code - src/screens/SectionScreen.tsx
+- [[dot-retry()]] - code - src/data/homeData.ts
+- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Btn_1]] - code - src/screens/SectionScreen.tsx
+- [[Item_1]] - code - src/screens/SectionScreen.tsx
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[Like]] - code - src/screens/SectionScreen.tsx
+- [[Model]] - code - src/screens/SectionScreen.tsx
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[Recommended()]] - code - src/screens/HomeScreen.tsx
+- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TTL]] - code - src/data/homeData.ts
+- [[TopArtists()]] - code - src/screens/HomeScreen.tsx
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[explore()]] - code - src/data/homeData.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[firstSong()]] - code - src/data/feedSwipe.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[getTopArtists()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[homeFeed()]] - code - src/data/homeData.ts
+- [[ids]] - code - src/data/keptCollections.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keep()_1]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[lists()]] - code - src/screens/SectionScreen.tsx
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[look()_3]] - code - src/music/soundcloudImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[mem_2]] - code - src/data/keptCollections.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[once()]] - code - src/data/homeData.ts
+- [[open()_14]] - code - src/screens/openContext.ts
+- [[open()_15]] - code - src/screens/SectionScreen.tsx
+- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[play()_3]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[readCovers()]] - code - src/components/HomeMini.tsx
+- [[remember()_1]] - code - src/data/keptCollections.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_3]] - code - src/data/homeData.ts
+- [[setSaved()]] - code - src/data/db.ts
+- [[songItem()]] - code - src/screens/SectionScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_107]] - code - src/screens/SectionScreen.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
+- [[useDbVersion()]] - code - src/data/db.ts
+- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
+- [[useOpenContext()]] - code - src/screens/openContext.ts
+- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
+- [[useRemote()]] - code - src/data/homeData.ts
+- [[useSection()]] - code - src/screens/SectionScreen.tsx
+- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,42 +99,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 59 edges to [[_COMMUNITY_Community 3]]
-- 45 edges to [[_COMMUNITY_Community 0]]
-- 33 edges to [[_COMMUNITY_Community 18]]
-- 29 edges to [[_COMMUNITY_Community 1]]
-- 18 edges to [[_COMMUNITY_Community 45]]
-- 14 edges to [[_COMMUNITY_Community 56]]
-- 14 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 165]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 119]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 152]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 57 edges to [[_COMMUNITY_Community 9]]
+- 51 edges to [[_COMMUNITY_Community 1]]
+- 39 edges to [[_COMMUNITY_Community 2]]
+- 35 edges to [[_COMMUNITY_Community 10]]
+- 19 edges to [[_COMMUNITY_Community 62]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 33]]
+- 15 edges to [[_COMMUNITY_Community 5]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 13 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 91]]
+- 7 edges to [[_COMMUNITY_Community 117]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 - 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[ThemeStudioScreen.tsx]] - degree 120, connects to 24 communities
-- [[SearchLayoutScreen.tsx]] - degree 41, connects to 10 communities
-- [[PlayerLookScreen.tsx]] - degree 32, connects to 10 communities
-- [[LookArt.tsx]] - degree 33, connects to 9 communities
-- [[ThemeStudioScreen()]] - degree 27, connects to 9 communities
+- [[lazy.ts]] - degree 43, connects to 26 communities
+- [[SectionScreen.tsx]] - degree 101, connects to 25 communities
+- [[useDbVersion()]] - degree 49, connects to 22 communities
+- [[ytmusic()]] - degree 56, connects to 17 communities
+- [[musicSupported]] - degree 25, connects to 16 communities

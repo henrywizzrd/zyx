@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 71
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[ToonFace]] - code - src/theme/toonCover.ts
-- [[build()_4]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_6]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hex()_3]] - code - src/theme/toonCover.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[known()_1]] - code - src/theme/toonCover.ts
-- [[line_1]] - code - src/theme/toonCover.ts
-- [[lum()_3]] - code - src/theme/toonCover.ts
-- [[mem_3]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_2]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_23]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_2]] - code - src/theme/coverTint.ts
-- [[toRgb()_1]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
-- [[useToonFace()]] - code - src/theme/toonCover.ts
+- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
+- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[PickedImage]] - code - src/data/profile.ts
+- [[apply()_3]] - code - src/nav/upright.ts
+- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[editImage()]] - code - src/screens/LibraryScreen.tsx
+- [[held]] - code - src/nav/upright.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[keepUpright()]] - code - src/nav/upright.ts
+- [[letTurn()]] - code - src/nav/upright.ts
+- [[pick()_6]] - code - src/screens/EditProfileScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()_4]] - code - src/screens/LibraryScreen.tsx
+- [[save()_3]] - code - src/screens/EditProfileScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[styles_102]] - code - src/screens/EditProfileScreen.tsx
+- [[upright.ts]] - code - src/nav/upright.ts
+- [[useFrame()_1]] - code - src/components/layout.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,31 +42,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 18 edges to [[_COMMUNITY_Community 56]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 10 communities
-- [[toonCover.ts]] - degree 24, connects to 8 communities
-- [[thumbCandidates()]] - degree 12, connects to 7 communities
-- [[read()_2]] - degree 7, connects to 2 communities
-- [[useToonFace()]] - degree 7, connects to 2 communities
+- [[EditProfileScreen.tsx]] - degree 67, connects to 23 communities
+- [[EditProfileScreen()]] - degree 30, connects to 14 communities
+- [[images.ts]] - degree 15, connects to 6 communities
+- [[useFrame()_1]] - degree 12, connects to 5 communities
+- [[pickSquareImage()]] - degree 8, connects to 3 communities

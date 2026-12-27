@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 17"
+community: "Community 39"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_39
 ---
 
 # useUpdate()
@@ -21,7 +21,7 @@ tags:
 - [[appUpdate.ts]] - `contains` [EXTRACTED]
 - [[freshOf()]] - `calls` [EXTRACTED]
 - [[get()]] - `indirect_call` [INFERRED]
-- [[subscribe()_1]] - `indirect_call` [INFERRED]
+- [[subscribe()_2]] - `indirect_call` [INFERRED]
 - [[useInstaller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_39

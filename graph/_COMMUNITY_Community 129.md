@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 129
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[HOOK]] - code - scripts/test/code-player.test.js
-- [[VERSE]] - code - scripts/test/code-player.test.js
-- [[assert_2]] - code - scripts/test/code-player.test.js
-- [[code-player.test.js]] - code - scripts/test/code-player.test.js
-- [[fs_3]] - code - scripts/test/code-player.test.js
-- [[mod_1]] - code - scripts/test/code-player.test.js
-- [[path_4]] - code - scripts/test/code-player.test.js
-- [[show()]] - code - scripts/test/code-player.test.js
-- [[song()_1]] - code - scripts/test/code-player.test.js
-- [[src_2]] - code - scripts/test/code-player.test.js
-- [[test_1]] - code - scripts/test/code-player.test.js
-- [[ts_2]] - code - scripts/test/code-player.test.js
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[fs()]] - code - src/data/rangeDownload.ts
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[rebaseAppFile()]] - code - src/data/files.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_file_system]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +27,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[code-player.test.js]] - degree 16, connects to 5 communities
+- [[ref_expo_file_system]] - degree 24, connects to 14 communities
+- [[files.ts]] - degree 8, connects to 5 communities
+- [[rebaseAppFile()]] - degree 8, connects to 4 communities
+- [[rangeDownload.ts]] - degree 6, connects to 2 communities
+- [[pickBg()]] - degree 4, connects to 2 communities

@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Community 152
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Rgb_1]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +21,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 5 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[smokePalette()]] - degree 5, connects to 1 community
-- [[hexToRgb01()]] - degree 2, connects to 1 community
-- [[SMOKE_COLORS]] - degree 2, connects to 1 community
+- [[strings.ts]] - degree 10, connects to 6 communities
+- [[LANGUAGES]] - degree 4, connects to 3 communities
+- [[en]] - degree 3, connects to 2 communities
+- [[vi]] - degree 2, connects to 1 community

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/FadeBottom.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
 community: "Community 9"
-location: "L6"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # MaskedView
 
 ## Connections
-- [[FadeBottom()]] - `calls` [EXTRACTED]
-- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen()]] - `calls` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

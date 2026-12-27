@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/fxEngine.ts"
+source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 156"
-location: "L656"
+community: "Community 22"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_22
 ---
 
 # apply()
 
 ## Connections
-- [[cents()]] - `calls` [EXTRACTED]
-- [[voiceSource()]] - `contains` [EXTRACTED]
+- [[setHaptics()]] - `calls` [EXTRACTED]
+- [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_22

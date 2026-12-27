@@ -1,34 +1,32 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 91
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_5]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[subs_31]] - code - src/data/alexEyes.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[EditHome()]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
+- [[Look_4]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[Pic()_2]] - code - src/components/HomeMini.tsx
+- [[Row()_11]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[drop()_4]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[settle()_4]] - code - src/components/HomeMini.tsx
+- [[styles_113]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,29 +36,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[alexEyes.ts]] - degree 16, connects to 7 communities
-- [[scrollContext.tsx]] - degree 13, connects to 7 communities
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[AlexFlat.tsx]] - degree 23, connects to 4 communities
+- [[HomeMini.tsx]] - degree 57, connects to 16 communities
+- [[EditHome()]] - degree 14, connects to 4 communities
+- [[HomeEditScreen.tsx]] - degree 12, connects to 4 communities
+- [[Row()_11]] - degree 10, connects to 3 communities
+- [[HomeEditScreen()]] - degree 6, connects to 2 communities

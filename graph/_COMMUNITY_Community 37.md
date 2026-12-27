@@ -1,59 +1,61 @@
 ---
 type: community
-members: 46
+members: 48
 ---
 
 # Community 37
 
-**Members:** 46 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[BANKS]] - code - src/screens/SupportScreen.tsx
-- [[BILLS]] - code - src/data/donations.ts
-- [[Bill]] - code - src/data/donations.ts
-- [[Block()]] - code - src/screens/SupportScreen.tsx
-- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[DonorRow()]] - code - src/screens/SupportScreen.tsx
-- [[FILTERS_2]] - code - src/screens/StatementScreen.tsx
-- [[Filter_2]] - code - src/screens/StatementScreen.tsx
-- [[Funding]] - code - src/data/donations.ts
-- [[Goal()]] - code - src/screens/SupportScreen.tsx
-- [[Goals]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SERVER_USD]] - code - src/data/donations.ts
-- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
-- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Way_1]] - code - src/data/donations.ts
-- [[amount()]] - code - src/screens/StatementScreen.tsx
-- [[build()_3]] - code - src/data/donations.ts
-- [[count()_1]] - code - src/screens/StatementScreen.tsx
-- [[day()]] - code - src/screens/StatementScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[giftHint()]] - code - src/screens/StatementScreen.tsx
-- [[goals()]] - code - src/data/donations.ts
-- [[iso()]] - code - src/data/donations.ts
-- [[money()]] - code - src/screens/StatementScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[ranking()]] - code - src/data/donations.ts
-- [[ref_assets_support_qr_momo_png]] - concept
-- [[ref_assets_support_qr_tcb_png]] - concept
-- [[ref_assets_support_qr_vcb_png]] - concept
-- [[sb()_6]] - code - src/data/donations.ts
-- [[serverMonth()]] - code - src/data/donations.ts
-- [[shortDay()]] - code - src/screens/SupportScreen.tsx
-- [[styles_49]] - code - src/screens/StatementScreen.tsx
-- [[styles_50]] - code - src/screens/SupportScreen.tsx
-- [[usd()]] - code - src/screens/SupportScreen.tsx
-- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
-- [[wayOf()]] - code - src/data/donations.ts
+- [[Comment]] - code - src/data/community.ts
+- [[FeedList.tsx]] - code - src/components/FeedList.tsx
+- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[MaskedView_7]] - code - src/screens/UserScreen.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Patch]] - code - src/data/community.ts
+- [[ProfileCard]] - code - src/data/community.ts
+- [[SharedPlaylist]] - code - src/data/community.ts
+- [[ThreadComment]] - code - src/data/community.ts
+- [[UserRow]] - code - src/data/community.ts
+- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
+- [[addComment()]] - code - src/data/community.ts
+- [[addReply()]] - code - src/data/community.ts
+- [[applyPatch()]] - code - src/data/community.ts
+- [[community.ts]] - code - src/data/community.ts
+- [[cover()_4]] - code - src/screens/UserScreen.tsx
+- [[coverCache]] - code - src/data/community.ts
+- [[deleteComment()]] - code - src/data/community.ts
+- [[feedKey()]] - code - src/components/FeedList.tsx
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchComments()]] - code - src/data/community.ts
+- [[fetchFollowing24h()]] - code - src/data/community.ts
+- [[fetchPosts()]] - code - src/data/community.ts
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[findByCode()]] - code - src/data/community.ts
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getFollowingIds()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[listeners_3]] - code - src/data/community.ts
+- [[load()]] - code - src/components/feed/InlineComments.tsx
+- [[load()_1]] - code - src/screens/UserScreen.tsx
+- [[nameOf()_4]] - code - src/data/community.ts
+- [[onPostPatch()]] - code - src/data/community.ts
+- [[rankPage()]] - code - src/components/FeedList.tsx
+- [[requireAccount()]] - code - src/data/community.ts
+- [[sb()_6]] - code - src/data/community.ts
+- [[score()_1]] - code - src/components/FeedList.tsx
+- [[searchUsers()]] - code - src/data/community.ts
+- [[send()_2]] - code - src/components/feed/InlineComments.tsx
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setFollow()]] - code - src/data/community.ts
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[styles_62]] - code - src/screens/FeedScreen.tsx
+- [[styles_63]] - code - src/screens/UserScreen.tsx
+- [[useFeed()]] - code - src/components/FeedList.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,36 +65,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 3]]
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 52 edges to [[_COMMUNITY_Community 0]]
+- 36 edges to [[_COMMUNITY_Community 7]]
+- 25 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[StringKey]] - degree 19, connects to 14 communities
-- [[SupportScreen.tsx]] - degree 53, connects to 10 communities
-- [[StatementScreen.tsx]] - degree 38, connects to 7 communities
-- [[donations.ts]] - degree 26, connects to 4 communities
-- [[SupportScreen()]] - degree 19, connects to 4 communities
+- [[UserScreen.tsx]] - degree 63, connects to 23 communities
+- [[community.ts]] - degree 67, connects to 16 communities
+- [[FeedScreen.tsx]] - degree 29, connects to 10 communities
+- [[setFollow()]] - degree 16, connects to 7 communities
+- [[fetchPosts()]] - degree 14, connects to 5 communities

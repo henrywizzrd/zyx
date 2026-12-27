@@ -1,19 +1,19 @@
 ---
 source_file: "src/widgets/layouts.android.tsx"
 type: "code"
-community: "Community 96"
+community: "Community 18"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_18
 ---
 
 # NowPlaying()
 
 ## Connections
-- [[go()_6]] - `contains` [EXTRACTED]
+- [[go()]] - `contains` [EXTRACTED]
 - [[layouts.android.tsx]] - `indirect_call` [INFERRED]
-- [[side()_1]] - `contains` [EXTRACTED]
+- [[side()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_18

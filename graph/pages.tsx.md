@@ -1,28 +1,30 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_48
 ---
 
 # pages.tsx
 
 ## Connections
-- [[APath]] - `contains` [EXTRACTED]
+- [[APath_1]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[DeckLook]] - `imports` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[ECHO_TIMES]] - `imports` [EXTRACTED]
 - [[EQ_FREQS]] - `imports` [EXTRACTED]
 - [[EQ_MAX]] - `imports` [EXTRACTED]
 - [[EQ_PRESETS]] - `imports` [EXTRACTED]
 - [[EightPage()]] - `contains` [EXTRACTED]
+- [[EpicPage()]] - `contains` [EXTRACTED]
 - [[EqPage()]] - `contains` [EXTRACTED]
 - [[FOOT_H]] - `contains` [EXTRACTED]
 - [[FadePage()]] - `contains` [EXTRACTED]
@@ -34,6 +36,7 @@ tags:
 - [[PAGE_H]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Room.tsx]] - `imports_from` [EXTRACTED]
+- [[SIZES]] - `contains` [EXTRACTED]
 - [[SleepOff()]] - `contains` [EXTRACTED]
 - [[SleepPage()]] - `contains` [EXTRACTED]
 - [[SleepTimer]] - `imports` [EXTRACTED]
@@ -43,17 +46,13 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[VOICES]] - `contains` [EXTRACTED]
-- [[VoiceHeard()]] - `contains` [EXTRACTED]
-- [[VoicePage()]] - `contains` [EXTRACTED]
-- [[VoiceTo]] - `imports` [EXTRACTED]
 - [[Word()_1]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
 - [[at()_4]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_4]] - `contains` [EXTRACTED]
+- [[clock()_3]] - `contains` [EXTRACTED]
+- [[epicChain.ts]] - `imports_from` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
-- [[forceVoice()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
@@ -67,19 +66,21 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[setEchoes()]] - `imports` [EXTRACTED]
+- [[setEpicSize()]] - `imports` [EXTRACTED]
 - [[setEqBand()]] - `imports` [EXTRACTED]
 - [[setEqPreset()]] - `imports` [EXTRACTED]
 - [[setHallLevel()]] - `imports` [EXTRACTED]
-- [[setVoice()]] - `imports` [EXTRACTED]
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_67]] - `contains` [EXTRACTED]
+- [[styles_77]] - `contains` [EXTRACTED]
+- [[useEchoes()]] - `imports` [EXTRACTED]
+- [[useEpicSize()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
-- [[useVoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_48

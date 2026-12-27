@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/layouts.ios.tsx"
 type: "code"
-community: "Community 96"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_18
 ---
 
 # layouts.ios.tsx
@@ -18,10 +18,12 @@ tags:
 - [[NowProps]] - `imports` [EXTRACTED]
 - [[Streak()_1]] - `indirect_call` [INFERRED]
 - [[StreakProps]] - `imports` [EXTRACTED]
-- [[nowPlaying_2]] - `contains` [EXTRACTED]
+- [[Test()]] - `indirect_call` [INFERRED]
+- [[nowPlaying_1]] - `contains` [EXTRACTED]
 - [[ref_expo_ui]] - `imports_from` [EXTRACTED]
 - [[ref_expo_widgets]] - `imports_from` [EXTRACTED]
-- [[streak_3]] - `contains` [EXTRACTED]
+- [[streak_2]] - `contains` [EXTRACTED]
+- [[test_5]] - `contains` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_18

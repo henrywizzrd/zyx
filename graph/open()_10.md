@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 40"
-location: "L141"
+community: "Community 4"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_4
 ---
 
 # open()
 
 ## Connections
-- [[SupportScreen()]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[WrapPill()]] - `contains` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[openWrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/fxEngine.ts"
+source_file: "src/player/epicChain.ts"
 type: "code"
-community: "Community 7"
-location: "L32"
+community: "Community 105"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_105
 ---
 
 # Buf
 
 ## Connections
-- [[fxEngine.ts]] - `contains` [EXTRACTED]
+- [[epicChain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_105

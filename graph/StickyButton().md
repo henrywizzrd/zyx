@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StickyButton.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 17"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_17
 ---
 
 # StickyButton()
@@ -25,4 +25,4 @@ tags:
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_17

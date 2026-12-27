@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 153"
+community: "Community 18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_18
 ---
 
 # ref_assets_widget_next_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[icons()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_153
+#graphify/concept #graphify/EXTRACTED #community/Community_18

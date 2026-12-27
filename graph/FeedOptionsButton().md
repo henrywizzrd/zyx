@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 1"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_1
 ---
 
 # FeedOptionsButton()
@@ -15,9 +15,9 @@ tags:
 - [[FeedOptions()]] - `calls` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
-- [[Round()_1]] - `calls` [EXTRACTED]
+- [[Round()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
 - [[WhoRow()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_1

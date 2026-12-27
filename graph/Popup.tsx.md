@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_11
 ---
 
 # Popup.tsx
@@ -36,7 +36,7 @@ tags:
 - [[PopGrab()]] - `contains` [EXTRACTED]
 - [[PopHero()]] - `contains` [EXTRACTED]
 - [[PopLook]] - `contains` [EXTRACTED]
-- [[PopRow()_1]] - `contains` [EXTRACTED]
+- [[PopRow()]] - `contains` [EXTRACTED]
 - [[PopSwitch()]] - `contains` [EXTRACTED]
 - [[PopTitle()]] - `contains` [EXTRACTED]
 - [[PopWords()]] - `contains` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Tick()_1]] - `contains` [EXTRACTED]
+- [[Tick()]] - `contains` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
 - [[clear()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `imports` [EXTRACTED]
@@ -76,10 +76,10 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_7]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_11

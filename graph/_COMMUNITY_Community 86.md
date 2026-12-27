@@ -1,35 +1,34 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 86
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AlexButton()]] - code - src/components/AlexMessage.tsx
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_8]] - code - src/components/AlexMessage.tsx
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()_2]] - code - src/components/AlexMessage.tsx
-- [[end()_5]] - code - src/components/AlexMessage.tsx
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[play()_3]] - code - src/components/AlexMessage.tsx
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[styles_107]] - code - src/components/AlexMessage.tsx
-- [[subs_28]] - code - src/components/AlexMessage.tsx
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[collection.ts]] - code - src/data/collection.ts
+- [[f()_7]] - code - src/components/collection/globeTexture.ts
+- [[fx()_1]] - code - src/components/collection/Globe.tsx
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[hsl()_2]] - code - src/components/collection/globeTexture.ts
+- [[rnd()_3]] - code - src/data/collection.ts
+- [[subs_29]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,31 +38,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 104]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 15 edges to [[_COMMUNITY_Community 81]]
+- 11 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 59, connects to 18 communities
-- [[AlexPopup()]] - degree 16, connects to 7 communities
-- [[AlexButton()]] - degree 9, connects to 5 communities
-- [[spendFreeze()]] - degree 9, connects to 4 communities
-- [[wearBorder()]] - degree 9, connects to 4 communities
+- [[collection.ts]] - degree 36, connects to 9 communities
+- [[globeTexture.ts]] - degree 19, connects to 6 communities
+- [[Globe.tsx]] - degree 21, connects to 5 communities
+- [[Globe]] - degree 5, connects to 3 communities
+- [[hsl()_2]] - degree 3, connects to 1 community

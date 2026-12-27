@@ -1,22 +1,18 @@
 ---
-source_file: "src/data/importJob.ts"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 20"
-location: "L29"
+community: "Community 48"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_48
 ---
 
 # put()
 
 ## Connections
-- [[cancelImport()]] - `calls` [EXTRACTED]
-- [[clearImport()]] - `calls` [EXTRACTED]
-- [[end()_3]] - `calls` [EXTRACTED]
-- [[importJob.ts]] - `contains` [EXTRACTED]
-- [[startImport()]] - `calls` [EXTRACTED]
-- [[watchImport()]] - `calls` [EXTRACTED]
+- [[Zone()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_48

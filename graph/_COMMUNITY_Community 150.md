@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Community 150
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[at()_1]] - code - src/screens/FramePlayer.tsx
-- [[css()_1]] - code - src/screens/FramePlayer.tsx
-- [[f()_3]] - code - src/screens/FramePlayer.tsx
-- [[lum()]] - code - src/screens/FramePlayer.tsx
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
-- [[toRgb()]] - code - src/screens/FramePlayer.tsx
+- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[sceneOf()]] - degree 6, connects to 1 community
-- [[css()_1]] - degree 4, connects to 1 community
-- [[tame()]] - degree 4, connects to 1 community
-- [[toRgb()]] - degree 4, connects to 1 community
-- [[lum()]] - degree 3, connects to 1 community
+- [[Props_2]] - degree 4, connects to 1 community

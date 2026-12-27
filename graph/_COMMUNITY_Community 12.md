@@ -1,88 +1,89 @@
 ---
 type: community
-members: 75
+members: 76
 ---
 
 # Community 12
 
-**Members:** 75 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[dot-autoplay()]] - code - src/music/feedAudio.ts
-- [[dot-autoplayChanged()]] - code - src/music/feedAudio.ts
-- [[dot-cards()]] - code - src/music/feedAudio.ts
-- [[dot-gate()]] - code - src/music/feedAudio.ts
-- [[dot-get()_3]] - code - src/music/feedAudio.ts
-- [[dot-loading()]] - code - src/music/feedAudio.ts
-- [[dot-log()]] - code - src/music/feedAudio.ts
-- [[dot-mainStarted()]] - code - src/music/feedAudio.ts
-- [[dot-make()]] - code - src/music/feedAudio.ts
-- [[dot-pause()_1]] - code - src/music/feedAudio.ts
-- [[dot-playing()]] - code - src/music/feedAudio.ts
-- [[dot-resume()]] - code - src/music/feedAudio.ts
-- [[dot-seek()]] - code - src/music/feedAudio.ts
-- [[dot-subscribe()]] - code - src/music/feedAudio.ts
-- [[dot-toggle()]] - code - src/music/feedAudio.ts
-- [[dot-url()]] - code - src/music/feedAudio.ts
-- [[dot-volume()]] - code - src/music/feedAudio.ts
-- [[Deck]] - code - src/music/feedAudio.ts
-- [[Deps]] - code - src/music/feedAudio.ts
-- [[FeedAudio]] - code - src/music/feedAudio.ts
-- [[FeedSound]] - code - src/music/feedAudio.ts
-- [[Main]] - code - src/music/feedAudio.ts
-- [[PreviewState]] - code - src/music/previewPlayer.ts
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[begin()]] - code - src/music/feedAudio.ts
-- [[begin2()]] - code - src/music/feedAudio.ts
-- [[build()_1]] - code - src/music/feedAudio.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[drop()]] - code - src/music/feedAudio.ts
-- [[dropAhead()]] - code - src/music/feedAudio.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[feedAudio.ts]] - code - src/music/feedAudio.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[hold()]] - code - src/music/feedAudio.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[look()]] - code - src/music/feedAudio.ts
-- [[makeFeedAudio()]] - code - src/music/feedAudio.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[playPreview()]] - code - src/music/previewPlayer.ts
-- [[prepare()]] - code - src/music/feedAudio.ts
-- [[previewPlayer.ts]] - code - src/music/previewPlayer.ts
-- [[quiet]] - code - src/music/feedAudio.ts
-- [[ref_expo_audio]] - concept
-- [[release()]] - code - src/music/feedAudio.ts
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[say()]] - code - src/music/feedAudio.ts
-- [[setCrossfadeSeconds()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[start()_1]] - code - src/music/feedAudio.ts
-- [[startFade()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[stop()]] - code - src/music/feedAudio.ts
-- [[stopPreview()]] - code - src/music/previewPlayer.ts
-- [[togglePreview()]] - code - src/music/previewPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[frameLayers.ts]] - code - src/data/frameLayers.ts
+- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_vine_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,17 +93,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 35, connects to 3 communities
-- [[feedAudio.ts]] - degree 11, connects to 2 communities
-- [[previewPlayer.ts]] - degree 10, connects to 2 communities
-- [[makeFeedAudio()]] - degree 22, connects to 1 community
-- [[playPreview()]] - degree 5, connects to 1 community
+- [[frameLayers.ts]] - degree 83, connects to 3 communities

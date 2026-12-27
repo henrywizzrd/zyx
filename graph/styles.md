@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/components/AppGateLock.tsx"
 type: "code"
 community: "Community 0"
-location: "L42"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

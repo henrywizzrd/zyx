@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 64
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
-- [[alpha()_1]] - code - src/components/kit/LibrarySwitch.tsx
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_84]] - code - src/components/kit/LibrarySwitch.tsx
-- [[styles_85]] - code - src/components/kit/ToonSnow.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[Who]] - code - src/nav/motion.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_5]] - code - src/nav/SwipeBack.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
+- [[release()_3]] - code - src/components/AppleDock.tsx
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[styles_96]] - code - src/nav/SwipeBack.tsx
+- [[subs_26]] - code - src/nav/motion.tsx
+- [[subscribe()_3]] - code - src/nav/motion.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[useSliding()]] - code - src/nav/motion.tsx
+- [[where()]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,45 +47,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 105]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 80]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[LibrarySwitch.tsx]] - degree 42, connects to 16 communities
-- [[ToonSnow.tsx]] - degree 32, connects to 13 communities
-- [[SegmentSwitch()]] - degree 20, connects to 12 communities
-- [[ToonTile.tsx]] - degree 24, connects to 9 communities
-- [[SnowLayer()]] - degree 25, connects to 8 communities
+- [[SwipeBack.tsx]] - degree 59, connects to 23 communities
+- [[motion.tsx]] - degree 23, connects to 7 communities
+- [[endMotion()]] - degree 16, connects to 5 communities
+- [[SwipeBack()]] - degree 15, connects to 5 communities
+- [[beginMotion()]] - degree 10, connects to 3 communities
