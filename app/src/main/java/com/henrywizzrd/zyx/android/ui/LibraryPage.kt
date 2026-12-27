@@ -215,7 +215,7 @@ private fun Profile() {
                 }
             }
         }
-        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Pages.open(Place("account")) }) { Avatar(96.dp, rememberStreak().ring) }
+        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }) { Avatar(96.dp, rememberStreak().ring) }
     }
 }
 

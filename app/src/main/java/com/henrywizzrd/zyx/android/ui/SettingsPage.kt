@@ -2,6 +2,7 @@ package com.henrywizzrd.zyx.android.ui
 
 import java.util.Locale
 import com.henrywizzrd.zyx.android.link.Account
+import com.henrywizzrd.zyx.android.link.Bringing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.ui.graphics.drawscope.Stroke
@@ -123,6 +124,18 @@ fun SettingsPage(onBack: () -> Unit) {
                     }
                 }
             }
+            if (Account.me != null) Group(say("Tài khoản", "Account"), say("Bản thử này chỉ đọc thư viện từ tài khoản. Playlist tạo ở đây chưa được lưu lên.", "This trial build only reads your account's library. Playlists made here are not saved to it yet.")) {
+                Line(
+                    Glyphs.cloud, say("Lấy lại thư viện", "Get the library back"),
+                    when (Account.bringing) {
+                        Bringing.Going -> say("Đang lấy…", "Working…")
+                        Bringing.Failed -> say("Chưa được, thử lại", "Failed, try again")
+                        Bringing.Empty -> say("Chưa có bản sao", "No copy yet")
+                        Bringing.Done -> say("Đã xong", "Done")
+                        Bringing.No -> ""
+                    }, first = true,
+                ) { Account.bring(true) }
+            }
             if (Account.me != null) Group(null) { Line(Glyphs.leave, say("Đăng xuất", "Sign out"), first = true, color = RED) { askSignOut() } }
         }
         ClockShade { scroll.value }
@@ -172,7 +185,7 @@ private fun Looks() {
                 drawRoundRect(c.line, cornerRadius = CornerRadius(16f * u), style = Stroke(1.dp.toPx()))
             })
             Column(Modifier.weight(1f).height(158.dp), Arrangement.Center) {
-                Pick("Theme", if (c.dark) say("Mặc định, tối", "Default, dark") else say("Mặc định, sáng", "Default, light"), null)
+                Pick("Theme", if (c.dark) say("Mặc định, tối", "Default, dark") else say("Mặc định, sáng", "Default, light")) { openShades() }
                 Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
                 Pick("Player", looks.first { it.first == Kept.look }.second) { openChoice("Player", looks, Kept.look) { Kept.chooseLook(it) } }
             }

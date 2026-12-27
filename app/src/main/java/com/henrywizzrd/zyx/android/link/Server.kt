@@ -25,10 +25,21 @@ object Server {
     /** Changes the rows [path] picks out and says how many there were. */
     fun change(path: String, body: String, token: String): String = call("$HOST/rest/v1/$path", body, token, "PATCH")
 
+    /** Adds a row; the [select]ed parts of it come back. A row that is there already is not a fault. */
+    fun insert(table: String, row: String, token: String, select: String? = null): String =
+        try {
+            call("$HOST/rest/v1/$table" + if (select != null) "?select=$select" else "", row, token, back = select != null)
+        } catch (e: ServerError) {
+            if (e.code == "23505") "" else throw e
+        }
+
+    /** Takes away the rows [path] picks out. */
+    fun drop(path: String, token: String): String = call("$HOST/rest/v1/$path", null, token, "DELETE")
+
     fun function(name: String, body: String): String = call("$HOST/functions/v1/$name", body)
     fun auth(path: String, body: String, token: String? = null): String = call("$HOST/auth/v1/$path", body, token)
 
-    private fun call(address: String, body: String?, token: String? = null, method: String = "POST"): String {
+    private fun call(address: String, body: String?, token: String? = null, method: String = "POST", back: Boolean = false): String {
         val c = URL(address).openConnection() as HttpURLConnection
         try {
             c.connectTimeout = 12_000
@@ -38,10 +49,10 @@ object Server {
             if (body != null) {
                 c.requestMethod = method
                 c.setRequestProperty("Content-Type", "application/json")
-                if (method == "PATCH") c.setRequestProperty("Prefer", "return=representation")
+                if (method == "PATCH" || back) c.setRequestProperty("Prefer", "return=representation")
                 c.doOutput = true
                 c.outputStream.use { it.write(body.toByteArray()) }
-            }
+            } else if (method == "DELETE") c.requestMethod = method
             val status = c.responseCode
             if (status !in 200..299) throw ServerError(status, c.errorStream?.bufferedReader()?.use { it.readText() }.orEmpty())
             return c.inputStream.bufferedReader().use { it.readText() }

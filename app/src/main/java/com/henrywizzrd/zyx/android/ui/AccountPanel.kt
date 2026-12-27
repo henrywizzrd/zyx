@@ -1,6 +1,17 @@
 package com.henrywizzrd.zyx.android.ui
 
 import androidx.compose.ui.graphics.compositeOver
+import androidx.compose.animation.core.Animatable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import androidx.compose.ui.input.pointer.util.addPointerInputChange
+import com.henrywizzrd.zyx.android.link.Feed
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.spring
@@ -56,120 +67,238 @@ import com.henrywizzrd.zyx.android.link.Step
 import kotlinx.coroutines.launch
 import java.util.Locale
 
-/** The panel behind the picture at the top right (ZYX Lab, src/components/AccountDrawer.tsx). */
+/** The account panel: opened, the whole app is pushed to the left and keeps a strip with round corners (ZYX Lab, DrawerPush in src/components/AccountDrawer.tsx). */
+object Drawer {
+    var up by mutableStateOf(false)
+    internal val x = Animatable(0f).apply { updateBounds(0f, 1f) } // 0 = closed, 1 = open
+
+    /** Closes, then goes on: pages open under it. */
+    fun then(go: () -> Unit) {
+        up = false
+        go()
+    }
+}
+
 @Composable
-fun AccountPanel(close: () -> Unit) {
+fun DrawerPush(app: @Composable BoxScope.() -> Unit) = BoxWithConstraints(Modifier.fillMaxSize().background(LocalColors.current.card)) {
+    val c = LocalColors.current
+    val scope = rememberCoroutineScope()
+    val wide = minOf(330.dp, maxWidth * 0.84f)
+    val seen by remember { derivedStateOf { Drawer.x.value > 0f } }
+    LaunchedEffect(Drawer.up) { Drawer.x.animateTo(if (Drawer.up) 1f else 0f, spring(1f, 380f)) }
+    // a pull to the right closes it, wherever it starts
+    val pull = Modifier.pointerInput(Unit) {
+        val speed = VelocityTracker()
+        fun end() {
+            val v = speed.calculateVelocity().x
+            Drawer.up = !(v > 700.dp.toPx() || Drawer.x.value < 0.7f)
+            scope.launch { Drawer.x.animateTo(if (Drawer.up) 1f else 0f, spring(1f, 380f)) }
+        }
+        detectHorizontalDragGestures(onDragStart = { speed.resetTracking() }, onDragEnd = { end() }, onDragCancel = { end() }) { change, by ->
+            speed.addPointerInputChange(change)
+            change.consume()
+            scope.launch { Drawer.x.snapTo(Drawer.x.value - by / wide.toPx()) }
+        }
+    }
+    if (seen) Box(Modifier.align(Alignment.CenterEnd).width(wide).fillMaxHeight().graphicsLayer { translationX = (1f - Drawer.x.value) * size.width }.then(pull)) { AccountPanel() }
+    Box(
+        Modifier.fillMaxSize().graphicsLayer {
+            val v = Drawer.x.value
+            translationX = -v * wide.toPx()
+            val r = 34.dp * (v * 6f).coerceAtMost(1f)
+            shape = RoundedCornerShape(topEnd = r, bottomEnd = r)
+            clip = v > 0f
+        }.background(c.page),
+    ) {
+        app()
+        if (seen) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = Drawer.x.value }.background(Color.Black.copy(alpha = if (c.dark) 0.28f else 0.12f)).then(pull).pointerInput(Unit) { detectTapGestures { Drawer.up = false } })
+    }
+    BackHandler(Drawer.up && Popup.body == null) { Drawer.up = false }
+}
+
+/** What the panel holds: the order and the drawings of ZYX Lab (src/components/AccountDrawer.tsx, drawer/visuals.tsx). */
+@Composable
+private fun AccountPanel() {
     val c = LocalColors.current
     val me = Account.me
     val s = rememberStreak()
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding().navigationBarsPadding().padding(16.dp, 18.dp), Arrangement.spacedBy(10.dp)) {
-        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
-            Avatar(58.dp, s.ring)
-            Column(Modifier.weight(1f)) {
-                val looks = Account.looks
-                Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Words(looks?.name ?: me?.username ?: say("Khách", "Guest"), 20.sp, Modifier.weight(1f, false), weight = FontWeight.Bold)
-                    if (looks != null) Words("#${looks.tag}", 14.sp, color = c.soft, weight = FontWeight.Medium)
-                }
-                Row(Modifier.padding(top = 3.dp), Arrangement.spacedBy(14.dp)) {
-                    Words(if (me != null) say("Xem hồ sơ", "View profile") else say("Chưa đăng nhập", "Not signed in"), 14.sp, if (me != null) Modifier.tap(null) { close(); Tabs.go(Tab.Library) } else Modifier, color = c.soft)
-                    Words(say("Chuỗi ${s.now} ngày", "${s.now} day streak"), 14.sp, Modifier.tap(null) { openStreak() })
-                }
-            }
-        }
-        if (me == null) Column(Modifier.fillMaxWidth().background(c.wait, RoundedCornerShape(22.dp)).padding(16.dp)) {
-            Words(say("Playlist, bài đã thích và chuỗi ngày nghe đi theo tài khoản của bạn.", "Your playlists, likes and streak follow your account."), 14.5.sp, color = c.soft, lines = 3)
-            Big(say("Đăng nhập", "Sign in"), Modifier.padding(top = 14.dp)) { close(); Pages.open(Place("signin")) }
-        }
-
-        // the streak: this week, and how far to the next ring
-        Column(Modifier.fillMaxWidth().tap(null, 0.98f) { openStreak() }.background(c.wait, RoundedCornerShape(22.dp)).padding(16.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Words(say("Chuỗi ngày nghe", "Listening streak"), 15.sp, Modifier.weight(1f), weight = FontWeight.SemiBold)
-                Words(days(s.now), 15.sp, weight = FontWeight.Bold)
-            }
-            Week(s.week, Modifier.padding(top = 12.dp))
-        }
-
-        val heard = Library.recent
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            val covers = heard.mapNotNull { it.thumb }.distinct().take(3)
-            Tile(say("Lịch sử", "History"), heard.firstOrNull()?.title ?: say("Những gì bạn đã nghe", "What you have played"), Modifier.weight(1f), {
-                // three covers, each lying over the next
-                Box { for (i in 2 downTo 0) Box(Modifier.padding(start = 30.dp * i).background(if (i < 2) tile(c) else Color.Transparent, RoundedCornerShape(12.dp)).padding(end = if (i < 2) 3.dp else 0.dp)) {
-                    val at = covers.getOrNull(i)
-                    if (at != null) Cover(at, 50.dp, 10.dp) else Spacer(Modifier.size(50.dp).background(c.text.copy(alpha = if (i == 1) 0.32f else 0.17f), RoundedCornerShape(10.dp)))
-                } }
-            }) { close(); Pages.open(Place("history")) }
-            val step = Import.step
-            Tile(say("Nhập playlist", "Import"), if (step is Step.Matching) "${step.done}/${step.total}" else say("Từ ứng dụng khác", "From other apps"), Modifier.weight(1f), {
-                Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                    listOf(52.dp, 38.dp, 46.dp).forEachIndexed { i, w ->
-                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                            val at = Library.playlists.getOrNull(i)?.thumb
-                            if (at != null) Cover(at, 14.dp, 3.dp) else Spacer(Modifier.size(14.dp).background(c.text.copy(alpha = 0.32f), RoundedCornerShape(3.dp)))
-                            Spacer(Modifier.size(w, 5.dp).background(c.text.copy(alpha = 0.32f), CircleShape))
+    LaunchedEffect(me) {
+        Feed.countNews()
+        Account.readCollection()
+    }
+    BoxWithConstraints(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
+        val room = maxHeight
+        // the two rows of tiles share what the rest leaves
+        val row = ((room.value - 36 - 58 - 48 - 100 - 58 - 3 * 42 - 72) / 2).coerceIn(80f, 120f)
+        val k = ((row - 58) / 52).coerceIn(0.4f, 1f)
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = room).padding(start = 16.dp, end = 16.dp, top = 22.dp, bottom = 14.dp), Arrangement.SpaceBetween) {
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                    Box(Modifier.tap(say("Xem hồ sơ", "View profile")) { Drawer.then { Tabs.go(Tab.Library) } }) { Avatar(58.dp, s.ring) }
+                    Column(Modifier.weight(1f)) {
+                        val looks = Account.looks
+                        Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Words(looks?.name ?: me?.username ?: say("Khách", "Guest"), 20.sp, Modifier.weight(1f, false), weight = FontWeight.Bold)
+                            if (looks != null) Words("#${looks.tag}", 14.sp, color = c.soft, weight = FontWeight.Medium)
+                        }
+                        Row(Modifier.padding(top = 3.dp), Arrangement.spacedBy(14.dp)) {
+                            if (me != null) Words(say("Xem hồ sơ", "View profile"), 14.sp, Modifier.tap(null) { Drawer.then { Tabs.go(Tab.Library) } }, color = c.soft)
+                            else Words(say("Đăng nhập", "Sign in"), 14.sp, Modifier.tap(null) { Drawer.then { Pages.open(Place("signin")) } }, color = c.accent, weight = FontWeight.SemiBold)
+                            Words(say("Chuỗi ${s.now} ngày", "${s.now}-day streak"), 14.sp, Modifier.tap(null) { openStreak() })
                         }
                     }
                 }
-            }) { close(); Pages.open(Place("import")) }
-        }
-
-        Column(Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
-            Line(say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
-            if (me != null) {
-                Line(say("Tên hiển thị và tag", "Name and tag"), "") { openNames() }
-                Line(
-                    say("Lấy lại thư viện", "Get the library back"),
-                    when (Account.bringing) {
-                        Bringing.Going -> say("Đang lấy…", "Working…")
-                        Bringing.Failed -> say("Chưa được, thử lại", "Failed, try again")
-                        Bringing.Empty -> say("Chưa có bản sao", "No copy yet")
-                        Bringing.Done -> say("Đã xong", "Done")
-                        Bringing.No -> ""
-                    },
-                ) { Account.bring(true) }
+                Row(Modifier.padding(bottom = 10.dp), Arrangement.spacedBy(10.dp)) {
+                    Mini(Glyphs.bell, say("Thông báo", "Notifications"), Feed.unread > 0) { Drawer.then { if (mayAct()) Pages.open(Place("news")) } }
+                    Mini(Glyphs.qr, say("Mã QR của tôi", "My QR code"), false) { if (me == null) Drawer.then { mayAct() } else openMyCode() }
+                }
             }
-            Line(say("Cài đặt", "Settings"), "") { close(); Pages.open(Place("settings")) }
-        }
-        val got = Account.brought
-        if (me != null && got != null && Account.bringing == Bringing.Done) Words(
-            say("Đã thêm ${got.playlists} playlist, ${got.liked} bài thích và ${got.plays} lượt nghe.", "Added ${got.playlists} playlists, ${got.liked} liked songs and ${got.plays} plays."),
-            13.sp, Modifier.padding(horizontal = 6.dp), color = c.soft, lines = 2,
-        )
-        if (me != null) {
-            Words(
-                say("Bản thử này chỉ đọc thư viện từ tài khoản. Playlist tạo ở đây chưa được lưu lên.", "This trial build only reads your account's library. Playlists made here are not saved to it yet."),
-                13.sp, Modifier.padding(horizontal = 6.dp), color = c.soft, lines = 3,
-            )
-            Box(Modifier.fillMaxWidth().height(48.dp).tap(null, 0.98f) {
-                askSignOut()
-            }, Alignment.Center) { Words(say("Đăng xuất", "Sign out"), 15.5.sp, color = RED, weight = FontWeight.SemiBold) }
+            val held = Account.collection.size
+            Column(Modifier.padding(bottom = 10.dp).fillMaxWidth().tap("My Collection", 0.98f) { Drawer.then { Pages.open(Place("collection")) } }.background(faint(c), RoundedCornerShape(22.dp)).padding(horizontal = 14.dp, vertical = 13.dp), Arrangement.spacedBy(10.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Words("My Collection", 15.sp, Modifier.weight(1f), weight = FontWeight.SemiBold)
+                    Words(say("$held / $PLACES chỗ", "$held of $PLACES places"), 13.sp, color = c.soft)
+                }
+                // one dot per place, lit when it holds something
+                Spacer(Modifier.fillMaxWidth().height(44.dp).drawBehind {
+                    val step = size.width / 28
+                    for (i in 0 until PLACES) drawCircle(if (i < held) c.text else c.text.copy(alpha = 0.2f), (if (i < held) 3.4.dp else 2.6.dp).toPx(), Offset((i % 28 + 0.5f) * step, (i / 28 + 0.5f) * 11.dp.toPx()))
+                })
+            }
+            Column(Modifier.padding(bottom = 10.dp), Arrangement.spacedBy(10.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Tile(say("Giao diện", "Theme"), if (c.dark) say("Mặc định, tối", "Default, dark") else say("Mặc định, sáng", "Default, light"), row.dp, { ThemePicture(k) }) { openShades() }
+                    val heard = Library.recent
+                    Tile(say("Lịch sử", "History"), heard.firstOrNull()?.title ?: say("Những gì bạn đã nghe", "What you played"), row.dp, { HistoryPicture(k, heard.mapNotNull { it.thumb }.distinct().take(3)) }) { Drawer.then { Pages.open(Place("history")) } }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    val step = Import.step
+                    Tile(say("Nhập playlist", "Import"), if (step is Step.Matching) "${step.done}/${step.total}" else say("Từ ứng dụng khác", "From other apps"), row.dp, { ImportPicture(k) }) { Drawer.then { Pages.open(Place("import")) } }
+                    val n = Kept.home.count { it !in Kept.away }
+                    Tile(say("Chỉnh Home", "Edit Home"), say("Đang hiện $n mục", "$n sections shown"), row.dp, { HomePicture(k) }) { Drawer.then { Pages.open(Place("home")) } }
+                }
+            }
+            Row(Modifier.padding(bottom = 10.dp).fillMaxWidth().height(60.dp).tap(say("Ủng hộ ZYX", "Support ZYX"), 0.98f) { openSupport() }.background(c.accent, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                Icon(Glyphs.heart, 22.dp, c.onAccent)
+                Column {
+                    Words(say("Ủng hộ ZYX", "Support ZYX"), 15.sp, color = c.onAccent, weight = FontWeight.SemiBold)
+                    Words(say("Giúp ZYX chạy tiếp", "Keep ZYX going"), 12.sp, color = c.onAccent)
+                }
+            }
+            Column(Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
+                Line(say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
+                Row(Modifier.fillMaxWidth().height(42.dp), Arrangement.spacedBy(18.dp), Alignment.CenterVertically) {
+                    Words(say("Ngôn ngữ", "Language"), 15.sp, Modifier.weight(1f), weight = FontWeight.Medium)
+                    for ((id, name) in listOf("vi" to "Tiếng Việt", "en" to "English")) {
+                        val on = say("vi", "en") == id
+                        Box(Modifier.fillMaxHeight().tap(name, 0.96f) { Kept.speak(id) }.drawBehind { if (on) drawRoundRect(c.accent, Offset(0f, size.height - 9.dp.toPx()), Size(size.width, 2.dp.toPx()), CornerRadius(1.dp.toPx())) }, Alignment.Center) {
+                            Words(name, 15.sp, color = if (on) c.text else c.soft, weight = if (on) FontWeight.SemiBold else FontWeight.Normal)
+                        }
+                    }
+                }
+                Line(say("Cài đặt", "Settings"), "") { Drawer.then { Pages.open(Place("settings")) } }
+            }
         }
     }
 }
 
-fun askSignOut() = openConfirm(say("Đăng xuất?", "Sign out?"), say("Bài hát, playlist và nhạc đã tải vẫn ở lại máy này.", "Songs, playlists and downloads stay on this phone."), say("Ở lại", "Stay"), say("Đăng xuất", "Sign out")) { Account.signOut() }
-
-private fun days(n: Int) = say("$n ngày", if (n == 1) "1 day" else "$n days")
-
-/** The tiles' colour with nothing shining through, for what covers something else on them. */
-private fun tile(c: Colors) = c.wait.compositeOver(c.card)
+private const val PLACES = 112
+private fun faint(c: Colors) = c.text.copy(alpha = if (c.dark) 0.08f else 0.055f)
 
 @Composable
-private fun Tile(name: String, sub: String, modifier: Modifier, picture: @Composable () -> Unit, onTap: () -> Unit) {
+private fun RowScope.Mini(glyph: Glyph, name: String, alert: Boolean, onTap: () -> Unit) {
     val c = LocalColors.current
-    Column(modifier.height(120.dp).tap(name, 0.97f, onClick = onTap).background(c.wait, RoundedCornerShape(22.dp)).padding(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 11.dp)) {
+    Box(Modifier.weight(1f).height(46.dp).tap(name, 0.97f, onClick = onTap).background(faint(c), RoundedCornerShape(22.dp)).padding(horizontal = 12.dp)) {
+        Row(Modifier.fillMaxSize(), Arrangement.spacedBy(7.dp), Alignment.CenterVertically) {
+            Icon(glyph, 18.dp, c.text)
+            Words(name, 13.sp, weight = FontWeight.SemiBold)
+        }
+        if (alert) Spacer(Modifier.align(Alignment.TopEnd).padding(top = 9.dp).size(7.dp).background(Color(0xFFFF453A), CircleShape))
+    }
+}
+
+@Composable
+private fun RowScope.Tile(name: String, sub: String, tall: Dp, picture: @Composable () -> Unit, onTap: () -> Unit) {
+    val c = LocalColors.current
+    Column(Modifier.weight(1f).height(tall).tap("$name, $sub", 0.97f, onClick = onTap).background(faint(c), RoundedCornerShape(22.dp)).padding(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 11.dp)) {
         Box(Modifier.weight(1f), Alignment.TopStart) { picture() }
         Words(name, 15.sp, weight = FontWeight.SemiBold)
         Words(sub, 12.sp, color = c.soft)
     }
 }
 
+/** The app as it looks now on a small screen, two more behind it. */
+@Composable
+private fun ThemePicture(k: Float) {
+    val c = LocalColors.current
+    val card = if (c.dark) Color(0xFF3A3B42) else Color(0xFFD9DADF)
+    Spacer(Modifier.size(62.dp * k, 52.dp * k).drawBehind {
+        val u = size.width / 62f
+        fun box(x: Float, y: Float, w: Float, h: Float, r: Float, color: Color) = drawRoundRect(color, Offset(x * u, y * u), Size(w * u, h * u), CornerRadius(r * u))
+        box(30f, 8f, 30f, 38f, 6f, c.text.copy(alpha = 0.17f))
+        box(16f, 4f, 34f, 45f, 7f, c.text.copy(alpha = 0.32f))
+        box(0f, 0f, 40f, 52f, 9f, c.text)
+        box(2f, 2f, 36f, 48f, 7f, c.page)
+        box(7f, 8f, 17f, 4f, 2f, c.text)
+        box(7f, 16f, 12f, 12f, 3f, card)
+        box(21f, 16f, 12f, 12f, 3f, card)
+        box(7f, 31f, 26f, 5f, 2.5f, card)
+        box(7f, 40f, 26f, 6f, 3f, c.accent)
+    })
+}
+
+/** The last three covers, the newest in front. */
+@Composable
+private fun HistoryPicture(k: Float, covers: List<String>) {
+    val c = LocalColors.current
+    val s = 52.dp * k
+    val step = 30.dp * k
+    Box { for (i in 2 downTo 0) Box(Modifier.padding(start = step * i).then(if (i < 2) Modifier.background(faint(c).compositeOver(c.card), RoundedCornerShape(12.dp * k)).padding(end = 3.dp) else Modifier)) {
+        val at = covers.getOrNull(i)
+        if (at != null) Cover(at, s, 10.dp * k) else Spacer(Modifier.size(s).background(c.text.copy(alpha = if (i == 1) 0.32f else 0.17f), RoundedCornerShape(10.dp * k)))
+    } }
+}
+
+/** A short list, as a playlist from another app. */
+@Composable
+private fun ImportPicture(k: Float) {
+    val c = LocalColors.current
+    Column(verticalArrangement = Arrangement.spacedBy(5.dp * k)) {
+        listOf(52, 38, 46).forEachIndexed { i, w ->
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp * k), verticalAlignment = Alignment.CenterVertically) {
+                val at = Library.playlists.getOrNull(i)?.thumb
+                if (at != null) Cover(at, 14.dp * k, 3.dp) else Spacer(Modifier.size(14.dp * k).background(c.text.copy(alpha = 0.32f), RoundedCornerShape(3.dp)))
+                Spacer(Modifier.size(w.dp * k, 5.dp * k).background(c.text.copy(alpha = 0.32f), CircleShape))
+            }
+        }
+    }
+}
+
+/** Home, with one section being moved. */
+@Composable
+private fun HomePicture(k: Float) {
+    val c = LocalColors.current
+    Spacer(Modifier.size(70.dp * k, 52.dp * k).drawBehind {
+        val u = size.width / 70f
+        fun box(x: Float, y: Float, w: Float, h: Float, r: Float, color: Color) = drawRoundRect(color, Offset(x * u, y * u), Size(w * u, h * u), CornerRadius(r * u))
+        val m = c.text.copy(alpha = 0.32f)
+        box(0f, 0f, 66f, 10f, 3f, m)
+        box(0f, 14f, 31f, 16f, 4f, m)
+        rotate(5f, Offset(52 * u, 19 * u)) { box(37f, 11f, 31f, 16f, 4f, c.accent) }
+        for (x in listOf(0f, 23f, 46f)) box(x, 34f, 20f, 18f, 4f, m)
+    })
+}
+
+fun openShades() = openChoice(say("Giao diện", "Theme"), listOf("" to say("Theo điện thoại", "As the phone"), "light" to say("Sáng", "Light"), "dark" to say("Tối", "Dark")), Kept.shade) { Kept.shadeIn(it) }
+
+fun askSignOut() = openConfirm(say("Đăng xuất?", "Sign out?"), say("Bài hát, playlist và nhạc đã tải vẫn ở lại máy này.", "Songs, playlists and downloads stay on this phone."), say("Ở lại", "Stay"), say("Đăng xuất", "Sign out")) { Account.signOut() }
+
+private fun days(n: Int) = say("$n ngày", if (n == 1) "1 day" else "$n days")
+
 @Composable
 private fun Line(name: String, value: String, onTap: () -> Unit) {
     val c = LocalColors.current
-    Row(Modifier.fillMaxWidth().height(48.dp).tap(null, 0.98f, onClick = onTap), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().height(42.dp).tap(null, 0.98f, onClick = onTap), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Words(name, 15.sp, Modifier.weight(1f), weight = FontWeight.Medium)
         if (value.isNotEmpty()) Words(value, 14.5.sp, color = c.soft) else Icon(Glyphs.forward, 16.dp, c.soft)
     }

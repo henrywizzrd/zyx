@@ -85,6 +85,7 @@ fun HomePage() {
     LaunchedEffect(h.feed) {
         OpenPage.name = if (h.feed) "feed" else "home"
         if (h.feed && Posts.list == null) Posts.load(true)
+        if (h.feed) Posts.people()
     }
     val week = Hot.week(Kept.country)
     val slot = rememberSlot()
@@ -114,55 +115,71 @@ fun HomePage() {
             feed(Posts.list, Posts.failed) { scope.launch { Posts.load(true) } }
             return@LazyColumn
         }
-        item("mine") { Mine() }
-        if (Library.recent.isNotEmpty()) item("recent") {
-            Column {
-                Head(say("Nghe gần đây", "Recently played")) { Pages.open(Place("history")) }
-                RecentCards(Library.recent.take(20))
-            }
-        }
-        val fits = moment.value
-        if (fits == null && !moment.failed || !fits.isNullOrEmpty()) item("moment") {
-            Column {
-                Head(say("Dành cho lúc này", "For right now"))
-                Words(slot.title(), 14.sp, Modifier.padding(bottom = 12.dp), color = LocalColors.current.soft, weight = FontWeight.SemiBold)
-                if (fits == null) WaitRow(150.dp, 170.dp)
-                else LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(12.dp)) { items(fits, { it.id }) { Moment(it) } }
-            }
-        }
         val hot = week.value
-        if (hot == null && !week.failed || !hot.isNullOrEmpty()) item("trending") {
-            Column {
-                Head("Trending") { Pages.open(Place("trending", Kept.country)) }
-                if (hot == null) WaitRow(210.dp, 270.dp) else TopCards(hot)
-            }
-        }
-        if (!new) item("artists") {
-            Column {
-                Head(say("Nghệ sĩ bạn nghe nhiều", "Top artists"))
-                LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) { items(Library.favourites, { it.name }) { ArtistCard(it) } }
-            }
-        }
         val front = Hot.front.value
-        if (!new) item("foryou") {
-            Column {
-                Head(say("Gợi ý cho bạn", "Recommended for you"))
-                Mixes(Library.favourites.take(6))
+        for (part in Kept.home) if (part !in Kept.away) when (part) {
+            "mine" -> {
+                item("mine") { Mine() }
             }
-        } else {
-            val songs = front.orEmpty().flatMap { it.cards }.mapNotNull { it.song }.distinctBy { it.id }.take(12)
-            if (songs.isNotEmpty()) item("foryou") {
-                Column {
-                    Head(say("Gợi ý cho bạn", "Recommended for you"))
-                    RecentCards(songs)
+            "recent" -> {
+                if (Library.recent.isNotEmpty()) item("recent") {
+                    Column {
+                        Head(say("Nghe gần đây", "Recently played")) { Pages.open(Place("history")) }
+                        RecentCards(Library.recent.take(20))
+                    }
                 }
             }
-        }
-        val picks = (front.orEmpty() + Hot.explore.value.orEmpty()).flatMap { it.cards }.filter { it.kind == "playlist" || it.kind == "album" }.distinctBy { it.id }.take(12)
-        if (picks.isNotEmpty()) item("picks") {
-            Column {
-                Head("Playlist picks")
-                CardRow(picks, 170.dp, 24.dp)
+            "moment" -> {
+                val fits = moment.value
+                if (fits == null && !moment.failed || !fits.isNullOrEmpty()) item("moment") {
+                    Column {
+                        Head(say("Dành cho lúc này", "For right now"))
+                        Words(slot.title(), 14.sp, Modifier.padding(bottom = 12.dp), color = LocalColors.current.soft, weight = FontWeight.SemiBold)
+                        if (fits == null) WaitRow(150.dp, 170.dp)
+                        else LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(12.dp)) { items(fits, { it.id }) { Moment(it) } }
+                    }
+                }
+            }
+            "trending" -> {
+                if (hot == null && !week.failed || !hot.isNullOrEmpty()) item("trending") {
+                    Column {
+                        Head("Trending") { Pages.open(Place("trending", Kept.country)) }
+                        if (hot == null) WaitRow(210.dp, 270.dp) else TopCards(hot)
+                    }
+                }
+            }
+            "artists" -> {
+                if (!new) item("artists") {
+                    Column {
+                        Head(say("Nghệ sĩ bạn nghe nhiều", "Top artists"))
+                        LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) { items(Library.favourites, { it.name }) { ArtistCard(it) } }
+                    }
+                }
+            }
+            "foryou" -> {
+                if (!new) item("foryou") {
+                    Column {
+                        Head(say("Gợi ý cho bạn", "Recommended for you"))
+                        Mixes(Library.favourites.take(6))
+                    }
+                } else {
+                    val songs = front.orEmpty().flatMap { it.cards }.mapNotNull { it.song }.distinctBy { it.id }.take(12)
+                    if (songs.isNotEmpty()) item("foryou") {
+                        Column {
+                            Head(say("Gợi ý cho bạn", "Recommended for you"))
+                            RecentCards(songs)
+                        }
+                    }
+                }
+            }
+            "picks" -> {
+                val picks = (front.orEmpty() + Hot.explore.value.orEmpty()).flatMap { it.cards }.filter { it.kind == "playlist" || it.kind == "album" }.distinctBy { it.id }.take(12)
+                if (picks.isNotEmpty()) item("picks") {
+                    Column {
+                        Head("Playlist picks")
+                        CardRow(picks, 170.dp, 24.dp)
+                    }
+                }
             }
         }
         if (!Net.online && hot == null) item("offline") { Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 24.dp), color = LocalColors.current.soft, lines = 2) }

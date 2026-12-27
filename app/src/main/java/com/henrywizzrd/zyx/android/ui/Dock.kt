@@ -125,9 +125,8 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
         val whole = maxWidth
         val barW = whole - GAP - BAR
         val out = with(d) { (bottom + BAR + 24.dp).toPx() }
-        val song = Now.song
 
-        if (song != null) {
+        run {
             val drop = with(d) { (BAR + ABOVE - (BAR - MINI) / 2).toPx() }
             val shift = with(d) { ((BAR + GAP) / 2).toPx() }
             // Two pills, each laid out once; they only fade and move
@@ -268,13 +267,13 @@ fun nameOf(t: Tab) = when (t) {
 @Composable
 private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
     val c = LocalColors.current
-    val song = Now.song ?: return
+    val song = Now.song // nothing chosen yet: the pill stays and says so
     val scope = rememberCoroutineScope()
     val spot = remember { Spot() }
     if (live) LaunchedEffect(Unit) { Sheet.from = spot }
     Row(
         modifier.height(MINI).onPlaced { spot.pill = it }.then(
-            if (live) Modifier.tap(say("Mở trình phát", "Open the player"), 1.02f) { Sheet.from = spot; scope.launch { Sheet.open() } } else Modifier
+            if (live) Modifier.tap(if (song == null) say("Tìm một bài", "Find a song") else say("Mở trình phát", "Open the player"), 1.02f) { Sheet.from = spot; if (Now.song == null) Tabs.go(Tab.Search) else scope.launch { Sheet.open() } } else Modifier
         ).floating(CircleShape, c).padding(start = 8.dp, end = 6.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
@@ -282,13 +281,13 @@ private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
             Now.cover?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
         }
         Column(Modifier.weight(1f)) {
-            Words(song.title, 15.sp, weight = FontWeight.SemiBold)
-            Words(song.artist, 13.sp, color = c.soft)
+            Words(song?.title ?: say("Chưa phát bài nào", "Nothing playing"), 15.sp, weight = FontWeight.SemiBold)
+            Words(song?.artist ?: say("Tìm một bài ở tab Tìm kiếm", "Find a song in the Search tab"), 13.sp, color = c.soft)
         }
-        Box(Modifier.size(38.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), enabled = live) { Now.toggle() }, Alignment.Center) {
+        Box(Modifier.size(38.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), enabled = live) { if (song == null) Tabs.go(Tab.Search) else Now.toggle() }, Alignment.Center) {
             PlayPauseIcon(Now.playing, 22.dp, c.text)
         }
-        Box(Modifier.size(38.dp).tap(say("Bài sau", "Next"), enabled = live) { Now.next() }, Alignment.Center) { SkipIcon(false, 26.dp, c.text) }
+        Box(Modifier.size(38.dp).tap(say("Bài sau", "Next"), enabled = live) { if (song != null) Now.next() }, Alignment.Center) { SkipIcon(false, 26.dp, c.text) }
     }
 }
 

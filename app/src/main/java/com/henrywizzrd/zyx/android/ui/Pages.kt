@@ -36,7 +36,7 @@ import kotlinx.coroutines.launch
 
 /**
  * A page over the tabs. Songs: "liked", "downloads", "history", "local" (own playlist, by id), "playlist" and "album" (YouTube
- * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "import", "missing", "settings", "account", "signin".
+ * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "import", "missing", "settings", "signin", "news", "home" (its sections), "collection", "compose".
  */
 @Immutable
 data class Place(val kind: String, val id: String = kind) {
@@ -52,7 +52,7 @@ data class Place(val kind: String, val id: String = kind) {
     }
 
     /** Lies over the dock as well. */
-    val over get() = kind == "account" || kind == "signin"
+    val over get() = kind == "signin" || kind == "compose"
 }
 
 /** Pages opened over the four tabs. */
@@ -92,6 +92,10 @@ private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
     "playlist", "album", "shared", "trending" -> RemotePage(place, leave)
     "import" -> ImportPage(leave)
     "settings" -> SettingsPage(leave)
+    "news" -> NewsPage(leave)
+    "home" -> HomeEditPage(leave)
+    "collection" -> CollectionPage(leave)
+    "compose" -> ComposePage(leave)
     "missing" -> MissingPage(place, leave)
     "signin" -> SignInPage(leave)
     else -> ListPage(place, leave)
@@ -102,16 +106,15 @@ private fun Slid(place: Place, top: Boolean) {
     val c = LocalColors.current
     val scope = rememberCoroutineScope()
     val x = remember { Animatable(1f) } // 1 = beside the screen
-    val panel = place.kind == "account" // lies on the right side only: what is under it stays in view
     LaunchedEffect(Unit) {
         x.animateTo(0f, spring(1f, 460f))
-        if (!panel && Pages.stack.lastOrNull() == place) Pages.still = true
+        if (Pages.stack.lastOrNull() == place) Pages.still = true
     }
     LaunchedEffect(top) {
         if (!top) return@LaunchedEffect
         OpenPage.name = place.kind
         if (!Sheet.up) Stutter.place = place.kind
-        if (!panel && x.value == 0f) Pages.still = true // the page over this one has gone
+        if (x.value == 0f) Pages.still = true // the page over this one has gone
     }
     val leave: () -> Unit = {
         Pages.still = false
@@ -121,7 +124,7 @@ private fun Slid(place: Place, top: Boolean) {
         }
     }
     // the player and popups lie over a page and close first
-    PredictiveBackHandler(top && !Sheet.up && Popup.body == null) { moves ->
+    PredictiveBackHandler(top && !Sheet.up && Popup.body == null && !Drawer.up) { moves ->
         try {
             Pages.still = false
             moves.collect { x.snapTo(it.progress * 0.25f) }
@@ -129,21 +132,10 @@ private fun Slid(place: Place, top: Boolean) {
         } catch (e: CancellationException) {
             scope.launch {
                 x.animateTo(0f, spring(1f, 460f))
-                Pages.still = !panel
+                Pages.still = true
             }
             throw e
         }
     }
-    if (panel) Box(Modifier.fillMaxSize(), Alignment.CenterEnd) {
-        Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 1f - x.value }.background(Color(0x73000000)).pointerInput(Unit) { detectTapGestures { leave() } })
-        Box(
-            Modifier.fillMaxHeight().fillMaxWidth(0.86f).widthIn(max = 360.dp).graphicsLayer { translationX = x.value * size.width }.background(c.card, RoundedCornerShape(topStart = 28.dp, bottomStart = 28.dp))
-                .pointerInput(Unit) {
-                    detectHorizontalDragGestures(onDragEnd = { if (x.value > 0.25f) leave() else scope.launch { x.animateTo(0f, spring(1f, 460f)) } }) { change, by ->
-                        change.consume()
-                        scope.launch { x.snapTo((x.value + by / size.width).coerceIn(0f, 1f)) }
-                    }
-                },
-        ) { AccountPanel(leave) }
-    } else Box(Modifier.fillMaxSize().graphicsLayer { translationX = x.value * size.width }.background(c.page)) { Page(place, leave) }
+    Box(Modifier.fillMaxSize().graphicsLayer { translationX = x.value * size.width }.background(c.page)) { Page(place, leave) }
 }

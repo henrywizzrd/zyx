@@ -23,6 +23,7 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import com.henrywizzrd.zyx.android.link.Account
+import com.henrywizzrd.zyx.android.link.Feed
 import com.henrywizzrd.zyx.android.link.Update
 import com.henrywizzrd.zyx.android.log.Stutter
 import kotlinx.coroutines.delay
@@ -49,7 +50,7 @@ private object Still : HapticFeedback {
 
 @Composable
 fun Main() {
-    val c = if (isSystemInDarkTheme()) Dark else Light
+    val c = if (if (Kept.shade.isEmpty()) isSystemInDarkTheme() else Kept.shade == "dark") Dark else Light
     val tab = Tabs.at
     LaunchedEffect(tab, Pages.stack.isEmpty()) {
         if (Pages.stack.isNotEmpty()) return@LaunchedEffect
@@ -72,13 +73,14 @@ fun Main() {
             delay(31 * 60_000L)
         }
     }
+    LaunchedEffect(Account.me) { Feed.countNews() }
     LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
     // Google came back while the sign-in page was gone (the system had ended the app meanwhile)
     LaunchedEffect(Account.came) { if (Account.came != null && Pages.stack.none { it.kind == "signin" }) Pages.open(Place("signin")) }
     BackHandler(tab != Tab.Home) { Tabs.go(Tab.Home) }
     val touch = LocalHapticFeedback.current
     CompositionLocalProvider(LocalColors provides c, LocalHapticFeedback provides if (Kept.buzz) touch else Still) {
-        Box(Modifier.fillMaxSize().background(c.page)) {
+        DrawerPush {
             // under a page that lies still, the tab keeps its place but is not drawn
             Box(Modifier.fillMaxSize().layout { content, limits ->
                 val placed = content.measure(limits)
@@ -97,7 +99,7 @@ fun Main() {
             Dock(tab, Tabs::go)
             PageHost(true)
             PlayerSheet()
-            PopupHost()
         }
+        PopupHost()
     }
 }

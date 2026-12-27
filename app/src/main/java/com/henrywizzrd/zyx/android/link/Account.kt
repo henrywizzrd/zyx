@@ -100,6 +100,9 @@ object Account {
      * The key for the next request, made new when it is about to end. Only a plain "this session is over" signs the
      * phone out: a server that is down, over its limit (402) or out of reach says nothing about the session.
      */
+    /** The same for the Feed and the like; null for a guest. */
+    suspend fun key(): String? = if (me == null) null else token()
+
     private suspend fun token(): String = lock.withLock {
         val s = session ?: throw IOException("not signed in")
         if (s.until - System.currentTimeMillis() > MIN_LEFT) return s.access
@@ -133,6 +136,8 @@ object Account {
         me = null
         looks = null
         follows = null
+        collection = emptyList()
+        collectionOf = null
         choosing = false
         bringing = Bringing.No
         kept.edit().remove("session").remove("username").remove("looks").remove("verifier").apply()
@@ -434,6 +439,34 @@ object Account {
         )
         scope.launch {
             repeat(2) { AppLog.add("account", "made-up library: ${Library.bring(copy)}, ${Library.entries("pl_a").size} songs in the list, ${Library.liked.size} liked, ${Library.saved.size} kept, days ${Library.days} · link/Account.kt tryBring()") }
+        }
+    }
+
+    /** What stands in My Collection, as ZYX Lab keeps it in the account's copy (src/data/collection.ts). */
+    var collection by mutableStateOf<List<Card>>(emptyList()); private set
+    private var collectionOf: String? = null
+
+    suspend fun readCollection() {
+        val who = me ?: return
+        if (collectionOf == who.id) return
+        try {
+            val key = token()
+            val list = withContext(Dispatchers.IO) {
+                val a = JSONArray(Server.ask("library_backups?user_id=eq.${who.id}&select=collection:data->collection", null, key)).optJSONObject(0)?.optJSONArray("collection") ?: JSONArray()
+                (0 until a.length()).mapNotNull { a.optJSONObject(it) }.mapNotNull { o ->
+                    val id = o.text("id") ?: return@mapNotNull null
+                    val thumb = o.text("thumb")?.takeIf { it.startsWith("http") }
+                    if (o.optString("kind") == "song") Card("song", id, o.text("title") ?: "—", o.text("artist").orEmpty(), thumb, Song(id, o.text("title") ?: "—", o.text("artist").orEmpty(), thumb, o.optInt("duration")))
+                    else Card(when (o.optString("source")) { "liked" -> "liked"; "local" -> "local"; else -> o.text("listKind") ?: "playlist" }, id, o.text("title") ?: "—", o.text("count").orEmpty(), thumb)
+                }
+            }
+            if (me?.id != who.id) return
+            collection = list
+            collectionOf = who.id
+        } catch (e: IOException) {
+            AppLog.add("account", "collection not read: ${e.message?.take(60)} · link/Account.kt readCollection()")
+        } catch (e: JSONException) {
+            AppLog.add("account", "collection not understood · link/Account.kt readCollection()")
         }
     }
 

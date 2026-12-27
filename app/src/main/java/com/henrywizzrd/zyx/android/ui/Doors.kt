@@ -163,7 +163,7 @@ fun rememberStreak(): Streak = remember(Library.days) { Streak(Library.days) }
 fun AvatarButton(modifier: Modifier = Modifier) {
     val c = LocalColors.current
     val s = rememberStreak()
-    Box(modifier.size(44.dp).tap(say("Tài khoản", "Account")) { Pages.open(Place("account")) }) {
+    Box(modifier.size(44.dp).tap(say("Tài khoản", "Account")) { Drawer.up = true }) {
         Avatar(44.dp, s.ring)
         if (s.now > 0) Box(
             Modifier.align(Alignment.BottomCenter).offset(y = 6.dp).height(18.dp).background(c.page, RoundedCornerShape(9.dp)).border(1.5.dp, if (s.today) Color(0xFFFF9500) else c.soft, RoundedCornerShape(9.dp)).padding(horizontal = 5.dp),

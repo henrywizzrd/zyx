@@ -11,6 +11,7 @@ import java.util.Locale
 
 /** The choices this app remembers. Songs, playlists and history are keep/Library.kt's. */
 object Kept {
+    val HOME = listOf("mine", "recent", "moment", "trending", "artists", "foryou", "picks")
     private lateinit var store: SharedPreferences
     var searched by mutableStateOf<List<String>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
@@ -37,6 +38,16 @@ object Kept {
     /** Songs played now leave no trace in the history, the counts and the streak. */
     var paused by mutableStateOf(false); private set
 
+    /** "light" or "dark"; empty: as the phone says. */
+    var shade by mutableStateOf(""); private set
+
+    /** The sections of Home in the listener's order, and those put away. */
+    var home by mutableStateOf(HOME); private set
+    var away by mutableStateOf<Set<String>>(emptySet()); private set
+
+    /** Posts of followed people that were looked at. */
+    var seen by mutableStateOf<Set<String>>(emptySet()); private set
+
     /** Counts and problem logs for the developer (log/Report.kt); no names, no songs one listens to in the counts. */
     var report by mutableStateOf(true); private set
 
@@ -52,6 +63,10 @@ object Kept {
         tongue = store.getString("tongue", null).orEmpty()
         buzz = store.getBoolean("buzz", true)
         paused = store.getBoolean("paused", false)
+        seen = words(store.getString("seen", null)).toSet()
+        shade = store.getString("shade", null).orEmpty()
+        home = words(store.getString("home", null)).filter { it in HOME }.let { it + (HOME - it.toSet()) }
+        away = words(store.getString("away", null)).toSet()
         layout = store.getString("layout", null) ?: "covers2"
         byName = store.getBoolean("byName", false)
         order = words(store.getString("order", null))
@@ -69,6 +84,23 @@ object Kept {
     fun chooseCountry(code: String) {
         picked = code
         store.edit().putString("country", code).apply()
+    }
+
+    fun saw(posts: List<String>) {
+        val all = (posts + seen).distinct().take(400)
+        seen = all.toSet()
+        store.edit().putString("seen", JSONArray(all).toString()).apply()
+    }
+
+    fun shadeIn(id: String) {
+        shade = id
+        store.edit().putString("shade", id).apply()
+    }
+
+    fun arrangeHome(order: List<String>, off: Set<String>) {
+        home = order
+        away = off
+        store.edit().putString("home", JSONArray(order).toString()).putString("away", JSONArray(off.toList()).toString()).apply()
     }
 
     fun speak(id: String) {

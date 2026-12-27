@@ -70,4 +70,5 @@ dependencies {
     implementation(libs.coil.compose)
     implementation(libs.coil.network)
     implementation(libs.quickjs)
+    implementation(libs.zxing) // draws My QR code
 }
