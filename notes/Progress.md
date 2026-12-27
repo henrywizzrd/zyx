@@ -1,7 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-27, 13:30)
+## Where it stands (2026-12-27, 14:20)
 
+- ZYX Android (Kotlin, branch `android-native`), batches 1 and 2, `3ab3e38f`, run 52072279206 (artifact `zyx-android`): library database `keep/Library.kt` (Lab's tables), `ui/LibraryPage.kt`, `ui/ListPage.kt`, `ui/Pages.kt`, drag to reorder `ui/Reorder.kt`, downloads `play/Downloads.kt`, offline `link/Net.kt`, last queue brought back paused, player reconnected after the system ended it, daily log files `log/AppLog.kt`, counts and problem logs to the server `log/Report.kt` (the functions Lab uses, nothing changed there), check for a new build `link/Update.kt`. Tried on an emulator with a test sound: download, playlist, both drags, offline playing, restart. Not tried on a phone.
 - `927c24eb` (in-app Lab update, no build), not tried on a phone yet: cards whose glass has no look of its own fall back to the iOS look (`lookOfGlass` in `src/components/glass/materials.ts`; it closed the app), and a new song no longer takes over the second of the song before (`src/player/pausedSpot.ts`, tested in `scripts/test/paused-spot.test.js`).
 - Epic in Audio mode (in-app Lab update, no build), not heard on a phone yet: `src/player/epicChain.ts`, mode `epic` in `fxEngine.ts`, `EpicPage` in `src/components/deck/pages.tsx`, a flat button beside 8D (one or the other). Two sizes: Cinema and Grand hall. Works on the middle and the sides of the stereo picture, live; it does NOT take the singer out as the owner's trial clips did (too slow on a phone). Songs that are nearly mono change little. Reverb rests while it is on. Measured with the app's own code in a browser on three songs: as loud as the song, sides wider.
 - Voice is taken out of the app (engine, sheet, players, strings, `voiceRegister.ts`).

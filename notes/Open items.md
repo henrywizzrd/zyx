@@ -33,3 +33,4 @@
 - Android: compare a log from the owner's S21 FE before and after the two-step opening. Next if it helps: the same for tab switches.
 - Page opening: compare the app frame redraw on opening a page (54 to 71 ms on `71cb170d`) with a log after `95a85199`.
 - On a phone after `95a85199`: play a downloaded song in airplane mode from a cold start; Android: leave and reopen the app on the next build.
+- ZYX Android: the new-build notice reads the release `android-native-latest`, files `zyx-android-0.1.<run>-<abi>.apk`. No such release exists: making one is public, so it waits for the owner's yes. The owner says Lab on Android has many bugs; no log of his phones on Lab reached the server, asked for one.
