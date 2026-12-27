@@ -1,9 +1,8 @@
 # Open items
 
 - Widgets (`a871e016`): owner's test. First question: do they show the song on an iPhone app signed with ESign or SideStore (app group)? Then Alex and Recently played. To watch: Android's streak only changes while ZYX runs.
-- Epic on the phone (2026-12-27): the owner likes Grand hall; Cinema is not distinct enough, wants the words to ring on. Local, not pushed: `src/player/epicChain.ts` has a row of falling echoes for Cinema (two strengths in his clip). Also asked: hide the "1x" beside the mode's name at normal speed (not coded).
-- Lofi (2026-12-27, his idea, trial clip only): `src/player/lofiChain.ts`, not hooked in and not pushed. Tape and Vinyl. The wow turns `delayTime` with an oscillator: check on a phone that this does not crackle.
-- Curved gallery player (2026-12-27, after a picture he sent): he took layout A and wanted it more curved, with title, time line and buttons on the same curve. Mock with two strengths, no choice yet. Mock code: `setmock/curve.py` in the workspace.
+- Epic: the owner likes Grand hall (2026-12-27). Cinema now throws each word back 8, 9 or 10 times, the listener picks (in-app Lab update). To hear on a phone: 9 and 10 (long halls, up to 6 s) on the A51, and whether fast songs get too blurred. Lofi was tried in a clip and dropped.
+- Curved player (2026-12-27): chosen: layout A, medium bend, the whole player bent inwards like a curved monitor (covers, title, time line, buttons, pill), the background flat and filling the screen. Mock code: `setmock/bent.py` in the workspace. Open: does a tap on a side cover play it; lyrics on the curve over the dimmed wall, or as in Frame. To build with Skia (draw the player, bend it with a shader, map touches back); measure on the A51 first.
 - The Code map now moves during a scroll on Android: watch the A51 and S21 FE.
 - Swipe Feed and the audio engine fix (`629e28ad`): owner's test. To watch: how fast a card starts to sound, whether the dock's music always comes back, dragging on the A51.
 - Theme Code and Voice (`a7d71427`, `dc82c2f8`): owner's test of the map fix, of Voice by ear, of the iPhone locked for 10 minutes with Voice on, and of the A51 and S21 FE.
