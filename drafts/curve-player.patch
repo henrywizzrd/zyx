@@ -1,0 +1,1415 @@
+diff --git a/scripts/test/curve.test.js b/scripts/test/curve.test.js
+new file mode 100644
+index 00000000..8148923e
+--- /dev/null
++++ b/scripts/test/curve.test.js
+@@ -0,0 +1,60 @@
++// node --test scripts/test/curve.test.js · the curved player: a touch finds the item that is seen under it
++const test = require('node:test');
++const assert = require('node:assert');
++const fs = require('fs');
++const path = require('path');
++const ts = require('typescript');
++const src = fs.readFileSync(path.join(__dirname, '../../src/components/curve/bend.ts'), 'utf8');
++const mod = { exports: {} };
++new Function('module', 'exports', ts.transpileModule(src, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText)(mod, mod.exports);
++const { bendOf, toScreen, toPage, growAt, pageY, landOn } = mod.exports;
++const SCREENS = [[390, 844, 0.56, 1.09], [440, 956, 0.56, 1.09], [360, 780, 0.56, 1.09], [844, 390, 0.72, 1.1]];
++const near = (a, b, d = 1e-6) => assert.ok(Math.abs(a - b) < d, `${a} is not ${b}`);
++
++test('the page fills the screen from side to side', () => {
++  for (const s of SCREENS) {
++    const b = bendOf(...s);
++    near(toScreen(b, 0, 10).x, 0);
++    near(toScreen(b, s[0], 10).x, s[0]);
++    near(toScreen(b, s[0] / 2, 10).x, s[0] / 2);
++  }
++});
++test('screen → page undoes page → screen', () => {
++  for (const s of SCREENS) {
++    const b = bendOf(...s);
++    for (let u = 0; u <= s[0]; u += 13)
++      for (let v = 0; v <= s[1]; v += 29) {
++        const c = toScreen(b, u, v), p = toPage(b, c.x, c.y);
++        near(p.x, u);
++        near(p.y, v);
++      }
++  }
++});
++test('inwards: the edges are larger than the middle, evenly on both sides', () => {
++  for (const s of SCREENS) {
++    const b = bendOf(...s);
++    assert.ok(growAt(b, 0) > growAt(b, s[0] / 2));
++    near(growAt(b, 0), growAt(b, s[0]));
++    near(growAt(b, 0), s[3]);
++  }
++});
++test('pageY puts a point where it is asked to be seen', () => {
++  for (const s of SCREENS) {
++    const b = bendOf(...s);
++    for (const u of [20, s[0] / 2, s[0] - 20]) near(toScreen(b, u, pageY(b, u, 77)).y, 77);
++  }
++});
++test('far covers never run off to infinity', () => {
++  for (const s of SCREENS) {
++    const b = bendOf(...s);
++    for (const u of [-4 * s[0], 5 * s[0]]) assert.ok(Math.abs(toScreen(b, u, 100).x) < s[0] * 6);
++  }
++});
++test('letting go: the nearest cover, one further with a flick, never past the ends', () => {
++  assert.equal(landOn(3.6, 0, 3, 9), 4);
++  assert.equal(landOn(3.2, 0, 3, 9), 3);
++  assert.equal(landOn(3.2, 2, 3, 9), 4);
++  assert.equal(landOn(2.9, -2, 3, 9), 2);
++  assert.equal(landOn(9.2, 3, 9, 9), 9);
++  assert.equal(landOn(-0.3, -3, 0, 9), 0);
++});
+diff --git a/src/components/LookArt.tsx b/src/components/LookArt.tsx
+index 943b1ca1..0941629b 100644
+--- a/src/components/LookArt.tsx
++++ b/src/components/LookArt.tsx
+@@ -199,6 +199,13 @@ export const PlayerArt = React.memo(function PlayerArt({ look, width, ink, paper
+       ...Array.from({ length: 12 }, (_, i) => <Rect key={`b${i}`} x={10 + i * 6.8} y={181} width={5.2} height={7} fill={i < 5 ? '#FFD84A' : '#262C3B'} />),
+       bar(10, 198, 13, 3.6, '#FFB13D'), bar(28, 198, 16, 3.6, '#E8E9EE'), bar(49, 198, 13, 3.6, '#FFB13D'),
+     ],
++    curve: () => [
++      <Path key="l" d="M0 58Q8 62 15 65V121Q8 124 0 127Z" fill={mid} />, <Path key="r" d="M100 58Q92 62 85 65V121Q92 124 100 127Z" fill={mid} />,
++      <Path key="c" d="M22 66Q50 74 78 66V120Q50 113 78 120Q50 113 22 120Z" fill={pic} />,
++      bar(30, 146, 40, 5.5, ink), bar(37, 156, 26, 4, mid),
++      <Path key="t" d="M25 174Q50 169 75 174" fill="none" stroke={low} strokeWidth={2.6} strokeLinecap="round" />, <Path key="d" d="M25 174Q36 171.500 46 171.200" fill="none" stroke={ink} strokeWidth={2.6} strokeLinecap="round" />,
++      dot(11, 148, 3, mid), dot(11, 164, 4, mid), dot(11, 180, 3, mid), <Path key="pl" d="M85 148v14l11-7z" fill={ink} />, dot(89, 178, 4, mid), bar(33, 188, 34, 12, low),
++    ],
+     halo: () => [
+       <Circle key="r" cx={50} cy={76} r={36} fill="none" stroke={low} strokeWidth={2.6} />,
+       <Path key="t" d="M50 40a36 36 0 0 1 31 54" fill="none" stroke={ink} strokeWidth={2.6} strokeLinecap="round" />,
+diff --git a/src/components/LyricsView.tsx b/src/components/LyricsView.tsx
+index f3b2b5ed..95bc2447 100644
+--- a/src/components/LyricsView.tsx
++++ b/src/components/LyricsView.tsx
+@@ -129,12 +129,13 @@ function PopMarker({ color, y, h, w }: { color: string; y: number; h: number; w:
+ }
+ 
+ // Một dòng hiển thị: câu hát, hoặc đoạn chỉ có nhạc (hiện nốt nhạc)
+-type Row = { t: number | null; text: string; music?: boolean };
++export type LyricRow = { t: number | null; text: string; music?: boolean };
++type Row = LyricRow;
+ 
+ // Ước lượng một câu hát kéo dài bao lâu (lời LRC chỉ có giờ bắt đầu, không có giờ kết thúc)
+ const singFor = (text: string) => Math.min(6, Math.max(3, text.length * 0.18));
+ 
+-function buildRows(lyrics: Lyrics, duration: number): Row[] {
++export function buildRows(lyrics: Lyrics, duration: number): Row[] {
+   if (!lyrics.synced) return lyrics.lines.map((l) => ({ t: null, text: l.text }));
+   const src = lyrics.lines.filter((l) => l.t != null) as { t: number; text: string }[];
+   const rows: Row[] = [];
+@@ -157,7 +158,7 @@ function buildRows(lyrics: Lyrics, duration: number): Row[] {
+   return rows;
+ }
+ 
+-function currentIndex(rows: Row[], time: number) {
++export function currentIndex(rows: Row[], time: number) {
+   let cur = -1;
+   for (let i = 0; i < rows.length; i++) {
+     if ((rows[i].t ?? Infinity) <= time + LEAD) cur = i;
+diff --git a/src/components/curve/CurveStage.tsx b/src/components/curve/CurveStage.tsx
+new file mode 100644
+index 00000000..8bbe84e9
+--- /dev/null
++++ b/src/components/curve/CurveStage.tsx
+@@ -0,0 +1,290 @@
++// The curved player, the picture (27/12, Tyson; approved mock "player cong, sáng vừa"): a wall of covers bent inwards like a
++// curved monitor, with the name, the time line and the buttons on the same bend. The background stays flat and fills the
++// whole screen; light in each cover's own colours spreads from its edges.
++//
++// Cost: every item is a picture drawn once (bake.ts), stretched over a few strips whose corners follow the bend
++// (bend.ts). A frame moves corners only, there is no full-screen effect, and nothing is drawn while nothing moves.
++// Touches, labels for screen readers and what the buttons do are in screens/CurvePlayer.tsx.
++import React, { useEffect, useMemo, useState } from 'react';
++import { StyleSheet } from 'react-native';
++import { Canvas, Circle, Fill, Image as SkImg, ImageShader, Path, Skia, Vertices, type SkImage, type SkTypeface } from '@shopify/react-native-skia';
++import { useDerivedValue, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
++import type { QueueItem } from '../../player/PlayerProvider';
++import { box, coverArt, EDGE, HALO, icon, noise, widthOf, words, type Baked, type CoverArt, type Faces, type Glyph } from './bake';
++import { growAt, strips, toScreen, type Bend } from './bend';
++
++export type Layout = {
++  b: Bend;
++  cx: number; cy: number; cw: number; ch: number; step: number; // the current cover, and how far the next one stands
++  side: number; // covers seen on each side
++  tx: number; tw: number; title: number; artist: number; size: number; // the name: middle, width, the heights of its lines, letters
++  line: [from: number, to: number, y: number];
++  rail?: { x: number; from: number; to: number }; // the time line standing
++  words: { x: number; w: number; top: number; h: number; size: number };
++  up: { y: number; k: number }; // under the lyrics: where the current cover stands then, and how large
++};
++export type Btn = { key: string; x: number; y: number; glyph: Glyph; size: number; dim?: number; disk?: number; tile?: [w: number, h: number]; on?: boolean };
++export type Row = { key: string; img: Baked; y: number; h: number };
++type SV = SharedValue<number>;
++
++// A picture laid on the bend. at: its middle on the page, and how large (1 = as drawn)
++function Sheet({ b, p, at, opacity, n = 8 }: { b: Bend; p: Baked; at: SharedValue<number[]>; opacity?: SV | number; n?: number }) {
++  const { w, h, img } = p;
++  const vertices = useDerivedValue(() => strips(b, at.value[0], at.value[1], w * at.value[2], h * at.value[2], n), [b, w, h, n]);
++  const textures = useMemo(() => {
++    const out: { x: number; y: number }[] = [];
++    for (let i = 0; i <= n; i++) out.push({ x: (w * i) / n, y: 0 }, { x: (w * i) / n, y: h });
++    return out;
++  }, [w, h, n]);
++  const rect = useMemo(() => ({ x: 0, y: 0, width: w, height: h }), [w, h]);
++  return (
++    <Vertices vertices={vertices} textures={textures} mode="triangleStrip" opacity={opacity}>
++      <ImageShader image={img} fit="fill" tx="clamp" ty="clamp" rect={rect} />
++    </Vertices>
++  );
++}
++// the played time: its picture changes once a second without React (all of them are as large as the full time's)
++function TimeNow({ b, like, img, at }: { b: Bend; like: Baked; img: SharedValue<SkImage | null>; at: SharedValue<number[]> }) {
++  const { w, h } = like;
++  const vertices = useDerivedValue(() => strips(b, at.value[0], at.value[1], w, h, 5), [b, w, h]);
++  const textures = useMemo(() => Array.from({ length: 12 }, (_, i) => ({ x: (w * (i >> 1)) / 5, y: i % 2 ? h : 0 })), [w, h]);
++  const rect = useMemo(() => ({ x: 0, y: 0, width: w, height: h }), [w, h]);
++  return (
++    <Vertices vertices={vertices} textures={textures} mode="triangleStrip">
++      <ImageShader image={img} fit="fill" tx="clamp" ty="clamp" rect={rect} />
++    </Vertices>
++  );
++}
++function Fixed({ b, p, x, y, n, opacity }: { b: Bend; p: Baked | null; x: number; y: number; n?: number; opacity?: SV | number }) {
++  const at = useDerivedValue(() => [x, y, 1], [x, y]);
++  return p ? <Sheet b={b} p={p} at={at} n={n} opacity={opacity} /> : null;
++}
++
++// ---- the wall
++// Where a cover stands: d = how many places from the middle. When the lyrics open (lp → 1) the ones at the sides are pushed
++// out past the edges and the current one goes up and gets smaller, which leaves the middle to the words
++function placeOf(L: Layout, d: number, lp: number): number[] {
++  'worklet';
++  const out = Math.max(-1, Math.min(1, d * 2)) * lp * L.b.w * 0.75;
++  return [L.cx + d * L.step + out, L.cy + (L.up.y - L.cy) * lp, 1 + (L.up.k - 1) * lp];
++}
++function Glow({ L, i, pos, lp, img }: { L: Layout; i: number; pos: SV; lp: SV; img: SkImage }) {
++  const { b } = L;
++  const W = L.cw + HALO * 2, H = L.ch + HALO * 2;
++  const rect = useDerivedValue(() => {
++    // the light of the covers at the sides stays when they leave: the lyrics never stand on one flat colour
++    const d = i - pos.value;
++    const [u, v, z] = placeOf(L, d, lp.value * Math.max(0, 1 - Math.abs(d)));
++    const c = toScreen(b, u, v), g = growAt(b, u) * z, t = g / z / b.k;
++    // sideways the bend stretches with the square of the height's growth
++    const sx = Math.min(2.2, ((2 * b.th * b.P) / b.w) * t * t) * z;
++    return { x: c.x - (W * sx) / 2, y: c.y - (H * g) / 2, width: W * sx, height: H * g };
++  }, [L, i]);
++  const opacity = useDerivedValue(() => 1 - 0.25 * lp.value * Math.min(1, Math.abs(i - pos.value)), [i]);
++  return <SkImg image={img} rect={rect} fit="fill" blendMode="screen" opacity={opacity} />;
++}
++function Cover({ L, i, pos, lp, art, dark }: { L: Layout; i: number; pos: SV; lp: SV; art: SkImage; dark: Baked | null }) {
++  const at = useDerivedValue(() => placeOf(L, i - pos.value, lp.value), [L, i]);
++  const p = useMemo(() => ({ img: art, w: L.cw + EDGE * 2, h: L.ch + EDGE * 2 }), [art, L]);
++  const shade = useDerivedValue(() => Math.min(0.45, Math.abs(i - pos.value) * 0.3), [i]); // the ones at the sides stand back a little
++  return (
++    <>
++      <Sheet b={L.b} p={p} at={at} n={12} />
++      {dark ? <Sheet b={L.b} p={dark} at={at} n={12} opacity={shade} /> : null}
++    </>
++  );
++}
++function Name({ L, i, pos, title, artist }: { L: Layout; i: number; pos: SV; title: Baked | null; artist: Baked | null }) {
++  const x = useDerivedValue(() => L.tx + (i - pos.value) * L.cw * 0.9, [L, i]);
++  const opacity = useDerivedValue(() => Math.max(0, 1 - Math.abs(i - pos.value) * 1.9), [i]);
++  const a = useDerivedValue(() => [x.value, L.title - (title?.h ?? 0) / 2, 1], [L, title]);
++  const c = useDerivedValue(() => [x.value, L.artist, 1], [L]);
++  return (
++    <>
++      {title ? <Sheet b={L.b} p={title} at={a} n={14} opacity={opacity} /> : null}
++      {artist ? <Sheet b={L.b} p={artist} at={c} n={14} opacity={opacity} /> : null}
++    </>
++  );
++}
++
++// ---- the time line
++function TimeLine({ L, frac, held }: { L: Layout; frac: SV; held: SV }) {
++  const [x0, x1, y] = L.line;
++  const v = L.rail;
++  const on = (f: number) => {
++    'worklet';
++    return v ? toScreen(L.b, v.x, v.from + (v.to - v.from) * f) : toScreen(L.b, x0 + (x1 - x0) * f, y);
++  };
++  const trace = (to: number) => {
++    'worklet';
++    const p = Skia.PathBuilder.Make();
++    const n = 24;
++    for (let i = 0; i <= n; i++) {
++      const c = on((to * i) / n);
++      if (i) p.lineTo(c.x, c.y);
++      else p.moveTo(c.x, c.y);
++    }
++    return p.build();
++  };
++  const all = useMemo(() => trace(1), [L]); // eslint-disable-line react-hooks/exhaustive-deps
++  const done = useDerivedValue(() => trace(Math.max(0.0005, frac.value)), [L]);
++  const knob = useDerivedValue(() => on(frac.value), [L]);
++  const r = useDerivedValue(() => 7 + 3 * held.value);
++  return (
++    <>
++      <Path path={all} style="stroke" strokeWidth={5} strokeCap="round" color="rgba(255,255,255,0.22)" />
++      <Path path={done} style="stroke" strokeWidth={5} strokeCap="round" color="#FFFFFF" />
++      <Circle c={knob} r={r} color="#FFFFFF" />
++    </>
++  );
++}
++
++function Button({ L, v, face, press }: { L: Layout; v: Btn; face: SkTypeface; press: SV }) {
++  const at = useDerivedValue(() => [v.x, v.y, 1 - 0.1 * press.value], [v.x, v.y]);
++  const g = icon(face, v.glyph, v.size, v.on ? '#101218' : '#FFFFFF');
++  const [tw, th] = v.tile ?? [0, 0];
++  const tile = useMemo(() => (tw ? box(tw, th, th * 0.36, '#FFFFFF') : null), [tw, th]);
++  const disk = useMemo(() => (v.disk ? box(v.disk, v.disk, v.disk / 2, '#FFFFFF') : null), [v.disk]);
++  return (
++    <>
++      {disk ? <Sheet b={L.b} p={disk} at={at} opacity={0.12} /> : null}
++      {tile ? <Sheet b={L.b} p={tile} at={at} opacity={v.on ? 0.92 : 0.17} /> : null}
++      {g ? <Sheet b={L.b} p={g} at={at} opacity={v.dim ?? 1} n={5} /> : null}
++    </>
++  );
++}
++function Play({ L, x, y, size, tile, accent, face, playing, loading, press, shapes }: { tile?: readonly [number, number]; accent: string; L: Layout; x: number; y: number; size: number; face: SkTypeface; playing: boolean; loading: boolean; press: SV; shapes: { play: Glyph; pause: Glyph } }) {
++  const at = useDerivedValue(() => [x, y, 1 - 0.1 * press.value], [x, y]);
++  const ink = tile ? '#101218' : '#FFFFFF';
++  const a = icon(face, shapes.play, size, ink, 28), z = icon(face, shapes.pause, size, ink, 28);
++  const [tw, th] = tile ?? [0, 0];
++  const plate = useMemo(() => (tw ? box(tw, th, Math.min(tw, th) * 0.36, accent) : null), [tw, th, accent]);
++  const on = useSharedValue(playing ? 1 : 0);
++  useEffect(() => {
++    on.value = withTiming(playing ? 1 : 0, { duration: 180 });
++  }, [playing, on]);
++  const off = useDerivedValue(() => 1 - on.value);
++  return (
++    <>
++      {plate ? <Sheet b={L.b} p={plate} at={at} /> : null}
++      {a && !loading ? <Sheet b={L.b} p={a} at={at} opacity={off} n={5} /> : null}
++      {z && !loading ? <Sheet b={L.b} p={z} at={at} opacity={on} n={5} /> : null}
++    </>
++  );
++}
++
++// ---- the lyrics: the line being sung is bright, the others wait; they fade towards the top and the bottom of their place
++function Line({ L, row, scroll, lp, on, all }: { L: Layout; row: Row; scroll: SV; lp: SV; on: boolean; all: boolean }) {
++  const lit = useSharedValue(on || all ? 1 : 0.42);
++  useEffect(() => {
++    lit.value = withTiming(on || all ? 1 : 0.42, { duration: 280 });
++  }, [on, all, lit]);
++  const { top, h, x } = L.words;
++  const at = useDerivedValue(() => [x, top + h / 2 + row.y + row.h / 2 - scroll.value, 1], [L, row]);
++  const opacity = useDerivedValue(() => {
++    const y = at.value[1];
++    const edge = Math.min(1, Math.max(0, Math.min(y - row.h / 2 - top, top + h - y - row.h / 2) / 44));
++    return lit.value * edge * Math.max(0, lp.value * 1.8 - 0.8);
++  }, [L]);
++  return <Sheet b={L.b} p={row.img} at={at} n={14} opacity={opacity} />;
++}
++
++export type StageProps = {
++  L: Layout; width: number; height: number; face: SkTypeface; fonts: Faces;
++  queue: QueueItem[]; index: number; idle: { title: string; artist: string } | null;
++  pos: SV; lp: SV; frac: SV; held: SV; scroll: SV;
++  times: { now: SharedValue<SkImage | null>; end: Baked | null; at: [nowX: number, nowY: number, endX: number, endY: number] };
++  buttons: Btn[]; pill: { x: number; y: number; w: number; h: number }; presses: Record<string, SV>;
++  play: { x: number; y: number; size: number; tile?: readonly [number, number]; playing: boolean; loading: boolean; shapes: { play: Glyph; pause: Glyph } };
++  rows: Row[]; cur: number; synced: boolean;
++};
++export const CurveStage = React.memo(function CurveStage(p: StageProps) {
++  const { L, face, fonts, queue, index, idle, pos, lp } = p;
++  const note = useMemo(() => icon(face, 'musical-notes', 64)?.img ?? null, [face]);
++  const dark = useMemo(() => box(L.cw, L.ch, Math.min(L.cw, L.ch) * 0.085, '#07080C'), [L.cw, L.ch]);
++  const slots = useMemo(() => {
++    if (idle || !queue.length) return [{ key: 'none', i: index, thumb: undefined as string | undefined, title: idle?.title ?? '', artist: idle?.artist ?? '' }];
++    const n = L.side + 1;
++    const from = Math.max(0, index - n);
++    return queue.slice(from, index + n + 1).map((q, k) => ({ key: q.qid, i: from + k, thumb: q.thumb, title: q.title, artist: q.artist }));
++  }, [queue, index, idle, L.side]);
++
++  // the pictures of the covers near the current one, this one first
++  const [arts, setArts] = useState<Record<string, CoverArt>>({});
++  useEffect(() => {
++    let live = true;
++    const near = [...slots].sort((a, b) => Math.abs(a.i - index) - Math.abs(b.i - index));
++    (async () => {
++      for (const s of near) {
++        const a = await coverArt(s.thumb, L.cw, L.ch, note);
++        if (!live) return;
++        if (a) setArts((m) => (m[s.key] === a ? m : { ...Object.fromEntries(near.filter((x) => m[x.key]).map((x) => [x.key, m[x.key]])), [s.key]: a }));
++        await new Promise((r) => setTimeout(r, 0)); // one at a time, so a touch is never kept waiting
++      }
++    })();
++    return () => {
++      live = false;
++    };
++  }, [slots, index, L.cw, L.ch, note]);
++
++  // the wall behind: each song's own deep colour, mixed while the covers slide
++  const bases = useSharedValue<Record<number, number[]>>({});
++  useEffect(() => {
++    const m: Record<number, number[]> = {};
++    for (const s of slots) if (arts[s.key]) m[s.i] = arts[s.key].base;
++    bases.value = m;
++  }, [slots, arts, bases]);
++  const wall = useDerivedValue(() => {
++    const none = [42, 45, 54];
++    const i = Math.floor(pos.value), f = pos.value - i;
++    const a = bases.value[i] ?? bases.value[i + 1] ?? none, c = bases.value[i + 1] ?? a;
++    const v = [7, 8, 12].map((d, k) => Math.round(d + (a[k] + (c[k] - a[k]) * f - d) * 0.21));
++    return `rgb(${v[0]},${v[1]},${v[2]})`;
++  });
++
++  const names = useMemo(
++    () =>
++      slots
++        .filter((s) => Math.abs(s.i - index) <= 1)
++        .map((s) => {
++          const wide = widthOf(fonts, s.title, L.size) > L.tw; // too long for one line: two smaller ones
++          return {
++            ...s,
++            t: words(fonts, s.title, { size: wide ? Math.round(L.size * 0.74) : L.size, bold: true, width: L.tw, lines: wide ? 2 : 1 }),
++            a: words(fonts, s.artist, { size: Math.round(L.size * 0.6), color: 'rgba(255,255,255,0.72)', width: L.tw, lines: 1 }),
++          };
++        }),
++    [slots, index, fonts, L.size, L.tw]
++  );
++  const pill = useMemo(() => box(p.pill.w, p.pill.h, p.pill.h / 2, '#FFFFFF'), [p.pill.w, p.pill.h]);
++  const grain = useMemo(noise, []);
++  const nowAt = useDerivedValue(() => [p.times.at[0], p.times.at[1], 1], [p.times.at]);
++
++  return (
++    <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
++      <Fill color={wall} />
++      {slots.map((s) => (arts[s.key]?.glow ? <Glow key={s.key} L={L} i={s.i} pos={pos} lp={lp} img={arts[s.key].glow!} /> : null))}
++      {grain ? (
++        <Fill>
++          <ImageShader image={grain} tx="repeat" ty="repeat" fit="none" rect={GRAIN} />
++        </Fill>
++      ) : null}
++      {slots.map((s) => (arts[s.key] ? <Cover key={s.key} L={L} i={s.i} pos={pos} lp={lp} art={arts[s.key].art} dark={dark} /> : null))}
++      {names.map((s) => (
++        <Name key={s.key} L={L} i={s.i} pos={pos} title={s.t} artist={s.a} />
++      ))}
++      <TimeLine L={L} frac={p.frac} held={p.held} />
++      {p.times.end ? <TimeNow b={L.b} like={p.times.end} img={p.times.now} at={nowAt} /> : null}
++      <Fixed b={L.b} p={p.times.end} x={p.times.at[2]} y={p.times.at[3]} n={5} />
++      <Fixed b={L.b} p={pill} x={p.pill.x} y={p.pill.y} n={12} opacity={0.13} />
++      {p.buttons.map((v) => (
++        <Button key={v.key} L={L} v={v} face={face} press={p.presses[v.key]} />
++      ))}
++      <Play L={L} {...p.play} accent={arts[idle ? 'none' : queue[index]?.qid ?? 'none']?.accent ?? '#ECEAE4'} face={face} press={p.presses.play} />
++      {p.rows.map((r, i) => (
++        <Line key={r.key} L={L} row={r} scroll={p.scroll} lp={lp} on={r.key === String(p.cur)} all={!p.synced} />
++      ))}
++    </Canvas>
++  );
++});
++const GRAIN = { x: 0, y: 0, width: 128, height: 128 };
+diff --git a/src/components/curve/bake.ts b/src/components/curve/bake.ts
+new file mode 100644
+index 00000000..3411c93a
+--- /dev/null
++++ b/src/components/curve/bake.ts
+@@ -0,0 +1,217 @@
++// The pictures the curved player lays on its wall. Covers, words and icons are each drawn once, flat, on the JS side; a
++// frame then only moves the corners of those pictures (CurveStage), so nothing is shaped, rounded or blurred while the
++// wall slides. The light round a cover is a small picture too: the cover blurred twice, wide and tight.
++import { PixelRatio, Platform } from 'react-native';
++import { Ionicons } from '@expo/vector-icons';
++import { AlphaType, BlendMode, ClipOp, ColorType, PaintStyle, Skia, StrokeCap, StrokeJoin, TextAlign, TileMode, type SkCanvas, type SkImage, type SkTypeface, type SkTypefaceFontProvider } from '@shopify/react-native-skia';
++import { log } from '../../data/applog';
++import { localCover } from '../../data/downloads';
++import { gradientOf } from '../../theme/coverGradient';
++import { thumbCandidates } from '../Cover';
++import { greyOn } from '../kit/Img';
++import type { VectorOp } from '../VectorIcon';
++
++const RES = Math.min(PixelRatio.get(), Platform.OS === 'android' ? 2.6 : 3); // pixels per point
++export const EDGE = 2; // clear room round a cover, so its edge stays smooth on the bent sheet
++export const HALO = 150; // how far the light reaches past a cover
++const Q = 0.25; // the light is drawn at a quarter of the size
++const GREY = [0.213, 0.715, 0.072, 0, 0, 0.213, 0.715, 0.072, 0, 0, 0.213, 0.715, 0.072, 0, 0, 0, 0, 0, 1, 0];
++
++export type Baked = { img: SkImage; w: number; h: number };
++export type CoverArt = { art: SkImage; glow: SkImage | null; base: number[]; accent: string };
++
++function draw(w: number, h: number, res: number, paint: (c: SkCanvas) => void): SkImage | null {
++  const s = Skia.Surface.Make(Math.max(1, Math.ceil(w * res)), Math.max(1, Math.ceil(h * res)));
++  if (!s) return null;
++  const c = s.getCanvas();
++  c.scale(res, res);
++  paint(c);
++  s.flush();
++  const img = s.makeImageSnapshot();
++  s.dispose();
++  return img;
++}
++const ink = (color: string) => {
++  const p = Skia.Paint();
++  p.setAntiAlias(true);
++  p.setColor(Skia.Color(color));
++  return p;
++};
++export const box = (w: number, h: number, r: number, color: string): Baked | null => {
++  const img = draw(w + EDGE * 2, h + EDGE * 2, RES, (c) => c.drawRRect(Skia.RRectXY(Skia.XYWHRect(EDGE, EDGE, w, h), r, r), ink(color)));
++  return img && { img, w: w + EDGE * 2, h: h + EDGE * 2 };
++};
++
++// ---- covers
++const saturate = (s: number) => {
++  const r = 0.213 * (1 - s), g = 0.715 * (1 - s), b = 0.072 * (1 - s);
++  return [r + s, g, b, 0, 0, r, g + s, b, 0, 0, r, g, b + s, 0, 0, 0, 0, 0, 1, 0];
++};
++function lightOf(art: SkImage, w: number, h: number): SkImage | null {
++  const W = w + HALO * 2, H = h + HALO * 2;
++  const from = Skia.XYWHRect(0, 0, art.width(), art.height());
++  const to = Skia.XYWHRect(HALO, HALO, w, h);
++  return draw(W, H, Q, (c) => {
++    c.drawColor(Skia.Color('#000000'));
++    for (const [blur, a, sat] of [[56, 0.56, 2.1], [17, 0.5, 1.8]]) {
++      const p = Skia.Paint();
++      p.setImageFilter(Skia.ImageFilter.MakeBlur(blur, blur, TileMode.Decal, null));
++      p.setColorFilter(Skia.ColorFilter.MakeMatrix(saturate(greyOn() ? 1 : sat)));
++      p.setAlphaf(a);
++      p.setBlendMode(BlendMode.Screen);
++      c.drawImageRect(art, from, to, p);
++    }
++  });
++}
++function artOf(src: SkImage | null, w: number, h: number, note: SkImage | null): CoverArt | null {
++  const art = draw(w + EDGE * 2, h + EDGE * 2, RES, (c) => {
++    const to = Skia.XYWHRect(EDGE, EDGE, w, h);
++    const r = Math.min(w, h) * 0.085;
++    c.clipRRect(Skia.RRectXY(to, r, r), ClipOp.Intersect, true);
++    if (!src) {
++      c.drawColor(Skia.Color('#2A2D36'));
++      const n = w * 0.3;
++      if (note) c.drawImageRect(note, Skia.XYWHRect(0, 0, note.width(), note.height()), Skia.XYWHRect(EDGE + (w - n) / 2, EDGE + (h - n) / 2, n, n), ink('#FFFFFF'));
++      return;
++    }
++    // filled like contentFit "cover"
++    const k = Math.min(src.width() / w, src.height() / h);
++    const p = Skia.Paint();
++    if (greyOn()) p.setColorFilter(Skia.ColorFilter.MakeMatrix(GREY));
++    c.drawImageRectCubic(src, Skia.XYWHRect((src.width() - w * k) / 2, (src.height() - h * k) / 2, w * k, h * k), to, 1 / 3, 1 / 3, p);
++  });
++  if (!art) return null;
++  let base = [42, 45, 54], accent = 'rgb(236,234,228)';
++  const N = 16;
++  const tiny = draw(N, N, 1, (c) => c.drawImageRect(art, Skia.XYWHRect(0, 0, art.width(), art.height()), Skia.XYWHRect(0, 0, N, N), Skia.Paint()));
++  const px = src && tiny?.readPixels();
++  if (px) {
++    const g = gradientOf(px instanceof Uint8Array ? px : Uint8Array.from(px, (v) => Math.round(v * 255)));
++    base = g.rgb[0].map((v) => Math.round(v * 255));
++    accent = g.accent;
++  }
++  return { art, glow: lightOf(art, w, h), base, accent };
++}
++
++const made = new Map<string, Promise<CoverArt | null>>();
++export function coverArt(url: string | undefined, w: number, h: number, note: SkImage | null): Promise<CoverArt | null> {
++  const key = `${url ?? ''}|${w}x${h}|${greyOn() ? 'grey' : ''}`;
++  const hit = made.get(key);
++  if (hit) {
++    made.delete(key); // the ones used last stay
++    made.set(key, hit);
++    return hit;
++  }
++  const job = (async () => {
++    if (!url) return artOf(null, w, h, note);
++    const file = localCover(url);
++    for (const u of [...(file ? [file] : []), ...thumbCandidates(url, 544)]) {
++      try {
++        const data = await Skia.Data.fromURI(u);
++        const src = Skia.Image.MakeImageFromEncoded(data);
++        if (!src) continue;
++        const t0 = Date.now();
++        const a = artOf(src, w, h, note);
++        const ms = Date.now() - t0;
++        if (ms > 60) log('ui', `Curve player: a cover took ${ms}ms to draw · src/components/curve/bake.ts (coverArt)`);
++        return a;
++      } catch {
++        // the next address
++      }
++    }
++    log('ui', 'Curve player: a cover could not be loaded · src/components/curve/bake.ts (coverArt)');
++    made.delete(key); // tried again the next time it is needed
++    return artOf(null, w, h, note);
++  })();
++  made.set(key, job);
++  while (made.size > 14) made.delete(made.keys().next().value as string);
++  return job;
++}
++
++// ---- words
++export type Faces = SkTypefaceFontProvider | undefined; // the phone's own font; the web preview has none and hands one in
++export const WEB_FACE = 'CurveWeb';
++const FAMILIES = Platform.OS === 'ios' ? ['.AppleSystemUIFont', 'Helvetica Neue', 'PingFang SC', 'Apple Color Emoji'] : ['sans-serif'];
++export type Words = { size: number; bold?: boolean; color?: string; width: number; lines?: number };
++export function shape(fonts: Faces, text: string, o: Words) {
++  const color = Skia.Color(o.color ?? '#FFFFFF');
++  const textStyle = { color, fontSize: o.size, fontStyle: { weight: o.bold ? 700 : 400 }, ...(fonts ? { fontFamilies: [WEB_FACE] } : { fontFamilies: FAMILIES }) };
++  const style = { textAlign: TextAlign.Center, ...(o.lines ? { maxLines: o.lines, ellipsis: '…' } : null) };
++  const b = fonts ? Skia.ParagraphBuilder.Make(style, fonts) : Skia.ParagraphBuilder.Make(style);
++  b.pushStyle(textStyle);
++  b.addText(text);
++  const p = b.build();
++  p.layout(o.width);
++  return p;
++}
++export const widthOf = (fonts: Faces, text: string, size: number) => shape(fonts, text, { size, bold: true, width: 4000, lines: 1 }).getLongestLine();
++export function words(fonts: Faces, text: string, o: Words): Baked | null {
++  const p = shape(fonts, text, o);
++  return print(p, o.width, Math.ceil(p.getHeight()) + 4);
++}
++export function print(p: ReturnType<typeof shape>, w: number, h: number): Baked | null {
++  const img = draw(w, h, RES, (c) => p.paint(c, 0, 2));
++  return img && { img, w, h };
++}
++
++// ---- icons, white: the stage dims the ones that are off
++export type Glyph = keyof typeof Ionicons.glyphMap | VectorOp[];
++const icons = new Map<string, Baked | null>();
++export function icon(face: SkTypeface, glyph: Glyph, size: number, color = '#FFFFFF', unit = 24): Baked | null {
++  const key = `${typeof glyph === 'string' ? glyph : JSON.stringify(glyph)}|${size}|${color}`;
++  const hit = icons.get(key);
++  if (hit !== undefined) return hit;
++  const W = size + EDGE * 2;
++  const img = draw(W, W, RES, (c) => {
++    c.translate(EDGE, EDGE);
++    if (typeof glyph === 'string') {
++      const f = Skia.Font(face, size);
++      const s = String.fromCodePoint(Ionicons.glyphMap[glyph] as number);
++      const id = f.getGlyphIDs(s);
++      const m = f.getMetrics();
++      c.drawText(s, (size - f.getGlyphWidths(id)[0]) / 2, (size - m.ascent - m.descent) / 2, ink(color), f);
++      return;
++    }
++    c.scale(size / unit, size / unit);
++    for (const op of glyph) {
++      const p = ink(color);
++      if (op.stroke) {
++        p.setStrokeWidth(op.stroke);
++        p.setStrokeJoin(StrokeJoin.Round);
++        p.setStrokeCap(StrokeCap.Round);
++      }
++      if ('circle' in op) {
++        if (op.stroke) p.setStyle(PaintStyle.Stroke);
++        c.drawCircle(op.circle[0], op.circle[1], op.circle[2], p);
++        continue;
++      }
++      const path = Skia.Path.MakeFromSVGString(op.d);
++      if (!path) continue;
++      if (op.fill) c.drawPath(path, p);
++      if (op.stroke) {
++        p.setStyle(PaintStyle.Stroke);
++        c.drawPath(path, p);
++      }
++    }
++  });
++  const out = img && { img, w: W, h: W };
++  icons.set(key, out);
++  return out;
++}
++
++// a little noise over the wide light, so it does not show steps
++let grain: SkImage | null | undefined;
++export function noise(): SkImage | null {
++  if (grain !== undefined) return grain;
++  const N = 128;
++  const px = new Uint8Array(N * N * 4); // premultiplied: a grey as bright as it is strong
++  let s = 7;
++  for (let i = 0; i < px.length; i += 4) {
++    s = (s * 16807) % 2147483647;
++    const a = s % 8;
++    px[i] = px[i + 1] = px[i + 2] = s % 2 ? a : 0;
++    px[i + 3] = a;
++  }
++  grain = Skia.Image.MakeImage({ width: N, height: N, colorType: ColorType.RGBA_8888, alphaType: AlphaType.Premul }, Skia.Data.fromBytes(px), N * 4);
++  return grain;
++}
+diff --git a/src/components/curve/bend.ts b/src/components/curve/bend.ts
+new file mode 100644
+index 00000000..873d8a80
+--- /dev/null
++++ b/src/components/curve/bend.ts
+@@ -0,0 +1,52 @@
++// The curved player's geometry: a flat page of the screen's size laid on the inside of a cylinder, like a curved monitor.
++// The edges come towards the eye (larger), the middle lies further in. No React and no Skia here
++// (scripts/test/curve.test.js).
++// ---- pure
++export type Bend = { w: number; h: number; th: number; P: number; k: number };
++const FAR = 1.35; // radians: past this a point would run off to infinity. Everything out there is far off the screen anyway
++
++// th: the angle from the middle to a side edge, fit: how much larger than life the edges are
++export function bendOf(w: number, h: number, th: number, fit: number): Bend {
++  return { w, h, th, P: w / 2 / Math.tan(th), k: fit * Math.cos(th) };
++}
++// how much taller the page is at this place than when flat
++export function growAt(b: Bend, u: number): number {
++  'worklet';
++  const a = Math.max(-FAR, Math.min(FAR, ((2 * u) / b.w - 1) * b.th));
++  return b.k / Math.cos(a);
++}
++// a point of the page → where it is seen
++export function toScreen(b: Bend, u: number, v: number): { x: number; y: number } {
++  'worklet';
++  const a = Math.max(-FAR, Math.min(FAR, ((2 * u) / b.w - 1) * b.th));
++  return { x: b.P * Math.tan(a) + b.w / 2, y: b.h / 2 + ((v - b.h / 2) * b.k) / Math.cos(a) };
++}
++// a touch → the point of the page under it
++export function toPage(b: Bend, x: number, y: number): { x: number; y: number } {
++  'worklet';
++  const a = Math.atan((x - b.w / 2) / b.P);
++  return { x: ((a / b.th + 1) / 2) * b.w, y: b.h / 2 + ((y - b.h / 2) * Math.cos(a)) / b.k };
++}
++// a sheet of w × h with its middle at (cx, cy), cut into n strips: top, bottom, top, bottom … from left to right
++export function strips(b: Bend, cx: number, cy: number, w: number, h: number, n: number): { x: number; y: number }[] {
++  'worklet';
++  const out: { x: number; y: number }[] = [];
++  for (let i = 0; i <= n; i++) {
++    const u = cx - w / 2 + (w * i) / n;
++    out.push(toScreen(b, u, cy - h / 2), toScreen(b, u, cy + h / 2));
++  }
++  return out;
++}
++// where the page must hold a point so that it is seen at the height y
++export function pageY(b: Bend, u: number, y: number): number {
++  'worklet';
++  return b.h / 2 + (y - b.h / 2) / growAt(b, u);
++}
++// the cover a finger lets go on: the nearest one, one further with a flick, never past the ends
++export function landOn(pos: number, speed: number, from: number, last: number): number {
++  'worklet';
++  let i = Math.round(pos);
++  if (i === from && Math.abs(speed) > 0.9) i = from + (speed > 0 ? 1 : -1);
++  return Math.max(0, Math.min(last, i));
++}
++// ---- end
+diff --git a/src/i18n/strings.ts b/src/i18n/strings.ts
+index 67bee61a..c74f0fe1 100644
+--- a/src/i18n/strings.ts
++++ b/src/i18n/strings.ts
+@@ -1305,6 +1305,7 @@ export const vi = {
+   'settings.playerFrame': "Khung vuông",
+   'settings.playerMinimal': "Tối giản",
+   'settings.playerCode': 'Code',
++  'settings.playerCurve': 'Màn cong',
+   'settings.usePlayer': 'Dùng player này',
+   'upd.title': 'Cập nhật',
+   'upd.check': 'Kiểm tra bản mới',
+@@ -1350,6 +1351,7 @@ export const vi = {
+   'settings.playerHint.frame': 'Thời gian chạy quanh ảnh bìa, lời luôn hiện bên dưới',
+   'settings.playerHint.minimal': 'Đen, trắng và một màu xám',
+   'settings.playerHint.code': 'Bài hát là một file code, lời tự gõ ra',
++  'settings.playerHint.curve': 'Dãy bìa cong vào trong như màn hình cong, ánh sáng toả ra từ viền bìa',
+   'code.controls': 'Hiện hoặc ẩn terminal',
+   'code.hide': 'Ẩn terminal',
+   'code.minimise': 'Thu nhỏ player',
+@@ -1361,6 +1363,7 @@ export const vi = {
+   'settings.resetLook': 'Đặt lại theme và dock',
+   'settings.privacyFoot': 'Khi không lưu lịch sử, bài bạn nghe không vào Nghe gần đây, Bảo tàng, thống kê, Wrap và chuỗi ngày. Bài đang nghe hiện trên hồ sơ kèm chấm xanh; tắt là xoá ngay khỏi máy chủ. Dữ liệu chẩn đoán gồm thông tin lỗi, dòng máy, phiên bản app và nhật ký hoạt động, không có tên hay email.',
+   'player.openLyrics': "Mở lời bài hát",
++  'player.seek': 'Vị trí trong bài',
+   'player.coverBack': "Trở lại ảnh bìa",
+   'halo.bg': 'Nền player',
+   'halo.space': 'Lời kiểu không gian (thử)',
+@@ -2907,6 +2910,7 @@ export const en: Record<StringKey, string> = {
+   'settings.playerFrame': "Frame",
+   'settings.playerMinimal': "Minimal",
+   'settings.playerCode': 'Code',
++  'settings.playerCurve': 'Curve',
+   'settings.usePlayer': 'Use this player',
+   'upd.title': 'Updates',
+   'upd.check': 'Check for updates',
+@@ -2952,6 +2956,7 @@ export const en: Record<StringKey, string> = {
+   'settings.playerHint.frame': 'The time runs round the cover, lyrics always below',
+   'settings.playerHint.minimal': 'Black, white and one grey',
+   'settings.playerHint.code': 'The song is a file, its lyrics type themselves',
++  'settings.playerHint.curve': 'Covers on a wall that bends inwards like a curved monitor, with light from their edges',
+   'code.controls': 'Show or hide the terminal',
+   'code.hide': 'Hide the terminal',
+   'code.minimise': 'Minimise the player',
+@@ -2963,6 +2968,7 @@ export const en: Record<StringKey, string> = {
+   'settings.resetLook': 'Reset theme and dock',
+   'settings.privacyFoot': 'While history is paused, songs you play stay out of Recently played, the Museum, stats, Wrap and your streak. What you are listening to shows on your profile with a green dot; turning it off removes it from the server right away. Diagnostics hold crash info, your device model, the app version and the activity log, never your name or email.',
+   'player.openLyrics': "Open lyrics",
++  'player.seek': 'Position in the song',
+   'player.coverBack': "Back to the cover",
+   'halo.bg': 'Player background',
+   'halo.space': 'Space lyrics (test)',
+diff --git a/src/player/looks.ts b/src/player/looks.ts
+index 2fe25433..336226ed 100644
+--- a/src/player/looks.ts
++++ b/src/player/looks.ts
+@@ -1,10 +1,10 @@
+ // The player looks, in the order of the picker. The stable app gets the finished ones only (Tyson 23/12: Beach and the
+-// first Minimal, code name halo, stay in ZYX Lab; so does Code, new on 25/12).
++// first Minimal, code name halo, stay in ZYX Lab; so do Code, new on 25/12, and Curve, 27/12).
+ import { IS_LAB } from '../data/variant';
+ import type { PlayerLook } from '../theme/types';
+ 
+ export const PLAYER_LOOKS: readonly PlayerLook[] = IS_LAB
+-  ? ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code']
++  ? ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code', 'curve']
+   : ['classic', 'vinyl', 'fireplace', 'frame', 'minimal'];
+ export const LOOK_NAME = {
+   classic: 'settings.playerClassic',
+@@ -15,9 +15,10 @@ export const LOOK_NAME = {
+   frame: 'settings.playerFrame',
+   minimal: 'settings.playerMinimal',
+   code: 'settings.playerCode',
++  curve: 'settings.playerCurve',
+ } as const;
+ // Looks with a sideways layout of their own. With any other one the player keeps the phone upright
+-const SIDEWAYS: readonly PlayerLook[] = ['classic', 'vinyl', 'frame', 'minimal', 'code'];
++const SIDEWAYS: readonly PlayerLook[] = ['classic', 'vinyl', 'frame', 'minimal', 'code', 'curve'];
+ export const turns = (look: PlayerLook) => SIDEWAYS.includes(look);
+ // the look that is really shown: a saved one this app does not offer counts as classic
+ export const lookOf = (look: PlayerLook | undefined): PlayerLook => (look && PLAYER_LOOKS.includes(look) ? look : 'classic');
+diff --git a/src/screens/CurvePlayer.tsx b/src/screens/CurvePlayer.tsx
+new file mode 100644
+index 00000000..c408b22e
+--- /dev/null
++++ b/src/screens/CurvePlayer.tsx
+@@ -0,0 +1,572 @@
++// "Curve" player look (27/12, Tyson; approved mock: medium bend, soft light). ZYX Lab only.
++//  - everything stands on one wall bent inwards like a curved monitor: the covers of the queue side by side, the name, the
++//    time line, the buttons and the pill (lyrics, audio mode, queue). The background is flat, fills the whole screen and
++//    takes its light from the edges of the covers
++//  - swipe the covers, or tap one at the side, to play it. Pull down anywhere else to close
++//  - the buttons stand in two columns at the edges, bare (27/12, Tyson: like the default player's column): shuffle, previous
++//    and repeat on the left, play and next on the right
++//  - lyrics (27/12, Tyson): the covers at the sides leave past the edges, the current one goes up, small, and the words take
++//    the middle on the same bend. Scroll them, tap a line to go there; tap the small cover to go back
++//  - sideways the same wall, wider, with everything else in one row under it
++// The picture is components/curve/CurveStage.tsx. The touch areas here are plain boxes laid where the bend puts each item.
++import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
++import { ActivityIndicator, Platform, Pressable, StatusBar, StyleSheet, View, type GestureResponderEvent } from 'react-native';
++import { useFonts, useTypeface, type SkImage } from '@shopify/react-native-skia';
++import { cancelAnimation, Easing, makeMutable, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
++import { scheduleOnRN } from 'react-native-worklets';
++import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
++import { useSafeAreaInsets } from 'react-native-safe-area-context';
++import { bendOf, landOn, pageY, toPage, toScreen } from '../components/curve/bend';
++import { print, shape, WEB_FACE, words, type Baked, type Faces } from '../components/curve/bake';
++import { CurveStage, type Btn, type Layout, type Row } from '../components/curve/CurveStage';
++import { hapticSnap, hapticTick } from '../components/haptics';
++import { buildRows, currentIndex, type LyricRow } from '../components/LyricsView';
++import { CloseZone, usePlayerActive } from '../components/PlayerTransition';
++import { QueueSheet } from '../components/QueueSheet';
++import { useScreenSize } from '../components/ScreenSize';
++import { useSleepTimerSheet } from '../components/sleepTimerSheet';
++import { useSongMenu } from '../components/useSongMenu';
++import { useSoundSheet } from '../components/SoundSheet';
++import type { VectorOp } from '../components/VectorIcon';
++import { log } from '../data/applog';
++import { useT } from '../i18n';
++import { useLyrics } from '../music/lyrics';
++import { getLiveRate, useFxMode, useFxSpeed, useReverb } from '../player/fxEngine';
++import { playClock, usePlayerPick, useProgress } from '../player/PlayerProvider';
++import { setScrubSec, useScrubSec } from './HaloPlayer';
++
++const SLIDE = { duration: 520, easing: Easing.bezier(0.23, 1, 0.32, 1) };
++const OPEN = { duration: 620, easing: Easing.bezier(0.45, 0.05, 0.15, 1) }; // slow enough to see the covers at the sides leave
++const BACK = 1800; // scrolled by hand: this long after the finger has left, the words go back to the line being sung
++const TIME = { size: 13, color: 'rgba(255,255,255,0.68)', width: 64, lines: 1 };
++const fmt = (s: number) => `${Math.floor(Math.max(0, s) / 60)}:${String(Math.floor(Math.max(0, s) % 60)).padStart(2, '0')}`;
++const SHAPES = {
++  play: [{ d: 'M7.2 4.2L23.6 14L7.2 23.8Z', fill: true, stroke: 3 }] as VectorOp[],
++  pause: [{ d: 'M6.4 4.4H9.8V23.6H6.4ZM18.2 4.4H21.6V23.6H18.2Z', fill: true, stroke: 3 }] as VectorOp[],
++};
++const skip = (d: 1 | -1): VectorOp[] => [
++  { d: d > 0 ? 'M2.6 6L12 12L2.6 18ZM12 6L21.4 12L12 18Z' : 'M21.4 6L12 12L21.4 18ZM12 6L2.6 12L12 18Z', fill: true, stroke: 2.4 },
++];
++const NEXT = skip(1), PREV = skip(-1);
++const KEYS = ['close', 'more', 'like', 'shuffle', 'prev', 'play', 'next', 'repeat', 'lyrics', 'sound', 'queue'] as const;
++const WEB = Platform.OS === 'web';
++// the web preview has no system font for Skia
++const useFaces: () => Faces | null = WEB ? () => useFonts({ [WEB_FACE]: [require('../../assets/fonts/ZyxLin-Regular.ttf'), require('../../assets/fonts/ZyxLin-Bold.ttf')] }) : () => undefined;
++
++function layoutOf(W: number, H: number, top: number, bottom: number, left: number, right: number) {
++  const land = W > H;
++  const b = bendOf(W, H, land ? 0.72 : 0.56, land ? 1.1 : 1.09);
++  const L = {} as Layout;
++  L.b = b;
++  if (land) {
++    const k = Math.min(1.2, Math.max(0.84, (H - bottom) / 380));
++    const l = Math.max(left, 14), r = Math.max(right, 14);
++    const row = pageY(b, l + 40, H - Math.max(bottom, 14) - 34); // the row under the wall: its ends hang lowest
++    L.artist = row - 48 * k;
++    L.title = L.artist - 13 * k;
++    L.ch = Math.round(Math.min(L.title - 42 * k - Math.max(top, 8) - 18, H * 0.52));
++    L.cw = Math.round(L.ch * 0.95);
++    L.cy = Math.round(L.title - 42 * k - L.ch / 2);
++    L.cx = L.tx = W / 2;
++    L.step = L.cw + 24;
++    L.side = Math.ceil(W / 2 / L.step);
++    L.tw = Math.round(W * 0.46);
++    L.size = Math.round(21 * k);
++    const free = W / 2 - 104 * k - 32; // from an edge to the outer buttons
++    L.line = [l + 24, free, row - 10];
++    const pw = Math.min(160, free - r - 14);
++    L.up = { y: Math.max(top, 8) + 2 + L.ch * 0.21, k: 0.4 };
++    const from = Math.max(top, 8) + L.ch * 0.4 + 10;
++    L.words = { x: W / 2, w: Math.round(W * 0.62), top: from, h: L.title - 36 * k - from, size: Math.round(20 * k) };
++    const y = row;
++    const at = (d: number) => W / 2 + d * k;
++    return {
++      L, land, k, tall: null, tile: 0, play: { x: W / 2, y, size: Math.round(38 * k), tile: undefined },
++      side: { shuffle: [at(-104), y], prev: [at(-57), y], next: [at(57), y], repeat: [at(104), y] },
++      pill: { x: W - r - 14 - pw / 2, y, w: pw, h: 46 },
++      close: [l + 42, pageY(b, l + 42, Math.max(top, 8) + 30)], more: [W - r - 90, pageY(b, W - r - 90, Math.max(top, 8) + 30)], like: [W - r - 42, pageY(b, W - r - 42, Math.max(top, 8) + 30)],
++    } as const;
++  }
++  const k = Math.min(1.14, Math.max(0.8, (H - top - bottom) / 760));
++  const M = Math.min(W, 460); // a wide screen keeps the controls together
++  const at = (d: number) => W / 2 + (d * M) / 390;
++  const pillY = pageY(b, W / 2, H - Math.max(bottom, 16) - 34);
++  // the column at the right, as in the default player: shuffle, previous, play, next, repeat
++  const TILE = Math.round((M * 62) / 390), GAP = 8 * k;
++  const tall = [40, 46, 70, 46, 40].map((h) => Math.round(h * k));
++  const colEnd = pillY - 26 - 16 * k;
++  const colTop = colEnd - tall.reduce((a, h) => a + h, GAP * 4);
++  const mid = (i: number) => colTop + tall.slice(0, i).reduce((a, h) => a + h + GAP, 0) + tall[i] / 2;
++  const cx = at(149);
++  const stand = (globalThis as any).__cv === 'v';
++  L.cx = W / 2;
++  L.tx = stand ? at(-12) : at(-38);
++  L.tw = Math.round((M * (stand ? 200 : 248)) / 390);
++  L.size = Math.round(27 * Math.min(1.06, k));
++  const c = (colTop + colEnd) / 2;
++  L.line = [at(-158), at(82), c + 40 * k];
++  if (stand) L.rail = { x: at(-153), from: colTop + 24, to: colEnd - 24 };
++  L.artist = stand ? c + 18 * k : L.line[2] - 48 * k;
++  L.title = L.artist - 15 * k;
++  const headY = pageY(b, at(-153), top + 30);
++  const end = colTop - 20 * k; // where the covers and the words stop
++  const room = end - (headY + 40);
++  L.ch = Math.round(Math.min(M * 0.76, room));
++  L.cw = Math.round(Math.min(M * 0.64, L.ch * 0.86));
++  L.cy = Math.round(headY + 40 + room * 0.52);
++  L.step = L.cw + 26;
++  L.side = Math.ceil(W / 2 / L.step);
++  L.up = { y: headY - 16 + L.ch * 0.25, k: 0.5 };
++  const from = headY - 16 + L.ch * 0.5 + 14;
++  L.words = { x: W / 2, w: M - 56, top: from, h: end - from + 14, size: Math.round(25 * k) };
++  return {
++    L, land, k, tall, tile: TILE, play: { x: cx, y: mid(2), size: Math.round(27 * k), tile: [TILE, tall[2]] as const },
++    side: { shuffle: [cx, mid(0)], prev: [cx, mid(1)], next: [cx, mid(3)], repeat: [cx, mid(4)] },
++    pill: { x: W / 2, y: pillY, w: 168, h: 52 },
++    close: [at(-153), headY], more: [at(103), headY], like: [at(153), headY],
++  } as const;
++}
++
++// The played time and the line: read here only, so nothing else is drawn again with the clock
++const Clock = React.memo(function Clock({ duration, frac, now, fonts, busy }: { duration: number; frac: SharedValue<number>; now: SharedValue<SkImage | null>; fonts: Faces; busy: SharedValue<number> }) {
++  const playing = useProgress();
++  const held = useScrubSec();
++  const t = held >= 0 ? held : playing;
++  const text = fmt(duration ? Math.min(t, duration) : t);
++  useEffect(() => {
++    if (!busy.value) frac.value = duration > 0 ? Math.min(1, Math.max(0, playing / duration)) : 0;
++  }, [playing, duration, frac, busy]);
++  useEffect(() => {
++    now.value = words(fonts, text, TIME)?.img ?? null;
++  }, [text, fonts, now]);
++  return null;
++});
++
++const sungNow = (lines: LyricRow[]) => currentIndex(lines, playClock.t + (playClock.at && playClock.playing ? ((Date.now() - playClock.at) / 1000) * getLiveRate() : 0));
++
++export function CurveNowPlaying({ onClose, ops }: { onClose: () => void; ops: { lyrics: VectorOp[]; queue: VectorOp[]; repeat: VectorOp[] } }) {
++  const t = useT();
++  const { width: W, height: H } = useScreenSize();
++  const insets = useSafeAreaInsets();
++  const active = usePlayerActive();
++  const reduced = useReducedMotion();
++  const pickFx = useSoundSheet();
++  const songMenu = useSongMenu();
++  const sleep = useSleepTimerSheet();
++  const fxMode = useFxMode();
++  const fxSpeed = useFxSpeed();
++  const reverb = useReverb();
++  const fxOn = fxMode !== 'off' || fxSpeed !== 1 || reverb.on;
++  const { track, isPlaying, duration, loading, togglePlay, next, prev, seekTo, shuffle, repeat, toggleShuffle, cycleRepeat, liked, toggleLike, queue, index, jumpTo } = usePlayerPick(
++    'track', 'isPlaying', 'duration', 'loading', 'togglePlay', 'next', 'prev', 'seekTo', 'shuffle', 'repeat', 'toggleShuffle', 'cycleRepeat', 'liked', 'toggleLike', 'queue', 'index', 'jumpTo'
++  );
++  const none = track.id === 'none';
++  const idle = useMemo(() => (none ? { title: t('np.idleTitle'), artist: t('np.idleArtist') } : null), [none, t]);
++  const title = idle?.title ?? track.title;
++  const artist = idle?.artist ?? track.artist;
++  const isLiked = liked.has(track.id);
++  const lyr = useLyrics(track, active, duration);
++  const noWords = none || (lyr.status === 'done' && !lyr.lyrics);
++  const face = useTypeface(require('@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.ttf'));
++  const fonts = useFaces();
++  const [queueOpen, setQueueOpen] = useState(false);
++  const [full, setFull] = useState(false); // the lyrics are open
++  const [wordsOn, setWordsOn] = useState(false); // the lyrics exist (kept until they have faded out)
++  const at = useMemo(() => layoutOf(W, H, insets.top, insets.bottom, insets.left, insets.right), [W, H, insets.top, insets.bottom, insets.left, insets.right]);
++  const { L, k } = at;
++  const presses = useMemo(() => Object.fromEntries(KEYS.map((x) => [x, makeMutable(0)])) as Record<string, SharedValue<number>>, []);
++
++  // ---- the wall follows the song; a finger moves it
++  const pos = useSharedValue(index);
++  const start = useSharedValue(0);
++  const from = useSharedValue(index);
++  const list = useRef({ queue, index });
++  list.current = { queue, index };
++  const seen = useRef({ qid: queue[index]?.qid, index });
++  useLayoutEffect(() => {
++    const was = seen.current;
++    const qid = queue[index]?.qid;
++    seen.current = { qid, index };
++    from.value = index;
++    if (was.index === index) {
++      if (was.qid !== qid) pos.value = index;
++      return;
++    }
++    // the same song at another place (shuffle), or one that is not on the wall: no ride past songs that were not there
++    if (was.qid === qid || Math.abs(index - was.index) > L.side + 1 || reduced) pos.value = index;
++    else pos.value = withTiming(index, SLIDE);
++  }, [queue, index]); // eslint-disable-line react-hooks/exhaustive-deps
++  const go = useCallback((i: number) => {
++    const { queue: q, index: now } = list.current;
++    if (i === now || !q[i]) return;
++    hapticSnap();
++    jumpTo(q[i].qid);
++  }, [jumpTo]);
++  const last = Math.max(0, queue.length - 1);
++  const slide = usePanGesture({
++    enabled: !full && !none,
++    activeOffsetX: [-10, 10],
++    failOffsetY: [-14, 14],
++    onActivate: () => {
++      'worklet';
++      cancelAnimation(pos);
++      start.value = pos.value;
++    },
++    onUpdate: (e) => {
++      'worklet';
++      let x = start.value - e.translationX / L.step;
++      if (x < 0) x *= 0.3; // past the ends the wall resists
++      if (x > last) x = last + (x - last) * 0.3;
++      pos.value = x;
++    },
++    onDeactivate: (e) => {
++      'worklet';
++      const i = e.canceled ? from.value : landOn(pos.value, -e.velocityX / L.step, from.value, last);
++      pos.value = withTiming(i, { duration: 380, easing: SLIDE.easing });
++      if (i !== from.value) scheduleOnRN(go, i);
++    },
++  });
++  const onWall = (e: GestureResponderEvent) => {
++    const p = toPage(L.b, e.nativeEvent.pageX, H / 2);
++    const d = Math.round((p.x - L.cx) / L.step);
++    if (d) go(index + d);
++  };
++
++  // ---- seek: drag along the line, or tap it
++  const frac = useSharedValue(0);
++  const held = useSharedValue(0);
++  const busy = useSharedValue(0);
++  const sec = useSharedValue(-1);
++  const [x0, x1] = L.line;
++  const commit = useCallback((f: number) => {
++    seekTo(f * duration);
++    setTimeout(() => {
++      setScrubSec(-1);
++      busy.value = 0; // the player's clock needs a moment; without it the line flicks back
++    }, 350);
++  }, [duration, seekTo, busy]);
++  const cancel = useCallback(() => {
++    setScrubSec(-1);
++    busy.value = 0;
++  }, [busy]);
++  const canSeek = !none && duration > 0;
++  const seek = usePanGesture({
++    enabled: canSeek,
++    minDistance: 3,
++    onActivate: () => {
++      'worklet';
++      busy.value = 1;
++      held.value = withTiming(1, { duration: 120 });
++      scheduleOnRN(hapticTick);
++    },
++    onUpdate: (e) => {
++      'worklet';
++      const f = Math.min(1, Math.max(0, (toPage(L.b, e.absoluteX, H / 2).x - x0) / (x1 - x0)));
++      frac.value = f;
++      const s = Math.floor(f * duration);
++      if (s !== sec.value) {
++        sec.value = s;
++        scheduleOnRN(setScrubSec, s);
++      }
++    },
++    onDeactivate: (e) => {
++      'worklet';
++      if (e.canceled) scheduleOnRN(cancel);
++      else scheduleOnRN(commit, frac.value);
++    },
++    onFinalize: () => {
++      'worklet';
++      sec.value = -1;
++      held.value = withTiming(0, { duration: 160 });
++    },
++  });
++  const now = useSharedValue<SkImage | null>(null);
++  const end = useMemo<Baked | null>(() => (fonts === null ? null : words(fonts, fmt(duration), TIME)), [fonts, duration]);
++  const timeAt = useMemo<[number, number, number, number]>(() => (L.rail ? [L.rail.x, L.rail.from - 18, L.rail.x, L.rail.to + 18] : [x0 + 14, L.line[2] + 22, x1 - 14, L.line[2] + 22]), [x0, x1, L]);
++
++  // ---- lyrics
++  const lp = useSharedValue(0);
++  const open = useCallback((on: boolean) => {
++    lp.value = withTiming(on ? 1 : 0, reduced ? { duration: 1 } : OPEN);
++    setFull(on);
++    if (on) setWordsOn(true);
++  }, [lp, reduced]);
++  useEffect(() => {
++    if (full || !wordsOn) return;
++    const id = setTimeout(() => setWordsOn(false), OPEN.duration + 60);
++    return () => clearTimeout(id);
++  }, [full, wordsOn]);
++  const gone = !active || noWords;
++  useEffect(() => {
++    if (gone && full) open(false);
++  }, [gone, full, open]);
++  const synced = !!lyr.lyrics?.synced;
++  const lines = useMemo(() => (lyr.lyrics ? buildRows(lyr.lyrics, duration) : []), [lyr.lyrics, duration]);
++  const scroll = useSharedValue(0);
++  const [cur, setCur] = useState(-1);
++  const [mid, setMid] = useState(0); // the line in the middle of the place: the ones round it exist as pictures
++  const hand = useRef(false); // a finger scrolls the words, or has just let go
++  const later = useRef<ReturnType<typeof setTimeout>>(undefined);
++  // The words are only shaped once they are asked for, which gives each line its height. A line becomes a picture when it
++  // comes near the middle
++  const sheet = useMemo(() => {
++    if (!wordsOn || fonts === null || !lines.length) return null;
++    const t0 = Date.now();
++    const gap = L.words.size * 0.72;
++    let y = 0;
++    const all = lines.map((l) => {
++      const p = shape(fonts, l.music ? '♪  ♪  ♪' : l.text || ' ', { size: L.words.size, bold: true, width: L.words.w });
++      const h = Math.ceil(p.getHeight()) + 4;
++      const row = { p, y, h, img: undefined as Baked | null | undefined };
++      y += h + gap;
++      return row;
++    });
++    const ms = Date.now() - t0;
++    if (ms > 50) log('ui', `Curve player: ${lines.length} lyric lines took ${ms}ms to lay out · src/screens/CurvePlayer.tsx (CurveNowPlaying)`);
++    return all;
++  }, [wordsOn, fonts, lines, L]);
++  const rows = useMemo<Row[]>(() => {
++    if (!sheet) return [];
++    const out: Row[] = [];
++    for (let i = Math.max(0, mid - 7); i < Math.min(sheet.length, mid + 8); i++) {
++      const s = sheet[i];
++      if (s.img === undefined) s.img = print(s.p, L.words.w, s.h);
++      if (s.img) out.push({ key: String(i), img: s.img, y: s.y, h: s.h });
++    }
++    return out;
++  }, [sheet, mid, L]);
++  const centre = useCallback((i: number) => (sheet?.[i] ? sheet[i].y + sheet[i].h / 2 : 0), [sheet]);
++  useEffect(() => {
++    if (!full || !synced || !lines.length) return;
++    const tick = () => setCur(sungNow(lines));
++    tick();
++    const id = setInterval(tick, 80);
++    return () => clearInterval(id);
++  }, [full, synced, lines]);
++  const placed = useRef<unknown>(null);
++  const follow = useCallback(() => {
++    if (!sheet || !synced) return;
++    // the first time it stands on the line being sung at once, it does not run there from another one
++    const first = placed.current !== sheet;
++    const i = Math.max(0, first ? sungNow(lines) : cur);
++    setMid(i);
++    placed.current = sheet;
++    scroll.value = first || reduced ? centre(i) : withTiming(centre(i), { duration: 460, easing: SLIDE.easing });
++  }, [sheet, lines, synced, cur, centre, scroll, reduced]);
++  const followRef = useRef(follow);
++  followRef.current = follow;
++  useEffect(() => {
++    if (!hand.current) follow();
++  }, [follow]);
++  useEffect(() => {
++    if (synced || !sheet) return;
++    scroll.value = Math.min(L.words.h / 2 - 40, centre(sheet.length - 1)); // words without times start at the top
++    setMid(0);
++  }, [sheet, synced]); // eslint-disable-line react-hooks/exhaustive-deps
++  const nearest = useCallback((y: number) => {
++    let i = 0;
++    while (sheet && i < sheet.length - 1 && sheet[i + 1].y <= y) i++;
++    return i;
++  }, [sheet]);
++  const look = useCallback((y: number) => setMid(nearest(y)), [nearest]);
++  const free = useCallback(() => {
++    clearTimeout(later.current);
++    hand.current = false;
++  }, []);
++  const grab = useCallback(() => {
++    clearTimeout(later.current);
++    hand.current = true;
++  }, []);
++  const letGo = useCallback(() => {
++    clearTimeout(later.current);
++    later.current = setTimeout(() => {
++      hand.current = false;
++      followRef.current();
++    }, BACK);
++  }, []);
++  useEffect(() => {
++    if (!full) free();
++  }, [full, free]);
++  useEffect(() => free, [free]);
++  const least = centre(0);
++  const most = sheet ? centre(sheet.length - 1) : 0;
++  const told = useSharedValue(0); // the height the lines round the middle were last chosen for
++  const read = usePanGesture({
++    enabled: full,
++    activeOffsetY: [-6, 6],
++    onActivate: () => {
++      'worklet';
++      cancelAnimation(scroll);
++      start.value = scroll.value;
++      scheduleOnRN(grab);
++    },
++    onUpdate: (e) => {
++      'worklet';
++      const y = Math.min(most + 40, Math.max(least - 40, start.value - e.translationY));
++      if (Math.abs(y - told.value) > 40) {
++        told.value = y;
++        scheduleOnRN(look, y);
++      }
++      scroll.value = y;
++    },
++    onDeactivate: (e) => {
++      'worklet';
++      const to = Math.min(most, Math.max(least, scroll.value - e.velocityY * 0.18));
++      scroll.value = withTiming(to, { duration: 420, easing: SLIDE.easing });
++      told.value = to;
++      scheduleOnRN(look, to);
++      scheduleOnRN(letGo);
++    },
++  });
++  const onWords = (e: GestureResponderEvent) => {
++    const p = toPage(L.b, e.nativeEvent.pageX, e.nativeEvent.pageY);
++    const i = nearest(p.y - L.words.top - L.words.h / 2 + scroll.value);
++    const time = lines[i]?.t;
++    if (time == null) return;
++    hapticTick();
++    free();
++    seekTo(time);
++  };
++
++  // ---- what stands on the wall besides the covers
++  const buttons = useMemo<Btn[]>(() => {
++    const p = at.pill, d = p.w * 0.31;
++    const put = (key: string, [x, y]: readonly number[], glyph: Btn['glyph'], size: number, dim = 1, disk?: number, slot = -1, on = false): Btn => ({ key, x, y, glyph, size, dim, disk, ...(at.tall && slot >= 0 ? { tile: [at.tile, at.tall[slot]] as [number, number], on } : null) });
++    const big = Math.round((at.tall ? 25 : 30) * Math.min(1, k)), small = Math.round((at.tall ? 22 : 24) * Math.min(1, k));
++    return [
++      put('close', at.close, 'chevron-down', 24, 1, 44),
++      put('more', at.more, 'ellipsis-horizontal', 22, 1, 44),
++      put('like', at.like, isLiked ? 'heart' : 'heart-outline', 23, 1, 44),
++      put('shuffle', at.side.shuffle, 'shuffle', small, shuffle || at.tall ? 1 : 0.5, undefined, 0, shuffle),
++      put('prev', at.side.prev, PREV, big, 1, undefined, 1),
++      put('next', at.side.next, NEXT, big, 1, undefined, 3),
++      put('repeat', at.side.repeat, repeat === 'one' ? [...ops.repeat, { d: 'M10.8 10.6L12.4 9.4V14.8', stroke: 1.7 }] : ops.repeat, small, repeat === 'off' && !at.tall ? 0.5 : 1, undefined, 4, repeat !== 'off'),
++      put('lyrics', [p.x - d, p.y], ops.lyrics, 24, noWords ? 0.3 : full ? 1 : 0.72),
++      put('sound', [p.x, p.y], fxOn ? 'headset' : 'headset-outline', 23, fxOn ? 1 : 0.72),
++      put('queue', [p.x + d, p.y], ops.queue, 24, 0.72),
++    ];
++  }, [at, k, isLiked, shuffle, repeat, ops, noWords, full, fxOn]);
++  const act: Record<string, { label: string; on: () => void; selected?: boolean }> = {
++    close: { label: t('common.close'), on: onClose },
++    more: { label: t('home.more'), on: () => !none && songMenu(track, [sleep.menuEntry()]) },
++    like: { label: 'Like', on: () => !none && toggleLike(track.id), selected: isLiked },
++    shuffle: { label: 'Shuffle', on: toggleShuffle, selected: shuffle },
++    prev: { label: t('halo.prev'), on: prev },
++    play: { label: t(isPlaying ? 'halo.pause' : 'halo.play'), on: togglePlay },
++    next: { label: t('halo.next'), on: next },
++    repeat: { label: repeat === 'one' ? 'Repeat one' : 'Repeat', on: cycleRepeat, selected: repeat !== 'off' },
++    lyrics: { label: t(full ? 'player.coverBack' : 'player.openLyrics'), on: () => !gone && open(!full), selected: full },
++    sound: { label: t('fx.title'), on: pickFx, selected: fxOn },
++    queue: { label: t('queue.title'), on: () => setQueueOpen(true) },
++  };
++  const hit = (key: string, x: number, y: number, w: number, h = w) => {
++    const c = toScreen(L.b, x, y), a = act[key];
++    return (
++      <CloseZone key={key}>
++        <View collapsable={false} style={{ position: 'absolute', left: c.x - w / 2, top: c.y - h / 2, width: w, height: h }}>
++          <Pressable
++            accessibilityRole="button"
++            accessibilityLabel={a.label}
++            accessibilityState={a.selected == null ? undefined : { selected: a.selected }}
++            onPressIn={() => (presses[key].value = withTiming(1, { duration: 90 }))}
++            onPressOut={() => (presses[key].value = withTiming(0, { duration: 180 }))}
++            onPress={() => {
++              hapticTick();
++              a.on();
++            }}
++            style={StyleSheet.absoluteFill}
++          />
++        </View>
++      </CloseZone>
++    );
++  };
++  const play = useMemo(() => ({ ...at.play, playing: isPlaying, loading, shapes: SHAPES }), [at, isPlaying, loading]);
++  const times = useMemo(() => ({ now, end, at: timeAt }), [now, end, timeAt]);
++  const wallTop = toScreen(L.b, 0, L.cy - L.ch / 2).y;
++  const wallH = toScreen(L.b, 0, L.cy + L.ch / 2).y - wallTop;
++  const p0 = toScreen(L.b, x0, L.line[2]), p1 = toScreen(L.b, x1, L.line[2]);
++  const lineTop = Math.min(p0.y, p1.y, toScreen(L.b, (x0 + x1) / 2, L.line[2]).y) - 18;
++  const lineEnd = Math.max(p0.y, p1.y) + 20;
++  const small = toScreen(L.b, L.cx, L.up.y);
++  const spin = toScreen(L.b, at.play.x, at.play.y);
++  const wordsTop = toScreen(L.b, L.words.x, L.words.top).y;
++  const wordsH = toScreen(L.b, L.words.x, L.words.top + L.words.h).y - wordsTop;
++  const step = (d: number) => canSeek && seekTo(Math.min(duration, Math.max(0, playClock.t + d)));
++
++  return (
++    <View style={{ flex: 1, backgroundColor: '#101218', overflow: 'hidden' }}>
++      {active ? <StatusBar barStyle="light-content" /> : null}
++      {face && fonts !== null ? (
++        <>
++          <Clock duration={duration} frac={frac} now={now} fonts={fonts} busy={busy} />
++          <CurveStage
++            L={L} width={W} height={H} face={face} fonts={fonts} queue={queue} index={index} idle={idle} pos={pos} lp={lp} frac={frac} held={held} scroll={scroll}
++            times={times} buttons={buttons} pill={at.pill} presses={presses} play={play} rows={rows} cur={cur} synced={synced}
++          />
++        </>
++      ) : null}
++      {/* pull down to close: this zone lies under everything, and the wall and the buttons have zones of their own */}
++      <CloseZone>
++        <View collapsable={false} style={StyleSheet.absoluteFill} />
++      </CloseZone>
++      <CloseZone>
++        <View collapsable={false} pointerEvents={full ? 'none' : 'auto'} style={{ position: 'absolute', left: 0, right: 0, top: wallTop, height: wallH }}>
++          <GestureDetector gesture={slide}>
++            <View collapsable={false} style={StyleSheet.absoluteFill}>
++              <Pressable
++                accessibilityRole="adjustable"
++                accessibilityLabel={`${title}, ${artist}`}
++                accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
++                onAccessibilityAction={(e) => (e.nativeEvent.actionName === 'increment' ? next() : prev())}
++                onPress={onWall}
++                style={StyleSheet.absoluteFill}
++              />
++            </View>
++          </GestureDetector>
++        </View>
++      </CloseZone>
++      {full ? (
++        <CloseZone>
++          <View collapsable={false} style={{ position: 'absolute', left: small.x - (L.cw * L.up.k) / 2, width: L.cw * L.up.k, top: small.y - (L.ch * L.up.k) / 2, height: L.ch * L.up.k }}>
++            <Pressable accessibilityRole="button" accessibilityLabel={t('player.coverBack')} onPress={() => open(false)} style={StyleSheet.absoluteFill} />
++          </View>
++        </CloseZone>
++      ) : null}
++      {full ? (
++        <GestureDetector gesture={read}>
++          <View collapsable={false} style={{ position: 'absolute', left: L.words.x - L.words.w / 2, width: L.words.w, top: wordsTop, height: wordsH }}>
++            <Pressable accessibilityLabel={lines[cur]?.text || title} onPress={onWords} style={StyleSheet.absoluteFill} />
++          </View>
++        </GestureDetector>
++      ) : null}
++      <GestureDetector gesture={seek}>
++        <View collapsable={false} style={{ position: 'absolute', left: p0.x - 14, width: p1.x - p0.x + 28, top: lineTop, height: lineEnd - lineTop }}>
++          <Pressable
++            accessibilityRole="adjustable"
++            accessibilityLabel={t('player.seek')}
++            accessibilityValue={{ text: `${fmt(playClock.t)} / ${fmt(duration)}` }}
++            accessibilityActions={[{ name: 'increment' }, { name: 'decrement' }]}
++            onAccessibilityAction={(e) => step(e.nativeEvent.actionName === 'increment' ? 10 : -10)}
++            onPress={(e) => {
++              if (!canSeek) return;
++              const f = Math.min(1, Math.max(0, (toPage(L.b, e.nativeEvent.pageX, H / 2).x - x0) / (x1 - x0)));
++              hapticTick();
++              busy.value = 1;
++              frac.value = withTiming(f, { duration: 160 });
++              commit(f);
++            }}
++            style={StyleSheet.absoluteFill}
++          />
++        </View>
++      </GestureDetector>
++      {buttons.map((v) => hit(v.key, v.x, v.y, 48))}
++      {hit('play', at.play.x, at.play.y, Math.max(56, at.play.size + 18))}
++      {loading ? (
++        <View pointerEvents="none" style={{ position: 'absolute', left: spin.x - 20, top: spin.y - 20, width: 40, height: 40, alignItems: 'center', justifyContent: 'center' }}>
++          <ActivityIndicator color="#FFFFFF" />
++        </View>
++      ) : null}
++      <QueueSheet visible={queueOpen} onClose={() => setQueueOpen(false)} />
++    </View>
++  );
++}
+diff --git a/src/screens/NowPlayingScreen.tsx b/src/screens/NowPlayingScreen.tsx
+index f63b6e68..43095ea7 100644
+--- a/src/screens/NowPlayingScreen.tsx
++++ b/src/screens/NowPlayingScreen.tsx
+@@ -44,6 +44,7 @@ import { BeachNowPlaying } from './BeachPlayer';
+ import { FrameNowPlaying } from './FramePlayer';
+ import { MinimalNowPlaying } from './MinimalPlayer';
+ import { CodeNowPlaying } from './CodePlayer';
++import { CurveNowPlaying } from './CurvePlayer';
+ import { FireplaceNowPlaying } from './FireplacePlayer';
+ import { LOOK_NAME, PLAYER_LOOKS, lookOf, turns } from '../player/looks';
+ import { keepUpright, letTurn } from '../nav/upright';
+@@ -183,6 +184,9 @@ function RepeatIcon({ mode, color: forced }: { mode: 'off' | 'all' | 'one'; colo
+   );
+ }
+ 
++// the same drawings for the curved player, which bends them itself
++const CURVE_OPS = { lyrics: LYRICS_OPS, queue: QUEUE_OPS, repeat: REPEAT_OPS };
++
+ // Chuyển bài: ảnh bìa và tên bài trượt vào từ phía bài mới (bấm tới / tự sang bài: từ phải; bấm lùi: từ trái),
+ // mờ dần lên và về đúng cỡ (êm, không nảy)
+ let swapDir = 1;
+@@ -294,7 +298,7 @@ const PICK_SPRING = { duration: 420, dampingRatio: 0.86 };
+ // next card), so two looks side by side each get their own ink.
+ function setInk(theme: PlayerTheme & { colors: { glassTint: string } }, look: Look, tint: ReturnType<typeof useCoverTint>) {
+   // vinyl and beach are always dark scenes with white ink, whatever the style
+-  const scene = look === 'vinyl' || look === 'beach' || look === 'fireplace' || look === 'frame' || look === 'minimal' || look === 'code';
++  const scene = look === 'vinyl' || look === 'beach' || look === 'fireplace' || look === 'frame' || look === 'minimal' || look === 'code' || look === 'curve';
+   const th = { ...theme, player: { ...theme.player, look: scene ? 'vinyl' : look } };
+   POP = theme.style === 'pop' && !scene;
+   POP_DARK = POP && (tint ? tint.pop.dark : theme.colors.glassTint === 'dark');
+@@ -336,6 +340,8 @@ const LookBody = React.memo(function LookBody({ look, onClose }: { look: Look; o
+           />
+         ) : look === 'code' ? (
+           <CodeNowPlaying onClose={onClose} />
++        ) : look === 'curve' ? (
++          <CurveNowPlaying onClose={onClose} ops={CURVE_OPS} />
+         ) : look === 'beach' ? (
+           <BeachNowPlaying onClose={onClose} queueIcon={(c) => <QueueIcon color={c} />} shuffleIcon={(c) => <Ionicons name="shuffle" size={ICON} color={c} />} repeatIcon={(mode, c) => <RepeatIcon mode={mode} color={c} />} />
+         ) : look === 'halo' ? (
+diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx
+index fc21f37b..c0e81ce5 100644
+--- a/src/theme/ThemeProvider.tsx
++++ b/src/theme/ThemeProvider.tsx
+@@ -122,7 +122,7 @@ function migrate(saved: unknown): unknown {
+   return anchor ? { ...saved, miniPlayer: { ...mp, anchor } } : saved;
+ }
+ 
+-const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code'];
++const LOOKS: readonly PlayerLook[] = ['classic', 'vinyl', 'halo', 'beach', 'fireplace', 'frame', 'minimal', 'code', 'curve'];
+ const isLook = (v: unknown): v is PlayerLook => LOOKS.includes(v as PlayerLook);
+ 
+ // Cartoon is the Christmas style: putting it on opens the songs in the fireplace room (Lab, upright). Taking it off gives
+diff --git a/src/theme/types.ts b/src/theme/types.ts
+index beed88bc..a3bbdfa5 100644
+--- a/src/theme/types.ts
++++ b/src/theme/types.ts
+@@ -25,7 +25,7 @@ export type Side = 'left' | 'right';
+ // 'space' (test, 12/12): words hanging in a starry sky with a travelling camera; only the Halo player draws it for now
+ export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space';
+ // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
+-export type PlayerLook = 'classic' | 'vinyl' | 'halo' | 'beach' | 'fireplace' | 'frame' | 'minimal' | 'code'; // code: the song as a file in a code editor, its lyrics typed on a curved television (CodePlayer, Lab) // minimal: black, white and one grey, the cover too (MinimalPlayer, Lab) // frame: the cover in a square time line, its colours as the background, lyrics between volume and buttons (FramePlayer, Lab) // fireplace: the Cartoon style's Christmas room (FireplacePlayer, Lab) // beach: the cover as sand, a live sea, the lyric afloat (BeachPlayer, Lab)
++export type PlayerLook = 'classic' | 'vinyl' | 'halo' | 'beach' | 'fireplace' | 'frame' | 'minimal' | 'code' | 'curve'; // curve: a wall of covers bent inwards like a curved monitor, light from the covers' edges (CurvePlayer, Lab) // code: the song as a file in a code editor, its lyrics typed on a curved television (CodePlayer, Lab) // minimal: black, white and one grey, the cover too (MinimalPlayer, Lab) // frame: the cover in a square time line, its colours as the background, lyrics between volume and buttons (FramePlayer, Lab) // fireplace: the Cartoon style's Christmas room (FireplacePlayer, Lab) // beach: the cover as sand, a live sea, the lyric afloat (BeachPlayer, Lab)
+ // // halo: small cover with the time as a ring around it (HaloPlayer)
+ // What the Halo player lies on: the cover's colours, the Dot / Material / Pop looks, or plain black / white
+ export type HaloBg = 'album' | 'dot' | 'material' | 'pop' | 'black' | 'white';
