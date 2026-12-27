@@ -232,8 +232,8 @@ fun openCountries() = Popup.open { close ->
     val shown = remember(find) { all.filter { find.isBlank() || it.second.contains(find.trim(), true) || it.first.equals(find.trim(), true) } }
     Column(Modifier.padding(horizontal = 16.dp)) {
         Title(say("Bạn nghe nhạc ở đâu?", "Where are you listening?"))
-        Words(say("Dùng cho bảng xếp hạng và playlist gợi ý.", "Used for the charts and suggested playlists."), 14.sp, Modifier.padding(top = 4.dp, bottom = 12.dp), color = c.soft)
-        FindField(find, say("Tìm quốc gia", "Search a country"), { find = it }, Modifier.fillMaxWidth())
+        Words(say("Dùng cho bảng xếp hạng và playlist gợi ý.", "Used for the charts and suggested playlists."), 14.sp, Modifier.fillMaxWidth().padding(bottom = 12.dp), color = c.soft, align = TextAlign.Center)
+        FindField(find, say("Tìm quốc gia", "Search a country"), { find = it }, Modifier.fillMaxWidth(), c.wait)
         LazyColumn(Modifier.padding(top = 6.dp, bottom = 10.dp).height(360.dp)) {
             items(shown, { it.first }) { (code, name) ->
                 Row(Modifier.fillMaxWidth().height(48.dp).tap(null, 0.98f) { Kept.chooseCountry(code); close() }, verticalAlignment = Alignment.CenterVertically) {

@@ -93,10 +93,10 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
 
 /** A field to search in a page. */
 @Composable
-fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Modifier = Modifier, end: @Composable () -> Unit = {}) {
+fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Modifier = Modifier, back: Color = LocalColors.current.card, end: @Composable () -> Unit = {}) {
     val c = LocalColors.current
     val focus = LocalFocusManager.current
-    Row(modifier.height(40.dp).background(c.card, CircleShape).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+    Row(modifier.height(40.dp).background(back, CircleShape).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
         Icon(Glyphs.find, 17.dp, c.soft)
         BasicTextField(
             text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp), singleLine = true, cursorBrush = SolidColor(c.accent),
