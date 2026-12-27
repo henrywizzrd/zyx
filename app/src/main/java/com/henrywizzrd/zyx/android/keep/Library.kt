@@ -124,7 +124,7 @@ object Library {
     fun order(id: String, places: List<Int>) = change(id, "order") {
         // out of the way first: a place can be taken only once
         db.execSQL("UPDATE playlist_tracks SET position = position + 1000000 WHERE playlist_id = ?", arrayOf(id))
-        places.forEachIndexed { i, was -> db.execSQL("UPDATE playlist_tracks SET position = ? WHERE playlist_id = ? AND position = ?", arrayOf(i, id, was + 1_000_000)) }
+        places.forEachIndexed { i, was -> db.execSQL("UPDATE playlist_tracks SET position = ? WHERE playlist_id = ? AND position = ?", arrayOf<Any>(i, id, was + 1_000_000)) }
     }
 
     suspend fun entries(id: String): List<Entry> = read(emptyList()) {
@@ -168,7 +168,7 @@ object Library {
 
     /** How far the last play of a song got. */
     fun listened(id: String, seconds: Long) = act("listened") {
-        db.execSQL("UPDATE play_history SET secs = ? WHERE id = (SELECT id FROM play_history WHERE track_id = ? ORDER BY played_at DESC LIMIT 1)", arrayOf(seconds, id))
+        db.execSQL("UPDATE play_history SET secs = ? WHERE id = (SELECT id FROM play_history WHERE track_id = ? ORDER BY played_at DESC LIMIT 1)", arrayOf<Any>(seconds, id))
     }
 
     // ---- what was playing
