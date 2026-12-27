@@ -44,7 +44,7 @@ object Update {
 
     /** True when the question was answered. */
     suspend fun look(now: Boolean = false): Boolean {
-        if (!now && System.currentTimeMillis() - asked < 6 * 3_600_000L) return true
+        if (!now && System.currentTimeMillis() - asked < 30 * 60_000L) return true
         asked = System.currentTimeMillis()
         return try {
             fresh = withContext(Dispatchers.IO) { ask() }
@@ -98,7 +98,7 @@ object Update {
     /** Fetches the new build into the cache; true once it lies there whole. */
     suspend fun fetch(context: Context): Boolean = one.withLock {
         val to = fresh ?: return false
-        if (ready != null) return true
+        if (ready?.name == "update-${to.name}.apk") return true
         stage = Stage.Fetching
         try {
             ready = withContext(Dispatchers.IO) {

@@ -61,7 +61,7 @@ fun Main() {
                     say("Để sau", "Later"), say("Bật quyền", "Turn on"), false,
                 ) { Update.askLeave(context) }
             }
-            delay(6 * 3_600_000L)
+            delay(31 * 60_000L)
         }
     }
     LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
