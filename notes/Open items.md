@@ -1,7 +1,9 @@
 # Open items
 
 - Widgets (`a871e016`): owner's test. First question: do they show the song on an iPhone app signed with ESign or SideStore (app group)? Then Alex and Recently played. To watch: Android's streak only changes while ZYX runs.
-- Epic: owner's verdict on the phone (iPhone and A51: does it stutter, is it wide enough). His second trial clip, with the singer really taken out, sounds fuller; that needs a light separation model on the phone with a clear licence, a native library and a new build. Undecided.
+- Epic on the phone (2026-12-27): the owner likes Grand hall; Cinema is not distinct enough, wants the words to ring on. Local, not pushed: `src/player/epicChain.ts` has a row of falling echoes for Cinema (two strengths in his clip). Also asked: hide the "1x" beside the mode's name at normal speed (not coded).
+- Lofi (2026-12-27, his idea, trial clip only): `src/player/lofiChain.ts`, not hooked in and not pushed. Tape and Vinyl. The wow turns `delayTime` with an oscillator: check on a phone that this does not crackle.
+- Curved gallery player (2026-12-27, after a picture he sent): he took layout A and wanted it more curved, with title, time line and buttons on the same curve. Mock with two strengths, no choice yet. Mock code: `setmock/curve.py` in the workspace.
 - The Code map now moves during a scroll on Android: watch the A51 and S21 FE.
 - Swipe Feed and the audio engine fix (`629e28ad`): owner's test. To watch: how fast a card starts to sound, whether the dock's music always comes back, dragging on the A51.
 - Theme Code and Voice (`a7d71427`, `dc82c2f8`): owner's test of the map fix, of Voice by ear, of the iPhone locked for 10 minutes with Voice on, and of the A51 and S21 FE.
