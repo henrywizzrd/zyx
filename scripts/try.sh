@@ -47,10 +47,12 @@ adb shell input keyevent 4; sleep 3; at 17 94; sleep 3; shot dark_home; at 65 8;
 # downloads, playlists, offline, and the queue after the app was ended
 adb shell cmd uimode night no; sleep 4
 at 87 94; sleep 4; at 90 27; sleep 3; shot song_menu; at 50 85; sleep 12; shot downloaded
-at 41 94; sleep 3; at 90 13; sleep 4; shot new_playlist; adb shell input keyevent 66; sleep 4; shot empty_playlist
-adb shell input keyevent 4; sleep 2; at 87 94; sleep 3; at 90 27; sleep 3; at 50 79; sleep 3; shot add_to; at 50 91; sleep 3
-at 41 94; sleep 3; shot library2; at 25 55; sleep 4; shot playlist
-adb shell cmd connectivity airplane-mode enable; sleep 5; shot offline; at 25 58; sleep 6; shot offline_playing
+at 41 94; sleep 3; at 90 13; sleep 4; shot new_playlist; at 72 59; sleep 4; shot empty_playlist
+at 6 9; sleep 3; at 87 94; sleep 3; at 90 27; sleep 3; at 50 79; sleep 3; shot add_to; at 50 91; sleep 3
+at 90 35; sleep 3; at 50 79; sleep 3; at 50 91; sleep 3
+at 41 94; sleep 3; shot library2; adb shell input draganddrop $((W / 4)) $((H * 30 / 100)) $((W * 3 / 4)) $((H * 31 / 100)) 1500; sleep 3; shot moved; at 25 55; sleep 4; shot playlist
+adb shell input draganddrop $((W / 2)) $((H * 66 / 100)) $((W / 2)) $((H * 76 / 100)) 1500; sleep 3; shot songs_moved
+adb shell cmd connectivity airplane-mode enable; sleep 5; shot offline; at 25 51; sleep 6; shot offline_playing
 adb shell cmd connectivity airplane-mode disable; sleep 5
 adb shell input keyevent 3; sleep 3; adb shell am kill $PKG; adb shell am force-stop $PKG; sleep 2
 adb shell am start -n $PKG/.MainActivity; sleep 12; shot again

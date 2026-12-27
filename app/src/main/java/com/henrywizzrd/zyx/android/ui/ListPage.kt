@@ -145,7 +145,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
         LazyVerticalGrid(GridCells.Fixed(1), Modifier.fillMaxSize().nestedScroll(DockState.watch), grid, PaddingValues(16.dp, 0.dp, 16.dp, dockSpace())) {
             item("head", contentType = "head") {
                 Column(Modifier.padding(top = top + 64.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Box(Modifier.shadow(18.dp, RoundedCornerShape(14.dp))) { ListCover(thumb, place.kind, side, 14.dp) }
+                    Box(Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { ListCover(thumb, place.kind, side, 14.dp) }
                     Words(title, 28.sp, Modifier.padding(top = 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
                     list?.description?.let { Words(it, 14.sp, Modifier.padding(top = 8.dp, start = 12.dp, end = 12.dp), color = c.soft, lines = 3, align = TextAlign.Center) }
                     Row(Modifier.padding(top = 20.dp), Arrangement.spacedBy(8.dp)) {
