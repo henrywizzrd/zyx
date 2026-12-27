@@ -133,6 +133,7 @@ object Import {
                 launch { // all on the main thread: the counters need no lock, the work is the engine's
                     while (next < wanted.size) {
                         val i = next++
+                        val t0 = System.currentTimeMillis()
                         got[i] = try {
                             Engine.call("importMatch", from, wanted[i].want()).takeIf { it != "null" }?.let { songOf(JSONObject(it)) }
                         } catch (e: CancellationException) {
@@ -141,6 +142,8 @@ object Import {
                             null
                         }
                         done++
+                        // about three songs a second: at ten a second YouTube refused every search after the 50th (27/12)
+                        kotlinx.coroutines.delay((1000 - (System.currentTimeMillis() - t0)).coerceAtLeast(0))
                         step = Step.Matching(from, name, cover, wanted.size, done)
                     }
                 }

@@ -146,7 +146,7 @@ export async function searchSongs(query: string, log?: Log): Promise<Song[]> {
     songs.push({
       id: it.id,
       title: it.title ?? '—',
-      artist: it.artists?.map((a) => a.name).join(', ') ?? it.author?.name ?? '',
+      artist: artistsOf(it) || plainArtist(it),
       album: it.album?.name,
       duration: it.duration?.seconds,
       thumb: it.thumbnails?.[it.thumbnails.length - 1]?.url,

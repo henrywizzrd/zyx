@@ -249,7 +249,7 @@ private fun ArtistCard(f: Favourite) {
     Column(Modifier.width(112.dp).tap(f.name, 0.96f) { openArtist(context, f.name) }, horizontalAlignment = Alignment.CenterHorizontally) {
         Cover(Artists.picture(f.name) ?: f.seed.thumb, 112.dp, 56.dp)
         Words(f.name, 14.sp, Modifier.padding(top = 8.dp), weight = FontWeight.SemiBold)
-        Words(say("${f.plays} lượt nghe", "${f.plays} plays"), 12.5.sp, color = c.soft)
+        Words(say("${f.plays} lượt nghe", if (f.plays == 1) "1 play" else "${f.plays} plays"), 12.5.sp, color = c.soft)
     }
 }
 

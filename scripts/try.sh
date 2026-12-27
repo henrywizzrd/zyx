@@ -45,14 +45,15 @@ back() { adb shell input keyevent 4; sleep 3; }
 link() { adb shell am start -a android.intent.action.VIEW -d "$1" $PKG > /dev/null; sleep ${2:-12}; }
 on Account; shot account; on "Sign in"; on "Username or email"; adb shell input text nobody_here_zz; on Password; adb shell input text wrongpass1; adb shell input keyevent 66; sleep 8; shot signin_wrong
 back; swipe 30 80; on "Create a ZYX account"; shot create; back; back; shot after_signin
-on Account; on "Listening streak"; shot streak; back; on Country; sleep 2; shot countries; back; on Import; shot import; on "Playlist or album link"
-adb shell input text "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M"; back; on "Import playlist"; sleep 15; shot importing; sleep 60; shot imported; on "Open playlist"; shot imported_list; back; back
+on Account; on "Listening streak"; shot streak; back; on Country; sleep 2; shot countries; back; back
 on Search; on "What do you want to listen to?"; adb shell input text "coldplay"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85; swipe 30 85
-on Artists; sleep 8; shot artists; on Coldplay last; sleep 10; shot artist; on Follow; swipe 75 30; swipe 75 30; shot artist2; back
+on Artists; sleep 8; shot artists; at 40 36; sleep 1; sleep 10; shot artist; on Follow; swipe 75 30; swipe 75 30; shot artist2; back
 link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on "Keep in Library"; shot playlist_yt; on Play; sleep 4; back
 on Library; shot library; on Home; sleep 6; shot home_after; swipe 75 30; shot home2; swipe 75 30; shot home3
-on Search; on "For you"; sleep 12; shot for_you; on Home
-adb shell cmd uimode night yes; sleep 5; on Account; shot dark_account; back
+on Search; on Clear; on "For you"; sleep 12; shot for_you; on Home
+swipe 30 85; swipe 30 85; swipe 30 85; adb shell cmd uimode night yes; sleep 5; on Account; shot dark_account
+on Import; shot import; on "Playlist or album link"
+adb shell input text "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M"; back; on "Import playlist"; sleep 15; shot importing; sleep 60; shot imported; on "Open playlist"; shot imported_list; back; back
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16

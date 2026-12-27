@@ -95,7 +95,8 @@ object Artists {
             return (o.getString("id") to if (o.isNull("thumb")) null else o.getString("thumb")).also { known[key] = it }
         }
         // small channels are often missing from the artists alone but stand in the general search
-        val a = Engine.search(name, "artist").artists.firstOrNull() ?: Engine.search(name, "all").artists.firstOrNull() ?: return null
+        val a = Engine.search(name, "artist").artists.firstOrNull() ?: Engine.search(name, "all").artists.firstOrNull()
+            ?: name.substringBefore(" & ").takeIf { it != name }?.let { Engine.search(it, "artist").artists.firstOrNull() } ?: return null
         Library.remember("artist:$key", JSONObject().put("id", a.id).put("thumb", a.thumb ?: JSONObject.NULL).toString())
         return (a.id to a.thumb).also { known[key] = it }
     }
