@@ -136,6 +136,7 @@ fun openSongMenu(song: Song, onRemove: (() -> Unit)? = null) = Popup.open { clos
             }
         }
         if (onRemove != null) Act(Glyphs.minus, say("Xoá khỏi playlist", "Remove from playlist")) { onRemove(); close() }
+        if (song.artist.isNotBlank()) Act(Glyphs.person, say("Tới trang nghệ sĩ", "Go to artist")) { openArtist(context.applicationContext, song.artist); close() }
         Act(Glyphs.share, say("Chia sẻ", "Share")) {
             val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "${song.title} · ${song.artist}\nhttps://music.youtube.com/watch?v=${song.id}")
             context.startActivity(Intent.createChooser(send, null))

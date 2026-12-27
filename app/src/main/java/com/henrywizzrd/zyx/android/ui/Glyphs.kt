@@ -90,6 +90,7 @@ object Glyphs {
     val bin = Glyph(1f, Mark(d("M4.5 7H19.5M9 7V4.5H15V7M6.5 7L7.4 19.5H16.6L17.5 7M10 10.5V16M14 10.5V16"), 1.8f, true))
     val note = Glyph(1f, Mark(d("M6 4H18V20H6ZM9 8.5H15M9 12H15M9 15.5H12.5"), 1.8f, true))
     val song = Glyph(1f, Mark(d("M9 17.5V6L19 4V15.5"), 2f, true), Mark(dot(6.6f, 17.5f, 2.6f)), Mark(dot(16.6f, 15.5f, 2.6f)))
+    val person = Glyph(1f, Mark(dot(12f, 8.4f, 4f)), Mark(d("M4.5 20.2C4.9 16.2 8 14.2 12 14.2C16 14.2 19.1 16.2 19.5 20.2Z")))
     val tick = Glyph(1f, Mark(d("M5 12.5L10 17.5L19.5 7"), 2.2f, true))
     val close = Glyph(1f, Mark(d("M6 6L18 18M18 6L6 18"), 2f, true))
 }

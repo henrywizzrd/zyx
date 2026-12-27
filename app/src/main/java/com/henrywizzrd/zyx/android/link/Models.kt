@@ -10,7 +10,24 @@ data class Song(val id: String, val title: String, val artist: String, val thumb
 }
 
 @Immutable
-data class Found(val songs: List<Song>, val videos: List<Song>)
+data class Found(val songs: List<Song>, val videos: List<Song>, val albums: List<Card> = emptyList(), val artists: List<Card> = emptyList(), val top: Card? = null)
+
+/** A picture that leads somewhere: [kind] is "song", "video", "album", "playlist" or "artist". */
+@Immutable
+data class Card(val kind: String, val id: String, val title: String, val sub: String, val thumb: String?, val song: Song? = null)
+
+@Immutable
+data class Row(val title: String, val cards: List<Card>)
+
+@Immutable
+data class Genre(val title: String, val params: String, val color: Long)
+
+/** A playlist or an album; [owner] has a page of its own when [ownerId] is known. */
+@Immutable
+data class Collected(val title: String, val sub: String, val thumb: String?, val songs: List<Song>, val owner: String? = null, val ownerId: String? = null)
+
+@Immutable
+data class Artist(val name: String, val thumb: String?, val songs: List<Song>, val rows: List<Row>)
 
 /** One line of a song; [at] in ms, null when the words have no times. */
 @Immutable
@@ -22,7 +39,7 @@ data class Lyrics(val timed: Boolean, val lines: List<Line>, val source: String?
 @Immutable
 data class Typing(val words: List<String>, val songs: List<Song>)
 
-private fun JSONObject.text(key: String): String? = if (isNull(key)) null else optString(key).ifEmpty { null }
+internal fun JSONObject.text(key: String): String? = if (isNull(key)) null else optString(key).ifEmpty { null }
 
 fun songOf(o: JSONObject): Song? {
     val id = o.text("id") ?: return null
@@ -38,3 +55,22 @@ fun songsOf(a: JSONArray?): List<Song> {
 /** The same picture at another size (YouTube Music writes the size into the address). */
 private val SIZE = Regex("=(w\\d+-h\\d+|s\\d+)")
 fun picture(url: String, px: Int): String = SIZE.replace(url, "=w$px-h$px")
+
+fun cardOf(o: JSONObject): Card? {
+    val id = o.text("id") ?: return null
+    return Card(o.text("kind") ?: return null, id, o.text("title") ?: "—", o.text("subtitle").orEmpty(), o.text("thumb"), o.optJSONObject("song")?.let(::songOf))
+}
+
+fun <T : Any> each(a: JSONArray?, read: (JSONObject) -> T?): List<T> = if (a == null) emptyList() else (0 until a.length()).mapNotNull { a.optJSONObject(it)?.let(read) }
+fun cardsOf(a: JSONArray?): List<Card> = each(a, ::cardOf).distinctBy { "${it.kind}:${it.id}" }
+fun rowsOf(a: JSONArray?): List<Row> = each(a) { o -> Row(o.text("title").orEmpty(), cardsOf(o.optJSONArray("cards"))).takeIf { it.cards.isNotEmpty() } }
+fun collectedOf(o: JSONObject): Collected {
+    val by = o.optJSONObject("owner")
+    return Collected(o.text("title").orEmpty(), o.text("subtitle").orEmpty(), o.text("thumb"), songsOf(o.optJSONArray("songs")), by?.text("name"), by?.text("id"))
+}
+fun artistOf(o: JSONObject) = Artist(o.text("name").orEmpty(), o.text("thumb"), songsOf(o.optJSONArray("songs")), rowsOf(o.optJSONArray("shelves")))
+fun genresOf(a: JSONArray): List<Genre> = each(a) { it.optJSONArray("items") }.flatMap { items ->
+    each(items) { g -> g.text("params")?.let { p -> Genre(g.text("title").orEmpty(), p, colorOf(g.text("color"))) } }
+}.distinctBy { it.params }
+
+fun colorOf(hex: String?, or: Long = 0xFF5B3CC4): Long = hex?.removePrefix("#")?.take(6)?.takeIf { it.length == 6 }?.toLongOrNull(16)?.or(0xFF000000) ?: or

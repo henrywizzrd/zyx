@@ -25,6 +25,22 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- the browser coming back after "Continue with Google" -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="zyx-android" android:host="auth-callback" />
+            </intent-filter>
+            <!-- playlists people share; never "auth-callback", which belongs to the other ZYX apps -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="zyx" />
+                <data android:host="s" />
+                <data android:host="yt" />
+            </intent-filter>
         </activity>
         <service
             android:name=".play.PlaybackService"

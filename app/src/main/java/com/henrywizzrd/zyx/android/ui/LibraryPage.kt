@@ -60,18 +60,21 @@ private val gridState = LazyGridState()
 
 val LIKED = Color(0xFF5B3CC4)
 val ONPHONE = Color(0xFF1F7A5C)
+val HEARD = Color(0xFF2F5FA8)
 
 /** The cover of a list; Liked Songs and Downloaded have a colour and a sign of their own. */
 @Composable
 fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
-    if (kind == "local" && thumb != null) return Cover(thumb, size, round)
+    if (kind == "artist") return Cover(thumb, size, size / 2)
+    if (thumb != null && (kind == "local" || kind == "playlist" || kind == "album")) return Cover(thumb, size, round)
     val c = LocalColors.current
     val (back, sign) = when (kind) {
         "liked" -> LIKED to Glyphs.heartFull
         "downloads" -> ONPHONE to Glyphs.arrow
+        "history" -> HEARD to Glyphs.song
         else -> c.wait to Glyphs.song
     }
-    Box(Modifier.size(size).background(back, RoundedCornerShape(round)), Alignment.Center) { Icon(sign, (size * 0.38f), if (kind == "local") c.soft else Color(0xD9FFFFFF)) }
+    Box(Modifier.size(size).background(back, RoundedCornerShape(round)), Alignment.Center) { Icon(sign, (size * 0.38f), if (back == c.wait) c.soft else Color(0xD9FFFFFF)) }
 }
 
 /** A field to search in a page. */
@@ -108,6 +111,7 @@ fun LibraryPage() {
         add(Shelved("liked", "liked", say("Bài hát đã thích", "Liked Songs"), songCount(Library.liked.size), null))
         if (Library.downloaded.isNotEmpty()) add(Shelved("downloads", "downloads", say("Nhạc đã tải", "Downloaded"), songCount(Library.downloaded.size), null))
         Library.playlists.forEach { add(Shelved("local:${it.id}", "local", it.title, songCount(it.count), it.thumb)) }
+        Library.saved.forEach { add(Shelved("${it.kind}:${it.id}", it.kind, it.title, it.sub.ifEmpty { if (it.kind == "artist") say("Nghệ sĩ", "Artist") else "" }, it.thumb)) }
     }
     val real = remember(all, Kept.order, Kept.byName, find, only, filled) {
         // the listener's own order; what is not in it yet stands first
@@ -141,7 +145,7 @@ fun LibraryPage() {
         ) {
             item("head", { GridItemSpan(maxLineSpan) }, "head") {
                 Column {
-                    Words(nameOf(Tab.Library), 30.sp, weight = FontWeight.ExtraBold)
+                    TabHead(nameOf(Tab.Library))
                     if (!Net.online) Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 4.dp), color = c.soft, lines = 2)
                     Row(Modifier.padding(top = 14.dp, bottom = if (layout == "list") 6.dp else 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         FindField(find, nameOf(Tab.Search), { find = it }, Modifier.weight(1f)) {
@@ -154,7 +158,7 @@ fun LibraryPage() {
             if (shown.isEmpty()) item("none", { GridItemSpan(maxLineSpan) }, "none") { Note(if (find.isNotBlank()) say("Không có kết quả", "No results") else say("Chưa tải bài nào về máy", "Nothing is downloaded yet")) }
             items(shown, { it.key }, contentType = { layout }) { s ->
                 Box((if (order.held == s.key) Modifier else Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null)).carried(order, s.key)) {
-                    Shelf(s, layout, w, Modifier.tap(s.title, 0.97f) { Pages.open(if (s.kind == "local") Place("local", s.key.removePrefix("local:")) else Place(s.kind)) }.lifts(order, s.key, movable))
+                    Shelf(s, layout, w, Modifier.tap(s.title, 0.97f) { Pages.open(if (s.kind == "liked" || s.kind == "downloads") Place(s.kind) else Place(s.kind, s.key.substringAfter(':')).named(s.title, s.thumb)) }.lifts(order, s.key, movable))
                 }
             }
             if (find.isBlank() && !only) item(NEW, contentType = layout) {

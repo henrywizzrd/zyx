@@ -33,6 +33,22 @@ data class Playlist(val id: String, val title: String, val description: String?,
 @Immutable
 data class Entry(val song: Song, val position: Int, val added: Long)
 
+/** An artist followed, or an album or playlist of somebody else's kept in the Library. */
+@Immutable
+data class Saved(val kind: String, val id: String, val title: String, val sub: String, val thumb: String?)
+
+/** What came back from the account. */
+@Immutable
+data class Brought(val playlists: Int, val liked: Int, val plays: Int, val failed: Boolean = false)
+
+/** An artist and how often they were played lately; [seed] is their most played song. */
+@Immutable
+data class Favourite(val name: String, val plays: Int, val seed: Song)
+
+/** How often one artist was played on this phone, and their song played most. */
+@Immutable
+data class Listening(val plays: Int, val song: Song?, val songPlays: Int, val last: Long)
+
 /** What was playing when the app was last closed. */
 class LastQueue(val songs: List<Song>, val index: Int, val at: Long)
 
@@ -52,6 +68,13 @@ object Library {
     var playlists by mutableStateOf<List<Playlist>>(emptyList()); private set
     var downloaded by mutableStateOf<List<Song>>(emptyList()); private set
 
+    var saved by mutableStateOf<List<Saved>>(emptyList()); private set
+    var favourites by mutableStateOf<List<Favourite>>(emptyList()); private set
+
+    /** The days with music on them, as "2026-12-27", newest first; what play/Streak.kt counts. */
+    var days by mutableStateOf<List<String>>(emptyList()); private set
+    var missing by mutableStateOf<Map<String, Missing>>(emptyMap()); private set
+
     /** Goes up whenever the songs of a playlist change. */
     var turn by mutableIntStateOf(0); private set
 
@@ -61,8 +84,27 @@ object Library {
         readLiked()
         readPlaylists()
         readDownloaded()
+        readSaved()
+        missing = noted("missing")?.let(::missingOf).orEmpty()
+        readHeard()
+    }
+
+    private fun readHeard() {
         recent = rows("SELECT t.* FROM (SELECT track_id, MAX(played_at) AS at FROM play_history GROUP BY track_id ORDER BY at DESC LIMIT 100) h JOIN tracks t ON t.id = h.track_id ORDER BY h.at DESC") { song(it) }
         history = rows("SELECT t.*, h.played_at FROM play_history h JOIN tracks t ON t.id = h.track_id ORDER BY h.played_at DESC LIMIT 50") { Heard(song(it), it.getLong(it.getColumnIndexOrThrow("played_at"))) }
+        days = rows("SELECT DISTINCT date(played_at / 1000, 'unixepoch', 'localtime') AS day FROM play_history ORDER BY day DESC LIMIT 400") { it.getString(0) }
+        readFavourites()
+    }
+
+    private fun readFavourites() {
+        val since = "${System.currentTimeMillis() - 30L * 86_400_000}"
+        favourites = rows(
+            """SELECT t.artist AS artist_name, COUNT(*) AS plays, (SELECT h2.track_id FROM play_history h2 JOIN tracks t2 ON t2.id = h2.track_id
+               WHERE t2.artist = t.artist GROUP BY h2.track_id ORDER BY COUNT(*) DESC LIMIT 1) AS seed
+               FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND t.artist <> '' GROUP BY t.artist ORDER BY plays DESC LIMIT 8""", since,
+        ) { Triple(it.getString(0), it.getInt(1), it.getString(2)) }.mapNotNull { (name, plays, seed) ->
+            rows("SELECT * FROM tracks WHERE id = ?", seed) { song(it) }.firstOrNull()?.let { Favourite(name.substringBefore(',').trim(), plays, it) }
+        }.distinctBy { it.name.lowercase() }
     }
 
     // ---- liked songs
@@ -114,6 +156,7 @@ object Library {
             db.delete("playlist_tracks", "playlist_id = ?", arrayOf(id))
             db.delete("playlists", "id = ?", arrayOf(id))
         }
+        if (id in missing) noteMissing(id, Missing("", "", emptyList()))
         readPlaylists()
     }
 
@@ -139,6 +182,54 @@ object Library {
     /** The playlists with at least one song on the phone. */
     suspend fun withDownloads(): Set<String> = read(emptySet()) { rows("SELECT DISTINCT p.playlist_id FROM playlist_tracks p JOIN downloads d ON d.track_id = p.track_id") { it.getString(0) }.toSet() }
 
+    // ---- followed and kept
+
+    fun isSaved(kind: String, id: String) = saved.any { it.kind == kind && it.id == id }
+
+    fun keep(what: Saved, on: Boolean) {
+        saved = if (on) listOf(what) + saved.filter { it.kind != what.kind || it.id != what.id } else saved.filter { it.kind != what.kind || it.id != what.id }
+        act("keep") {
+            if (on) db.insertWithOnConflict("saved", null, values("kind" to what.kind, "id" to what.id, "title" to what.title, "subtitle" to what.sub, "thumb" to what.thumb, "saved_at" to System.currentTimeMillis()), SQLiteDatabase.CONFLICT_REPLACE)
+            else db.delete("saved", "kind = ? AND id = ?", arrayOf(what.kind, what.id))
+        }
+    }
+
+    /** A playlist made from another one, with its songs in the same order; says its id at once. */
+    fun copy(title: String, about: String?, cover: String?, songs: List<Song>): String {
+        val id = create(title)
+        change(id, "copy") {
+            if (about != null || cover != null) db.update("playlists", values("description" to about, "cover" to cover), "id = ?", arrayOf(id))
+            val now = System.currentTimeMillis()
+            songs.distinctBy { it.id }.forEach(::save)
+            songs.forEachIndexed { i, s -> db.insert("playlist_tracks", null, values("playlist_id" to id, "track_id" to s.id, "position" to i.toLong(), "added_at" to now)) }
+        }
+        return id
+    }
+
+    // ---- songs an import did not find (ZYX Lab: src/data/importMissing.ts)
+
+    fun keepMissing(list: String, what: Missing) = act("missing") { noteMissing(list, what) }
+    private fun noteMissing(list: String, what: Missing) {
+        missing = if (what.songs.isEmpty()) missing - list else missing + (list to what)
+        note("missing", JSONObject().apply { missing.forEach { (k, v) -> put(k, v.json()) } }.toString())
+    }
+
+    /** A song found by hand goes to the place it had in the original list. */
+    fun putFound(list: String, lost: Lost, song: Song) = change(list, "found") {
+        val was = missing[list] ?: return@change
+        val m = was.songs.firstOrNull { it.at == lost.at } ?: return@change
+        val now = rows("SELECT track_id, position FROM playlist_tracks WHERE playlist_id = ? ORDER BY position", list) { it.getString(0) to it.getLong(1) }
+        val at = placeFor(now.map { it.first }, m, was.songs)
+        save(song)
+        val position = now.getOrNull(at)?.second ?: ((now.lastOrNull()?.second ?: -1L) + 1)
+        db.execSQL("UPDATE playlist_tracks SET position = position + 1000000 WHERE playlist_id = ? AND position >= ?", arrayOf<Any>(list, position))
+        db.execSQL("UPDATE playlist_tracks SET position = position - 999999 WHERE playlist_id = ? AND position >= 1000000", arrayOf<Any>(list))
+        db.insert("playlist_tracks", null, values("playlist_id" to list, "track_id" to song.id, "position" to position, "added_at" to System.currentTimeMillis()))
+        noteMissing(list, was.copy(songs = afterFound(was.songs, m, song.id)))
+    }
+
+    fun leaveOut(list: String, lost: Lost) = act("leave out") { missing[list]?.let { was -> noteMissing(list, was.copy(songs = was.songs.filter { it.at != lost.at })) } }
+
     // ---- downloads (the files are play/Downloads.kt's)
 
     suspend fun files(): Map<String, String> = read(emptyMap()) { rows("SELECT track_id, file FROM downloads") { it.getString(0) to it.getString(1) }.toMap() }
@@ -160,10 +251,76 @@ object Library {
         val now = System.currentTimeMillis()
         recent = (listOf(song) + recent.filter { it.id != song.id }).take(100)
         history = (listOf(Heard(song, now)) + history).take(50)
+        val today = java.time.LocalDate.now().toString()
+        if (days.firstOrNull() != today) days = listOf(today) + days
         act("history") {
             save(song)
             db.insert("play_history", null, values("track_id" to song.id, "played_at" to now, "ctx_kind" to "search", "ctx_id" to song.id, "ctx_title" to song.title))
         }
+    }
+
+    suspend fun listening(artist: String): Listening = read(Listening(0, null, 0, 0L)) {
+        val plays = number("SELECT COUNT(*) FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE t.artist = ? OR t.artist LIKE ?", artist, "$artist,%")?.toInt() ?: 0
+        val best = rows("SELECT t.*, COUNT(*) AS n, MAX(h.played_at) AS last FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE t.artist = ? OR t.artist LIKE ? GROUP BY t.id ORDER BY n DESC, last DESC LIMIT 1", artist, "$artist,%") {
+            Triple(song(it), it.getInt(it.getColumnIndexOrThrow("n")), it.getLong(it.getColumnIndexOrThrow("last")))
+        }.firstOrNull()
+        Listening(plays, best?.first, best?.second ?: 0, best?.third ?: 0L)
+    }
+
+    fun recount() = act("favourites") { readFavourites() }
+
+    // ---- small things other parts keep
+
+    suspend fun remembered(key: String): String? = read(null) { noted(key) }
+    fun remember(key: String, value: String) = act("note") { note(key, value) }
+
+    // ---- the copy on the account (ZYX Lab writes it: src/data/db.ts exportLibrary)
+
+    /** Adds what the copy holds and this phone lacks. What is on the phone already stays as it is. */
+    suspend fun bring(o: JSONObject): Brought = read(Brought(0, 0, 0, true)) {
+        var lists = 0
+        var likes = 0
+        var plays = 0
+        fun each(key: String, run: (JSONArray) -> Unit) {
+            val a = o.optJSONArray(key) ?: return
+            for (i in 0 until a.length()) a.optJSONArray(i)?.let(run)
+        }
+        fun JSONArray.text(i: Int): String? = if (isNull(i)) null else optString(i).ifEmpty { null }
+        fun into(table: String, vararg of: Pair<String, Any?>) = db.insertWithOnConflict(table, null, values(*of), SQLiteDatabase.CONFLICT_IGNORE) >= 0
+        inOne {
+            each("tracks") { r -> r.text(0)?.let { into("tracks", "id" to it, "title" to r.text(1).orEmpty(), "artist" to r.text(2).orEmpty(), "album" to r.text(3), "duration" to r.optDouble(4, 0.0), "thumb" to r.text(5)?.takeIf { t -> t.startsWith("http") }) } }
+            val new = HashSet<String>()
+            each("playlists") { r ->
+                val id = r.text(0) ?: return@each
+                // a cover that is a file on the other phone shows nothing here
+                if (into("playlists", "id" to id, "title" to r.text(1).orEmpty(), "is_public" to r.optLong(2, 1), "created_at" to r.optLong(3), "updated_at" to r.optLong(4), "cover" to r.text(5)?.takeIf { it.startsWith("http") }, "description" to r.text(6))) {
+                    lists++
+                    new.add(id)
+                }
+            }
+            // only lists that came now are filled: one that was here keeps the songs it has
+            each("items") { r -> if (r.text(0) in new && r.text(1) != null) into("playlist_tracks", "playlist_id" to r.text(0), "track_id" to r.text(1), "position" to r.optLong(2), "added_at" to r.optLong(3)) }
+            each("liked") { r -> if (r.text(0) != null && into("liked", "track_id" to r.text(0), "liked_at" to r.optLong(1))) likes++ }
+            each("saved") { r -> if (r.text(0) != null && r.text(1) != null) into("saved", "kind" to r.text(0), "id" to r.text(1), "title" to r.text(2).orEmpty(), "subtitle" to r.text(3).orEmpty(), "thumb" to r.text(4), "saved_at" to r.optLong(5)) }
+            val had = rows("SELECT track_id, played_at FROM play_history") { "${it.getString(0)}@${it.getLong(1)}" }.toHashSet()
+            each("history") { r ->
+                val id = r.text(0) ?: return@each
+                if (had.add("$id@${r.optLong(1)}")) {
+                    db.insert("play_history", null, values("track_id" to id, "played_at" to r.optLong(1), "ctx_kind" to (r.text(2) ?: "search"), "ctx_id" to (r.text(3) ?: id), "ctx_title" to r.text(4).orEmpty(), "ctx_thumb" to r.text(5), "secs" to if (r.isNull(6)) null else r.optDouble(6, 0.0)))
+                    plays++
+                }
+            }
+        }
+        readLiked()
+        readPlaylists()
+        readSaved()
+        readHeard()
+        turn++
+        Brought(lists, likes, plays)
+    }
+
+    private fun readSaved() {
+        saved = rows("SELECT kind, id, title, subtitle, thumb FROM saved ORDER BY saved_at DESC") { Saved(it.getString(0), it.getString(1), it.getString(2), it.getString(3), it.getString(4)) }
     }
 
     /** How far the last play of a song got. */
@@ -262,7 +419,7 @@ object Library {
     private fun readPlaylists() {
         playlists = rows(
             """SELECT p.id, p.title, p.description, (SELECT COUNT(*) FROM playlist_tracks x WHERE x.playlist_id = p.id),
-               (SELECT t.thumb FROM playlist_tracks x JOIN tracks t ON t.id = x.track_id WHERE x.playlist_id = p.id ORDER BY x.position LIMIT 1)
+               COALESCE(CASE WHEN p.cover LIKE 'http%' THEN p.cover END, (SELECT t.thumb FROM playlist_tracks x JOIN tracks t ON t.id = x.track_id WHERE x.playlist_id = p.id ORDER BY x.position LIMIT 1))
                FROM playlists p ORDER BY p.updated_at DESC"""
         ) { Playlist(it.getString(0), it.getString(1), it.getString(2), it.getInt(3), it.getString(4)) }
     }
@@ -284,6 +441,7 @@ object Library {
         for ((k, v) in of) when (v) {
             null -> putNull(k)
             is Long -> put(k, v)
+            is Double -> put(k, v)
             else -> put(k, v.toString())
         }
     }

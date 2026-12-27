@@ -1,6 +1,8 @@
 package com.henrywizzrd.zyx.android.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -51,12 +53,15 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
+import com.henrywizzrd.zyx.android.link.Card
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Found
 import com.henrywizzrd.zyx.android.link.Hot
 import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.link.Song
+import com.henrywizzrd.zyx.android.link.Taste
 import com.henrywizzrd.zyx.android.link.Typing
+import com.henrywizzrd.zyx.android.keep.Fetched
 import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.play.Downloads
@@ -65,27 +70,29 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import java.util.Locale
 
-private enum class Shelf { Hot, Recent }
-private enum class Kind { song, youtube }
+private enum class Shelf { Taste, Hot, Recent, Genres }
+private enum class Kind { all, song, album, artist, youtube }
 
 /** Kept outside the page: another tab and back finds it as it was. */
 private object Search {
     var text by mutableStateOf("")
     var asked by mutableStateOf<String?>(null) // what was searched; null while typing or before
-    var kind by mutableStateOf(Kind.song)
+    var kind by mutableStateOf(Kind.all)
     var shelf by mutableStateOf(Shelf.Hot)
     var typing by mutableStateOf<Typing?>(null)
     var found by mutableStateOf<Found?>(null)
     var foundFor: Pair<String, Kind>? = null
     var failed by mutableStateOf(false)
-    var hot by mutableStateOf<List<Song>?>(null)
-    var hotFailed by mutableStateOf(false)
     var turn by mutableStateOf(0) // "try again"
     val list = LazyListState()
 
     fun ask(q: String) {
         val t = q.trim()
         if (t.isEmpty()) return
+        if (openLink(t)) { // a playlist somebody sent: straight to its page
+            type("")
+            return
+        }
         text = t
         asked = t
         Kept.searchedFor(t)
@@ -106,16 +113,13 @@ fun SearchPage() {
     val s = Search
     var focused by remember { mutableStateOf(false) }
 
-    LaunchedEffect(s.shelf, s.turn) {
-        if (s.shelf != Shelf.Hot || s.hot != null) return@LaunchedEffect
-        s.hotFailed = false
-        try {
-            s.hot = Hot.load(Locale.getDefault().country.ifEmpty { "VN" })
-        } catch (e: CancellationException) {
-            throw e
-        } catch (e: Exception) {
-            s.hotFailed = true
-            AppLog.add("search", "hot failed: ${e.message?.take(200)} · ui/SearchPage.kt")
+    val week = Hot.week(Kept.country)
+    LaunchedEffect(s.shelf, week, Net.online) {
+        when (s.shelf) {
+            Shelf.Taste -> if (Taste.ready) Taste.songs.load()
+            Shelf.Hot -> week.load()
+            Shelf.Genres -> Hot.genres.load()
+            Shelf.Recent -> Unit
         }
     }
     LaunchedEffect(s.text, s.asked) {
@@ -148,25 +152,32 @@ fun SearchPage() {
     val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
     val end = dockSpace()
     LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top + 14.dp, 16.dp, end)) {
-        item("title", "title") { Words(nameOf(Tab.Search), 30.sp, weight = FontWeight.ExtraBold) }
+        item("title", "title") { TabHead(nameOf(Tab.Search)) }
         item("field", "field") { Field(focused) { focused = it } }
         when {
             s.asked != null -> {
                 item("kinds", "words") {
-                    WordTabs(listOf(Kind.song to say("Bài hát", "Songs"), Kind.youtube to "YouTube"), s.kind) { s.kind = it }
+                    WordTabs(listOf(Kind.all to say("Tất cả", "All"), Kind.song to say("Bài hát", "Songs"), Kind.album to "Album", Kind.artist to say("Nghệ sĩ", "Artists"), Kind.youtube to "YouTube"), s.kind) { s.kind = it }
                 }
                 val found = s.found
                 when {
                     s.failed -> item("failed", "note") { Note(say("Không tải được kết quả. Kiểm tra mạng rồi thử lại", "Couldn't load the results. Check your connection and try again")) { s.turn++ } }
                     found == null -> waiting()
                     else -> {
-                        val songs = if (s.kind == Kind.song) found.songs else found.videos
-                        val more = if (s.kind == Kind.song) found.videos else emptyList()
-                        if (songs.isEmpty() && more.isEmpty()) item("none", "note") { Note(say("Không tìm thấy kết quả cho \"${s.asked}\"", "No results for \"${s.asked}\"")) }
-                        rows("s", songs, false) { list, i -> Now.play(listOf(list[i]), 0) }
+                        val all = s.kind == Kind.all
+                        val songs = if (s.kind == Kind.youtube) found.videos else found.songs
+                        val more = if (s.kind == Kind.song || all) found.videos else emptyList()
+                        if (songs.isEmpty() && more.isEmpty() && found.albums.isEmpty() && found.artists.isEmpty()) item("none", "note") { Note(say("Không tìm thấy kết quả cho \"${s.asked}\"", "No results for \"${s.asked}\"")) }
+                        val best = found.top?.takeIf { all }
+                        if (best != null) item("top", "top") { Best(best) }
+                        if (all && songs.isNotEmpty()) item("songs", "head") { Head(say("Bài hát", "Songs")) }
+                        rows("s", if (all) songs.filter { it.id != best?.id }.take(5) else songs, false) { list, i -> Now.play(listOf(list[i]), 0) }
+                        if (all && found.artists.isNotEmpty()) item("artists", "cards") { Column { Head(say("Nghệ sĩ", "Artists")); CardRow(found.artists, 112.dp) } }
+                        if (all && found.albums.isNotEmpty()) item("albums", "cards") { Column { Head("Album"); CardRow(found.albums) } }
+                        if (!all) cards(found.albums + found.artists)
                         if (more.isNotEmpty()) {
-                            item("from", "head") { Words(say("Từ YouTube", "From YouTube"), 17.sp, Modifier.padding(top = 14.dp, bottom = 4.dp), weight = FontWeight.Bold) }
-                            rows("v", more, false) { list, i -> Now.play(listOf(list[i]), 0) }
+                            item("from", "head") { Head(say("Từ YouTube", "From YouTube")) }
+                            rows("v", if (all) more.take(6) else more, false) { list, i -> Now.play(listOf(list[i]), 0) }
                         }
                     }
                 }
@@ -184,19 +195,69 @@ fun SearchPage() {
             }
             else -> {
                 item("shelves", "words") {
-                    WordTabs(listOf(Shelf.Hot to "Hot", Shelf.Recent to say("Gần đây", "Recent")), s.shelf) { s.shelf = it }
+                    WordTabs(listOf(Shelf.Taste to say("Cho bạn", "For you"), Shelf.Hot to "Hot", Shelf.Recent to say("Gần đây", "Recent"), Shelf.Genres to say("Thể loại", "Genres")), s.shelf) { s.shelf = it }
                 }
-                if (s.shelf == Shelf.Hot) {
-                    val hot = s.hot
-                    when {
-                        s.hotFailed -> item("failed", "note") { Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { s.turn++ } }
-                        hot == null -> waiting()
-                        hot.isEmpty() -> item("none", "note") { Note(say("Chưa có bảng nhạc hot", "No chart yet")) { s.hot = null; s.turn++ } }
-                        else -> rows("h", hot, true) { list, i -> Now.play(list, i) }
+                when (s.shelf) {
+                    Shelf.Hot -> shelf("h", week) { Note(say("Chưa có bảng nhạc hot", "No chart yet")) }
+                    Shelf.Taste -> if (Taste.ready) shelf("t", Taste.songs) { Note(say("Chưa có gợi ý nào", "No suggestions yet")) }
+                    else item("none", "note") { Note(say("Nghe vài bài rồi quay lại, ZYX sẽ gợi ý bài hợp với bạn", "Play a few songs and come back: ZYX will suggest more like them")) }
+                    Shelf.Recent -> if (Library.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }
+                    else rows("r", Library.recent, true) { list, i -> Now.play(list, i) }
+                    Shelf.Genres -> {
+                        val genres = Hot.genres.value
+                        when {
+                            genres != null -> {
+                                item("gap", "gap") { Spacer(Modifier.height(8.dp)) }
+                                itemsIndexed(genres.chunked(2), { _, pair -> "g:${pair[0].params}" }, { _, _ -> "genres" }) { _, pair ->
+                                    Row(Modifier.padding(bottom = 8.dp), Arrangement.spacedBy(8.dp)) {
+                                        for (g in pair) GenreTile(g, Modifier.weight(1f))
+                                        if (pair.size == 1) Spacer(Modifier.weight(1f))
+                                    }
+                                }
+                            }
+                            Hot.genres.failed -> item("failed", "note") { Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { Hot.genres.load(true) } }
+                            else -> waiting()
+                        }
                     }
-                } else if (Library.recent.isEmpty()) item("none", "note") { Note(say("Chưa nghe bài nào", "Nothing here yet")) }
-                else rows("r", Library.recent, true) { list, i -> Now.play(list, i) }
+                }
             }
+        }
+    }
+}
+
+/** Songs that come from the network: grey while they are on their way. */
+private fun LazyListScope.shelf(tag: String, from: Fetched<List<Song>>, none: @Composable () -> Unit) {
+    val songs = from.value
+    when {
+        !songs.isNullOrEmpty() -> rows(tag, songs, true) { list, i -> Now.play(list, i) }
+        from.failed -> item("failed", "note") { Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { from.load(true) } }
+        songs == null -> waiting()
+        else -> item("none", "note") { none() }
+    }
+}
+
+/** Albums and artists under each other. */
+private fun LazyListScope.cards(cards: List<Card>) = itemsIndexed(cards, { _, card -> "c:${card.kind}:${card.id}" }, { _, _ -> "card" }) { _, card ->
+    Row(Modifier.fillMaxWidth().tap(null, 0.98f) { openCard(card) }.padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Cover(card.thumb, 58.dp, if (card.kind == "artist") 29.dp else 13.dp)
+        Column(Modifier.weight(1f)) {
+            Words(card.title, 15.5.sp, weight = FontWeight.SemiBold)
+            Words(card.sub, 13.5.sp, color = LocalColors.current.soft)
+        }
+    }
+}
+
+/** What YouTube Music puts first. */
+@Composable
+private fun Best(card: Card) {
+    val c = LocalColors.current
+    val song = card.song
+    Row(Modifier.padding(top = 10.dp).fillMaxWidth().tap(null, 0.98f, onHold = song?.let { s -> { openSongMenu(s) } }) { openCard(card) }.background(c.card, RoundedCornerShape(22.dp)).padding(12.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        Cover(card.thumb, 84.dp, if (card.kind == "artist") 42.dp else 16.dp)
+        Column(Modifier.weight(1f)) {
+            Words(say("Kết quả hàng đầu", "Top result"), 12.5.sp, color = c.soft, weight = FontWeight.SemiBold)
+            Words(card.title, 18.sp, Modifier.padding(top = 2.dp), weight = FontWeight.Bold, lines = 2)
+            Words(card.sub.ifEmpty { song?.artist.orEmpty() }, 13.5.sp, color = c.soft)
         }
     }
 }
@@ -204,7 +265,7 @@ fun SearchPage() {
 private fun LazyListScope.rows(tag: String, songs: List<Song>, numbers: Boolean, onPlay: (List<Song>, Int) -> Unit) =
     itemsIndexed(songs, key = { _, song -> "$tag:${song.id}" }, contentType = { _, _ -> "song" }) { i, song -> SongRow(song, if (numbers) i + 1 else null) { onPlay(songs, i) } }
 
-private fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType = { "wait" }) {
+fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType = { "wait" }) {
     val c = LocalColors.current
     Row(Modifier.fillMaxWidth().padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Spacer(Modifier.size(54.dp).background(c.wait, RoundedCornerShape(13.dp)))
@@ -217,10 +278,10 @@ private fun LazyListScope.waiting() = items(7, key = { "wait$it" }, contentType 
 
 /** A small picture; a grey tile until it is there. */
 @Composable
-fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier) {
+fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier, sharp: Boolean = false) {
     val context = LocalContext.current
     val px = with(LocalDensity.current) { size.roundToPx() }
-    val ask = remember(url, px, Net.online) { url?.let { ImageRequest.Builder(context).data(Downloads.picture(it, if (px <= 226) 226 else 544)).size(px).build() } }
+    val ask = remember(url, px, Net.online) { url?.let { ImageRequest.Builder(context).data(Downloads.picture(it, if (px <= 226) 226 else if (sharp) 1080 else 544)).size(px).build() } }
     Box(modifier.size(size).clip(RoundedCornerShape(round)).background(LocalColors.current.wait)) {
         if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
     }
@@ -274,7 +335,7 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
 @Composable
 private fun <T> WordTabs(tabs: List<Pair<T, String>>, at: T, onPick: (T) -> Unit) {
     val c = LocalColors.current
-    Row(Modifier.padding(top = 10.dp), Arrangement.spacedBy(8.dp)) {
+    Row(Modifier.wide().padding(top = 10.dp).horizontalScroll(rememberScrollState()).padding(horizontal = PAGE_SIDE - 4.dp), Arrangement.spacedBy(8.dp)) {
         for ((t, name) in tabs) Box(Modifier.height(44.dp).semantics { selected = t == at }.tap(null) { onPick(t) }.padding(horizontal = 4.dp), Alignment.Center) {
             Words(name, 17.sp, color = if (t == at) c.text else c.soft, weight = FontWeight.SemiBold)
         }

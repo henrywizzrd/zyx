@@ -1,0 +1,425 @@
+package com.henrywizzrd.zyx.android.link
+
+import android.content.Context
+import android.content.Intent
+import android.content.SharedPreferences
+import android.net.Uri
+import android.os.Bundle
+import android.util.Base64
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.henrywizzrd.zyx.android.keep.Brought
+import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.log.AppLog
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import org.json.JSONException
+import org.json.JSONObject
+import org.json.JSONTokener
+import java.io.IOException
+import java.security.MessageDigest
+import java.security.SecureRandom
+
+@Immutable
+data class Me(val id: String, val username: String, val email: String, val google: Boolean)
+
+/** How the account looks to others. The pictures are addresses on ZYX's server. */
+@Immutable
+data class Looks(val name: String, val tag: String, val avatar: String?, val cover: String?, val color: Long, val wall: Long)
+
+/** What came of one step of signing in. */
+enum class Answer { Ok, Choose, Wrong, Verify, Taken, EmailTaken, Invalid, None, Google, Soon, Weak, Offline, Server }
+
+/** Taking the library back from the account. */
+enum class Bringing { No, Going, Done, Empty, Failed }
+
+/**
+ * The ZYX account (ZYX Lab: src/data/auth.ts, profile.ts, backup.ts). The library copy on the server is only ever read
+ * here: ZYX Lab is the one that writes it, and a half-filled phone must not write over it.
+ */
+object Account {
+    private const val BACK = "zyx-android://auth-callback"
+    private const val MIN_LEFT = 60_000L
+
+    private class Session(val access: String, val refresh: String, val until: Long, val id: String, val email: String, val google: Boolean)
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private val lock = Mutex()
+    private lateinit var app: Context
+    private lateinit var kept: SharedPreferences
+    @Volatile private var session: Session? = null
+
+    var me by mutableStateOf<Me?>(null); private set
+    var looks by mutableStateOf<Looks?>(null); private set
+
+    /** Signed in for the first time with Google: a username still has to be chosen. */
+    var choosing by mutableStateOf(false); private set
+
+    /** The browser has been opened for Google and has not come back yet. */
+    var waiting by mutableStateOf(false); private set
+
+    /** What Google's answer led to, for the sign-in page to show once. */
+    var came by mutableStateOf<Answer?>(null)
+
+    var bringing by mutableStateOf(Bringing.No); private set
+    var brought by mutableStateOf<Brought?>(null); private set
+
+    fun open(context: Context) {
+        app = context
+        kept = context.getSharedPreferences("account", Context.MODE_PRIVATE)
+        session = kept.getString("session", null)?.let { runCatching { JSONObject(it) }.getOrNull() }?.let {
+            Session(it.optString("access"), it.optString("refresh"), it.optLong("until"), it.optString("id"), it.optString("email"), it.optBoolean("google"))
+        }?.takeIf { it.refresh.isNotEmpty() && it.id.isNotEmpty() }
+        val s = session ?: return
+        val name = kept.getString("username", null)
+        if (name == null) {
+            choosing = true
+            return
+        }
+        me = Me(s.id, name, s.email, s.google)
+        looks = kept.getString("looks", null)?.let { runCatching { looksOf(JSONObject(it), name) }.getOrNull() }
+        scope.launch {
+            readLooks()
+            if (!kept.contains("brought:${s.id}")) bring()
+        }
+    }
+
+    // ---- the session
+
+    /**
+     * The key for the next request, made new when it is about to end. Only a plain "this session is over" signs the
+     * phone out: a server that is down, over its limit (402) or out of reach says nothing about the session.
+     */
+    private suspend fun token(): String = lock.withLock {
+        val s = session ?: throw IOException("not signed in")
+        if (s.until - System.currentTimeMillis() > MIN_LEFT) return s.access
+        withContext(Dispatchers.IO) {
+            try {
+                adopt(JSONObject(Server.auth("token?grant_type=refresh_token", JSONObject().put("refresh_token", s.refresh).toString()))).access
+            } catch (e: ServerError) {
+                if (e.status == 400 || e.status == 401 || e.status == 403) {
+                    AppLog.add("account", "session ended by the server: ${e.status} ${e.code} · link/Account.kt token()")
+                    withContext(Dispatchers.Main) { forget() }
+                }
+                throw e
+            }
+        }
+    }
+
+    private fun adopt(o: JSONObject): Session {
+        val user = o.getJSONObject("user")
+        val s = Session(
+            o.getString("access_token"), o.getString("refresh_token"), System.currentTimeMillis() + o.optLong("expires_in", 3600) * 1000,
+            user.getString("id"), user.optString("email"), user.optJSONObject("app_metadata")?.optString("provider") == "google",
+        )
+        session = s
+        val text = JSONObject().put("access", s.access).put("refresh", s.refresh).put("until", s.until).put("id", s.id).put("email", s.email).put("google", s.google).toString()
+        kept.edit().putString("session", text).commit() // at once: an old refresh key works only one time
+        return s
+    }
+
+    private fun forget() {
+        session = null
+        me = null
+        looks = null
+        choosing = false
+        bringing = Bringing.No
+        kept.edit().remove("session").remove("username").remove("looks").remove("verifier").apply()
+    }
+
+    /** Songs, playlists and downloads stay on the phone. */
+    fun signOut() {
+        val s = session
+        forget()
+        AppLog.add("account", "signed out · link/Account.kt signOut()")
+        if (s != null) scope.launch(Dispatchers.IO) { runCatching { Server.auth("logout?scope=local", "{}", s.access) } }
+    }
+
+    // ---- signing in
+
+    private suspend fun answer(what: String, run: suspend () -> Answer): Answer = withContext(Dispatchers.IO) {
+        val out = try {
+            run()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: ServerError) {
+            // no words of the answer in the log: they can hold an address
+            AppLog.add("account", "$what: HTTP ${e.status} ${e.code} · link/Account.kt")
+            if (e.status == 429) Answer.Soon else Answer.Server
+        } catch (e: JSONException) {
+            AppLog.add("account", "$what: answer not understood · link/Account.kt")
+            Answer.Server
+        } catch (e: IOException) {
+            Answer.Offline
+        }
+        AppLog.add("account", "$what: $out · link/Account.kt")
+        out
+    }
+
+    private fun word(json: String): String? = JSONTokener(json).nextValue() as? String
+
+    /** The address a code was sent to; it stands in the text above the code. */
+    var sentTo by mutableStateOf(""); private set
+
+    suspend fun signIn(login: String, password: String): Answer = answer("sign in") {
+        val name = login.trim().lowercase()
+        val mail = if ('@' in name) name else word(Server.ask("rpc/login_email", JSONObject().put("p_username", name).put("p_password", password).toString())) ?: return@answer Answer.Wrong
+        enter(mail, password)
+    }
+
+    private suspend fun enter(mail: String, password: String): Answer {
+        try {
+            adopt(JSONObject(Server.auth("token?grant_type=password", JSONObject().put("email", mail).put("password", password).toString())))
+        } catch (e: ServerError) {
+            if (e.code == "email_not_confirmed" || "not confirmed" in e.text) {
+                runCatching { Server.auth("resend", JSONObject().put("type", "signup").put("email", mail).toString()) }
+                sentTo = mail
+                return Answer.Verify
+            }
+            if (e.status == 400 || e.status == 401 || e.status == 403) return Answer.Wrong
+            throw e
+        }
+        return arrive()
+    }
+
+    /** Signed in: whose account is it, and does it have a username yet. */
+    private suspend fun arrive(): Answer {
+        val s = session ?: return Answer.Server
+        val name = word(Server.ask("rpc/my_username", "{}", s.access))
+        withContext(Dispatchers.Main) {
+            if (name == null) choosing = true
+            else {
+                kept.edit().putString("username", name).apply()
+                choosing = false
+                me = Me(s.id, name, s.email, s.google)
+            }
+        }
+        if (name == null) return Answer.Choose
+        scope.launch {
+            readLooks()
+            if (!kept.contains("brought:${s.id}")) bring()
+        }
+        return Answer.Ok
+    }
+
+    suspend fun exists(username: String): Boolean? = withContext(Dispatchers.IO) {
+        try {
+            Server.ask("rpc/username_exists", JSONObject().put("p_username", username).toString()).trim() == "true"
+        } catch (e: IOException) {
+            null
+        }
+    }
+
+    suspend fun signUp(username: String, email: String, password: String): Answer = answer("sign up") {
+        val mail = email.trim().lowercase()
+        val o = try {
+            JSONObject(Server.auth("signup", JSONObject().put("email", mail).put("password", password).put("data", JSONObject().put("username", username)).toString()))
+        } catch (e: ServerError) {
+            val said = e.text.lowercase()
+            if ("already registered" in said || "already been registered" in said || e.code == "user_already_exists") return@answer Answer.EmailTaken
+            if ("database error" in said) return@answer Answer.Taken // somebody else was faster with this username
+            if (e.code == "weak_password") return@answer Answer.Weak
+            throw e
+        }
+        if (o.has("access_token")) {
+            adopt(o)
+            return@answer arrive()
+        }
+        val who = o.optJSONObject("user") ?: o
+        if ((who.optJSONArray("identities")?.length() ?: 0) == 0) return@answer Answer.EmailTaken
+        sentTo = mail
+        Answer.Verify
+    }
+
+    suspend fun verify(code: String): Answer = answer("verify") {
+        try {
+            adopt(JSONObject(Server.auth("verify", JSONObject().put("type", "signup").put("email", sentTo).put("token", code).toString())))
+        } catch (e: ServerError) {
+            if (e.status == 400 || e.status == 401 || e.status == 403) return@answer Answer.Wrong
+            throw e
+        }
+        arrive()
+    }
+
+    suspend fun resend(): Answer = answer("resend") {
+        Server.auth("resend", JSONObject().put("type", "signup").put("email", sentTo).toString())
+        Answer.Ok
+    }
+
+    suspend fun forgot(login: String): Answer = answer("reset, start") {
+        val o = JSONObject(Server.function("reset-password", JSONObject().put("action", "start").put("login", login.trim()).toString()))
+        when (o.optString("kind")) {
+            "sent" -> { sentTo = o.optString("hint"); Answer.Verify }
+            "none" -> Answer.None
+            "google" -> Answer.Google
+            "soon" -> Answer.Soon
+            else -> Answer.Server
+        }
+    }
+
+    suspend fun reset(login: String, code: String, password: String): Answer = answer("reset, finish") {
+        val o = JSONObject(Server.function("reset-password", JSONObject().put("action", "finish").put("login", login.trim()).put("code", code).put("password", password).toString()))
+        when (o.optString("kind")) {
+            "ok" -> null
+            "wrong" -> Answer.Wrong
+            "weak" -> Answer.Weak
+            else -> Answer.Server
+        } ?: signIn(o.getString("username"), password)
+    }
+
+    /** The first username of an account made with Google. */
+    suspend fun choose(username: String): Answer = answer("choose username") {
+        when (word(Server.ask("rpc/set_username", JSONObject().put("p_username", username).toString(), token()))) {
+            "ok", "already_set" -> arrive()
+            "taken" -> Answer.Taken
+            "invalid" -> Answer.Invalid
+            else -> Answer.Server
+        }
+    }
+
+    // ---- Google, in the browser
+
+    private fun url64(bytes: ByteArray) = Base64.encodeToString(bytes, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
+
+    fun google(from: Context) {
+        val secret = url64(ByteArray(48).also { SecureRandom().nextBytes(it) })
+        kept.edit().putString("verifier", secret).commit() // the app may be ended while the browser is open
+        val proof = url64(MessageDigest.getInstance("SHA-256").digest(secret.toByteArray(Charsets.US_ASCII)))
+        val to = Uri.parse("${Server.HOST}/auth/v1/authorize").buildUpon()
+            .appendQueryParameter("provider", "google").appendQueryParameter("redirect_to", BACK)
+            .appendQueryParameter("code_challenge", proof).appendQueryParameter("code_challenge_method", "s256").build()
+        val open = Intent(Intent.ACTION_VIEW, to)
+        // the extra that turns the browser into a sheet over the app; a browser that does not know it opens as usual
+        open.putExtras(Bundle().apply { putBinder("android.support.customtabs.extra.SESSION", null) })
+        came = null
+        waiting = runCatching { from.startActivity(open) }.isSuccess
+        if (!waiting) came = Answer.Server
+        AppLog.add("account", "Google: browser ${if (waiting) "opened" else "not found"} · link/Account.kt google()")
+    }
+
+    /** The browser came back to the app with this address. */
+    fun back(link: Uri) {
+        if (link.host != "auth-callback") return
+        waiting = false
+        val code = link.getQueryParameter("code")
+        val secret = kept.getString("verifier", null)
+        kept.edit().remove("verifier").apply()
+        if (code == null || secret == null) {
+            AppLog.add("account", "Google: came back without a code: ${link.getQueryParameter("error_code") ?: link.getQueryParameter("error") ?: "?"} · link/Account.kt back()")
+            came = Answer.Server
+            return
+        }
+        scope.launch {
+            came = answer("Google") {
+                adopt(JSONObject(Server.auth("token?grant_type=pkce", JSONObject().put("auth_code", code).put("code_verifier", secret).toString())))
+                arrive()
+            }
+        }
+    }
+
+    // ---- the profile
+
+    private fun JSONObject.text(k: String): String? = if (isNull(k)) null else optString(k).ifEmpty { null }
+    private fun color(hex: String?, or: Long) = hex?.removePrefix("#")?.takeIf { it.length == 6 }?.toLongOrNull(16)?.or(0xFF000000) ?: or
+    private fun looksOf(o: JSONObject, name: String) = Looks(
+        o.text("display_name") ?: name, o.text("tag") ?: name, o.text("avatar_url")?.takeIf { it.startsWith("http") }, o.text("cover_url")?.takeIf { it.startsWith("http") },
+        color(o.text("avatar_color"), 0xFF8E6CF0), color(o.text("wall_color"), 0xFF3B2E8F),
+    )
+
+    private suspend fun readLooks() {
+        val who = me ?: return
+        try {
+            val row = withContext(Dispatchers.IO) { JSONArray(Server.ask("profiles?id=eq.${who.id}&select=display_name,tag,avatar_url,cover_url,avatar_color,wall_color")).optJSONObject(0) } ?: return
+            if (me?.id != who.id) return
+            looks = looksOf(row, who.username)
+            kept.edit().putString("looks", row.toString()).apply()
+        } catch (e: IOException) {
+            AppLog.add("account", "profile not read: ${e.message?.take(60)} · link/Account.kt readLooks()")
+        } catch (e: JSONException) {
+            AppLog.add("account", "profile not understood · link/Account.kt readLooks()")
+        }
+    }
+
+    /** Name and tag; two people cannot have the same pair. */
+    suspend fun rename(name: String, tag: String): Answer = answer("rename") {
+        val who = me ?: return@answer Answer.Server
+        val key = token()
+        if (Server.ask("rpc/name_tag_free", JSONObject().put("p_name", name).put("p_tag", tag).toString(), key).trim() == "false") return@answer Answer.Taken
+        val rows = try {
+            JSONArray(Server.change("profiles?id=eq.${who.id}&select=id", JSONObject().put("display_name", name).put("tag", tag).toString(), key))
+        } catch (e: ServerError) {
+            if (e.code == "23505") return@answer Answer.Taken
+            throw e
+        }
+        if (rows.length() == 0) return@answer Answer.Server
+        withContext(Dispatchers.Main) { looks = (looks ?: looksOf(JSONObject(), who.username)).copy(name = name, tag = tag) }
+        readLooks()
+        Answer.Ok
+    }
+
+    // ---- the library
+
+    /** Adds what the account holds to this phone; nothing on the phone is taken away or written over. */
+    fun bring(asked: Boolean = false) {
+        val who = me ?: return
+        if (bringing == Bringing.Going) return
+        val owner = kept.getString("owner", null)
+        if (!asked && owner != null && owner != who.id) {
+            AppLog.add("account", "library not taken by itself: this phone holds another account's · link/Account.kt bring()")
+            return
+        }
+        bringing = Bringing.Going
+        scope.launch {
+            bringing = try {
+                val t0 = System.currentTimeMillis()
+                val copy = withContext(Dispatchers.IO) { copyOf(who.id, token()) }
+                if (copy == null) Bringing.Empty
+                else {
+                    val got = Library.bring(copy)
+                    brought = got
+                    AppLog.add("account", "library taken back: ${got.playlists} playlists, ${got.liked} liked, ${got.plays} plays after ${System.currentTimeMillis() - t0} ms · link/Account.kt bring()")
+                    if (got.failed) Bringing.Failed else Bringing.Done
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                AppLog.add("account", "library not taken back: ${(e as? ServerError)?.let { "HTTP ${it.status} ${it.code}" } ?: e.javaClass.simpleName} · link/Account.kt bring()")
+                Bringing.Failed
+            }
+            if (bringing != Bringing.Failed && me?.id == who.id) kept.edit().putLong("brought:${who.id}", System.currentTimeMillis()).putString("owner", who.id).apply()
+        }
+    }
+
+    private fun copyOf(id: String, key: String): JSONObject? {
+        JSONArray(Server.ask("library_backups?user_id=eq.$id&select=data", null, key)).optJSONObject(0)?.optJSONObject("data")?.let { return it }
+        // no copy yet: at least the playlists the account shares
+        val rows = JSONArray(Server.ask("shared_playlists?user_id=eq.$id&select=local_id,title,description,cover_url,tracks,updated_at&limit=200", null, key))
+        if (rows.length() == 0) return null
+        val tracks = JSONArray()
+        val playlists = JSONArray()
+        val items = JSONArray()
+        val now = System.currentTimeMillis()
+        for (i in 0 until rows.length()) {
+            val r = rows.getJSONObject(i)
+            val list = r.getString("local_id")
+            playlists.put(JSONArray().put(list).put(r.optString("title")).put(1).put(now - i).put(now - i).put(r.opt("cover_url")).put(r.opt("description")))
+            val songs = r.optJSONArray("tracks") ?: continue
+            for (k in 0 until songs.length()) {
+                val s = songs.optJSONObject(k) ?: continue
+                if (s.isNull("id")) continue
+                tracks.put(JSONArray().put(s.getString("id")).put(s.optString("title")).put(s.optString("artist")).put(s.opt("album")).put(s.optDouble("duration", 0.0)).put(s.opt("thumb")))
+                items.put(JSONArray().put(list).put(s.getString("id")).put(k).put(now))
+            }
+        }
+        return JSONObject().put("tracks", tracks).put("playlists", playlists).put("items", items)
+    }
+}

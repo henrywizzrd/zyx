@@ -3,6 +3,8 @@
 import './host.js';
 import * as music from './music.js';
 import { fetchLyrics } from './lyrics.js';
+import { fetchSpotifyList, findClosest, matchTrack } from './spotify.js';
+import { fetchSoundCloudList, isSoundCloudLink, matchUpload } from './soundcloud.js';
 
 const H = globalThis.__host;
 const line = (m) => H.log('music', m);
@@ -13,7 +15,16 @@ const calls = {
   // only the first megabyte of the sound-only file and answers 403 after it (log of 26/12, 0.1.12)
   audio: (id) => music.getAudio(id, line, true),
   upNext: (id) => music.getUpNext(id),
-  collection: (kind, id) => music.getCollection(kind, id),
+  collection: (kind, id, max) => music.getCollection(kind, id, max),
+  artist: (id) => music.getArtist(id),
+  genres: () => music.getGenres(),
+  genre: (params) => music.getGenre(params),
+  explore: () => music.getExploreShelves(),
+  playlists: (q, country) => music.searchPlaylists(q, country),
+  // a Spotify or SoundCloud list, then its songs one at a time (link/Import.kt)
+  importRead: (text) => (isSoundCloudLink(text) ? fetchSoundCloudList(text) : fetchSpotifyList(text)),
+  importMatch: (from, want) => (from === 'soundcloud' ? matchUpload(want) : matchTrack(want)),
+  importFind: (want, text) => findClosest(want, text),
   home: () => music.getHomeShelves(),
   lyrics: (song, seconds) => fetchLyrics(song, seconds),
   warm: () => music.warmSessionIfReady(),

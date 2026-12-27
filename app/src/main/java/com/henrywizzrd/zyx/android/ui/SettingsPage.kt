@@ -60,7 +60,7 @@ fun SettingsPage() {
         }
     }
     Column(Modifier.fillMaxSize().nestedScroll(DockState.watch).verticalScroll(rememberScrollState()).statusBarsPadding().padding(16.dp, 14.dp).padding(bottom = dockSpace()), Arrangement.spacedBy(12.dp)) {
-        Words(nameOf(Tab.Settings), 30.sp, weight = FontWeight.ExtraBold)
+        TabHead(nameOf(Tab.Settings))
         Card {
             Words(say("Kiểu trình phát", "Player look"), 16.sp, Modifier.padding(bottom = 6.dp), weight = FontWeight.SemiBold)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

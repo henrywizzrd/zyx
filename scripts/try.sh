@@ -24,38 +24,21 @@ adb shell am start -n $PKG/.MainActivity
 sleep 25; shot home
 SIZE=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+'); W=${SIZE%x*}; H=${SIZE#*x}
 at() { adb shell input tap $((W * $1 / 100)) $((H * $2 / 100)); }
-at 65 8; sleep 8; shot feed
-adb shell input swipe $((W / 2)) $((H * 70 / 100)) $((W / 2)) $((H * 25 / 100)) 300; sleep 3; shot feed2
-adb shell input swipe $((W / 2)) $((H * 25 / 100)) $((W / 2)) $((H * 90 / 100)) 200; sleep 2
-at 87 94; sleep 8; shot search
-at 50 32; sleep 12
-at 35 86; sleep 5; shot player
-at 33 93; sleep 12; shot lyrics
-at 33 93; sleep 2; at 50 93; sleep 4; at 83 51; sleep 2; at 83 61; sleep 6; shot sound
-at 50 10; sleep 3; at 67 93; sleep 5; shot queue
-adb shell input swipe $((W / 2)) $((H * 75 / 100)) $((W / 2)) $((H * 30 / 100)) 200; sleep 3; shot queue2
-adb shell input keyevent 4; sleep 2; at 82 63; sleep 2; at 93 63; sleep 3; shot menu
-adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2; at 41 94; sleep 3; shot library
-at 63 94; sleep 3; at 70 21; sleep 2; shot settings
-at 35 86; sleep 5; shot minimal
-at 17 93; sleep 1; shot minimal_move; sleep 12; shot minimal_lyrics
-at 69 79; sleep 14; shot next_lyrics
-at 50 55; sleep 3; shot timed; sleep 9; shot timed2
-adb shell input swipe $((W / 2)) $((H * 55 / 100)) $((W / 2)) $((H * 35 / 100)) 300; sleep 4; shot next_lyrics2
-adb shell cmd uimode night yes; sleep 6; shot dark_player
-adb shell input keyevent 4; sleep 3; at 17 94; sleep 3; shot dark_home; at 65 8; sleep 5; shot dark_feed
-# downloads, playlists, offline, and the queue after the app was ended
-adb shell cmd uimode night no; sleep 4
-at 87 94; sleep 4; at 90 27; sleep 3; shot song_menu; at 50 85; sleep 12; shot downloaded
-at 41 94; sleep 3; at 90 13; sleep 4; shot new_playlist; at 72 59; sleep 4; shot empty_playlist
-at 6 9; sleep 3; at 87 94; sleep 3; at 90 27; sleep 3; at 50 79; sleep 3; shot add_to; at 50 91; sleep 3
-at 90 35; sleep 3; at 50 79; sleep 3; at 50 91; sleep 3
-at 41 94; sleep 3; shot library2; adb shell input draganddrop $((W / 4)) $((H * 30 / 100)) $((W * 3 / 4)) $((H * 31 / 100)) 1500; sleep 3; shot moved; at 25 55; sleep 4; shot playlist
-adb shell input draganddrop $((W / 2)) $((H * 66 / 100)) $((W / 2)) $((H * 76 / 100)) 1500; sleep 3; shot songs_moved
-adb shell cmd connectivity airplane-mode enable; sleep 5; shot offline; at 25 51; sleep 6; shot offline_playing
-adb shell cmd connectivity airplane-mode disable; sleep 5
-adb shell input keyevent 3; sleep 3; adb shell am kill $PKG; adb shell am force-stop $PKG; sleep 2
-adb shell am start -n $PKG/.MainActivity; sleep 12; shot again
+# account, sign-in and the pages of batches 3 and 4
+swipe() { adb shell input swipe $((W / 2)) $((H * $1 / 100)) $((W / 2)) $((H * $2 / 100)) 400; sleep 3; }
+back() { adb shell input keyevent 4; sleep 3; }
+swipe 75 30; shot home2; swipe 75 30; shot home3; swipe 75 30; shot home4; swipe 30 85; swipe 30 85; swipe 30 85
+at 91 7; sleep 4; shot account; at 55 32; sleep 4; shot signin
+at 40 50; sleep 2; adb shell input text nobody_here_zz; at 40 57; sleep 2; adb shell input text wrongpass1; adb shell input keyevent 66; sleep 8; shot signin_wrong; back; back
+at 91 7; sleep 3; at 75 57; sleep 4; shot import
+adb shell am start -a android.intent.action.VIEW -d "zyx://yt/album/MPREb_4pL8gzRtw1p" $PKG; sleep 14; shot album; back
+adb shell am start -a android.intent.action.VIEW -d "zyx-android://auth-callback?error=access_denied" $PKG; sleep 4; shot google_back; back
+at 87 94; sleep 5; shot search_hot; at 62 27; sleep 1; at 85 27; sleep 8; shot genres; at 25 38; sleep 10; shot genre; at 25 50; sleep 12; shot from_genre; back; back
+at 50 17; sleep 2; adb shell input text "adele%shello"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85
+at 66 27; sleep 10; shot artists; at 40 36; sleep 12; shot artist; swipe 75 30; swipe 75 30; shot artist2; back
+adb shell am start -a android.intent.action.VIEW -d "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" $PKG; sleep 14; shot playlist_yt
+at 50 60; sleep 4; back; at 50 87; sleep 5; shot player; back; at 41 94; sleep 3; shot library; at 17 94; sleep 4; shot home_after
+adb shell cmd uimode night yes; sleep 5; shot dark_home; at 91 7; sleep 4; shot dark_account; back
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16

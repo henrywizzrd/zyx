@@ -75,7 +75,7 @@ object Engine {
     }
 
     /** One call to js/src/main.js; the answer is JSON. */
-    private suspend fun call(name: String, vararg args: Any?): String {
+    suspend fun call(name: String, vararg args: Any?): String {
         val id = ids.incrementAndGet().toString()
         val answer = CompletableDeferred<String>()
         waiting[id] = answer
@@ -89,7 +89,7 @@ object Engine {
 
     suspend fun search(text: String, kind: String): Found = withContext(Dispatchers.Default) {
         val o = JSONObject(call("search", text, kind))
-        Found(songsOf(o.optJSONArray("songs")), songsOf(o.optJSONArray("videos")))
+        Found(songsOf(o.optJSONArray("songs")), songsOf(o.optJSONArray("videos")), cardsOf(o.optJSONArray("albums")), cardsOf(o.optJSONArray("artists")), o.optJSONObject("top")?.let(::cardOf))
     }
 
     suspend fun suggest(text: String): Typing = withContext(Dispatchers.Default) {

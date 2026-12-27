@@ -15,14 +15,24 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
+import com.henrywizzrd.zyx.android.link.Account
 import com.henrywizzrd.zyx.android.link.Update
 import com.henrywizzrd.zyx.android.log.Stutter
 import kotlinx.coroutines.delay
+
+/** The tab on screen; a page may ask for another one. */
+object Tabs {
+    var at by mutableStateOf(Tab.Home); private set
+    fun go(to: Tab) {
+        Pages.clear()
+        DockState.small = false
+        at = to
+    }
+}
 
 /** The open page, for the frame counter. */
 object OpenPage {
@@ -32,7 +42,7 @@ object OpenPage {
 @Composable
 fun Main() {
     val c = if (isSystemInDarkTheme()) Dark else Light
-    var tab by rememberSaveable { mutableStateOf(Tab.Home) }
+    val tab = Tabs.at
     LaunchedEffect(tab, Pages.stack.isEmpty()) {
         if (Pages.stack.isNotEmpty()) return@LaunchedEffect
         OpenPage.name = tab.name.lowercase()
@@ -45,7 +55,10 @@ fun Main() {
         val fresh = Update.fresh ?: return@LaunchedEffect
         if (Popup.body == null) openConfirm(say("Có bản mới ${fresh.name}", "New build ${fresh.name}"), say("Trình duyệt sẽ tải file về, rồi máy hỏi cậu có cài không.", "Your browser downloads the file, then the phone asks whether to install it."), say("Để sau", "Later"), say("Tải bản mới", "Get it"), false) { Update.open(context, fresh) }
     }
-    BackHandler(tab != Tab.Home) { tab = Tab.Home }
+    LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
+    // Google came back while the sign-in page was gone (the system had ended the app meanwhile)
+    LaunchedEffect(Account.came) { if (Account.came != null && Pages.stack.none { it.kind == "signin" }) Pages.open(Place("signin")) }
+    BackHandler(tab != Tab.Home) { Tabs.go(Tab.Home) }
     CompositionLocalProvider(LocalColors provides c) {
         Box(Modifier.fillMaxSize().background(c.page)) {
             // under a page that lies still, the tab keeps its place but is not drawn
@@ -62,12 +75,9 @@ fun Main() {
             }
             // the page scrolls away under the clock instead of running through it
             Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
-            PageHost()
-            Dock(tab) {
-                Pages.clear()
-                DockState.small = false
-                tab = it
-            }
+            PageHost(false)
+            Dock(tab, Tabs::go)
+            PageHost(true)
             PlayerSheet()
             PopupHost()
         }

@@ -7,6 +7,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.henrywizzrd.zyx.android.play.PlaybackService
 import org.json.JSONArray
+import java.util.Locale
 
 /** The choices this app remembers. Songs, playlists and history are keep/Library.kt's. */
 object Kept {
@@ -26,8 +27,13 @@ object Kept {
     /** Counts and problem logs for the developer (log/Report.kt); no names, no songs one listens to in the counts. */
     var report by mutableStateOf(true); private set
 
+    /** Where the listener is, as "VN": the charts and playlists follow it. Empty: as the phone says. */
+    private var picked by mutableStateOf("")
+    val country: String get() = picked.ifEmpty { Locale.getDefault().country.takeIf { it.length == 2 } ?: "VN" }
+
     fun open(context: Context) {
         store = context.getSharedPreferences("kept", Context.MODE_PRIVATE)
+        picked = store.getString("country", null).orEmpty()
         autoplay = store.getBoolean("autoplay", true)
         look = store.getString("look", null) ?: "classic"
         layout = store.getString("layout", null) ?: "covers2"
@@ -42,6 +48,11 @@ object Kept {
         autoplay = on
         store.edit().putBoolean("autoplay", on).apply()
         if (on) PlaybackService.refill?.invoke()
+    }
+
+    fun chooseCountry(code: String) {
+        picked = code
+        store.edit().putString("country", code).apply()
     }
 
     fun chooseLook(id: String) {

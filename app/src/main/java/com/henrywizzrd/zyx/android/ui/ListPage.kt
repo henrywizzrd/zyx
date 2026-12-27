@@ -94,12 +94,13 @@ fun ListPage(place: Place, onBack: () -> Unit) {
     val title = when (place.kind) {
         "liked" -> say("Bài hát đã thích", "Liked Songs")
         "downloads" -> say("Nhạc đã tải", "Downloaded")
+        "history" -> say("Nghe gần đây", "Recently played")
         else -> list?.title.orEmpty()
     }
     fun atOnce(songs: List<Song>) = songs.mapIndexed { i, s -> Entry(s, i, 0L) }
-    var all by remember { mutableStateOf(when (place.kind) { "liked" -> atOnce(Library.liked); "downloads" -> atOnce(Library.downloaded); else -> null }) }
-    LaunchedEffect(if (local) Library.turn else if (place.kind == "liked") Library.liked else Library.downloaded) {
-        all = when (place.kind) { "liked" -> atOnce(Library.liked); "downloads" -> atOnce(Library.downloaded); else -> Library.entries(place.id) }
+    var all by remember { mutableStateOf(when (place.kind) { "liked" -> atOnce(Library.liked); "downloads" -> atOnce(Library.downloaded); "history" -> atOnce(Library.recent); else -> null }) }
+    LaunchedEffect(if (local) Library.turn else when (place.kind) { "liked" -> Library.liked; "history" -> Library.recent; else -> Library.downloaded }) {
+        all = when (place.kind) { "liked" -> atOnce(Library.liked); "downloads" -> atOnce(Library.downloaded); "history" -> atOnce(Library.recent); else -> Library.entries(place.id) }
     }
 
     val newestFirst = !local
@@ -117,7 +118,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
     }
     var shown by remember(real) { mutableStateOf(real) }
     val songs = shown.map { it.entry.song }
-    val movable = place.kind != "downloads" && way == ways[0].first && find.isBlank() && !only
+    val movable = place.kind != "downloads" && place.kind != "history" && way == ways[0].first && find.isBlank() && !only
     val grid = rememberLazyGridState()
     val order = rememberReorder(grid, { it.startsWith("s:") }, { key, over ->
         shown = shown.toMutableList().apply {
@@ -139,7 +140,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
         }) {
             val soft = glow
             if (soft != null) Image(soft, null, Modifier.fillMaxSize().graphicsLayer { alpha = 0.55f }, contentScale = ContentScale.Crop)
-            else if (!local) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.4f }.background(if (place.kind == "liked") LIKED else ONPHONE))
+            else if (!local) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.4f }.background(when (place.kind) { "liked" -> LIKED; "history" -> HEARD; else -> ONPHONE }))
             Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to c.page.copy(alpha = 0f), 0.45f to c.page.copy(alpha = 0.25f), 1f to c.page)))
         }
         LazyVerticalGrid(GridCells.Fixed(1), Modifier.fillMaxSize().nestedScroll(DockState.watch), grid, PaddingValues(16.dp, 0.dp, 16.dp, dockSpace())) {
@@ -148,23 +149,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                     Box(Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { ListCover(thumb, place.kind, side, 14.dp) }
                     Words(title, 28.sp, Modifier.padding(top = 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
                     list?.description?.let { Words(it, 14.sp, Modifier.padding(top = 8.dp, start = 12.dp, end = 12.dp), color = c.soft, lines = 3, align = TextAlign.Center) }
-                    Row(Modifier.padding(top = 20.dp), Arrangement.spacedBy(8.dp)) {
-                        val on = songs.isNotEmpty()
-                        Row(
-                            Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs, 0) }.background(c.accent, CircleShape),
-                            Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
-                        ) {
-                            PlayPauseIcon(false, 17.dp, c.onAccent)
-                            Words(say("Phát", "Play"), 16.sp, color = c.onAccent, weight = FontWeight.SemiBold)
-                        }
-                        Row(
-                            Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs.shuffled(), 0) }.border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape),
-                            Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
-                        ) {
-                            Icon(Glyphs.shuffle, 20.dp, c.text)
-                            Words(say("Trộn bài", "Shuffle"), 16.sp, weight = FontWeight.SemiBold)
-                        }
-                    }
+                    PlayPair(songs, Modifier.padding(top = 20.dp))
                     Row(Modifier.padding(top = 12.dp, bottom = 8.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         FindField(find, say("Tìm trong danh sách", "Search in this list"), { find = it }, Modifier.weight(1f))
                         Tool(Glyphs.sort, say("Sắp xếp", "Sort"), if (way != ways[0].first) c.accent else c.text) { openChoice(say("Sắp xếp", "Sort"), ways, way) { way = it; Kept.sort(name, it) } }
@@ -185,6 +170,8 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                             }
                         }
                     }
+                    val lost = if (local) Library.missing[place.id]?.songs?.size ?: 0 else 0
+                    if (lost > 0) MissingLine(place.id, lost, Modifier.padding(bottom = 8.dp))
                     if (only) Row(Modifier.padding(bottom = 6.dp), Arrangement.spacedBy(8.dp)) {
                         Words(if (Net.online) say("Chỉ hiện bài đã tải", "Showing downloaded songs only") else say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 13.sp, color = c.soft)
                         if (Net.online) Words(say("Hiện tất cả", "Show all"), 13.sp, Modifier.tap(null) { Kept.showDownloaded(false) }, color = c.accent, weight = FontWeight.Bold)
@@ -233,17 +220,17 @@ fun ListPage(place: Place, onBack: () -> Unit) {
         }
         Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
-            if (place.kind != "downloads") TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), songs, onBack) }
+            if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), songs, onBack) }
         }
     }
 }
 
 @Composable
-private fun TopButton(glyph: Glyph, label: String, onTap: () -> Unit) =
+fun TopButton(glyph: Glyph, label: String, onTap: () -> Unit) =
     Box(Modifier.size(42.dp).tap(label, onClick = onTap).background(Color(0x66141518), CircleShape), Alignment.Center) { Icon(glyph, 22.dp, Color.White) }
 
 @Composable
-private fun Tool(glyph: Glyph, label: String, color: Color, onTap: () -> Unit) {
+fun Tool(glyph: Glyph, label: String, color: Color, onTap: () -> Unit) {
     val c = LocalColors.current
     Box(Modifier.size(42.dp).tap(label, onClick = onTap).border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape), Alignment.Center) { Icon(glyph, 20.dp, color) }
 }
