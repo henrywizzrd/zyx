@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/layouts.android.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 138"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_138
 ---
 
 # layouts.android.tsx
@@ -16,10 +16,10 @@ tags:
 - [[NowProps]] - `imports` [EXTRACTED]
 - [[Streak()]] - `indirect_call` [INFERRED]
 - [[StreakProps]] - `imports` [EXTRACTED]
-- [[nowPlaying]] - `contains` [EXTRACTED]
+- [[nowPlaying_1]] - `contains` [EXTRACTED]
 - [[ref_expo_ui]] - `imports_from` [EXTRACTED]
 - [[ref_expo_widgets]] - `imports_from` [EXTRACTED]
-- [[streak_1]] - `contains` [EXTRACTED]
+- [[streak_2]] - `contains` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_138

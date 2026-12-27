@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 90"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_90
 ---
 
 # RoomsPanel()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
 - [[listPublicRooms()]] - `calls` [EXTRACTED]
 - [[mono()_1]] - `calls` [EXTRACTED]
-- [[open()_5]] - `contains` [EXTRACTED]
+- [[open()_14]] - `contains` [EXTRACTED]
 - [[openRoom()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
 - [[roomCover()]] - `calls` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_90

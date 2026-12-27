@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_14
 ---
 
 # PlayerIcons.tsx
@@ -16,6 +16,7 @@ tags:
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PauseGlyph()]] - `contains` [EXTRACTED]
 - [[PlayGlyph()]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `contains` [EXTRACTED]
@@ -34,4 +35,4 @@ tags:
 - [[tri()]] - `contains` [EXTRACTED]
 - [[useBounce()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_14

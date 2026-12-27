@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/GenreScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_27
 ---
 
 # GenreScreen.tsx
@@ -46,7 +46,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_112]] - `contains` [EXTRACTED]
+- [[styles_38]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_27

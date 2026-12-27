@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 69"
+community: "Community 71"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_71
 ---
 
 # ytmusic.ts
 
 ## Connections
-- [[ArtistPage_1]] - `contains` [EXTRACTED]
+- [[ArtistPage]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioInfo]] - `contains` [EXTRACTED]
 - [[CARD_KINDS]] - `contains` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Shelf]] - `contains` [EXTRACTED]
-- [[Song]] - `contains` [EXTRACTED]
+- [[Song_1]] - `contains` [EXTRACTED]
 - [[SuggestItem]] - `contains` [EXTRACTED]
 - [[SuggestKind]] - `contains` [EXTRACTED]
 - [[Suggestions]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[argb()]] - `contains` [EXTRACTED]
 - [[artistsOf()]] - `contains` [EXTRACTED]
-- [[browse()]] - `contains` [EXTRACTED]
+- [[browse()_1]] - `contains` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
 - [[coreTitle()]] - `contains` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[getBrowseSession()]] - `contains` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `contains` [EXTRACTED]
 - [[getChartShelves()]] - `contains` [EXTRACTED]
-- [[getCollection()]] - `contains` [EXTRACTED]
+- [[getCollection()_1]] - `contains` [EXTRACTED]
 - [[getExploreShelves()]] - `contains` [EXTRACTED]
 - [[getGenre()]] - `contains` [EXTRACTED]
 - [[getGenres()]] - `contains` [EXTRACTED]
@@ -72,6 +72,7 @@ tags:
 - [[loadPreferredClient()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[ownerOf()]] - `contains` [EXTRACTED]
+- [[plainArtist()]] - `contains` [EXTRACTED]
 - [[polyfills.ts]] - `imports_from` [EXTRACTED]
 - [[rawCard()]] - `contains` [EXTRACTED]
 - [[rawShelves()]] - `contains` [EXTRACTED]
@@ -81,7 +82,7 @@ tags:
 - [[searchFiltered()]] - `contains` [EXTRACTED]
 - [[searchMusic()]] - `contains` [EXTRACTED]
 - [[searchOnce()]] - `contains` [EXTRACTED]
-- [[searchPlaylists()]] - `contains` [EXTRACTED]
+- [[searchPlaylists()_1]] - `contains` [EXTRACTED]
 - [[searchSongs()]] - `contains` [EXTRACTED]
 - [[searchYouTube()]] - `contains` [EXTRACTED]
 - [[songsFrom()]] - `contains` [EXTRACTED]
@@ -101,4 +102,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_71

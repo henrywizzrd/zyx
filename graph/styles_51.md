@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 24"
-location: "L1514"
+community: "Community 31"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_31

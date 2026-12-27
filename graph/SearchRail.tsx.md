@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchRail.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_4
 ---
 
 # SearchRail.tsx
@@ -26,7 +26,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_61]] - `contains` [EXTRACTED]
+- [[styles_58]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_4

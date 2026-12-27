@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 8"
-location: "L48"
+community: "Community 31"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_31
 ---
 
 # .onPress()
 
 ## Connections
-- [[Item_1]] - `method` [EXTRACTED]
+- [[PlaylistRowItem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_31

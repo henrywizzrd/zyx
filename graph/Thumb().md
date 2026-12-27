@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 11"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_11
 ---
 
 # Thumb()
@@ -18,4 +18,4 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_11

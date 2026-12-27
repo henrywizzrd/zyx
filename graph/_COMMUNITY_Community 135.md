@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 135
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[bar()]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_2]] - code - src/components/deck/look.ts
-- [[hsl()]] - code - src/components/deck/look.ts
-- [[hueOf()]] - code - src/components/deck/look.ts
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[MaskedView_1]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[ring()]] - code - src/components/Glass.tsx
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[styles_19]] - code - src/components/MiniPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +28,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[deckLook()]] - degree 10, connects to 3 communities
-- [[hsl()]] - degree 6, connects to 1 community
-- [[bar()]] - degree 3, connects to 1 community
-- [[hueOf()]] - degree 2, connects to 1 community
+- [[MiniPlayer.tsx]] - degree 30, connects to 12 communities
+- [[solidShadow()]] - degree 11, connects to 7 communities
+- [[MiniPlayer()]] - degree 12, connects to 4 communities
+- [[ArtSlab()]] - degree 10, connects to 4 communities
+- [[pressIn()]] - degree 2, connects to 1 community

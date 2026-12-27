@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 84
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_8]] - code - scripts/ci/beta-variant.js
-- [[fs_9]] - code - scripts/ci/build-number.js
-- [[fs_10]] - code - scripts/ci/lab-prune.js
-- [[fs_11]] - code - scripts/ci/lab-variant.js
-- [[fs_12]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/build-number.js
-- [[j_2]] - code - scripts/ci/lab-variant.js
-- [[j_3]] - code - scripts/ci/set-channel.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[n]] - code - scripts/ci/build-number.js
-- [[ref_fs]] - concept
-- [[ref_supabase_supabase_js]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[AttachKind]] - code - src/data/social.ts
+- [[Attachment]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_3]] - code - src/data/social.ts
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_12]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[styles_102]] - code - src/components/PostComposer.tsx
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +42,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 26 edges to [[_COMMUNITY_Community 31]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 13 edges to [[_COMMUNITY_Community 36]]
+- 13 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 47]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 120]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 16, connects to 10 communities
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[manifest()]] - degree 2, connects to 1 community
+- [[PostComposer.tsx]] - degree 60, connects to 23 communities
+- [[currentAccount()]] - degree 84, connects to 21 communities
+- [[social.ts]] - degree 45, connects to 14 communities
+- [[PostComposer()]] - degree 16, connects to 7 communities
+- [[Attachment]] - degree 6, connects to 4 communities

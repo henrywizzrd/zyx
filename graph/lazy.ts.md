@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 8"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_1
 ---
 
 # lazy.ts
@@ -27,12 +27,13 @@ tags:
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Song]] - `imports` [EXTRACTED]
+- [[Song_1]] - `imports` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[audio()]] - `contains` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
@@ -56,4 +57,4 @@ tags:
 - [[ytmusic()]] - `contains` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_1

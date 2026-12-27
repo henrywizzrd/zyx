@@ -1,19 +1,19 @@
 ---
-source_file: "src/player/pausedSpot.ts"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 29"
-location: "L18"
+community: "Community 86"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_86
 ---
 
 # follow()
 
 ## Connections
-- [[PlayerProvider()]] - `calls` [EXTRACTED]
-- [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
-- [[pausedSpot.ts]] - `contains` [EXTRACTED]
+- [[HostChip()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_86

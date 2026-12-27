@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 130
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app]] - code - scripts/ci/android-release-tuning.js
-- [[fs_6]] - code - scripts/ci/android-release-tuning.js
-- [[g]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile]] - code - scripts/ci/android-release-tuning.js
-- [[more]] - code - scripts/ci/android-release-tuning.js
-- [[path_7]] - code - scripts/ci/android-release-tuning.js
-- [[props_8]] - code - scripts/ci/android-release-tuning.js
-- [[propsFile]] - code - scripts/ci/android-release-tuning.js
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[HOOK]] - code - scripts/test/code-player.test.js
+- [[VERSE]] - code - scripts/test/code-player.test.js
+- [[assert_3]] - code - scripts/test/code-player.test.js
+- [[code-player.test.js]] - code - scripts/test/code-player.test.js
+- [[fs_5]] - code - scripts/test/code-player.test.js
+- [[mod_2]] - code - scripts/test/code-player.test.js
+- [[path_6]] - code - scripts/test/code-player.test.js
+- [[show()]] - code - scripts/test/code-player.test.js
+- [[song()_1]] - code - scripts/test/code-player.test.js
+- [[src_3]] - code - scripts/test/code-player.test.js
+- [[test_2]] - code - scripts/test/code-player.test.js
+- [[ts_3]] - code - scripts/test/code-player.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[android-release-tuning.js]] - degree 11, connects to 2 communities
+- [[code-player.test.js]] - degree 16, connects to 5 communities

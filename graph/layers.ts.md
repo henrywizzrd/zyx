@@ -1,0 +1,88 @@
+---
+source_file: "src/components/paper/layers.ts"
+type: "code"
+community: "Community 17"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_17
+---
+
+# layers.ts
+
+## Connections
+- [[Card.tsx]] - `imports_from` [EXTRACTED]
+- [[PAPER_IMG]] - `contains` [EXTRACTED]
+- [[PAPER_PAGES]] - `contains` [EXTRACTED]
+- [[PaperLand]] - `contains` [EXTRACTED]
+- [[PaperLayer]] - `contains` [EXTRACTED]
+- [[PaperPage]] - `contains` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[Scene.tsx]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_bird_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_boat_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_card_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_fir_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_fir_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_fish_a_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_fish_b_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_fall_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_fall_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_5_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_6_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_7_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_land_5_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_home_sky_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_land_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_land_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_land_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_land_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_land_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_forest_play_sky_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_grain_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_5_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_6_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_land_5_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_home_sky_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_5_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_6_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_land_0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_land_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_land_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_land_3_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_land_4_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_sea_play_sky_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_weed_1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_weed_2_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_wing_far_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_paper_wing_near_webp]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_17

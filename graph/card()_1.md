@@ -1,23 +1,23 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 16"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_16
 ---
 
 # card()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[LiveTabScreen()]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[cover()_3]] - `calls` [EXTRACTED]
-- [[fmt()_5]] - `calls` [EXTRACTED]
+- [[cover()_4]] - `calls` [EXTRACTED]
+- [[fmt()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_16

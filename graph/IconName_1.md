@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 44"
-location: "L37"
+community: "Community 36"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_36
 ---
 
 # IconName
 
 ## Connections
-- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 4"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_4
 ---
 
 # TabWords()
@@ -22,4 +22,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_4

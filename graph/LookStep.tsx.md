@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_9
 ---
 
 # LookStep.tsx
@@ -37,7 +37,7 @@ tags:
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
-- [[lum()_2]] - `contains` [EXTRACTED]
+- [[lum()_3]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
@@ -45,6 +45,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[styles_59]] - `contains` [EXTRACTED]
+- [[styles_107]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_9

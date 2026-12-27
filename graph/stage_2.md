@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 93"
+community: "Community 57"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_57
 ---
 
 # stage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[playerStage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_57

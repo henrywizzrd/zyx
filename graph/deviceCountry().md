@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/deviceRegion.ts"
 type: "code"
-community: "Community 38"
+community: "Community 50"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_50
 ---
 
 # deviceCountry()
@@ -21,4 +21,4 @@ tags:
 - [[deviceTrendingRegion()]] - `calls` [EXTRACTED]
 - [[getCountry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_50

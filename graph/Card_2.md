@@ -12,7 +12,7 @@ tags:
 # Card
 
 ## Connections
-- [[Bar()_4]] - `calls` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
 - [[PlayDot()]] - `calls` [EXTRACTED]
 - [[PopFace()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[authorOf()]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
 - [[mono()_1]] - `calls` [EXTRACTED]
-- [[songOf()]] - `calls` [EXTRACTED]
+- [[songOf()_1]] - `calls` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAttachCover()]] - `calls` [EXTRACTED]

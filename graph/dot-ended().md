@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 35"
+community: "Community 37"
 location: "L1497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_37
 ---
 
 # .ended()
 
 ## Connections
 - [[FxSource]] - `method` [EXTRACTED]
-- [[sync()_2]] - `calls` [INFERRED]
+- [[sync()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_37

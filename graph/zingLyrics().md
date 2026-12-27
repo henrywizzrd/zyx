@@ -1,22 +1,22 @@
 ---
 source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 85"
+community: "Community 139"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_139
 ---
 
 # zingLyrics()
 
 ## Connections
-- [[call()_1]] - `calls` [EXTRACTED]
+- [[call()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 - [[warm()]] - `calls` [EXTRACTED]
 - [[zing.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_139

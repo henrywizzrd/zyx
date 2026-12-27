@@ -2,7 +2,7 @@
 source_file: "src/theme/skin.ts"
 type: "code"
 community: "Community 7"
-location: "L25"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -24,7 +24,7 @@ tags:
 - [[ClosedSign()]] - `calls` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[RoomCard()]] - `calls` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Row()_11]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
@@ -82,7 +82,7 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[names()_1]] - `calls` [EXTRACTED]
-- [[row()_9]] - `calls` [EXTRACTED]
+- [[row()_2]] - `calls` [EXTRACTED]
 - [[row()_8]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 

@@ -28,7 +28,7 @@ tags:
 - [[popRow()_1]] - `calls` [EXTRACTED]
 - [[shortSubOf()]] - `calls` [EXTRACTED]
 - [[subtitleOf()]] - `calls` [EXTRACTED]
-- [[tap()_2]] - `contains` [EXTRACTED]
+- [[tap()_1]] - `contains` [EXTRACTED]
 - [[titleOf()]] - `calls` [EXTRACTED]
 - [[whenPlayed()]] - `calls` [EXTRACTED]
 

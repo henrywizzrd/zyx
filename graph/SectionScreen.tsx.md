@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_3
 ---
 
 # SectionScreen.tsx
@@ -91,7 +91,7 @@ tags:
 - [[setSaved()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[songItem()]] - `contains` [EXTRACTED]
-- [[styles_107]] - `contains` [EXTRACTED]
+- [[styles_43]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -114,4 +114,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_3

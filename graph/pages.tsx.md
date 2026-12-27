@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_32
 ---
 
 # pages.tsx
@@ -46,11 +46,11 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Word()_1]] - `contains` [EXTRACTED]
+- [[Word()]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
-- [[at()_4]] - `contains` [EXTRACTED]
+- [[at()_3]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_3]] - `contains` [EXTRACTED]
+- [[clock()_2]] - `contains` [EXTRACTED]
 - [[epicChain.ts]] - `imports_from` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -74,7 +74,7 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_77]] - `contains` [EXTRACTED]
+- [[styles_52]] - `contains` [EXTRACTED]
 - [[useEchoes()]] - `imports` [EXTRACTED]
 - [[useEpicSize()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -83,4 +83,4 @@ tags:
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_32

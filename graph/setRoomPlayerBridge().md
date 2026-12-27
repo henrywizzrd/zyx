@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 3"
+community: "Community 53"
 location: "L462"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_53
 ---
 
 # setRoomPlayerBridge()
 
 ## Connections
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
-- [[Sync()_1]] - `calls` [EXTRACTED]
+- [[Sync()_2]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_53

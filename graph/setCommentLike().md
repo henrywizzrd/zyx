@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 37"
+community: "Community 47"
 location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_47
 ---
 
 # setCommentLike()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
-- [[like()_1]] - `calls` [EXTRACTED]
+- [[like()]] - `calls` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
-- [[sb()_6]] - `calls` [EXTRACTED]
+- [[sb()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_47

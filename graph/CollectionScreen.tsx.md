@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_28
 ---
 
 # CollectionScreen.tsx
@@ -48,7 +48,7 @@ tags:
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView()]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[Row_2]] - `contains` [EXTRACTED]
+- [[Row_1]] - `contains` [EXTRACTED]
 - [[RowDots()]] - `imports` [EXTRACTED]
 - [[SORT_ICON]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
@@ -150,7 +150,7 @@ tags:
 - [[songOrder.ts]] - `imports_from` [EXTRACTED]
 - [[sortSongs()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_111]] - `contains` [EXTRACTED]
+- [[styles_39]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `imports_from` [EXTRACTED]
@@ -177,4 +177,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_28

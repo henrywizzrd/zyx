@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 22"
-location: "L342"
+community: "Community 36"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_36
 ---
 
 # close()
 
 ## Connections
-- [[FloatPopup()]] - `contains` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_36

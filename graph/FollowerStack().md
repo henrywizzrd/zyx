@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 16"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_16
 ---
 
 # FollowerStack()
@@ -25,4 +25,4 @@ tags:
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useSession()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_16

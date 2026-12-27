@@ -1,22 +1,18 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 22"
-location: "L30"
+community: "Community 45"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_45
 ---
 
 # alpha()
 
 ## Connections
-- [[ChatPanel()]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
-- [[RoomPopups.tsx]] - `imports` [EXTRACTED]
-- [[inner()]] - `calls` [EXTRACTED]
-- [[row()_4]] - `calls` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[SegmentSwitch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_45

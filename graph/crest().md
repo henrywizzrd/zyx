@@ -1,18 +1,21 @@
 ---
-source_file: "src/components/deck/Sea.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 75"
-location: "L27"
+community: "Community 54"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_54
 ---
 
 # crest()
 
 ## Connections
-- [[Sea.tsx]] - `contains` [EXTRACTED]
-- [[Swelling]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[TimeLine_1]] - `calls` [EXTRACTED]
+- [[env()]] - `calls` [EXTRACTED]
+- [[strip()_1]] - `calls` [EXTRACTED]
+- [[swell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_54

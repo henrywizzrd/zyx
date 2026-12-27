@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 55"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_9
 ---
 
 # fonts.ts
@@ -23,8 +23,10 @@ tags:
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NO_FONT]] - `contains` [EXTRACTED]
 - [[NeedleStep.tsx]] - `imports_from` [EXTRACTED]
+- [[PAPER_FONT]] - `contains` [EXTRACTED]
 - [[POP_FONT]] - `contains` [EXTRACTED]
 - [[PageHeader()]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -45,4 +47,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[waiting]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_9

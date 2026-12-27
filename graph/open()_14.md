@@ -1,18 +1,20 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 8"
-location: "L27"
+community: "Community 86"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_86
 ---
 
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[notificationAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_86

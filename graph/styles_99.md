@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BordersScreen.tsx"
+source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 66"
-location: "L124"
+community: "Community 80"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_80
 ---
 
 # styles
 
 ## Connections
-- [[BordersScreen.tsx]] - `contains` [EXTRACTED]
+- [[RecentCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_80

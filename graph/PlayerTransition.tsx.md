@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 72"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_0
 ---
 
 # PlayerTransition.tsx
@@ -45,16 +45,17 @@ tags:
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NoLens()]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition()]] - `contains` [EXTRACTED]
-- [[Rect_3]] - `contains` [EXTRACTED]
+- [[Rect]] - `contains` [EXTRACTED]
 - [[RestingPlayer()]] - `contains` [EXTRACTED]
-- [[SPRING_7]] - `contains` [EXTRACTED]
+- [[SPRING_1]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeTransition()]] - `imports_from` [EXTRACTED]
-- [[TransitionContext_1]] - `contains` [EXTRACTED]
+- [[TransitionContext]] - `contains` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[beginMotion()]] - `imports` [EXTRACTED]
@@ -77,7 +78,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_103]] - `contains` [EXTRACTED]
+- [[styles_4]] - `contains` [EXTRACTED]
 - [[usePlayerActive()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `contains` [EXTRACTED]
@@ -85,4 +86,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vinylArt]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_0

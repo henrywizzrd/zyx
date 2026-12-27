@@ -1,77 +1,74 @@
 ---
 type: community
-members: 64
+members: 61
 ---
 
 # Community 24
 
-**Members:** 64 nodes
+**Members:** 61 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[CardWait()]] - code - src/screens/NowPlayingScreen.tsx
-- [[ClassicNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
-- [[LYRICS_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[LikePop()]] - code - src/screens/NowPlayingScreen.tsx
-- [[Look_2]] - code - src/screens/NowPlayingScreen.tsx
-- [[LookBody]] - code - src/screens/NowPlayingScreen.tsx
-- [[LookCard]] - code - src/screens/NowPlayingScreen.tsx
-- [[LyricsIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[MaskedView_5]] - code - src/screens/NowPlayingScreen.tsx
-- [[NONE]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen.tsx]] - code - src/screens/NowPlayingScreen.tsx
-- [[PICK_SPRING]] - code - src/screens/NowPlayingScreen.tsx
-- [[POP_INK_SHADOW]] - code - src/screens/NowPlayingScreen.tsx
-- [[Particle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[PlayerLookScope()]] - code - src/theme/ThemeProvider.tsx
-- [[PlayerTheme]] - code - src/screens/NowPlayingScreen.tsx
-- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[QUEUE_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[QueueIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[REPEAT_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[RestingPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[TrackSwap()]] - code - src/screens/NowPlayingScreen.tsx
-- [[V_ICON]] - code - src/screens/NowPlayingScreen.tsx
-- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[at()_2]] - code - src/components/Slider.tsx
-- [[change()]] - code - src/components/Slider.tsx
-- [[choose()]] - code - src/screens/NowPlayingScreen.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[controlRow()]] - code - src/screens/NowPlayingScreen.tsx
-- [[controls()]] - code - src/screens/NowPlayingScreen.tsx
-- [[dots()]] - code - src/components/Slider.tsx
-- [[finish()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[fmt()_3]] - code - src/screens/NowPlayingScreen.tsx
-- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
-- [[hold()_1]] - code - src/components/Slider.tsx
-- [[layoutMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[matSide()]] - code - src/screens/NowPlayingScreen.tsx
-- [[onColor()]] - code - src/screens/NowPlayingScreen.tsx
-- [[onPressIn()]] - code - src/components/PlayerIcons.tsx
-- [[onPressOut()]] - code - src/components/PlayerIcons.tsx
-- [[playerSkin()]] - code - src/screens/NowPlayingScreen.tsx
-- [[playerSkinDark()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlay()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlayInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popRound()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popSkip()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popToggle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[posMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[remember()]] - code - src/screens/NowPlayingScreen.tsx
-- [[setInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[setShowLyrics()]] - code - src/screens/NowPlayingScreen.tsx
-- [[settle()_2]] - code - src/screens/NowPlayingScreen.tsx
-- [[styles_51]] - code - src/screens/NowPlayingScreen.tsx
-- [[turns()]] - code - src/player/looks.ts
-- [[updatePos()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useBounce()]] - code - src/components/PlayerIcons.tsx
+- [[dot-open()]] - code - src/screens/HomeScreen.tsx
+- [[CodeSection()]] - code - src/screens/HomeScreen.tsx
+- [[CommunityInline()]] - code - src/screens/HomeScreen.tsx
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[HOME_TABS]] - code - src/screens/HomeScreen.tsx
+- [[HomeList()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen.tsx]] - code - src/screens/HomeScreen.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTab]] - code - src/screens/HomeScreen.tsx
+- [[LabStamp()]] - code - src/components/LabStamp.tsx
+- [[MaskedView_5]] - code - src/components/kit/EdgeFade.tsx
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[NO_POSTS]] - code - src/screens/HomeScreen.tsx
+- [[PlEntry]] - code - src/screens/HomeScreen.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[REGIONS]] - code - src/screens/HomeScreen.tsx
+- [[REGION_FLAG]] - code - src/screens/HomeScreen.tsx
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[SEC_ICON]] - code - src/screens/HomeScreen.tsx
+- [[ScrollViewRef]] - code - src/screens/HomeScreen.tsx
+- [[SecIcon]] - code - src/screens/HomeScreen.tsx
+- [[SwipeInline()]] - code - src/screens/HomeScreen.tsx
+- [[TUCKED]] - code - src/screens/HomeScreen.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[cover()_2]] - code - src/screens/HomeScreen.tsx
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[isPaper()]] - code - src/theme/skin.ts
+- [[libSubs]] - code - src/nav/homeEvents.ts
+- [[markSection()]] - code - src/components/paper/Scene.tsx
+- [[noRefresh()]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[onTabShown()]] - code - src/nav/homeEvents.ts
+- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[popIn()_1]] - code - src/screens/HomeScreen.tsx
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[render()_1]] - code - src/screens/HomeScreen.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[styles_30]] - code - src/screens/HomeScreen.tsx
+- [[subs_10]] - code - src/nav/homeEvents.ts
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[useFeedPrefs()]] - code - src/data/feedSwipe.ts
+- [[usePaperScale()]] - code - src/components/paper/Scene.tsx
 - [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,48 +78,66 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 14]]
-- 23 edges to [[_COMMUNITY_Community 28]]
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 13 edges to [[_COMMUNITY_Community 27]]
-- 12 edges to [[_COMMUNITY_Community 43]]
-- 9 edges to [[_COMMUNITY_Community 61]]
-- 9 edges to [[_COMMUNITY_Community 76]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 39]]
+- 49 edges to [[_COMMUNITY_Community 3]]
+- 21 edges to [[_COMMUNITY_Community 16]]
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 19 edges to [[_COMMUNITY_Community 20]]
+- 14 edges to [[_COMMUNITY_Community 80]]
+- 12 edges to [[_COMMUNITY_Community 27]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 73]]
+- 9 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[NowPlayingScreen.tsx]] - degree 154, connects to 34 communities
-- [[ClassicNowPlaying()]] - degree 43, connects to 12 communities
-- [[NowPlayingScreen()]] - degree 20, connects to 9 communities
+- [[HomeScreen.tsx]] - degree 225, connects to 51 communities
+- [[HomeScreen()]] - degree 44, connects to 16 communities
 - [[useRenderProbe()]] - degree 17, connects to 9 communities
-- [[Slider()]] - degree 21, connects to 6 communities
+- [[HomeSwitcher()]] - degree 18, connects to 7 communities
+- [[MyPlaylists()]] - degree 17, connects to 7 communities

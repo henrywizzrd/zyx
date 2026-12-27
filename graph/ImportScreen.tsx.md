@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 127"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_20
 ---
 
 # ImportScreen.tsx
@@ -21,11 +21,11 @@ tags:
 - [[ImportScreen()]] - `contains` [EXTRACTED]
 - [[NAMES]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
-- [[ORDER_1]] - `contains` [EXTRACTED]
+- [[ORDER]] - `contains` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_3]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[watchImport()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_20

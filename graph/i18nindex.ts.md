@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 0"
+community: "Community 118"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_118
 ---
 
 # i18n/index.ts
@@ -75,6 +75,7 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -132,4 +133,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_118

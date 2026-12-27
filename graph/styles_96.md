@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 64"
-location: "L253"
+community: "Community 80"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_80
 ---
 
 # styles
 
 ## Connections
-- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
+- [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_80

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/FeedList.tsx"
+source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 37"
-location: "L7"
+community: "Community 47"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_47
 ---
 
 # score()
 
 ## Connections
-- [[FeedList.tsx]] - `contains` [EXTRACTED]
-- [[rankPage()]] - `calls` [EXTRACTED]
+- [[feedSwipe.ts]] - `contains` [EXTRACTED]
+- [[more()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_47

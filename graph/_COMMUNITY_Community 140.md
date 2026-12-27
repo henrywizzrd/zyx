@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 140
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app]] - code - scripts/ci/android-release-tuning.js
+- [[fs_9]] - code - scripts/ci/android-release-tuning.js
+- [[g]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile]] - code - scripts/ci/android-release-tuning.js
+- [[more]] - code - scripts/ci/android-release-tuning.js
+- [[path_10]] - code - scripts/ci/android-release-tuning.js
+- [[props_8]] - code - scripts/ci/android-release-tuning.js
+- [[propsFile]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[Ctx_1]] - degree 7, connects to 1 community
+- [[android-release-tuning.js]] - degree 11, connects to 2 communities

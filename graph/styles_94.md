@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 62"
-location: "L1078"
+community: "Community 78"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_78
 ---
 
 # styles
 
 ## Connections
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_78

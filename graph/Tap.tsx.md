@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_42
 ---
 
 # Tap.tsx
@@ -35,7 +35,7 @@ tags:
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[DOWN]] - `contains` [EXTRACTED]
+- [[DOWN_1]] - `contains` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedHistoryScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -76,6 +76,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
@@ -87,7 +88,7 @@ tags:
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
-- [[Props_5]] - `contains` [EXTRACTED]
+- [[Props_7]] - `contains` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RISE]] - `contains` [EXTRACTED]
@@ -95,7 +96,7 @@ tags:
 - [[RoomCoverPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SQUISH]] - `contains` [EXTRACTED]
+- [[SQUISH_3]] - `contains` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -145,4 +146,4 @@ tags:
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_42

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 22"
+community: "Community 86"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_86
 ---
 
 # NotificationFeedbackType
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_86

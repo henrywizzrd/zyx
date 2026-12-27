@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MoreDots.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 1"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_1
 ---
 
 # PlayerDots()
@@ -18,6 +18,8 @@ tags:
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[LandPanel()]] - `calls` [EXTRACTED]
 - [[MoreDots.tsx]] - `contains` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
@@ -25,4 +27,4 @@ tags:
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_1

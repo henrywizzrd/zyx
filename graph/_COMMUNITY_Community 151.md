@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 151
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[userLink()]] - code - src/data/shareLink.ts
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,16 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[userLink()]] - degree 9, connects to 5 communities
-- [[shareMine()]] - degree 3, connects to 2 communities
-- [[shareMine()_1]] - degree 3, connects to 2 communities
-- [[shareProfile()]] - degree 2, connects to 1 community
+- [[Ctx_1]] - degree 7, connects to 1 community

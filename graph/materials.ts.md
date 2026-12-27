@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 21"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # materials.ts
@@ -18,7 +18,7 @@ tags:
 - [[GLASS_TYPES]] - `contains` [EXTRACTED]
 - [[Glass.tsx]] - `re_exports` [EXTRACTED]
 - [[GlassMaterial]] - `contains` [EXTRACTED]
-- [[LENS]] - `contains` [EXTRACTED]
+- [[LENS_1]] - `contains` [EXTRACTED]
 - [[Lens.tsx]] - `imports_from` [EXTRACTED]
 - [[LensLook]] - `contains` [EXTRACTED]
 - [[LensMaterial]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[rimShadow()]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_26

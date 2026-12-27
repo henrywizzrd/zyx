@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 10"
+community: "Community 34"
 location: "L1007"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_34
 ---
 
 # isLibraryEmpty()
@@ -15,4 +15,4 @@ tags:
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_34

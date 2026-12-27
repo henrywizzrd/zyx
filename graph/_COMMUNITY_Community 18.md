@@ -1,88 +1,78 @@
 ---
 type: community
-members: 75
+members: 65
 ---
 
 # Community 18
 
-**Members:** 75 nodes
+**Members:** 65 nodes
 
 ## Members
-- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
-- [[dot-updateTimeline()]] - code - src/widgets/types.ts
-- [[Base]] - code - src/widgets/types.ts
-- [[Conf]] - code - src/widgets/layouts.ios.tsx
-- [[DOT_1]] - code - src/widgets/looks.ts
-- [[Env]] - code - src/widgets/types.ts
-- [[Handle]] - code - src/widgets/types.ts
-- [[LOOK_IDS]] - code - src/widgets/looks.ts
-- [[Lib]] - code - src/widgets/sync.tsx
-- [[Look_1]] - code - src/widgets/types.ts
-- [[LookId]] - code - src/widgets/types.ts
-- [[Looks]] - code - src/widgets/types.ts
-- [[MINIMAL]] - code - src/widgets/looks.ts
-- [[NowPlaying()]] - code - src/widgets/layouts.android.tsx
-- [[NowPlaying()_1]] - code - src/widgets/layouts.ios.tsx
-- [[NowProps]] - code - src/widgets/types.ts
-- [[POP]] - code - src/widgets/looks.ts
-- [[Picked]] - code - src/widgets/looks.ts
-- [[Signed]] - code - src/widgets/check.ts
-- [[Streak()]] - code - src/widgets/layouts.android.tsx
-- [[Streak()_1]] - code - src/widgets/layouts.ios.tsx
-- [[StreakProps]] - code - src/widgets/types.ts
-- [[Sync()]] - code - src/widgets/sync.tsx
-- [[TOON]] - code - src/widgets/looks.ts
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[Test()]] - code - src/widgets/layouts.ios.tsx
-- [[WidgetSync()]] - code - src/widgets/sync.tsx
-- [[both()_1]] - code - src/widgets/looks.ts
-- [[buildLooks()]] - code - src/widgets/looks.ts
-- [[check.ts]] - code - src/widgets/check.ts
-- [[checkSigning()]] - code - src/widgets/check.ts
-- [[code()]] - code - src/widgets/looks.ts
-- [[cover()]] - code - src/widgets/sync.tsx
-- [[from()]] - code - src/widgets/looks.ts
-- [[getWidgetLooks()]] - code - src/widgets/looks.ts
-- [[go()]] - code - src/widgets/layouts.android.tsx
-- [[go()_1]] - code - src/widgets/layouts.android.tsx
-- [[hasWidgets]] - code - src/widgets/looks.ts
-- [[hex()_1]] - code - src/widgets/looks.ts
-- [[icons()]] - code - src/widgets/sync.tsx
-- [[layouts.android.tsx]] - code - src/widgets/layouts.android.tsx
-- [[layouts.ios.tsx]] - code - src/widgets/layouts.ios.tsx
-- [[layouts.ts]] - code - src/widgets/layouts.ts
-- [[nowPlaying]] - code - src/widgets/layouts.android.tsx
-- [[nowPlaying_1]] - code - src/widgets/layouts.ios.tsx
-- [[nowPlaying_2]] - code - src/widgets/layouts.ts
-- [[parseProfile()]] - code - src/widgets/check.ts
-- [[put()_1]] - code - src/widgets/sync.tsx
-- [[read()]] - code - src/widgets/check.ts
-- [[ref_assets_widget_next_png]] - concept
-- [[ref_assets_widget_pause_png]] - concept
-- [[ref_assets_widget_play_png]] - concept
-- [[ref_assets_widget_prev_png]] - concept
-- [[ref_expo_asset]] - concept
-- [[ref_expo_constants]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[ref_expo_ui]] - concept
-- [[ref_expo_widgets]] - concept
-- [[run()_1]] - code - src/widgets/sync.tsx
-- [[scheme()]] - code - src/widgets/sync.tsx
-- [[setWidgetLook()]] - code - src/widgets/looks.ts
-- [[shape]] - code - src/widgets/looks.ts
-- [[side()]] - code - src/widgets/layouts.android.tsx
-- [[side()_1]] - code - src/widgets/layouts.ios.tsx
-- [[skin()]] - code - src/widgets/looks.ts
-- [[streak_1]] - code - src/widgets/layouts.android.tsx
-- [[streak_2]] - code - src/widgets/layouts.ios.tsx
-- [[streak_3]] - code - src/widgets/layouts.ts
-- [[sync.tsx]] - code - src/widgets/sync.tsx
-- [[test_5]] - code - src/widgets/layouts.ios.tsx
-- [[useWidgetLooks()]] - code - src/widgets/looks.ts
-- [[verdict()]] - code - src/widgets/check.ts
-- [[widgets()]] - code - src/widgets/sync.tsx
-- [[widgetslooks.ts]] - code - src/widgets/looks.ts
-- [[widgetstypes.ts]] - code - src/widgets/types.ts
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES]] - code - src/data/alex.ts
+- [[LOCKED]] - code - src/screens/AlexScreen.tsx
+- [[MOODS]] - code - src/screens/AlexScreen.tsx
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[StringKey]] - code - src/i18n/strings.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_5]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[styles_23]] - code - src/screens/AlexScreen.tsx
+- [[subs_6]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,30 +82,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[sync.tsx]] - degree 32, connects to 10 communities
-- [[widgetslooks.ts]] - degree 37, connects to 9 communities
-- [[Sync()]] - degree 15, connects to 5 communities
-- [[checkSigning()]] - degree 9, connects to 3 communities
-- [[cover()]] - degree 5, connects to 3 communities
+- [[AlexScreen.tsx]] - degree 49, connects to 19 communities
+- [[StringKey]] - degree 19, connects to 15 communities
+- [[alex.ts]] - degree 76, connects to 6 communities

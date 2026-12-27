@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/layout.ts"
 type: "code"
-community: "Community 17"
+community: "Community 40"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_40
 ---
 
 # SearchLayout
@@ -16,4 +16,4 @@ tags:
 - [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[searchlayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_40

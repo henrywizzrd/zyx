@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_137
 ---
 
 # sync.tsx
@@ -45,4 +45,4 @@ tags:
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_137

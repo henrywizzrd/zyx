@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # MinimalPlayer.tsx
@@ -59,7 +59,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
-- [[styles_33]] - `contains` [EXTRACTED]
+- [[styles_9]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useFxSpeed()]] - `imports` [EXTRACTED]
 - [[useGrayCover()]] - `imports` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

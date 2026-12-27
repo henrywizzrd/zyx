@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 48"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_48
 ---
 
 # LogDayList()
@@ -23,4 +23,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_48

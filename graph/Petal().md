@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 85"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_85
 ---
 
 # Petal()
@@ -15,4 +15,4 @@ tags:
 - [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
 - [[FrameFx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_85

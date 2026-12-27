@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 118"
-location: "L73"
+community: "Community 0"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_0
 ---
 
 # pick()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_0

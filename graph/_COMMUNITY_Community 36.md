@@ -1,62 +1,59 @@
 ---
 type: community
-members: 49
+members: 46
 ---
 
 # Community 36
 
-**Members:** 49 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/nav/Nav.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[ImportFrom]] - code - src/data/importJob.ts
-- [[ImportStep]] - code - src/data/importJob.ts
-- [[MissingList]] - code - src/data/importMissing.ts
-- [[MissingSong]] - code - src/data/importMissing.ts
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[T]] - code - src/data/importJob.ts
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[ZyxList]] - code - src/data/shareLink.ts
-- [[afterFound()]] - code - src/data/importMissing.ts
-- [[all()]] - code - src/data/importMissing.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[end()_2]] - code - src/data/importJob.ts
-- [[forgetMissing()]] - code - src/data/importMissing.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[gone()_1]] - code - src/data/importJob.ts
-- [[importJob.ts]] - code - src/data/importJob.ts
-- [[importMissing.ts]] - code - src/data/importMissing.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepMissing()]] - code - src/data/importMissing.ts
-- [[leaveOut()]] - code - src/data/importMissing.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[missingOf()]] - code - src/data/importMissing.ts
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[parseYouTubeList()]] - code - src/data/importJob.ts
-- [[placeFor()]] - code - src/data/importMissing.ts
-- [[putFound()]] - code - src/data/importMissing.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[startImport()]] - code - src/data/importJob.ts
-- [[step_3]] - code - src/data/importJob.ts
-- [[subs_11]] - code - src/data/importJob.ts
-- [[took()]] - code - src/data/importJob.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
-- [[zyxListIn()]] - code - src/data/shareLink.ts
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look_3]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[close()_3]] - code - src/components/CommentsPopup.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()_1]] - code - src/components/PostCard.tsx
+- [[load()_1]] - code - src/components/CommentsPopup.tsx
+- [[load()_2]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[pulse()_1]] - code - src/components/TicketPost.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[send()_1]] - code - src/components/CommentsPopup.tsx
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_55]] - code - src/components/PostCard.tsx
+- [[styles_56]] - code - src/components/TicketPost.tsx
+- [[subs_14]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[withAlpha()_1]] - code - src/components/PostCard.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,51 +63,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 10]]
-- 24 edges to [[_COMMUNITY_Community 9]]
-- 13 edges to [[_COMMUNITY_Community 127]]
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 5]]
+- 24 edges to [[_COMMUNITY_Community 31]]
+- 16 edges to [[_COMMUNITY_Community 16]]
+- 15 edges to [[_COMMUNITY_Community 20]]
+- 13 edges to [[_COMMUNITY_Community 84]]
+- 12 edges to [[_COMMUNITY_Community 47]]
+- 12 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 - 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Nav.tsx]] - degree 62, connects to 31 communities
-- [[importJob.ts]] - degree 46, connects to 15 communities
-- [[shareLink.ts]] - degree 24, connects to 10 communities
-- [[importMissing.ts]] - degree 26, connects to 8 communities
-- [[startImport()]] - degree 24, connects to 8 communities
+- [[PostCard.tsx]] - degree 69, connects to 22 communities
+- [[CommentsPopup()]] - degree 21, connects to 9 communities
+- [[TicketPost.tsx]] - degree 32, connects to 8 communities
+- [[PostCard()]] - degree 29, connects to 8 communities
+- [[AttachThumb()]] - degree 9, connects to 6 communities

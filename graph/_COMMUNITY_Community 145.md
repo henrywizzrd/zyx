@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 145
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[f()_5]] - code - src/theme/effects/scenes.ts
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[Conf]] - code - src/widgets/layouts.ios.tsx
+- [[LookId]] - code - src/widgets/types.ts
+- [[NowPlaying()_1]] - code - src/widgets/layouts.ios.tsx
+- [[Streak()_1]] - code - src/widgets/layouts.ios.tsx
+- [[Test()]] - code - src/widgets/layouts.ios.tsx
+- [[layouts.ios.tsx]] - code - src/widgets/layouts.ios.tsx
+- [[nowPlaying_2]] - code - src/widgets/layouts.ios.tsx
+- [[side()_1]] - code - src/widgets/layouts.ios.tsx
+- [[streak_3]] - code - src/widgets/layouts.ios.tsx
+- [[test_6]] - code - src/widgets/layouts.ios.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[scenes.ts]] - degree 8, connects to 2 communities
-- [[auroraSkySvg()]] - degree 5, connects to 2 communities
-- [[meteorSkySvg()]] - degree 5, connects to 2 communities
-- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
-- [[PETAL_PATH]] - degree 2, connects to 1 community
+- [[LookId]] - degree 4, connects to 3 communities
+- [[layouts.ios.tsx]] - degree 13, connects to 2 communities

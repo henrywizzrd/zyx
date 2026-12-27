@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 119"
+community: "Community 136"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_136
 ---
 
 # fromHsl()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[accentOf()]] - `calls` [EXTRACTED]
 - [[coverGradient.ts]] - `contains` [EXTRACTED]
-- [[f()]] - `contains` [EXTRACTED]
+- [[f()_2]] - `contains` [EXTRACTED]
 - [[palette()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_136

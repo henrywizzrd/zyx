@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # MOVE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

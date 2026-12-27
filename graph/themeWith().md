@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 17"
-location: "L296"
+community: "Community 2"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_2
 ---
 
 # themeWith()
@@ -21,4 +21,4 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[pickLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_2

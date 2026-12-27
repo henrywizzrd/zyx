@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 0"
-location: "L35"
+community: "Community 100"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_100
 ---
 
 # subs
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[importJob.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_100

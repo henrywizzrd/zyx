@@ -1,58 +1,57 @@
 ---
 type: community
-members: 45
+members: 44
 ---
 
 # Community 40
 
-**Members:** 45 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[anon]] - code
-- [[host]] - code
-- [[m_1]] - code
-- [[me_1]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CodeArt()]] - code - src/components/LookArt.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[DEFAULT_1]] - code - src/components/search/layout.ts
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[HomeArt]] - code - src/components/LookArt.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[LINE_1]] - code - src/components/LookArt.tsx
+- [[Look_4]] - code - src/theme/ThemeProvider.tsx
+- [[LookArt.tsx]] - code - src/components/LookArt.tsx
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PaperArt]] - code - src/components/paper/Scene.tsx
+- [[PaperGround]] - code - src/components/paper/Scene.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[SCENES]] - code - src/components/LookArt.tsx
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[StyleArt()]] - code - src/components/LookArt.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[bit()]] - code - src/components/LookArt.tsx
+- [[box()_1]] - code - src/components/LookArt.tsx
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[one()_1]] - code - src/components/search/layout.ts
+- [[paint()]] - code - src/components/LookArt.tsx
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[subs_15]] - code - src/components/search/layout.ts
+- [[toonDark()]] - code - src/theme/skin.ts
+- [[win()]] - code - src/components/LookArt.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,14 +61,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 120]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 23 edges to [[_COMMUNITY_Community 2]]
+- 18 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[anon]] - degree 7, connects to 3 communities
-- [[public.rooms]] - degree 25, connects to 2 communities
-- [[015_music_rooms.sql]] - degree 27, connects to 1 community
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
+- [[AppBackground.tsx]] - degree 29, connects to 12 communities
+- [[LookArt.tsx]] - degree 35, connects to 9 communities
+- [[searchlayout.ts]] - degree 23, connects to 7 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[PageBackdrop()]] - degree 13, connects to 3 communities

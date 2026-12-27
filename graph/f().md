@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverGradient.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 119"
-location: "L31"
+community: "Community 1"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_1
 ---
 
 # f()
 
 ## Connections
-- [[fromHsl()]] - `contains` [EXTRACTED]
+- [[toRgb()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_1

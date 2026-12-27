@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/pausedSpot.ts"
 type: "code"
-community: "Community 29"
+community: "Community 62"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_62
 ---
 
 # fresh()
@@ -16,4 +16,4 @@ tags:
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
 - [[pausedSpot.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_62

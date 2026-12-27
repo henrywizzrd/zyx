@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 123
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[assert_3]] - code - scripts/test/import-missing.test.js
-- [[fill()]] - code - scripts/test/import-missing.test.js
-- [[fs_3]] - code - scripts/test/import-missing.test.js
-- [[has()_1]] - code - scripts/test/import-missing.test.js
-- [[import-missing.test.js]] - code - scripts/test/import-missing.test.js
-- [[mod_2]] - code - scripts/test/import-missing.test.js
-- [[path_4]] - code - scripts/test/import-missing.test.js
-- [[pure]] - code - scripts/test/import-missing.test.js
-- [[src_3]] - code - scripts/test/import-missing.test.js
-- [[test_2]] - code - scripts/test/import-missing.test.js
-- [[ts_3]] - code - scripts/test/import-missing.test.js
-- [[want()]] - code - scripts/test/import-missing.test.js
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 128]]
 
 ## Top bridge nodes
-- [[import-missing.test.js]] - degree 16, connects to 5 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

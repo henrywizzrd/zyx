@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 2"
-location: "L20"
+community: "Community 4"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_4
 ---
 
 # isCode()
@@ -51,13 +51,13 @@ tags:
 - [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
-- [[Quick()_1]] - `calls` [EXTRACTED]
+- [[Quick()]] - `calls` [EXTRACTED]
 - [[Recent()]] - `calls` [EXTRACTED]
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Round()]] - `calls` [EXTRACTED]
+- [[Round()_2]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchRail()]] - `calls` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports` [EXTRACTED]
@@ -69,7 +69,7 @@ tags:
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_3]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
@@ -78,14 +78,14 @@ tags:
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports` [EXTRACTED]
 - [[blocks()]] - `calls` [EXTRACTED]
-- [[card()_3]] - `calls` [EXTRACTED]
+- [[card()]] - `calls` [EXTRACTED]
 - [[chipSkin()]] - `calls` [EXTRACTED]
 - [[header()]] - `calls` [EXTRACTED]
 - [[inWindow()]] - `calls` [EXTRACTED]
 - [[notchPath()_1]] - `calls` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
-- [[row()_9]] - `calls` [EXTRACTED]
+- [[row()_2]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[tile()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_4

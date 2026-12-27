@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # useLyrics()
@@ -26,6 +26,8 @@ tags:
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
@@ -33,4 +35,4 @@ tags:
 - [[fetchLyrics()]] - `calls` [EXTRACTED]
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

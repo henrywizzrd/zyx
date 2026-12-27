@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Community 148
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[rng()]] - code - src/components/kit/ToonSnow.tsx
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_21]] - code - src/components/kit/ToonSnow.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,17 +25,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[SmokeSky()]] - degree 9, connects to 6 communities
-- [[Canvas]] - degree 7, connects to 3 communities
-- [[StarrySky()]] - degree 5, connects to 3 communities
-- [[SvgScene()]] - degree 5, connects to 3 communities
-- [[ThemeScene()]] - degree 5, connects to 2 communities
+- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
+- [[SnowCap]] - degree 5, connects to 3 communities
+- [[FallingFlake]] - degree 4, connects to 2 communities

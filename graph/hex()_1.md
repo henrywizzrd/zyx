@@ -1,19 +1,18 @@
 ---
-source_file: "src/widgets/looks.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 18"
-location: "L23"
+community: "Community 79"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_79
 ---
 
 # hex()
 
 ## Connections
-- [[buildLooks()]] - `calls` [EXTRACTED]
-- [[from()]] - `calls` [EXTRACTED]
-- [[widgetslooks.ts]] - `contains` [EXTRACTED]
+- [[build()_4]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_79

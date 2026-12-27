@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # usePlayerActive()
@@ -20,6 +20,8 @@ tags:
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

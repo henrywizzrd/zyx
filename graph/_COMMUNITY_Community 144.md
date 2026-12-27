@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 144
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[f()_3]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 91]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

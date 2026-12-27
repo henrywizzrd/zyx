@@ -1,82 +1,78 @@
 ---
 type: community
-members: 69
+members: 65
 ---
 
 # Community 20
 
-**Members:** 69 nodes
+**Members:** 65 nodes
 
 ## Members
-- [[BANKS]] - code - src/screens/SupportScreen.tsx
-- [[BILLS]] - code - src/data/donations.ts
-- [[Bill]] - code - src/data/donations.ts
+- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[Block()]] - code - src/screens/SupportScreen.tsx
-- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
 - [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
 - [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
 - [[DonorRow()]] - code - src/screens/SupportScreen.tsx
-- [[FILTERS_1]] - code - src/screens/StatementScreen.tsx
-- [[Filter_1]] - code - src/screens/StatementScreen.tsx
-- [[Funding]] - code - src/data/donations.ts
+- [[EditHome()]] - code - src/components/HomeMini.tsx
 - [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[Goal()]] - code - src/screens/SupportScreen.tsx
-- [[Goals]] - code - src/data/donations.ts
+- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[Group()]] - code - src/components/SettingsUI.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
 - [[ImportMissingScreen()]] - code - src/screens/ImportMissingScreen.tsx
 - [[ImportMissingScreen.tsx]] - code - src/screens/ImportMissingScreen.tsx
-- [[Milestone]] - code - src/data/donations.ts
+- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
+- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
+- [[Label()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[LookShelf()]] - code - src/components/LookShelf.tsx
+- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[MoreSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[NAMES]] - code - src/screens/ImportScreen.tsx
+- [[ORDER]] - code - src/screens/ImportScreen.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
 - [[PageHeader()]] - code - src/components/SettingsUI.tsx
 - [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()_3]] - code - src/components/SettingsUI.tsx
-- [[SERVER_USD]] - code - src/data/donations.ts
+- [[Row()_4]] - code - src/components/SettingsUI.tsx
 - [[SearchArt]] - code - src/components/LookArt.tsx
 - [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
 - [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
+- [[SearchSongsScreen()]] - code - src/screens/SearchSongsScreen.tsx
+- [[SearchSongsScreen.tsx]] - code - src/screens/SearchSongsScreen.tsx
 - [[Seg()_2]] - code - src/components/SettingsUI.tsx
+- [[Seg()_3]] - code - src/screens/LogOverview.tsx
 - [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
-- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
 - [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[Toggle()]] - code - src/components/SettingsUI.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Way]] - code - src/data/donations.ts
-- [[amount()]] - code - src/screens/StatementScreen.tsx
-- [[build()_1]] - code - src/data/donations.ts
-- [[copy()_1]] - code - src/screens/ImportMissingScreen.tsx
-- [[count()_1]] - code - src/screens/StatementScreen.tsx
-- [[day()]] - code - src/screens/StatementScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[giftHint()]] - code - src/screens/StatementScreen.tsx
-- [[goals()]] - code - src/data/donations.ts
-- [[iso()]] - code - src/data/donations.ts
-- [[money()]] - code - src/screens/StatementScreen.tsx
-- [[num()]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[ranking()]] - code - src/data/donations.ts
-- [[ref_assets_support_qr_momo_png]] - concept
-- [[ref_assets_support_qr_tcb_png]] - concept
-- [[ref_assets_support_qr_vcb_png]] - concept
+- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
+- [[WideButton()]] - code - src/components/WideButton.tsx
+- [[WideButton.tsx]] - code - src/components/WideButton.tsx
+- [[clearImport()]] - code - src/data/importJob.ts
+- [[drop()_3]] - code - src/components/HomeMini.tsx
+- [[flip()]] - code - src/components/HomeMini.tsx
+- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[getMissing()]] - code - src/data/importMissing.ts
+- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[nameOf()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[note()]] - code - src/screens/ImportScreen.tsx
+- [[onScroll()]] - code - src/screens/SearchSongsScreen.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[sameLayout()]] - code - src/components/search/layout.ts
-- [[sb()_4]] - code - src/data/donations.ts
-- [[serverMonth()]] - code - src/data/donations.ts
 - [[set()_3]] - code - src/screens/SearchLayoutScreen.tsx
+- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[setPop()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[shortDay()]] - code - src/screens/SupportScreen.tsx
-- [[styles_45]] - code - src/components/SettingsUI.tsx
-- [[styles_46]] - code - src/screens/StatementScreen.tsx
-- [[styles_47]] - code - src/screens/SupportScreen.tsx
-- [[usd()]] - code - src/screens/SupportScreen.tsx
-- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[styles_26]] - code - src/components/SettingsUI.tsx
 - [[useContentInsets()]] - code - src/components/FloatingDock.tsx
-- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
-- [[wayOf()]] - code - src/data/donations.ts
+- [[useHomeReset()]] - code - src/components/HomeMini.tsx
+- [[useImport()]] - code - src/data/importJob.ts
+- [[useT()]] - code - src/i18n/index.ts
+- [[useTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[watchImport()]] - code - src/data/importJob.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,59 +82,95 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_Community 1]]
-- 51 edges to [[_COMMUNITY_Community 0]]
-- 41 edges to [[_COMMUNITY_Community 39]]
-- 40 edges to [[_COMMUNITY_Community 17]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 101]]
-- 14 edges to [[_COMMUNITY_Community 60]]
-- 14 edges to [[_COMMUNITY_Community 33]]
-- 10 edges to [[_COMMUNITY_Community 127]]
-- 9 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 124]]
-- 4 edges to [[_COMMUNITY_Community 117]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 143]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 78 edges to [[_COMMUNITY_Community 16]]
+- 62 edges to [[_COMMUNITY_Community 3]]
+- 58 edges to [[_COMMUNITY_Community 2]]
+- 50 edges to [[_COMMUNITY_Community 46]]
+- 46 edges to [[_COMMUNITY_Community 4]]
+- 38 edges to [[_COMMUNITY_Community 43]]
+- 35 edges to [[_COMMUNITY_Community 7]]
+- 31 edges to [[_COMMUNITY_Community 64]]
+- 28 edges to [[_COMMUNITY_Community 42]]
+- 26 edges to [[_COMMUNITY_Community 45]]
+- 25 edges to [[_COMMUNITY_Community 27]]
+- 25 edges to [[_COMMUNITY_Community 61]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 24 edges to [[_COMMUNITY_Community 31]]
+- 21 edges to [[_COMMUNITY_Community 6]]
+- 19 edges to [[_COMMUNITY_Community 24]]
+- 18 edges to [[_COMMUNITY_Community 40]]
+- 18 edges to [[_COMMUNITY_Community 113]]
+- 18 edges to [[_COMMUNITY_Community 25]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 48]]
+- 16 edges to [[_COMMUNITY_Community 97]]
+- 15 edges to [[_COMMUNITY_Community 72]]
+- 15 edges to [[_COMMUNITY_Community 36]]
+- 13 edges to [[_COMMUNITY_Community 44]]
+- 13 edges to [[_COMMUNITY_Community 118]]
+- 13 edges to [[_COMMUNITY_Community 13]]
+- 13 edges to [[_COMMUNITY_Community 14]]
+- 12 edges to [[_COMMUNITY_Community 90]]
+- 12 edges to [[_COMMUNITY_Community 78]]
+- 11 edges to [[_COMMUNITY_Community 105]]
+- 11 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 100]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 122]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[useContentInsets()]] - degree 80, connects to 28 communities
-- [[SettingsUI.tsx]] - degree 52, connects to 19 communities
-- [[PageHeader()]] - degree 42, connects to 17 communities
-- [[useAnimatedBack()]] - degree 37, connects to 16 communities
-- [[ImportMissingScreen.tsx]] - degree 35, connects to 14 communities
+- [[useT()]] - degree 300, connects to 68 communities
+- [[useTheme()]] - degree 349, connects to 65 communities
+- [[useContentInsets()]] - degree 80, connects to 25 communities
+- [[ImportScreen.tsx]] - degree 50, connects to 20 communities
+- [[SettingsUI.tsx]] - degree 52, connects to 17 communities

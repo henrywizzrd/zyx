@@ -12,6 +12,6 @@ tags:
 # .onPressIn()
 
 ## Connections
-- [[squish()_1]] - `method` [EXTRACTED]
+- [[squish()_2]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

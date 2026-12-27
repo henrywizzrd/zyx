@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_11
 ---
 
 # MyCollectionScreen.tsx
@@ -51,7 +51,7 @@ tags:
 - [[collectionHas()]] - `imports` [EXTRACTED]
 - [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[getCollection()_1]] - `imports` [EXTRACTED]
+- [[getCollection()]] - `imports` [EXTRACTED]
 - [[getLikedTracks()]] - `imports` [EXTRACTED]
 - [[getPlaylistTracks()]] - `imports` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
@@ -77,8 +77,8 @@ tags:
 - [[showToast()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[songOf()_1]] - `imports` [EXTRACTED]
-- [[styles_108]] - `contains` [EXTRACTED]
+- [[songOf()]] - `imports` [EXTRACTED]
+- [[styles_12]] - `contains` [EXTRACTED]
 - [[swapPlaces()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_11

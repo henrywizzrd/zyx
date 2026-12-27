@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_72
 ---
 
 # RoomScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()]] - `imports` [EXTRACTED]
+- [[Avatar()_1]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverRing()]] - `contains` [EXTRACTED]
 - [[ENDS]] - `contains` [EXTRACTED]
@@ -72,7 +72,7 @@ tags:
 - [[componentslayout.ts]] - `imports_from` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[endLive()]] - `imports` [EXTRACTED]
-- [[fmtTime()]] - `contains` [EXTRACTED]
+- [[fmtTime()_1]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `imports` [EXTRACTED]
 - [[hostControl()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -98,7 +98,7 @@ tags:
 - [[sendMessage()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_56]] - `contains` [EXTRACTED]
+- [[styles_92]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -112,4 +112,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_72

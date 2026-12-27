@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alexEyes.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 89"
-location: "L16"
+community: "Community 79"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_79
 ---
 
 # subs
 
 ## Connections
-- [[alexEyes.ts]] - `contains` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_79

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # HaloNowPlaying()
@@ -29,7 +29,7 @@ tags:
 - [[Volume]] - `calls` [EXTRACTED]
 - [[onInk()]] - `contains` [EXTRACTED]
 - [[ringFraction()]] - `calls` [EXTRACTED]
-- [[round()_1]] - `contains` [EXTRACTED]
+- [[round()]] - `contains` [EXTRACTED]
 - [[selectionAsync()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

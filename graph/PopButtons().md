@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 11"
-location: "L89"
+community: "Community 7"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_7
 ---
 
 # PopButtons()
@@ -30,7 +30,7 @@ tags:
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[Sheet()_2]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_3]] - `calls` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[one()]] - `contains` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_7

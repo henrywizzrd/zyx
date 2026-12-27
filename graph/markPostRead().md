@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 42"
+community: "Community 36"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_36
 ---
 
 # markPostRead()
@@ -15,8 +15,8 @@ tags:
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[comment()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
+- [[load()_2]] - `calls` [EXTRACTED]
 - [[openPost()]] - `calls` [EXTRACTED]
 - [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_36

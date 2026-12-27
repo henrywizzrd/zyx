@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 153
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[f()_5]] - code - src/theme/effects/scenes.ts
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[matchAll()]] - degree 6, connects to 2 communities
+- [[scenes.ts]] - degree 8, connects to 2 communities
+- [[auroraSkySvg()]] - degree 5, connects to 2 communities
+- [[meteorSkySvg()]] - degree 5, connects to 2 communities
+- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
+- [[PETAL_PATH]] - degree 2, connects to 1 community

@@ -1,46 +1,49 @@
 ---
 type: community
-members: 33
+members: 36
 ---
 
 # Community 57
 
-**Members:** 33 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_1]] - code - src/debug/perfFlags.ts
-- [[set()_7]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_3]] - code - src/debug/bench.ts
-- [[styles_88]] - code - src/debug/FpsMeter.tsx
-- [[subs_22]] - code - src/debug/bench.ts
-- [[subs_23]] - code - src/debug/perfFlags.ts
-- [[sweep()_1]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[Drift()]] - code - src/components/codeui/MapBackground.tsx
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[MAP_SECONDS]] - code - src/components/codeui/mapShader.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[MapBackground()]] - code - src/components/codeui/MapBackground.tsx
+- [[MapBackground.tsx]] - code - src/components/codeui/MapBackground.tsx
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[Stage_1]] - code - src/components/playerStage.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[clock_2]] - code - src/components/codeui/MapBackground.tsx
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[listeners_4]] - code - src/components/playerStage.ts
+- [[load()_4]] - code - src/components/glass/blurLevel.ts
+- [[mapShader()]] - code - src/components/codeui/mapShader.ts
+- [[mapShader.ts]] - code - src/components/codeui/mapShader.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[ref_assets_code_map_png]] - concept
+- [[save()_2]] - code - src/components/glass/blurLevel.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subs_24]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_4]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_5]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,23 +53,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 9 communities
-- [[usePerfFlags()]] - degree 13, connects to 8 communities
-- [[bench.ts]] - degree 26, connects to 5 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 3 communities
-- [[runBench()]] - degree 8, connects to 3 communities
+- [[MapBackground.tsx]] - degree 17, connects to 6 communities
+- [[blurLevel.ts]] - degree 31, connects to 5 communities
+- [[useAmbientOff()]] - degree 8, connects to 4 communities
+- [[playerStage.ts]] - degree 11, connects to 3 communities
+- [[useBlurLevel()]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 28"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_28
 ---
 
 # CollectionScreen()
@@ -54,7 +54,7 @@ tags:
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
 - [[menuFor()]] - `contains` [EXTRACTED]
 - [[onDownloadAll()]] - `contains` [EXTRACTED]
-- [[openMore()]] - `contains` [EXTRACTED]
+- [[openMore()_1]] - `contains` [EXTRACTED]
 - [[openOwner()]] - `contains` [EXTRACTED]
 - [[openSort()]] - `contains` [EXTRACTED]
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[useToonFace()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_28

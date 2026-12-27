@@ -1,20 +1,20 @@
 ---
 source_file: "src/data/songOrder.ts"
 type: "code"
-community: "Community 9"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_28
 ---
 
 # songOrder.ts
 
 ## Connections
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Song_1]] - `contains` [EXTRACTED]
+- [[Song]] - `contains` [EXTRACTED]
 - [[SongOrder]] - `contains` [EXTRACTED]
 - [[sortSongs()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_28

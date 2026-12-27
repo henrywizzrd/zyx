@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 73"
-location: "L96"
+community: "Community 40"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_40
 ---
 
 # CoverBackdrop()
@@ -17,4 +17,4 @@ tags:
 - [[PageBackdrop()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_40

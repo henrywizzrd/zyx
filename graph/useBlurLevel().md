@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 93"
+community: "Community 57"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_57
 ---
 
 # useBlurLevel()
@@ -20,7 +20,7 @@ tags:
 - [[MapBackground.tsx]] - `imports` [EXTRACTED]
 - [[blurLevel.ts]] - `contains` [EXTRACTED]
 - [[levelOf()]] - `calls` [EXTRACTED]
-- [[load()_5]] - `calls` [EXTRACTED]
-- [[subscribe()_6]] - `indirect_call` [INFERRED]
+- [[load()_4]] - `calls` [EXTRACTED]
+- [[subscribe()_4]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_57

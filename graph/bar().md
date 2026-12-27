@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/deck/look.ts"
+source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 135"
-location: "L64"
+community: "Community 14"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_14
 ---
 
 # bar()
 
 ## Connections
-- [[dot-lamp()]] - `calls` [EXTRACTED]
-- [[deckLook()]] - `calls` [EXTRACTED]
-- [[look.ts]] - `contains` [EXTRACTED]
+- [[PauseGlyph()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_14

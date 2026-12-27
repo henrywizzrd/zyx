@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 54"
-location: "L146"
+community: "Community 56"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_56
 ---
 
 # end()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
+- [[close()_4]] - `calls` [EXTRACTED]
+- [[dismiss()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_56

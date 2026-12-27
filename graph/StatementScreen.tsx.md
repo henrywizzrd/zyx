@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_43
 ---
 
 # StatementScreen.tsx
@@ -16,14 +16,14 @@ tags:
 - [[CHANNEL_KEY]] - `contains` [EXTRACTED]
 - [[Donation]] - `imports` [EXTRACTED]
 - [[DonorRow()]] - `imports` [EXTRACTED]
-- [[FILTERS_1]] - `contains` [EXTRACTED]
+- [[FILTERS]] - `contains` [EXTRACTED]
 - [[Filter_1]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_3]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[Seg()_2]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StatementScreen()]] - `contains` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shortDay()]] - `imports` [EXTRACTED]
-- [[styles_46]] - `contains` [EXTRACTED]
+- [[styles_63]] - `contains` [EXTRACTED]
 - [[usd()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFundingPage()]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wayOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ToonSnow.tsx"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 77"
-location: "L133"
+community: "Community 9"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[GenresStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 70"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_94
 ---
 
 # skin.ts
@@ -26,6 +26,7 @@ tags:
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[CODE]] - `contains` [EXTRACTED]
 - [[CODE_SKIN]] - `contains` [EXTRACTED]
+- [[Card.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -66,7 +67,11 @@ tags:
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PAPER_1]] - `contains` [EXTRACTED]
+- [[PAPER_EDGE]] - `contains` [EXTRACTED]
 - [[Palette]] - `imports` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperScene]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -79,6 +84,7 @@ tags:
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
+- [[Scene.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -112,7 +118,7 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_5]] - `contains` [EXTRACTED]
+- [[cache_7]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
@@ -120,17 +126,20 @@ tags:
 - [[isHaze()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isMinimal()]] - `contains` [EXTRACTED]
+- [[isPaper()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `contains` [EXTRACTED]
 - [[isToon()]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[matChip()]] - `contains` [EXTRACTED]
 - [[material()]] - `contains` [EXTRACTED]
 - [[mono()_1]] - `contains` [EXTRACTED]
+- [[paper()]] - `contains` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[popupFill.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_material_material_color_utilities]] - `imports_from` [EXTRACTED]
 - [[rgb()_1]] - `contains` [EXTRACTED]
+- [[rgbOf()_2]] - `contains` [EXTRACTED]
 - [[setSkinMode()]] - `contains` [EXTRACTED]
 - [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
@@ -143,4 +152,4 @@ tags:
 - [[toonSky()]] - `contains` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_94

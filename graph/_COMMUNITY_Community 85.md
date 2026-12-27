@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 85
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Status_3]] - code - src/music/lyrics.ts
-- [[cache_7]] - code - src/music/lyrics.ts
-- [[call()_1]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight_1]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[norm()_2]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()_2]] - code - src/components/AvatarFrame.tsx
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,24 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 11 edges to [[_COMMUNITY_Community 117]]
+- 10 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 27, connects to 12 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[AvatarFrame.tsx]] - degree 41, connects to 11 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[FrameFx()]] - degree 9, connects to 1 community

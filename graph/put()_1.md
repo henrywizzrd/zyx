@@ -1,17 +1,18 @@
 ---
-source_file: "src/widgets/sync.tsx"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 18"
-location: "L89"
+community: "Community 106"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_106
 ---
 
 # put()
 
 ## Connections
-- [[icons()]] - `contains` [EXTRACTED]
+- [[asset()_1]] - `calls` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_106

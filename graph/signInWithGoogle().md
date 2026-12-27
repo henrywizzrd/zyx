@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 63"
+community: "Community 39"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_39
 ---
 
 # signInWithGoogle()
@@ -18,6 +18,6 @@ tags:
 - [[google()]] - `calls` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
 - [[ref_expo_web_browser]] - `imports_from` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_39

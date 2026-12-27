@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/variant.ts"
 type: "code"
-community: "Community 39"
+community: "Community 46"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_46
 ---
 
 # variant.ts
@@ -21,4 +21,4 @@ tags:
 - [[isLab()]] - `contains` [EXTRACTED]
 - [[playerlooks.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_46

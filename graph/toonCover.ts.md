@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 59"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_79
 ---
 
 # toonCover.ts
@@ -20,15 +20,15 @@ tags:
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[hex()_4]] - `contains` [EXTRACTED]
-- [[jobs_1]] - `contains` [EXTRACTED]
+- [[hex()_2]] - `contains` [EXTRACTED]
+- [[jobs]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[line_2]] - `contains` [EXTRACTED]
-- [[lum()_3]] - `contains` [EXTRACTED]
-- [[mem_1]] - `contains` [EXTRACTED]
+- [[lum()_2]] - `contains` [EXTRACTED]
+- [[mem_3]] - `contains` [EXTRACTED]
 - [[pickHue()]] - `imports` [EXTRACTED]
-- [[read()_2]] - `contains` [EXTRACTED]
+- [[read()_3]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[toonFace()]] - `contains` [EXTRACTED]
 - [[useToonFace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_79

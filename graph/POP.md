@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 18"
+community: "Community 92"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_92
 ---
 
 # POP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[widgetslooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -15,7 +15,7 @@ tags:
 - [[SwipeFeed()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[gone()_2]] - `calls` [EXTRACTED]
-- [[save()_2]] - `calls` [EXTRACTED]
+- [[gone()_1]] - `calls` [EXTRACTED]
+- [[save()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

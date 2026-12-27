@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 11"
+community: "Community 105"
 location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_105
 ---
 
 # findClosest()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[FindSongSheet()]] - `calls` [EXTRACTED]
 - [[FindSongSheet.tsx]] - `imports` [EXTRACTED]
-- [[score()]] - `calls` [EXTRACTED]
+- [[score()_2]] - `calls` [EXTRACTED]
 - [[searchLine()]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_105

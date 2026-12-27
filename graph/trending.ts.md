@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/trending.ts"
 type: "code"
-community: "Community 8"
+community: "Community 95"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_95
 ---
 
 # trending.ts
@@ -25,4 +25,4 @@ tags:
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[trendingId()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_95

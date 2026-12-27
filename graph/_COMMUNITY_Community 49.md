@@ -1,51 +1,53 @@
 ---
 type: community
-members: 38
+members: 40
 ---
 
 # Community 49
 
-**Members:** 38 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MaskedView_8]] - code - src/components/kit/EdgeFade.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[getPlayCountSince()]] - code - src/data/db.ts
-- [[inflight]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[open()_11]] - code - src/components/MomentsSection.tsx
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[start()_2]] - code - src/data/alexBrain.ts
-- [[styles_78]] - code - src/components/MomentsSection.tsx
-- [[subs_16]] - code - src/data/alexBrain.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()_1]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_5]] - code - src/screens/VinylPlayer.tsx
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE_3]] - code - src/screens/VinylPlayer.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[build()_2]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()_4]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[mem_2]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_1]] - code - src/theme/effects/discImage.ts
+- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
+- [[styles_77]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,36 +57,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 16 edges to [[_COMMUNITY_Community 14]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 136]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 50, connects to 17 communities
-- [[alexBrain.ts]] - degree 38, connects to 13 communities
-- [[MomentsSection()]] - degree 22, connects to 6 communities
-- [[useAlexSay()]] - degree 8, connects to 4 communities
-- [[pickFor()_1]] - degree 10, connects to 3 communities
+- [[VinylPlayer.tsx]] - degree 76, connects to 21 communities
+- [[VinylPlayer]] - degree 24, connects to 5 communities
+- [[VinylArc]] - degree 12, connects to 4 communities
+- [[discImage.ts]] - degree 10, connects to 3 communities
+- [[LandPanel()]] - degree 8, connects to 3 communities

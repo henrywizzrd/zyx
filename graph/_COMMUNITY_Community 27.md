@@ -1,74 +1,72 @@
 ---
 type: community
-members: 61
+members: 59
 ---
 
 # Community 27
 
-**Members:** 61 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[Cell()_3]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Cover()_2]] - code - src/components/Cover.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[MaskedView_6]] - code - src/components/QueueSheet.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_6]] - code - src/components/Reorderable.tsx
-- [[Props_7]] - code - src/components/ReorderableScrollView.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[Rect_2]] - code - src/components/gridLayout.ts
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[SPRING_4]] - code - src/components/QueueSheet.tsx
-- [[SPRING_5]] - code - src/components/Slider.tsx
-- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
-- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[Sheet()_3]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[Size]] - code - src/components/ScreenSize.tsx
-- [[SizeContext]] - code - src/components/ScreenSize.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[begin()_2]] - code - src/components/Reorderable.tsx
-- [[cell()_4]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[dayOf()]] - code - src/components/QueueSheet.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[fresh()]] - code - src/player/PlayerProvider.tsx
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()]] - code - src/components/QueueSheet.tsx
-- [[onUpdate()]] - code - src/components/QueueSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[ref_react_native_gesture_handler]] - concept
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[ref_react_native_worklets]] - concept
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[row()_5]] - code - src/components/QueueSheet.tsx
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_52]] - code - src/components/QueueSheet.tsx
-- [[styles_53]] - code - src/components/Reorderable.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[Card]] - code - src/music/ytmusic.ts
+- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
+- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
+- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
+- [[MaskedView_7]] - code - src/screens/ArtistScreen.tsx
+- [[PROBES]] - code - src/data/net.ts
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[StretchyBg()]] - code - src/components/Stretchy.tsx
+- [[barLabel()]] - code - src/screens/StatsScreen.tsx
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[feedKey()]] - code - src/components/FeedList.tsx
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[getArtistListening()]] - code - src/data/db.ts
+- [[getOffline()]] - code - src/data/net.ts
+- [[inflight_1]] - code - src/music/genreCache.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[key()]] - code - src/music/genreCache.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[listeners]] - code - src/data/net.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mem]] - code - src/music/genreCache.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[open()_2]] - code - src/screens/openContext.ts
+- [[openCard()]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[play()_2]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[schedule()_1]] - code - src/data/net.ts
+- [[set()_5]] - code - src/data/net.ts
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[squareRadius()]] - code - src/components/Glass.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_35]] - code - src/components/Stretchy.tsx
+- [[styles_36]] - code - src/screens/ArtistScreen.tsx
+- [[styles_37]] - code - src/screens/FeedScreen.tsx
+- [[styles_38]] - code - src/screens/GenreScreen.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[useBackOnline()]] - code - src/data/net.ts
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[useFeed()]] - code - src/components/FeedList.tsx
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[useOffline()]] - code - src/data/net.ts
+- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,69 +76,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 44 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 24]]
-- 12 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 64]]
+- 48 edges to [[_COMMUNITY_Community 3]]
+- 38 edges to [[_COMMUNITY_Community 28]]
+- 36 edges to [[_COMMUNITY_Community 4]]
+- 25 edges to [[_COMMUNITY_Community 20]]
+- 23 edges to [[_COMMUNITY_Community 16]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 25]]
+- 16 edges to [[_COMMUNITY_Community 31]]
+- 16 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 44]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 9 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 95]]
+- 7 edges to [[_COMMUNITY_Community 76]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[ref_react_native_worklets]] - degree 41, connects to 32 communities
-- [[ScreenSize.tsx]] - degree 43, connects to 27 communities
-- [[ref_react_native_gesture_handler]] - degree 32, connects to 22 communities
-- [[QueueSheet.tsx]] - degree 68, connects to 20 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 12 communities
+- [[ArtistScreen.tsx]] - degree 97, connects to 29 communities
+- [[ytmusic()]] - degree 56, connects to 22 communities
+- [[GenreScreen.tsx]] - degree 48, connects to 20 communities
+- [[toTrack()]] - degree 43, connects to 17 communities
+- [[useAnimatedBack()]] - degree 37, connects to 15 communities

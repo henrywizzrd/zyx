@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 1"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_1
 ---
 
 # TimeBar()
@@ -16,7 +16,7 @@ tags:
 - [[Mono()]] - `calls` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
-- [[read()_3]] - `contains` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_1

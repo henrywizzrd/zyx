@@ -1,21 +1,18 @@
 ---
-source_file: "src/theme/effects/EffectOverlay.tsx"
+source_file: "src/components/codePlayer/sceneMath.ts"
 type: "code"
-community: "Community 83"
-location: "L41"
+community: "Community 15"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_15
 ---
 
 # rnd()
 
 ## Connections
-- [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
-- [[makeBubbles()]] - `calls` [EXTRACTED]
-- [[makeFlakes()]] - `calls` [EXTRACTED]
-- [[makeLeaves()]] - `calls` [EXTRACTED]
-- [[makeSplash()]] - `calls` [EXTRACTED]
+- [[galaxyUniforms()]] - `calls` [EXTRACTED]
+- [[sceneMath.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_15

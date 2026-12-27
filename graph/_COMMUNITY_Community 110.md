@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 110
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Listening]] - code - src/data/presence.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[clearListening()]] - code - src/data/presence.ts
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_2]] - code - src/data/presence.ts
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_2]] - code - src/data/presence.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[look()_2]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,23 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[presence.ts]] - degree 24, connects to 9 communities
-- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
-- [[useShowListening()]] - degree 8, connects to 2 communities
-- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
-- [[getMutuals()]] - degree 4, connects to 2 communities
+- [[touchWatch.ts]] - degree 22, connects to 6 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[whenHandsOff()]] - degree 5, connects to 1 community
+- [[afterWindow()]] - degree 4, connects to 1 community
+- [[look()_2]] - degree 3, connects to 1 community

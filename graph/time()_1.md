@@ -12,7 +12,7 @@ tags:
 # time()
 
 ## Connections
-- [[Bar()_4]] - `contains` [EXTRACTED]
+- [[Bar()_3]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

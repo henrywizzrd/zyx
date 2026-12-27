@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 43"
-location: "L88"
+community: "Community 35"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_35
 ---
 
 # useFontsReady()
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_35

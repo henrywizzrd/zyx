@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 4"
-location: "L152"
+community: "Community 44"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_44
 ---
 
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[Win.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 54"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_54
 ---
 
 # QueueSheet
@@ -24,7 +24,9 @@ tags:
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_54

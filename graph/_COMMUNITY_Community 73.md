@@ -1,37 +1,42 @@
 ---
 type: community
-members: 24
+members: 29
 ---
 
 # Community 73
 
-**Members:** 24 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[pick()_7]] - code - src/theme/ThemeProvider.tsx
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[toonDark()]] - code - src/theme/skin.ts
-- [[toonSeed()]] - code - src/theme/skin.ts
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[FeedPrefs]] - code - src/data/feedSwipe.ts
+- [[FeedSoundGate()]] - code - src/components/feed/feedSound.tsx
+- [[Signed]] - code - src/widgets/check.ts
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[check.ts]] - code - src/widgets/check.ts
+- [[checkSigning()]] - code - src/widgets/check.ts
+- [[feedAudio_1]] - code - src/components/feed/feedSound.tsx
+- [[feedPrefs()]] - code - src/data/feedSwipe.ts
+- [[feedSound.tsx]] - code - src/components/feed/feedSound.tsx
+- [[finish()_5]] - code - src/screens/onboarding/Onboarding.tsx
+- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[log()]] - code - src/data/applog.ts
+- [[main_1]] - code - src/components/feed/feedSound.tsx
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[open()_11]] - code - src/components/AlexBubble.tsx
+- [[open()_12]] - code - src/components/MomentsSection.tsx
+- [[open()_13]] - code - src/screens/SupportScreen.tsx
+- [[parseProfile()]] - code - src/widgets/check.ts
+- [[read()_2]] - code - src/widgets/check.ts
+- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[shown()]] - code - src/components/feed/feedSound.tsx
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[verdict()]] - code - src/widgets/check.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,29 +46,84 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 76]]
+- 12 edges to [[_COMMUNITY_Community 53]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 66]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 137]]
+- 6 edges to [[_COMMUNITY_Community 105]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 102]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 51]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 27, connects to 11 communities
-- [[ref_expo_image]] - degree 8, connects to 6 communities
-- [[derive()]] - degree 13, connects to 3 communities
-- [[PageBackdrop()]] - degree 12, connects to 3 communities
-- [[sanitize()]] - degree 11, connects to 3 communities
+- [[log()]] - degree 202, connects to 68 communities
+- [[feedSound.tsx]] - degree 28, connects to 10 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 5 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
+- [[resolveUrl()]] - degree 9, connects to 5 communities

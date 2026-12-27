@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 108"
-location: "L123"
+community: "Community 18"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_18
 ---
 
 # styles
 
 ## Connections
-- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[AlexScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_18

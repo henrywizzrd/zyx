@@ -1,70 +1,64 @@
 ---
 type: community
-members: 57
+members: 51
 ---
 
 # Community 32
 
-**Members:** 57 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
-- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
-- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
-- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
-- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[H]] - code - src/components/haptics.ts
-- [[Hard()]] - code - src/screens/onboarding/kit.tsx
-- [[Headline()]] - code - src/screens/onboarding/kit.tsx
-- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
-- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[PopButton()_1]] - code - src/screens/onboarding/kit.tsx
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[Preview()_1]] - code - src/screens/onboarding/LookStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[back()_1]] - code - src/screens/onboarding/AboutStep.tsx
-- [[card()_2]] - code - src/screens/onboarding/LookStep.tsx
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[hitAt()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[lum()_2]] - code - src/screens/onboarding/LookStep.tsx
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_expo_status_bar]] - concept
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[seg()_3]] - code - src/screens/onboarding/LookStep.tsx
-- [[set()_6]] - code - src/components/Slider.tsx
-- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_57]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_58]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_59]] - code - src/screens/onboarding/LookStep.tsx
-- [[toggle()_4]] - code - src/screens/onboarding/GenresStep.tsx
+- [[dot-set()_4]] - code - src/components/deck/pages.tsx
+- [[APath_1]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[EpicPage()]] - code - src/components/deck/pages.tsx
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SIZES]] - code - src/components/deck/pages.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[Word()]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_3]] - code - src/components/deck/pages.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[clock()_2]] - code - src/components/deck/pages.tsx
+- [[close()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[put()_4]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEpicSize()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[show()_1]] - code - src/components/deck/DeckSheet.tsx
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_52]] - code - src/components/deck/pages.tsx
+- [[useEchoes()]] - code - src/player/fxEngine.ts
+- [[useEpicSize()]] - code - src/player/fxEngine.ts
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,40 +68,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 55]]
-- 26 edges to [[_COMMUNITY_Community 0]]
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 141]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 24 edges to [[_COMMUNITY_Community 12]]
+- 21 edges to [[_COMMUNITY_Community 59]]
+- 14 edges to [[_COMMUNITY_Community 16]]
+- 11 edges to [[_COMMUNITY_Community 96]]
+- 11 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 98]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[haptics.ts]] - degree 32, connects to 19 communities
-- [[hapticTick()]] - degree 49, connects to 18 communities
-- [[Onboarding.tsx]] - degree 31, connects to 9 communities
-- [[LookStep.tsx]] - degree 34, connects to 6 communities
-- [[AboutStep.tsx]] - degree 28, connects to 6 communities
+- [[pages.tsx]] - degree 70, connects to 14 communities
+- [[DeckSheet()]] - degree 48, connects to 13 communities
+- [[SleepPage()]] - degree 12, connects to 4 communities
+- [[EpicPage()]] - degree 10, connects to 4 communities
+- [[FadePage()]] - degree 8, connects to 4 communities

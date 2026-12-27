@@ -12,10 +12,10 @@ tags:
 # useMine()
 
 ## Connections
-- [[Bar()_4]] - `calls` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
 - [[PlayDot()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
-- [[songOf()]] - `calls` [EXTRACTED]
+- [[songOf()_1]] - `calls` [EXTRACTED]
 - [[useFeedSound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

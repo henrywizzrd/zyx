@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/MapBackground.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 57"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_57
 ---
 
 # MapBackground.tsx
@@ -18,7 +18,7 @@ tags:
 - [[MapBackground()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[blurLevel.ts]] - `imports_from` [EXTRACTED]
-- [[clock_1]] - `contains` [EXTRACTED]
+- [[clock_2]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[mapShader()]] - `imports` [EXTRACTED]
 - [[mapShader.ts]] - `imports_from` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 - [[useBlurLevel()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_57

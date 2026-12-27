@@ -12,7 +12,7 @@ tags:
 # DonorRow()
 
 ## Connections
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()_4]] - `calls` [EXTRACTED]
 - [[StatementScreen()]] - `calls` [EXTRACTED]
 - [[StatementScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]

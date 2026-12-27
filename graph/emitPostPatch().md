@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 42"
+community: "Community 36"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_36
 ---
 
 # emitPostPatch()
@@ -20,10 +20,10 @@ tags:
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[feedSwipe.ts]] - `imports` [EXTRACTED]
 - [[heartPost()]] - `calls` [EXTRACTED]
-- [[like()]] - `calls` [EXTRACTED]
-- [[load()_2]] - `calls` [EXTRACTED]
+- [[like()_1]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
 - [[menu()]] - `calls` [EXTRACTED]
 - [[repost()]] - `calls` [EXTRACTED]
-- [[send()_2]] - `calls` [EXTRACTED]
+- [[send()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_36

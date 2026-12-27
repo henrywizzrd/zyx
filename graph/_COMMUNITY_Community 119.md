@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 119
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[Rgb]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[cache_2]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[f()]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[toHsl()]] - code - src/theme/coverGradient.ts
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[FREE]] - code - src/components/MomentsSection.tsx
+- [[GRADS]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
+- [[OFFICE]] - code - src/components/MomentsSection.tsx
+- [[Pulse()]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[STUDENT]] - code - src/components/MomentsSection.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[Slot]] - code - src/components/MomentsSection.tsx
+- [[dayFor()]] - code - src/components/MomentsSection.tsx
+- [[saved()]] - code - src/components/MomentsSection.tsx
+- [[slotNow()]] - code - src/components/MomentsSection.tsx
+- [[styles_15]] - code - src/components/MomentsSection.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +32,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 17, connects to 5 communities
-- [[CoverGradient]] - degree 4, connects to 3 communities
-- [[useCoverGradient()]] - degree 6, connects to 2 communities
-- [[coverGradient()]] - degree 5, connects to 2 communities
+- [[MomentsSection.tsx]] - degree 50, connects to 24 communities
+- [[Skeleton.tsx]] - degree 13, connects to 7 communities
+- [[useStill()]] - degree 12, connects to 6 communities
+- [[Bone()]] - degree 7, connects to 4 communities
+- [[Pulse()]] - degree 7, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 57"
+community: "Community 65"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_65
 ---
 
 # perfFlags.ts
@@ -37,10 +37,10 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[resetPerfFlags()]] - `contains` [EXTRACTED]
 - [[safeGet()_1]] - `contains` [EXTRACTED]
-- [[save()_1]] - `contains` [EXTRACTED]
+- [[save()_3]] - `contains` [EXTRACTED]
 - [[setPerfFlag()]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `contains` [EXTRACTED]
-- [[subs_23]] - `contains` [EXTRACTED]
+- [[subs_26]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_65

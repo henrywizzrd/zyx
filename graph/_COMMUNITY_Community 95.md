@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 95
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[load()_5]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[save()_4]] - code - src/components/glass/blurLevel.ts
-- [[subs_31]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_6]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TTL]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[authFetch()]] - code - src/backend/supabase.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_3]] - code - src/data/homeData.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +38,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[blurLevel.ts]] - degree 31, connects to 7 communities
-- [[noteBlurMotion()]] - degree 7, connects to 3 communities
-- [[load()_5]] - degree 6, connects to 3 communities
-- [[save()_4]] - degree 4, connects to 2 communities
-- [[useBlurPick()]] - degree 5, connects to 1 community
+- [[supabase.ts]] - degree 22, connects to 16 communities
+- [[homeData.ts]] - degree 39, connects to 11 communities
+- [[loadTrending()]] - degree 14, connects to 6 communities
+- [[TrendingRegion]] - degree 6, connects to 4 communities
+- [[TrendingRange]] - degree 5, connects to 4 communities

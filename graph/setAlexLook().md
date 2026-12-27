@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 118"
+community: "Community 52"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_52
 ---
 
 # setAlexLook()
@@ -15,7 +15,7 @@ tags:
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[alex.ts]] - `contains` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
+- [[pick()_4]] - `calls` [EXTRACTED]
 - [[rename()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_52

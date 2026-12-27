@@ -1,104 +1,101 @@
 ---
 type: community
-members: 91
+members: 88
 ---
 
 # Community 4
 
-**Members:** 91 nodes
+**Members:** 88 nodes
 
 ## Members
-- [[Avatar()_1]] - code - src/screens/WrapScreen.tsx
-- [[Bars()]] - code - src/screens/WrapScreen.tsx
-- [[Boarding()]] - code - src/screens/WrapScreen.tsx
-- [[Cabin()]] - code - src/screens/WrapScreen.tsx
-- [[Cloud()]] - code - src/screens/WrapScreen.tsx
-- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
-- [[CountUp()]] - code - src/screens/WrapScreen.tsx
-- [[D()]] - code - src/screens/WrapScreen.tsx
-- [[Destinations()]] - code - src/screens/WrapScreen.tsx
-- [[DotLine()]] - code - src/screens/WrapScreen.tsx
-- [[EASE_1]] - code - src/screens/WrapScreen.tsx
-- [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[Field()_1]] - code - src/screens/WrapScreen.tsx
-- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
-- [[Flyover()]] - code - src/screens/WrapScreen.tsx
-- [[GREY_DARK]] - code - src/components/WrapPill.tsx
-- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
-- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
-- [[In()]] - code - src/screens/WrapScreen.tsx
-- [[Lab()]] - code - src/screens/WrapScreen.tsx
-- [[LandCtx]] - code - src/screens/WrapScreen.tsx
-- [[Landed()]] - code - src/screens/WrapScreen.tsx
-- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
-- [[MANUAL]] - code - src/screens/WrapScreen.tsx
-- [[MONTHS]] - code - src/screens/WrapScreen.tsx
-- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
-- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
-- [[Origin_1]] - code - src/screens/WrapScreen.tsx
-- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
-- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
-- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
-- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
-- [[P_WINS]] - code - src/screens/WrapScreen.tsx
-- [[Pal_2]] - code - src/screens/WrapScreen.tsx
-- [[PalCtx]] - code - src/screens/WrapScreen.tsx
-- [[Pic()]] - code - src/screens/WrapScreen.tsx
-- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
-- [[Puff()]] - code - src/screens/WrapScreen.tsx
-- [[Pulse()]] - code - src/screens/SearchScreen.tsx
-- [[Route()]] - code - src/screens/WrapScreen.tsx
-- [[ScreenC]] - code - src/screens/WrapScreen.tsx
-- [[Split()_1]] - code - src/screens/WrapScreen.tsx
-- [[Star()]] - code - src/components/WrapPill.tsx
-- [[Story()]] - code - src/screens/WrapScreen.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[TapHint()]] - code - src/screens/WrapScreen.tsx
-- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
-- [[Turns]] - code - src/screens/WrapScreen.tsx
-- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
-- [[Well()]] - code - src/screens/WrapScreen.tsx
-- [[Wind()]] - code - src/screens/WrapScreen.tsx
-- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
-- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
-- [[artistCode()]] - code - src/screens/WrapScreen.tsx
-- [[classOf()]] - code - src/screens/WrapScreen.tsx
-- [[clockRow()]] - code - src/screens/WrapScreen.tsx
-- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
-- [[code()_1]] - code - src/screens/WrapScreen.tsx
-- [[cycle()]] - code - src/screens/WrapScreen.tsx
-- [[date()]] - code - src/screens/WrapScreen.tsx
-- [[dur()]] - code - src/screens/WrapScreen.tsx
-- [[durWords()]] - code - src/screens/WrapScreen.tsx
-- [[handle()]] - code - src/screens/WrapScreen.tsx
-- [[io3()]] - code - src/screens/WrapScreen.tsx
-- [[longDay()]] - code - src/screens/WrapScreen.tsx
-- [[makePal()]] - code - src/screens/WrapScreen.tsx
-- [[num()_1]] - code - src/screens/WrapScreen.tsx
-- [[open()_10]] - code - src/components/WrapPill.tsx
-- [[openWrap()]] - code - src/screens/WrapScreen.tsx
-- [[out3()]] - code - src/screens/WrapScreen.tsx
-- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
-- [[peakOf()]] - code - src/screens/WrapScreen.tsx
-- [[rankColors()]] - code - src/screens/WrapScreen.tsx
-- [[seg()_4]] - code - src/screens/WrapScreen.tsx
-- [[setState()]] - code - src/screens/WrapScreen.tsx
-- [[shortDate()]] - code - src/screens/WrapScreen.tsx
-- [[spark()]] - code - src/screens/WrapScreen.tsx
-- [[stat()]] - code - src/screens/WrapScreen.tsx
-- [[state_2]] - code - src/screens/WrapScreen.tsx
-- [[styles_67]] - code - src/components/WrapPill.tsx
-- [[subs_13]] - code - src/screens/WrapScreen.tsx
-- [[toon_1]] - code - src/components/WrapPill.tsx
-- [[useLand()]] - code - src/screens/WrapScreen.tsx
-- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
-- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
-- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
-- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
+- [[Browse()]] - code - src/components/search/SearchDiscover.tsx
+- [[CODE]] - code - src/theme/skin.ts
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[CodeEdge()]] - code - src/components/TabHeader.tsx
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[LAYOUT_ICON_1]] - code - src/screens/SearchScreen.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[MaskedView_9]] - code - src/components/TabHeader.tsx
+- [[MaskedView_10]] - code - src/screens/SearchScreen.tsx
+- [[NoSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[PAGE_1]] - code - src/components/search/SearchDiscover.tsx
+- [[PlayContext]] - code - src/data/db.ts
+- [[Pulse()_2]] - code - src/screens/SearchScreen.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RangeChips()]] - code - src/screens/SectionScreen.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Rows()]] - code - src/components/search/SearchDiscover.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[Shelf()]] - code - src/components/search/SearchDiscover.tsx
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TABS_1]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab_4]] - code - src/components/search/SearchDiscover.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[TabWords()]] - code - src/components/search/SearchDiscover.tsx
+- [[Wall()]] - code - src/components/search/SearchDiscover.tsx
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[clear()_1]] - code - src/screens/SearchScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[go()_3]] - code - src/components/search/SearchDiscover.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[isCode()]] - code - src/theme/skin.ts
+- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
+- [[isMat()]] - code - src/theme/skin.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[matChip()]] - code - src/theme/skin.ts
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[norm()_2]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[openCard()_2]] - code - src/screens/SearchScreen.tsx
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[opened]] - code - src/components/search/SearchDiscover.tsx
+- [[play()_3]] - code - src/screens/SearchScreen.tsx
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[ref_expo_linear_gradient]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[shelfCard()]] - code - src/components/search/SearchDiscover.tsx
+- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_57]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_58]] - code - src/components/search/SearchRail.tsx
+- [[styles_59]] - code - src/components/TabHeader.tsx
+- [[styles_60]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[tasteJob]] - code - src/components/search/SearchDiscover.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[useSearchLayout()]] - code - src/components/search/layout.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -108,38 +105,71 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 141]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 14]]
+- 53 edges to [[_COMMUNITY_Community 16]]
+- 46 edges to [[_COMMUNITY_Community 20]]
+- 36 edges to [[_COMMUNITY_Community 27]]
+- 30 edges to [[_COMMUNITY_Community 3]]
+- 23 edges to [[_COMMUNITY_Community 31]]
+- 20 edges to [[_COMMUNITY_Community 24]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 44]]
+- 18 edges to [[_COMMUNITY_Community 42]]
+- 17 edges to [[_COMMUNITY_Community 28]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 23]]
+- 15 edges to [[_COMMUNITY_Community 25]]
+- 11 edges to [[_COMMUNITY_Community 90]]
+- 11 edges to [[_COMMUNITY_Community 80]]
+- 9 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 46]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 101]]
+- 5 edges to [[_COMMUNITY_Community 119]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 86]]
 - 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[WrapScreen.tsx]] - degree 102, connects to 18 communities
-- [[WrapPill.tsx]] - degree 31, connects to 12 communities
-- [[useStill()]] - degree 12, connects to 7 communities
-- [[WrapPill()]] - degree 12, connects to 6 communities
-- [[Cabin()]] - degree 28, connects to 3 communities
+- [[SearchScreen.tsx]] - degree 146, connects to 39 communities
+- [[ref_expo_linear_gradient]] - degree 49, connects to 34 communities
+- [[isCode()]] - degree 75, connects to 22 communities
+- [[SearchDiscover.tsx]] - degree 74, connects to 21 communities
+- [[SearchScreen()]] - degree 67, connects to 19 communities

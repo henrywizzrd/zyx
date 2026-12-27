@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_2
 ---
 
 # ThemeStudioScreen.tsx
@@ -39,8 +39,8 @@ tags:
 - [[HomeArt]] - `imports` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LIGHT_DARK]] - `contains` [EXTRACTED]
-- [[Label()_3]] - `contains` [EXTRACTED]
-- [[Look]] - `imports` [EXTRACTED]
+- [[Label()]] - `contains` [EXTRACTED]
+- [[Look_4]] - `imports` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf()]] - `imports` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
@@ -58,10 +58,10 @@ tags:
 - [[PageHeader()]] - `imports` [EXTRACTED]
 - [[PaneProps]] - `contains` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
-- [[Row()_3]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
-- [[STYLES_37]] - `contains` [EXTRACTED]
+- [[STYLES_25]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Seg()_2]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -133,4 +133,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_2

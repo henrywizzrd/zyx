@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/test/code-player.test.js"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 122"
-location: "L4"
+community: "Community 106"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_106
 ---
 
 # fs
 
 ## Connections
-- [[code-player.test.js]] - `contains` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_106

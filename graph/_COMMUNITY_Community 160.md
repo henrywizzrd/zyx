@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 160
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
+- [[014_donations.sql]] - code - supabase/014_donations.sql
+- [[donations_received_on_idx]] - code - supabase/014_donations.sql
+- [[public.donation_milestones]] - code - supabase/014_donations.sql
+- [[public.donations]] - code - supabase/014_donations.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_160
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[lazyScreen.tsx]] - degree 2, connects to 1 community

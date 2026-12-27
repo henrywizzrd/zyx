@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_40
 ---
 
 # AppBackground.tsx
@@ -20,7 +20,9 @@ tags:
 - [[ImageBg()]] - `contains` [EXTRACTED]
 - [[MapBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[PageBackdrop()]] - `contains` [EXTRACTED]
+- [[PaperGround]] - `imports` [EXTRACTED]
 - [[PopPattern()]] - `contains` [EXTRACTED]
+- [[Scene.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_SCENES]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -40,4 +42,4 @@ tags:
 - [[toonDark()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_40

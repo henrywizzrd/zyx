@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
+- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
 
 ## Live Query (requires Dataview plugin)
 

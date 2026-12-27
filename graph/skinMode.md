@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 0"
-location: "L49"
+community: "Community 42"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_42
 ---
 
 # skinMode
@@ -20,6 +20,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[AvatarFrame.tsx]] - `imports` [EXTRACTED]
 - [[Blur.tsx]] - `imports` [EXTRACTED]
+- [[Card.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[DotMark.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
@@ -72,4 +73,4 @@ tags:
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_42

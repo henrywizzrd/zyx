@@ -1,18 +1,17 @@
 ---
-source_file: "src/widgets/check.ts"
+source_file: "src/screens/CodePlayer.tsx"
 type: "code"
-community: "Community 18"
-location: "L7"
+community: "Community 1"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_1
 ---
 
 # read()
 
 ## Connections
-- [[check.ts]] - `contains` [EXTRACTED]
-- [[checkSigning()]] - `calls` [EXTRACTED]
+- [[TimeBar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,51 +1,54 @@
 ---
 type: community
-members: 38
+members: 41
 ---
 
 # Community 48
 
-**Members:** 38 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-set()_4]] - code - src/components/deck/pages.tsx
-- [[APath_1]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EpicPage()]] - code - src/components/deck/pages.tsx
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FadePage()]] - code - src/components/deck/pages.tsx
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[SIZES]] - code - src/components/deck/pages.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[Word()_1]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[at()_4]] - code - src/components/deck/pages.tsx
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[clock()_3]] - code - src/components/deck/pages.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[put()_3]] - code - src/components/deck/pages.tsx
-- [[ramp()]] - code - src/components/deck/pages.tsx
-- [[resetHall()]] - code - src/player/fxEngine.ts
-- [[setEpicSize()]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[styles_77]] - code - src/components/deck/pages.tsx
-- [[useEchoes()]] - code - src/player/fxEngine.ts
-- [[useEpicSize()]] - code - src/player/fxEngine.ts
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[x()]] - code - src/components/deck/pages.tsx
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_2]] - code - src/screens/LogScreen.tsx
+- [[Filter_3]] - code - src/screens/LogScreen.tsx
+- [[Flags]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[clear()_2]] - code - src/screens/LogScreen.tsx
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()_1]] - code - src/data/applog.ts
+- [[flags_2]] - code - src/debug/vinylFlags.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()_1]] - code - src/screens/LogScreen.tsx
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[p2()]] - code - src/data/applog.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[share()_1]] - code - src/screens/LogScreen.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[styles_75]] - code - src/screens/LogOverview.tsx
+- [[styles_76]] - code - src/screens/LogScreen.tsx
+- [[subs_17]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,25 +58,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 25]]
-- 15 edges to [[_COMMUNITY_Community 76]]
-- 11 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 21 edges to [[_COMMUNITY_Community 51]]
+- 20 edges to [[_COMMUNITY_Community 76]]
+- 17 edges to [[_COMMUNITY_Community 20]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 10 edges to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[pages.tsx]] - degree 70, connects to 15 communities
-- [[EqPage()]] - degree 12, connects to 4 communities
-- [[Word()_1]] - degree 11, connects to 4 communities
-- [[EpicPage()]] - degree 10, connects to 4 communities
-- [[FadePage()]] - degree 8, connects to 4 communities
+- [[LogScreen.tsx]] - degree 72, connects to 22 communities
+- [[LogOverview.tsx]] - degree 25, connects to 12 communities
+- [[LogScreen()]] - degree 37, connects to 11 communities
+- [[vinylFlags.ts]] - degree 19, connects to 7 communities
+- [[LogCalendar()]] - degree 12, connects to 4 communities

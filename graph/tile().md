@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
 community: "Community 1"
-location: "L115"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,7 @@ tags:
 # tile()
 
 ## Connections
-- [[FeedOptions()]] - `contains` [EXTRACTED]
+- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[setFeedPrefs()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

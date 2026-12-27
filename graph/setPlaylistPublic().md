@@ -1,23 +1,23 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 36"
+community: "Community 88"
 location: "L526"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_88
 ---
 
 # setPlaylistPublic()
 
 ## Connections
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[changed()]] - `calls` [EXTRACTED]
+- [[changed()_1]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
-- [[openMore()]] - `calls` [EXTRACTED]
+- [[openMore()_1]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 - [[shareLink.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_88

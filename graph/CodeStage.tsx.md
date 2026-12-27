@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/CodeStage.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_15
 ---
 
 # CodeStage.tsx
@@ -43,7 +43,7 @@ tags:
 - [[getLiveRate()]] - `imports` [EXTRACTED]
 - [[glyphShader()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[picture()]] - `contains` [EXTRACTED]
+- [[picture()_1]] - `contains` [EXTRACTED]
 - [[playClock]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[waveUniforms()]] - `imports` [EXTRACTED]
 - [[write.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_15

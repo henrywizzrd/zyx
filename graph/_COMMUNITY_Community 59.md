@@ -1,45 +1,49 @@
 ---
 type: community
-members: 32
+members: 36
 ---
 
 # Community 59
 
-**Members:** 32 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[GREY]] - code - src/theme/grayCover.ts
-- [[ROW_4]] - code - src/theme/grayCover.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[ToonFace]] - code - src/theme/toonCover.ts
-- [[build()_3]] - code - src/theme/coverTint.ts
-- [[cache_4]] - code - src/theme/grayCover.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[draw()_1]] - code - src/theme/grayCover.ts
-- [[f()_6]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[grayCover.ts]] - code - src/theme/grayCover.ts
-- [[hex()_3]] - code - src/theme/coverTint.ts
-- [[hex()_4]] - code - src/theme/toonCover.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[known()_1]] - code - src/theme/toonCover.ts
-- [[line_2]] - code - src/theme/toonCover.ts
-- [[lum()_3]] - code - src/theme/toonCover.ts
-- [[mem_1]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()_2]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_24]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_2]] - code - src/theme/coverTint.ts
-- [[toRgb()_1]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGrayCover()]] - code - src/theme/grayCover.ts
+- [[dot-say()]] - code - src/components/deck/Scale.tsx
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED_MAX]] - code - src/player/fxEngine.ts
+- [[SPEED_MIN]] - code - src/player/fxEngine.ts
+- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
+- [[SPEED_STEP]] - code - src/player/fxEngine.ts
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[apply()_2]] - code - src/player/crossfade.ts
+- [[audio()_1]] - code - src/player/crossfade.ts
+- [[clean()_2]] - code - src/player/crossfade.ts
+- [[crest()_1]] - code - src/components/deck/Sea.tsx
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners_6]] - code - src/player/crossfade.ts
+- [[run()_5]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[styles_83]] - code - src/components/deck/DeckSheet.tsx
+- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,29 +53,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 21 edges to [[_COMMUNITY_Community 32]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 96]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 148]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 10 communities
-- [[toonCover.ts]] - degree 24, connects to 7 communities
-- [[thumbCandidates()]] - degree 12, connects to 5 communities
-- [[grayCover.ts]] - degree 12, connects to 5 communities
-- [[read()_2]] - degree 7, connects to 3 communities
+- [[DeckSheet.tsx]] - degree 91, connects to 19 communities
+- [[runLoop()]] - degree 14, connects to 8 communities
+- [[Sea.tsx]] - degree 25, connects to 6 communities
+- [[crossfade.ts]] - degree 15, connects to 5 communities
+- [[setDepth()]] - degree 6, connects to 3 communities

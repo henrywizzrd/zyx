@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/VectorIcon.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 28"
-location: "L20"
+community: "Community 24"
+location: "L1036"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # render()
 
 ## Connections
-- [[VectorIcon()]] - `calls` [EXTRACTED]
-- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
+- [[HomeScreen()]] - `contains` [EXTRACTED]
+- [[blocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_24

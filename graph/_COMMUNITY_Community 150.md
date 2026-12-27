@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 150
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[icons()]] - code - src/widgets/sync.tsx
+- [[put()_2]] - code - src/widgets/sync.tsx
+- [[ref_assets_widget_next_png]] - concept
+- [[ref_assets_widget_pause_png]] - concept
+- [[ref_assets_widget_play_png]] - concept
+- [[ref_assets_widget_prev_png]] - concept
+- [[ref_expo_asset]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[Props_2]] - degree 4, connects to 1 community
+- [[icons()]] - degree 9, connects to 2 communities

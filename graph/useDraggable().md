@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 16"
+community: "Community 6"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_6
 ---
 
 # useDraggable()
@@ -21,17 +21,17 @@ tags:
 - [[arm()_1]] - `contains` [EXTRACTED]
 - [[cancel()]] - `contains` [EXTRACTED]
 - [[disarm()]] - `contains` [EXTRACTED]
-- [[finish()]] - `contains` [EXTRACTED]
+- [[finish()_2]] - `contains` [EXTRACTED]
 - [[isOver()]] - `calls` [EXTRACTED]
 - [[onTarget()]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
-- [[reset()]] - `contains` [EXTRACTED]
+- [[pick()_5]] - `contains` [EXTRACTED]
+- [[reset()_1]] - `contains` [EXTRACTED]
 - [[snapBack()]] - `contains` [EXTRACTED]
 - [[targetKey()]] - `calls` [EXTRACTED]
 - [[useDrag()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `contains` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 5"
+community: "Community 76"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_76
 ---
 
 # applog.ts
@@ -85,7 +85,7 @@ tags:
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[flushLog()]] - `contains` [EXTRACTED]
-- [[fmtTime()_1]] - `contains` [EXTRACTED]
+- [[fmtTime()]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getDayLines()]] - `contains` [EXTRACTED]
@@ -102,7 +102,7 @@ tags:
 - [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[listLogDays()]] - `contains` [EXTRACTED]
-- [[load()_4]] - `contains` [EXTRACTED]
+- [[load()_5]] - `contains` [EXTRACTED]
 - [[loadDays()]] - `contains` [EXTRACTED]
 - [[log()]] - `contains` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
@@ -135,7 +135,7 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_17]] - `contains` [EXTRACTED]
+- [[subs_29]] - `contains` [EXTRACTED]
 - [[sync.tsx]] - `imports_from` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
@@ -144,4 +144,4 @@ tags:
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_76

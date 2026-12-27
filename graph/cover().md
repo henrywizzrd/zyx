@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 137"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_137
 ---
 
 # cover()
@@ -18,4 +18,4 @@ tags:
 - [[ref_expo_image_manipulator]] - `imports_from` [EXTRACTED]
 - [[sync.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_137

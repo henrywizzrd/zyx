@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 161
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[play()]] - code - src/screens/MyCollectionScreen.tsx
-- [[trackOf()]] - code - src/data/collection.ts
+- [[key()_4]] - code - scripts/ci/widget-report.sh
+- [[widget-report.sh]] - code - scripts/ci/widget-report.sh
+- [[widget-report.sh script]] - code - scripts/ci/widget-report.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,12 +18,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_161
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-
-## Top bridge nodes
-- [[trackOf()]] - degree 3, connects to 2 communities
-- [[play()]] - degree 2, connects to 1 community

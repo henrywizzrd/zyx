@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 98"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_98
 ---
 
 # Room.tsx
 
 ## Connections
 - [[AG_1]] - `contains` [EXTRACTED]
-- [[APath_2]] - `contains` [EXTRACTED]
+- [[APath_3]] - `contains` [EXTRACTED]
 - [[DeckLook]] - `imports` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[RIBS]] - `contains` [EXTRACTED]
 - [[RoomPage()]] - `contains` [EXTRACTED]
 - [[Wall]] - `contains` [EXTRACTED]
-- [[Word()_1]] - `imports` [EXTRACTED]
+- [[Word()]] - `imports` [EXTRACTED]
 - [[back()_3]] - `contains` [EXTRACTED]
 - [[floor()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -47,9 +47,9 @@ tags:
 - [[roomName()]] - `contains` [EXTRACTED]
 - [[roomSeconds()]] - `imports` [EXTRACTED]
 - [[setRoomSize()]] - `imports` [EXTRACTED]
-- [[styles_106]] - `contains` [EXTRACTED]
+- [[styles_113]] - `contains` [EXTRACTED]
 - [[useReverb()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[wall()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_98

@@ -1,23 +1,21 @@
 ---
-source_file: "src/music/ytmusic.ts"
+source_file: "supabase/functions/trending-sync/index.ts"
 type: "code"
-community: "Community 49"
-location: "L964"
+community: "Community 103"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_103
 ---
 
 # searchPlaylists()
 
 ## Connections
-- [[MomentsSection()]] - `calls` [EXTRACTED]
-- [[MomentsSection.tsx]] - `imports` [EXTRACTED]
-- [[alexBrain.ts]] - `imports` [EXTRACTED]
-- [[getBrowseSessionIn()]] - `calls` [EXTRACTED]
-- [[listCard()]] - `calls` [EXTRACTED]
-- [[pickFor()_1]] - `calls` [EXTRACTED]
-- [[ytmusic.ts]] - `contains` [EXTRACTED]
+- [[findAll()]] - `calls` [EXTRACTED]
+- [[readCountry()]] - `calls` [EXTRACTED]
+- [[runsText()]] - `calls` [EXTRACTED]
+- [[trending-syncindex.ts]] - `contains` [EXTRACTED]
+- [[ytm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_103

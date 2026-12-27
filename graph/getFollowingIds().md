@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 37"
+community: "Community 47"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_47
 ---
 
 # getFollowingIds()
@@ -23,6 +23,6 @@ tags:
 - [[feedSwipe.ts]] - `imports` [EXTRACTED]
 - [[fetchFollowing24h()]] - `calls` [EXTRACTED]
 - [[more()]] - `calls` [EXTRACTED]
-- [[sb()_6]] - `calls` [EXTRACTED]
+- [[sb()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_47

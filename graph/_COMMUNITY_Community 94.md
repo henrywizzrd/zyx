@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 94
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[OUT]] - code - scripts/ci/app-source.js
-- [[app-source.js]] - code - scripts/ci/app-source.js
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert_6]] - code - scripts/test/app-update.test.js
-- [[asset()]] - code - scripts/test/app-update.test.js
-- [[entry()_1]] - code - scripts/ci/app-source.js
-- [[fs_13]] - code - scripts/ci/app-source.js
-- [[fs_14]] - code - scripts/test/app-update.test.js
-- [[mod_5]] - code - scripts/test/app-update.test.js
-- [[path_9]] - code - scripts/ci/app-source.js
-- [[path_10]] - code - scripts/test/app-update.test.js
-- [[pure_1]] - code - scripts/test/app-update.test.js
-- [[ref_path]] - concept
-- [[rel_1]] - code - scripts/test/app-update.test.js
-- [[source()]] - code - scripts/ci/app-source.js
-- [[src_6]] - code - scripts/test/app-update.test.js
-- [[test_6]] - code - scripts/test/app-update.test.js
-- [[ts_6]] - code - scripts/test/app-update.test.js
+- [[CODE_SKIN]] - code - src/theme/skin.ts
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[MINIMAL_DARK]] - code - src/theme/skin.ts
+- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[c()_1]] - code - src/theme/skin.ts
+- [[cache_7]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[paper()]] - code - src/theme/skin.ts
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[rgbOf()_2]] - code - src/theme/skin.ts
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +38,60 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 11, connects to 9 communities
-- [[app-update.test.js]] - degree 17, connects to 4 communities
-- [[app-source.js]] - degree 8, connects to 1 community
+- [[skin.ts]] - degree 139, connects to 50 communities
+- [[material()]] - degree 4, connects to 1 community
+- [[cartoon()]] - degree 3, connects to 1 community
+- [[paper()]] - degree 3, connects to 1 community
+- [[shadeHex()]] - degree 3, connects to 1 community

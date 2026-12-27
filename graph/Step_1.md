@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/UpdatePopup.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 26"
-location: "L22"
+community: "Community 50"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_50
 ---
 
 # Step
 
 ## Connections
-- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
+- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_50

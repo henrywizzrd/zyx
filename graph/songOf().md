@@ -1,22 +1,19 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 7"
-location: "L81"
+community: "Community 11"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_11
 ---
 
 # songOf()
 
 ## Connections
-- [[Card_2]] - `calls` [EXTRACTED]
-- [[SwipeFeed()]] - `calls` [EXTRACTED]
-- [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[firstSong()]] - `calls` [EXTRACTED]
-- [[useMine()]] - `calls` [EXTRACTED]
+- [[LibrarySheet()]] - `calls` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[collection.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_11

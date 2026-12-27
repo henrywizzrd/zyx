@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 78"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_78
 ---
 
 # copyText()
@@ -25,4 +25,4 @@ tags:
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[ref_expo_clipboard]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_78

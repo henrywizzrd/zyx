@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 21"
+community: "Community 25"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_25
 ---
 
 # subscribe()
 
 ## Connections
 - [[a11y.ts]] - `contains` [EXTRACTED]
-- [[start()_1]] - `calls` [EXTRACTED]
+- [[start()_2]] - `calls` [EXTRACTED]
 - [[useGlassA11y()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_25

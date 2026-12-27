@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Cassette.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 75"
-location: "L134"
+community: "Community 9"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[Cassette.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_9

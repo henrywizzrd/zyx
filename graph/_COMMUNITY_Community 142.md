@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 142
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[LabStamp()]] - code - src/components/LabStamp.tsx
-- [[LabStamp.tsx]] - code - src/components/LabStamp.tsx
-- [[STAMP_1]] - code - src/components/LabStamp.tsx
-- [[Stamp]] - code - src/components/LabStamp.tsx
-- [[styles_34]] - code - src/components/LabStamp.tsx
-- [[two()]] - code - src/components/LabStamp.tsx
-- [[when()]] - code - src/components/LabStamp.tsx
+- [[add()_3]] - code - src/music/ytmusic.ts
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[count()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[LabStamp.tsx]] - degree 16, connects to 6 communities
-- [[LabStamp()]] - degree 6, connects to 2 communities
+- [[searchMusic()]] - degree 7, connects to 2 communities
+- [[searchOnce()]] - degree 7, connects to 2 communities
+- [[collect()]] - degree 5, connects to 2 communities
+- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[searchYouTube()]] - degree 4, connects to 1 community

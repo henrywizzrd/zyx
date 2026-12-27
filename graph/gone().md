@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 11"
-location: "L221"
+community: "Community 100"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_100
 ---
 
 # gone()
 
 ## Connections
-- [[PopupSheet()]] - `contains` [EXTRACTED]
+- [[end()_1]] - `calls` [EXTRACTED]
+- [[startImport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_100

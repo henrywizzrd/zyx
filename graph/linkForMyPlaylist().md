@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/shareLink.ts"
 type: "code"
-community: "Community 36"
+community: "Community 88"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_88
 ---
 
 # linkForMyPlaylist()
@@ -16,10 +16,10 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[findSharedPlaylist()]] - `calls` [EXTRACTED]
 - [[getPlaylist()]] - `calls` [EXTRACTED]
-- [[openMore()]] - `calls` [EXTRACTED]
+- [[openMore()_1]] - `calls` [EXTRACTED]
 - [[setPlaylistPublic()]] - `calls` [EXTRACTED]
 - [[shareLink.ts]] - `contains` [EXTRACTED]
 - [[sharedLink()]] - `calls` [EXTRACTED]
 - [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryWins.tsx]] - `contains` [EXTRACTED]
-- [[day()_1]] - `contains` [EXTRACTED]
+- [[day()]] - `contains` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

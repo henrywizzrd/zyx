@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/build-number.js"
 type: "code"
-community: "Community 84"
+community: "Community 93"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_93
 ---
 
 # n
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build-number.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_93

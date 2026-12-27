@@ -1,37 +1,42 @@
 ---
 type: community
-members: 24
+members: 29
 ---
 
 # Community 75
 
-**Members:** 24 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[BUBBLES]] - code - src/components/deck/Sea.tsx
-- [[Bubble()]] - code - src/components/deck/Sea.tsx
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[SWELLS]] - code - src/components/deck/Sea.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Sea]] - code - src/components/deck/Sea.tsx
-- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[Swell]] - code - src/components/deck/Sea.tsx
-- [[Swelling]] - code - src/components/deck/Sea.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[crest()]] - code - src/components/deck/Sea.tsx
-- [[run()_5]] - code - src/components/fxClock.ts
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setDepth()]] - code - src/player/fxEngine.ts
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_104]] - code - src/components/deck/Cassette.tsx
-- [[useDepth()]] - code - src/player/fxEngine.ts
+- [[Data_1]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Status_3]] - code - src/music/lyrics.ts
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()_3]] - code - src/components/SpaceLyrics.tsx
+- [[cache_5]] - code - src/music/lyrics.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[inflight_2]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,28 +46,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 27]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[Sea.tsx]] - degree 25, connects to 9 communities
-- [[Cassette.tsx]] - degree 22, connects to 7 communities
-- [[runLoop()]] - degree 12, connects to 4 communities
-- [[setDepth()]] - degree 6, connects to 4 communities
-- [[Sea]] - degree 9, connects to 3 communities
+- [[lyrics.ts]] - degree 28, connects to 11 communities
+- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities
+- [[fetchLyrics()]] - degree 9, connects to 2 communities
+- [[Lyrics]] - degree 4, connects to 2 communities

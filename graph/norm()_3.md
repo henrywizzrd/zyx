@@ -1,18 +1,20 @@
 ---
-source_file: "supabase/functions/trending-sync/index.ts"
+source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 88"
-location: "L110"
+community: "Community 66"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_66
 ---
 
 # norm()
 
 ## Connections
-- [[readCountry()]] - `calls` [EXTRACTED]
-- [[trending-syncindex.ts]] - `contains` [EXTRACTED]
+- [[core()]] - `calls` [EXTRACTED]
+- [[score()_2]] - `calls` [EXTRACTED]
+- [[spotifyImport.ts]] - `contains` [EXTRACTED]
+- [[versionOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_66

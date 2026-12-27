@@ -1,19 +1,18 @@
 ---
-source_file: "src/theme/ThemeProvider.tsx"
+source_file: "src/widgets/types.ts"
 type: "code"
-community: "Community 17"
-location: "L268"
+community: "Community 127"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_127
 ---
 
 # Look
 
 ## Connections
-- [[LookArt.tsx]] - `imports` [EXTRACTED]
-- [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[widgetslooks.ts]] - `imports` [EXTRACTED]
+- [[widgetstypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_127

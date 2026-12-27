@@ -1,47 +1,51 @@
 ---
 type: community
-members: 34
+members: 38
 ---
 
 # Community 54
 
-**Members:** 34 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-say()]] - code - src/components/deck/Scale.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[FADE]] - code - src/components/deck/DeckSheet.tsx
-- [[FADE_MAX]] - code - src/player/crossfade.ts
-- [[FADE_STEP]] - code - src/player/crossfade.ts
-- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
-- [[Marks]] - code - src/components/deck/Scale.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
-- [[SPEED_MAX]] - code - src/player/fxEngine.ts
-- [[SPEED_MIN]] - code - src/player/fxEngine.ts
-- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
-- [[SPEED_STEP]] - code - src/player/fxEngine.ts
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
-- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
-- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
-- [[apply()_2]] - code - src/player/crossfade.ts
-- [[audio()_1]] - code - src/player/crossfade.ts
-- [[clean()]] - code - src/components/deck/Scale.tsx
-- [[clean()_1]] - code - src/player/crossfade.ts
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[drop()_3]] - code - src/components/deck/Scale.tsx
-- [[end()_4]] - code - src/components/deck/Scale.tsx
-- [[listeners_5]] - code - src/player/crossfade.ts
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[nudge()]] - code - src/components/deck/Scale.tsx
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[styles_83]] - code - src/components/deck/DeckSheet.tsx
-- [[styles_84]] - code - src/components/deck/Scale.tsx
-- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[APath_2]] - code - src/screens/PaperPlayer.tsx
+- [[CUT_1]] - code - src/screens/PaperPlayer.tsx
+- [[Ink]] - code - src/screens/PaperPlayer.tsx
+- [[Land]] - code - src/components/paper/Scene.tsx
+- [[LyricSheet]] - code - src/screens/PaperPlayer.tsx
+- [[LyricSheets()]] - code - src/screens/PaperPlayer.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[MOVE_4]] - code - src/screens/PaperPlayer.tsx
+- [[Paper]] - code - src/screens/PaperPlayer.tsx
+- [[PaperLayers()]] - code - src/components/paper/Scene.tsx
+- [[PaperNowPlaying()]] - code - src/screens/PaperPlayer.tsx
+- [[PaperPlayer.tsx]] - code - src/screens/PaperPlayer.tsx
+- [[QueueSheet]] - code - src/components/QueueSheet.tsx
+- [[SLIDE_1]] - code - src/screens/PaperPlayer.tsx
+- [[TimeLine_1]] - code - src/screens/PaperPlayer.tsx
+- [[Times_1]] - code - src/screens/PaperPlayer.tsx
+- [[Volume()]] - code - src/screens/PaperPlayer.tsx
+- [[beside()]] - code - src/screens/PaperPlayer.tsx
+- [[crest()]] - code - src/screens/PaperPlayer.tsx
+- [[edge()]] - code - src/screens/PaperPlayer.tsx
+- [[env()]] - code - src/screens/PaperPlayer.tsx
+- [[fmt()_5]] - code - src/screens/PaperPlayer.tsx
+- [[key()_2]] - code - src/screens/PaperPlayer.tsx
+- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
+- [[parts()]] - code - src/screens/PaperPlayer.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[sizeOf()]] - code - src/screens/PaperPlayer.tsx
+- [[sm()]] - code - src/screens/PaperPlayer.tsx
+- [[small()_1]] - code - src/screens/PaperPlayer.tsx
+- [[songNow()]] - code - src/screens/PaperPlayer.tsx
+- [[step()_1]] - code - src/screens/PaperPlayer.tsx
+- [[strip()_1]] - code - src/screens/PaperPlayer.tsx
+- [[swell()]] - code - src/screens/PaperPlayer.tsx
+- [[topOf()_1]] - code - src/screens/PaperPlayer.tsx
+- [[usePaperStageClock()]] - code - src/components/paper/Scene.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[useSongPos()]] - code - src/screens/PaperPlayer.tsx
+- [[useSung()]] - code - src/screens/PaperPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,33 +55,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 76]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 48 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 87]]
+- 14 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[DeckSheet.tsx]] - degree 91, connects to 18 communities
-- [[Scale.tsx]] - degree 21, connects to 8 communities
-- [[crossfade.ts]] - degree 15, connects to 5 communities
-- [[DeckLook]] - degree 8, connects to 5 communities
-- [[Scale()]] - degree 11, connects to 2 communities
+- [[PaperPlayer.tsx]] - degree 96, connects to 23 communities
+- [[PaperNowPlaying()]] - degree 38, connects to 6 communities
+- [[LyricsView()]] - degree 16, connects to 5 communities
+- [[QueueSheet]] - degree 16, connects to 5 communities
+- [[Land]] - degree 7, connects to 2 communities

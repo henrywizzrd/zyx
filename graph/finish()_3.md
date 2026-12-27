@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 38"
-location: "L225"
+community: "Community 67"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_67
 ---
 
 # finish()
 
 ## Connections
-- [[AboutFlow()]] - `contains` [EXTRACTED]
-- [[saveAbout()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_67

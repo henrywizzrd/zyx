@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 127
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
-- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
-- [[NAMES]] - code - src/screens/ImportScreen.tsx
-- [[ORDER_1]] - code - src/screens/ImportScreen.tsx
-- [[cancelImport()]] - code - src/data/importJob.ts
-- [[clearImport()]] - code - src/data/importJob.ts
-- [[head()]] - code - src/screens/ImportScreen.tsx
-- [[note()]] - code - src/screens/ImportScreen.tsx
-- [[put()]] - code - src/data/importJob.ts
-- [[useImport()]] - code - src/data/importJob.ts
-- [[watchImport()]] - code - src/data/importJob.ts
+- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
+- [[dot-updateTimeline()]] - code - src/widgets/types.ts
+- [[Base]] - code - src/widgets/types.ts
+- [[Env]] - code - src/widgets/types.ts
+- [[Handle]] - code - src/widgets/types.ts
+- [[Look]] - code - src/widgets/types.ts
+- [[Looks]] - code - src/widgets/types.ts
+- [[NowProps]] - code - src/widgets/types.ts
+- [[StreakProps]] - code - src/widgets/types.ts
+- [[layouts.ts]] - code - src/widgets/layouts.ts
+- [[nowPlaying]] - code - src/widgets/layouts.ts
+- [[streak_1]] - code - src/widgets/layouts.ts
+- [[widgetstypes.ts]] - code - src/widgets/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,27 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 36]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[ImportScreen.tsx]] - degree 50, connects to 16 communities
-- [[ImportScreen()]] - degree 24, connects to 10 communities
-- [[cancelImport()]] - degree 4, connects to 2 communities
-- [[head()]] - degree 3, connects to 2 communities
-- [[put()]] - degree 6, connects to 1 community
+- [[widgetstypes.ts]] - degree 14, connects to 5 communities
+- [[NowProps]] - degree 5, connects to 3 communities
+- [[StreakProps]] - degree 5, connects to 3 communities
+- [[layouts.ts]] - degree 7, connects to 1 community
+- [[Handle]] - degree 5, connects to 1 community

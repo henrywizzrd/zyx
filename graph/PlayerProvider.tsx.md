@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 62"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_62
 ---
 
 # PlayerProvider.tsx
@@ -46,6 +46,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayContext]] - `imports` [EXTRACTED]
 - [[PlayerContext]] - `contains` [EXTRACTED]
 - [[PlayerContextValue]] - `contains` [EXTRACTED]
@@ -89,7 +90,7 @@ tags:
 - [[enqueue()]] - `contains` [EXTRACTED]
 - [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[flog()]] - `imports` [EXTRACTED]
-- [[follow()_1]] - `imports` [EXTRACTED]
+- [[follow()]] - `imports` [EXTRACTED]
 - [[fresh()_1]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[fxPrefetch()]] - `imports` [EXTRACTED]
@@ -143,4 +144,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_62

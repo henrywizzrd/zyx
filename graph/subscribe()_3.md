@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 33"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_64
+  - community/Community_33
 ---
 
 # subscribe()
@@ -16,4 +16,4 @@ tags:
 - [[usePageSliding()]] - `indirect_call` [INFERRED]
 - [[useSliding()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_64
+#graphify/code #graphify/INFERRED #community/Community_33

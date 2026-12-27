@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L589"
+community: "Community 20"
+location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_20
 ---
 
 # CartoonPane()
 
 ## Connections
-- [[Label()_3]] - `calls` [EXTRACTED]
+- [[Label()]] - `calls` [EXTRACTED]
 - [[Seg()_2]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
@@ -20,9 +20,9 @@ tags:
 - [[ToonMini()]] - `calls` [EXTRACTED]
 - [[plainBg()]] - `contains` [EXTRACTED]
 - [[setCartoon()]] - `contains` [EXTRACTED]
-- [[tile()_2]] - `contains` [EXTRACTED]
+- [[tile()_4]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_20

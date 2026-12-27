@@ -12,7 +12,7 @@ tags:
 # CardTalk()
 
 ## Connections
-- [[Bar()_4]] - `calls` [EXTRACTED]
+- [[Bar()_3]] - `calls` [EXTRACTED]
 - [[PopFace()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SwipeFeed()]] - `calls` [EXTRACTED]

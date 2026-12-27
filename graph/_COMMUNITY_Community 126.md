@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 126
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[assert_5]] - code - scripts/test/code-scene.test.js
-- [[at()]] - code - scripts/test/code-scene.test.js
-- [[code-scene.test.js]] - code - scripts/test/code-scene.test.js
-- [[floats()]] - code - scripts/test/code-scene.test.js
-- [[fs_5]] - code - scripts/test/code-scene.test.js
-- [[mod_4]] - code - scripts/test/code-scene.test.js
-- [[path_6]] - code - scripts/test/code-scene.test.js
-- [[shaders]] - code - scripts/test/code-scene.test.js
-- [[src_5]] - code - scripts/test/code-scene.test.js
-- [[test_4]] - code - scripts/test/code-scene.test.js
-- [[ts_5]] - code - scripts/test/code-scene.test.js
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[plainArtist()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()_1]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 13 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[code-scene.test.js]] - degree 15, connects to 5 communities
+- [[searchPlaylists()_1]] - degree 7, connects to 4 communities
+- [[searchSongs()]] - degree 5, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getCollection()_1]] - degree 8, connects to 2 communities
+- [[artistsOf()]] - degree 6, connects to 2 communities

@@ -1,77 +1,73 @@
 ---
 type: community
-members: 64
+members: 60
 ---
 
 # Community 25
 
-**Members:** 64 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api_1]] - code - src/player/fxEngine.ts
-- [[Buf_1]] - code - src/player/fxEngine.ts
-- [[Ctx_4]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node_1]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[RoomState]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[clockWas]] - code - src/player/fxEngine.ts
-- [[epicDose()]] - code - src/player/epicChain.ts
-- [[epicKey()]] - code - src/player/fxEngine.ts
-- [[epicSoon()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()_1]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[getDepth()]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[holeAt]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[limit]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[oldReverb()]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[room_1]] - code - src/player/fxEngine.ts
-- [[roomBufs]] - code - src/player/fxEngine.ts
-- [[roomChanged()]] - code - src/player/fxEngine.ts
-- [[roomImpulse()]] - code - src/player/fxEngine.ts
-- [[roomListeners]] - code - src/player/fxEngine.ts
-- [[roundSpeed()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[setEchoes()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setReverbOn()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[AG]] - code - src/components/Glass.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[Btn()_1]] - code - src/debug/GlassLab.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_2]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
+- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassFill()]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[MaskedView_6]] - code - src/components/AlexBubble.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[Range]] - code - src/screens/StatsScreen.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[Skin]] - code - src/components/AlexBubble.tsx
+- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[lookOfGlass()]] - code - src/components/glass/materials.ts
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
+- [[ref_expo_glass_effect]] - concept
+- [[rimShadow()]] - code - src/components/glass/materials.ts
+- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
+- [[set()_4]] - code - src/theme/a11y.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_1]] - code - src/theme/a11y.ts
+- [[styles_31]] - code - src/components/AlexBubble.tsx
+- [[styles_32]] - code - src/debug/GlassLab.tsx
+- [[styles_33]] - code - src/screens/StatsScreen.tsx
+- [[subs_11]] - code - src/theme/a11y.ts
+- [[subscribe()_1]] - code - src/theme/a11y.ts
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,35 +77,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 35]]
-- 17 edges to [[_COMMUNITY_Community 48]]
-- 10 edges to [[_COMMUNITY_Community 61]]
-- 9 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 105]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 79]]
+- 36 edges to [[_COMMUNITY_Community 42]]
+- 20 edges to [[_COMMUNITY_Community 16]]
+- 19 edges to [[_COMMUNITY_Community 45]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 18 edges to [[_COMMUNITY_Community 20]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 27]]
+- 15 edges to [[_COMMUNITY_Community 3]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 31]]
+- 11 edges to [[_COMMUNITY_Community 97]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 101]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 74]]
 - 5 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 169, connects to 23 communities
-- [[setReverbOn()]] - degree 7, connects to 4 communities
-- [[buildChain()]] - degree 10, connects to 3 communities
-- [[fxPrefetch()]] - degree 6, connects to 3 communities
-- [[setFxSpeed()]] - degree 6, connects to 3 communities
+- [[Glass.tsx]] - degree 113, connects to 37 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 27 communities
+- [[FrostFill.tsx]] - degree 55, connects to 27 communities
+- [[GlassFill()]] - degree 77, connects to 25 communities
+- [[StatsScreen.tsx]] - degree 40, connects to 18 communities

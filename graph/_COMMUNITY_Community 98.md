@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 98
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_5]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[AG_1]] - code - src/components/deck/Room.tsx
+- [[APath_3]] - code - src/components/deck/Room.tsx
+- [[Mic]] - code - src/components/deck/Room.tsx
+- [[PICKS_1]] - code - src/components/deck/Room.tsx
+- [[RIBS]] - code - src/components/deck/Room.tsx
+- [[Room.tsx]] - code - src/components/deck/Room.tsx
+- [[RoomPage()]] - code - src/components/deck/Room.tsx
+- [[Wall]] - code - src/components/deck/Room.tsx
+- [[back()_3]] - code - src/components/deck/Room.tsx
+- [[floor()]] - code - src/components/deck/Room.tsx
+- [[go()_7]] - code - src/components/deck/Room.tsx
+- [[hear()_1]] - code - src/components/deck/Room.tsx
+- [[isHex()]] - code - src/components/deck/Room.tsx
+- [[mix()_1]] - code - src/components/deck/Room.tsx
+- [[n1()]] - code - src/components/deck/Room.tsx
+- [[rgb()_2]] - code - src/components/deck/Room.tsx
+- [[roomName()]] - code - src/components/deck/Room.tsx
+- [[roomSeconds()]] - code - src/player/fxEngine.ts
+- [[setRoomSize()]] - code - src/player/fxEngine.ts
+- [[styles_113]] - code - src/components/deck/Room.tsx
+- [[wall()_1]] - code - src/components/deck/Room.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,27 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 89]]
+- 8 edges to [[_COMMUNITY_Community 32]]
 - 7 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 
 ## Top bridge nodes
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[fxClock.ts]] - degree 10, connects to 6 communities
-- [[AlexFlat.tsx]] - degree 23, connects to 5 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[tabFade.ts]] - degree 7, connects to 3 communities
+- [[Room.tsx]] - degree 39, connects to 10 communities
+- [[RoomPage()]] - degree 18, connects to 4 communities
+- [[roomSeconds()]] - degree 7, connects to 3 communities
+- [[setRoomSize()]] - degree 7, connects to 2 communities
+- [[roomName()]] - degree 4, connects to 2 communities

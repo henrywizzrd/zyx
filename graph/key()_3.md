@@ -1,18 +1,20 @@
 ---
-source_file: "scripts/ci/widget-report.sh"
+source_file: "src/data/social.ts"
 type: "code"
-community: "Community 156"
-location: "L6"
+community: "Community 84"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_84
 ---
 
 # key()
 
 ## Connections
-- [[widget-report.sh]] - `defines` [EXTRACTED]
-- [[widget-report.sh script]] - `calls` [EXTRACTED]
+- [[currentAccount()]] - `calls` [EXTRACTED]
+- [[readPosts()]] - `calls` [EXTRACTED]
+- [[social.ts]] - `contains` [EXTRACTED]
+- [[writePosts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_84

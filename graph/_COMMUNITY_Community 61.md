@@ -1,44 +1,48 @@
 ---
 type: community
-members: 31
+members: 35
 ---
 
 # Community 61
 
-**Members:** 31 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[Caret()]] - code - src/screens/CodePlayer.tsx
-- [[CodeNowPlaying()]] - code - src/screens/CodePlayer.tsx
-- [[CodePlayer.tsx]] - code - src/screens/CodePlayer.tsx
-- [[EASE_2]] - code - src/screens/CodePlayer.tsx
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FX_NAME]] - code - src/screens/CodePlayer.tsx
-- [[Files]] - code - src/screens/CodePlayer.tsx
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[Mono()]] - code - src/screens/CodePlayer.tsx
-- [[Prompt()]] - code - src/screens/CodePlayer.tsx
-- [[TabId_1]] - code - src/screens/CodePlayer.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[Terminal()]] - code - src/screens/CodePlayer.tsx
-- [[TimeBar()]] - code - src/screens/CodePlayer.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[cmd()]] - code - src/screens/CodePlayer.tsx
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[get()_1]] - code - src/player/PlayerProvider.tsx
-- [[mm()]] - code - src/screens/CodePlayer.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[read()_3]] - code - src/screens/CodePlayer.tsx
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[styles_93]] - code - src/screens/CodePlayer.tsx
-- [[subs_25]] - code - src/components/AudioModeSheet.tsx
-- [[usePlayerPick()]] - code - src/player/PlayerProvider.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[AText]] - code - src/components/T.tsx
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CoverBox()_1]] - code - src/components/PopKit.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomPlaylist]] - code - src/data/rooms.ts
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[alpha()_1]] - code - src/components/PopKit.tsx
+- [[close()_5]] - code - src/components/PopKit.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[label()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[row()_9]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[styles_85]] - code - src/components/PopKit.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,55 +52,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 14]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 25]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 55]]
+- 25 edges to [[_COMMUNITY_Community 20]]
+- 17 edges to [[_COMMUNITY_Community 72]]
+- 16 edges to [[_COMMUNITY_Community 90]]
+- 16 edges to [[_COMMUNITY_Community 78]]
+- 16 edges to [[_COMMUNITY_Community 31]]
+- 13 edges to [[_COMMUNITY_Community 16]]
+- 11 edges to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 42]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 97]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[usePlayerPick()]] - degree 100, connects to 32 communities
-- [[CodePlayer.tsx]] - degree 55, connects to 14 communities
-- [[CodeNowPlaying()]] - degree 17, connects to 6 communities
-- [[AudioModeSheet.tsx]] - degree 18, connects to 5 communities
-- [[fontsLoaded()]] - degree 9, connects to 5 communities
+- [[PopKit.tsx]] - degree 62, connects to 24 communities
+- [[CreateRoomPopup.tsx]] - degree 48, connects to 22 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 19 communities
+- [[CreateRoomPopup()]] - degree 27, connects to 10 communities
+- [[PopButton()]] - degree 25, connects to 10 communities

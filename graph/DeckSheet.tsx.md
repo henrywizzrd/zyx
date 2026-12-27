@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 59"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_59
 ---
 
 # DeckSheet.tsx
@@ -60,7 +60,7 @@ tags:
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[WATER_DEFAULT]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
-- [[Word()_1]] - `imports` [EXTRACTED]
+- [[Word()]] - `imports` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[deckLook()]] - `imports` [EXTRACTED]
@@ -104,4 +104,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_59

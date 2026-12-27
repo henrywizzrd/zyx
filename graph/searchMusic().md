@@ -1,23 +1,23 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 104"
-location: "L911"
+community: "Community 142"
+location: "L913"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_142
 ---
 
 # searchMusic()
 
 ## Connections
 - [[allButOne()]] - `calls` [EXTRACTED]
-- [[browse()]] - `calls` [EXTRACTED]
+- [[browse()_1]] - `calls` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[searchFiltered()]] - `calls` [EXTRACTED]
 - [[searchOnce()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_142

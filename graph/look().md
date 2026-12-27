@@ -1,18 +1,22 @@
 ---
-source_file: "src/components/touchWatch.ts"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 111"
-location: "L26"
+community: "Community 10"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_10
 ---
 
 # look()
 
 ## Connections
-- [[afterWindow()]] - `contains` [EXTRACTED]
-- [[windowsUp()]] - `calls` [EXTRACTED]
+- [[dot-gate()]] - `calls` [EXTRACTED]
+- [[dropAhead()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[release()]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
+- [[stop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_10

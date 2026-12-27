@@ -15,9 +15,9 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[emit()_1]] - `calls` [EXTRACTED]
-- [[fs()_3]] - `calls` [EXTRACTED]
+- [[fs()_2]] - `calls` [EXTRACTED]
 - [[known()]] - `calls` [EXTRACTED]
-- [[quick()]] - `calls` [EXTRACTED]
+- [[quick()_1]] - `calls` [EXTRACTED]
 - [[removeAll()]] - `calls` [EXTRACTED]
 - [[setDownload()]] - `calls` [EXTRACTED]
 

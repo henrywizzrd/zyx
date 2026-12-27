@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 67"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_67
 ---
 
 # AccountDrawer()
@@ -21,31 +21,31 @@ tags:
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[PlacesVisual]] - `calls` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
-- [[Sweep()]] - `calls` [EXTRACTED]
+- [[Sweep()_1]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeVisual()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_3]] - `contains` [EXTRACTED]
-- [[close()_8]] - `contains` [EXTRACTED]
+- [[card()]] - `contains` [EXTRACTED]
+- [[close()_6]] - `contains` [EXTRACTED]
 - [[fade()_1]] - `contains` [EXTRACTED]
-- [[finish()_4]] - `contains` [EXTRACTED]
+- [[finish()_3]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
-- [[go()_6]] - `contains` [EXTRACTED]
+- [[go()_5]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[mini()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `contains` [EXTRACTED]
-- [[onUpdate()_2]] - `contains` [EXTRACTED]
+- [[onDeactivate()_3]] - `contains` [EXTRACTED]
+- [[onUpdate()_3]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[row()_7]] - `contains` [EXTRACTED]
+- [[row()_10]] - `contains` [EXTRACTED]
 - [[see()]] - `contains` [EXTRACTED]
-- [[tile()_4]] - `contains` [EXTRACTED]
+- [[tile()_1]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
-- [[useFrame()]] - `calls` [EXTRACTED]
+- [[useFrame()_1]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useStreak()]] - `calls` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_67

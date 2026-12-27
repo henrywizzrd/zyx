@@ -1,18 +1,24 @@
 ---
-source_file: "src/components/codePlayer/sceneMath.ts"
+source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 19"
-location: "L20"
+community: "Community 114"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_114
 ---
 
 # rnd()
 
 ## Connections
-- [[galaxyUniforms()]] - `calls` [EXTRACTED]
-- [[sceneMath.ts]] - `contains` [EXTRACTED]
+- [[Ambient.tsx]] - `contains` [EXTRACTED]
+- [[CoffeeBeans()]] - `calls` [EXTRACTED]
+- [[LeafCanvas()]] - `calls` [EXTRACTED]
+- [[MeteorShower()]] - `calls` [EXTRACTED]
+- [[OceanCanvas()]] - `calls` [EXTRACTED]
+- [[SakuraPetals()]] - `calls` [EXTRACTED]
+- [[SnowCanvas()]] - `calls` [EXTRACTED]
+- [[StarryDrift()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_114

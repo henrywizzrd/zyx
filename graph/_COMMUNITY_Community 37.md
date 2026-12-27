@@ -1,61 +1,59 @@
 ---
 type: community
-members: 48
+members: 46
 ---
 
 # Community 37
 
-**Members:** 48 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[Comment]] - code - src/data/community.ts
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[MaskedView_7]] - code - src/screens/UserScreen.tsx
-- [[NeedAccount]] - code - src/data/community.ts
-- [[Patch]] - code - src/data/community.ts
-- [[ProfileCard]] - code - src/data/community.ts
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[ThreadComment]] - code - src/data/community.ts
-- [[UserRow]] - code - src/data/community.ts
-- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
-- [[addComment()]] - code - src/data/community.ts
-- [[addReply()]] - code - src/data/community.ts
-- [[applyPatch()]] - code - src/data/community.ts
-- [[community.ts]] - code - src/data/community.ts
-- [[cover()_4]] - code - src/screens/UserScreen.tsx
-- [[coverCache]] - code - src/data/community.ts
-- [[deleteComment()]] - code - src/data/community.ts
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchComments()]] - code - src/data/community.ts
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[listeners_3]] - code - src/data/community.ts
-- [[load()]] - code - src/components/feed/InlineComments.tsx
-- [[load()_1]] - code - src/screens/UserScreen.tsx
-- [[nameOf()_4]] - code - src/data/community.ts
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_6]] - code - src/data/community.ts
-- [[score()_1]] - code - src/components/FeedList.tsx
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_2]] - code - src/components/feed/InlineComments.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[setFollow()]] - code - src/data/community.ts
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[styles_62]] - code - src/screens/FeedScreen.tsx
-- [[styles_63]] - code - src/screens/UserScreen.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
+- [[alone()]] - code - src/player/fxEngine.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[buildEq()]] - code - src/player/fxEngine.ts
+- [[cancelDip()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[clockRuns()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[endHold()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetReverb()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[heard()]] - code - src/player/fxEngine.ts
+- [[hold()_2]] - code - src/player/fxEngine.ts
+- [[holding()]] - code - src/player/fxEngine.ts
+- [[limiter()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[lookForHole()]] - code - src/player/fxEngine.ts
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[run()_3]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,44 +63,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_Community 0]]
-- 36 edges to [[_COMMUNITY_Community 7]]
-- 25 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 42]]
-- 12 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 54 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[UserScreen.tsx]] - degree 63, connects to 23 communities
-- [[community.ts]] - degree 67, connects to 16 communities
-- [[FeedScreen.tsx]] - degree 29, connects to 10 communities
-- [[setFollow()]] - degree 16, connects to 7 communities
-- [[fetchPosts()]] - degree 14, connects to 5 communities
+- [[flog()]] - degree 25, connects to 6 communities
+- [[sync()_1]] - degree 23, connects to 2 communities
+- [[loadTrack()]] - degree 16, connects to 2 communities
+- [[engineOn()]] - degree 14, connects to 2 communities
+- [[engineSetMode()]] - degree 14, connects to 2 communities

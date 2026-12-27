@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 4"
-location: "L76"
+community: "Community 7"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_7
 ---
 
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[cacheGet()]] - `calls` [EXTRACTED]
+- [[feedSwipe.ts]] - `contains` [EXTRACTED]
+- [[whoAmI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_7

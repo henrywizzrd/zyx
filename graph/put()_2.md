@@ -1,26 +1,17 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 26"
-location: "L119"
+community: "Community 150"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_150
 ---
 
 # put()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[cancelDownload()]] - `calls` [EXTRACTED]
-- [[checkUpdate()]] - `calls` [EXTRACTED]
-- [[downloadApk()]] - `calls` [EXTRACTED]
-- [[get()]] - `calls` [EXTRACTED]
-- [[installApk()]] - `calls` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[later()]] - `calls` [EXTRACTED]
-- [[openInstaller()]] - `calls` [EXTRACTED]
-- [[setInstaller()]] - `calls` [EXTRACTED]
+- [[icons()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_150

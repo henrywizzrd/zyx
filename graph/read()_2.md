@@ -1,23 +1,18 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/widgets/check.ts"
 type: "code"
-community: "Community 59"
-location: "L37"
+community: "Community 73"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_73
 ---
 
 # read()
 
 ## Connections
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[pickHue()]] - `calls` [EXTRACTED]
-- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[thumbCandidates()]] - `calls` [EXTRACTED]
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
-- [[useToonFace()]] - `calls` [EXTRACTED]
+- [[check.ts]] - `contains` [EXTRACTED]
+- [[checkSigning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_73

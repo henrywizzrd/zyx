@@ -1,37 +1,41 @@
 ---
 type: community
-members: 24
+members: 28
 ---
 
 # Community 77
 
-**Members:** 24 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[pick()_8]] - code - src/components/HomeSwitcher.tsx
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_105]] - code - src/components/kit/ToonSnow.tsx
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[LibraryKind]] - code - src/data/library.ts
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
+- [[add()_5]] - code - src/components/PostComposer.tsx
+- [[add()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[create()_2]] - code - src/screens/HomeScreen.tsx
+- [[createPlaylist()]] - code - src/data/db.ts
+- [[dbVersion()]] - code - src/data/db.ts
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[getSaved()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[newId()]] - code - src/data/db.ts
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[styles_93]] - code - src/components/RoomCoverPicker.tsx
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[useLibrary()]] - code - src/data/library.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,34 +45,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 21]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 112]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 2]]
+- 21 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 118]]
 - 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 32, connects to 15 communities
-- [[SnowLayer()]] - degree 25, connects to 10 communities
-- [[HazeFill.tsx]] - degree 16, connects to 6 communities
-- [[HomeSwitcher()]] - degree 17, connects to 5 communities
-- [[SkinFill.tsx]] - degree 14, connects to 4 communities
+- [[RoomCoverPicker.tsx]] - degree 39, connects to 16 communities
+- [[getPlaylists()]] - degree 28, connects to 12 communities
+- [[getPlaylistTracks()]] - degree 27, connects to 12 communities
+- [[getLikedTracks()]] - degree 19, connects to 7 communities
+- [[library.ts]] - degree 16, connects to 6 communities

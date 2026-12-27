@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 38"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_19
 ---
 
 # country.ts
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[BY_CODE]] - `contains` [EXTRACTED]
-- [[COUNTRIES]] - `contains` [EXTRACTED]
+- [[COUNTRIES_1]] - `contains` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[ENGLISH_HOME]] - `contains` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[regionLabel()]] - `contains` [EXTRACTED]
 - [[setCountry()]] - `contains` [EXTRACTED]
-- [[subs_12]] - `contains` [EXTRACTED]
+- [[subs_8]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_19

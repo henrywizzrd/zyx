@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 73"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_40
 ---
 
 # ref_expo_video
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[VideoBg()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_73
+#graphify/concept #graphify/EXTRACTED #community/Community_40

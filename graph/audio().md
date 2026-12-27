@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 14"
+community: "Community 1"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # audio()
@@ -19,10 +19,12 @@ tags:
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider()]] - `calls` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
 - [[Volume]] - `calls` [EXTRACTED]
 - [[Volume_1]] - `calls` [EXTRACTED]
+- [[Volume()]] - `calls` [EXTRACTED]
 - [[VolumeBar]] - `calls` [EXTRACTED]
 - [[VolumeBar()]] - `calls` [EXTRACTED]
 - [[audioPlayer.ts]] - `imports_from` [EXTRACTED]
@@ -41,6 +43,6 @@ tags:
 - [[settleRate()]] - `calls` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports` [EXTRACTED]
 - [[stopMusic()]] - `calls` [EXTRACTED]
-- [[sync()_2]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,19 +1,19 @@
 ---
 type: community
-members: 32
+members: 36
 ---
 
 # Community 58
 
-**Members:** 32 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[Batch]] - code - src/data/downloads.ts
 - [[DownloadState]] - code - src/data/downloads.ts
-- [[Quick()_1]] - code - src/components/ActionSheet.tsx
 - [[backfillCovers()]] - code - src/data/downloads.ts
 - [[batches]] - code - src/data/downloads.ts
 - [[busy]] - code - src/data/downloads.ts
+- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
 - [[cancelBatch()]] - code - src/data/downloads.ts
 - [[coverKey()]] - code - src/data/downloads.ts
 - [[dir()]] - code - src/data/downloads.ts
@@ -22,23 +22,27 @@ members: 32
 - [[downloadedCount()]] - code - src/data/downloads.ts
 - [[downloads.ts]] - code - src/data/downloads.ts
 - [[emit()_1]] - code - src/data/downloads.ts
-- [[fs()_3]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()_2]] - code - src/data/downloads.ts
+- [[fs()_3]] - code - src/data/rangeDownload.ts
 - [[getDownloads()]] - code - src/data/db.ts
 - [[getOnlyDownloaded()]] - code - src/data/downloads.ts
 - [[keyOf]] - code - src/data/downloads.ts
 - [[known()]] - code - src/data/downloads.ts
 - [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_6]] - code - src/data/downloads.ts
+- [[listeners_5]] - code - src/data/downloads.ts
 - [[localCover()]] - code - src/data/downloads.ts
+- [[localUri()]] - code - src/data/downloads.ts
 - [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
 - [[onlyListeners]] - code - src/data/downloads.ts
 - [[progress]] - code - src/data/downloads.ts
-- [[quick()]] - code - src/components/ActionSheet.tsx
+- [[quick()_1]] - code - src/components/ActionSheet.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
 - [[removeAll()]] - code - src/data/downloads.ts
 - [[removeDownload()]] - code - src/data/downloads.ts
 - [[saveCover()]] - code - src/data/downloads.ts
 - [[uriOf]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
 - [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
@@ -49,24 +53,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 2]]
+- 18 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 13]]
 - 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
 - [[downloads.ts]] - degree 57, connects to 13 communities
-- [[download()]] - degree 12, connects to 5 communities
-- [[known()]] - degree 10, connects to 3 communities
+- [[download()]] - degree 12, connects to 4 communities
 - [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[Quick()_1]] - degree 5, connects to 3 communities
+- [[localCover()]] - degree 8, connects to 3 communities
+- [[removeDownload()]] - degree 8, connects to 2 communities

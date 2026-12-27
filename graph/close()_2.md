@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codePlayer/write.ts"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 19"
-location: "L69"
+community: "Community 32"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_32
 ---
 
 # close()
 
 ## Connections
-- [[split()]] - `contains` [EXTRACTED]
+- [[DeckSheet()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_32

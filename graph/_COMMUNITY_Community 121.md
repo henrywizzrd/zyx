@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 121
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[assert_1]] - code - scripts/test/paused-spot.test.js
-- [[fs_1]] - code - scripts/test/paused-spot.test.js
-- [[mod]] - code - scripts/test/paused-spot.test.js
-- [[old]] - code - scripts/test/paused-spot.test.js
-- [[path_2]] - code - scripts/test/paused-spot.test.js
-- [[paused-spot.test.js]] - code - scripts/test/paused-spot.test.js
-- [[ref_node_test]] - concept
-- [[run()]] - code - scripts/test/paused-spot.test.js
-- [[src_1]] - code - scripts/test/paused-spot.test.js
-- [[st()]] - code - scripts/test/paused-spot.test.js
-- [[test]] - code - scripts/test/paused-spot.test.js
-- [[ts_1]] - code - scripts/test/paused-spot.test.js
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_fonts_zyxcode_ttf]] - concept
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxlin_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxpaper_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[ref_node_test]] - degree 6, connects to 5 communities
-- [[paused-spot.test.js]] - degree 15, connects to 4 communities
+- [[loadFonts()]] - degree 16, connects to 3 communities
+- [[ref_assets_fonts_zyxcode_ttf]] - degree 2, connects to 1 community
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community

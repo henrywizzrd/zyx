@@ -1,19 +1,18 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L41"
+community: "Community 73"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_73
 ---
 
 # open()
 
 ## Connections
-- [[cacheGet()]] - `calls` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[whoAmI()]] - `calls` [EXTRACTED]
+- [[SupportScreen()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_73

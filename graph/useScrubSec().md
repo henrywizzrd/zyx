@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 54"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_54
 ---
 
 # useScrubSec()
@@ -14,7 +14,9 @@ tags:
 ## Connections
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[TimeText]] - `calls` [EXTRACTED]
 - [[Times]] - `calls` [EXTRACTED]
+- [[Times_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_54

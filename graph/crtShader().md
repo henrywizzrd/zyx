@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/crt.ts"
 type: "code"
-community: "Community 19"
+community: "Community 15"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_15
 ---
 
 # crtShader()
@@ -16,4 +16,4 @@ tags:
 - [[CodeStage.tsx]] - `imports` [EXTRACTED]
 - [[crt.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_15

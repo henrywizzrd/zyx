@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 7"
-location: "L166"
+community: "Community 77"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_77
 ---
 
 # add()
 
 ## Connections
-- [[useSwipePile()]] - `contains` [EXTRACTED]
+- [[myTracks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_77

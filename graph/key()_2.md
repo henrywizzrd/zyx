@@ -1,19 +1,18 @@
 ---
-source_file: "src/music/genreCache.ts"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 9"
-location: "L15"
+community: "Community 54"
+location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_54
 ---
 
 # key()
 
 ## Connections
-- [[cachedGenre()]] - `calls` [EXTRACTED]
-- [[genreCache.ts]] - `contains` [EXTRACTED]
-- [[loadGenre()]] - `calls` [EXTRACTED]
+- [[PaperNowPlaying()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_54

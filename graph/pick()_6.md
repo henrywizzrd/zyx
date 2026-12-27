@@ -1,20 +1,22 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 71"
-location: "L96"
+community: "Community 64"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_64
 ---
 
 # pick()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()_1]] - `calls` [EXTRACTED]
+- [[pickColor()]] - `calls` [EXTRACTED]
+- [[pickShape()]] - `calls` [EXTRACTED]
+- [[setAppIcon()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_64

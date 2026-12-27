@@ -1,17 +1,17 @@
 ---
-source_file: "src/widgets/layouts.ios.tsx"
+source_file: "src/widgets/layouts.android.tsx"
 type: "code"
-community: "Community 18"
-location: "L119"
+community: "Community 138"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_138
 ---
 
 # streak
 
 ## Connections
-- [[layouts.ios.tsx]] - `contains` [EXTRACTED]
+- [[layouts.android.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_138

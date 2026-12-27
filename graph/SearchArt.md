@@ -2,7 +2,7 @@
 source_file: "src/components/LookArt.tsx"
 type: "code"
 community: "Community 20"
-location: "L224"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED

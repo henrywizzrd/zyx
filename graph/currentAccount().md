@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 56"
+community: "Community 84"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_84
 ---
 
 # currentAccount()
@@ -64,13 +64,13 @@ tags:
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[keepImage()]] - `calls` [EXTRACTED]
 - [[key()_1]] - `calls` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
 - [[onCode()]] - `calls` [EXTRACTED]
-- [[openMore()]] - `calls` [EXTRACTED]
+- [[openMore()_1]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pullAbout()]] - `calls` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[useProfileSyncError()]] - `calls` [EXTRACTED]
 - [[whoAmI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_84

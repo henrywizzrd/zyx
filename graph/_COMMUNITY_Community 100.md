@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 100
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[ImportFrom]] - code - src/data/importJob.ts
+- [[ImportStep]] - code - src/data/importJob.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[T]] - code - src/data/importJob.ts
+- [[cancelImport()]] - code - src/data/importJob.ts
+- [[end()_1]] - code - src/data/importJob.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[gone()]] - code - src/data/importJob.ts
+- [[importJob.ts]] - code - src/data/importJob.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[missingOf()]] - code - src/data/importMissing.ts
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[parseYouTubeList()]] - code - src/data/importJob.ts
+- [[put()]] - code - src/data/importJob.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[startImport()]] - code - src/data/importJob.ts
+- [[step_3]] - code - src/data/importJob.ts
+- [[subs]] - code - src/data/importJob.ts
+- [[took()]] - code - src/data/importJob.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
+- [[zyxListIn()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,25 +38,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 37]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 45, connects to 13 communities
-- [[useMyPosts()]] - degree 5, connects to 3 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[deletePost()]] - degree 8, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
+- [[importJob.ts]] - degree 46, connects to 18 communities
+- [[startImport()]] - degree 24, connects to 10 communities
+- [[cancelImport()]] - degree 4, connects to 2 communities
+- [[SpotifyList]] - degree 3, connects to 2 communities
+- [[put()]] - degree 6, connects to 1 community

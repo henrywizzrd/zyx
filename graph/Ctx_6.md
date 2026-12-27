@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/scrollContext.tsx"
+source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 9"
-location: "L8"
+community: "Community 74"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_74
 ---
 
 # Ctx
 
 ## Connections
-- [[scrollContext.tsx]] - `contains` [EXTRACTED]
+- [[GlassLayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_74

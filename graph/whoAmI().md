@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[open()_13]] - `calls` [EXTRACTED]
+- [[open()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

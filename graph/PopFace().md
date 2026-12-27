@@ -2,7 +2,7 @@
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
 community: "Community 7"
-location: "L186"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -26,7 +26,7 @@ tags:
 - [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Row()_10]] - `calls` [EXTRACTED]
+- [[Row()_11]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]

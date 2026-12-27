@@ -1,18 +1,21 @@
 ---
-source_file: "scripts/ci/app-source.js"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 94"
-location: "L11"
+community: "Community 53"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_53
 ---
 
 # entry()
 
 ## Connections
-- [[app-source.js]] - `contains` [EXTRACTED]
-- [[source()]] - `calls` [EXTRACTED]
+- [[createRoom()]] - `calls` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[onReaction()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[useRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_53

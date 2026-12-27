@@ -1,18 +1,23 @@
 ---
-source_file: "src/components/ReactIcons.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 22"
-location: "L22"
+community: "Community 54"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_54
 ---
 
 # strip()
 
 ## Connections
-- [[ReactIcons.tsx]] - `contains` [EXTRACTED]
-- [[reactionFromEmoji()]] - `calls` [EXTRACTED]
+- [[APath_2]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[crest()]] - `calls` [EXTRACTED]
+- [[env()]] - `calls` [EXTRACTED]
+- [[sm()]] - `calls` [EXTRACTED]
+- [[strip()_1]] - `calls` [EXTRACTED]
+- [[swell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_54

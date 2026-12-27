@@ -1,60 +1,58 @@
 ---
 type: community
-members: 47
+members: 45
 ---
 
 # Community 39
 
-**Members:** 47 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[Chevron()]] - code - src/components/SettingsUI.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
-- [[LookCard()]] - code - src/components/SettingsLook.tsx
-- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SplitPane()]] - code - src/components/SplitPane.tsx
-- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
-- [[SupportRow()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[UpdatesScreen()]] - code - src/screens/UpdatesScreen.tsx
-- [[UpdatesScreen.tsx]] - code - src/screens/UpdatesScreen.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[apply()_1]] - code - src/data/historyPause.ts
-- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
-- [[askLook()]] - code - src/screens/SettingsScreen.tsx
-- [[cleanTag()]] - code - src/components/ProfileEditSheet.tsx
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[installerName()]] - code - src/components/UpdatePopup.tsx
-- [[listeners_4]] - code - src/data/historyPause.ts
-- [[lookName()]] - code - src/screens/SettingsScreen.tsx
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[save()]] - code - src/components/ProfileEditSheet.tsx
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[styles_65]] - code - src/components/SettingsLook.tsx
-- [[styles_66]] - code - src/screens/SettingsScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHaptics()]] - code - src/components/vibrate.ts
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useInstaller()]] - code - src/data/appUpdate.ts
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
-- [[useUpdate()]] - code - src/data/appUpdate.ts
-- [[variant.ts]] - code - src/data/variant.ts
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[create()]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_3]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[ref_expo_web_browser]] - concept
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()]] - code - src/screens/AuthScreen.tsx
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_6]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,59 +62,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 20]]
-- 41 edges to [[_COMMUNITY_Community 0]]
-- 39 edges to [[_COMMUNITY_Community 1]]
-- 27 edges to [[_COMMUNITY_Community 26]]
-- 17 edges to [[_COMMUNITY_Community 17]]
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 124]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 27 edges to [[_COMMUNITY_Community 50]]
+- 17 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 111, connects to 30 communities
-- [[SettingsScreen()]] - degree 52, connects to 14 communities
-- [[SettingsLook.tsx]] - degree 47, connects to 14 communities
-- [[UpdatesScreen.tsx]] - degree 46, connects to 11 communities
-- [[SplitPane.tsx]] - degree 13, connects to 7 communities
+- [[auth.ts]] - degree 70, connects to 29 communities
+- [[AuthScreen()]] - degree 34, connects to 6 communities
+- [[sb()_6]] - degree 15, connects to 2 communities
+- [[signIn()]] - degree 8, connects to 2 communities
+- [[changeUsername()]] - degree 7, connects to 2 communities

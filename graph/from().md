@@ -1,21 +1,21 @@
 ---
 source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 18"
+community: "Community 92"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_92
 ---
 
 # from()
 
 ## Connections
 - [[buildLooks()]] - `calls` [EXTRACTED]
-- [[code()]] - `calls` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[code()_1]] - `calls` [EXTRACTED]
+- [[hex()_4]] - `calls` [EXTRACTED]
 - [[skin()]] - `calls` [EXTRACTED]
 - [[widgetslooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_92

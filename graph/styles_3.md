@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/FollowRow.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
 community: "Community 0"
-location: "L181"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[FollowRow.tsx]] - `contains` [EXTRACTED]
+- [[Scale.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

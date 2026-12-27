@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 18"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_92
 ---
 
 # widgets/looks.ts
@@ -15,7 +15,7 @@ tags:
 - [[CODE]] - `imports` [EXTRACTED]
 - [[DOT_1]] - `contains` [EXTRACTED]
 - [[LOOK_IDS]] - `contains` [EXTRACTED]
-- [[Look_1]] - `imports` [EXTRACTED]
+- [[Look]] - `imports` [EXTRACTED]
 - [[LookId]] - `imports` [EXTRACTED]
 - [[Looks]] - `imports` [EXTRACTED]
 - [[MINIMAL]] - `contains` [EXTRACTED]
@@ -23,16 +23,16 @@ tags:
 - [[Palette]] - `imports` [EXTRACTED]
 - [[Picked]] - `contains` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[TOON]] - `contains` [EXTRACTED]
+- [[TOON_1]] - `contains` [EXTRACTED]
 - [[TOON_ACCENTS]] - `imports` [EXTRACTED]
 - [[both()_1]] - `contains` [EXTRACTED]
 - [[buildLooks()]] - `contains` [EXTRACTED]
-- [[code()]] - `contains` [EXTRACTED]
+- [[code()_1]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[from()]] - `contains` [EXTRACTED]
 - [[getWidgetLooks()]] - `contains` [EXTRACTED]
 - [[hasWidgets]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `contains` [EXTRACTED]
+- [[hex()_4]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useWidgetLooks()]] - `contains` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_92
