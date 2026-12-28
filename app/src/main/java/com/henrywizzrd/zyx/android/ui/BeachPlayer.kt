@@ -37,7 +37,6 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
@@ -222,7 +221,7 @@ fun BeachPlayer() = BoxWithConstraints(Modifier.fillMaxSize().clipToBounds()) {
     LaunchedEffect(Sheet.up) {
         var last = 0L
         var calm = if (Now.playing) 1f else 0.35f
-        while (Sheet.up) withFrameNanos { n ->
+        while (Sheet.up) slowFrame { n ->
             if (last != 0L) {
                 val dt = min(0.05f, (n - last) / 1e9f)
                 calm += ((if (Now.playing) 1f else 0.35f) - calm) * min(1f, dt * 3)

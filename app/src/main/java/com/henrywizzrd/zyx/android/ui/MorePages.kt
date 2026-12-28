@@ -84,12 +84,25 @@ fun WidgetPage(onBack: () -> Unit) = Sub(say("Widget màn hình chính", "Home s
     val looks = Widgets.LOOKS.map { it to Widgets.nameOf(it) }
     fun put(of: Class<*>) { if (!Widgets.pin(context, of)) context.toast(say("Giữ màn hình chính rồi chọn Widget, tìm ZYX", "Hold the home screen, choose Widgets, find ZYX")) }
     Group(say("Đang phát", "Now playing")) {
+        Sample(250.dp, 122.dp, Kept.widgetNow) { Widgets.nowViews(context, it) }
         Line(Glyphs.settings, say("Kiểu", "Look"), Widgets.nameOf(Kept.widgetNow), first = true) { openChoice(say("Đang phát", "Now playing"), looks, Kept.widgetNow) { Kept.widgetNowOn(it); Widgets.refresh(context) } }
         Line(Glyphs.phone, say("Đặt lên màn hình chính", "Put on the home screen")) { put(NowWidget::class.java) }
     }
     Group(say("Chuỗi ngày nghe", "Listening streak")) {
+        Sample(150.dp, 132.dp, Kept.widgetStreak) { Widgets.streakViews(context, it) }
         Line(Glyphs.settings, say("Kiểu", "Look"), Widgets.nameOf(Kept.widgetStreak), first = true) { openChoice(say("Chuỗi ngày nghe", "Listening streak"), looks, Kept.widgetStreak) { Kept.widgetStreakOn(it); Widgets.refresh(context) } }
         Line(Glyphs.phone, say("Đặt lên màn hình chính", "Put on the home screen")) { put(StreakWidget::class.java) }
+    }
+}
+
+/** The widget itself, as the home screen will draw it. */
+@Composable
+private fun Sample(w: androidx.compose.ui.unit.Dp, h: androidx.compose.ui.unit.Dp, look: String, make: suspend (String) -> android.widget.RemoteViews) {
+    val song = com.henrywizzrd.zyx.android.play.Now.song?.id
+    val views by produceState<android.widget.RemoteViews?>(null, look, song, com.henrywizzrd.zyx.android.play.Now.playing, Kept.wear) { value = make(look) }
+    Box(Modifier.fillMaxWidth().padding(vertical = 14.dp), Alignment.Center) {
+        val v = views
+        if (v == null) Spacer(Modifier.size(w, h)) else androidx.compose.ui.viewinterop.AndroidView({ android.widget.FrameLayout(it) }, Modifier.size(w, h)) { box -> box.removeAllViews(); box.addView(v.apply(box.context, box)) }
     }
 }
 

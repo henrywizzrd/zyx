@@ -79,6 +79,12 @@ import kotlin.math.min
 @Composable
 internal fun rememberAt(every: Long = 250): State<Long> = produceState(Now.atMs(), Now.song?.id, Sheet.up, Now.playing) { value = Now.atMs(); while (Sheet.up && Now.playing) { delay(every); value = Now.atMs() } }
 
+/** About 30 pictures a second: enough for water, fire and a slow record, and half the work for a small phone. */
+internal suspend fun slowFrame(run: (Long) -> Unit) {
+    androidx.compose.runtime.withFrameNanos(run)
+    delay(if (com.henrywizzrd.zyx.android.BuildConfig.TRY_SOUND.isNotEmpty()) 700 else 18)
+}
+
 /** The line of timed words being sung now; -1 before the first, or without timed words. */
 @Composable
 internal fun rememberSung(of: LyricsState): State<Int> {

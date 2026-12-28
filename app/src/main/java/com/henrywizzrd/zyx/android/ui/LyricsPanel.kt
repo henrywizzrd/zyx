@@ -116,7 +116,9 @@ fun rememberFound(song: Song, on: Boolean): LyricsState {
         }
         val t0 = System.currentTimeMillis()
         try {
-            val l = Engine.lyrics(song, (Now.lengthMs / 1000).toInt())
+            // the emulator is refused by the lyric servers: invented lines stand in for them there
+            val l = if (com.henrywizzrd.zyx.android.BuildConfig.TRY_SOUND.isNotEmpty()) Lyrics(true, (0 until 40).map { com.henrywizzrd.zyx.android.link.Line(it * 5.0, listOf("A lantern on the water", "drifts slowly out of sight", "and every light along the shore goes quiet for the night", "I count the boats, I count the stars", "one more, and then goodbye")[it % 5]) }, "try")
+            else Engine.lyrics(song, (Now.lengthMs / 1000).toInt())
             Found.keep(song.id, l)
             state.words = l
             AppLog.add("lyrics", "${if (l == null) "none" else "${l.lines.size} lines, ${if (l.timed) "timed" else "plain"}, ${l.source}"} after ${System.currentTimeMillis() - t0} ms · ui/LyricsPanel.kt")

@@ -31,7 +31,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -97,7 +96,7 @@ fun SidePlayer(look: String) = BoxWithConstraints(Modifier.fillMaxSize()) {
     var queue by remember { mutableStateOf(false) }
     LaunchedEffect(Sheet.up) { if (!Sheet.up) queue = false }
     val turn = remember { mutableFloatStateOf(0f) }
-    if (round) LaunchedEffect(Sheet.up, Now.playing) { var last = 0L; while (Sheet.up && Now.playing) withFrameNanos { n -> if (last != 0L) turn.floatValue = (turn.floatValue + 18 * min(0.05f, (n - last) / 1e9f)) % 360; last = n } }
+    if (round) LaunchedEffect(Sheet.up, Now.playing) { var last = 0L; while (Sheet.up && Now.playing) slowFrame { n -> if (last != 0L) turn.floatValue = (turn.floatValue + 18 * min(0.05f, (n - last) / 1e9f)) % 360; last = n } }
     var spot by remember { mutableStateOf(Rect.Zero) }
     val side = min(maxHeight.value * 0.78f, maxWidth.value * 0.4f).dp
     val corner = if (round) side / 2 else if (plain) 6.dp else if (look == "code") 10.dp else 28.dp

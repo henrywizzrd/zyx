@@ -200,9 +200,12 @@ object Kept {
             .putString("popTheme", on.popTheme).putString("popLine", on.popLine).putString("popLift", on.popLift).putBoolean("popTinted", on.popTinted).putString("popGround", on.popGround).putBoolean("popFollows", on.popFollows)
             .putBoolean("toonDark", on.toonDark).putString("toonAccent", on.toonAccent).putString("toonGround", on.toonGround).putInt("toonBand", on.toonBand).apply()
         if (was != on.style) {
-            if (was !in Wear.OWN) store.edit().putString("before", look).apply()
-            if (on.style in Wear.OWN) chooseLook(on.style)
-            else if (look == was) chooseLook(store.getString("before", null)?.takeIf { it !in Wear.OWN } ?: "frame")
+            // a style with a player of its own brings it along and takes it away again: Cartoon's is the Fireplace
+            fun own(style: String) = if (style == "toon") "fireplace" else style.takeIf { it in Wear.OWN }
+            if (own(was) == null) store.edit().putString("before", look).apply()
+            val new = own(on.style)
+            if (new != null) chooseLook(new)
+            else if (look == own(was)) chooseLook(store.getString("before", null)?.takeIf { it !in Wear.OWN } ?: "frame")
             if (was == "paper") Pics.drop()
         }
         AppLog.add("ui", "style ${on.style}, ${on.shade.ifEmpty { "as the phone" }}, ${on.accent}, ${on.seed}, ${on.scene} · ui/Kept.kt put()")

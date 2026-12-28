@@ -102,11 +102,14 @@ object Widgets {
 
     private suspend fun now(context: Context) {
         val ids = ids(context, NowWidget::class.java)
-        if (ids.isEmpty()) return
+        if (ids.isNotEmpty()) AppWidgetManager.getInstance(context).updateAppWidget(ids, nowViews(context, Kept.widgetNow))
+    }
+
+    internal suspend fun nowViews(context: Context, look: String): RemoteViews {
         val p = Fx.player
         val song: Song? = p?.currentMediaItem?.let(::songOf) ?: Library.lastQueue()?.let { q -> q.songs.getOrNull(q.index) }
         val playing = p != null && p.playWhenReady && p.playbackState != Player.STATE_IDLE && p.playbackState != Player.STATE_ENDED
-        val i = inkOf(context, Kept.widgetNow)
+        val i = inkOf(context, look)
         val v = RemoteViews(context.packageName, R.layout.widget_now)
         dress(v, context, i)
         v.setTextViewText(R.id.label, if (song == null) "ZYX" else if (playing) say("Đang phát", "Now playing") else say("Đang dừng", "Paused"))
@@ -134,7 +137,7 @@ object Widgets {
             shownThumb = if (shownArt == null) null else song?.thumb
         }
         v.setImageViewBitmap(R.id.art, rounded(shownArt, i, context.resources.displayMetrics.density))
-        AppWidgetManager.getInstance(context).updateAppWidget(ids, v)
+        return v
     }
 
     /** The cover, cut square with this look's corners. */
@@ -154,9 +157,12 @@ object Widgets {
 
     private fun streak(context: Context) {
         val ids = ids(context, StreakWidget::class.java)
-        if (ids.isEmpty()) return
+        if (ids.isNotEmpty()) AppWidgetManager.getInstance(context).updateAppWidget(ids, streakViews(context, Kept.widgetStreak))
+    }
+
+    internal fun streakViews(context: Context, look: String): RemoteViews {
         val days = Library.days + Kept.frozen
-        val i = inkOf(context, Kept.widgetStreak)
+        val i = inkOf(context, look)
         val v = RemoteViews(context.packageName, R.layout.widget_streak)
         dress(v, context, i)
         v.setTextViewText(R.id.days, Streak(days).now.toString())
@@ -168,7 +174,7 @@ object Widgets {
         for ((k, id) in listOf(R.id.dot0, R.id.dot1, R.id.dot2, R.id.dot3, R.id.dot4, R.id.dot5, R.id.dot6).withIndex()) { v.setImageViewResource(id, i.dot); v.setInt(id, "setColorFilter", if (monday.plusDays(k.toLong()).toString() in set) i.on else i.off) }
         for ((k, id) in listOf(R.id.day0, R.id.day1, R.id.day2, R.id.day3, R.id.day4, R.id.day5, R.id.day6).withIndex()) { v.setTextViewText(id, letters[k]); v.setTextColor(id, i.sub) }
         v.setOnClickPendingIntent(android.R.id.background, open(context, "open", 21))
-        AppWidgetManager.getInstance(context).updateAppWidget(ids, v)
+        return v
     }
 
     const val TOGGLE = "zyx.widget.toggle"

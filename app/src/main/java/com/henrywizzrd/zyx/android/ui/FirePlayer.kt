@@ -27,7 +27,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -184,7 +183,7 @@ fun FirePlayer() = BoxWithConstraints(Modifier.fillMaxSize().background(Color(0x
     var queue by remember { mutableStateOf(false) }
     LaunchedEffect(Sheet.up) { if (!Sheet.up) queue = false }
     val t = remember { mutableFloatStateOf(0f) }
-    LaunchedEffect(Sheet.up) { var last = 0L; while (Sheet.up) withFrameNanos { n -> if (last != 0L) t.floatValue = (t.floatValue + min(0.05f, (n - last) / 1e9f)) % 1000f; last = n } }
+    LaunchedEffect(Sheet.up) { var last = 0L; while (Sheet.up) slowFrame { n -> if (last != 0L) t.floatValue = (t.floatValue + min(0.05f, (n - last) / 1e9f)) % 1000f; last = n } }
     val pos by rememberAt(500)
     var held by remember { mutableFloatStateOf(-1f) }
     val part = if (held >= 0) held else if (Now.lengthMs > 0) (pos / Now.lengthMs.toFloat()).coerceIn(0f, 1f) else 0f
@@ -248,7 +247,7 @@ fun FirePlayer() = BoxWithConstraints(Modifier.fillMaxSize().background(Color(0x
         drawRect(Color(0xFFFF9A50), alpha = 0.08f + 0.05f * sin(t.floatValue * 6.1f))
     })
 
-    Smoke(rememberLyrics(song, Sheet.up), at(BOX.left + 6, BOX.top, BOX.width - 12, BOX.height), k, t.floatValue)
+    Smoke(rememberLyrics(song, Sheet.up), at(BOX.left + 6, BOX.top, BOX.width - 12, BOX.height), k, t)
 
     for ((x, s) in listOf(83.4f to clock((part * Now.lengthMs).toLong()), 303.1f to clock(Now.lengthMs))) androidx.compose.foundation.text.BasicText(s, at(x - 30, 588f, 60f, 16f), TextStyle(Color(0xFF5A1E12), (10 * k).sp, FontWeight.ExtraBold, textAlign = TextAlign.Center, shadow = Shadow(Color(0x8CFFD2A8), Offset(0f, 1.1f * d.density), 0f)))
 
@@ -331,7 +330,7 @@ private fun fit(ruler: androidx.compose.ui.text.TextMeasurer, text: String, font
 
 /** The line being sung rises out of the fire as smoke and slips up the flue. */
 @Composable
-private fun Smoke(of: LyricsState, modifier: Modifier, k: Float, t: Float) {
+private fun Smoke(of: LyricsState, modifier: Modifier, k: Float, t: androidx.compose.runtime.FloatState) {
     val at by rememberSung(of)
     val lines = of.words?.takeIf { it.timed }?.lines
     val none = of.ready && lines == null
@@ -345,17 +344,20 @@ private fun Smoke(of: LyricsState, modifier: Modifier, k: Float, t: Float) {
     }
     if (text.isEmpty()) return
     Box(modifier.clipToBounds(), Alignment.TopCenter) {
-        val u = rise.value
-        fun sm(a: Float, b: Float) = ((u - a) / (b - a)).coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
-        val a = sm(0f, 0.26f)
-        val b = sm(0.72f, 1f)
-        val y = (BOX.height - 40) + (BOX.height * 0.34f - BOX.height + 40) * a + (-38 - BOX.height * 0.34f) * b
-        Spacer(Modifier.offset(y = ((y - 30) * k).dp).size((150 * k).dp, (62 * k).dp).drawBehind { drawOval(Brush.radialGradient(listOf(Color(0x8C1A0C08), Color(0x001A0C08))), alpha = min(a * 1.2f, 1f) * (1 - b * 0.55f)) })
-        Column(Modifier.offset(y = ((y - 24) * k).dp).fillMaxWidth().graphicsLayer {
-            alpha = min(a * 1.2f, 1f) * (1 - b * 0.55f)
-            scaleX = 1 - 0.3f * b
-            rotationZ = sin(t * 1.1f) * 0.8f
-            if (Build.VERSION.SDK_INT >= 31) { val f = (2.4f * (1 - a) + 0.35f + 2 * b) * k * density / 2; renderEffect = BlurEffect(f, f, TileMode.Decal) }
+        // everything that moves is read while drawing: a rising line never lays the room out again
+        fun sm(a: Float, b: Float) = ((rise.value - a) / (b - a)).coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
+        fun a() = sm(0f, 0.26f)
+        fun b() = sm(0.72f, 1f)
+        fun y() = (BOX.height - 40) + (BOX.height * 0.34f - BOX.height + 40) * a() + (-38 - BOX.height * 0.34f) * b()
+        fun seen() = min(a() * 1.2f, 1f) * (1 - b() * 0.55f)
+        Spacer(Modifier.size((150 * k).dp, (62 * k).dp).graphicsLayer { translationY = (y() - 30) * k * density; alpha = seen() }.drawBehind { drawOval(Brush.radialGradient(listOf(Color(0x8C1A0C08), Color(0x001A0C08)))) })
+        Column(Modifier.fillMaxWidth().graphicsLayer {
+            translationY = (y() - 24) * k * density
+            alpha = seen()
+            scaleX = 1 - 0.3f * b()
+            rotationZ = sin(t.floatValue * 1.1f) * 0.8f
+            // the blur goes in whole steps, so the words are not blurred anew for every picture
+            if (Build.VERSION.SDK_INT >= 31) { val f = kotlin.math.round((2.4f * (1 - a()) + 0.35f + 2 * b()) * 4) / 4 * k * density / 2; renderEffect = BlurEffect(f, f, TileMode.Decal) }
         }, horizontalAlignment = Alignment.CenterHorizontally) {
             val size = if (text.length > 46) 13.5f else if (text.length > 34) 15.5f else 18f
             androidx.compose.foundation.text.BasicText(text, Modifier.fillMaxWidth(), TextStyle(Color(0xFFF6EEE6), (size * k).sp, fontFamily = ITIM, lineHeight = (size * 1.26f * k).sp, textAlign = TextAlign.Center, shadow = Shadow(Color(0xE6EFE3D8), Offset.Zero, 16f * k)), maxLines = 3, overflow = TextOverflow.Ellipsis)

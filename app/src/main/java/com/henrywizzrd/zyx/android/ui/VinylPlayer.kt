@@ -36,7 +36,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
@@ -166,7 +165,7 @@ fun VinylPlayer() = BoxWithConstraints(Modifier.fillMaxSize().clipToBounds()) {
     LaunchedEffect(Sheet.up) {
         var last = 0L
         var pace = if (Now.playing) 1f else 0f
-        while (Sheet.up) withFrameNanos { n ->
+        while (Sheet.up) slowFrame { n ->
             if (last != 0L) {
                 val dt = min(0.05f, (n - last) / 1e9f)
                 pace += ((if (Now.playing) 1f else 0f) - pace) * min(1f, dt * 2.2f)
