@@ -341,7 +341,7 @@ fun CodeProfile(hours: Float) = Box(Modifier.padding(top = 10.dp, bottom = 14.dp
             }
         }
     }
-    Box(Modifier.align(Alignment.BottomStart).padding(start = 21.dp).size(100.dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }.background(Brush.linearGradient(listOf(Mint.mint, Mint.sky)), CircleShape).padding(3.dp).background(Mint.field, CircleShape).padding(3.dp)) { Avatar(88.dp, null) }
+    Box(Modifier.align(Alignment.BottomStart).padding(start = 21.dp).size(100.dp).tap(say("Hồ sơ", "Profile"), 0.95f) { openMe() }.background(Brush.linearGradient(listOf(Mint.mint, Mint.sky)), CircleShape).padding(3.dp).background(Mint.field, CircleShape).padding(3.dp)) { Avatar(88.dp, null) }
 }
 
 /** ~/zyx › playlists; a tap turns it into the search field. */

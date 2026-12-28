@@ -10,6 +10,7 @@ import coil3.disk.directory
 import coil3.memory.MemoryCache
 import com.henrywizzrd.zyx.android.keep.Fetched
 import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.keep.Places
 import com.henrywizzrd.zyx.android.link.Account
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.LyricEdits
@@ -27,6 +28,7 @@ class ZyxApp : Application(), SingletonImageLoader.Factory {
         AppLog.add("app", "ZYX Android ${BuildConfig.VERSION_NAME} (${BuildConfig.COMMIT}) on ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} · ZyxApp.kt")
         Kept.open(this)
         Library.open(this)
+        Places.open()
         Fetched.open(this)
         Net.open(this)
         Downloads.open(this)

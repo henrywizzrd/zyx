@@ -282,7 +282,8 @@ object Now {
         }
     }
 
-    private suspend fun bitmap(from: Any, px: Int, hardware: Boolean): Bitmap? {
+    /** Any picture, the right way up, about [px] points large. */
+    internal suspend fun bitmap(from: Any, px: Int, hardware: Boolean): Bitmap? {
         val ask = ImageRequest.Builder(app).data(from).size(px).allowHardware(hardware).build()
         return (SingletonImageLoader.get(app).execute(ask) as? SuccessResult)?.image?.toBitmap()
     }
@@ -291,7 +292,7 @@ object Now {
     suspend fun soft(thumb: String): ImageBitmap? = bitmap(Downloads.picture(thumb, 120), 48, false)?.let { small -> withContext(Dispatchers.Default) { soften(small).first.asImageBitmap() } }
 
     /** 32 x 32 points, blurred three times and darkened once; stretched over the screen this costs one picture. */
-    private fun soften(from: Bitmap): Pair<Bitmap, Int> {
+    internal fun soften(from: Bitmap): Pair<Bitmap, Int> {
         val n = 32
         val r = 5
         val px = IntArray(n * n)

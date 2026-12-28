@@ -104,25 +104,25 @@ internal enum class Form { Sheet, Card, Panels }
 
 /** One popup at a time, over everything. Opened from the player it is dark, like the player. */
 object Popup {
-    internal class Page(val kind: Form, val hero: Boolean, val fixed: Boolean, val round: Dp, val back: Color?, val content: @Composable BoxScope.(Close) -> Unit)
+    internal class Page(val kind: Form, val hero: Boolean, val fixed: Boolean, val round: Dp, val back: Color?, val dark: Boolean, val shade: Boolean, val content: @Composable BoxScope.(Close) -> Unit)
 
     internal var page by mutableStateOf<Page?>(null)
         private set
     val up: Boolean get() = page != null
 
-    /** [hero]: a picture fills the top and the grip lies on it. [fixed]: the content scrolls by itself (a long list). */
-    fun open(hero: Boolean = false, fixed: Boolean = false, round: Dp = 46.dp, back: Color? = null, content: @Composable ColumnScope.(Close) -> Unit) {
-        page = Page(Form.Sheet, hero, fixed, round, back) { close -> Column(Modifier.fillMaxWidth()) { content(close) } }
+    /** [dark]: over a page that is always dark. [shade] false: what is behind stays bright. [hero]: a picture fills the top and the grip lies on it. [fixed]: the content scrolls by itself (a long list). */
+    fun open(hero: Boolean = false, fixed: Boolean = false, round: Dp = 46.dp, back: Color? = null, dark: Boolean = false, shade: Boolean = true, content: @Composable ColumnScope.(Close) -> Unit) {
+        page = Page(Form.Sheet, hero, fixed, round, back, dark, shade) { close -> Column(Modifier.fillMaxWidth()) { content(close) } }
     }
 
     /** A card in the middle of the screen. */
-    fun card(content: @Composable (Close) -> Unit) {
-        page = Page(Form.Card, false, true, 40.dp, null) { content(it) }
+    fun card(dark: Boolean = false, content: @Composable (Close) -> Unit) {
+        page = Page(Form.Card, false, true, 40.dp, null, dark, true) { content(it) }
     }
 
     /** Panels that lay themselves out over the dimmed page. */
     fun panels(content: @Composable BoxScope.(Close) -> Unit) {
-        page = Page(Form.Panels, false, true, 46.dp, null, content)
+        page = Page(Form.Panels, false, true, 46.dp, null, false, true, content)
     }
 
     /** Only the popup that asked is taken away: another may have been opened while it slid out. */
@@ -141,7 +141,7 @@ private fun PopupWindow() {
     val page = Popup.page ?: return
     val scope = rememberCoroutineScope()
     val away = remember { Animatable(1f) } // 1 = gone, 0 = open; a second popup opened from the first takes its place without leaving
-    val dark = remember { Sheet.up }
+    val dark = remember { Sheet.up } || page.dark
     val c = LocalColors.current.let { if (dark) it.night() else it }
     LaunchedEffect(page) { away.animateTo(0f, if (page.kind == Form.Sheet) spring(0.93f, 260f) else tween(220, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f))) }
     val close = remember(page) {
@@ -156,7 +156,7 @@ private fun PopupWindow() {
     BackHandler { close() }
     CompositionLocalProvider(LocalColors provides c) {
         BoxWithConstraints(Modifier.fillMaxSize()) {
-            val shade = when (page.kind) {
+            val shade = if (!page.shade) 0f else when (page.kind) {
                 Form.Sheet -> if (c.dark) 0.5f else 0.28f
                 Form.Card -> 0.45f
                 Form.Panels -> if (c.dark) 0.62f else 0.42f

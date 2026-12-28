@@ -171,14 +171,14 @@ private fun Me() {
     val s = rememberStreak()
     Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Row(Modifier.weight(1f).tap(null, 0.98f) { Tabs.go(Tab.Library) }, Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-            Avatar(52.dp, s.ring)
+            Avatar(52.dp, Kept.worn)
             Column(Modifier.weight(1f)) {
                 Words(looks?.name ?: me?.username ?: say("Khách", "Guest"), 18.sp, weight = FontWeight.SemiBold)
                 val streak = if (s.now > 0) say("chuỗi ${s.now} ngày", "${s.now} day streak") else ""
                 Words(listOf(if (looks != null) "#${looks.tag}" else if (me == null) say("Đang dùng chế độ Khách", "Using guest mode") else "", streak).filter { it.isNotEmpty() }.joinToString(", "), 14.sp, Modifier.padding(top = 2.dp), color = c.soft)
             }
         }
-        Row(Modifier.height(44.dp).tap(null) { if (me == null) Pages.open(Place("signin")) else openNames() }, Arrangement.spacedBy(4.dp), Alignment.CenterVertically) {
+        Row(Modifier.height(44.dp).tap(null) { if (me == null) Pages.open(Place("signin")) else Pages.open(Place("profile")) }, Arrangement.spacedBy(4.dp), Alignment.CenterVertically) {
             Words(if (me == null) say("Đăng nhập", "Sign in") else say("Sửa hồ sơ", "Edit profile"), 15.sp, color = c.soft)
             Icon(Glyphs.forward, 16.dp, c.soft)
         }

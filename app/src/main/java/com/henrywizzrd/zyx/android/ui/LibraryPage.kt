@@ -237,7 +237,7 @@ private fun PaperProfile() {
     val hours by produceState(0f, Library.recent) { value = Library.hoursThisMonth() }
     LaunchedEffect(Account.me, Net.online) { if (Net.online) Account.readFollows() }
     Row(Modifier.fillMaxWidth().height((90 * s).dp)) {
-        Box(Modifier.size((86 * s).dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }.shadow(9.dp, CircleShape).background(ink.card, CircleShape).padding((if (Kept.worn == null) 4 * s else 0f).dp), Alignment.Center) { Avatar(((if (Kept.worn == null) 78 else 86) * s).dp, Kept.worn) }
+        Box(Modifier.size((86 * s).dp).tap(say("Hồ sơ", "Profile"), 0.95f) { openMe() }.shadow(9.dp, CircleShape).background(ink.card, CircleShape).padding((if (Kept.worn == null) 4 * s else 0f).dp), Alignment.Center) { Avatar(((if (Kept.worn == null) 78 else 86) * s).dp, Kept.worn) }
         Row(Modifier.weight(1f).padding(start = 14.dp, top = (44 * s).dp), Arrangement.SpaceBetween) {
             Column {
                 Words(say("${neat(hours)} giờ", "${neat(hours)} hours"), 16.sp, weight = FontWeight.Bold)
@@ -282,7 +282,7 @@ private fun Profile() {
                 }
             }
         }
-        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }) { Avatar(96.dp, Kept.worn) }
+        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Hồ sơ", "Profile"), 0.95f) { openMe() }) { Avatar(96.dp, Kept.worn) }
     }
 }
 

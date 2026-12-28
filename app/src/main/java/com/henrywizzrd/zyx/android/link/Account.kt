@@ -13,6 +13,7 @@ import androidx.compose.runtime.setValue
 import com.henrywizzrd.zyx.android.BuildConfig
 import com.henrywizzrd.zyx.android.keep.Brought
 import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.keep.Places
 import com.henrywizzrd.zyx.android.log.AppLog
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -138,7 +139,6 @@ object Account {
         LyricEdits.belongsTo(null)
         looks = null
         follows = null
-        collection = emptyList()
         collectionOf = null
         choosing = false
         bringing = Bringing.No
@@ -395,6 +395,42 @@ object Account {
         Answer.Ok
     }
 
+    /** The friend code, which is also the name one signs in with. */
+    suspend fun recode(username: String): Answer = answer("change username") {
+        val who = me ?: return@answer Answer.Server
+        when (word(Server.ask("rpc/change_username", JSONObject().put("p_username", username).toString(), token()))) {
+            "ok", "same" -> {
+                withContext(Dispatchers.Main) {
+                    me = who.copy(username = username)
+                    kept.edit().putString("username", username).apply()
+                }
+                Answer.Ok
+            }
+            "taken" -> Answer.Taken
+            "invalid" -> Answer.Invalid
+            else -> Answer.Server
+        }
+    }
+
+    /**
+     * A new profile picture or cover ([avatar] false), as ZYX Lab saves it (src/data/profile.ts uploadImage()): the file
+     * first, then its address in the profile, then the old file goes. Null takes the picture away.
+     */
+    suspend fun picture(avatar: Boolean, jpeg: ByteArray?, light: Boolean = false): Answer = answer(if (avatar) "avatar" else "cover") {
+        val who = me ?: return@answer Answer.Server
+        val key = token()
+        val old = looks?.let { if (avatar) it.avatar else it.cover }
+        val slot = if (avatar) "avatar" else "cover"
+        val at = jpeg?.let { Server.upload("profiles", "${who.id}/$slot-${System.currentTimeMillis()}.jpg", it, "image/jpeg", key) }
+        val row = JSONObject().put("${slot}_url", at ?: JSONObject.NULL)
+        if (!avatar) row.put("cover_tone", if (at == null) JSONObject.NULL else if (light) "light" else "dark")
+        if (JSONArray(Server.change("profiles?id=eq.${who.id}&select=id", row.toString(), key)).length() == 0) return@answer Answer.Server
+        withContext(Dispatchers.Main) { looks = (looks ?: looksOf(JSONObject(), who.username)).let { if (avatar) it.copy(avatar = at) else it.copy(cover = at) } }
+        if (old != null) runCatching { Server.discard("profiles", old, key) }
+        readLooks()
+        Answer.Ok
+    }
+
     // ---- the library
 
     /** Adds what the account holds to this phone; nothing on the phone is taken away or written over. */
@@ -445,27 +481,18 @@ object Account {
         }
     }
 
-    /** What stands in My Collection, as ZYX Lab keeps it in the account's copy (src/data/collection.ts). */
-    var collection by mutableStateOf<List<Card>>(emptyList()); private set
     private var collectionOf: String? = null
 
+    /** My Collection as ZYX Lab keeps it in the account's copy (src/data/collection.ts), read once each time the app runs. */
     suspend fun readCollection() {
         val who = me ?: return
         if (collectionOf == who.id) return
         try {
             val key = token()
-            val list = withContext(Dispatchers.IO) {
-                val a = JSONArray(Server.ask("library_backups?user_id=eq.${who.id}&select=collection:data->collection", null, key)).optJSONObject(0)?.optJSONArray("collection") ?: JSONArray()
-                (0 until a.length()).mapNotNull { a.optJSONObject(it) }.mapNotNull { o ->
-                    val id = o.text("id") ?: return@mapNotNull null
-                    val thumb = o.text("thumb")?.takeIf { it.startsWith("http") }
-                    if (o.optString("kind") == "song") Card("song", id, o.text("title") ?: "—", o.text("artist").orEmpty(), thumb, Song(id, o.text("title") ?: "—", o.text("artist").orEmpty(), thumb, o.optInt("duration")))
-                    else Card(when (o.optString("source")) { "liked" -> "liked"; "local" -> "local"; else -> o.text("listKind") ?: "playlist" }, id, o.text("title") ?: "—", o.text("count").orEmpty(), thumb)
-                }
-            }
+            val list = withContext(Dispatchers.IO) { JSONArray(Server.ask("library_backups?user_id=eq.${who.id}&select=collection:data->collection", null, key)).optJSONObject(0)?.optJSONArray("collection") }
             if (me?.id != who.id) return
-            collection = list
             collectionOf = who.id
+            if (list != null) Places.take(list)
         } catch (e: IOException) {
             AppLog.add("account", "collection not read: ${e.message?.take(60)} · link/Account.kt readCollection()")
         } catch (e: JSONException) {

@@ -36,6 +36,34 @@ object Server {
     /** Takes away the rows [path] picks out. */
     fun drop(path: String, token: String): String = call("$HOST/rest/v1/$path", null, token, "DELETE")
 
+    /** Puts a file into a [store] everybody may read from, and says where it stands. */
+    fun upload(store: String, path: String, bytes: ByteArray, type: String, token: String): String {
+        val c = URL("$HOST/storage/v1/object/$store/$path").openConnection() as HttpURLConnection
+        try {
+            c.connectTimeout = 12_000
+            c.readTimeout = 60_000
+            c.requestMethod = "POST"
+            c.setRequestProperty("apikey", KEY)
+            c.setRequestProperty("Authorization", "Bearer $token")
+            c.setRequestProperty("Content-Type", type)
+            c.setRequestProperty("x-upsert", "true")
+            c.doOutput = true
+            c.setFixedLengthStreamingMode(bytes.size)
+            c.outputStream.use { it.write(bytes) }
+            val status = c.responseCode
+            if (status !in 200..299) throw ServerError(status, c.errorStream?.bufferedReader()?.use { it.readText() }.orEmpty())
+            return "$HOST/storage/v1/object/public/$store/$path"
+        } finally {
+            c.disconnect()
+        }
+    }
+
+    /** Takes a file [upload] put there away again; an address from anywhere else is left alone. */
+    fun discard(store: String, address: String, token: String) {
+        val path = address.substringAfter("$HOST/storage/v1/object/public/$store/", "").substringBefore('?')
+        if (path.isNotEmpty()) call("$HOST/storage/v1/object/$store/$path", null, token, "DELETE")
+    }
+
     fun function(name: String, body: String): String = call("$HOST/functions/v1/$name", body)
     fun auth(path: String, body: String, token: String? = null): String = call("$HOST/auth/v1/$path", body, token)
 

@@ -239,33 +239,3 @@ fun HomeEditPage(onBack: () -> Unit) {
         Big(say("Đặt lại", "Reset"), Modifier.padding(top = 16.dp), filled = false) { Kept.arrangeHome(Kept.HOME, emptySet()) }
     }
 }
-
-/** What the account keeps in My Collection, as plain cards; the globe of ZYX Lab comes with its own batch. */
-@Composable
-fun CollectionPage(onBack: () -> Unit) {
-    val c = LocalColors.current
-    val list = Account.collection
-    LaunchedEffect(Unit) { Account.readCollection() }
-    LazyVerticalGrid(GridCells.Fixed(2), Modifier.fillMaxSize().nestedScroll(DockState.watch), contentPadding = PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace()), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        item("head", { GridItemSpan(maxLineSpan) }) { PageHead("My Collection", onBack) }
-        if (list.isEmpty()) item("none", { GridItemSpan(maxLineSpan) }) { Note(say("Chưa có gì ở đây. Bộ sưu tập bạn xếp trong ZYX Lab sẽ hiện ở đây sau khi đăng nhập.", "Nothing here yet. What you placed in ZYX Lab shows up here once you sign in.")) }
-        items(list.indices.toList(), { it }) { i ->
-            val x = list[i]
-            Column(Modifier.tap(x.title, 0.97f) { openPlaced(x) }) {
-                BoxWithConstraints { if (x.kind == "liked" || x.kind == "local") ListCover(x.thumb, x.kind, maxWidth, 20.dp) else Cover(x.thumb, maxWidth, 20.dp) }
-                Words(x.title, 14.5.sp, Modifier.padding(top = 8.dp), weight = FontWeight.Bold)
-                if (x.sub.isNotEmpty()) Words(x.sub, 12.5.sp, color = c.soft)
-            }
-        }
-    }
-}
-
-private fun openPlaced(x: Card) {
-    val song = x.song
-    when {
-        song != null -> Now.play(listOf(song), 0)
-        x.kind == "liked" -> Pages.open(Place("liked"))
-        x.kind == "local" -> Pages.open(Place("local", x.id))
-        else -> Pages.open(Place(x.kind, x.id).named(x.title, x.thumb))
-    }
-}

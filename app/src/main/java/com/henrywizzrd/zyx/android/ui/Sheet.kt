@@ -193,8 +193,9 @@ private fun BarLetters() {
     val look = Kept.look
     val minimal = look == "minimal"
     // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
-    val light = LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
-    val low = LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
+    val night = !Sheet.up && Pages.stack.lastOrNull()?.kind == "collection" // always a dark room
+    val light = !night && LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
+    val low = !night && LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
     LaunchedEffect(light, low) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
             isAppearanceLightStatusBars = light

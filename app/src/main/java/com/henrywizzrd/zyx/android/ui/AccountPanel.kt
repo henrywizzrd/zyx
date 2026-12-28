@@ -61,6 +61,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.keep.Library
+import com.henrywizzrd.zyx.android.keep.Places
 import com.henrywizzrd.zyx.android.link.Account
 import com.henrywizzrd.zyx.android.link.Answer
 import com.henrywizzrd.zyx.android.link.Bringing
@@ -155,16 +156,16 @@ private fun AccountPanel() {
                     Mini(Glyphs.qr, say("Mã QR của tôi", "My QR code"), false) { if (me == null) Drawer.then { mayAct() } else openMyCode() }
                 }
             }
-            val held = Account.collection.size
+            val held = Places.count
             Column(Modifier.padding(bottom = 10.dp).fillMaxWidth().tap("My Collection", 0.98f) { Drawer.then { Pages.open(Place("collection")) } }.background(faint(c), RoundedCornerShape(22.dp)).padding(horizontal = 14.dp, vertical = 13.dp), Arrangement.spacedBy(10.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Words("My Collection", 15.sp, Modifier.weight(1f), weight = FontWeight.SemiBold)
-                    Words(say("$held / $PLACES chỗ", "$held of $PLACES places"), 13.sp, color = c.soft)
+                    Words(say("$held / ${Places.spots.size} chỗ", "$held of ${Places.spots.size} places"), 13.sp, color = c.soft)
                 }
                 // one dot per place, lit when it holds something
                 Spacer(Modifier.fillMaxWidth().height(44.dp).drawBehind {
                     val step = size.width / 28
-                    for (i in 0 until PLACES) drawCircle(if (i < held) c.text else c.text.copy(alpha = 0.2f), (if (i < held) 3.4.dp else 2.6.dp).toPx(), Offset((i % 28 + 0.5f) * step, (i / 28 + 0.5f) * 11.dp.toPx()))
+                    for (i in Places.spots.indices) drawCircle(if (i < held) c.text else c.text.copy(alpha = 0.2f), (if (i < held) 3.4.dp else 2.6.dp).toPx(), Offset((i % 28 + 0.5f) * step, (i / 28 + 0.5f) * 11.dp.toPx()))
                 })
             }
             Column(Modifier.padding(bottom = 10.dp), Arrangement.spacedBy(10.dp)) {
@@ -204,7 +205,6 @@ private fun AccountPanel() {
     }
 }
 
-private const val PLACES = 112
 private fun faint(c: Colors) = c.text.copy(alpha = if (c.dark) 0.08f else 0.055f)
 
 @Composable
@@ -322,36 +322,4 @@ fun openCountries() = Popup.open(fixed = true) { close ->
         }
     }
     PopButtons(Btn(say("Theo máy", "Same as phone")) { Kept.chooseCountry(""); close() }, Btn(say("Xong", "Done")) { close() }, top = 12.dp)
-}
-
-fun openNames() = Popup.open { close ->
-    val scope = rememberCoroutineScope()
-    val context = LocalContext.current
-    val c = LocalColors.current
-    val was = Account.looks
-    var name by remember { mutableStateOf(TextFieldValue(was?.name ?: Account.me?.username.orEmpty())) }
-    var tag by remember { mutableStateOf(TextFieldValue(was?.tag ?: Account.me?.username.orEmpty())) }
-    var fault by remember { mutableStateOf<String?>(null) }
-    var busy by remember { mutableStateOf(false) }
-    Row(Modifier.fillMaxWidth().padding(start = 26.dp, end = 26.dp, top = 42.dp, bottom = 22.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
-        Avatar(76.dp, Kept.worn)
-        Column(Modifier.weight(1f)) {
-            Words(name.text.ifEmpty { say("Tên", "Name") }, 22.sp, weight = FontWeight.SemiBold, lines = 2)
-            Words("#" + tag.text, 15.sp, Modifier.padding(top = 4.dp), color = c.soft)
-        }
-    }
-    PopField(name, { if (it.text.length <= 30) name = it; fault = null }, say("Tên", "Name"), Modifier.padding(horizontal = 20.dp), say("Tên", "Name"), ImeAction.Next, true)
-    PopField(tag, { t -> if (t.text.length <= 20 && t.text.all { it.isLetterOrDigit() || it == '_' || it == '.' }) tag = t; fault = null }, "Tag", Modifier.padding(start = 20.dp, end = 20.dp, top = 10.dp), "Tag")
-    fault?.let { Words(it, 14.sp, Modifier.padding(start = 26.dp, end = 26.dp, top = 10.dp), color = c.danger, lines = 2) }
-    PopButtons(Btn(say("Huỷ", "Cancel")) { close() }, Btn(say("Lưu", "Save"), name.text.isNotBlank() && tag.text.isNotBlank(), busy) {
-        busy = true
-        scope.launch {
-            val a = Account.rename(name.text.trim(), tag.text.trim())
-            busy = false
-            if (a == Answer.Ok) {
-                context.toast(say("Đã lưu", "Saved"))
-                close()
-            } else fault = if (a == Answer.Taken) say("Đã có người dùng tên và tag này, đổi tag khác nhé", "Someone already has this name and tag, try another tag") else faultOf(a)
-        }
-    }, top = 16.dp)
 }

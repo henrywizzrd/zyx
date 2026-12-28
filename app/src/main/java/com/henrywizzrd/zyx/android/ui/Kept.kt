@@ -115,7 +115,7 @@ object Kept {
         store.edit().putString("frozen", JSONArray(frozen).toString()).apply()
     }
 
-    fun wear(ring: String) {
+    fun wear(ring: String?) {
         worn = ring
         store.edit().putString("worn", ring).apply()
     }
