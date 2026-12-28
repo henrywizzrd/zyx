@@ -143,6 +143,7 @@ internal class Globe(private val scope: CoroutineScope) {
     private var held = false
     private var left = 0L
     private var was = 0L
+    private var turned = false
 
     private class Glide(val x0: Float, val y0: Float, val dx: Float, val dy: Float, var from: Long = 0L)
     private var glide: Glide? = null
@@ -157,6 +158,8 @@ internal class Globe(private val scope: CoroutineScope) {
     fun step(now: Long, drift: Boolean) {
         val dt = if (was == 0L) 0f else min(0.05f, (now - was) / 1e9f)
         was = now
+        val x0 = x
+        val y0 = y
         val g = glide
         if (g != null) {
             if (g.from == 0L) g.from = now
@@ -175,10 +178,16 @@ internal class Globe(private val scope: CoroutineScope) {
                 vx += (14 - vx) * min(1f, dt * 2)
                 vy += (4 - vy) * min(1f, dt * 2)
             } else 0.02f.pow(dt).let { vx *= it; vy *= it }
+            if (hypot(vx, vy) < 0.5f) {
+                vx = 0f
+                vy = 0f
+            }
             x += vx * dt
             y += vy * dt
         }
-        frame = now
+        // a globe that stands still is not drawn again
+        if (x != x0 || y != y0 || turned) frame = now
+        turned = false
     }
 
     fun grab() {
@@ -189,6 +198,7 @@ internal class Globe(private val scope: CoroutineScope) {
     }
 
     fun move(dx: Float, dy: Float, by: Float) {
+        turned = true
         x -= dx / zoom
         y -= dy / zoom
         if (by > 0f && by.isFinite()) zoom = (zoom * by).coerceIn(0.85f, 1.9f)

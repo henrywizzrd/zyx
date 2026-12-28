@@ -70,10 +70,10 @@ if ! git log -1 --format=%B | grep -q "full walk"; then
 # the drawn styles move all the time, and this machine draws every frame on its processor: they stand still for the walk
 quiet() { for K in animator_duration_scale transition_animation_scale window_animation_scale; do adb shell settings put global $K $1; done; }
 quiet 0; adb shell am force-stop $PKG; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 8
-sleep 3; on Later; on Search last; sleep 3; on Hot; on "Last Christmas"; sleep 10; on Home; on Account; on Theme; on Paper; on "Use Paper"; on Home; shot p_home
-on "Open the player"; sleep 8; shot p_play; on "Open the lyrics"; sleep 12; shot p_words; back; alive paper
-on Account; on Theme; on Code; on "Use Code"; on Home; shot c_home
-on "Open the player"; sleep 5; shot c_play1; sleep 4; shot c_play2; sleep 25; shot c_play3; on "Show or hide the terminal"; shot c_term; sleep 8; adb shell cmd media_session dispatch previous; sleep 6; shot c_play4; sleep 3; shot c_play5; alive code
+sleep 3; on Later; on Search last; sleep 3; on Hot; on "Last Christmas"; sleep 8; adb shell cmd media_session dispatch pause; on Home; on Account; shot panel; on "My Collection"; sleep 6; shot globe
+at 50 55; sleep 5; shot shelf; on "From the account"; sleep 3; on First; sleep 6; shot shelf_in; back; back; sleep 6; shot globe_one
+swipe 50 62; sleep 2; shot globe_moved; on Edit; shot globe_edit; alive collection; back; back
+link "zyx-android://try-page/profile" 5; shot profile; swipe 80 40; shot profile_low; at 50 24; sleep 4; shot cover_ask; alive profile
 git log -1 --format=%B | grep -q "look only" && { echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E | tail -120; echo "== not found: $MISSED"; exit 1; }
 else
 on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
