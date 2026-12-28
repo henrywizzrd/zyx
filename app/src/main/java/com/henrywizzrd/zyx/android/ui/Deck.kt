@@ -6,7 +6,11 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.awaitHorizontalTouchSlopOrCancellation
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.gestures.horizontalDrag
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
@@ -327,14 +331,14 @@ private fun Scale(s: Marks, value: Float, pos: Animatable<Float, AnimationVector
                 if (locked) return@pointerInput
                 val speed = VelocityTracker()
                 var raw = 0f
-                androidx.compose.foundation.gestures.awaitEachGesture {
-                    val down = androidx.compose.foundation.gestures.awaitFirstDown(requireUnconsumed = false)
-                    val slop = androidx.compose.foundation.gestures.awaitHorizontalTouchSlopOrCancellation(down.id) { c, _ -> c.consume() } ?: return@awaitEachGesture
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false)
+                    val slop = awaitHorizontalTouchSlopOrCancellation(down.id) { c, _ -> c.consume() } ?: return@awaitEachGesture
                     speed.resetTracking()
                     held = true
                     under = null
                     raw = pos.value
-                    val ok = androidx.compose.foundation.gestures.horizontalDrag(slop.id) { c ->
+                    val ok = horizontalDrag(slop.id) { c ->
                         speed.addPointerInputChange(c)
                         raw -= (c.position.x - c.previousPosition.x) / density / s.unit
                         c.consume()
