@@ -12,6 +12,7 @@ import com.henrywizzrd.zyx.android.keep.Fetched
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Account
 import com.henrywizzrd.zyx.android.link.Engine
+import com.henrywizzrd.zyx.android.link.LyricEdits
 import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.log.Report
@@ -31,6 +32,7 @@ class ZyxApp : Application(), SingletonImageLoader.Factory {
         Downloads.open(this)
         Fx.open(this)
         Engine.start(this)
+        LyricEdits.open(this)
         Account.open(this)
         Report.open(this)
     }

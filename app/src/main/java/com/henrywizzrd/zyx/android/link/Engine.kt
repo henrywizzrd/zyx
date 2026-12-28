@@ -107,7 +107,7 @@ object Engine {
         if (answer == "null") return@withContext null
         val o = JSONObject(answer)
         val a = o.getJSONArray("lines")
-        val lines = (0 until a.length()).map { i -> a.getJSONObject(i).let { Line(if (it.isNull("t")) null else (it.getDouble("t") * 1000).toLong(), it.optString("text")) } }
+        val lines = (0 until a.length()).map { i -> a.getJSONObject(i).let { Line(if (it.isNull("t")) null else it.getDouble("t"), it.optString("text")) } }
         Lyrics(o.optBoolean("synced"), lines, if (o.isNull("source")) null else o.optString("source"))
     }
 

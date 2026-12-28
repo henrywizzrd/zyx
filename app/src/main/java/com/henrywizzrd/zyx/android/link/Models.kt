@@ -29,12 +29,16 @@ data class Collected(val title: String, val sub: String, val thumb: String?, val
 @Immutable
 data class Artist(val name: String, val thumb: String?, val songs: List<Song>, val rows: List<Row>)
 
-/** One line of a song; [at] in ms, null when the words have no times. */
+/**
+ * One line of a song, in seconds. [t] null when the words have no times; [w] the start of each word, [end] when the line
+ * has been sung, [real] when those are not worked out but known.
+ */
 @Immutable
-data class Line(val at: Long?, val text: String)
+data class Line(val t: Double?, val text: String, val w: List<Double>? = null, val end: Double? = null, val real: Boolean = false)
 
+/** [mode] "word" or "line", chosen by the listener for this song; [mine] the lines are their own. */
 @Immutable
-data class Lyrics(val timed: Boolean, val lines: List<Line>, val source: String?)
+data class Lyrics(val timed: Boolean, val lines: List<Line>, val source: String?, val mode: String? = null, val mine: Boolean = false)
 
 @Immutable
 data class Typing(val words: List<String>, val songs: List<Song>)

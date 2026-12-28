@@ -80,6 +80,7 @@ object Account {
         session = kept.getString("session", null)?.let { runCatching { JSONObject(it) }.getOrNull() }?.let {
             Session(it.optString("access"), it.optString("refresh"), it.optLong("until"), it.optString("id"), it.optString("email"), it.optBoolean("google"))
         }?.takeIf { it.refresh.isNotEmpty() && it.id.isNotEmpty() }
+        LyricEdits.belongsTo(session?.id)
         val s = session ?: return
         val name = kept.getString("username", null)
         if (name == null) {
@@ -134,6 +135,7 @@ object Account {
     private fun forget() {
         session = null
         me = null
+        LyricEdits.belongsTo(null)
         looks = null
         follows = null
         collection = emptyList()
@@ -208,6 +210,7 @@ object Account {
                 kept.edit().putString("username", name).apply()
                 choosing = false
                 me = Me(s.id, name, s.email, s.google)
+                LyricEdits.belongsTo(s.id)
             }
         }
         if (name == null) return Answer.Choose

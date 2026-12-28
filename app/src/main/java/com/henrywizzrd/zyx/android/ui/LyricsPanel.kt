@@ -31,11 +31,14 @@ import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Line
+import com.henrywizzrd.zyx.android.link.LyricEdits
+import com.henrywizzrd.zyx.android.link.LyricTime
 import com.henrywizzrd.zyx.android.link.Lyrics
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.log.AppLog
@@ -56,25 +59,24 @@ private object Found {
     }
 }
 
-private const val LEAD = 200L // a line lights up a little early: the eye is slower than the ear
-private const val GAP = 10_000L // this long without words is a stretch of music
+private const val GAP = 10.0 // seconds: this long without words is a stretch of music
 
-/** Marks an introduction and long gaps as music: a line without words. */
-private fun withMusic(l: Lyrics, length: Long): List<Line> {
+/** Marks an introduction and long gaps as music: a line without words. [length] in seconds. */
+private fun withMusic(l: Lyrics, length: Double): List<Line> {
     if (!l.timed) return l.lines
-    val from = l.lines.filter { it.at != null }.sortedBy { it.at }
+    val from = l.lines.filter { it.t != null }.sortedBy { it.t }
     val out = ArrayList<Line>()
-    if (from.isNotEmpty() && from[0].at!! >= 4000) out.add(Line(0, ""))
+    if (from.isNotEmpty() && from[0].t!! >= 4) out.add(Line(0.0, ""))
     from.forEachIndexed { i, line ->
         if (line.text.isBlank()) {
-            if (out.lastOrNull()?.text != "") out.add(Line(line.at, ""))
+            if (out.lastOrNull()?.text != "") out.add(Line(line.t, ""))
             return@forEachIndexed
         }
         out.add(line)
-        val start = line.at ?: return@forEachIndexed
-        val next = from.getOrNull(i + 1)?.at ?: length.takeIf { it > 0 } ?: return@forEachIndexed
+        val start = line.t ?: return@forEachIndexed
+        val next = from.getOrNull(i + 1)?.t ?: length.takeIf { it > 0 } ?: return@forEachIndexed
         if (from.getOrNull(i + 1)?.text?.isBlank() == true || next - start < GAP) return@forEachIndexed
-        val sung = start + (line.text.length * 180L).coerceIn(3000, 6000)
+        val sung = if (line.real && line.end != null) line.end + 0.4 else start + (line.text.length * 0.18).coerceIn(3.0, 6.0)
         if (next - sung >= GAP / 2) out.add(Line(sung, ""))
     }
     return out
@@ -86,9 +88,22 @@ class LyricsState {
     var words by mutableStateOf<Lyrics?>(null)
 }
 
-/** Looks the words up while [on]. */
+/** The words every player shows: what the listener changed lies over what was found. Their own lines need no search. */
 @Composable
 fun rememberLyrics(song: Song, on: Boolean): LyricsState {
+    val edit = LyricEdits.edit(song.id)
+    val found = rememberFound(song, on && edit?.lines == null)
+    return remember(found, found.ready, found.words, edit) {
+        LyricsState().apply {
+            ready = found.ready || edit?.lines != null
+            words = LyricTime.apply(found.words, edit)
+        }
+    }
+}
+
+/** Looks the words up while [on]; as they were found. */
+@Composable
+fun rememberFound(song: Song, on: Boolean): LyricsState {
     val state = remember(song.id) { LyricsState().apply { ready = Found.has(song.id); words = Found.of(song.id) } }
     LaunchedEffect(state, on) {
         if (!on || Found.has(song.id)) return@LaunchedEffect
@@ -126,7 +141,7 @@ fun LyricsBody(state: LyricsState, modifier: Modifier = Modifier, ink: Color = C
         when {
             !state.ready -> Waiting(30.dp, ink)
             l == null -> Words(say("Chưa tìm thấy lời cho bài này.", "No lyrics found for this song."), 16.sp, color = ink.copy(alpha = 0.6f))
-            else -> Lines(remember(l, Now.lengthMs > 0) { withMusic(l, Now.lengthMs) }, l, ink, size, middle, fade)
+            else -> Lines(remember(l, Now.lengthMs > 0) { withMusic(l, Now.lengthMs / 1000.0) }, l, ink, size, middle, fade)
         }
     }
 }
@@ -135,8 +150,12 @@ fun LyricsBody(state: LyricsState, modifier: Modifier = Modifier, ink: Color = C
 private fun Lines(rows: List<Line>, l: Lyrics, ink: Color, size: TextUnit, focus: Float, fade: Float) = BoxWithConstraints(Modifier.fillMaxSize()) {
     val middle = with(LocalDensity.current) { (maxHeight * (if (l.timed) focus else fade)).toPx() }
     val first = if (l.timed) 0 else 1 // a note stands above plain words
-    fun lineAt(ms: Long) = rows.indexOfLast { (it.at ?: Long.MAX_VALUE) <= ms + LEAD }
-    var at by remember(rows) { mutableIntStateOf(if (l.timed) lineAt(Now.atMs()) else -1) }
+    val lead = remember(l) { LyricTime.leadOf(l) } // a line lights up a little early: the eye is slower than the ear
+    fun time() = Now.atMs() / 1000.0 + lead
+    fun lineAt(now: Double) = rows.indexOfLast { (it.t ?: Double.MAX_VALUE) <= now }
+    var at by remember(rows) { mutableIntStateOf(if (l.timed) lineAt(time()) else -1) }
+    val byWord = l.timed && l.mode == "word"
+    var sung by remember(rows) { mutableIntStateOf(0) } // words of the line that have begun
     val list = remember(rows) { LazyListState((at + first).coerceAtLeast(0)) }
     val touched by list.interactionSource.collectIsDraggedAsState()
     var looking by remember(rows) { mutableStateOf(false) } // the listener scrolls by hand: the page stops following
@@ -148,9 +167,13 @@ private fun Lines(rows: List<Line>, l: Lyrics, ink: Color, size: TextUnit, focus
             looking = false
         }
     }
-    if (l.timed) LaunchedEffect(rows) {
+    if (l.timed) LaunchedEffect(rows, byWord) {
         while (true) {
-            if (Sheet.up) at = lineAt(Now.atMs())
+            if (Sheet.up) {
+                val now = time()
+                at = lineAt(now)
+                if (byWord) sung = rows.getOrNull(at)?.w?.count { it <= now } ?: 0
+            }
             delay(if (Sheet.up) 80 else 500)
         }
     }
@@ -183,10 +206,11 @@ private fun Lines(rows: List<Line>, l: Lyrics, ink: Color, size: TextUnit, focus
                     else -> 0.2f
                 }, tween(300), label = "line",
             )
-            Box(Modifier.fillMaxWidth().tap(null, 0.98f, enabled = row.at != null) { row.at?.let { if (Now.lengthMs > 0) { looking = false; Now.seek(it.toFloat() / Now.lengthMs); at = i } } }.padding(vertical = 7.dp).graphicsLayer { alpha = light.value }) {
-                Words(row.text.ifBlank { if (l.timed) "♪  ♪  ♪" else " " }, size, color = ink, weight = FontWeight.ExtraBold, lines = 6)
+            Box(Modifier.fillMaxWidth().tap(null, 0.98f, enabled = row.t != null) { row.t?.let { looking = false; Now.seekTo((it * 1000).toLong().coerceAtLeast(0)); at = i } }.padding(vertical = 7.dp).graphicsLayer { alpha = light.value }) {
+                if (byWord && far == 0 && row.text.isNotBlank()) Sung(row.text, sung, ink, ink.copy(alpha = 0.36f), size, size * 1.3f, weight = FontWeight.ExtraBold, align = TextAlign.Start)
+                else Words(row.text.ifBlank { if (l.timed) "♪  ♪  ♪" else " " }, size, color = ink, weight = FontWeight.ExtraBold, lines = 6)
             }
         }
-        if (l.source != null) item("from") { Words(say("Nguồn lời: ", "Lyrics: ") + l.source.removePrefix("Source: "), 12.sp, Modifier.padding(top = 24.dp), color = ink.copy(alpha = 0.45f), lines = 2) }
+        if (l.mine || l.source != null) item("from") { Words(if (l.source == null || l.mine) say("Lời cậu tự sửa", "Your own lyrics") else say("Nguồn lời: ", "Lyrics: ") + l.source.removePrefix("Source: "), 12.sp, Modifier.padding(top = 24.dp), color = ink.copy(alpha = 0.45f), lines = 2) }
     }
 }

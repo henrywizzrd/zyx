@@ -166,6 +166,18 @@ object Now {
         start(it)
     }
 
+    fun seekTo(ms: Long) = with { it.seekTo(ms) }
+    fun pause() = with { it.pause() }
+
+    /** While a lyric tool is open the song does not move on to the next one. */
+    fun stay(on: Boolean) = with {
+        if (on) {
+            before = it.repeatMode
+            it.repeatMode = Player.REPEAT_MODE_ONE
+        } else before?.let { was -> it.repeatMode = was; before = null }
+    }
+    private var before: Int? = null
+
     fun seek(part: Float) = with { it.seekTo((part * lengthMs).toLong()) }
 
     /** The songs still to come are really put in another order, so the queue on the screen is the one that plays. */

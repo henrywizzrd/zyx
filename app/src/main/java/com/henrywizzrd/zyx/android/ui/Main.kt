@@ -87,26 +87,29 @@ fun Main() {
     BackHandler(tab != Tab.Home) { Tabs.go(Tab.Home) }
     val touch = LocalHapticFeedback.current
     CompositionLocalProvider(LocalColors provides c, LocalHapticFeedback provides if (Kept.buzz) touch else Still) {
-        DrawerPush {
-            // under a page that lies still, the tab keeps its place but is not drawn
-            Box(Modifier.fillMaxSize().layout { content, limits ->
-                val placed = content.measure(limits)
-                layout(placed.width, placed.height) { if (!Pages.still) placed.place(0, 0) }
-            }) {
-                when (tab) {
-                    Tab.Search -> SearchPage()
-                    Tab.Live -> LivePage()
-                    Tab.Home -> HomePage()
-                    Tab.Library -> LibraryPage()
+        ToolPush {
+            DrawerPush {
+                // under a page that lies still, the tab keeps its place but is not drawn
+                Box(Modifier.fillMaxSize().layout { content, limits ->
+                    val placed = content.measure(limits)
+                    layout(placed.width, placed.height) { if (!Pages.still) placed.place(0, 0) }
+                }) {
+                    when (tab) {
+                        Tab.Search -> SearchPage()
+                        Tab.Live -> LivePage()
+                        Tab.Home -> HomePage()
+                        Tab.Library -> LibraryPage()
+                    }
                 }
+                // the page scrolls away under the clock instead of running through it
+                Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
+                PageHost(false)
+                Dock(tab, Tabs::go)
+                PageHost(true)
+                PlayerSheet()
             }
-            // the page scrolls away under the clock instead of running through it
-            Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
-            PageHost(false)
-            Dock(tab, Tabs::go)
-            PageHost(true)
-            PlayerSheet()
         }
+        LyricToolHost()
         PopupHost()
     }
 }

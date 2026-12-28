@@ -108,8 +108,8 @@ fun PlayerSheet() {
     val page = plain(dark).page
     LaunchedEffect(Sheet.up, dark, minimal) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
-            isAppearanceLightStatusBars = (!Sheet.up || minimal) && !dark
-            isAppearanceLightNavigationBars = (!Sheet.up || minimal) && !dark
+            isAppearanceLightStatusBars = (!Sheet.up || minimal) && !dark && LyricTool.at?.dark != true
+            isAppearanceLightNavigationBars = (!Sheet.up || minimal) && !dark && LyricTool.at?.dark != true
         }
     }
 
