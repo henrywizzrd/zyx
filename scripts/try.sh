@@ -10,7 +10,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
 yes | sdkmanager --install "$IMG" emulator platform-tools > /dev/null 2>&1
 echo no | avdmanager create avd -n zyx -k "$IMG" -d pixel_5 > /dev/null; ls "$ANDROID_AVD_HOME"
 start() { emulator -avd zyx -no-window -no-snapshot -no-boot-anim -gpu "$1" -memory 3072 > /tmp/emulator.txt 2>&1 & }
-start swiftshader_indirect
+start swangle_indirect
 timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -20 /tmp/emulator.txt; exit 1; }
 sleep 15
 adb install -r app/build/outputs/apk/release/app-x86_64-release.apk || exit 1
@@ -43,13 +43,13 @@ if sys.argv[2]=='middle': out=[o for o in out if 500<o[1]<1600] or out
 if out: print(*out[-1 if sys.argv[2]=='last' else 0])
 P
 )
-  if [ -n "$P" ]; then adb shell input tap $P; else echo "NOT FOUND: $1"; fi; sleep 4
+  if [ -n "$P" ]; then adb shell input tap $P; else echo "NOT FOUND: $1"; MISSED=$((MISSED + 1)); fi; sleep 4
 }
 swipe() { adb shell input swipe $((W / 2)) $((H * $1 / 100)) $((W / 2)) $((H * $2 / 100)) 400; sleep 3; }
 back() { adb shell input keyevent 4; sleep 3; }
 link() { adb shell am start -n $PKG/.MainActivity -a android.intent.action.VIEW -d "$1" > /dev/null; sleep ${2:-12}; }
 # the emulator program itself falls over now and then: it is started again and the walk goes on
-RAISED=0
+RAISED=0; MISSED=0
 raise() {
   "$ANDROID_HOME/platform-tools/adb" get-state 2> /dev/null | grep -q device && return
   RAISED=$((RAISED + 1)); [ $RAISED -gt 3 ] && return
@@ -61,7 +61,7 @@ raise() {
 alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dumpsys activity activities | grep -m1 "ResumedActivity" | grep -q "$PKG" || { echo "== not in front after: $1"; adb logcat -d -b crash | tail -25; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 6; }; }
 link "zyx-android://try-library" 8; on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
 on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input
-link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on More; shot playlist_menu; on "Add to Your Library"; on Play; sleep 6; back; alive playlist
+link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" 16; on More; shot playlist_menu; on "Add to Your Library"; on Play; sleep 6; back; alive playlist
 on "Open the player"; sleep 8; shot player; on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back; alive menu
 # the lyric tools, on the first song of the made-up library
 back; on Library; on "From the account" last; on Play; sleep 5; on "Open the player"; sleep 6; on "More about this song"; shot menu_lyr; on "Lyrics timing"; sleep 9; shot lyr_time; on Later; on Later; on "Word by word"; sleep 3; on Tap; shot lyr_time2; on Save; sleep 2; on "More about this song"; shot menu_off; on "Edit lyrics"; sleep 5; shot lyr_edit; on Pause; at 50 66; sleep 1; shot lyr_pick; on Split; shot lyr_split; on "Edit text"; shot lyr_type; back; back; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on Start; sleep 3; shot lyr_rec2; back; on Save; sleep 2; on Lyrics; sleep 3; shot lyr_word; on "Back to the cover"; alive lyrics
@@ -77,7 +77,20 @@ adb shell cmd media_session dispatch play > /dev/null 2>&1; adb logcat -d -s zyx
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
+# most of the walk was not seen: nothing was proven
+echo "== not found: $MISSED, emulator started again: $RAISED"; [ $MISSED -gt 15 ] && exit 1
 # a build that crashed does not go on the public page (the job "publish" waits for this one)
 if adb logcat -d -s AndroidRuntime:E | grep -A3 "FATAL EXCEPTION" | grep -q "$PKG"; then echo "== it crashed"; exit 1; fi
 # the emulator itself can die half way: then nothing was proven, and nothing is published
 if adb shell pidof $PKG | grep -qE "^[0-9]+"; then echo "== still running"; else echo "== the app or the emulator is gone"; exit 1; fi
+# the song menu over the playing player used to bring down the emulator's other graphics library: where, and is it the app
+if [ -n "${LOOK:-1}" ]; then
+  pkill -f qemu-system; sleep 4; rm -f "$ANDROID_AVD_HOME"/zyx.avd/*.lock; ulimit -c unlimited; sudo sysctl -q -w kernel.core_pattern=/tmp/core.%p; start swiftshader_indirect
+  timeout 240 "$ANDROID_HOME/platform-tools/adb" wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'; sleep 10
+  up() { "$ANDROID_HOME/platform-tools/adb" get-state 2> /dev/null | grep -q device && echo "== $1: up" || echo "== $1: DOWN"; }
+  RAISED=9; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 12; on Library; on "From the account" last; on Play; sleep 5; up playing
+  adb shell input swipe $((W / 2)) $((H * 60 / 100)) $((W / 2)) $((H * 60 / 100)) 900; sleep 4; up "menu from the list"; shot look_list; up "its picture"; back
+  on "Open the player"; sleep 6; up player; shot look_player; up "its picture"; on "More about this song"; up "menu over the player"; shot look_menu; up "its picture"
+  C=$(ls -t /tmp/core.* 2> /dev/null | head -1); if [ -n "$C" ]; then sudo apt-get install -y -qq gdb > /dev/null 2>&1; sudo timeout 200 gdb -batch -ex "bt 25" "$(ls "$ANDROID_HOME"/emulator/qemu/linux-x86_64/qemu-system-x86_64-headless)" "$C" 2> /dev/null | grep "^#" | cut -c1-200; fi
+fi
+exit 0
