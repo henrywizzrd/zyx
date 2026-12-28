@@ -29,6 +29,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.graphicsLayer
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.log.Stutter
@@ -57,7 +58,10 @@ data class Place(val kind: String, val id: String = kind) {
         this.color = color
     }
 
-    /** Lies over the dock as well. */
+    /** How far beside the screen the page still is: 1 = wholly at the right, 0 = in its place. */
+    internal val x = Animatable(1f)
+
+    /** Takes the dock's place as well. */
     val over get() = kind == "signin" || kind == "compose"
 }
 
@@ -87,6 +91,24 @@ object Pages {
     }
 }
 
+/** How far what stands before page [i] of the stack has been pushed out at the left: a page never lies over another, they move side by side. */
+private fun pushed(i: Int): Float = Pages.stack.getOrNull(i)?.let { 1f - it.x.value } ?: 0f
+fun tabPushed(): Float = pushed(0)
+fun dockPushed(): Float = Pages.stack.firstOrNull { it.over }?.let { 1f - it.x.value } ?: 0f
+
+/** Moves a screen out at the left by [by] of its width, with round corners and a light shade like the account panel's (ZYX Lab, FadeLayer in src/nav/SwipeBack.tsx). */
+fun Modifier.aside(dark: Boolean, by: () -> Float): Modifier = graphicsLayer {
+    val v = by()
+    translationX = -v * size.width
+    val r = 34.dp * (v * size.width / 40.dp.toPx()).coerceIn(0f, 1f)
+    shape = RoundedCornerShape(topEnd = r, bottomEnd = r)
+    clip = v > 0f
+}.drawWithContent {
+    drawContent()
+    val v = by()
+    if (v > 0f) drawRect(Color.Black, alpha = (v * 3).coerceAtMost(1f) * if (dark) 0.28f else 0.12f)
+}
+
 @Composable
 fun PageHost(over: Boolean) {
     for (place in Pages.stack) if (place.over == over) key(place) { Slid(place, place == Pages.stack.lastOrNull()) }
@@ -113,7 +135,7 @@ private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
 private fun Slid(place: Place, top: Boolean) {
     val c = LocalColors.current
     val scope = rememberCoroutineScope()
-    val x = remember { Animatable(1f) } // 1 = beside the screen
+    val x = place.x
     LaunchedEffect(Unit) {
         x.animateTo(0f, spring(1f, 460f))
         if (Pages.stack.lastOrNull() == place) Pages.still = true
@@ -146,7 +168,12 @@ private fun Slid(place: Place, top: Boolean) {
             throw e
         }
     }
-    Box(Modifier.fillMaxSize().graphicsLayer { translationX = x.value * size.width }.background(c.page)) {
+    Box(
+        Modifier.fillMaxSize().graphicsLayer {
+            translationX = x.value * size.width
+            clip = true // nothing of a page may reach into the one beside it
+        }.aside(c.dark) { pushed(Pages.stack.indexOf(place) + 1) }.background(c.page),
+    ) {
         if (c.paper || c.code) Ground()
         Page(place, leave)
     }

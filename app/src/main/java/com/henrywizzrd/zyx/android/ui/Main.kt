@@ -19,6 +19,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.hapticfeedback.HapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -91,24 +92,24 @@ fun Main() {
     CompositionLocalProvider(LocalColors provides c, LocalHapticFeedback provides if (Kept.buzz) touch else Still) {
         ToolPush {
             DrawerPush {
-                if (c.paper || c.code) Ground()
-                // under a page that lies still, the tab keeps its place but is not drawn
+                // beside a page that lies still, the tab keeps its place but is not drawn
                 Box(Modifier.fillMaxSize().layout { content, limits ->
                     val placed = content.measure(limits)
                     layout(placed.width, placed.height) { if (!Pages.still) placed.place(0, 0) }
-                }) {
+                }.aside(c.dark) { tabPushed() }.background(c.page)) {
+                    if (c.paper || c.code) Ground()
                     when (tab) {
                         Tab.Search -> SearchPage()
                         Tab.Live -> LivePage()
                         Tab.Home -> HomePage()
                         Tab.Library -> LibraryPage()
                     }
-                }
                 // the page scrolls away under the clock instead of running through it
                 // (Paper and Code have a picture there and a veil of their own)
                 if (!c.paper && !c.code) Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
+                }
                 PageHost(false)
-                Dock(tab, Tabs::go)
+                Box(Modifier.fillMaxSize().graphicsLayer { translationX = -dockPushed() * size.width }) { Dock(tab, Tabs::go) }
                 PageHost(true)
                 PlayerSheet()
             }
