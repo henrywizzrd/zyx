@@ -186,7 +186,7 @@ private fun Slid(place: Place, top: Boolean) {
             clip = true // nothing of a page may reach into the one beside it
         }.aside(c.dark) { pushed(Pages.stack.indexOf(place) + 1) }.background(c.page),
     ) {
-        if (c.paper || c.code) Ground()
+        if (c.pictured) Ground()
         Page(place, leave)
     }
 }

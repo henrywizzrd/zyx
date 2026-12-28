@@ -69,6 +69,8 @@ private fun skinOf(c: Colors): Skin = when {
     c.style == "haze" -> NIGHT
     c.material -> Skin(c.page, c.accent, c.onAccent, c.tonal, c.accent, c.sunk, c.text, c.soft, null)
     c.dot && !c.dark -> Skin(c.page, c.text, c.page, null, c.text, c.sunk, c.text, c.soft, c.mark)
+    c.pop -> Skin(c.page, c.accent, c.onAccent, null, c.text, c.text.copy(alpha = 0.18f), c.text, c.soft, null)
+    c.toon -> Skin(Color(0xFF26305A), c.accent, Color.White, null, c.accent, Color(0x33FFFFFF), Color.White, Color(0xFFC9D0EE), null)
     else -> Skin(Color(0xFF0A0A0A), Color(0xFFF2F2EE), Color(0xFF0A0A0A), null, Color(0xE6FFFFFF), Color(0x38FFFFFF), Color.White, Color(0xA6FFFFFF), if (c.dot) c.mark else null)
 }
 private val LocalSkin = staticCompositionLocalOf { NIGHT }

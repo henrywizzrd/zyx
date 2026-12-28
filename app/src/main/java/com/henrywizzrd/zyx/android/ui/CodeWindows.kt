@@ -250,6 +250,8 @@ fun Ground() {
     when (c.style) {
         "paper" -> PaperGround(c.scene)
         "code" -> MapGround()
+        "pop" -> PopGround()
+        "toon" -> ToonGround()
         else -> Spacer(Modifier.fillMaxSize().background(c.page))
     }
 }

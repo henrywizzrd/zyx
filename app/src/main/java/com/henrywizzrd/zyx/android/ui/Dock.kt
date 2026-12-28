@@ -309,7 +309,7 @@ private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
     Row(
         modifier.height(MINI).onPlaced { spot.pill = it }.then(
             if (live) Modifier.tap(if (song == null) say("Tìm một bài", "Find a song") else say("Mở trình phát", "Open the player"), 1.02f) { Sheet.from = spot; if (Now.song == null) Tabs.go(Tab.Search) else scope.launch { Sheet.open() } } else Modifier
-        ).floating(c, if (c.minimal) RoundedCornerShape(20.dp) else c.pill(16.dp)).then(if (timed && song != null) Modifier.drawBehind { line(c, at.longValue) } else Modifier).padding(start = 8.dp, end = 6.dp),
+        ).floating(c, if (c.minimal) RoundedCornerShape(20.dp) else c.pill(16.dp)).snow(c, 0.55f).then(if (timed && song != null) Modifier.drawBehind { line(c, at.longValue) } else Modifier).padding(start = 8.dp, end = 6.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
         Box(Modifier.size(48.dp, 36.dp).onPlaced { spot.art = it }.clip(if (c.minimal) RoundedCornerShape(13.dp) else if (c.code) RoundedCornerShape(10.dp) else RoundedCornerShape(18.dp, 8.dp, 8.dp, 18.dp)).background(c.mono(Now.tone))) {

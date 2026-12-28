@@ -130,6 +130,7 @@ fun ScanPage(onBack: () -> Unit) {
             Key(say("Cho phép", "Allow"), true) { if (asked) context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${context.packageName}"))) else ask.launch(Manifest.permission.CAMERA) }
         }
         Box(Modifier.padding(top = top() + 6.dp, start = PAGE_SIDE)) { TopButton(Glyphs.back, say("Quay lại", "Back"), onBack) }
+        androidx.compose.foundation.layout.Spacer(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(220.dp).background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(Color.Transparent, Color(0xB3000000)))))
         Column(Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(20.dp).fillMaxWidth(), Arrangement.spacedBy(14.dp), Alignment.CenterHorizontally) {
             val p = found
             if (p != null) {

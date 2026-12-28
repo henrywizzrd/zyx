@@ -46,7 +46,7 @@ object Kept {
 
     /** Only in a build for the test phone. */
     fun tryOn(style: String, dark: Boolean, player: String?) {
-        put(Wear(style, if (dark) "dark" else "light", dark, dark, dark))
+        put(Wear(style, if (dark) "dark" else "light", dark, dark, dark, popTheme = if (dark) "night" else "paper", toonDark = dark))
         if (player != null) chooseLook(player)
     }
 
@@ -101,6 +101,8 @@ object Kept {
         wear = Wear(
             store.getString("style", null)?.takeIf { it in Wear.STYLES } ?: "haze", store.getString("shade", null).orEmpty(),
             store.getBoolean("minimalDark", false), store.getBoolean("dotDark", false), store.getBoolean("materialDark", false), store.getString("accent", null) ?: "green", store.getString("seed", null) ?: "green", store.getString("scene", null) ?: "sea",
+            store.getString("popTheme", null) ?: "paper", store.getString("popLine", null) ?: "bold", store.getString("popLift", null) ?: "short", store.getBoolean("popTinted", false), store.getString("popGround", null) ?: "plain", store.getBoolean("popFollows", false),
+            store.getBoolean("toonDark", false), store.getString("toonAccent", null) ?: "purple", store.getString("toonGround", null) ?: "plain", store.getInt("toonBand", 2),
         )
         frozen = words(store.getString("frozen", null))
         worn = store.getString("worn", null)
@@ -158,7 +160,9 @@ object Kept {
         val was = wear.style
         wear = on
         store.edit().putString("style", on.style).putString("shade", on.shade).putBoolean("minimalDark", on.minimalDark).putBoolean("dotDark", on.dotDark).putBoolean("materialDark", on.materialDark)
-            .putString("accent", on.accent).putString("seed", on.seed).putString("scene", on.scene).apply()
+            .putString("accent", on.accent).putString("seed", on.seed).putString("scene", on.scene)
+            .putString("popTheme", on.popTheme).putString("popLine", on.popLine).putString("popLift", on.popLift).putBoolean("popTinted", on.popTinted).putString("popGround", on.popGround).putBoolean("popFollows", on.popFollows)
+            .putBoolean("toonDark", on.toonDark).putString("toonAccent", on.toonAccent).putString("toonGround", on.toonGround).putInt("toonBand", on.toonBand).apply()
         if (was != on.style) {
             if (was !in Wear.OWN) store.edit().putString("before", look).apply()
             if (on.style in Wear.OWN) chooseLook(on.style)

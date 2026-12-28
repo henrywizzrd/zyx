@@ -1,5 +1,8 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.foundation.layout.height
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.gestures.snapping.rememberSnapFlingBehavior
@@ -97,6 +100,8 @@ fun ThemePage(onBack: () -> Unit) {
                     "minimal" -> say("Đen, trắng và một màu xám, ảnh cũng vậy", "Black, white and one grey, pictures too")
                     "dot" -> say("Chữ chấm, đen trắng với một màu đỏ", "Dot lettering, black and white with one red")
                     "material" -> say("Khối mềm, mọi màu lấy từ một màu bạn chọn", "Soft shapes, every colour grown from the one you pick")
+                    "pop" -> say("Viền đậm, bóng cứng, màu sắc tươi", "Thick outlines, hard shadows, bright colours")
+                    "toon" -> say("Thẻ hoạt hình phủ tuyết, chữ tròn đậm", "Cartoon cards with snow on them, round heavy letters")
                     else -> say("Thẻ phẳng gọn, màu nút theo ý bạn", "Flat cards, buttons in the colour you like")
                 }, 14.sp, Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(bottom = 12.dp), color = c.soft, lines = 2, align = TextAlign.Center,
             )
@@ -105,6 +110,24 @@ fun ThemePage(onBack: () -> Unit) {
             when (style) {
                 "code" -> Unit
                 "paper" -> Sides(listOf("sea" to say("Biển", "Sea"), "forest" to say("Rừng", "Forest")), draft.scene) { draft = draft.copy(scene = it) }
+                "pop" -> {
+                    Swatches(POPS.map { Triple(it.id, it.name, Brush.linearGradient(0f to it.page, 0.5f to it.page, 0.5f to it.accent, 1f to it.accent)) }, if (draft.popFollows) "" else draft.popTheme) { draft = draft.copy(popTheme = it, popFollows = false) }
+                    Named(say("Viền", "Outline")); Sides(listOf("thin" to say("Mảnh", "Thin"), "bold" to say("Đậm", "Bold"), "chunky" to say("Rất đậm", "Chunky")), draft.popLine) { draft = draft.copy(popLine = it) }
+                    Named(say("Bóng", "Shadow")); Sides(listOf("none" to say("Không", "None"), "short" to say("Ngắn", "Short"), "long" to say("Dài", "Long")), draft.popLift) { draft = draft.copy(popLift = it) }
+                    Named(say("Màu bóng", "Shadow colour")); Sides(listOf("ink" to say("Mực", "Ink"), "accent" to say("Màu nút", "Button colour")), if (draft.popTinted) "accent" else "ink") { draft = draft.copy(popTinted = it == "accent") }
+                    Named(say("Nền", "Background")); Sides(listOf("plain" to say("Trơn", "Plain"), "dots" to say("Chấm", "Dots"), "grid" to say("Ô lưới", "Grid")), draft.popGround) { draft = draft.copy(popGround = it) }
+                    Row(Modifier.padding(top = 18.dp).fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp).height(56.dp), verticalAlignment = Alignment.CenterVertically) {
+                        val name = say("Theo sáng tối của máy", "Follow the phone's light and dark")
+                        Words(name, 16.sp, Modifier.weight(1f), weight = FontWeight.Medium)
+                        Switch(name, draft.popFollows) { draft = draft.copy(popFollows = it) }
+                    }
+                }
+                "toon" -> {
+                    Sides(shades, side(draft.toonDark)) { draft = draft.copy(toonDark = it == "dark") }
+                    Named(say("Nền", "Background")); Sides(listOf("plain" to say("Trơn", "Plain"), "ice" to say("Băng", "Ice"), "night" to say("Đêm", "Night"), "band" to say("Màu", "Colour")), draft.toonGround) { draft = draft.copy(toonGround = it) }
+                    if (draft.toonGround == "band") { Spacer(Modifier.height(12.dp)); Swatches(BANDS.mapIndexed { i, b -> Triple("$i", say("Màu nền ${i + 1}", "Background ${i + 1}"), SolidColor(if (draft.toonDark) b.second else b.first)) }, "${draft.toonBand}") { draft = draft.copy(toonBand = it.toInt()) } }
+                    Named(say("Màu nút", "Button colour")); Swatches(TOONS.map { Triple(it.first, it.first, SolidColor(it.second)) }, draft.toonAccent) { draft = draft.copy(toonAccent = it) }
+                }
                 "minimal" -> Sides(shades, side(draft.minimalDark)) { draft = draft.copy(minimalDark = it == "dark") }
                 "dot" -> Sides(shades, side(draft.dotDark)) { draft = draft.copy(dotDark = it == "dark") }
                 "material" -> {
@@ -125,6 +148,20 @@ fun ThemePage(onBack: () -> Unit) {
             Alignment.Center,
         ) {
             Words(if (!inUse) say("Dùng ${Wear.name(style)}", "Use ${Wear.name(style)}") else if (changed) say("Dùng thay đổi này", "Use these changes") else say("Đang dùng", "In use"), 16.sp, color = if (quiet) c.soft else c.onAccent, weight = FontWeight.SemiBold)
+        }
+    }
+}
+
+@Composable
+private fun Named(text: String) = Words(text, 14.sp, Modifier.padding(start = 14.dp, top = 18.dp, bottom = 8.dp), color = LocalColors.current.soft, weight = FontWeight.Medium)
+
+/** Round colours in one row. */
+@Composable
+private fun Swatches(all: List<Triple<String, String, Brush>>, at: String, onPick: (String) -> Unit) {
+    val c = LocalColors.current
+    Row(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(6.dp)) {
+        for ((id, name, fill) in all) Box(Modifier.weight(1f).height(42.dp).semantics { selected = id == at; role = Role.RadioButton }.tap(name, 0.9f) { onPick(id) }, Alignment.Center) {
+            Box(Modifier.size(38.dp).then(if (id == at) Modifier.border(2.5.dp, c.text, CircleShape) else Modifier), Alignment.Center) { Spacer(Modifier.size(28.dp).background(fill, CircleShape).border(1.dp, c.line, CircleShape)) }
         }
     }
 }
@@ -165,6 +202,8 @@ private fun Drawing(c: Colors) = Spacer(Modifier.fillMaxSize().drawBehind {
     val tall = size.height / u
     fun bar(x: Float, y: Float, w: Float, h: Float, r: Float, color: Color) = drawRoundRect(color, Offset(x * u, y * u), Size(w * u, h * u), CornerRadius(r * u))
     fun box(x: Float, y: Float, w: Float, h: Float, r: Float, color: Color) {
+        if (c.pop) { bar(x + 2, y + 2, w, h, r, c.more.shadow); bar(x, y, w, h, r, c.text); return bar(x + 1, y + 1, w - 2, h - 2, r - 1, color) }
+        if (c.toon) bar(x, y + 2, w, h, r, c.more.lip)
         if (c.style == "haze" || c.dot) bar(x, y + 1, w, h, r, Color.Black.copy(alpha = if (c.dark) 0.4f else 0.09f))
         bar(x, y, w, h, r, color)
     }

@@ -103,7 +103,7 @@ fun Main() {
                     val placed = content.measure(limits)
                     layout(placed.width, placed.height) { if (!Pages.still) placed.place(0, 0) }
                 }.aside(c.dark) { tabPushed() }.background(c.page)) {
-                    if (c.paper || c.code) Ground()
+                    if (c.pictured) Ground()
                     when (tab) {
                         Tab.Search -> SearchPage()
                         Tab.Live -> LivePage()
@@ -122,5 +122,6 @@ fun Main() {
         }
         LyricToolHost()
         PopupHost()
+        WrapHost()
     }
 }

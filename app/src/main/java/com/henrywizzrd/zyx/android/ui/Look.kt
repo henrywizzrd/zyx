@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
@@ -64,7 +65,7 @@ import java.util.Locale
 class Colors(
     val style: String, val dark: Boolean, val page: Color, val card: Color, val sunk: Color, val text: Color, val soft: Color, val accent: Color, val onAccent: Color, val line: Color,
     val wait: Color, val float: Color, val chosen: Color, val sheet: Color, val fill: Color, val onChosen: Color = accent, val chosenName: Color = accent, val knob: Color = chosen,
-    val tonal: Color = fill, val tint: Color = float, val round: Dp = 46.dp, val scene: String = "sea",
+    val tonal: Color = fill, val tint: Color = float, val round: Dp = 46.dp, val scene: String = "sea", val more: More = More(),
 ) {
     val danger: Color get() = if (paper) Color(0xFFFF9A86) else if (code) Color(0xFFFF6B6B) else if (dark) Color(0xFFFF7A74) else Color(0xFFC62F38)
     /** Words and signs in the accent: red in Dot, whose buttons are black. */
@@ -74,12 +75,17 @@ class Colors(
     val material get() = style == "material"
     val paper get() = style == "paper"
     val code get() = style == "code"
+    val pop get() = style == "pop"
+    val toon get() = style == "toon"
+
+    /** Something is drawn behind the pages. */
+    val pictured get() = paper || code || pop || toon
 
     /** The colours of the picture, in Paper only. */
     val ink: Ink? get() = if (paper) inkOf(scene) else null
 
     /** The shape of a small round button or a pill: Code has square-ish blocks. */
-    fun pill(square: Dp = 14.dp): Shape = if (code) RoundedCornerShape(square) else CircleShape
+    fun pill(square: Dp = 14.dp): Shape = if (code || pop) RoundedCornerShape(square) else CircleShape
 
     /** Minimal takes the colour out of every picture. */
     val picture: ColorFilter? get() = if (minimal) GREY else null
@@ -148,8 +154,13 @@ val LocalColors = staticCompositionLocalOf { haze(true, ACCENTS[0]) }
 
 /** Everything the theme page lets one pick. The page changes a copy, the button puts it on in one go. */
 @Immutable
-data class Wear(val style: String = "haze", val shade: String = "", val minimalDark: Boolean = false, val dotDark: Boolean = false, val materialDark: Boolean = false, val accent: String = "green", val seed: String = "green", val scene: String = "sea") {
+data class Wear(val style: String = "haze", val shade: String = "", val minimalDark: Boolean = false, val dotDark: Boolean = false, val materialDark: Boolean = false, val accent: String = "green", val seed: String = "green", val scene: String = "sea",
+    val popTheme: String = "paper", val popLine: String = "bold", val popLift: String = "short", val popTinted: Boolean = false, val popGround: String = "plain", val popFollows: Boolean = false,
+    val toonDark: Boolean = false, val toonAccent: String = "purple", val toonGround: String = "plain", val toonBand: Int = 2,
+) {
     fun isDark(phone: Boolean) = when (style) {
+        "pop" -> if (popFollows) phone else popTheme == "night" || popTheme == "grape"
+        "toon" -> toonDark
         "paper", "code" -> true
         "minimal" -> minimalDark
         "dot" -> dotDark
@@ -164,12 +175,14 @@ data class Wear(val style: String = "haze", val shade: String = "", val minimalD
             "material" -> material(dark, accentOf(seed))
             "paper" -> paper(scene)
             "code" -> CODE
+            "pop" -> popColors(if (popFollows) (if (phone) "night" else "paper") else popTheme, popLine, popLift, popTinted, popGround)
+            "toon" -> toonColors(dark, toonAccent, toonGround, toonBand)
             else -> haze(dark, accentOf(accent))
         }
     }
 
     companion object {
-        val STYLES = listOf("haze", "paper", "code", "minimal", "dot", "material")
+        val STYLES = listOf("haze", "paper", "code", "pop", "toon", "minimal", "dot", "material")
 
         /** Styles that come with a player of their own. */
         val OWN = setOf("minimal", "paper", "code")
@@ -179,6 +192,8 @@ data class Wear(val style: String = "haze", val shade: String = "", val minimalD
             "material" -> "Material"
             "paper" -> say("Giấy", "Paper")
             "code" -> "Code"
+            "pop" -> "Pop"
+            "toon" -> say("Hoạt hình", "Cartoon")
             else -> say("Mặc định", "Default")
         }
     }
@@ -193,10 +208,15 @@ fun Colors.called(): String = Wear.name(style) + if (paper) (if (scene == "sea")
 fun Modifier.raised(c: Colors, shape: Shape, color: Color = c.card, tone: Int = 0): Modifier = when {
     c.paper -> card(c, shape, color, tone)
     c.code -> background(color, shape).border(1.dp, if (color == c.card) Mint.edge else Mint.blockEdge, shape)
+    c.pop -> hard(c, shape).background(color, shape).border(c.more.line.dp, c.text, shape)
+    c.toon -> dropShadow(shape, Shadow(0.dp, c.more.lip, offset = DpOffset(0.dp, 6.dp))).background(color, shape).then(if (color == c.card && shape !== CircleShape) Modifier.snow(c) else Modifier)
     !c.dot -> background(color, shape)
     c.dark -> dropShadow(shape, Shadow(16.dp, Color.Black.copy(alpha = 0.7f), offset = DpOffset(0.dp, 8.dp))).background(color, shape).border(1.dp, EDGE_DARK, shape)
     else -> dropShadow(shape, Shadow(16.dp, Color.Black.copy(alpha = 0.09f), offset = DpOffset(0.dp, 8.dp))).dropShadow(shape, Shadow(2.dp, Color.Black.copy(alpha = 0.07f), offset = DpOffset(0.dp, 1.dp))).background(color, shape).border(1.dp, EDGE_LIGHT, shape)
 }
+
+/** Pop: a hard shadow of one colour. */
+private fun Modifier.hard(c: Colors, shape: Shape): Modifier = if (c.more.lift == 0f) this else dropShadow(shape, Shadow(0.dp, c.more.shadow, offset = DpOffset(c.more.lift.dp, c.more.lift.dp)))
 
 /** One coloured paper with two more waves of itself pasted on: a picture without a colour of its own over the card's (ZYX Lab, src/components/paper/Card.tsx). */
 private fun Modifier.card(c: Colors, shape: Shape, color: Color, tone: Int): Modifier {
@@ -221,6 +241,8 @@ fun Modifier.pressed(c: Colors, shape: Shape, color: Color = c.sunk): Modifier =
             .innerShadow(shape, Shadow(0.dp, Color.White.copy(alpha = if (c.dark) 0.07f else 0.9f), offset = DpOffset(0.dp, (-1).dp)))
         c.paper -> Modifier.innerShadow(shape, Shadow(7.dp, Color.Black.copy(alpha = 0.45f), offset = DpOffset(0.dp, 3.dp)))
         c.code && color == c.sunk -> Modifier.border(1.dp, Mint.blockEdge, shape)
+        c.pop -> Modifier.border(minOf(c.more.line, 2.5f).dp, c.text, shape)
+        c.toon && color == c.sunk -> Modifier.innerShadow(shape, Shadow(0.dp, if (c.dark) Color(0x40000000) else Color(0x143C4664), offset = DpOffset(0.dp, 3.dp)))
         else -> Modifier
     },
 )
@@ -247,6 +269,8 @@ fun BoxScope.Well(round: Dp) {
 fun Modifier.floating(c: Colors, shape: Shape, color: Color = c.float): Modifier = when {
     c.minimal -> background(color, shape)
     c.dot -> raised(c, shape, color)
+    c.pop -> raised(c, shape, color)
+    c.toon -> dropShadow(shape, Shadow(0.dp, if (color == c.accent) lerp(color, Color.Black, 0.2f) else c.more.lip, offset = DpOffset(0.dp, 6.dp))).background(color, shape)
     c.paper -> dropShadow(shape, Shadow(18.dp, Color.Black.copy(alpha = 0.45f), offset = DpOffset(0.dp, 9.dp))).dropShadow(shape, Shadow(2.dp, Color.Black.copy(alpha = 0.27f), offset = DpOffset(0.dp, 2.dp))).background(color, shape).border(1.dp, EDGE_PAPER, shape)
     c.code -> dropShadow(shape, Shadow(22.dp, Color(0x8C030810), offset = DpOffset(0.dp, 10.dp))).background(color, shape).border(1.dp, if (color == c.float) Color(0xFF344B72) else color, shape)
     else -> shadow(if (c.material) 6.dp else 10.dp, shape, clip = false, ambientColor = Color.Black.copy(alpha = 0.35f), spotColor = Color.Black.copy(alpha = 0.35f)).background(color, shape)
@@ -264,16 +288,18 @@ private val LIN = FontFamily(Font(R.font.zyxlin_regular, FontWeight.Normal), Fon
 val MONO = FontFamily(Font(R.font.zyxcode))
 /** The round letters of the Paper player's words. */
 val ROUND = FontFamily(Font(R.font.zyxpaper))
+private val TOON = FontFamily(Font(R.font.zyxtoon_bold, FontWeight.Normal), Font(R.font.zyxtoon_black, FontWeight.Bold))
 private const val DOT_SCALE = 1.18f // the dot letters are drawn small and narrow for their size
 
 fun TextStyle.face(c: Colors, text: String? = null): TextStyle {
     val w = (fontWeight ?: FontWeight.Normal).weight
     // a lone sign: the styles' faces do not have it
-    if (text != null && c.style != "haze" && c.style != "paper" && text.none { it.isLetterOrDigit() }) return this
+    if (text != null && c.style != "haze" && c.style != "paper" && c.style != "pop" && text.none { it.isLetterOrDigit() }) return this
     return when (c.style) {
         "minimal" -> if (w >= 700) copy(fontWeight = FontWeight.SemiBold) else this
         "dot" -> copy(fontFamily = DOTS, fontWeight = if (w >= 600) FontWeight.Bold else FontWeight.Normal, fontSize = fontSize * DOT_SCALE, letterSpacing = 0.2.sp)
         "code" -> copy(fontFamily = LIN, fontWeight = if (w >= 500) FontWeight.Bold else FontWeight.Normal)
+        "toon" -> copy(fontFamily = TOON, fontWeight = if (w >= 600) FontWeight.Bold else FontWeight.Normal)
         "material" -> copy(fontFamily = SANS, fontWeight = if (w >= 600) FontWeight.Medium else FontWeight.Normal)
         else -> this
     }

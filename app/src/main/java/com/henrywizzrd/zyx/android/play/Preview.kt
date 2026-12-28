@@ -47,7 +47,7 @@ class Preview(private val context: Context) {
     suspend fun hear(song: String, press: Boolean = true) {
         bad = null
         if (id == song && !loading) {
-            player?.let { if (it.isPlaying && press) it.pause() else it.play() }
+            player?.let { if (it.playWhenReady && press) it.pause() else it.play() }
             return
         }
         if (Now.playing) {
@@ -98,8 +98,12 @@ class Preview(private val context: Context) {
 
     private val Watch = object : Player.Listener {
         override fun onIsPlayingChanged(isPlaying: Boolean) {
-            playing = isPlaying
             if (isPlaying) loading = false
+        }
+
+        // a short wait for more of the song is not a pause
+        override fun onEvents(player: Player, events: Player.Events) {
+            playing = player.playWhenReady && player.playbackState != Player.STATE_ENDED && player.playbackState != Player.STATE_IDLE
         }
 
         override fun onPlaybackStateChanged(state: Int) {

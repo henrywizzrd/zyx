@@ -124,6 +124,7 @@ fun HomePage() {
             return@LazyColumn
         }
         if (!Net.online) item("phone") { OnPhone() }
+        item("wrap") { WrapBar() }
         val hot = week.value
         val front = Hot.front.value
         var parts = 0

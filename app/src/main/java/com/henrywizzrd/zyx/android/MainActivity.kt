@@ -50,6 +50,7 @@ class MainActivity : ComponentActivity() {
     private fun opened(link: Uri) {
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-page") return com.henrywizzrd.zyx.android.ui.Pages.open(com.henrywizzrd.zyx.android.ui.Place(link.lastPathSegment ?: "profile", link.getQueryParameter("id") ?: link.lastPathSegment.orEmpty()))
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-account") { goodbye.launch { Account.signIn("tester", "tester") }; return }
+        if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-wrap") return com.henrywizzrd.zyx.android.ui.Wrap.open(androidx.compose.ui.geometry.Offset(390f, 300f))
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-wear") return com.henrywizzrd.zyx.android.ui.Kept.tryOn(link.lastPathSegment.orEmpty(), link.getQueryParameter("dark") == "1", link.getQueryParameter("look"))
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-library") Account.tryBring()
         else if (link.scheme == "zyx-android") Account.back(link) else if (!openLink(link.toString())) toast(say("Link này chưa mở được ở đây", "This link can't be opened here yet"))
