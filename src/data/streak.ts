@@ -2,7 +2,7 @@
 // or when the user spent their weekly "keep streak" on it. Reaching 3 / 7 / 14 / 30 / 100 days unlocks a profile
 // border for good. Everything is on this device for now (no server copy yet).
 import { useSyncExternalStore } from 'react';
-import { dbVersion, getPlayDays, kvGet, kvSet, subscribeDb } from './db';
+import { dbVersion, getMuseumMonth, getPlayDays, kvGet, kvSet, subscribeDb } from './db';
 
 export type BorderId = 'ice' | 'neon' | 'rainbow' | 'gold' | 'diamond';
 export const BORDERS: { id: BorderId; days: number }[] = [
@@ -109,6 +109,21 @@ export function streakAhead(ahead = 0): { days: number; week: boolean[] } {
   }
   const monday = weekOf(day);
   return { days, week: [0, 1, 2, 3, 4, 5, 6].map((i) => set.has(addDays(monday, i))) };
+}
+
+// The seven days that end today, for the streak card. dow: 0 = Sunday. minutes: listened that day
+export type WeekDay = { key: string; dow: number; today: boolean; on: boolean; minutes: number };
+export function lastWeek(): WeekDay[] {
+  const set = new Set([...playDays(), ...(kvGet<string[]>(K_FROZEN) ?? [])]);
+  const now = new Date();
+  const first = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6);
+  const months = [first, now].filter((d, i, a) => !i || d.getMonth() !== a[0].getMonth());
+  const min = new Map(months.flatMap((d) => getMuseumMonth(d.getFullYear(), d.getMonth())).map((m) => [m.day, m.minutes]));
+  return [0, 1, 2, 3, 4, 5, 6].map((i) => {
+    const d = new Date(first.getFullYear(), first.getMonth(), first.getDate() + i);
+    const key = dayKey(d);
+    return { key, dow: d.getDay(), today: i === 6, on: set.has(key), minutes: min.get(key) ?? 0 };
+  });
 }
 
 export function getStreak(): Streak {

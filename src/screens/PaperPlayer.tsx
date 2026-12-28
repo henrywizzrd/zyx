@@ -26,6 +26,7 @@ import { useSoundSheet } from '../components/SoundSheet';
 import { useScreenSize } from '../components/ScreenSize';
 import { CloseZone, usePlayerActive, usePlayerTransition } from '../components/PlayerTransition';
 import { hapticTick } from '../components/haptics';
+import { log } from '../data/applog';
 import { Land, Mark, PaperLayers, PAPER_W, usePaperStageClock, type Clock } from '../components/paper/Scene';
 import { PAPER_PAGES } from '../components/paper/layers';
 import { Paper } from '../components/paper/Sheets';
@@ -408,6 +409,7 @@ export function PaperNowPlaying({ onClose, lyricsIcon, queueIcon, shuffleIcon, r
     lift.value = withTiming(on ? 105 * s + Math.max(0, up) : 0, cfg);
     setFull(on);
     if (on) setWords(true);
+    log('ui', `paper player: lyrics ${on ? 'full' : 'closed'} · src/screens/PaperPlayer.tsx (open)`);
   }, [lp, lift, reduced, s, up]);
   useEffect(() => {
     if (full || !words) return;
