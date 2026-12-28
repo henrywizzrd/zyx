@@ -30,7 +30,12 @@ at() { adb shell input tap $((W * $1 / 100)) $((H * $2 / 100)); }
 # account, sign-in and the pages of batches 3 and 4. on "words": taps the first thing that says it (field 2: the last)
 on() {
   raise "$1"
-  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > /tmp/ui.xml
+  # a screen that never stands still gives no answer, and the old one must not be read again: the song rests for a moment
+  adb shell rm -f /sdcard/ui.xml; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+  if ! adb shell ls /sdcard/ui.xml 2> /dev/null | grep -q "^/sdcard/ui.xml"; then
+    adb shell cmd media_session dispatch pause > /dev/null 2>&1; sleep 1; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb shell cmd media_session dispatch play > /dev/null 2>&1
+  fi
+  adb exec-out cat /sdcard/ui.xml > /tmp/ui.xml
   P=$(python3 - "$1" "${2:-first}" <<'P'
 import re,sys
 t=open('/tmp/ui.xml',encoding='utf-8',errors='ignore').read()
@@ -64,12 +69,13 @@ on "New playlist" last; shot add_list; on "New playlist" last; shot input; back;
 link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" 16; on More; shot playlist_menu; on "Add to Your Library"; on Play; sleep 6; back; alive playlist
 on "Open the player"; sleep 8; shot player; on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back; alive menu
 # the lyric tools, on the first song of the made-up library
-back; on Library; on "From the account" last; on Play; sleep 5; on "Open the player"; sleep 6; on "More about this song"; shot menu_lyr; on "Lyrics timing"; sleep 9; shot lyr_time; on Later; on Later; on "Word by word"; sleep 3; on Tap; shot lyr_time2; on Save; sleep 2; on "More about this song"; shot menu_off; on "Edit lyrics"; sleep 5; shot lyr_edit; on Pause; at 50 66; sleep 1; shot lyr_pick; on Split; shot lyr_split; on "Edit text"; shot lyr_type; back; back; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on Start; sleep 3; shot lyr_rec2; back; on Save; sleep 2; on Lyrics; sleep 3; shot lyr_word; on "Back to the cover"; alive lyrics
+back; on Library; on "From the account" last; on Play; sleep 5; on "Open the player"; sleep 6; on "More about this song" last; shot menu_lyr; on "Edit lyrics"; sleep 5; shot lyr_edit; at 50 66; sleep 1; shot lyr_pick; on Split; shot lyr_split; on "Edit text"; shot lyr_type; back; back; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on Start; sleep 3; shot lyr_rec2; on Cancel; on Save; sleep 2
+on "More about this song" last; shot menu_off; on "Lyrics timing"; sleep 9; shot lyr_time; on "Word by word"; on Later; on Later; sleep 2; shot lyr_time2; on Save; sleep 2; on "More about this song" last; shot menu_off2; back; on Lyrics; sleep 12; shot lyr_word; on "Back to the cover"; alive lyrics
 on "Audio mode"; shot deck; on Reverb; shot deck_reverb; on Reverb; on "Concert hall"; shot deck_hall; on "Concert hall"; on Underwater; shot deck_sea; on Underwater; on Equalizer; shot deck_eq; on Advanced; shot deck_eq2; on Equalizer; on Epic; shot deck_epic; on "Grand hall"; shot deck_grand; on Epic; on 8D; shot deck_8d; on 8D; on Sleep; shot deck_sleep; on Crossfade; at 50 62; adb shell input swipe $((W * 70 / 100)) $((H * 64 / 100)) $((W * 25 / 100)) $((H * 64 / 100)) 500; sleep 2; shot deck_fade; back; alive deck
 shot player2; on Lyrics; shot player_words; on "Back to the cover"; on Queue; shot queue; back; back
 back; back; alive player
 on Library; on "Liked Songs"; on More; shot list_menu; back; back; on "From the account" last; on More; shot list_menu2; on Rename; shot rename; back; on More; on "Delete playlist"; shot delete; back; back; alive list
-on Home; on Account; on "3-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; on "Support ZYX"; shot support; back; back; alive panel
+on Home; on Account; on "2-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; on "Support ZYX"; shot support; back; back; alive panel
 on Feed; sleep 8; shot feed; on Comments middle; sleep 5; shot talk; back; alive talk; on Song
 adb shell cmd uimode night yes; sleep 5; on Home; shot home_dark; on Library; on "Library view"; shot view_dark; back; on Settings; shot settings; back; alive dark
 # the end of a song with crossfade on
@@ -77,12 +83,11 @@ adb shell cmd media_session dispatch play > /dev/null 2>&1; adb logcat -d -s zyx
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16
-# most of the walk was not seen: nothing was proven
-echo "== not found: $MISSED, emulator started again: $RAISED"; [ $MISSED -gt 15 ] && exit 1
 # a build that crashed does not go on the public page (the job "publish" waits for this one)
 if adb logcat -d -s AndroidRuntime:E | grep -A3 "FATAL EXCEPTION" | grep -q "$PKG"; then echo "== it crashed"; exit 1; fi
 # the emulator itself can die half way: then nothing was proven, and nothing is published
 if adb shell pidof $PKG | grep -qE "^[0-9]+"; then echo "== still running"; else echo "== the app or the emulator is gone"; exit 1; fi
+SEEN=$MISSED
 # the song menu over the playing player used to bring down the emulator's other graphics library: where, and is it the app
 if [ -n "${LOOK:-1}" ]; then
   pkill -f qemu-system; sleep 4; rm -f "$ANDROID_AVD_HOME"/zyx.avd/*.lock; ulimit -c unlimited; sudo sysctl -q -w kernel.core_pattern=/tmp/core.%p; start swiftshader_indirect
@@ -93,4 +98,6 @@ if [ -n "${LOOK:-1}" ]; then
   on "Open the player"; sleep 6; up player; shot look_player; up "its picture"; on "More about this song"; up "menu over the player"; shot look_menu; up "its picture"
   C=$(ls -t /tmp/core.* 2> /dev/null | head -1); if [ -n "$C" ]; then sudo apt-get install -y -qq gdb > /dev/null 2>&1; sudo timeout 200 gdb -batch -ex "bt 25" "$(ls "$ANDROID_HOME"/emulator/qemu/linux-x86_64/qemu-system-x86_64-headless)" "$C" 2> /dev/null | grep "^#" | cut -c1-200; fi
 fi
+# most of the walk was not seen: nothing was proven
+echo "== not found: $SEEN, emulator started again: $RAISED"; [ $SEEN -gt 15 ] && exit 1
 exit 0
