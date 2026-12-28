@@ -2,7 +2,6 @@ package com.henrywizzrd.zyx.android.ui
 
 import android.os.Build
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -335,17 +334,19 @@ private fun Smoke(of: LyricsState, modifier: Modifier, k: Float, t: androidx.com
     val lines = of.words?.takeIf { it.timed }?.lines
     val none = of.ready && lines == null
     val text = if (none) say("Bài này chưa có lời chạy theo nhạc", "No timed lyrics for this song") else lines?.getOrNull(at)?.text?.trim().orEmpty()
-    val rise = remember { Animatable(1f) }
+    val rise = remember { mutableFloatStateOf(1f) }
     LaunchedEffect(at, none, Now.song?.id) {
-        rise.snapTo(0f)
+        rise.floatValue = 0f
         val a = lines?.getOrNull(at)?.t ?: 0.0
         val long = if (none) 6.0 else ((lines?.getOrNull(at + 1)?.t ?: (a + 4.2)) - a).coerceIn(2.4, 7.0)
-        rise.animateTo(1f, tween((long * 1000).toInt(), easing = LinearEasing))
+        // in step with the fire, about 30 times a second, not with every picture of the screen
+        var from = 0L
+        while (rise.floatValue < 1f) slowFrame { n -> if (from == 0L) from = n; rise.floatValue = ((n - from) / (long * 1e9)).toFloat().coerceAtMost(1f) }
     }
     if (text.isEmpty()) return
     Box(modifier.clipToBounds(), Alignment.TopCenter) {
         // everything that moves is read while drawing: a rising line never lays the room out again
-        fun sm(a: Float, b: Float) = ((rise.value - a) / (b - a)).coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
+        fun sm(a: Float, b: Float) = ((rise.floatValue - a) / (b - a)).coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
         fun a() = sm(0f, 0.26f)
         fun b() = sm(0.72f, 1f)
         fun y() = (BOX.height - 40) + (BOX.height * 0.34f - BOX.height + 40) * a() + (-38 - BOX.height * 0.34f) * b()

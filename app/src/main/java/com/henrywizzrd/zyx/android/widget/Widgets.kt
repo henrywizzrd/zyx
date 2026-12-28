@@ -63,7 +63,7 @@ object Widgets {
         fun flat(x: Color) = x.compositeOver(bg).toArgb()
         val pop = c.style == "pop"
         return Ink(
-            bg.toArgb(), if (pop) flat(c.text) else if (c.code) 0xFF23907F.toInt() else bg.toArgb(), if (pop) 2.5f else if (c.code) 1.5f else 0f, flat(c.text), flat(c.soft), flat(c.accent), flat(c.onAccent), flat(c.accent), flat(c.line),
+            bg.toArgb(), if (pop) flat(c.text) else if (c.code) 0xFF23907F.toInt() else bg.toArgb(), if (pop) 2.5f else if (c.code) 1.5f else 0f, flat(c.text), flat(c.soft), flat(c.accent), flat(c.onAccent), flat(c.accent), if (pop) 0xFFE4E2DA.toInt() else flat(c.line),
             if (c.minimal) 6f else if (c.dot) 12f else if (c.code) 9f else if (c.toon) 20f else 18f, c.minimal, if (c.code) R.drawable.round_12 else R.drawable.round_22, if (c.code) R.drawable.round_4 else R.drawable.round_7,
         )
     }
