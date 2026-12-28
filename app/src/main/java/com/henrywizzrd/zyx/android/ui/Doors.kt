@@ -228,9 +228,10 @@ fun TabTop(title: String, y: () -> Int, right: @Composable () -> Unit = {}, pic:
 
 /** Keeps a page from running through the clock once its top has scrolled away; [y] says how far, in pixels. */
 @Composable
-fun ClockShade(y: () -> Int) {
+fun ClockShade(pic: Boolean = false, y: () -> Int) {
     val c = LocalColors.current
-    Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).graphicsLayer { alpha = ((y() - 60.dp.toPx()) / 120.dp.toPx()).coerceIn(0f, 0.94f) }.background(c.page))
+    val from = if (pic && c.paper) 220 else 60 // on a picture: once the dark sheets are up there
+    Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).graphicsLayer { alpha = ((y() - from.dp.toPx()) / 120.dp.toPx()).coerceIn(0f, 0.94f) }.background(c.page))
 }
 
 fun LazyListState.far() = if (firstVisibleItemIndex > 0) 100_000 else firstVisibleItemScrollOffset

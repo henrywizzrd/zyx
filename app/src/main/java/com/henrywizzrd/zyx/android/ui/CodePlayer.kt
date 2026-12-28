@@ -128,7 +128,7 @@ fun CodePlayer() = BoxWithConstraints(Modifier.fillMaxSize().background(Color(0x
     if (rows.isNotEmpty() && plain == null) CodeStage(rows, shown, area) { part = CodeWrite.partAt(rows, it) }
     Box(Modifier.padding(top = top.dp).fillMaxSize().tap(say("Hiện hoặc ẩn terminal", "Show or hide the terminal"), 1f) { if (up) hide() else wake() })
     if (plain != null) Column(
-        Modifier.padding(top = top.dp).fillMaxWidth().height((h - top - if (up) PANEL + foot else 0f).dp).verticalScroll(rememberScrollState()).tap(null, 1f) { if (up) hide() else wake() }.padding(20.dp).padding(bottom = foot.dp + 4.dp),
+        Modifier.padding(top = top.dp).fillMaxWidth().height((h - top - if (up) PANEL + foot else 0f).dp).verticalScroll(rememberScrollState()).tap(say("Hiện hoặc ẩn terminal", "Show or hide the terminal"), 1f) { if (up) hide() else wake() }.padding(20.dp).padding(bottom = foot.dp + 4.dp),
     ) {
         Term("// " + say("Bài này chưa có lời chạy theo nhạc", "No timed lyrics for this song"), D)
         for (l in plain.lines) Term(l.text.ifBlank { " " }, W, Modifier.padding(top = 8.dp), 9)

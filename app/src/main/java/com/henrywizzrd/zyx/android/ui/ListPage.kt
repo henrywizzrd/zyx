@@ -228,7 +228,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
         }
         if (c.code) TopPath("playlist", title, { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }, onBack) {
             if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), if (local) list?.thumb else null, songs, onBack) }
-        } else ClockShade { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
+        } else ClockShade(true) { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
         if (!c.code) Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
             if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), if (local) list?.thumb else null, songs, onBack) }

@@ -158,7 +158,7 @@ fun SettingsPage(onBack: () -> Unit) {
             }
             if (Account.me != null) Group(null) { Line(Glyphs.leave, say("Đăng xuất", "Sign out"), first = true, color = RED) { askSignOut() } }
         }
-        ClockShade { scroll.value }
+        ClockShade(true) { scroll.value }
     }
 }
 

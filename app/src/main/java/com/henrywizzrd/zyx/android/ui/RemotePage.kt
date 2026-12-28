@@ -174,7 +174,7 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
         }
         if (c.code) TopPath(if (place.kind == "album") "album" else "playlist", title, { list.far() }, onBack, more)
         else {
-            ClockShade { list.far() }
+            ClockShade(true) { list.far() }
             Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.spacedBy(8.dp)) {
                 TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
                 Spacer(Modifier.weight(1f))
