@@ -185,7 +185,7 @@ private fun shake(t: Float, len: Float): Float = sinceHit(t, len).let { if (t < 
 private fun flash(t: Float, len: Float): Float = sinceHit(t, len).let { if (t < 0 || t > len || it < 0 || it > 0.22f) 0f else (1 - it / 0.22f) * 0.2f }
 
 @RequiresApi(33)
-private fun RuntimeShader.set(name: String, v: Float) = setFloatUniform(name, v)
+private operator fun RuntimeShader.set(name: String, v: Float) = setFloatUniform(name, v)
 
 @RequiresApi(33)
 private fun waveNumbers(s: RuntimeShader, o: At) {

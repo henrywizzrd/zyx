@@ -188,7 +188,7 @@ private fun Files(onClose: () -> Unit) = Row(Modifier.fillMaxWidth().height(48.d
 private fun Term(text: String, color: Color = W, modifier: Modifier = Modifier, lines: Int = 1) = BasicText(text, modifier, TextStyle(color, 13.5.sp, fontFamily = MONO, lineHeight = if (lines > 1) 22.sp else 18.sp), maxLines = lines, overflow = TextOverflow.Ellipsis)
 
 @Composable
-private fun Term(text: AnnotatedString, modifier: Modifier = Modifier) = BasicText(text, modifier, TextStyle(W, 13.5.sp, fontFamily = MONO), maxLines = 1, overflow = TextOverflow.Ellipsis)
+private fun Rich(text: AnnotatedString, modifier: Modifier = Modifier) = BasicText(text, modifier, TextStyle(W, 13.5.sp, fontFamily = MONO), maxLines = 1, overflow = TextOverflow.Ellipsis)
 
 private fun prompt(more: AnnotatedString.Builder.() -> Unit) = buildAnnotatedString {
     withStyle(SpanStyle(G)) { append("zyx ") }
@@ -222,7 +222,7 @@ private fun ColumnScope.Terminal(tab: String, onTab: (String) -> Unit, onHide: (
     }
     if (tab == "term") Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
         val name = song.title
-        Row(Modifier.height(26.dp), verticalAlignment = Alignment.CenterVertically) { Term(remember(name) { prompt { append("play "); withStyle(SpanStyle(Y)) { append("\"$name\"") } } }) }
+        Row(Modifier.height(26.dp), verticalAlignment = Alignment.CenterVertically) { Rich(remember(name) { prompt { append("play "); withStyle(SpanStyle(Y)) { append("\"$name\"") } } }) }
         Row(Modifier.height(24.dp), verticalAlignment = Alignment.CenterVertically) { Term((if (Now.playing) "playing" else "paused") + "  ${song.artist}" + if (Fx.mode != "off") "  audio=${if (Fx.mode == "8d") "8D" else Fx.mode}" else "", D) }
         TimeBlocks(onHeld)
         @Composable
@@ -238,21 +238,21 @@ private fun ColumnScope.Terminal(tab: String, onTab: (String) -> Unit, onHide: (
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             @Composable
             fun flag(name: String, value: String, on: Boolean, says: String, run: () -> Unit) = Box(Modifier.height(44.dp).tap(name) { run(); answer(says) }, Alignment.Center) {
-                Term(buildAnnotatedString { withStyle(SpanStyle(D)) { append("--$name=") }; withStyle(SpanStyle(if (on) G else W)) { append(value) } })
+                Rich(buildAnnotatedString { withStyle(SpanStyle(D)) { append("--$name=") }; withStyle(SpanStyle(if (on) G else W)) { append(value) } })
             }
             flag("shuffle", if (Now.shuffle) "on" else "off", Now.shuffle, "set shuffle ${if (Now.shuffle) "off" else "on"}") { Now.toggleShuffle() }
             flag("loop", when (Now.repeat) { Repeat.Off -> "off"; Repeat.One -> "one"; else -> "all" }, Now.repeat != Repeat.Off, "set loop") { Now.turnRepeat() }
         }
         Row(Modifier.height(30.dp), verticalAlignment = Alignment.CenterVertically) {
-            Term(prompt { append(said.take(typed)) })
+            Rich(prompt { append(said.take(typed)) })
             Caret()
         }
     } else LazyColumn(Modifier.weight(1f).fillMaxWidth(), contentPadding = PaddingValues(16.dp, 4.dp, 16.dp, 10.dp)) {
-        item { Row(Modifier.height(26.dp), verticalAlignment = Alignment.CenterVertically) { Term(prompt { append(if (tab == "queue") "queue --list" else "audio --modes") }) } }
+        item { Row(Modifier.height(26.dp), verticalAlignment = Alignment.CenterVertically) { Rich(prompt { append(if (tab == "queue") "queue --list" else "audio --modes") }) } }
         if (tab == "queue") itemsIndexed(after.take(30)) { i, s ->
             Row(Modifier.fillMaxWidth().height(44.dp).tap("${s.title}, ${s.artist}", 0.98f) { Now.jump(Now.index + 1 + i); onTab("term"); answer("play \"${s.title}\"") }, Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                 Term("${i + 1}", D, Modifier.width(22.dp))
-                Term(buildAnnotatedString { append(s.title); withStyle(SpanStyle(D)) { append(" // ${s.artist}") } }, Modifier.weight(1f))
+                Rich(buildAnnotatedString { append(s.title); withStyle(SpanStyle(D)) { append(" // ${s.artist}") } }, Modifier.weight(1f))
                 if (s.seconds > 0) Term(clockOf(s.seconds), D)
             }
         } else {
