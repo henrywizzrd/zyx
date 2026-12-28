@@ -166,7 +166,7 @@ private class Pens(val face: Typeface, density: Float) {
 
 // ---- the numbers of the wave and the galaxy (src/components/codePlayer/sceneMath.ts)
 
-private class At(val t: Float, val len: Float, val now: Float, val cols: Int, val rows: Int, val line: Float, val ax: Float, val still: Boolean)
+private class Pose(val t: Float, val len: Float, val now: Float, val cols: Int, val rows: Int, val line: Float, val ax: Float, val still: Boolean)
 
 private fun ease(x: Float): Float = x.coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
 private fun rnd(a: Double, b: Double): Float = (sin(a * 127.1 + b * 311.7) * 43758.5453).let { it - floor(it) }.toFloat()
@@ -188,7 +188,7 @@ private fun flash(t: Float, len: Float): Float = sinceHit(t, len).let { if (t < 
 private operator fun RuntimeShader.set(name: String, v: Float) = setFloatUniform(name, v)
 
 @RequiresApi(33)
-private fun waveNumbers(s: RuntimeShader, o: At) {
+private fun waveNumbers(s: RuntimeShader, o: Pose) {
     val n = waves(o.len)
     val p = o.len / n
     val hitPart = hitAt(p)
@@ -223,7 +223,7 @@ private fun waveNumbers(s: RuntimeShader, o: At) {
 }
 
 @RequiresApi(33)
-private fun galaxyNumbers(g: RuntimeShader, o: At) {
+private fun galaxyNumbers(g: RuntimeShader, o: Pose) {
     val s = o.now
     val rot = (s * 0.2f) % (2 * PI).toFloat()
     val flat = cos(0.9f + 0.13f * sin(s * 0.13f))
@@ -518,7 +518,7 @@ private class Scene(private val pens: Pens, private val galaxy: Boolean) {
         if (drawnAt != time && count++ % pace == 0 || unit == 0f) {
             drawnAt = time
             unit = k
-            val o = At(t, len, time, cols, lines, (row * H + H - top) / GY, (cols * GX) / (lines * GY) * 0.5f, false)
+            val o = Pose(t, len, time, cols, lines, (row * H + H - top) / GY, (cols * GX) / (lines * GY) * 0.5f, false)
             if (galaxy) galaxyNumbers(small, o) else waveNumbers(small, o)
             letters.setFloatUniform("grid", cols.toFloat(), lines.toFloat())
             letters.setFloatUniform("flash", if (galaxy) 0f else flash(t, len))
