@@ -145,7 +145,7 @@ private fun AccountPanel() {
                         }
                         Row(Modifier.padding(top = 3.dp), Arrangement.spacedBy(14.dp)) {
                             if (me != null) Words(say("Xem hồ sơ", "View profile"), 14.sp, Modifier.tap(null) { Drawer.then { Tabs.go(Tab.Library) } }, color = c.soft)
-                            else Words(say("Đăng nhập", "Sign in"), 14.sp, Modifier.tap(null) { Drawer.then { Pages.open(Place("signin")) } }, color = c.accent, weight = FontWeight.SemiBold)
+                            else Words(say("Đăng nhập", "Sign in"), 14.sp, Modifier.tap(null) { Drawer.then { Pages.open(Place("signin")) } }, color = c.mark, weight = FontWeight.SemiBold)
                             Words(say("Chuỗi ${s.now} ngày", "${s.now}-day streak"), 14.sp, Modifier.tap(null) { openStreak() })
                         }
                     }
@@ -169,7 +169,7 @@ private fun AccountPanel() {
             }
             Column(Modifier.padding(bottom = 10.dp), Arrangement.spacedBy(10.dp)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Tile(say("Giao diện", "Theme"), if (c.dark) say("Mặc định, tối", "Default, dark") else say("Mặc định, sáng", "Default, light"), row.dp, { ThemePicture(k) }) { openShades() }
+                    Tile(say("Giao diện", "Theme"), c.called(), row.dp, { ThemePicture(k) }) { Drawer.then { Pages.open(Place("theme")) } }
                     val heard = Library.recent
                     Tile(say("Lịch sử", "History"), heard.firstOrNull()?.title ?: say("Những gì bạn đã nghe", "What you played"), row.dp, { HistoryPicture(k, heard.mapNotNull { it.thumb }.distinct().take(3)) }) { Drawer.then { Pages.open(Place("history")) } }
                 }
@@ -290,8 +290,6 @@ private fun HomePicture(k: Float) {
         for (x in listOf(0f, 23f, 46f)) box(x, 34f, 20f, 18f, 4f, m)
     })
 }
-
-fun openShades() = openChoice(say("Giao diện", "Theme"), listOf("" to say("Theo điện thoại", "As the phone"), "light" to say("Sáng", "Light"), "dark" to say("Tối", "Dark")), Kept.shade) { Kept.shadeIn(it) }
 
 fun askSignOut() = openConfirm(say("Đăng xuất?", "Sign out?"), say("Bài hát, playlist và nhạc đã tải vẫn ở lại máy này.", "Songs, playlists and downloads stay on this phone."), say("Ở lại", "Stay"), say("Đăng xuất", "Sign out")) { Account.signOut() }
 

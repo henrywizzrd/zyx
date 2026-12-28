@@ -90,10 +90,6 @@ import kotlinx.coroutines.launch
 fun Context.toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
 
 // ---- the material of a popup (ZYX Lab: usePopLook in src/components/kit/Popup.tsx, Default style)
-val Colors.sheet: Color get() = if (dark) Color(0xFF1B1C20) else Color.White
-/** Fields and the quiet button. */
-val Colors.fill: Color get() = if (dark) Color(0xFF2C2D33) else Color(0xFFEFEFF2)
-val Colors.danger: Color get() = if (dark) Color(0xFFFF7A74) else Color(0xFFC62F38)
 val DANGER = Color(0xFFD63A42)
 internal val EaseSheet = CubicBezierEasing(0.32f, 0.72f, 0f, 1f)
 private val Side = 26.dp // of the rows
@@ -146,7 +142,7 @@ private fun PopupWindow() {
     val scope = rememberCoroutineScope()
     val away = remember { Animatable(1f) } // 1 = gone, 0 = open; a second popup opened from the first takes its place without leaving
     val dark = remember { Sheet.up }
-    val c = if (dark) Dark else LocalColors.current
+    val c = LocalColors.current.let { if (dark) it.night() else it }
     LaunchedEffect(page) { away.animateTo(0f, if (page.kind == Form.Sheet) spring(0.93f, 260f) else tween(220, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f))) }
     val close = remember(page) {
         Close { next ->
@@ -233,7 +229,7 @@ private fun BoxScope.SheetFrame(page: Popup.Page, away: Animatable<Float, Animat
             .heightIn(max = (tall - top - under - 12.dp).coerceAtLeast(200.dp))
             .onSizeChanged { h = it.height.toFloat() }
             .graphicsLayer { translationY = away.value * (size.height + under.toPx() + far) }
-            .clip(RoundedCornerShape(page.round)).background(page.back ?: c.sheet)
+            .clip(RoundedCornerShape(if (page.round == 46.dp) c.round else page.round)).background(page.back ?: c.sheet)
             .nestedScroll(pull)
             .pointerInput(page) {
                 val speed = VelocityTracker()
@@ -333,7 +329,7 @@ fun PopHero(url: String?, tall: Dp = 190.dp, plain: Color? = null) {
     val c = LocalColors.current
     val context = LocalContext.current
     Box(Modifier.fillMaxWidth().height(tall).background(plain ?: c.fill)) {
-        if (url != null) AsyncImage(remember(url) { ImageRequest.Builder(context).data(Downloads.picture(url, 800)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+        if (url != null) AsyncImage(remember(url) { ImageRequest.Builder(context).data(Downloads.picture(url, 800)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = c.picture)
         Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.38f to c.sheet.copy(alpha = 0f), 0.76f to c.sheet.copy(alpha = 0.69f), 1f to c.sheet)))
     }
 }

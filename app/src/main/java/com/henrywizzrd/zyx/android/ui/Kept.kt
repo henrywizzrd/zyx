@@ -5,6 +5,7 @@ import android.content.SharedPreferences
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.play.PlaybackService
 import org.json.JSONArray
 import java.util.Locale
@@ -38,8 +39,10 @@ object Kept {
     /** Songs played now leave no trace in the history, the counts and the streak. */
     var paused by mutableStateOf(false); private set
 
-    /** "light" or "dark"; empty: as the phone says. */
-    var shade by mutableStateOf(""); private set
+    /** The style of the app and what was picked for it (ui/ThemePage.kt). */
+    var wear by mutableStateOf(Wear()); private set
+    val accent: String get() = wear.accent
+    val seed: String get() = wear.seed
 
     /** The sections of Home in the listener's order, and those put away. */
     var home by mutableStateOf(HOME); private set
@@ -71,7 +74,10 @@ object Kept {
         buzz = store.getBoolean("buzz", true)
         paused = store.getBoolean("paused", false)
         seen = words(store.getString("seen", null)).toSet()
-        shade = store.getString("shade", null).orEmpty()
+        wear = Wear(
+            store.getString("style", null)?.takeIf { it in Wear.STYLES } ?: "haze", store.getString("shade", null).orEmpty(),
+            store.getBoolean("minimalDark", false), store.getBoolean("dotDark", false), store.getBoolean("materialDark", false), store.getString("accent", null) ?: "green", store.getString("seed", null) ?: "green",
+        )
         frozen = words(store.getString("frozen", null))
         worn = store.getString("worn", null)
         ringSeen = store.getString("ringSeen", null)
@@ -123,9 +129,17 @@ object Kept {
         store.edit().putString("streakShown", what).apply()
     }
 
-    fun shadeIn(id: String) {
-        shade = id
-        store.edit().putString("shade", id).apply()
+    /** Minimal comes with the Minimal player, and gives back the one used before it. */
+    fun put(on: Wear) {
+        val was = wear.style
+        wear = on
+        store.edit().putString("style", on.style).putString("shade", on.shade).putBoolean("minimalDark", on.minimalDark).putBoolean("dotDark", on.dotDark).putBoolean("materialDark", on.materialDark)
+            .putString("accent", on.accent).putString("seed", on.seed).apply()
+        if (was != "minimal" && on.style == "minimal") {
+            store.edit().putString("before", look).apply()
+            chooseLook("minimal")
+        } else if (was == "minimal" && on.style != "minimal" && look == "minimal") chooseLook(store.getString("before", null)?.takeIf { it != "minimal" } ?: "frame")
+        AppLog.add("ui", "style ${on.style}, ${on.shade.ifEmpty { "as the phone" }}, ${on.accent}, ${on.seed} · ui/Kept.kt put()")
     }
 
     fun arrangeHome(order: List<String>, off: Set<String>) {

@@ -96,7 +96,8 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
         "history" -> HEARD to Glyphs.song
         else -> c.wait to Glyphs.song
     }
-    Box(Modifier.size(size).background(back, RoundedCornerShape(round)), Alignment.Center) { Icon(sign, (size * 0.38f), if (back == c.wait) c.soft else Color(0xD9FFFFFF)) }
+    val grey = c.minimal && back != c.wait
+    Box(Modifier.size(size).background(if (grey) c.tonal else back, RoundedCornerShape(round)), Alignment.Center) { Icon(sign, (size * 0.38f), if (grey) c.text else if (back == c.wait) c.soft else Color(0xD9FFFFFF)) }
 }
 
 /** A field to search in a page. */
@@ -107,7 +108,7 @@ fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Mo
     Row(modifier.height(40.dp).background(back, CircleShape).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
         Icon(Glyphs.find, 17.dp, c.soft)
         BasicTextField(
-            text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp), singleLine = true, cursorBrush = SolidColor(c.accent),
+            text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
         ) { inner ->
             Box(contentAlignment = Alignment.CenterStart) {
@@ -182,7 +183,7 @@ fun LibraryPage() {
                         }
                         for ((k, sign, name) in listOf(Triple("playlist", Glyphs.playlists, "Playlist"), Triple("album", Glyphs.albums, "Album"), Triple("artist", Glyphs.artists, say("Nghệ sĩ", "Artists")))) {
                             val on = kind == k
-                            Box(Modifier.size(40.dp).semantics { selected = on }.tap(name) { kind = if (on) "all" else k }.background(if (on) c.accent else c.card, CircleShape), Alignment.Center) { Icon(sign, 21.dp, if (on) c.onAccent else c.text) }
+                            Box(Modifier.size(40.dp).semantics { selected = on }.tap(name) { kind = if (on) "all" else k }.then(if (c.minimal) Modifier.background(if (on) c.tonal else Color.Transparent, RoundedCornerShape(13.dp)) else if (on) Modifier.background(c.accent, CircleShape) else Modifier.raised(c, CircleShape)), Alignment.Center) { Icon(sign, 21.dp, if (on && !c.minimal) c.onAccent else c.text) }
                         }
                     }
                 }
@@ -216,7 +217,7 @@ private fun Profile() {
         Column {
             Box(Modifier.fillMaxWidth().height(150.dp).clip(RoundedCornerShape(28.dp)).background(Color(looks?.wall ?: 0xFF3B2E8F))) {
                 if (looks?.cover != null) {
-                    AsyncImage(remember(looks.cover) { ImageRequest.Builder(context).data(looks.cover).size(1080).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                    AsyncImage(remember(looks.cover) { ImageRequest.Builder(context).data(looks.cover).size(1080).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
                     Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.45f to Color.Transparent, 1f to Color(0x80000000))))
                 }
                 val n = Math.round(hours * 10) / 10f
@@ -245,7 +246,7 @@ private fun Shelf(s: Shelved, layout: String, w: Dp, modifier: Modifier) {
                 Words(s.sub, 13.sp, color = c.soft)
             }
         }
-        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).background(c.card, RoundedCornerShape(18.dp)).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).raised(c, RoundedCornerShape(18.dp)).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
             Face(s, 50.dp, 12.dp)
             Column(Modifier.weight(1f)) {
                 Words(s.title, 13.sp, weight = FontWeight.Bold)

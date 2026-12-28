@@ -198,19 +198,25 @@ private fun SongFeed(feed: Boolean, onPick: (Boolean) -> Unit) {
     val c = LocalColors.current
     val d = LocalDensity.current
     val ruler = rememberTextMeasurer()
-    val names = remember(ruler, d) { listOf("Song", "Feed").map { with(d) { ruler.measure(it, TextStyle(fontSize = 15.sp, fontWeight = FontWeight.ExtraBold), softWrap = false).size.width.toDp() } + 53.dp } }
+    val names = remember(ruler, d, c.style) { listOf("Song", "Feed").map { with(d) { ruler.measure(it, TextStyle(fontSize = 15.sp, fontWeight = FontWeight.ExtraBold).face(c), softWrap = false).size.width.toDp() } + 53.dp } }
     val small = DockState.small
     val ease = remember { tween<Dp>(240, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f)) }
     val first by animateDpAsState(if (!feed) names[0] else if (small) 0.dp else 46.dp, ease, label = "song")
     val second by animateDpAsState(if (feed) names[1] else if (small) 0.dp else 46.dp, ease, label = "feed")
     val x by animateDpAsState(if (feed && !small) 46.dp else 0.dp, ease, label = "mark")
-    Box(Modifier.shadow(8.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.25f), spotColor = Color.Black.copy(alpha = 0.25f)).background(c.float.copy(alpha = 1f), CircleShape).height(52.dp).padding(5.dp)) {
-        Spacer(Modifier.offset { androidx.compose.ui.unit.IntOffset(x.roundToPx(), 0) }.width(if (feed) second else first).fillMaxHeight().background(c.chosen, CircleShape))
+    val track = when (c.style) {
+        "minimal", "material" -> Modifier // no track: only the chosen side has a block (Material: both sides)
+        "dot" -> Modifier.pressed(c, CircleShape)
+        else -> Modifier.shadow(8.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.25f), spotColor = Color.Black.copy(alpha = 0.25f)).background(c.float, CircleShape)
+    }
+    val mark = if (c.minimal) RoundedCornerShape(14.dp) else if (c.material) RoundedCornerShape(12.dp) else CircleShape
+    Box(track.height(52.dp).padding(5.dp)) {
+        Spacer(Modifier.offset { androidx.compose.ui.unit.IntOffset(x.roundToPx(), 0) }.width(if (feed) second else first).fillMaxHeight().raised(c, mark, if (c.style == "haze") c.chosen else c.knob))
         Row {
             for ((v, name) in listOf(false to "Song", true to "Feed")) {
                 val on = v == feed
                 Box(
-                    Modifier.width(if (v) second else first).fillMaxHeight().clipToBounds().semantics { selected = on }.tap(name, 0.96f) { if (small) DockState.small = false else onPick(v) },
+                    Modifier.width(if (v) second else first).fillMaxHeight().then(if (c.material && !on) Modifier.padding(horizontal = 2.dp).background(c.card, mark) else Modifier).clipToBounds().semantics { selected = on }.tap(name, 0.96f) { if (small) DockState.small = false else onPick(v) },
                     Alignment.Center,
                 ) {
                     Row(Modifier.wrapContentWidth(unbounded = true), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
@@ -232,12 +238,12 @@ private fun Mine() {
     val boxes = buildList {
         add(Box6(say("Bài hát đã thích", "Liked Songs"), songCount(Library.liked.size), { ListCover(null, "liked", 50.dp, 12.dp) }) { Pages.open(Place("liked")) })
         lists.take(4).forEach { p -> add(Box6(p.title, songCount(p.count), { ListCover(p.thumb, "local", 50.dp, 12.dp) }) { Pages.open(Place("local", p.id)) }) }
-        if (lists.size > 4) add(Box6(say("Tất cả playlist", "All playlists"), say("+${lists.size - 4} nữa", "+${lists.size - 4} more"), { Sign(Glyphs.dots, c.chosen, c.text) }) { Tabs.go(Tab.Library) })
+        if (lists.size > 4) add(Box6(say("Tất cả playlist", "All playlists"), say("+${lists.size - 4} nữa", "+${lists.size - 4} more"), { Sign(Glyphs.dots, if (c.style == "haze") c.chosen else c.tonal, c.text) }) { Tabs.go(Tab.Library) })
         else add(Box6(say("Tạo playlist", "Create playlist"), say("Tạo mới", "Create"), { Sign(Glyphs.plus, c.accent, c.onAccent) }) { openNewPlaylist() })
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         for (pair in boxes.chunked(2)) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            for (b in pair) Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).background(c.card, RoundedCornerShape(18.dp)).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+            for (b in pair) Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).then(if (c.minimal) Modifier else Modifier.raised(c, RoundedCornerShape(18.dp)).padding(6.dp)), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                 b.face()
                 Column(Modifier.weight(1f)) {
                     Words(b.name, 13.sp, weight = FontWeight.Bold)
@@ -260,7 +266,7 @@ private fun RecentCards(songs: List<Song>) {
         itemsIndexed(songs, { _, s -> s.id }) { i, s ->
             Column(Modifier.width(132.dp).tap(null, 0.96f, onHold = { openSongMenu(s) }) { Now.play(songs, i) }) {
                 Cover(s.thumb, 150.dp, 22.dp, Modifier.width(132.dp))
-                Words(s.title, 13.sp, Modifier.padding(start = 4.dp, end = 4.dp, top = 8.dp), color = if (Now.song?.id == s.id) c.accent else c.text, weight = FontWeight.Bold)
+                Words(s.title, 13.sp, Modifier.padding(start = 4.dp, end = 4.dp, top = 8.dp), color = if (Now.song?.id == s.id) c.mark else c.text, weight = FontWeight.Bold)
                 Words(s.artist, 11.sp, Modifier.padding(horizontal = 4.dp), color = c.soft)
             }
         }
@@ -330,7 +336,7 @@ private fun Mixes(list: List<Favourite>) {
         HorizontalPager(pages, Modifier.wide(), PaddingValues(horizontal = PAGE_SIDE), pageSpacing = 12.dp, key = { list.getOrNull(it)?.name ?: it }) { i ->
             val f = list.getOrNull(i) ?: return@HorizontalPager
             Box(Modifier.fillMaxWidth().height(300.dp).tap(say("Mix ${f.name}", "${f.name} mix"), 0.98f) { Now.play(listOf(f.seed), 0) }.clip(RoundedCornerShape(28.dp)).background(c.card)) {
-                f.seed.thumb?.let { url -> AsyncImage(remember(url) { ImageRequest.Builder(context).data(com.henrywizzrd.zyx.android.play.Downloads.picture(url, 544)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+                f.seed.thumb?.let { url -> AsyncImage(remember(url) { ImageRequest.Builder(context).data(com.henrywizzrd.zyx.android.play.Downloads.picture(url, 544)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture) }
                 Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to Color(0x8C000000), 0.5f to Color(0x1A000000), 1f to Color(0x8C000000))))
                 Column(Modifier.fillMaxWidth().padding(20.dp, 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Words(say("Mix ${f.name}", "${f.name} mix"), 24.sp, color = Color.White, weight = FontWeight.ExtraBold, lines = 2, align = TextAlign.Center)

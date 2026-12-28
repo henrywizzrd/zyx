@@ -73,7 +73,7 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
     var there by remember { mutableStateOf(false) } // built on first use, taken down when it has slid away
     if (open) there = true
     if (!there) return
-    val c = Dark
+    val c = LocalColors.current.night()
     CompositionLocalProvider(LocalColors provides c) {
         BoxWithConstraints(Modifier.fillMaxSize()) {
             val d = LocalDensity.current

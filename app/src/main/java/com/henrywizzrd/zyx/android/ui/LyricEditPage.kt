@@ -387,7 +387,7 @@ private fun Field(value: TextFieldValue, onValue: (TextFieldValue) -> Unit, modi
     val c = LocalColors.current
     val hint = say("Gõ lời của câu", "Type the line")
     BasicTextField(
-        value, onValue, modifier.height(50.dp).semantics { contentDescription = hint }, textStyle = TextStyle(color = c.text, fontSize = 17.sp), singleLine = true, cursorBrush = SolidColor(c.accent),
+        value, onValue, modifier.height(50.dp).semantics { contentDescription = hint }, textStyle = TextStyle(color = c.text, fontSize = 17.sp).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done), keyboardActions = KeyboardActions(onDone = { onDone() }),
     ) { inner -> Box(Modifier.background(c.fill, RoundedCornerShape(14.dp)).padding(horizontal = 16.dp), Alignment.CenterStart) { if (value.text.isEmpty()) Words(hint, 17.sp, color = c.soft); inner() } }
 }
@@ -413,7 +413,7 @@ private fun AllLines(lines: List<EditLine>, onDone: (List<EditLine>) -> Unit, on
                 Column {
                     Row(Modifier.fillMaxWidth().heightIn(min = 54.dp), verticalAlignment = Alignment.CenterVertically) {
                         Box(Modifier.size(52.dp, 44.dp).tap(null) { onGo(e.line.t) }, Alignment.CenterStart) { Words(clockOf(e.line.t), 13.sp, color = c.soft) }
-                        BasicTextField(e.text, { if (it.length <= 300) e.text = it }, Modifier.weight(1f).padding(vertical = 12.dp).semantics { contentDescription = "${i + 1}" }, textStyle = TextStyle(color = c.text, fontSize = 17.sp), cursorBrush = SolidColor(c.accent), singleLine = true)
+                        BasicTextField(e.text, { if (it.length <= 300) e.text = it }, Modifier.weight(1f).padding(vertical = 12.dp).semantics { contentDescription = "${i + 1}" }, textStyle = TextStyle(color = c.text, fontSize = 17.sp).face(LocalColors.current), cursorBrush = SolidColor(c.accent), singleLine = true)
                         Box(Modifier.size(44.dp).tap("${say("Xoá", "Delete")} ${i + 1}") { rows.remove(e) }, Alignment.Center) { Icon(Glyphs.close, 20.dp, c.soft) }
                     }
                     Spacer(Modifier.fillMaxWidth().height(0.7.dp).background(c.text.copy(alpha = 0.18f)))

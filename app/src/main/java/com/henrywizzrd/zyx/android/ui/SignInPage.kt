@@ -74,7 +74,7 @@ fun TextBox(text: String, onText: (String) -> Unit, name: String, modifier: Modi
     var seen by remember { mutableStateOf(false) }
     Row(modifier.fillMaxWidth().height(54.dp).background(if (c.dark) c.sunk else c.chosen, RoundedCornerShape(17.dp)).padding(start = 16.dp, end = 6.dp), verticalAlignment = Alignment.CenterVertically) {
         BasicTextField(
-            text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 16.sp, fontWeight = FontWeight.Medium), singleLine = true, cursorBrush = SolidColor(c.accent),
+            text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 16.sp, fontWeight = FontWeight.Medium).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent),
             visualTransformation = if (secret && !seen) PasswordVisualTransformation() else VisualTransformation.None,
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, keyboardType = if (secret) KeyboardType.Password else keys, imeAction = if (last) ImeAction.Done else ImeAction.Next),
             keyboardActions = if (last) KeyboardActions(onDone = { onDone() }) else KeyboardActions.Default,

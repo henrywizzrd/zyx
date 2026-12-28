@@ -90,7 +90,7 @@ fun ImportPage(onBack: () -> Unit) {
                 Words(say("Link phải để công khai. Playlist mới giữ đúng thứ tự bài.", "The link has to be public. Your new playlist keeps the same order."), 14.sp, Modifier.padding(top = 12.dp, start = 4.dp), color = c.soft, lines = 3)
                 Big(say("Nhập playlist", "Import playlist"), Modifier.padding(top = 18.dp).graphicsLayer { alpha = if (link.isBlank()) 0.5f else 1f }) { Import.start(context, link) }
                 Head(say("Nhập được từ", "Works with"))
-                Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(horizontal = 16.dp, vertical = 6.dp)) {
+                Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 16.dp, vertical = 6.dp)) {
                     for ((name, how) in listOf("ZYX" to true, "YouTube Music" to true, "Spotify" to false, "SoundCloud" to false)) Row(Modifier.height(44.dp), verticalAlignment = Alignment.CenterVertically) {
                         Words(name, 15.5.sp, Modifier.weight(1f), weight = FontWeight.SemiBold)
                         Words(if (how) say("Đúng bài", "Same songs") else say("Bài khớp nhất", "Closest match"), 14.sp, color = c.soft)
@@ -144,7 +144,7 @@ private fun Named(name: String, cover: String?, sub: String) = Row(Modifier.fill
 @Composable
 fun MissingLine(list: String, n: Int, modifier: Modifier = Modifier) {
     val c = LocalColors.current
-    Row(modifier.fillMaxWidth().tap(null, 0.98f) { Pages.open(Place("missing", list)) }.background(c.card, RoundedCornerShape(18.dp)).padding(16.dp, 12.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(modifier.fillMaxWidth().tap(null, 0.98f) { Pages.open(Place("missing", list)) }.raised(c, RoundedCornerShape(18.dp)).padding(16.dp, 12.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Words(say("Chưa tìm thấy $n bài", "Songs not found: $n"), 15.5.sp, weight = FontWeight.SemiBold)
             Words(say("Tìm ngay hoặc để sau, danh sách được giữ lại", "Find them now or later, the list is kept"), 13.sp, color = c.soft, lines = 2)
@@ -169,7 +169,7 @@ fun MissingPage(place: Place, onBack: () -> Unit) {
                     Box(Modifier.height(44.dp).tap(null) {
                         (context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText("ZYX", what.songs.joinToString("\n") { listOf(it.title, it.artists.joinToString(", ")).filter(String::isNotEmpty).joinToString(" - ") }))
                         context.toast(say("Đã chép danh sách", "List copied"))
-                    }, Alignment.Center) { Words(say("Chép danh sách", "Copy this list"), 14.5.sp, color = c.accent, weight = FontWeight.SemiBold) }
+                    }, Alignment.Center) { Words(say("Chép danh sách", "Copy this list"), 14.5.sp, color = c.mark, weight = FontWeight.SemiBold) }
                 } else Note(say("Không còn bài nào phải tìm", "Nothing left to find"))
             }
         }
@@ -219,7 +219,7 @@ private fun openFind(list: String, lost: Lost) = Popup.open { close ->
     PopTitle(lost.title, lost.artists.joinToString(", "), 36.dp)
     Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 8.dp).height(48.dp).background(c.fill, CircleShape).padding(horizontal = 16.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
         Icon(Glyphs.find, 18.dp, c.soft)
-        BasicTextField(text, { text = it }, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 16.sp), singleLine = true, cursorBrush = SolidColor(c.accent), keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { if (text.text.isNotBlank()) look(text.text.trim()) }))
+        BasicTextField(text, { text = it }, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 16.sp).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent), keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { if (text.text.isNotBlank()) look(text.text.trim()) }))
     }
     val songs = got
     Column(Modifier.fillMaxWidth().heightIn(min = 216.dp).padding(horizontal = 20.dp), if (songs.isNullOrEmpty()) Arrangement.Center else Arrangement.Top, Alignment.CenterHorizontally) {

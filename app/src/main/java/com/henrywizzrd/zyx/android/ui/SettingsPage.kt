@@ -10,6 +10,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -171,7 +172,7 @@ private fun Looks() {
     val c = LocalColors.current
     val looks = listOf("frame" to say("Khung vuông", "Frame"), "classic" to say("Cổ điển", "Classic"), "minimal" to say("Tối giản", "Minimal"))
     Group(say("Giao diện", "Appearance")) {
-        Row(Modifier.padding(vertical = 14.dp), Arrangement.spacedBy(16.dp)) {
+        Row(Modifier.block(c).padding(vertical = 14.dp), Arrangement.spacedBy(16.dp)) {
             Spacer(Modifier.size(88.dp, 158.dp).drawBehind {
                 val u = size.width / 88f
                 fun bar(x: Float, y: Float, w: Float, h: Float, r: Float, color: Color) = drawRoundRect(color, Offset(x * u, y * u), Size(w * u, h * u), CornerRadius(r * u))
@@ -185,7 +186,7 @@ private fun Looks() {
                 drawRoundRect(c.line, cornerRadius = CornerRadius(16f * u), style = Stroke(1.dp.toPx()))
             })
             Column(Modifier.weight(1f).height(158.dp), Arrangement.Center) {
-                Pick("Theme", if (c.dark) say("Mặc định, tối", "Default, dark") else say("Mặc định, sáng", "Default, light")) { openShades() }
+                Pick(say("Giao diện", "Theme"), c.called()) { Pages.open(Place("theme")) }
                 Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
                 Pick("Player", looks.first { it.first == Kept.look }.second) { openChoice("Player", looks, Kept.look) { Kept.chooseLook(it) } }
             }
@@ -209,19 +210,23 @@ private fun Group(name: String?, foot: String = "", content: @Composable ColumnS
     val c = LocalColors.current
     Column(Modifier.padding(top = if (name == null) 14.dp else 26.dp)) {
         if (name != null) Words(name, 14.sp, Modifier.padding(start = 14.dp, bottom = 8.dp), color = c.soft, weight = FontWeight.Medium)
-        Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), content = content)
+        // Material: every row is a block of its own, the group's outer corners are cut large
+        if (c.material) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)), Arrangement.spacedBy(3.dp), content = content)
+        else Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), content = content)
         if (foot.isNotBlank()) Words(foot, 13.sp, Modifier.padding(horizontal = 14.dp).padding(top = 8.dp), color = c.soft, lines = 8)
     }
 }
+
+private fun Modifier.block(c: Colors): Modifier = if (c.material) background(c.card, RoundedCornerShape(6.dp)).padding(horizontal = 14.dp) else this
 
 /** The two languages side by side; a tap switches. */
 @Composable
 private fun Tongues() {
     val c = LocalColors.current
     val now = say("vi", "en")
-    Row(Modifier.background(c.sunk, RoundedCornerShape(11.dp)).padding(3.dp)) {
+    Row(Modifier.pressed(c, RoundedCornerShape(11.dp)).padding(3.dp)) {
         for ((id, name) in listOf("vi" to "Tiếng Việt", "en" to "English")) Box(
-            Modifier.height(32.dp).tap(name, 0.96f) { Kept.speak(id) }.then(if (id == now) Modifier.background(if (c.dark) c.line else c.card, RoundedCornerShape(9.dp)) else Modifier).padding(horizontal = 11.dp),
+            Modifier.height(32.dp).tap(name, 0.96f) { Kept.speak(id) }.then(if (id == now) Modifier.raised(c, RoundedCornerShape(9.dp), if (c.style != "haze") c.knob else if (c.dark) c.line else c.card) else Modifier).padding(horizontal = 11.dp),
             Alignment.Center,
         ) { Words(name, 14.sp, color = if (id == now) c.text else c.soft, weight = if (id == now) FontWeight.SemiBold else FontWeight.Medium) }
     }
@@ -230,8 +235,8 @@ private fun Tongues() {
 @Composable
 private fun Line(glyph: Glyph, name: String, value: String = "", first: Boolean = false, color: Color = LocalColors.current.text, end: (@Composable () -> Unit)? = null, onTap: (() -> Unit)? = null) {
     val c = LocalColors.current
-    if (!first) Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
-    Row(Modifier.fillMaxWidth().height(52.dp).then(if (onTap != null) Modifier.tap(null, 0.98f, onClick = onTap) else Modifier), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+    if (!first && !c.material) Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
+    Row(Modifier.fillMaxWidth().block(c).height(52.dp).then(if (onTap != null) Modifier.tap(null, 0.98f, onClick = onTap) else Modifier), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Box(Modifier.size(24.dp), Alignment.Center) { Icon(glyph, 20.dp, if (color == RED) RED else c.soft) }
         Words(name, 16.sp, Modifier.weight(1f), color = color, weight = FontWeight.Medium)
         if (value.isNotEmpty()) Words(value, 15.sp, color = c.soft)

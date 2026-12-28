@@ -101,7 +101,7 @@ fun PopField(value: TextFieldValue, onValue: (TextFieldValue) -> Unit, name: Str
     Row(modifier.fillMaxWidth().heightIn(min = tall).background(c.fill, RoundedCornerShape(26.dp)).padding(horizontal = 22.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
         BasicTextField(
             value, onValue, Modifier.weight(1f).padding(vertical = if (long) 14.dp else 0.dp).semantics { contentDescription = name },
-            textStyle = TextStyle(color = c.text, fontSize = 17.sp, fontWeight = FontWeight.SemiBold), singleLine = !long, maxLines = if (long) 5 else 1, cursorBrush = SolidColor(c.accent),
+            textStyle = TextStyle(color = c.text, fontSize = 17.sp, fontWeight = FontWeight.SemiBold).face(LocalColors.current), singleLine = !long, maxLines = if (long) 5 else 1, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(capitalization = if (sentences) KeyboardCapitalization.Sentences else KeyboardCapitalization.None, autoCorrectEnabled = sentences, imeAction = action),
             keyboardActions = KeyboardActions(onDone = { onDone() }, onSearch = { onDone() }),
         ) { inner -> Box(contentAlignment = Alignment.CenterStart) { if (value.text.isEmpty()) Words(hint, 17.sp, color = c.soft, weight = FontWeight.Medium); inner() } }

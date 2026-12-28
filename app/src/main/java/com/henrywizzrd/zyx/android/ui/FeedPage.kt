@@ -225,7 +225,7 @@ private fun NewHere() {
     val c = LocalColors.current
     Column(Modifier.padding(bottom = 18.dp)) {
         Row(
-            Modifier.fillMaxWidth().height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.background(c.sunk, RoundedCornerShape(25.dp)).padding(8.dp),
+            Modifier.fillMaxWidth().height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.pressed(c, RoundedCornerShape(25.dp)).padding(8.dp),
             Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
         ) {
             Avatar(34.dp, null)
@@ -265,7 +265,7 @@ private fun openPoster(p: Poster) = Popup.open(fixed = true) {
 @Composable
 internal fun Picture(url: String?, px: Int) {
     val context = LocalContext.current
-    if (url != null) AsyncImage(remember(url) { ImageRequest.Builder(context).data(Downloads.picture(url, px)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+    if (url != null) AsyncImage(remember(url) { ImageRequest.Builder(context).data(Downloads.picture(url, px)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
 }
 
 /** The picture of a post with its bottom left corner cut out for the four actions. */
@@ -315,7 +315,7 @@ private fun PostCard(from: Post) {
     }
     fun open() { if (a != null) scope.launch { openAttached(a, tell) } }
 
-    Column(Modifier.padding(bottom = 18.dp).fillMaxWidth().background(c.card, RoundedCornerShape(36.dp)).padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 14.dp)) {
+    Column(Modifier.padding(bottom = 18.dp).fillMaxWidth().raised(c, RoundedCornerShape(36.dp)).padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 14.dp)) {
         if (post.repostedBy != null) Row(Modifier.padding(start = 6.dp, bottom = 6.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
             Icon(Glyphs.again, 13.dp, c.soft)
             Words(say("${post.repostedBy} đã đăng lại", "${post.repostedBy} reposted"), 12.5.sp, color = c.soft, weight = FontWeight.SemiBold)
@@ -359,7 +359,7 @@ private fun PostCard(from: Post) {
                 By(post)
             }
             if (post.text.isNotBlank()) Words(post.text, 17.sp, Modifier.padding(top = 10.dp), lines = 16)
-            if (a != null) Words("♪ ${a.title}", 13.sp, Modifier.padding(top = 4.dp).tap(null, 0.98f) { open() }.padding(vertical = 6.dp), color = c.accent, weight = FontWeight.Bold)
+            if (a != null) Words("♪ ${a.title}", 13.sp, Modifier.padding(top = 4.dp).tap(null, 0.98f) { open() }.padding(vertical = 6.dp), color = c.mark, weight = FontWeight.Bold)
             Row(Modifier.padding(top = 4.dp).height(44.dp).offset(x = (-8).dp), verticalAlignment = Alignment.CenterVertically) { Actions(post, { beat.value }, ::like, tell) }
         }
         Under(post, tell)
@@ -448,11 +448,11 @@ private fun Under(post: Post, tell: (String) -> Unit) {
         }
     }
     Column(Modifier.padding(horizontal = 4.dp).padding(top = 10.dp)) {
-        Box(Modifier.fillMaxWidth().height(40.dp).tap(null, 0.99f) { openTalk(post, true) }.background(c.sunk, CircleShape).padding(horizontal = 14.dp), Alignment.CenterStart) { Words(say("Viết bình luận…", "Add a comment…"), 14.sp, color = c.soft) }
+        Box(Modifier.fillMaxWidth().height(40.dp).tap(null, 0.99f) { openTalk(post, true) }.pressed(c, CircleShape).padding(horizontal = 14.dp), Alignment.CenterStart) { Words(say("Viết bình luận…", "Add a comment…"), 14.sp, color = c.soft) }
         val list = Posts.comments(post).orEmpty()
         val rows = remember(list) { ordered(list) }
         for ((m, deep) in rows.take(2)) Said(m, deep, { Posts.likeComment(post, m, tell) }) { openTalk(post, true, m) }
-        if (rows.size > 2) Words(say("Xem tất cả (${rows.size})", "Show all (${rows.size})"), 13.sp, Modifier.padding(start = 34.dp, top = 4.dp).tap(null) { openTalk(post) }.padding(vertical = 8.dp), color = c.accent, weight = FontWeight.Bold)
+        if (rows.size > 2) Words(say("Xem tất cả (${rows.size})", "Show all (${rows.size})"), 13.sp, Modifier.padding(start = 34.dp, top = 4.dp).tap(null) { openTalk(post) }.padding(vertical = 8.dp), color = c.mark, weight = FontWeight.Bold)
     }
 }
 

@@ -252,7 +252,7 @@ private fun LazyListScope.cards(cards: List<Card>) = itemsIndexed(cards, { _, ca
 private fun Best(card: Card) {
     val c = LocalColors.current
     val song = card.song
-    Row(Modifier.padding(top = 10.dp).fillMaxWidth().tap(null, 0.98f, onHold = song?.let { s -> { openSongMenu(s) } }) { openCard(card) }.background(c.card, RoundedCornerShape(22.dp)).padding(12.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+    Row(Modifier.padding(top = 10.dp).fillMaxWidth().tap(null, 0.98f, onHold = song?.let { s -> { openSongMenu(s) } }) { openCard(card) }.raised(c, RoundedCornerShape(22.dp)).padding(12.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
         Cover(card.thumb, 84.dp, if (card.kind == "artist") 42.dp else 16.dp)
         Column(Modifier.weight(1f)) {
             Words(say("Kết quả hàng đầu", "Top result"), 12.5.sp, color = c.soft, weight = FontWeight.SemiBold)
@@ -283,7 +283,7 @@ fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier, shar
     val px = with(LocalDensity.current) { size.roundToPx() }
     val ask = remember(url, px, Net.online) { url?.let { ImageRequest.Builder(context).data(Downloads.picture(it, if (px <= 226) 226 else if (sharp) 1080 else 544)).size(px).build() } }
     Box(modifier.size(size).clip(RoundedCornerShape(round)).background(LocalColors.current.wait)) {
-        if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+        if (ask != null) AsyncImage(ask, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
     }
 }
 
@@ -294,7 +294,7 @@ fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
         if (number != null) Box(Modifier.width(24.dp), Alignment.Center) { Words("$number", 15.sp, color = c.soft, weight = FontWeight.Bold) }
         Cover(song.thumb, 54.dp, 13.dp)
         Column(Modifier.weight(1f)) {
-            Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.accent else c.text, weight = FontWeight.SemiBold)
+            Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.mark else c.text, weight = FontWeight.SemiBold)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 DownloadMark(song.id)
                 Words(song.artist, 13.5.sp, color = c.soft)
@@ -312,13 +312,13 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
     val s = Search
     val shape = RoundedCornerShape(16.dp)
     Row(
-        Modifier.fillMaxWidth().height(48.dp).background(c.sunk, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
+        Modifier.fillMaxWidth().height(48.dp).pressed(c, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
         Icon(Glyphs.find, 20.dp, c.text)
         BasicTextField(
             s.text, s::type, Modifier.weight(1f).onFocusChanged { onFocus(it.isFocused) },
-            textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium),
+            textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium).face(LocalColors.current),
             singleLine = true, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search),
             keyboardActions = KeyboardActions(onSearch = { keys?.hide(); focus.clearFocus(); s.ask(s.text) }),

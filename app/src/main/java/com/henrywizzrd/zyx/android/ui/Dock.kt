@@ -32,6 +32,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -40,10 +41,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
@@ -67,6 +71,7 @@ import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.play.Now
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.max
 
@@ -120,6 +125,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
     LaunchedEffect(DockState.small) { small.animateTo(if (DockState.small) 1f else 0f, spring(0.9f, 420f)) }
     LaunchedEffect(tab) { DockState.small = false }
     val folded by remember { derivedStateOf { small.value > 0.5f } }
+    val bar = if (c.minimal) RoundedCornerShape(24.dp) else CircleShape // Minimal: rounded blocks instead of pills
 
     BoxWithConstraints(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(start = SIDE, end = SIDE, bottom = bottom).height(BAR + ABOVE + MINI)) {
         val d = LocalDensity.current
@@ -163,12 +169,12 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                 alpha = max(0f, 1f - small.value / 0.6f)
                 scaleX = 1f - (1f - BAR / barW) * 0.45f * small.value
                 transformOrigin = TransformOrigin(0f, 0.5f)
-            }.floating(RoundedCornerShape(BAR / 2), c))
+            }.floating(c, bar))
             Box(Modifier.size(BAR).graphicsLayer {
                 alpha = max(0f, (small.value - 0.35f) / 0.65f)
                 scaleX = 1.18f - 0.18f * small.value
                 scaleY = scaleX
-            }.floating(CircleShape, c), Alignment.Center) { Icon(glyphOf(tabs[max(0, at)]), 28.dp, c.accent) }
+            }.floating(c, bar), Alignment.Center) { Icon(glyphOf(tabs[max(0, at)]), 28.dp, c.chosenName) }
 
             Box(Modifier.fillMaxSize().graphicsLayer { alpha = max(0f, 1f - small.value * 2.2f) }) {
                 if (at >= 0) Box(
@@ -176,7 +182,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                         translationX = pill.value
                         scaleX = 1f + 0.06f * held.value
                         scaleY = 1f + 0.12f * held.value
-                    }.background(c.chosen, CircleShape)
+                    }.pressed(c, if (c.minimal) RoundedCornerShape(20.dp) else CircleShape, c.chosen)
                 )
                 Row(Modifier.padding(horizontal = 4.dp).fillMaxHeight()) {
                     for (t in tabs) {
@@ -190,8 +196,8 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                             },
                             Arrangement.Center, Alignment.CenterHorizontally,
                         ) {
-                            Icon(glyphOf(t), 26.dp, if (on) c.accent else c.text)
-                            Words(nameOf(t), 10.sp, Modifier.padding(top = 2.dp), if (on) c.accent else c.text, FontWeight.SemiBold)
+                            Icon(glyphOf(t), 26.dp, if (on) c.onChosen else c.text)
+                            Words(nameOf(t), 10.sp, Modifier.padding(top = 2.dp), if (on) (if (c.material) c.onChosen else c.chosenName) else c.text, FontWeight.SemiBold)
                         }
                     }
                 }
@@ -237,11 +243,11 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
             Modifier.align(Alignment.BottomEnd).size(BAR).graphicsLayer {
                 translationY = out * Sheet.p.value
                 alpha = 1f - (Sheet.p.value / 0.7f).coerceAtMost(1f)
-            }.tap(nameOf(Tab.Search), 1.08f) { onTab(Tab.Search) }.floating(CircleShape, c),
+            }.tap(nameOf(Tab.Search), 1.08f) { onTab(Tab.Search) }.floating(c, if (c.material) RoundedCornerShape(22.dp) else bar, if (c.material) c.tint else c.float),
             Alignment.Center,
         ) {
-            if (tab == Tab.Search) Spacer(Modifier.padding(6.dp).fillMaxSize().background(c.chosen, CircleShape))
-            Icon(Glyphs.search, 27.dp, if (tab == Tab.Search) c.accent else c.text)
+            if (tab == Tab.Search) Spacer(Modifier.padding(6.dp).fillMaxSize().pressed(c, if (c.material) RoundedCornerShape(16.dp) else if (c.minimal) RoundedCornerShape(18.dp) else CircleShape, c.chosen))
+            Icon(Glyphs.search, 27.dp, if (tab == Tab.Search) c.onChosen else c.text)
         }
     }
 }
@@ -254,8 +260,15 @@ private fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
     layout(p.width, p.height) { if (seen()) p.place(0, 0) }
 }
 
-private fun Modifier.floating(shape: androidx.compose.ui.graphics.Shape, c: Colors): Modifier =
-    shadow(10.dp, shape, clip = false, ambientColor = Color.Black.copy(alpha = 0.35f), spotColor = Color.Black.copy(alpha = 0.35f)).background(c.float.copy(alpha = 1f), shape)
+private fun DrawScope.line(c: Colors, at: Long) {
+    val x = 18.dp.toPx()
+    val h = 2.dp.toPx()
+    val y = size.height - 5.dp.toPx()
+    val wide = size.width - 2 * x
+    drawRoundRect(c.line, Offset(x, y), Size(wide, h), CornerRadius(h / 2))
+    val part = if (Now.lengthMs > 0) (at.toFloat() / Now.lengthMs).coerceIn(0f, 1f) else 0f
+    if (part > 0f) drawRoundRect(c.text, Offset(x, y), Size(wide * part, h), CornerRadius(h / 2))
+}
 
 private fun glyphOf(t: Tab) = when (t) {
     Tab.Home -> Glyphs.home
@@ -279,21 +292,27 @@ private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
     val scope = rememberCoroutineScope()
     val spot = remember { Spot() }
     if (live) LaunchedEffect(Unit) { Sheet.from = spot }
+    val at = remember { mutableLongStateOf(0L) } // Minimal: the time of the song as a thin line
+    if (live && c.minimal && song != null) LaunchedEffect(Now.playing, song.id) {
+        at.longValue = Now.atMs()
+        while (Now.playing) { delay(1000); if (!Sheet.up) at.longValue = Now.atMs() }
+    }
     Row(
         modifier.height(MINI).onPlaced { spot.pill = it }.then(
             if (live) Modifier.tap(if (song == null) say("Tìm một bài", "Find a song") else say("Mở trình phát", "Open the player"), 1.02f) { Sheet.from = spot; if (Now.song == null) Tabs.go(Tab.Search) else scope.launch { Sheet.open() } } else Modifier
-        ).floating(CircleShape, c).padding(start = 8.dp, end = 6.dp),
+        ).floating(c, if (c.minimal) RoundedCornerShape(20.dp) else CircleShape).then(if (c.minimal && song != null) Modifier.drawBehind { line(c, at.longValue) } else Modifier).padding(start = 8.dp, end = 6.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(48.dp, 36.dp).onPlaced { spot.art = it }.clip(RoundedCornerShape(18.dp, 8.dp, 8.dp, 18.dp)).background(Now.tone)) {
-            Now.cover?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+        Box(Modifier.size(48.dp, 36.dp).onPlaced { spot.art = it }.clip(if (c.minimal) RoundedCornerShape(13.dp) else RoundedCornerShape(18.dp, 8.dp, 8.dp, 18.dp)).background(c.mono(Now.tone))) {
+            Now.cover?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = c.picture) }
         }
         Column(Modifier.weight(1f)) {
             Words(song?.title ?: say("Chưa phát bài nào", "Nothing playing"), 15.sp, weight = FontWeight.SemiBold)
             Words(song?.artist ?: say("Tìm một bài ở tab Tìm kiếm", "Find a song in the Search tab"), 13.sp, color = c.soft)
         }
         Box(Modifier.size(38.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), enabled = live) { if (song == null) Tabs.go(Tab.Search) else Now.toggle() }, Alignment.Center) {
-            PlayPauseIcon(Now.playing, 22.dp, c.text)
+            if (c.dot || c.material) Box(Modifier.size(36.dp).background(c.accent, if (c.material) RoundedCornerShape(13.dp) else CircleShape), Alignment.Center) { PlayPauseIcon(Now.playing, 18.dp, c.onAccent) }
+            else PlayPauseIcon(Now.playing, 22.dp, c.text)
         }
         Box(Modifier.size(38.dp).tap(say("Bài sau", "Next"), enabled = live) { if (song != null) Now.next() }, Alignment.Center) { SkipIcon(false, 26.dp, c.text) }
     }

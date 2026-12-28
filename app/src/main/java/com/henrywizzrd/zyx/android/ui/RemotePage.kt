@@ -93,7 +93,7 @@ fun Glow(thumb: String?, height: Dp, list: LazyListState) {
     val c = LocalColors.current
     val glow by produceState<ImageBitmap?>(null, thumb) { value = thumb?.let { Now.soft(it) } }
     Box(Modifier.fillMaxWidth().height(height).graphicsLayer { translationY = if (list.firstVisibleItemIndex > 0) -size.height else -list.firstVisibleItemScrollOffset.toFloat() }) {
-        glow?.let { Image(it, null, Modifier.fillMaxSize().graphicsLayer { alpha = 0.55f }, contentScale = ContentScale.Crop) }
+        glow?.let { Image(it, null, Modifier.fillMaxSize().graphicsLayer { alpha = 0.55f }, contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture) }
         Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to c.page.copy(alpha = 0f), 0.45f to c.page.copy(alpha = 0.25f), 1f to c.page)))
     }
 }
@@ -266,7 +266,7 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
             }
             val best = mine?.song
             if (best != null && (mine?.songPlays ?: 0) > 1) item("best", "best") {
-                Row(Modifier.padding(top = 10.dp).fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(best) }) { Now.play(listOf(best), 0) }.background(c.card, RoundedCornerShape(20.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                Row(Modifier.padding(top = 10.dp).fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(best) }) { Now.play(listOf(best), 0) }.raised(c, RoundedCornerShape(20.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                     Cover(best.thumb, 52.dp, 13.dp)
                     Column(Modifier.weight(1f)) {
                         Words(say("Bạn nghe nhiều nhất", "Your most played"), 12.sp, color = c.soft, weight = FontWeight.SemiBold)

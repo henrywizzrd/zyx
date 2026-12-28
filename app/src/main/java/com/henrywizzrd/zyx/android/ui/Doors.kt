@@ -150,7 +150,7 @@ fun Avatar(size: Dp, ring: String?, modifier: Modifier = Modifier) {
             val name = who?.name ?: Account.me?.username
             if (name != null) Words(name.take(1).uppercase(), (inner.value * 0.42f).sp, color = Color.White, weight = FontWeight.ExtraBold)
             else Icon(Glyphs.person, inner * 0.6f, Color.White)
-            if (who?.avatar != null) AsyncImage(remember(who.avatar) { ImageRequest.Builder(context).data(who.avatar).size(300).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+            if (who?.avatar != null) AsyncImage(remember(who.avatar) { ImageRequest.Builder(context).data(who.avatar).size(300).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
         }
     }
 }

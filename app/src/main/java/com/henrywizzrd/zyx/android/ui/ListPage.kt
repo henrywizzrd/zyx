@@ -142,8 +142,8 @@ fun ListPage(place: Place, onBack: () -> Unit) {
             translationY = if (grid.firstVisibleItemIndex > 0) -size.height else -grid.firstVisibleItemScrollOffset.toFloat()
         }) {
             val soft = glow
-            if (soft != null) Image(soft, null, Modifier.fillMaxSize().graphicsLayer { alpha = 0.55f }, contentScale = ContentScale.Crop)
-            else if (!local) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.4f }.background(when (place.kind) { "liked" -> LIKED; "history" -> HEARD; else -> ONPHONE }))
+            if (soft != null) Image(soft, null, Modifier.fillMaxSize().graphicsLayer { alpha = 0.55f }, contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
+            else if (!local) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.4f }.background(when (place.kind) { "liked" -> LocalColors.current.mono(LIKED); "history" -> HEARD; else -> ONPHONE }))
             Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to c.page.copy(alpha = 0f), 0.45f to c.page.copy(alpha = 0.25f), 1f to c.page)))
         }
         LazyVerticalGrid(GridCells.Fixed(1), Modifier.fillMaxSize().nestedScroll(DockState.watch), grid, PaddingValues(16.dp, 0.dp, 16.dp, dockSpace())) {
@@ -177,7 +177,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                     if (lost > 0) MissingLine(place.id, lost, Modifier.padding(bottom = 8.dp))
                     if (only) Row(Modifier.padding(bottom = 6.dp), Arrangement.spacedBy(8.dp)) {
                         Words(if (Net.online) say("Chỉ hiện bài đã tải", "Showing downloaded songs only") else say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 13.sp, color = c.soft)
-                        if (Net.online) Words(say("Hiện tất cả", "Show all"), 13.sp, Modifier.tap(null) { Kept.showDownloaded(false) }, color = c.accent, weight = FontWeight.Bold)
+                        if (Net.online) Words(say("Hiện tất cả", "Show all"), 13.sp, Modifier.tap(null) { Kept.showDownloaded(false) }, color = c.mark, weight = FontWeight.Bold)
                     }
                     if (all != null && shown.isEmpty()) Note(
                         when {
@@ -204,7 +204,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                     ) {
                         Cover(song.thumb, 48.dp, 10.dp)
                         Column(Modifier.weight(1f)) {
-                            Words(song.title, 16.5.sp, color = if (Now.song?.id == song.id) c.accent else c.text, weight = FontWeight.SemiBold)
+                            Words(song.title, 16.5.sp, color = if (Now.song?.id == song.id) c.mark else c.text, weight = FontWeight.SemiBold)
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                                 DownloadMark(song.id)
                                 Words(song.artist, 14.sp, color = c.soft)

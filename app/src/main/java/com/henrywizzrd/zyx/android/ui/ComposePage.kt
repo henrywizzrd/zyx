@@ -82,10 +82,10 @@ fun ComposePage(from: Song?, onBack: () -> Unit) {
                     Words(Account.looks?.name ?: Account.me?.username.orEmpty(), 15.sp, weight = FontWeight.Bold)
                     BasicTextField(
                         text, { text = it.take(MOST) }, Modifier.weight(1f, false).fillMaxWidth().padding(top = 4.dp).heightIn(min = 80.dp).focusRequester(focus),
-                        textStyle = TextStyle(color = c.text, fontSize = 16.sp, lineHeight = 22.sp), cursorBrush = SolidColor(c.accent), keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
+                        textStyle = TextStyle(color = c.text, fontSize = 16.sp, lineHeight = 22.sp).face(LocalColors.current), cursorBrush = SolidColor(c.accent), keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
                     ) { inner -> Box { if (text.isEmpty()) Words(say("Bạn đang nghĩ gì về âm nhạc hôm nay?", "What's on your mind about music today?"), 16.sp, color = c.soft, lines = 2); inner() } }
                     val s = song
-                    if (s == null) Row(Modifier.padding(top = 10.dp).height(40.dp).tap(null) { picking = true }.background(c.sunk, CircleShape).padding(horizontal = 14.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+                    if (s == null) Row(Modifier.padding(top = 10.dp).height(40.dp).tap(null) { picking = true }.pressed(c, CircleShape).padding(horizontal = 14.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         Icon(Glyphs.song, 16.dp, c.text)
                         Words(say("Đính kèm nhạc", "Attach music"), 14.5.sp, weight = FontWeight.SemiBold)
                     } else Row(Modifier.padding(top = 10.dp).fillMaxWidth().border(1.dp, c.line, RoundedCornerShape(14.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {

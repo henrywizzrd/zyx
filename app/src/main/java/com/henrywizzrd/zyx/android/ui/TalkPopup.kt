@@ -248,7 +248,7 @@ private fun Talk(from: Post, writing: Boolean, answering: Comment?, close: Close
                 }
                 Row(Modifier.fillMaxWidth().heightIn(min = 46.dp).background(c.fill, RoundedCornerShape(23.dp)).padding(start = 14.dp, end = 8.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                     BasicTextField(
-                        text, { text = it.take(500) }, Modifier.weight(1f).padding(vertical = 8.dp).focusRequester(focus), textStyle = TextStyle(color = c.text, fontSize = 14.sp), maxLines = 4, cursorBrush = SolidColor(c.accent),
+                        text, { text = it.take(500) }, Modifier.weight(1f).padding(vertical = 8.dp).focusRequester(focus), textStyle = TextStyle(color = c.text, fontSize = 14.sp).face(LocalColors.current), maxLines = 4, cursorBrush = SolidColor(c.accent),
                         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Send), keyboardActions = KeyboardActions(onSend = { send() }),
                     ) { inner -> Box(contentAlignment = Alignment.CenterStart) { if (text.isEmpty()) Words(say("Viết bình luận…", "Add a comment…"), 14.sp, color = c.soft); inner() } }
                     if (text.isNotBlank()) Box(Modifier.size(30.dp).tap(say("Gửi", "Send")) { send() }.background(c.accent, CircleShape), Alignment.Center) { if (sending) Waiting(16.dp, c.onAccent) else Icon(Glyphs.arrow, 16.dp, c.onAccent, Modifier.graphicsLayer { rotationZ = 180f }) }

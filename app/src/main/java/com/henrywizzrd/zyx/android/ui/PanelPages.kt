@@ -56,7 +56,7 @@ private fun Portrait(who: Author?, size: Dp) {
 
 /** The way back and the name of a page. */
 @Composable
-private fun PageHead(name: String, onBack: () -> Unit) = Column(Modifier.statusBarsPadding().padding(top = 6.dp, bottom = 14.dp)) {
+internal fun PageHead(name: String, onBack: () -> Unit) = Column(Modifier.statusBarsPadding().padding(top = 6.dp, bottom = 14.dp)) {
     TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
     Words(name, 30.sp, Modifier.padding(top = 14.dp), weight = FontWeight.Bold)
 }
@@ -220,7 +220,7 @@ fun HomeEditPage(onBack: () -> Unit) {
     val order = Kept.home
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(start = PAGE_SIDE, end = PAGE_SIDE, bottom = dockSpace())) {
         PageHead(say("Chỉnh Home", "Edit Home"), onBack)
-        Column(Modifier.fillMaxWidth().background(c.card, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp)) {
+        Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp)) {
             order.forEachIndexed { i, id ->
                 fun move(to: Int) = Kept.arrangeHome(order.toMutableList().apply { add(to, removeAt(i)) }, Kept.away)
                 if (i > 0) Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))

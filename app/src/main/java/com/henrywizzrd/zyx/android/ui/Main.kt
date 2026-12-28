@@ -16,6 +16,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layout
@@ -56,7 +57,8 @@ private object Still : HapticFeedback {
 
 @Composable
 fun Main() {
-    val c = if (if (Kept.shade.isEmpty()) isSystemInDarkTheme() else Kept.shade == "dark") Dark else Light
+    val phone = isSystemInDarkTheme()
+    val c = remember(Kept.wear, phone) { Kept.wear.colors(phone) }
     val tab = Tabs.at
     LaunchedEffect(tab, Pages.stack.isEmpty()) {
         if (Pages.stack.isNotEmpty()) return@LaunchedEffect

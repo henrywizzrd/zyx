@@ -72,7 +72,7 @@ fun ToolPush(app: @Composable () -> Unit) = Box(
 @Composable
 fun LyricToolHost() {
     val tool = LyricTool.at ?: return
-    val c = if (tool.dark) Dark else LocalColors.current
+    val c = if (tool.dark) LocalColors.current.night() else LocalColors.current
     val scope = rememberCoroutineScope()
     var ready by remember { mutableStateOf(false) }
     var leaving by remember { mutableStateOf(false) }
