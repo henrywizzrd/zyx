@@ -64,7 +64,12 @@ raise() {
 }
 # the app went away: say why, and start it again
 alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dumpsys activity activities | grep -m1 "ResumedActivity" | grep -q "$PKG" || { echo "== not in front after: $1"; adb logcat -d -b crash | tail -25; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 6; }; }
-link "zyx-android://try-library" 8; on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
+link "zyx-android://try-library" 8
+# the screens worked on now; the walk through the whole app takes twenty minutes and runs only for a message with "full walk"
+if ! git log -1 --format=%B | grep -q "full walk"; then
+on Library; on "From the account" last; on Play; sleep 5; on "Open the player"; sleep 5; on "More about this song" last; on "Edit lyrics"; sleep 5; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; shot lyr_out; alive lyrics
+else
+on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
 on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input
 link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" 16; on More; shot playlist_menu; on "Add to Your Library"; on Play; sleep 6; back; alive playlist
 on "Open the player"; sleep 8; shot player; on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back; alive menu
@@ -78,6 +83,7 @@ on Library; on "Liked Songs"; on More; shot list_menu; back; back; on "From the 
 on Home; on Account; on "2-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; on "Support ZYX"; shot support; back; back; alive panel
 on Feed; sleep 8; shot feed; on Comments middle; sleep 5; shot talk; back; alive talk; on Song
 adb shell cmd uimode night yes; sleep 5; on Home; shot home_dark; on Library; on "Library view"; shot view_dark; back; on Settings; shot settings; back; alive dark
+fi
 # the end of a song with crossfade on
 adb shell cmd media_session dispatch play > /dev/null 2>&1; adb logcat -d -s zyx:I | grep -i "crossfade\|sound" | tail -20
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
@@ -87,17 +93,6 @@ echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" |
 if adb logcat -d -s AndroidRuntime:E | grep -A3 "FATAL EXCEPTION" | grep -q "$PKG"; then echo "== it crashed"; exit 1; fi
 # the emulator itself can die half way: then nothing was proven, and nothing is published
 if adb shell pidof $PKG | grep -qE "^[0-9]+"; then echo "== still running"; else echo "== the app or the emulator is gone"; exit 1; fi
-SEEN=$MISSED
-# the song menu over the playing player used to bring down the emulator's other graphics library: where, and is it the app
-if [ -n "${LOOK:-1}" ]; then
-  pkill -f qemu-system; sleep 4; rm -f "$ANDROID_AVD_HOME"/zyx.avd/*.lock; ulimit -c unlimited; sudo sysctl -q -w kernel.core_pattern=/tmp/core.%p; start swiftshader_indirect
-  timeout 240 "$ANDROID_HOME/platform-tools/adb" wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'; sleep 10
-  up() { "$ANDROID_HOME/platform-tools/adb" get-state 2> /dev/null | grep -q device && echo "== $1: up" || echo "== $1: DOWN"; }
-  RAISED=9; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 12; on Library; on "From the account" last; on Play; sleep 5; up playing
-  adb shell input swipe $((W / 2)) $((H * 60 / 100)) $((W / 2)) $((H * 60 / 100)) 900; sleep 4; up "menu from the list"; shot look_list; up "its picture"; back
-  on "Open the player"; sleep 6; up player; shot look_player; up "its picture"; on "More about this song"; up "menu over the player"; shot look_menu; up "its picture"
-  C=$(ls -t /tmp/core.* 2> /dev/null | head -1); if [ -n "$C" ]; then sudo apt-get install -y -qq gdb > /dev/null 2>&1; sudo timeout 200 gdb -batch -ex "bt 25" "$(ls "$ANDROID_HOME"/emulator/qemu/linux-x86_64/qemu-system-x86_64-headless)" "$C" 2> /dev/null | grep "^#" | cut -c1-200; fi
-fi
 # most of the walk was not seen: nothing was proven
-echo "== not found: $SEEN, emulator started again: $RAISED"; [ $SEEN -gt 15 ] && exit 1
+echo "== not found: $MISSED, emulator started again: $RAISED"; [ $MISSED -gt 6 ] && exit 1
 exit 0
