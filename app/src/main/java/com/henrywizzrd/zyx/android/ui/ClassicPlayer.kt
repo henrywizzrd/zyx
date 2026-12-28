@@ -52,7 +52,7 @@ import com.henrywizzrd.zyx.android.play.Repeat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private val Ink = Color.White
+private val White = Color.White
 private val Soft = Color(0xA6FFFFFF)
 
 /** Stays as it was left when the player is closed and opened again. */
@@ -115,7 +115,7 @@ fun ClassicPlayer() {
                             alpha = 0.2f + 0.8f * v
                             translationX = 36.dp.toPx() * Now.side * (1f - v)
                         }) {
-                            Words(song.title, 24.sp, color = Ink, weight = FontWeight.ExtraBold)
+                            Words(song.title, 24.sp, color = White, weight = FontWeight.ExtraBold)
                             Words(song.artist, 18.sp, color = Soft, weight = FontWeight.Medium)
                         }
                         Save(song, !wordsOpen)
@@ -126,7 +126,7 @@ fun ClassicPlayer() {
                     Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                         Cover(song.thumb, 52.dp, 8.dp)
                         Column(Modifier.weight(1f)) {
-                            Words(song.title, 17.sp, color = Ink, weight = FontWeight.Bold)
+                            Words(song.title, 17.sp, color = White, weight = FontWeight.Bold)
                             Words(song.artist, 14.sp, color = Soft, weight = FontWeight.Medium)
                         }
                         Save(song, wordsOpen)
@@ -143,15 +143,15 @@ fun ClassicPlayer() {
                 Spacer(Modifier.height(20.dp))
                 Time()
                 Row(Modifier.fillMaxWidth().padding(top = 10.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
-                    Side({ Now.toggleShuffle() }, say("Trộn bài", "Shuffle")) { Icon(Glyphs.shuffle, 26.dp, if (Now.shuffle) On else Ink) }
-                    Side({ Now.previous() }, say("Bài trước", "Previous"), 52) { SkipIcon(true, 31.dp, Ink) }
+                    Side({ Now.toggleShuffle() }, say("Trộn bài", "Shuffle")) { Icon(Glyphs.shuffle, 26.dp, if (Now.shuffle) On else White) }
+                    Side({ Now.previous() }, say("Bài trước", "Previous"), 52) { SkipIcon(true, 31.dp, White) }
                     Box(Modifier.size(66.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), 0.88f) { Now.toggle() }, Alignment.Center) {
-                        if (Now.loading) Waiting(34.dp, Ink) else PlayPauseIcon(Now.playing, 38.dp, Ink)
+                        if (Now.loading) Waiting(34.dp, White) else PlayPauseIcon(Now.playing, 38.dp, White)
                     }
-                    Side({ Now.next() }, say("Bài sau", "Next"), 52) { SkipIcon(false, 31.dp, Ink) }
+                    Side({ Now.next() }, say("Bài sau", "Next"), 52) { SkipIcon(false, 31.dp, White) }
                     Side({ Now.turnRepeat() }, say("Lặp lại", "Repeat")) {
                         val on = Now.repeat != Repeat.Off
-                        Icon(Glyphs.repeat, 24.dp, if (on) On else Ink)
+                        Icon(Glyphs.repeat, 24.dp, if (on) On else White)
                         if (Now.repeat == Repeat.One) Words("1", 9.sp, color = On, weight = FontWeight.Black)
                     }
                 }
@@ -173,12 +173,12 @@ fun ClassicPlayer() {
 @Composable
 private fun Save(song: Song, live: Boolean) {
     val on = Library.likes(song)
-    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else Ink) }
+    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else White) }
 }
 
 @Composable
 private fun More(song: Song, live: Boolean) {
-    Box(Modifier.size(40.dp, 44.dp).tap(say("Thêm về bài này", "More about this song"), 0.88f, live) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 24.dp, Ink) }
+    Box(Modifier.size(40.dp, 44.dp).tap(say("Thêm về bài này", "More about this song"), 0.88f, live) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 24.dp, White) }
 }
 
 @Composable
