@@ -251,15 +251,19 @@ private fun NewHere() {
     }
 }
 
-private fun openPoster(p: Poster) = Popup.open {
-    Column(Modifier.padding(horizontal = 12.dp)) {
-        Words(p.who.name, 18.sp, Modifier.padding(start = 6.dp, top = 6.dp, bottom = 12.dp), weight = FontWeight.ExtraBold)
-        LazyColumn(Modifier.heightIn(max = 560.dp)) { items(p.posts, { it.id }) { PostCard(it) } }
+private fun openPoster(p: Poster) = Popup.open(fixed = true) {
+    Row(Modifier.fillMaxWidth().padding(start = 22.dp, end = 22.dp, top = 34.dp, bottom = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        PopFace(p.who.avatar, p.who.name, Color(p.who.color), 42.dp)
+        Column(Modifier.weight(1f)) {
+            Words(p.who.name, 16.sp, weight = FontWeight.SemiBold)
+            Words(ago(p.posts.first().at), 13.5.sp, color = LocalColors.current.soft)
+        }
     }
+    LazyColumn(Modifier.weight(1f, false).padding(horizontal = 12.dp)) { items(p.posts, { it.id }) { PostCard(it) } }
 }
 
 @Composable
-private fun Picture(url: String?, px: Int) {
+internal fun Picture(url: String?, px: Int) {
     val context = LocalContext.current
     if (url != null) AsyncImage(remember(url) { ImageRequest.Builder(context).data(Downloads.picture(url, px)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
 }
@@ -331,7 +335,7 @@ private fun PostCard(from: Post) {
                     Picture(cover, 1000)
                     Spacer(Modifier.fillMaxSize().background(Shade))
                     Row(Modifier.padding(12.dp).fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                        Box(Modifier.size(40.dp).background(c.accent, CircleShape).padding(2.dp).background(Color.White, CircleShape).padding(2.dp), Alignment.Center) { Face(post.author, 32.dp) }
+                        Box(Modifier.size(40.dp).background(c.accent, CircleShape).padding(2.dp).background(Color.White, CircleShape).padding(2.dp), Alignment.Center) { PostFace(post.author, 32.dp) }
                         Column(Modifier.weight(1f)) {
                             Lit(post.author.name, 14, FontWeight.Bold)
                             Lit("♪ ${a.title}" + if (a.sub.isNotBlank()) " — ${a.sub}" else "", 11, FontWeight.Medium)
@@ -351,7 +355,7 @@ private fun PostCard(from: Post) {
             }
         } else Column(Modifier.padding(start = 8.dp, end = 8.dp, top = 8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                Face(post.author, 34.dp)
+                PostFace(post.author, 34.dp)
                 By(post)
             }
             if (post.text.isNotBlank()) Words(post.text, 17.sp, Modifier.padding(top = 10.dp), lines = 16)
@@ -409,7 +413,7 @@ private suspend fun openAttached(a: Attached, tell: (String) -> Unit) {
 }
 
 @Composable
-private fun Face(who: Author, size: Dp) {
+internal fun PostFace(who: Author, size: Dp) {
     if (who.avatar != null) Cover(who.avatar, size, size / 2)
     else Box(Modifier.size(size).clip(CircleShape).background(Color(who.color)), Alignment.Center) { Words(who.name.take(1).uppercase(), (size.value * 0.42f).sp, color = Color.White, weight = FontWeight.ExtraBold) }
 }
@@ -417,7 +421,7 @@ private fun Face(who: Author, size: Dp) {
 // ---- comments (src/components/feed/InlineComments.tsx)
 
 /** Threads with the best liked comment first; an answer stands under what it answers. */
-private fun ordered(list: List<Comment>): List<Pair<Comment, Int>> {
+internal fun ordered(list: List<Comment>): List<Pair<Comment, Int>> {
     val known = list.mapTo(HashSet()) { it.id }
     val kids = list.filter { it.parent in known }.groupBy { it.parent }
     fun best(c: Comment): Int = maxOf(c.likes, kids[c.id].orEmpty().maxOfOrNull(::best) ?: 0)
@@ -453,10 +457,10 @@ private fun Under(post: Post, tell: (String) -> Unit) {
 }
 
 @Composable
-private fun Said(m: Comment, deep: Int, onLike: () -> Unit, onAnswer: () -> Unit) {
+internal fun Said(m: Comment, deep: Int, onLike: () -> Unit, onAnswer: () -> Unit) {
     val c = LocalColors.current
     Row(Modifier.fillMaxWidth().padding(start = if (deep == 0) 0.dp else (14 + (minOf(deep, 3) - 1) * 22).dp, top = 10.dp), Arrangement.spacedBy(8.dp)) {
-        Face(m.author, 26.dp)
+        PostFace(m.author, 26.dp)
         Column(Modifier.weight(1f)) {
             Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
                 Words(m.author.name, 13.sp, Modifier.weight(1f, false), weight = FontWeight.Bold)
@@ -475,67 +479,3 @@ private fun Said(m: Comment, deep: Int, onLike: () -> Unit, onAnswer: () -> Unit
 }
 
 /** Every comment of a post, and the place to write one; [writing] brings the keyboard up at once. */
-private fun openTalk(from: Post, writing: Boolean = false, answering: Comment? = null) = Popup.open {
-    val c = LocalColors.current
-    val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val post = Posts.now(from)
-    var failed by remember { mutableStateOf(false) }
-    var turn by remember { mutableIntStateOf(0) }
-    var to by remember { mutableStateOf(answering) }
-    var text by remember { mutableStateOf("") }
-    var sending by remember { mutableStateOf(false) }
-    val focus = remember { FocusRequester() }
-    LaunchedEffect(turn) {
-        failed = false
-        try {
-            Posts.readComments(from)
-        } catch (e: CancellationException) {
-            throw e
-        } catch (e: Exception) {
-            failed = true
-            AppLog.add("feed", "comments failed: ${e.message?.take(200)} · ui/FeedPage.kt")
-        }
-    }
-    LaunchedEffect(Unit) { if (writing && Account.me != null) focus.requestFocus() }
-    fun send() {
-        if (text.isBlank() || sending || !mayAct()) return
-        sending = true
-        scope.launch {
-            try {
-                Posts.answer(from, text, to?.id)
-                text = ""
-                to = null
-            } catch (e: CancellationException) {
-                throw e
-            } catch (e: Exception) {
-                AppLog.add("feed", "comment not sent: ${e.message?.take(120)} · ui/FeedPage.kt")
-                context.toast(say("Có lỗi, thử lại sau nhé", "Something went wrong, try again later"))
-            }
-            sending = false
-        }
-    }
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Title(if (post.comments > 0) say("${post.comments} bình luận", if (post.comments == 1) "1 comment" else "${post.comments} comments") else say("Bình luận", "Comments"))
-        val list = Posts.comments(from)
-        when {
-            failed -> Note(say("Không tải được. Kiểm tra mạng rồi thử lại", "Couldn't load this. Check your connection and try again")) { turn++ }
-            list == null -> Box(Modifier.fillMaxWidth().height(120.dp), Alignment.Center) { Waiting(26.dp, c.soft) }
-            list.isEmpty() -> Note(say("Chưa có bình luận", "No comments yet"))
-            else -> LazyColumn(Modifier.heightIn(max = 380.dp)) { items(ordered(list), { it.first.id }) { (m, deep) -> Said(m, deep, { Posts.likeComment(from, m) { t -> context.toast(t) } }) { to = m; if (mayAct()) focus.requestFocus() } } }
-        }
-        to?.let { m ->
-            Row(Modifier.padding(top = 10.dp).tap(say("Bỏ trả lời", "Stop replying")) { to = null }.background(c.sunk, RoundedCornerShape(12.dp)).padding(horizontal = 10.dp, vertical = 6.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-                Words(say("Trả lời ${m.author.name}", "Replying to ${m.author.name}"), 12.sp, color = c.soft, weight = FontWeight.SemiBold)
-                Icon(Glyphs.close, 13.dp, c.soft)
-            }
-        }
-        Row(Modifier.padding(top = 10.dp).fillMaxWidth().heightIn(min = 46.dp).background(c.sunk, RoundedCornerShape(23.dp)).padding(start = 16.dp, end = 8.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-            BasicTextField(
-                text, { text = it.take(500) }, Modifier.weight(1f).padding(vertical = 10.dp).focusRequester(focus), textStyle = TextStyle(color = c.text, fontSize = 15.sp), maxLines = 4, cursorBrush = SolidColor(c.accent),
-                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Send), keyboardActions = KeyboardActions(onSend = { send() }),
-            ) { inner -> Box(contentAlignment = Alignment.CenterStart) { if (text.isEmpty()) Words(say("Viết bình luận…", "Add a comment…"), 15.sp, color = c.soft); inner() } }
-            if (text.isNotBlank()) Box(Modifier.size(32.dp).tap(say("Gửi", "Send")) { send() }.background(c.accent, CircleShape), Alignment.Center) { if (sending) Waiting(16.dp, c.onAccent) else Icon(Glyphs.arrow, 17.dp, c.onAccent, Modifier.graphicsLayer { rotationZ = 180f }) }
-        }
-    }
-}

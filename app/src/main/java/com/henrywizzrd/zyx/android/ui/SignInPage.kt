@@ -138,7 +138,7 @@ fun SignInPage(onBack: () -> Unit) {
             else -> go(At.Start)
         }
     }
-    BackHandler(at != At.Start && Popup.body == null, goBack)
+    BackHandler(at != At.Start && !Popup.up, goBack)
     LaunchedEffect(Account.came) {
         val a = Account.came ?: return@LaunchedEffect
         Account.came = null

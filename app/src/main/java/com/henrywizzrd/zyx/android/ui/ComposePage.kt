@@ -36,12 +36,12 @@ private const val MOST = 500
 
 /** A new post: words, and one song with them (ZYX Lab, src/components/PostComposer.tsx). */
 @Composable
-fun ComposePage(onBack: () -> Unit) {
+fun ComposePage(from: Song?, onBack: () -> Unit) {
     val c = LocalColors.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var text by remember { mutableStateOf("") }
-    var song by remember { mutableStateOf<Song?>(null) }
+    var song by remember { mutableStateOf(from) }
     var picking by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
     val focus = remember { FocusRequester() }

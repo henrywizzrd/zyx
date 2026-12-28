@@ -1,5 +1,8 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -164,7 +167,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                             when {
                                 every.isEmpty() -> Unit
                                 coming -> { Downloads.stop(left.map { it.id }); context.toast(say("Đã dừng tải", "Download stopped")) }
-                                left.isEmpty() -> openConfirm(say("Xoá bản tải?", "Remove downloads?"), say("${every.size} bài sẽ rời khỏi máy. Vẫn nghe online được.", "${songCount(every.size)} will leave this phone. You can still play them online."), say("Giữ lại", "Keep them"), say("Xoá", "Remove")) { Downloads.remove(every.map { it.id }) }
+                                left.isEmpty() -> openConfirm(say("Xoá bản tải?", "Remove downloads?"), say("${every.size} bài sẽ rời khỏi máy. Vẫn nghe online được.", "${songCount(every.size)} leave this phone. You can still play them online."), say("Giữ lại", "Keep them"), say("Xoá", "Remove"), covers = every.take(40).map { it.thumb }) { Downloads.remove(every.map { it.id }) }
                                 !Net.online -> context.toast(say("Đang mất mạng, chưa tải được", "You're offline, can't download now"))
                                 else -> { Downloads.add(left); context.toast(say("Đang tải ${left.size} bài…", "Downloading ${songCount(left.size)}…")) }
                             }
@@ -221,7 +224,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
         ClockShade { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
         Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
-            if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), songs, onBack) }
+            if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), if (local) list?.thumb else null, songs, onBack) }
         }
     }
 }
@@ -236,25 +239,35 @@ fun Tool(glyph: Glyph, label: String, color: Color, onTap: () -> Unit) {
     Box(Modifier.size(42.dp).tap(label, onClick = onTap).border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape), Alignment.Center) { Icon(glyph, 20.dp, color) }
 }
 
-/** What can be done with a whole list. */
-private fun openListMenu(place: Place, title: String, about: String, songs: List<Song>, onGone: () -> Unit) = Popup.open { close ->
+/** What can be done with a whole list (ZYX Lab, openMore in src/screens/CollectionScreen.tsx). */
+private fun openListMenu(place: Place, title: String, about: String, thumb: String?, songs: List<Song>, onGone: () -> Unit) = Popup.open(hero = thumb != null) { close ->
     val context = LocalContext.current
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Title(title)
-        if (songs.isNotEmpty()) Act(say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) {
-            Now.addAll(songs)
-            context.toast(say("Đã thêm vào hàng đợi", "Added to the queue"))
-            close()
-        }
-        if (place.kind == "local") {
-            Act(say("Đổi tên", "Rename")) { openInput(say("Đổi tên playlist", "Rename playlist"), title, say("Lưu", "Save")) { Library.rename(place.id, it) } }
-            Act(if (about.isEmpty()) say("Thêm mô tả", "Add a description") else say("Sửa mô tả", "Edit the description")) { openInput(say("Mô tả playlist", "Playlist description"), about, say("Lưu", "Save"), true) { Library.describe(place.id, it) } }
-            Act(say("Xoá playlist", "Delete playlist"), RED) {
-                openConfirm(say("Xoá $title?", "Delete $title?"), say("${songs.size} bài, sẽ bị xoá khỏi máy này.", "${songCount(songs.size)}, removed from this device."), say("Giữ lại", "Keep it"), say("Xoá", "Delete")) {
-                    Library.delete(place.id)
-                    onGone()
-                }
+    val app = context.applicationContext
+    val pick = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { from ->
+        if (from != null) Library.cover(app, place.id, from)
+        close()
+    }
+    if (thumb != null) {
+        PopHero(thumb)
+        Box(Modifier.lifted(18.dp)) { PopTitle(title, songCount(songs.size), 0.dp) }
+    } else PopTitle(title, songCount(songs.size))
+    Spacer(Modifier.height(12.dp))
+    if (songs.isNotEmpty()) PopRow(say("Thêm tất cả vào hàng đợi", "Add all to queue")) {
+        Now.addAll(songs)
+        context.toast(say("Đã thêm vào hàng đợi", "Added to queue"))
+        close()
+    }
+    if (place.kind == "local") {
+        PopRow(say("Đổi tên", "Rename")) { openInput(say("Đổi tên playlist", "Rename playlist"), title, say("Lưu", "Save"), about = About(thumb, songCount(songs.size))) { if (it.isNotEmpty()) Library.rename(place.id, it) } }
+        PopRow(say("Đổi ảnh bìa", "Change cover")) { runCatching { pick.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }.onFailure { context.toast(say("Không mở được thư viện ảnh", "Couldn't open your photo library")) } }
+        if (Library.playlists.any { it.id == place.id && it.own }) PopRow(say("Bỏ ảnh bìa tự chọn", "Remove custom cover")) { Library.cover(app, place.id, null); close() }
+        PopRow(if (about.isEmpty()) say("Thêm mô tả", "Add description") else say("Sửa mô tả", "Edit description")) { openInput(say("Mô tả playlist", "Playlist description"), about, say("Lưu", "Save"), true) { Library.describe(place.id, it) } }
+        PopRow(say("Xoá playlist", "Delete playlist"), danger = true) {
+            openConfirm(say("Xoá $title?", "Delete $title?"), say("${songs.size} bài, sẽ bị xoá khỏi máy này.", "${songCount(songs.size)}, removed from this device."), say("Giữ lại", "Keep it"), say("Xoá", "Delete"), covers = songs.take(40).map { it.thumb }.ifEmpty { listOf(thumb) }) {
+                Library.delete(place.id)
+                onGone()
             }
         }
     }
+    Spacer(Modifier.height(16.dp))
 }

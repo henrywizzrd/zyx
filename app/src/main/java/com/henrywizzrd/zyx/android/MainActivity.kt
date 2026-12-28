@@ -54,6 +54,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onStart() {
         super.onStart()
+        com.henrywizzrd.zyx.android.ui.Front.times++
         going?.cancel()
         Now.connect(this)
         stutter.start()

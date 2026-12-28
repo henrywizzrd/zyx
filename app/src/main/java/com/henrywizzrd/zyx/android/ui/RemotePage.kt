@@ -175,24 +175,51 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
     }
 }
 
-private fun openRemoteMenu(place: Place, title: String, got: Collected) = Popup.open { close ->
+private fun openRemoteMenu(place: Place, title: String, got: Collected) = Popup.open(hero = (got.thumb ?: place.thumb) != null) { close ->
     val context = LocalContext.current
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Title(title)
-        if (got.songs.isNotEmpty()) {
-            Act(say("Thêm cả danh sách vào hàng đợi", "Add all to queue")) { Now.addAll(got.songs); context.toast(say("Đã thêm vào hàng đợi", "Added to the queue")); close() }
-            Act(say("Chép thành playlist của tôi", "Copy to a playlist of mine")) {
-                val id = Library.copy(title, null, got.thumb, got.songs)
-                close()
-                Pages.open(Place("local", id))
-            }
-        }
-        Act(say("Chia sẻ", "Share")) {
-            val web = when (place.kind) { "album" -> "https://music.youtube.com/browse/${place.id}\n"; "playlist" -> "https://music.youtube.com/playlist?list=${place.id}\n"; else -> "" }
-            context.shareText("$title\n$web" + if (place.kind == "shared") "zyx://s/${place.id}" else say("Mở trong ZYX: ", "In ZYX: ") + "zyx://yt/${place.kind}/${place.id}")
+    val thumb = got.thumb ?: place.thumb
+    val sub = got.owner ?: got.sub
+    if (thumb != null) {
+        PopHero(thumb)
+        Box(Modifier.lifted(18.dp)) { PopTitle(title, sub, 0.dp) }
+    } else PopTitle(title, sub)
+    Spacer(Modifier.height(12.dp))
+    if (place.kind != "shared") {
+        val kept = Library.isSaved(place.kind, place.id)
+        PopRow(if (kept) say("Xoá khỏi Thư viện", "Remove from Your Library") else say("Thêm vào Thư viện", "Add to Your Library"), on = kept) {
+            Library.keep(Saved(place.kind, place.id, title, sub, thumb), !kept)
+            context.toast(if (kept) say("Đã xoá khỏi Thư viện", "Removed from Your Library") else say("Đã lưu vào Thư viện", "Saved to Your Library"))
             close()
         }
     }
+    if (got.songs.isNotEmpty()) {
+        PopRow(say("Thêm tất cả vào hàng đợi", "Add all to queue")) { Now.addAll(got.songs); context.toast(say("Đã thêm vào hàng đợi", "Added to queue")); close() }
+        PopRow(say("Chép thành playlist của tôi", "Copy to a playlist of mine")) { close.then { Pages.open(Place("local", Library.copy(title, null, got.thumb, got.songs))) } }
+    }
+    PopRow(say("Chia sẻ", "Share")) {
+        val web = when (place.kind) { "album" -> "https://music.youtube.com/browse/${place.id}\n"; "playlist" -> "https://music.youtube.com/playlist?list=${place.id}\n"; else -> "" }
+        close.then { context.shareText("$title\n$web" + if (place.kind == "shared") "zyx://s/${place.id}" else say("Mở trong ZYX: ", "In ZYX: ") + "zyx://yt/${place.kind}/${place.id}") }
+    }
+    val by = got.ownerId
+    if (by != null) PopRow(say("Xem nghệ sĩ", "Go to artist"), got.owner) { close.then { Pages.open(Place("artist", by).named(got.owner.orEmpty(), null)) } }
+    Spacer(Modifier.height(16.dp))
+}
+
+/** An artist's three dots: their picture as a round face. */
+private fun openArtistMenu(id: String, name: String, thumb: String?) = Popup.open(hero = thumb != null) { close ->
+    val context = LocalContext.current
+    if (thumb != null) {
+        PopHero(thumb, 150.dp)
+        Column(Modifier.fillMaxWidth().lifted(76.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Cover(thumb, 96.dp, 48.dp)
+            PopTitle(name, say("Nghệ sĩ", "Artist"), 12.dp)
+        }
+    } else PopTitle(name, say("Nghệ sĩ", "Artist"))
+    Spacer(Modifier.height(12.dp))
+    val follows = Library.isSaved("artist", id)
+    PopRow(if (follows) say("Bỏ theo dõi", "Unfollow") else say("Theo dõi", "Follow")) { Library.keep(Saved("artist", id, name, "", thumb), !follows); close() }
+    PopRow(say("Chia sẻ", "Share")) { close.then { context.shareText("$name\nhttps://music.youtube.com/channel/$id") } }
+    Spacer(Modifier.height(16.dp))
 }
 
 /** An artist: picture, their songs, albums, singles and videos (ZYX Lab, src/screens/ArtistScreen.tsx). */
@@ -262,7 +289,7 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
         ClockShade { list.far() }
         Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
-            TopButton(Glyphs.share, say("Chia sẻ", "Share")) { context.shareText("$name\nhttps://music.youtube.com/channel/${place.id}") }
+            TopButton(Glyphs.dots, say("Thêm", "More")) { openArtistMenu(place.id, name, thumb) }
         }
     }
 }

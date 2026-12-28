@@ -48,7 +48,9 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
@@ -113,7 +115,7 @@ fun DrawerPush(app: @Composable BoxScope.() -> Unit) = BoxWithConstraints(Modifi
         app()
         if (seen) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = Drawer.x.value }.background(Color.Black.copy(alpha = if (c.dark) 0.28f else 0.12f)).then(pull).pointerInput(Unit) { detectTapGestures { Drawer.up = false } })
     }
-    BackHandler(Drawer.up && Popup.body == null) { Drawer.up = false }
+    BackHandler(Drawer.up && !Popup.up) { Drawer.up = false }
 }
 
 /** What the panel holds: the order and the drawings of ZYX Lab (src/components/AccountDrawer.tsx, drawer/visuals.tsx). */
@@ -134,7 +136,7 @@ private fun AccountPanel() {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = room).padding(start = 16.dp, end = 16.dp, top = 22.dp, bottom = 14.dp), Arrangement.SpaceBetween) {
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    Box(Modifier.tap(say("Xem hồ sơ", "View profile")) { Drawer.then { Tabs.go(Tab.Library) } }) { Avatar(58.dp, s.ring) }
+                    Box(Modifier.tap(say("Xem hồ sơ", "View profile")) { Drawer.then { Tabs.go(Tab.Library) } }) { Avatar(58.dp, Kept.worn) }
                     Column(Modifier.weight(1f)) {
                         val looks = Account.looks
                         Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -304,103 +306,54 @@ private fun Line(name: String, value: String, onTap: () -> Unit) {
     }
 }
 
-@Composable
-private fun Week(week: List<Boolean>, modifier: Modifier) {
-    val c = LocalColors.current
-    Row(modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
-        val names = if (say("vi", "en") == "vi") listOf("T2", "T3", "T4", "T5", "T6", "T7", "CN") else listOf("M", "T", "W", "T", "F", "S", "S")
-        week.forEachIndexed { i, on ->
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Box(Modifier.size(28.dp).background(if (on) Color(0xFFFF9500) else c.wait, CircleShape), Alignment.Center) { if (on) Icon(Glyphs.tick, 15.dp, Color.White) }
-                Words(names[i], 11.5.sp, Modifier.padding(top = 5.dp), color = c.soft)
-            }
+private fun fold(s: String) = java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").lowercase()
+
+/** Where the listener is (ZYX Lab, src/components/CountryPicker.tsx): the country in use first, then the rest from A to Z. */
+fun openCountries() = Popup.open(fixed = true) { close ->
+    var find by remember { mutableStateOf(TextFieldValue()) }
+    val now = remember { Kept.country }
+    val all = remember { Locale.getISOCountries().map { it to countryName(it) }.sortedWith(compareBy(java.text.Collator.getInstance()) { it.second }).sortedByDescending { it.first == now } }
+    val shown = remember(find.text) { fold(find.text.trim()).let { k -> if (k.isEmpty()) all else all.filter { k in fold(it.second) || it.first.equals(k, true) } } }
+    PopTitle(say("Quốc gia của bạn", "Your country"), say("Bảng xếp hạng và playlist gợi ý theo nơi bạn sống", "The charts and suggested playlists follow where you live"))
+    PopField(find, { find = it }, say("Tìm quốc gia", "Search countries"), Modifier.padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 6.dp), say("Tìm quốc gia", "Search countries"), ImeAction.Search, end = { Icon(Glyphs.find, 18.dp, LocalColors.current.soft) })
+    LazyColumn(Modifier.weight(1f, false).height((LocalConfiguration.current.screenHeightDp * 0.42f).dp)) {
+        if (shown.isEmpty()) item { Words(say("Không tìm thấy quốc gia nào", "No country found"), 15.sp, Modifier.fillMaxWidth().padding(24.dp), color = LocalColors.current.soft, align = TextAlign.Center) }
+        items(shown, { it.first }) { (code, name) ->
+            val here = code == now
+            PopRow(name, if (here && !Kept.countryPicked) say("Theo máy", "Same as phone") else null, on = here && Kept.countryPicked) { Kept.chooseCountry(code); close() }
         }
     }
-}
-
-private fun ringName(id: String) = when (id) {
-    "ice" -> say("Băng", "Ice")
-    "neon" -> "Neon"
-    "rainbow" -> say("Cầu vồng", "Rainbow")
-    "gold" -> say("Vàng", "Gold")
-    else -> say("Kim cương", "Diamond")
-}
-
-private fun openStreak() = Popup.open {
-    val c = LocalColors.current
-    val s = rememberStreak()
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 18.dp)) {
-        Words(days(s.now), 30.sp, weight = FontWeight.ExtraBold)
-        Words(
-            when {
-                s.today -> say("Hôm nay đã tính rồi", "Today counts already")
-                s.now > 0 -> say("Nghe một bài hôm nay để giữ chuỗi", "Play a song today to keep it going")
-                else -> say("Nghe một bài để bắt đầu chuỗi mới", "Play a song to start a new streak")
-            }, 15.sp, Modifier.padding(top = 2.dp), color = c.soft,
-        )
-        Week(s.week, Modifier.padding(top = 18.dp))
-        Row(Modifier.padding(top = 20.dp), verticalAlignment = Alignment.CenterVertically) {
-            Words(say("Dài nhất", "Longest"), 15.sp, Modifier.weight(1f), color = c.soft)
-            Words(days(s.best), 15.sp, weight = FontWeight.SemiBold)
-        }
-        Words(say("Viền ảnh đại diện", "Rings for your picture"), 15.sp, Modifier.padding(top = 18.dp, bottom = 10.dp), weight = FontWeight.SemiBold)
-        Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
-            for ((id, need) in com.henrywizzrd.zyx.android.play.Streak.RINGS) Column(Modifier.graphicsLayer { alpha = if (s.best >= need) 1f else 0.35f }, horizontalAlignment = Alignment.CenterHorizontally) {
-                Avatar(50.dp, id)
-                Words(ringName(id), 11.5.sp, Modifier.padding(top = 6.dp), weight = FontWeight.Medium)
-                Words(days(need), 11.sp, color = c.soft)
-            }
-        }
-    }
-}
-
-fun openCountries() = Popup.open { close ->
-    val c = LocalColors.current
-    var find by remember { mutableStateOf("") }
-    val all = remember { Locale.getISOCountries().map { it to countryName(it) }.sortedWith(compareBy(java.text.Collator.getInstance()) { it.second }) }
-    val shown = remember(find) { all.filter { find.isBlank() || it.second.contains(find.trim(), true) || it.first.equals(find.trim(), true) } }
-    Column(Modifier.padding(horizontal = 16.dp)) {
-        Title(say("Bạn nghe nhạc ở đâu?", "Where are you listening?"))
-        Words(say("Dùng cho bảng xếp hạng và playlist gợi ý.", "Used for the charts and suggested playlists."), 14.sp, Modifier.fillMaxWidth().padding(bottom = 12.dp), color = c.soft, align = TextAlign.Center)
-        FindField(find, say("Tìm quốc gia", "Search a country"), { find = it }, Modifier.fillMaxWidth(), c.wait)
-        LazyColumn(Modifier.padding(top = 6.dp, bottom = 10.dp).height(360.dp)) {
-            items(shown, { it.first }) { (code, name) ->
-                Row(Modifier.fillMaxWidth().height(48.dp).tap(null, 0.98f) { Kept.chooseCountry(code); close() }, verticalAlignment = Alignment.CenterVertically) {
-                    Words(name, 16.sp, Modifier.weight(1f), color = if (code == Kept.country) c.accent else c.text, weight = FontWeight.Medium)
-                    if (code == Kept.country) Icon(Glyphs.tick, 20.dp, c.accent)
-                }
-            }
-        }
-    }
+    PopButtons(Btn(say("Theo máy", "Same as phone")) { Kept.chooseCountry(""); close() }, Btn(say("Xong", "Done")) { close() }, top = 12.dp)
 }
 
 fun openNames() = Popup.open { close ->
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
+    val c = LocalColors.current
     val was = Account.looks
-    var name by remember { mutableStateOf(was?.name ?: Account.me?.username.orEmpty()) }
-    var tag by remember { mutableStateOf(was?.tag ?: Account.me?.username.orEmpty()) }
+    var name by remember { mutableStateOf(TextFieldValue(was?.name ?: Account.me?.username.orEmpty())) }
+    var tag by remember { mutableStateOf(TextFieldValue(was?.tag ?: Account.me?.username.orEmpty())) }
     var fault by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
-        Title(say("Tên hiển thị và tag", "Name and tag"))
-        TextBox(name, { name = it.take(30); fault = null }, say("Tên", "Name"), Modifier.padding(top = 16.dp))
-        TextBox(tag, { t -> tag = t.filter { it.isLetterOrDigit() || it == '_' || it == '.' }.take(20); fault = null }, "Tag", Modifier.padding(top = 10.dp))
-        fault?.let { Words(it, 14.sp, Modifier.padding(top = 10.dp), color = RED, lines = 2) }
-        Big(say("Lưu", "Save"), Modifier.padding(top = 16.dp), busy = busy) {
-            if (name.isBlank() || tag.isBlank()) {
-                fault = say("Tên và tag không được để trống", "Name and tag can't be empty")
-                return@Big
-            }
-            busy = true
-            scope.launch {
-                val a = Account.rename(name.trim(), tag.trim())
-                busy = false
-                if (a == Answer.Ok) {
-                    context.toast(say("Đã lưu", "Saved"))
-                    close()
-                } else fault = if (a == Answer.Taken) say("Đã có người dùng tên và tag này, đổi tag khác nhé", "Someone already has this name and tag, try another tag") else faultOf(a)
-            }
+    Row(Modifier.fillMaxWidth().padding(start = 26.dp, end = 26.dp, top = 42.dp, bottom = 22.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
+        Avatar(76.dp, Kept.worn)
+        Column(Modifier.weight(1f)) {
+            Words(name.text.ifEmpty { say("Tên", "Name") }, 22.sp, weight = FontWeight.SemiBold, lines = 2)
+            Words("#" + tag.text, 15.sp, Modifier.padding(top = 4.dp), color = c.soft)
         }
     }
+    PopField(name, { if (it.text.length <= 30) name = it; fault = null }, say("Tên", "Name"), Modifier.padding(horizontal = 20.dp), say("Tên", "Name"), ImeAction.Next, true)
+    PopField(tag, { t -> if (t.text.length <= 20 && t.text.all { it.isLetterOrDigit() || it == '_' || it == '.' }) tag = t; fault = null }, "Tag", Modifier.padding(start = 20.dp, end = 20.dp, top = 10.dp), "Tag")
+    fault?.let { Words(it, 14.sp, Modifier.padding(start = 26.dp, end = 26.dp, top = 10.dp), color = c.danger, lines = 2) }
+    PopButtons(Btn(say("Huỷ", "Cancel")) { close() }, Btn(say("Lưu", "Save"), name.text.isNotBlank() && tag.text.isNotBlank(), busy) {
+        busy = true
+        scope.launch {
+            val a = Account.rename(name.text.trim(), tag.text.trim())
+            busy = false
+            if (a == Answer.Ok) {
+                context.toast(say("Đã lưu", "Saved"))
+                close()
+            } else fault = if (a == Answer.Taken) say("Đã có người dùng tên và tag này, đổi tag khác nhé", "Someone already has this name and tag, try another tag") else faultOf(a)
+        }
+    }, top = 16.dp)
 }

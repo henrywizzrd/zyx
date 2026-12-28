@@ -27,7 +27,7 @@ import java.util.concurrent.Executors
 data class Heard(val song: Song, val at: Long)
 
 @Immutable
-data class Playlist(val id: String, val title: String, val description: String?, val count: Int, val thumb: String?)
+data class Playlist(val id: String, val title: String, val description: String?, val count: Int, val thumb: String?, val own: Boolean = false)
 
 /** A song in a list: [position] is its place in the table, [added] when it was put there. */
 @Immutable
@@ -146,6 +146,16 @@ object Library {
 
     fun rename(id: String, title: String) = change(id, "rename") { db.update("playlists", values("title" to title), "id = ?", arrayOf(id)) }
     fun describe(id: String, text: String) = change(id, "describe") { db.update("playlists", values("description" to text.trim().ifEmpty { null }), "id = ?", arrayOf(id)) }
+
+    /** A picture of the listener's own as the cover: copied into the app, so it stays when the photo goes. Null: the first song's again. */
+    fun cover(context: Context, id: String, from: android.net.Uri?) = change(id, "cover") {
+        val dir = java.io.File(context.filesDir, "own-covers").apply { mkdirs() }
+        dir.listFiles { f -> f.name.startsWith("$id-") }?.forEach { it.delete() }
+        val to = from?.let { uri ->
+            java.io.File(dir, "$id-${System.currentTimeMillis()}").also { file -> (context.contentResolver.openInputStream(uri) ?: throw java.io.IOException("picture not readable")).use { i -> file.outputStream().use { i.copyTo(it) } } }
+        }
+        db.update("playlists", values("cover" to to?.let { "file://${it.path}" }), "id = ?", arrayOf(id))
+    }
 
     fun delete(id: String) = act("delete playlist") {
         inOne {
@@ -422,9 +432,9 @@ object Library {
     private fun readPlaylists() {
         playlists = rows(
             """SELECT p.id, p.title, p.description, (SELECT COUNT(*) FROM playlist_tracks x WHERE x.playlist_id = p.id),
-               COALESCE(CASE WHEN p.cover LIKE 'http%' THEN p.cover END, (SELECT t.thumb FROM playlist_tracks x JOIN tracks t ON t.id = x.track_id WHERE x.playlist_id = p.id ORDER BY x.position LIMIT 1))
+               COALESCE(CASE WHEN p.cover LIKE 'http%' OR p.cover LIKE '%/own-covers/%' THEN p.cover END, (SELECT t.thumb FROM playlist_tracks x JOIN tracks t ON t.id = x.track_id WHERE x.playlist_id = p.id ORDER BY x.position LIMIT 1)), p.cover LIKE '%/own-covers/%'
                FROM playlists p ORDER BY p.updated_at DESC"""
-        ) { Playlist(it.getString(0), it.getString(1), it.getString(2), it.getInt(3), it.getString(4)) }
+        ) { Playlist(it.getString(0), it.getString(1), it.getString(2), it.getInt(3), it.getString(4), it.getInt(5) == 1) }
     }
 
     private fun song(c: Cursor): Song {

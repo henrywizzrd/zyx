@@ -11,7 +11,15 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.draw.clip
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.key
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -112,6 +120,11 @@ fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Mo
     }
 }
 
+private fun kindOf(s: Shelved) = if (s.kind == "album" || s.kind == "artist") s.kind else "playlist"
+
+/** Something of it is on the phone. */
+private fun onPhone(s: Shelved, songs: Set<String>, filled: Set<String>) = s.key == "downloads" || (s.key == "liked" && Library.liked.any { it.id in songs }) || s.key.removePrefix("local:") in filled
+
 /** Library: liked, downloaded and the listener's own playlists (ZYX Lab, src/screens/LibraryScreen.tsx). */
 @Composable
 fun LibraryPage() {
@@ -132,9 +145,7 @@ fun LibraryPage() {
         val place = Kept.order.withIndex().associate { (i, k) -> k to i.toFloat() }
         val own = all.withIndex().sortedBy { (i, s) -> place[s.key] ?: if (s.key == "downloads") (place["liked"] ?: -all.size.toFloat()) + 0.5f else (i - all.size).toFloat() }.map { it.value }
         val phone = Library.downloaded.mapTo(HashSet()) { it.id }
-        val seen = own.filter { s ->
-            (kind == "all" || kind == (if (s.kind == "album" || s.kind == "artist") s.kind else "playlist")) && (find.isBlank() || s.title.contains(find.trim(), true)) && (!only || s.key == "downloads" || (s.key == "liked" && Library.liked.any { it.id in phone }) || s.key.removePrefix("local:") in filled)
-        }
+        val seen = own.filter { s -> (kind == "all" || kind == kindOf(s)) && (find.isBlank() || s.title.contains(find.trim(), true)) && (!only || onPhone(s, phone, filled)) }
         if (Kept.byName) seen.sortedWith(compareBy(Collator.getInstance()) { it.title }) else seen
     }
     var shown by remember(real) { mutableStateOf(real) }
@@ -163,7 +174,11 @@ fun LibraryPage() {
                     if (!Net.online) Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 8.dp), color = c.soft, lines = 2)
                     Row(Modifier.padding(top = 14.dp, bottom = if (layout == "list") 6.dp else 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         FindField(find, nameOf(Tab.Search), { find = it }, Modifier.weight(1f)) {
-                            Box(Modifier.size(32.dp).tap(say("Kiểu xem", "Library view")) { openView() }, Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
+                            Box(Modifier.size(32.dp).tap(say("Kiểu xem", "Library view")) {
+                                val phone = Library.downloaded.mapTo(HashSet()) { it.id }
+                                val place = Kept.order.withIndex().associate { (i, k) -> k to i }
+                                openView(all.filter { kind == "all" || kind == kindOf(it) }.sortedBy { place[it.key] ?: -1 }) { onPhone(it, phone, filled) }
+                            }, Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
                         }
                         for ((k, sign, name) in listOf(Triple("playlist", Glyphs.playlists, "Playlist"), Triple("album", Glyphs.albums, "Album"), Triple("artist", Glyphs.artists, say("Nghệ sĩ", "Artists")))) {
                             val on = kind == k
@@ -180,7 +195,7 @@ fun LibraryPage() {
             }
             if (find.isBlank() && !only && (kind == "playlist" || kind == "all")) item(NEW, contentType = layout) {
                 Box(Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null)) {
-                    Shelf(Shelved(NEW, NEW, say("Playlist mới", "New playlist"), say("Tạo mới", "Create"), null), layout, w, Modifier.tap(say("Playlist mới", "New playlist"), 0.97f) { openNewPlaylist() })
+                    Shelf(Shelved(NEW, NEW, say("Playlist mới", "New playlist"), say("Tạo mới", "Create"), null), layout, w, Modifier.tap(say("Playlist mới", "New playlist"), 0.97f) { openAddPlaylist() })
                 }
             }
         }
@@ -215,7 +230,7 @@ private fun Profile() {
                 }
             }
         }
-        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }) { Avatar(96.dp, rememberStreak().ring) }
+        Box(Modifier.padding(start = 24.dp, top = 88.dp).size(96.dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }) { Avatar(96.dp, Kept.worn) }
     }
 }
 
@@ -258,24 +273,47 @@ private fun Face(s: Shelved, size: Dp, round: Dp) {
     ) { Icon(Glyphs.plus, if (size > 80.dp) 30.dp else 22.dp, c.text) }
 }
 
-/** Order, layout and "downloaded only"; the page behind changes as they are chosen. */
-private fun openView() = Popup.open {
+private val Ease = androidx.compose.animation.core.CubicBezierEasing(0.22f, 1f, 0.36f, 1f)
+
+/**
+ * Library view (ZYX Lab, src/components/LibraryView.tsx): the order, the layout and "downloaded only", with a small copy of
+ * the library that rearranges as they are chosen.
+ */
+private fun openView(items: List<Shelved>, onPhone: (Shelved) -> Boolean) = Popup.open {
+    PopTitle(say("Xem thư viện", "Library view"))
     val c = LocalColors.current
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp), Arrangement.spacedBy(10.dp)) {
-        Title(say("Kiểu xem", "Library view"))
-        Words(say("Sắp xếp", "Sort"), 14.sp, color = c.soft, weight = FontWeight.SemiBold)
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Choice(say("Thứ tự của bạn", "My order"), !Kept.byName, Modifier.weight(1f)) { Kept.sortByName(false) }
-            Choice("A–Z", Kept.byName, Modifier.weight(1f)) { Kept.sortByName(true) }
+    val list = (if (Kept.onlyDownloaded) items.filter(onPhone) else items).let { if (Kept.byName) it.sortedWith(compareBy(Collator.getInstance()) { s -> s.title }) else it }.take(9)
+    val pool = remember { LinkedHashSet<String>() }.apply { list.forEach { add(it.key) } }.toList()
+    BoxWithConstraints(Modifier.padding(start = 20.dp, end = 20.dp, top = 18.dp).fillMaxWidth().height(264.dp).clipToBounds().clearAndSetSemantics { }) {
+        val way = Kept.layout
+        val w = maxWidth
+        for (s in pool.mapNotNull { k -> items.firstOrNull { it.key == k } }) key(s.key) {
+            val at = list.indexOfFirst { it.key == s.key }
+            val i = at.coerceAtLeast(0)
+            val n = when (way) { "list" -> 1; "covers3" -> 3; else -> 2 }
+            val wide = (w - 10.dp * (n - 1)) / n
+            val covers = way == "covers2" || way == "covers3"
+            val x by animateDpAsState((wide + 10.dp) * (i % n), tween(420, easing = Ease), label = "x")
+            val y by animateDpAsState(when (way) { "list" -> 60.dp * i; "columns" -> 68.dp * (i / 2); else -> (wide + 10.dp) * (i / n) }, tween(420, easing = Ease), label = "y")
+            val seen by animateFloatAsState(if (at < 0) 0f else 1f, tween(200), label = "seen")
+            Row(
+                Modifier.graphicsLayer { translationX = x.toPx(); translationY = y.toPx(); alpha = seen }.width(wide)
+                    .then(if (way == "columns") Modifier.background(c.fill, RoundedCornerShape(18.dp)) else Modifier).padding(if (covers) 0.dp else 6.dp),
+                Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
+            ) {
+                ListCover(s.thumb, s.kind, if (covers) wide else 46.dp, if (covers) 18.dp else 13.dp)
+                if (!covers) Column(Modifier.weight(1f)) {
+                    Words(s.title, 15.sp, weight = FontWeight.SemiBold)
+                    Words(s.sub, 13.sp, Modifier.padding(top = 1.dp), color = c.soft)
+                }
+            }
         }
-        Words(say("Cách hiện", "Layout"), 14.sp, Modifier.padding(top = 6.dp), color = c.soft, weight = FontWeight.SemiBold)
-        for (row in listOf(listOf("covers2" to say("Bìa lớn", "Big covers"), "covers3" to say("Bìa nhỏ", "Small covers")), listOf("columns" to say("Ô", "Tiles"), "list" to say("Danh sách", "List")))) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { for ((id, name) in row) Choice(name, Kept.layout == id, Modifier.weight(1f)) { Kept.chooseLayout(id) } }
-        }
-        Row(Modifier.padding(top = 6.dp).fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            val name = say("Chỉ hiện nhạc đã tải", "Downloaded only")
-            Words(name, 16.sp, Modifier.weight(1f), weight = FontWeight.Medium)
-            Switch(name, Kept.onlyDownloaded) { Kept.showDownloaded(it) }
-        }
+        if (list.isEmpty()) Words(say("Không có kết quả", "No results"), 15.sp, Modifier.align(Alignment.Center), color = c.soft)
+        Spacer(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(64.dp).background(Brush.verticalGradient(listOf(c.sheet.copy(alpha = 0f), c.sheet))))
     }
+    Spacer(Modifier.height(4.dp))
+    PopWords(listOf(false to say("Của tôi", "My order"), true to "A–Z"), Kept.byName) { Kept.sortByName(it) }
+    PopWords(listOf("columns" to say("Ô", "Tiles"), "list" to say("Hàng", "Rows"), "covers2" to say("Bìa to", "Big"), "covers3" to say("Bìa nhỏ", "Small")), Kept.layout) { Kept.chooseLayout(it) }
+    PopSwitch(say("Chỉ hiện bài đã tải", "Downloaded only"), Kept.onlyDownloaded) { Kept.showDownloaded(it) }
+    Spacer(Modifier.height(14.dp))
 }

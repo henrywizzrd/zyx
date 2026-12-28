@@ -37,6 +37,7 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
@@ -185,14 +186,22 @@ fun MissingPage(place: Place, onBack: () -> Unit) {
     }
 }
 
-/** The closest songs; a tap on the cover plays one, "Add" puts it in its place. */
+private fun clock(s: Int) = "%d:%02d".format(s / 60, s % 60)
+
+/**
+ * Finds one missing song (ZYX Lab, src/components/FindSongSheet.tsx): the closest ones first, or the words typed instead. A tap
+ * on a picture plays it right here while the music waits; "Add" puts it in its own place in the playlist.
+ */
 private fun openFind(list: String, lost: Lost) = Popup.open { close ->
     val c = LocalColors.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var text by remember { mutableStateOf("") }
+    var text by remember { mutableStateOf(TextFieldValue((listOf(lost.title) + lost.artists.take(1)).joinToString(" "))) }
     var got by remember { mutableStateOf<List<Song>?>(null) }
     var failed by remember { mutableStateOf(false) }
+    val preview = remember { com.henrywizzrd.zyx.android.play.Preview(context.applicationContext) }
+    DisposableEffect(Unit) { onDispose { preview.stop() } }
+    LaunchedEffect(preview.playing) { while (preview.playing) { preview.tick(); kotlinx.coroutines.delay(300) } }
     fun look(own: String?) {
         got = null
         failed = false
@@ -207,33 +216,42 @@ private fun openFind(list: String, lost: Lost) = Popup.open { close ->
         }
     }
     LaunchedEffect(Unit) { look(null) }
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 14.dp)) {
-        Words(lost.title, 20.sp, weight = FontWeight.ExtraBold, lines = 2)
-        if (lost.artists.isNotEmpty()) Words(lost.artists.joinToString(", "), 14.sp, Modifier.padding(top = 2.dp), color = c.soft)
-        TextBox(text, { text = it }, say("Tìm bằng từ khác", "Try other words"), Modifier.padding(top = 14.dp, bottom = 8.dp), last = true) { if (text.isNotBlank()) look(text) }
-        val songs = got
-        Column(Modifier.heightIn(min = 200.dp)) {
-            when {
-                failed -> Note(say("Chưa tìm được. Kiểm tra mạng rồi thử lại.", "The search did not work. Check your connection and try again.")) { look(text.ifBlank { null }) }
-                songs == null -> Words(say("Đang tìm…", "Searching…"), 15.sp, Modifier.padding(vertical = 20.dp), color = c.soft)
-                songs.isEmpty() -> Words(say("Không có bài nào khớp. Thử gõ cách khác.", "No songs match. Try other words."), 15.sp, Modifier.padding(vertical = 20.dp), color = c.soft, lines = 2)
-                else -> for (s in songs) Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    val on = Now.song?.id == s.id
-                    Box(Modifier.tap(say("Nghe thử ${s.title}", "Play ${s.title}")) { if (on) Now.toggle() else Now.play(listOf(s), 0) }, Alignment.Center) {
-                        Cover(s.thumb, 52.dp, 12.dp)
-                        Box(Modifier.size(28.dp).background(Color(0x99000000), CircleShape), Alignment.Center) { PlayPauseIcon(on && Now.playing, 11.dp, Color.White) }
-                    }
-                    Column(Modifier.weight(1f)) {
-                        Words(s.title, 15.sp, weight = FontWeight.SemiBold)
-                        Words(listOfNotNull(s.artist.ifEmpty { null }, if (s.seconds > 0) "%d:%02d".format(s.seconds / 60, s.seconds % 60) else null).joinToString(" · "), 13.sp, color = c.soft)
-                    }
-                    Box(Modifier.height(38.dp).tap(say("Thêm ${s.title}", "Add ${s.title}")) {
-                        Library.putFound(list, lost, s)
-                        context.toast(say("Đã thêm vào playlist", "Added to the playlist"))
-                        close()
-                    }.background(c.chosen, CircleShape).padding(horizontal = 16.dp), Alignment.Center) { Words(say("Thêm", "Add"), 14.5.sp, weight = FontWeight.Bold) }
+    PopTitle(lost.title, lost.artists.joinToString(", "), 36.dp)
+    Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 8.dp).height(48.dp).background(c.fill, CircleShape).padding(horizontal = 16.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        Icon(Glyphs.find, 18.dp, c.soft)
+        BasicTextField(text, { text = it }, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 16.sp), singleLine = true, cursorBrush = SolidColor(c.accent), keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions(onSearch = { if (text.text.isNotBlank()) look(text.text.trim()) }))
+    }
+    val songs = got
+    Column(Modifier.fillMaxWidth().heightIn(min = 216.dp).padding(horizontal = 20.dp), if (songs.isNullOrEmpty()) Arrangement.Center else Arrangement.Top, Alignment.CenterHorizontally) {
+        when {
+            failed -> Words(say("Chưa tìm được. Kiểm tra mạng rồi thử lại.", "The search did not work. Check your connection and try again."), 15.sp, color = c.soft, lines = 3, align = TextAlign.Center)
+            songs == null -> Waiting(24.dp, c.soft)
+            songs.isEmpty() -> Words(say("Không có bài nào khớp. Thử gõ cách khác.", "No songs match. Try other words."), 15.sp, color = c.soft, lines = 3, align = TextAlign.Center)
+            else -> for (s in songs) Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                val mine = preview.id == s.id
+                Box(Modifier.size(58.dp).tap(if (mine && preview.playing) say("Dừng ${s.title}", "Pause ${s.title}") else say("Nghe thử ${s.title}", "Play ${s.title}")) { scope.launch { preview.hear(s.id) } }, Alignment.Center) {
+                    Cover(s.thumb, 58.dp, 12.dp)
+                    Spacer(Modifier.fillMaxSize().background(Color(0x57000000), RoundedCornerShape(12.dp)))
+                    if (mine && preview.loading) Waiting(22.dp, Color.White) else PlayPauseIcon(mine && preview.playing, 19.dp, Color.White)
                 }
+                Column(Modifier.weight(1f)) {
+                    Words(s.title, 16.sp, weight = FontWeight.Medium)
+                    val at = clock((preview.atMs / 1000).toInt())
+                    Words(
+                        when {
+                            preview.bad == s.id -> say("Bài này không phát được", "This one does not play")
+                            mine && !preview.loading -> if (s.seconds > 0) say("$at / ${clock(s.seconds)}", "$at of ${clock(s.seconds)}") else at
+                            else -> listOfNotNull(s.artist.ifEmpty { null }, if (s.seconds > 0) clock(s.seconds) else null).joinToString(", ")
+                        }, 14.sp, Modifier.padding(top = 1.dp), color = if (preview.bad == s.id) c.danger else c.soft,
+                    )
+                }
+                Box(Modifier.height(44.dp).tap(say("Thêm ${s.title}", "Add ${s.title}")) {
+                    Library.putFound(list, lost, s)
+                    context.toast(say("Đã thêm vào playlist", "Added to the playlist"))
+                    close()
+                }.background(c.fill, CircleShape).padding(horizontal = 16.dp), Alignment.Center) { Words(say("Thêm", "Add"), 15.sp, weight = FontWeight.SemiBold) }
             }
         }
     }
+    PopButtons(Btn(say("Bỏ bài này", "Leave it out")) { Library.leaveOut(list, lost); close() }, null, top = 14.dp)
 }

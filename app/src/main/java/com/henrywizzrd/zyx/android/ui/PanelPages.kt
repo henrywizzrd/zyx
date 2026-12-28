@@ -31,6 +31,8 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -144,7 +146,7 @@ fun openMyCode() = Popup.open { close ->
     val me = Account.me ?: return@open
     val code = "zyx/${me.username}"
     var copied by remember { mutableStateOf(false) }
-    var entry by remember { mutableStateOf("") }
+    var entry by remember { mutableStateOf(TextFieldValue()) }
     var busy by remember { mutableStateOf(false) }
     var note by remember { mutableStateOf<String?>(null) }
     var found by remember { mutableStateOf<Author?>(null) }
@@ -165,49 +167,40 @@ fun openMyCode() = Popup.open { close ->
             busy = false
         }
     }
-    Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(top = 14.dp, bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        val f = found
-        if (f == null) {
-            Box(Modifier.background(Color.White, RoundedCornerShape(34.dp)).then(if (c.dark) Modifier else Modifier.background(c.sunk, RoundedCornerShape(34.dp)).padding(1.dp).background(Color.White, RoundedCornerShape(33.dp))).padding(24.dp)) { Code("zyx://u/${me.id}", 196.dp) }
-            Column(Modifier.padding(top = 18.dp).tap(code, 0.98f) {
+    val f = found
+    if (f == null) {
+        Column(Modifier.fillMaxWidth().padding(top = 42.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Box(Modifier.background(if (c.dark) Color.White else c.fill, RoundedCornerShape(34.dp)).padding(1.dp).background(Color.White, RoundedCornerShape(33.dp)).padding(24.dp)) { Code("zyx://u/${me.id}", 196.dp) }
+            Box(Modifier.tap(say("Mã của bạn: $code. Chạm vào mã để chép", "Your code: $code. Tap the code to copy it"), 0.98f) {
                 (context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText("ZYX", code))
+                note = null
                 copied = true
-            }, horizontalAlignment = Alignment.CenterHorizontally) {
-                Words(code, 20.sp, weight = FontWeight.SemiBold)
-                Words(note ?: if (copied) say("Đã chép mã", "Code copied") else say("Bạn bè quét mã này, hoặc nhập mã bên dưới, để kết bạn", "A friend scans this, or enters the code below, to add you"), 14.sp, Modifier.padding(top = 4.dp), color = c.soft, lines = 2, align = TextAlign.Center)
-            }
-            Row(Modifier.padding(top = 16.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                TextBox(entry, { entry = it.take(60) }, say("Nhập mã của bạn bè", "Enter a friend's code"), Modifier.weight(1f), last = true) {}
-                Box(Modifier.size(76.dp, 54.dp).tap(null, enabled = entry.isNotBlank()) {
-                    work {
-                        val who = Feed.byCode(entry)
-                        if (who == null) note = say("Không có ai dùng mã này.", "Nobody uses this code.") else { found = who; added = who.id == me.id }
-                    }
-                }.background(if (entry.isNotBlank()) c.accent else c.chosen, RoundedCornerShape(17.dp)), Alignment.Center) { if (busy) Waiting(18.dp, c.onAccent) else Words(say("Tìm", "Find"), 15.sp, color = if (entry.isNotBlank()) c.onAccent else c.soft, weight = FontWeight.SemiBold) }
-            }
-            Big(say("Chia sẻ", "Share"), Modifier.padding(top = 12.dp), glyph = Glyphs.share) { context.shareText(say("Nghe nhạc cùng mình trên ZYX. Mã của mình: $code", "Listen with me on ZYX. My code: $code")); close() }
-        } else {
-            Portrait(f, 112.dp)
-            Words(if (f.tag.isNotEmpty()) "${f.name} #${f.tag}" else f.name, 20.sp, Modifier.padding(top = 16.dp), weight = FontWeight.SemiBold, align = TextAlign.Center)
-            val word = note ?: if (added && f.id != me.id) say("Đã theo dõi. Khi họ theo dõi lại, hai bạn là bạn bè.", "Following. When they follow you back, you are friends.") else null
-            if (word != null) Words(word, 14.sp, Modifier.padding(top = 4.dp), color = c.soft, lines = 2, align = TextAlign.Center)
-            if (!added) Big(say("Kết bạn", "Add friend"), Modifier.padding(top = 18.dp), busy = busy) { work { Feed.follow(f.id); added = true } }
-            Big(say("Quay lại", "Back"), Modifier.padding(top = 10.dp), filled = false) { found = null; entry = ""; note = null }
+            }) { PopTitle(code, note ?: if (copied) say("Đã chép mã", "Code copied") else say("Bạn bè quét mã này, hoặc nhập mã bên dưới, để kết bạn", "A friend scans this, or enters the code below, to add you"), 18.dp) }
         }
+        val find = {
+            work {
+                val who = Feed.byCode(entry.text)
+                if (who == null) note = say("Không có ai dùng mã này.", "Nobody uses this code.") else { found = who; added = who.id == me.id }
+            }
+        }
+        PopField(entry, { if (it.text.length <= 60) entry = it; note = null }, say("Nhập mã của bạn bè", "Enter a friend's code"), Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 14.dp), say("Nhập mã của bạn bè", "Enter a friend's code"), ImeAction.Search) { if (entry.text.isNotBlank()) find() }
+        // once a code is typed, the button looks it up
+        PopButtons(null, if (entry.text.isNotBlank()) Btn(say("Tìm", "Find"), busy = busy) { find() } else Btn(say("Chia sẻ", "Share")) { close.then { context.shareText(say("Nghe nhạc cùng mình trên ZYX. Mã của mình: $code", "Listen with me on ZYX. My code: $code")) } })
+    } else {
+        Column(Modifier.fillMaxWidth().padding(top = 44.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            PopFace(f.avatar, f.name, Color(f.color), 112.dp)
+            PopTitle(if (f.tag.isNotEmpty()) "${f.name} #${f.tag}" else f.name, note ?: if (added && f.id != me.id) say("Đã theo dõi. Khi họ theo dõi lại, hai bạn là bạn bè.", "Following. When they follow you back, you are friends.") else null, 16.dp)
+        }
+        PopButtons(Btn(say("Quay lại", "Back")) { found = null; entry = TextFieldValue(); note = null }, if (added) Btn(say("Xong", "Done")) { close() } else Btn(say("Kết bạn", "Add friend"), busy = busy) { work { Feed.follow(f.id); added = true } }, top = 24.dp)
     }
 }
 
 /** Where ZYX can be supported (ZYX Lab, src/screens/SupportScreen.tsx); both open in the browser. */
 fun openSupport() = Popup.open { close ->
     val context = LocalContext.current
-    Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
-        Title(say("Ủng hộ ZYX", "Support ZYX"))
-        Words(say("Tiền ủng hộ dùng để trả máy chủ. ZYX luôn miễn phí.", "Donations pay for the server. ZYX stays free."), 15.sp, Modifier.fillMaxWidth().padding(horizontal = 14.dp), color = LocalColors.current.soft, lines = 3, align = TextAlign.Center)
-        for ((name, url) in listOf("Ko-fi" to "https://ko-fi.com/henrywizzrd", "PayPal" to "https://paypal.me/Tysonneee")) Big(name, Modifier.padding(top = 12.dp), filled = name == "Ko-fi") {
-            runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }.onFailure { context.toast(url) }
-            close()
-        }
-    }
+    fun go(url: String) = close.then { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }.onFailure { context.toast(url) } }
+    PopTitle(say("Ủng hộ ZYX", "Support ZYX"), say("Tiền ủng hộ dùng để trả máy chủ. ZYX luôn miễn phí.", "Donations pay for the server. ZYX stays free."), 36.dp)
+    PopButtons(Btn("PayPal") { go("https://paypal.me/Tysonneee") }, Btn("Ko-fi") { go("https://ko-fi.com/henrywizzrd") }, top = 24.dp)
 }
 
 private fun partName(id: String) = when (id) {

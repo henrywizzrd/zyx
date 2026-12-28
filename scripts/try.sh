@@ -51,12 +51,12 @@ back; swipe 30 80; on "Create a ZYX account"; shot create; back; back; shot afte
 on Account; on "0-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; back
 on Search; on "What do you want to listen to?"; adb shell input text "coldplay"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85; swipe 30 85
 on Artists; sleep 8; shot artists; at 40 36; sleep 1; sleep 10; shot artist; on Follow; swipe 75 30; swipe 75 30; shot artist2; back
-link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on "Keep in Library"; shot playlist_yt; on Play; sleep 4; back
+link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on More; shot playlist_menu; on "Add to Your Library"; shot playlist_yt; on Play; sleep 4; back
 swipe 30 85; on Home; adb shell am start -n $PKG/.MainActivity -a android.intent.action.VIEW -d "zyx-android://try-library" > /dev/null; sleep 6; on Library; shot library; on "From the account" last; shot restored; back; on Home; sleep 6; shot home_after; swipe 75 30; shot home2; swipe 75 30; shot home3
 swipe 30 85; on Search; on Clear; on "For you"; sleep 14; shot for_you; swipe 30 85; on Account; shot account2; back
-on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back
+on "More about this song"; shot menu; on "Add to playlist"; shot add_to; on "New playlist"; shot input; back
 adb shell cmd uimode night yes; sleep 5; on Home; sleep 5; shot home_dark; swipe 75 30; shot home_dark2; swipe 75 30; shot home_dark3; swipe 30 85; swipe 30 85; swipe 30 85
-on Library; shot library_dark; on Artists; shot library_artists; on Live; shot live; on Home; on Account; on Settings; shot settings; swipe 75 30; shot settings2; back; on Account; shot account_dark; on "Edit Home"; shot home_edit; back; on Feed; sleep 5; shot feed_dark; on Song
+on Library; shot library_dark; on "Library view"; shot view_dark; on Rows; shot view_rows; on Big; back; on "New playlist" last; shot add_list; back; on "Liked Songs"; on More; shot list_menu; back; back; on Artists; shot library_artists; on Live; shot live; on Home; on Account; on Settings; shot settings; swipe 75 30; shot settings2; back; on Account; shot account_dark; on "Edit Home"; shot home_edit; back; on Feed; sleep 5; shot feed_dark; on Song
 on "Open the player"; sleep 8; shot player; on Lyrics; shot player_words; on "Back to the cover"; on Next; sleep 6; shot player_next; on Queue; shot queue; back; back
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E

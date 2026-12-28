@@ -30,6 +30,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
+import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.log.Stutter
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
@@ -44,6 +45,11 @@ data class Place(val kind: String, val id: String = kind) {
     var title = ""; private set
     var thumb: String? = null; private set
     var color = 0xFF5B3CC4; private set
+
+    /** The song a new post starts with. */
+    var song: Song? = null; private set
+
+    fun with(song: Song): Place = apply { this.song = song }
 
     fun named(title: String, thumb: String?, color: Long = 0xFF5B3CC4): Place = apply {
         this.title = title
@@ -96,7 +102,7 @@ private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
     "news" -> NewsPage(leave)
     "home" -> HomeEditPage(leave)
     "collection" -> CollectionPage(leave)
-    "compose" -> ComposePage(leave)
+    "compose" -> ComposePage(place.song, leave)
     "missing" -> MissingPage(place, leave)
     "signin" -> SignInPage(leave)
     else -> ListPage(place, leave)
@@ -126,7 +132,7 @@ private fun Slid(place: Place, top: Boolean) {
         }
     }
     // the player and popups lie over a page and close first
-    PredictiveBackHandler(top && !Sheet.up && Popup.body == null && !Drawer.up) { moves ->
+    PredictiveBackHandler(top && !Sheet.up && !Popup.up && !Drawer.up) { moves ->
         try {
             Pages.still = false
             moves.collect { x.snapTo(it.progress * 0.25f) }

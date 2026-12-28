@@ -45,6 +45,12 @@ object Kept {
     var home by mutableStateOf(HOME); private set
     var away by mutableStateOf<Set<String>>(emptySet()); private set
 
+    /** Days kept with the weekly streak keeper, the ring on the picture, and what the streak card has said already. */
+    var frozen by mutableStateOf<List<String>>(emptyList()); private set
+    var worn by mutableStateOf<String?>(null); private set
+    var ringSeen: String? = null; private set
+    var streakShown = ""; private set
+
     /** Posts of followed people that were looked at. */
     var seen by mutableStateOf<Set<String>>(emptySet()); private set
 
@@ -53,6 +59,7 @@ object Kept {
 
     /** Where the listener is, as "VN": the charts and playlists follow it. Empty: as the phone says. */
     private var picked by mutableStateOf("")
+    val countryPicked: Boolean get() = picked.isNotEmpty()
     val country: String get() = picked.ifEmpty { Locale.getDefault().country.takeIf { it.length == 2 } ?: "VN" }
 
     fun open(context: Context) {
@@ -65,6 +72,10 @@ object Kept {
         paused = store.getBoolean("paused", false)
         seen = words(store.getString("seen", null)).toSet()
         shade = store.getString("shade", null).orEmpty()
+        frozen = words(store.getString("frozen", null))
+        worn = store.getString("worn", null)
+        ringSeen = store.getString("ringSeen", null)
+        streakShown = store.getString("streakShown", null).orEmpty()
         home = words(store.getString("home", null)).filter { it in HOME }.let { it + (HOME - it.toSet()) }
         away = words(store.getString("away", null)).toSet()
         layout = store.getString("layout", null) ?: "covers2"
@@ -90,6 +101,26 @@ object Kept {
         val all = (posts + seen).distinct().take(400)
         seen = all.toSet()
         store.edit().putString("seen", JSONArray(all).toString()).apply()
+    }
+
+    fun freeze(day: String) {
+        frozen = (frozen + day).distinct().takeLast(30)
+        store.edit().putString("frozen", JSONArray(frozen).toString()).apply()
+    }
+
+    fun wear(ring: String) {
+        worn = ring
+        store.edit().putString("worn", ring).apply()
+    }
+
+    fun sawRing(ring: String) {
+        ringSeen = ring
+        store.edit().putString("ringSeen", ring).apply()
+    }
+
+    fun showedStreak(what: String) {
+        streakShown = what
+        store.edit().putString("streakShown", what).apply()
     }
 
     fun shadeIn(id: String) {

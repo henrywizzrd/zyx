@@ -14,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -36,6 +37,11 @@ object Tabs {
         DockState.small = false
         at = to
     }
+}
+
+/** How often the app came to the front since it started. */
+object Front {
+    var times by mutableIntStateOf(0)
 }
 
 /** The open page, for the frame counter. */
@@ -62,7 +68,7 @@ fun Main() {
         delay(8000)
         while (true) {
             Update.look()
-            if (Update.fresh != null && Update.fetch(context) && Popup.body == null && !Kept.leaveAsked && !Update.allowed(context)) {
+            if (Update.fresh != null && Update.fetch(context) && !Popup.up && !Kept.leaveAsked && !Update.allowed(context)) {
                 Kept.askedLeave()
                 openConfirm(
                     say("Tự cập nhật ZYX?", "Let ZYX renew itself?"),
@@ -73,6 +79,7 @@ fun Main() {
             delay(31 * 60_000L)
         }
     }
+    StreakWatch(Front.times)
     LaunchedEffect(Account.me) { Feed.countNews() }
     LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
     // Google came back while the sign-in page was gone (the system had ended the app meanwhile)
