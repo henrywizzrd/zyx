@@ -7,7 +7,7 @@ import { sha512 } from '@noble/hashes/sha512';
 import { hmac } from '@noble/hashes/hmac';
 import { bytesToHex, utf8ToBytes } from '@noble/hashes/utils';
 import { log } from '../data/applog';
-import type { LyricLine } from './lyrics';
+import type { LyricLine } from './lyricTime';
 
 const URL = 'https://zingmp3.vn';
 const VERSION = '1.6.34';
@@ -85,9 +85,14 @@ export async function zingLyrics(title: string, artist: string, duration: number
         .map((x) => {
           const w: any[] = Array.isArray(x?.words) ? x.words : [];
           if (!w.length) return null;
-          return { t: Number(w[0].startTime) / 1000, text: w.map((y) => String(y.data ?? '')).join(' ').replace(/\s+/g, ' ').trim() };
+          // every word with its own start (28/12): a word that is empty or without a time spoils the row, then only the line counts
+          const starts = w.filter((y) => String(y.data ?? '').trim()).map((y) => Number(y.startTime) / 1000);
+          const text = w.map((y) => String(y.data ?? '')).join(' ').replace(/\s+/g, ' ').trim();
+          const end = Number(w[w.length - 1].endTime) / 1000;
+          const real = starts.length === text.split(' ').length && starts.every((v, k) => Number.isFinite(v) && (k === 0 || v >= starts[k - 1]));
+          return { t: Number(w[0].startTime) / 1000, text, ...(real ? { w: starts, real, ...(end > starts[starts.length - 1] ? { end } : {}) } : {}) };
         })
-        .filter((x): x is { t: number; text: string } => !!x && Number.isFinite(x.t));
+        .filter((x): x is NonNullable<typeof x> => !!x && Number.isFinite(x.t));
       if (lines.length) {
         log('music', `lời Zing: có lời chạy theo câu (${lines.length} câu) cho "${title}"`);
         return { synced: true, lines: lines.sort((a, b) => (a.t ?? 0) - (b.t ?? 0)) };

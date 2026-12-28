@@ -26,6 +26,8 @@ import { playerProgress } from './PlayerTransition';
 const ORIENTATIONS = ['portrait', 'landscape-left', 'landscape-right'] as const;
 import { openComposer } from './PostComposer';
 import { Tap } from './Tap';
+import { openLyricTool } from './lyrics/host';
+import { useLyricEdit } from '../data/lyricEdits';
 
 // Bảng thao tác của app (thay cho action sheet / hộp thoại của iOS):
 //  - nút ... của bài hát: chia sẻ, thêm vào Thư viện, thêm vào playlist, phát tiếp, thêm vào hàng chờ, tải về, xem nghệ sĩ
@@ -100,7 +102,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
   // Màn hình ngang: bảng hẹp lại (nằm giữa, không phủ hết bề ngang) và phần nội dung cuộn được trong chiều cao còn lại
   const landscape = winW > winH;
   const sheetMax = winH - insets.top - Math.max(8, insets.bottom - 26) - 12;
-  const { liked, toggleLike, playNext, addToQueue } = usePlayerPick('liked', 'toggleLike', 'playNext', 'addToQueue');
+  const { liked, toggleLike, playNext, addToQueue, track: playing } = usePlayerPick('liked', 'toggleLike', 'playNext', 'addToQueue', 'track');
   const { push } = useNav();
   const dlState = useDownloads();
   useDbVersion(); // playlist đổi thì vẽ lại (dấu tích, số bài)
@@ -119,6 +121,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
   const [shown, setShown] = useState(false); // đang mở (khác với content: content còn giữ trong lúc trượt xuống)
   const [did, setDid] = useState<{ next?: boolean; queue?: boolean }>({}); // song menu: what was tapped while it is open
   const [busyArtist, setBusyArtist] = useState(false);
+  const lyricEdit = useLyricEdit(playing.id);
   const cardH = useSharedValue(600);
   const y = useSharedValue(2000);
 
@@ -223,6 +226,13 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
         keepOpen: true,
         run: () => setContent({ kind: 'playlists', track }),
       },
+      // the lyric tools need the song to be heard, so they are offered on the song that is on (28/12)
+      ...(track.id === playing.id && track.id !== 'none'
+        ? ([
+            { label: t('lyricTool.edit'), icon: 'text-outline', value: lyricEdit?.lines ? t('lyricTool.mine') : undefined, run: () => afterWindow('ActionSheet', () => openLyricTool({ kind: 'edit', track, dark })) },
+            { label: t('lyricTool.time'), icon: 'timer-outline', value: lyricEdit?.off ? `${lyricEdit.off > 0 ? '+' : '−'}${Math.abs(lyricEdit.off).toFixed(1)} ${t('lyricTool.sec')}` : undefined, run: () => afterWindow('ActionSheet', () => openLyricTool({ kind: 'time', track, dark })) },
+          ] as SheetAction[])
+        : []),
       {
         label: t('sheet.goArtist'),
         icon: 'person-outline',

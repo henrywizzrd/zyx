@@ -33,6 +33,7 @@ import { Paper } from '../components/paper/Sheets';
 import { getLiveRate, useFxMode, useFxSpeed, useReverb } from '../player/fxEngine';
 import { playClock, usePlayerPick, useProgress } from '../player/PlayerProvider';
 import { useLyrics, type Lyrics } from '../music/lyrics';
+import { leadOf, sungAt } from '../music/lyricTime';
 import { audio, musicSupported } from '../music/lazy';
 import { PAPER, type PaperScene } from '../theme/skin';
 import { PAPER_FONT, useFontsReady } from '../theme/fonts';
@@ -248,28 +249,21 @@ function Volume({ s, P }: { s: number; P: Ink }) {
 
 // ---- lyrics
 const songNow = () => (playClock.at ? playClock.t + (playClock.playing ? ((Date.now() - playClock.at) / 1000) * getLiveRate() : 0) : 0);
-// the line being sung, and how much of it (in words). A line has only its start, so its words are spread over most of it
+// the line being sung, and how many of its words (music/lyricTime.ts)
 function useSung(lyrics: Lyrics | null, on: boolean) {
   const lines = useMemo(() => (lyrics?.synced ? lyrics.lines.filter((l) => l.t !== null && l.text.trim()) : []), [lyrics]);
   const [at, setAt] = useState({ i: -1, n: 0 });
   useEffect(() => {
     if (!on || !lines.length) return;
+    const lead = leadOf(lyrics);
     const tick = () => {
-      const now = songNow() + 0.2;
-      let i = -1;
-      while (i + 1 < lines.length && (lines[i + 1].t as number) <= now) i++;
-      let n = 0;
-      if (i >= 0) {
-        const words = lines[i].text.split(/\s+/).length;
-        const len = Math.min(words * 0.55 + 0.8, ((lines[i + 1]?.t as number | undefined) ?? now + 5) - (lines[i].t as number));
-        n = Math.min(words, Math.ceil(((now - (lines[i].t as number)) / Math.max(0.4, len * 0.82)) * words));
-      }
+      const { i, n } = sungAt(lines, songNow() + lead, lyrics?.mode);
       setAt((a) => (a.i === i && a.n === n ? a : { i, n }));
     };
     tick();
-    const id = setInterval(tick, 110);
+    const id = setInterval(tick, 80);
     return () => clearInterval(id);
-  }, [lines, on]);
+  }, [lines, lyrics, on]);
   return { lines, i: Math.min(at.i, lines.length - 1), n: at.n };
 }
 

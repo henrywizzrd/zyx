@@ -2,7 +2,7 @@ import { SnowLayer } from './kit/ToonSnow';
 // Home's Live / Song / Feed switch as a small dock (Tyson 06/12).
 //  - The chosen tab shows icon + label on a light pill (like the main dock's selected tab, no colour); the others are icons.
 //  - Drag across it to switch, like the dock.
-//  - It is ONE floating bar: it sits under the greeting and, once scrolled up to the top of the screen, stays there.
+//  - It is ONE floating bar, always at the top of the screen; the page moves under it in both directions.
 //    Scrolling down shrinks it to a pill with only the chosen tab; scrolling up (or tapping the pill) opens it again.
 //    Being a single bar, there is never a second copy of it on screen (the old sticky pill + header tiles could overlap).
 import React, { useEffect, useRef, useState } from 'react';
@@ -111,7 +111,7 @@ export function HomeSwitcher({
   const barStyle = useAnimatedStyle(() => {
     const full = w0.value + w1.value + PAD * 2;
     const small = selWidth.value + PAD * 2;
-    const top = floating && y && anchor ? Math.max(stickTop, anchor.value - y.value) : 0;
+    const top = floating ? stickTop : 0; // 28/12 (Tyson): it stays at the top, also while the page is pulled down past its start
     const width = full + (small - full) * c.value;
     if (!slot) return { width, transform: [{ translateY: top }] };
     // no scale any more (the glass fill did not follow a scaled bar, 07/12 screenshot): open = centred between Donate

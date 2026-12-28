@@ -1,4 +1,5 @@
 import React, { createContext, startTransition, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { useLyricToolOpen } from './lyrics/host';
 import { mono } from '../theme/skin';
 import { Platform, StyleSheet, View } from 'react-native';
 import { Image } from './kit/Img';
@@ -517,8 +518,10 @@ export function PlayerTransition({ open, onClose, onClosed, onOpened, onReopen, 
     }, 1500);
     return () => clearTimeout(id);
   }, [pre]);
+  const covered = useLyricToolOpen(); // a lyric tool stands in front (components/lyrics/host.tsx): the player rests
   const ready = mounted || warm;
-  const ctx = useMemo<Ctx>(() => ({ reportCover, closeCfg, moving, active: ready }), [reportCover, closeCfg, moving, ready]);
+  const awake = ready && !covered;
+  const ctx = useMemo<Ctx>(() => ({ reportCover, closeCfg, moving, active: awake }), [reportCover, closeCfg, moving, awake]);
   if (!everRef.current) return null;
 
   return (
@@ -528,7 +531,7 @@ export function PlayerTransition({ open, onClose, onClosed, onOpened, onReopen, 
       <Animated.View pointerEvents={open ? 'auto' : 'none'} style={[styles.frame, win]}>
         <Animated.View style={[styles.innerFrame, inner]}>
           <HeavyContext.Provider value={heavy}>
-          <ActiveContext.Provider value={ready}>
+          <ActiveContext.Provider value={awake}>
           <TransitionContext.Provider value={ctx}>
             <Animated.View style={[{ width: '100%', height: '100%' }, screen]} shouldRasterizeIOS={moving && !fire} renderToHardwareTextureAndroid={moving && !fire}>
               {/* kính trong player (ô lời, nút...) dùng kính tự vẽ — xem GlassInside trong Glass.tsx */}

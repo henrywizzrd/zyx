@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Animated, Easing, Platform, Pressable, ScrollView, ScrollViewInstance, StyleSheet, View, AppState } from 'react-native';
+import { ActivityIndicator, Animated, Easing, Platform, Pressable, ScrollView, ScrollViewInstance, StyleSheet, Text as RNText, View, AppState } from 'react-native';
 import { KText, Text } from './T';
 import type { Lyrics } from '../music/lyrics';
+import { leadOf, wordsIn } from '../music/lyricTime';
 import { musicSupported } from '../music/lazy';
 import { getLiveRate } from '../player/fxEngine';
 import { usePlayerPick, playClock } from '../player/PlayerProvider';
@@ -60,7 +61,9 @@ const useInk = () => React.useContext(InkCtx);
 // Pop player: the line being sung gets a highlighter-pen background in this colour
 const MarkCtx = React.createContext<string | null>(null);
 
-const LyricLine = React.memo(function LyricLine({ text, state, near, onWidth }: { text: string; state: LineState; near: boolean; onWidth?: (w: number) => void }) {
+// sung: word by word (chosen for this song, 28/12): how many words of the line being sung have begun. No glow then, so a new
+// word costs one plain text
+const LyricLine = React.memo(function LyricLine({ text, state, near, sung, onWidth }: { text: string; state: LineState; near: boolean; sung?: number; onWidth?: (w: number) => void }) {
   const lit = state === 'active' || state === 'plain';
   const a = useRef(new Animated.Value(lit ? 1 : 0)).current;
   const d = useRef(new Animated.Value(DIM[state])).current;
@@ -75,7 +78,9 @@ const LyricLine = React.memo(function LyricLine({ text, state, near, onWidth }: 
   }, [state]); // eslint-disable-line react-hooks/exhaustive-deps
   const ink = useInk();
   const base = ink ? { color: inkA(ink, state === 'browse' ? 0.5 : 0.3) } : state === 'browse' ? styles.browse : styles.dim;
-  const on = ink ? { color: ink } : styles.active;
+  const byWord = sung != null && state === 'active';
+  const on = ink ? { color: ink } : byWord ? styles.plain : styles.active;
+  const ws = byWord ? wordsIn(text) : [];
   const k = React.useContext(ScaleCtx);
   const size = k === 1 ? null : { fontSize: Math.round(30 * k), lineHeight: Math.round(38 * k) };
   return (
@@ -89,7 +94,8 @@ const LyricLine = React.memo(function LyricLine({ text, state, near, onWidth }: 
       </KText>
       {(near || lit) && (
         <KText style={[styles.line, size, on, { position: 'absolute', left: 0, right: 0, top: 0, opacity: a }]}>
-          {text}
+          {byWord ? ws.slice(0, sung).join(' ') : text}
+          {byWord && sung < ws.length ? <RNText style={{ color: inkA(ink ?? '#FFFFFF', 0.36) }}>{`${sung ? ' ' : ''}${ws.slice(sung).join(' ')}`}</RNText> : null}
         </KText>
       )}
     </View>
@@ -129,14 +135,14 @@ function PopMarker({ color, y, h, w }: { color: string; y: number; h: number; w:
 }
 
 // Một dòng hiển thị: câu hát, hoặc đoạn chỉ có nhạc (hiện nốt nhạc)
-type Row = { t: number | null; text: string; music?: boolean };
+type Row = { t: number | null; text: string; music?: boolean; w?: number[] };
 
 // Ước lượng một câu hát kéo dài bao lâu (lời LRC chỉ có giờ bắt đầu, không có giờ kết thúc)
 const singFor = (text: string) => Math.min(6, Math.max(3, text.length * 0.18));
 
 function buildRows(lyrics: Lyrics, duration: number): Row[] {
   if (!lyrics.synced) return lyrics.lines.map((l) => ({ t: null, text: l.text }));
-  const src = lyrics.lines.filter((l) => l.t != null) as { t: number; text: string }[];
+  const src = lyrics.lines.filter((l) => l.t != null) as { t: number; text: string; w?: number[]; end?: number; real?: boolean }[];
   const rows: Row[] = [];
   if (src.length && src[0].t >= INTRO_MIN) rows.push({ t: 0, text: '', music: true });
   for (let i = 0; i < src.length; i++) {
@@ -146,21 +152,21 @@ function buildRows(lyrics: Lyrics, duration: number): Row[] {
       if (!rows.length || !rows[rows.length - 1].music) rows.push({ t: l.t, text: '', music: true });
       continue;
     }
-    rows.push({ t: l.t, text: l.text });
+    rows.push({ t: l.t, text: l.text, w: l.w });
     // Khoảng trống dài giữa hai câu mà file không đánh dấu: tự chèn đoạn chỉ có nhạc sau khi câu này hát xong
     const nextT = i + 1 < src.length ? src[i + 1].t : duration > 0 ? duration : null;
     if (nextT != null && src[i + 1]?.text !== '' && nextT - l.t >= GAP_MIN) {
-      const at = l.t + singFor(l.text);
+      const at = l.real && l.end ? l.end + 0.4 : l.t + singFor(l.text);
       if (nextT - at >= GAP_MIN / 2) rows.push({ t: at, text: '', music: true });
     }
   }
   return rows;
 }
 
-function currentIndex(rows: Row[], time: number) {
+function currentIndex(rows: Row[], time: number, lead = LEAD) {
   let cur = -1;
   for (let i = 0; i < rows.length; i++) {
-    if ((rows[i].t ?? Infinity) <= time + LEAD) cur = i;
+    if ((rows[i].t ?? Infinity) <= time + lead) cur = i;
     else break;
   }
   return cur;
@@ -252,7 +258,7 @@ function LyricsViewInner({
   const activeRef = useRef(active);
   activeRef.current = active;
   const t = useT();
-  // Không còn chỉnh lệch tay: lời được chọn theo đúng videoId / độ dài thật nên khớp sẵn
+  // The shift a user chose is already in the lines' times (music/lyricTime.ts applyEdit)
   const offset = 0;
   const scroll = useRef<ScrollViewInstance>(null);
   const ys = useRef<number[]>([]);
@@ -299,7 +305,10 @@ function LyricsViewInner({
     return progressRef.current;
   };
   const synced = !!lyrics?.synced;
-  const [cur, setCur] = useState(() => (synced ? currentIndex(rows, readTime() + offset) : -1));
+  const lead = useMemo(() => leadOf(lyrics), [lyrics]);
+  const byWord = synced && lyrics?.mode === 'word';
+  const [sung, setSung] = useState(0);
+  const [cur, setCur] = useState(() => (synced ? currentIndex(rows, readTime() + offset, lead) : -1));
   const curRef = useRef(cur);
   curRef.current = cur;
   useEffect(() => {
@@ -310,13 +319,15 @@ function LyricsViewInner({
     const tick = () => {
       if (AppState.currentState !== 'active') return; // ở nền / tắt màn hình: không đọc thời gian, không vẽ lại lời
       if (!activeRef.current) return; // player đang đóng (ẩn): không cần theo lời
-      const i = currentIndex(rows, readTime() + offsetRef.current);
+      const now = readTime() + offsetRef.current;
+      const i = currentIndex(rows, now, lead);
       setCur((c) => (c === i ? c : i));
+      if (byWord) setSung(rows[i]?.w?.filter((x) => x <= now + lead).length ?? 0);
     };
     tick();
     const id = setInterval(tick, TICK_MS);
     return () => clearInterval(id);
-  }, [rows, synced]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [rows, synced, lead, byWord]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const scrollToLine = (i: number, animated: boolean) => {
     const y = ys.current[i];
@@ -514,15 +525,16 @@ function LyricsViewInner({
                       })
                     : undefined
                 }
+                sung={byWord && active ? sung : undefined}
                 near={!synced || Math.abs(i - cur) <= 2} state={!synced ? 'plain' : active ? 'active' : browsing ? 'browse' : stateFor(Math.abs(i - cur))} />
             </Pressable>
           );
         })}
         </View>
         {/* Lời lấy từ đâu (YouTube Music / LyricFind, SimpMusic, LRCLIB) */}
-        {!!lyrics.source && (
+        {(lyrics.mine || !!lyrics.source) && (
           <Text style={{ color: ink ? inkA(ink, 0.45) : 'rgba(255,255,255,0.45)', fontSize: 12, marginTop: 24 }}>
-            {/^(source|nguồn)/i.test(lyrics.source) ? lyrics.source : t('lyrics.source', { src: lyrics.source })}
+            {lyrics.mine || !lyrics.source ? t('lyrics.mine') : /^(source|nguồn)/i.test(lyrics.source) ? lyrics.source : t('lyrics.source', { src: lyrics.source })}
           </Text>
         )}
       </ScrollView>

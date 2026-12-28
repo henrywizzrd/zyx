@@ -42,6 +42,7 @@ import { useStreak } from '../data/streak';
 import { useFrame } from '../data/frames';
 import { CAPACITY, useCollection } from '../data/collection';
 import { getPlayHistory, getPlaylists } from '../data/db';
+import { toolShift } from './lyrics/host';
 import { HistoryVisual, HomeVisual, ImportVisual, PlacesVisual, ThemeVisual, type VisualLook } from './drawer/visuals';
 
 // open from anywhere (the avatar in TopCluster)
@@ -76,6 +77,7 @@ function Sweep({ width }: { width: number }) {
 // pages, dock, mini player) is pushed to the left by the panel's width and keeps a strip on screen with its two right
 // corners rounded; the panel follows its edge. drawerShift = how far the app is pushed, in points (UI thread).
 const drawerShift = makeMutable(0);
+
 const drawerDim = makeMutable(0); // 0..1, how dark the pushed app is
 const pushSubs = new Set<(on: boolean) => void>();
 // Shape (20/12, second pass): the app (screen A) keeps its rounded right corners while pushed, and the panel (screen
@@ -92,8 +94,9 @@ export function DrawerPush({ children }: { children: React.ReactNode }) {
   const flat = theme.style === 'dot' || theme.style === 'material' || theme.style === 'cartoon' || theme.style === 'pop' || theme.style === 'minimal' || theme.style === 'paper';
   const moved = useAnimatedStyle(() => {
     const d = drawerShift.get();
-    const r = interpolate(d, [0, 40], [0, 34], 'clamp');
-    return { transform: [{ translateX: -d }], borderTopRightRadius: r, borderBottomRightRadius: r };
+    const w = toolShift.get(); // a lyric tool stands beside the app (components/lyrics/host.tsx): both on one sheet, nothing overlaps
+    const r = interpolate(Math.max(d, w), [0, 40], [0, 34], 'clamp');
+    return { transform: [{ translateX: -d - w }], borderTopRightRadius: r, borderBottomRightRadius: r };
   });
   const dim = useAnimatedStyle(() => ({ opacity: drawerDim.get() }));
   return (

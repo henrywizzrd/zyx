@@ -71,7 +71,7 @@ function build(lyrics: Lyrics, scale: number): { words: Word[]; data: Data } {
   const words: Word[] = [];
   const s: number[] = [];
   const pose: number[] = [];
-  const lines = lyrics.lines.filter((l) => l.t != null && l.text.trim().length > 0) as { t: number; text: string }[];
+  const lines = lyrics.lines.filter((l) => l.t != null && l.text.trim().length > 0) as { t: number; text: string; w?: number[]; real?: boolean }[];
   let p = [0, 0, 0];
   let ay = 0, az = 0, ax = 0;
   lines.forEach((l, li) => {
@@ -93,7 +93,7 @@ function build(lyrics: Lyrics, scale: number): { words: Word[]; data: Data } {
         ay += (rnd(n * 5 + 1) - 0.5) * 60 * RAD;
         ax = (rnd(n * 5 + 2) - 0.5) * 30 * RAD;
       }
-      const at = l.t + (acc / tot) * dur;
+      const at = l.real && l.w?.length === ws.length ? l.w[i] : l.t + (acc / tot) * dur; // real word times when there are any
       acc += w.length + 1.5;
       s.push(at);
       pose.push(p[0], p[1], p[2], ay, az, ax);

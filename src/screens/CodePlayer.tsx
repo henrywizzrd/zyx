@@ -52,7 +52,7 @@ export function CodeNowPlaying({ onClose }: { onClose: () => void }) {
   const plain = lines && !lines.synced ? lines.lines : null;
   const rows = useMemo(() => {
     if (lyr.status !== 'done' && !idle) return [];
-    const sung = lines?.synced ? writeCode(title, lines.lines, duration).rows : [];
+    const sung = lines?.synced ? writeCode(title, lines.lines.map((l) => ({ t: l.t, text: l.text, sungTo: l.t === null ? undefined : lines.mode === 'line' ? l.t + 0.25 : l.real ? l.end : undefined })), duration).rows : [];
     return sung.length ? sung : writeInfo({ title, artist, album: track.album, duration });
   }, [lyr.status, lines, idle, title, artist, track.album, duration]);
   const [part, setPart] = useState('');

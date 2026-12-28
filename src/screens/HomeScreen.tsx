@@ -1128,7 +1128,7 @@ export function HomeScreen() {
     );
   }
 
-  // The one Live / Song / Feed bar (portrait, online only): rides with the list, sticks under the status bar, shrinks to
+  // The one Live / Song / Feed bar (portrait, online only): stays under the status bar, shrinks to
   // a pill while scrolling down (HomeSwitcher.tsx)
   const pill = offline ? null : (
     <HomeSwitcher

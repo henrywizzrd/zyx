@@ -11,7 +11,7 @@ export type Token = [text: string, color: string];
 // top: the row its part starts on, sung: a line of the song (the others are the brackets around it),
 // fly: only music follows this row, a picture moves between these two times (CodeStage, Scene)
 export type CodeRow = { lv: number; tokens: Token[]; sung: boolean; t: number; d: number; w: number; top: number; fly?: [from: number, to: number] };
-type Line = { t: number; text: string };
+type Line = { t: number; text: string; sungTo?: number }; // sungTo: when it has really been sung, where that is known
 
 const C = ['#38D39F', '#4DB5FF', '#FFB13D', '#FF6B5E', '#9FE8F5'];
 const KEY = '#B58CFF', DOT = '#8A92B8';
@@ -57,7 +57,7 @@ function split(lines: Line[]): Part[] {
   const ls = lines.map((l, i) => {
     const words = wordsOf(l.text);
     const next = lines[i + 1]?.t ?? l.t + 5;
-    return { t: l.t, end: l.t + typing(words.length, Math.max(0.2, next - l.t)), words, gap: next, key: words.join(' ') };
+    return { t: l.t, end: l.sungTo ? Math.max(l.t + 0.2, Math.min(l.sungTo, Math.max(next, l.t + 0.2))) : l.t + typing(words.length, Math.max(0.2, next - l.t)), words, gap: next, key: words.join(' ') };
   });
   const sung = ls.filter((l) => l.words.length);
   const seen = new Map<string, number>();
@@ -99,7 +99,7 @@ function call(q: string[], k: number, lv: number, chained = false): [Token[], st
   return [out, b];
 }
 
-export function writeCode(title: string, src: { t: number | null; text: string }[], duration = 0): { name: string; rows: CodeRow[] } {
+export function writeCode(title: string, src: { t: number | null; text: string; sungTo?: number }[], duration = 0): { name: string; rows: CodeRow[] } {
   const name = nameOf(title);
   const lines = src.filter((l): l is Line => l.t != null && !!l.text.trim());
   const parts = split(lines);

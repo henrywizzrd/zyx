@@ -34,6 +34,8 @@ import { GenreScreen } from './src/screens/GenreScreen';
 import { SectionScreen } from './src/screens/SectionScreen';
 import { AudioModeHost } from './src/components/AudioModeSheet';
 import { QrSheetHost } from './src/components/QrSheet';
+import { LyricToolHost } from './src/components/lyrics/host';
+import { startLyricEdits } from './src/data/lyricEdits';
 import { WrapHost } from './src/screens/WrapScreen';
 import { AccountDrawer, DrawerPush } from './src/components/AccountDrawer';
 import { QrScannerHost } from './src/components/QrScanner';
@@ -610,6 +612,7 @@ const StillContentHosts = React.memo(function StillContentHosts() {
   );
 });
 const QrSheetMemo = React.memo(QrSheetHost);
+const LyricToolMemo = React.memo(LyricToolHost);
 const WrapMemo = React.memo(WrapHost);
 const PlayerTransitionMemo = React.memo(PlayerTransition);
 
@@ -900,6 +903,8 @@ function Root() {
         </PlayerTransitionMemo>
       </View>
       </DrawerPush>
+      {/* Lyrics timing / Edit lyrics: beside the app, which they push to the left */}
+      <LyricToolMemo />
       {/* My QR code: last, so it sits over the docks and the player */}
       <QrSheetMemo />
       {/* Wrap (the year in listening): opened from the foil bar on Home, covers everything */}
@@ -959,6 +964,7 @@ function SharedSyncer() {
   // Sao lưu / khôi phục thư viện theo tài khoản (src/data/backup.ts)
   useEffect(() => {
     startBackup(acc ?? null);
+    startLyricEdits(acc ?? null);
   }, [acc]);
   useEffect(() => {
     if (!acc) return;

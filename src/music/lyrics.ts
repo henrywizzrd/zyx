@@ -1,33 +1,24 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import type { Track } from '../data/mock';
-import { crumb } from '../data/applog';
+import { crumb, log } from '../data/applog';
+import { useLyricEdit } from '../data/lyricEdits';
+import { applyEdit, borrowWords, looksVietnamese, parseLrc, type Lyrics } from './lyricTime';
 
-export type LyricLine = { t: number | null; text: string };
-export type Lyrics = { synced: boolean; lines: LyricLine[]; source?: string }; // source: lời lấy từ đâu (hiện nhỏ ở cuối lời)
+export type { LyricLine, Lyrics } from './lyricTime';
 type Status = 'idle' | 'loading' | 'done';
 
 const BASE = 'https://lrclib.net/api';
 // Kho lời của SimpMusic: lưu theo đúng mã video YouTube (videoId), nên mốc thời gian khớp đúng bản đang phát
 const SIMP = 'https://api-lyrics.simpmusic.org/v1';
 const cache = new Map<string, Lyrics | null>();
+// a lyric that got better after it was shown (word times from Zing)
+const better = new Set<() => void>();
+const useFound = (id: string) => useSyncExternalStore((f) => (better.add(f), () => better.delete(f)), () => cache.get(id));
 const inflight = new Map<string, Promise<Lyrics | null>>();
 const MAX_DURATION_DIFF = 3; // giây
 
 // Bỏ các đoạn như (feat. ...), (Remix), (Remastered) để dễ khớp tên bài
 const cleanTitle = (s: string) => s.replace(/\s*[\(\[](?:feat|ft|with|remaster|live|version|remix)[^\)\]]*[\)\]]/gi, '').trim();
-
-function parseLrc(lrc: string): LyricLine[] {
-  const out: LyricLine[] = [];
-  for (const raw of lrc.split('\n')) {
-    const m = raw.match(/^\s*((?:\[\d+:\d+(?:\.\d+)?\])+)\s*(.*)$/);
-    if (!m) continue;
-    const text = m[2].trim();
-    for (const tm of m[1].matchAll(/\[(\d+):(\d+(?:\.\d+)?)\]/g)) {
-      out.push({ t: Number(tm[1]) * 60 + Number(tm[2]), text });
-    }
-  }
-  return out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0));
-}
 
 function fromItem(it: any): Lyrics | null {
   if (it?.syncedLyrics) {
@@ -133,8 +124,25 @@ export async function fetchLyrics(t: Track, duration: number): Promise<Lyrics | 
   return plainFallback;
 }
 
+// Other sources only know when a line starts. Zing knows every word of most Vietnamese songs: ask it once the lyric is on
+// screen, and take the rhythm of the lines that say the same (28/12)
+async function addWords(t: Track, l: Lyrics, duration: number) {
+  if (!l.synced || l.source === 'Zing MP3' || !looksVietnamese(l.lines)) return;
+  try {
+    const { zingLyrics } = require('./zing') as typeof import('./zing');
+    const z = await zingLyrics(cleanTitle(t.title), t.artist.split(',')[0].trim(), duration);
+    if (!z || cache.get(t.id) !== l) return;
+    const { lines, hits } = borrowWords(l.lines, z.lines);
+    log('music', `lyrics: word times from Zing for ${hits}/${l.lines.length} lines of "${t.title}" (src/music/lyrics.ts addWords)`);
+    if (!hits) return;
+    cache.set(t.id, { ...l, lines });
+    better.forEach((f) => f());
+  } catch {}
+}
+
 // duration: độ dài thật của bài đang phát (từ trình phát). Chờ có độ dài rồi mới tìm lời (tối đa 4 giây)
-export function useLyrics(track: Track, enabled: boolean, duration = 0) {
+// what was found for the song, as it was found (the lyric tools lay the user's changes over it themselves)
+export function useFoundLyrics(track: Track, enabled: boolean, duration = 0) {
   // Lời đã tải rồi (trong phiên): có ngay từ lần vẽ đầu, không phải qua bước "đang tải" (mở player là thấy chữ liền)
   const [state, setState] = useState<{ status: Status; lyrics: Lyrics | null }>(() =>
     cache.has(track.id) ? { status: 'done', lyrics: cache.get(track.id) ?? null } : { status: 'idle', lyrics: null }
@@ -172,6 +180,7 @@ export function useLyrics(track: Track, enabled: boolean, duration = 0) {
             crumb(`tìm lời: xong sau ${Date.now() - t0}ms`);
             cache.set(track.id, l);
             inflight.delete(track.id);
+            if (l) void addWords(track, l, duration);
             return l;
           });
         inflight.set(track.id, job);
@@ -188,5 +197,15 @@ export function useLyrics(track: Track, enabled: boolean, duration = 0) {
     };
   }, [track.id, enabled, known, waited]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  return state;
+  const found = useFound(track.id) ?? state.lyrics;
+  return useMemo(() => ({ status: state.status, lyrics: state.status === 'done' ? found : null }), [state.status, found]);
+}
+
+// The lyric every player shows: what the user changed on this song lies over what was found. Their own lines need no search
+export function useLyrics(track: Track, enabled: boolean, duration = 0) {
+  const f = useFoundLyrics(track, enabled, duration);
+  const edit = useLyricEdit(track.id);
+  const own = !!edit?.lines;
+  const lyrics = useMemo(() => applyEdit(f.lyrics, edit), [f.lyrics, edit]);
+  return useMemo(() => ({ status: own ? ('done' as Status) : f.status, lyrics }), [own, f.status, lyrics]);
 }
