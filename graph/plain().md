@@ -1,18 +1,18 @@
 ---
-source_file: "src/music/soundcloudImport.ts"
+source_file: "src/music/lyricTime.ts"
 type: "code"
-community: "Community 81"
-location: "L68"
+community: "Community 36"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_36
 ---
 
 # plain()
 
 ## Connections
-- [[soundcloudImport.ts]] - `contains` [EXTRACTED]
-- [[wordsOf()_1]] - `calls` [EXTRACTED]
+- [[borrowWords()]] - `calls` [EXTRACTED]
+- [[lyricTime.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_36

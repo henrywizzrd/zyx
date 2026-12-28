@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MuseumScreen.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 3"
-location: "L343"
+community: "Community 34"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_34

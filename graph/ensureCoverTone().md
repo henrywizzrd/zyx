@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 29"
+community: "Community 6"
 location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_6
 ---
 
 # ensureCoverTone()
@@ -19,4 +19,4 @@ tags:
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_6

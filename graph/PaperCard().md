@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/paper/Card.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 142"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_142
 ---
 
 # PaperCard()
@@ -16,4 +16,4 @@ tags:
 - [[SkinFill()]] - `calls` [EXTRACTED]
 - [[SkinFill.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_142

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 67"
-location: "L62"
+community: "Community 57"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_57
 ---
 
 # Sweep()
@@ -15,4 +15,4 @@ tags:
 - [[AccountDrawer()]] - `calls` [EXTRACTED]
 - [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_57

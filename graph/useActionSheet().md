@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 72"
-location: "L84"
+community: "Community 9"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_9
 ---
 
 # useActionSheet()
@@ -19,7 +19,7 @@ tags:
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Card_2]] - `calls` [EXTRACTED]
+- [[Card_1]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -49,6 +49,8 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
+- [[LyricEditScreen()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports` [EXTRACTED]
 - [[MuseumScreen()]] - `calls` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
@@ -76,4 +78,4 @@ tags:
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_9

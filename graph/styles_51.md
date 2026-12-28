@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileFeed.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 31"
-location: "L181"
+community: "Community 4"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_4

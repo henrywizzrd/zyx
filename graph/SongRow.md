@@ -1,29 +1,20 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/components/lyrics/Timeline.tsx"
 type: "code"
-community: "Community 28"
-location: "L911"
+community: "Community 117"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_117
 ---
 
 # SongRow
 
 ## Connections
-- [[CollectionScreen()]] - `calls` [EXTRACTED]
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
-- [[DotMark()]] - `calls` [EXTRACTED]
-- [[DownloadMark()]] - `calls` [EXTRACTED]
-- [[Playing()]] - `calls` [EXTRACTED]
-- [[RowDots()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[popRow()_1]] - `calls` [EXTRACTED]
-- [[popThumb()]] - `calls` [EXTRACTED]
-- [[squareRadius()]] - `calls` [EXTRACTED]
+- [[Timeline()]] - `calls` [EXTRACTED]
+- [[Timeline.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_117

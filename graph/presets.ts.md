@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/presets.ts"
 type: "code"
-community: "Community 26"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_3
 ---
 
 # presets.ts
@@ -31,4 +31,4 @@ tags:
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_3

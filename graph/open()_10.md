@@ -1,19 +1,17 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L41"
+community: "Community 40"
+location: "L704"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_40
 ---
 
 # open()
 
 ## Connections
-- [[cacheGet()]] - `calls` [EXTRACTED]
-- [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[whoAmI()]] - `calls` [EXTRACTED]
+- [[usePicksModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_40

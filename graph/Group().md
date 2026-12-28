@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 5"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_5
 ---
 
 # Group()
@@ -45,4 +45,4 @@ tags:
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_5

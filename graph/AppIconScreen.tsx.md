@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_82
 ---
 
 # AppIconScreen.tsx
@@ -18,6 +18,7 @@ tags:
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
+- [[PAPER_ICONS]] - `imports` [EXTRACTED]
 - [[PARTNER_ICONS]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 - [[currentAppIcon()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[paperIconsIn()]] - `imports` [EXTRACTED]
 - [[parseWordIcon()]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -44,11 +46,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[setAppIcon()]] - `imports` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
-- [[styles_87]] - `contains` [EXTRACTED]
+- [[styles_104]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wordIconId()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_82

@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 116"
-location: "L35"
+community: "Community 14"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_14
 ---
 
 # .get()
 
 ## Connections
-- [[DirCache]] - `method` [EXTRACTED]
+- [[makeFeedAudio()]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_14

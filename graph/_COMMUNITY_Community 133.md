@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 133
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[assert_5]] - code - scripts/test/song-order.test.js
-- [[fs_7]] - code - scripts/test/song-order.test.js
-- [[list]] - code - scripts/test/song-order.test.js
-- [[mod_4]] - code - scripts/test/song-order.test.js
-- [[names()]] - code - scripts/test/song-order.test.js
-- [[path_8]] - code - scripts/test/song-order.test.js
-- [[ref_node_assert]] - concept
-- [[song-order.test.js]] - code - scripts/test/song-order.test.js
-- [[src_5]] - code - scripts/test/song-order.test.js
-- [[test_4]] - code - scripts/test/song-order.test.js
-- [[ts_5]] - code - scripts/test/song-order.test.js
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[ref_node_assert]] - degree 6, connects to 5 communities
-- [[song-order.test.js]] - degree 14, connects to 4 communities
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

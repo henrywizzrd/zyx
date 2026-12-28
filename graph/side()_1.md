@@ -1,17 +1,17 @@
 ---
-source_file: "src/widgets/layouts.ios.tsx"
+source_file: "src/widgets/layouts.android.tsx"
 type: "code"
-community: "Community 145"
-location: "L23"
+community: "Community 153"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_153
 ---
 
 # side()
 
 ## Connections
-- [[NowPlaying()_1]] - `contains` [EXTRACTED]
+- [[NowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_153

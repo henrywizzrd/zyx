@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/dockCollapse.ts"
 type: "code"
-community: "Community 0"
+community: "Community 50"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_50
 ---
 
 # DOCK_SPRING
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dockCollapse.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 90"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_90
 ---
 
 # AvatarFrameDrawn()
@@ -21,4 +21,4 @@ tags:
 - [[frameScale()]] - `calls` [EXTRACTED]
 - [[usesLargeFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_90

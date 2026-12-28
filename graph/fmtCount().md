@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 13"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_13
 ---
 
 # fmtCount()
@@ -16,4 +16,4 @@ tags:
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_13

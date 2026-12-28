@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 101
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-onPress()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Grey()]] - code - src/components/kit/Img.tsx
-- [[Icon]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[MaskView]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()]] - code - src/components/kit/notch.ts
-- [[styles_10]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_3]] - code - src/theme/grayCover.ts
+- [[build()]] - code - src/theme/coverTint.ts
+- [[cache]] - code - src/theme/grayCover.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[draw()_1]] - code - src/theme/grayCover.ts
+- [[f()]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[hex()]] - code - src/theme/coverTint.ts
+- [[hsl()]] - code - src/theme/coverTint.ts
+- [[pickHue()]] - code - src/theme/coverTint.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()]] - code - src/theme/coverTint.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,32 +36,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 117]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 108]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 52, connects to 20 communities
-- [[ProfileHeroCard()]] - degree 22, connects to 11 communities
-- [[AvatarFrame()]] - degree 10, connects to 4 communities
-- [[Cookie.tsx]] - degree 7, connects to 4 communities
-- [[FrameId]] - degree 5, connects to 4 communities
+- [[coverTint.ts]] - degree 26, connects to 11 communities
+- [[thumbCandidates()]] - degree 12, connects to 7 communities
+- [[grayCover.ts]] - degree 12, connects to 5 communities
+- [[updateCoverTint()]] - degree 6, connects to 2 communities
+- [[draw()_1]] - degree 4, connects to 2 communities

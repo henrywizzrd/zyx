@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 28"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_28
 ---
 
 # rgb()
@@ -15,4 +15,4 @@ tags:
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_28

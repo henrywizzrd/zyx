@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 64"
-location: "L175"
+community: "Community 7"
+location: "L513"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_7
 ---
 
 # styles
 
 ## Connections
-- [[AppIconScreen.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_7

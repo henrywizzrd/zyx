@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ToonSnow.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 148"
-location: "L133"
+community: "Community 141"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_141
 ---
 
 # styles
 
 ## Connections
-- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[Scale.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_141

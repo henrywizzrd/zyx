@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Modal.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 4"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_4
 ---
 
 # Modal()
@@ -17,7 +17,6 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[ActionSheetProvider()]] - `calls` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
 - [[AppGateLock()]] - `calls` [EXTRACTED]
 - [[AppGateLock.tsx]] - `imports` [EXTRACTED]
 - [[AudioModeHost()]] - `calls` [EXTRACTED]
@@ -53,9 +52,10 @@ tags:
 - [[RegionPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[StreakPopup()]] - `calls` [EXTRACTED]
 - [[TalkPopup()]] - `calls` [EXTRACTED]
 - [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[windowUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_4

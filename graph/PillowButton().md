@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 34"
 location: "L635"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_34
 ---
 
 # PillowButton()
 
 ## Connections
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
-- [[btn()_3]] - `calls` [EXTRACTED]
+- [[btn()_1]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_34

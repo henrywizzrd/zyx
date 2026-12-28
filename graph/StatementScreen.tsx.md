@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_5
 ---
 
 # StatementScreen.tsx
@@ -16,15 +16,15 @@ tags:
 - [[CHANNEL_KEY]] - `contains` [EXTRACTED]
 - [[Donation]] - `imports` [EXTRACTED]
 - [[DonorRow()]] - `imports` [EXTRACTED]
-- [[FILTERS]] - `contains` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[FILTERS_2]] - `contains` [EXTRACTED]
+- [[Filter_3]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `imports` [EXTRACTED]
-- [[Seg()_2]] - `imports` [EXTRACTED]
+- [[Row()_8]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[StatementScreen()]] - `contains` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Way]] - `imports` [EXTRACTED]
+- [[Way_1]] - `imports` [EXTRACTED]
 - [[donations.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[money()]] - `contains` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[shortDay()]] - `imports` [EXTRACTED]
-- [[styles_63]] - `contains` [EXTRACTED]
+- [[styles_66]] - `contains` [EXTRACTED]
 - [[usd()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFundingPage()]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wayOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_5

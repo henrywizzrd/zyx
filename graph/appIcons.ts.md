@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # appIcons.ts
@@ -16,6 +16,7 @@ tags:
 - [[AppIcon]] - `contains` [EXTRACTED]
 - [[AppIconScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NativeIcons]] - `contains` [EXTRACTED]
+- [[PAPER_ICONS]] - `contains` [EXTRACTED]
 - [[PARTNER_ICONS]] - `contains` [EXTRACTED]
 - [[SEASONAL_ICONS]] - `contains` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
@@ -33,6 +34,7 @@ tags:
 - [[log()]] - `imports` [EXTRACTED]
 - [[native]] - `contains` [EXTRACTED]
 - [[nativeIcon()]] - `contains` [EXTRACTED]
+- [[paperIconsIn()]] - `contains` [EXTRACTED]
 - [[parseWordIcon()]] - `contains` [EXTRACTED]
 - [[ref_assets_app_icons_previews_aurora_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_autumn_png]] - `imports_from` [EXTRACTED]
@@ -51,6 +53,8 @@ tags:
 - [[ref_assets_app_icons_previews_mint_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_ocean_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_orange_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_app_icons_previews_paper_forest_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_app_icons_previews_paper_sea_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_pink_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_prism_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_app_icons_previews_purple_png]] - `imports_from` [EXTRACTED]
@@ -95,4 +99,4 @@ tags:
 - [[strings.ts]] - `imports_from` [EXTRACTED]
 - [[wordIconId()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

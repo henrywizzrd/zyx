@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 36"
-location: "L92"
+community: "Community 64"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_64
 ---
 
 # send()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
-- [[addComment()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[ChatPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_64

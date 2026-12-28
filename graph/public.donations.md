@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/014_donations.sql"
 type: "code"
-community: "Community 160"
+community: "Community 183"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_183
 ---
 
 # public.donations
@@ -15,4 +15,4 @@ tags:
 - [[014_donations.sql]] - `contains` [EXTRACTED]
 - [[donations_received_on_idx]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_183

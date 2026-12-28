@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
 community: "Community 1"
-location: "L218"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # Volume
 
 ## Connections
-- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[audio()]] - `calls` [EXTRACTED]
 

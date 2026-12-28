@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/TalkPopup.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
 community: "Community 13"
-location: "L120"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # close()
 
 ## Connections
-- [[Panels()]] - `contains` [EXTRACTED]
+- [[FloatPopup()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

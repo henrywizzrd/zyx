@@ -1,18 +1,19 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 24"
+community: "Community 145"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_145
 ---
 
 # homeEvents.ts
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
+- [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -30,7 +31,7 @@ tags:
 - [[openLibraryPlaylists()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `contains` [EXTRACTED]
 - [[shownSubs]] - `contains` [EXTRACTED]
-- [[subs_10]] - `contains` [EXTRACTED]
+- [[subs_6]] - `contains` [EXTRACTED]
 - [[tabSubs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_145

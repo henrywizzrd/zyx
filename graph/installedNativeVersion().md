@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdateNotice.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 138"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_138
 ---
 
 # installedNativeVersion()
@@ -16,4 +16,4 @@ tags:
 - [[UpdateNotice.tsx]] - `contains` [EXTRACTED]
 - [[ref_sentry_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_138

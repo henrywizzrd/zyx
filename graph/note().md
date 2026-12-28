@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 5"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_5
 ---
 
 # note()
@@ -15,4 +15,4 @@ tags:
 - [[ImportScreen()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_5

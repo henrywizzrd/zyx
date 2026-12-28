@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/grayCover.ts"
+source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 156"
-location: "L11"
+community: "Community 16"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_16
 ---
 
 # cache
 
 ## Connections
-- [[grayCover.ts]] - `contains` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_16

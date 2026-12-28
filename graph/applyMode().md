@@ -29,6 +29,6 @@ tags:
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[reverbOn()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

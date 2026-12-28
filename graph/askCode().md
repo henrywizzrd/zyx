@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 86"
-location: "L100"
+community: "Community 173"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_173
 ---
 
 # askCode()
 
 ## Connections
 - [[LiveTabScreen()]] - `contains` [EXTRACTED]
-- [[join()_1]] - `calls` [EXTRACTED]
+- [[join()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_173

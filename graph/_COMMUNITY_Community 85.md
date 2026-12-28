@@ -1,37 +1,36 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 85
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app_1]] - code - scripts/ci/android-signing.js
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_12]] - code - scripts/ci/android-signing.js
+- [[fs_13]] - code - scripts/ci/beta-variant.js
+- [[fs_14]] - code - scripts/ci/build-number.js
+- [[fs_15]] - code - scripts/ci/lab-variant.js
+- [[fs_16]] - code - scripts/ci/set-channel.js
+- [[g_2]] - code - scripts/ci/android-signing.js
+- [[gradleFile_1]] - code - scripts/ci/android-signing.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/build-number.js
+- [[j_2]] - code - scripts/ci/lab-variant.js
+- [[j_3]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[n]] - code - scripts/ci/build-number.js
+- [[path_12]] - code - scripts/ci/android-signing.js
+- [[ref_fs]] - concept
+- [[rel_1]] - code - scripts/ci/android-signing.js
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,21 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 117]]
-- 10 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 11 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FX_SPRITES]] - degree 3, connects to 2 communities
-- [[FrameFx()]] - degree 9, connects to 1 community
+- [[ref_fs]] - degree 17, connects to 11 communities
+- [[android-signing.js]] - degree 10, connects to 1 community

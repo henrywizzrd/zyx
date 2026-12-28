@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L107"
+community: "Community 45"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_45
 ---
 
 # folderColor()
@@ -15,4 +15,4 @@ tags:
 - [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_45

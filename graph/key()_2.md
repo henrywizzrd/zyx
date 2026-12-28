@@ -1,18 +1,20 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 54"
-location: "L461"
+community: "Community 6"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_6
 ---
 
 # key()
 
 ## Connections
-- [[PaperNowPlaying()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[currentAccount()]] - `calls` [EXTRACTED]
+- [[getProfile()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_6

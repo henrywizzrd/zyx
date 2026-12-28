@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 110
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Point]] - code - src/components/touchWatch.ts
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[afterWindow()]] - code - src/components/touchWatch.ts
-- [[changed()]] - code - src/components/touchWatch.ts
-- [[down]] - code - src/components/touchWatch.ts
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[look()_2]] - code - src/components/touchWatch.ts
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchPressed()]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[Data]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()]] - code - src/components/SpaceLyrics.tsx
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()_1]] - code - src/components/SpaceLyrics.tsx
+- [[dot()]] - code - src/components/SpaceLyrics.tsx
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[rnd()]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 22, connects to 6 communities
-- [[touchPressed()]] - degree 3, connects to 2 communities
-- [[whenHandsOff()]] - degree 5, connects to 1 community
-- [[afterWindow()]] - degree 4, connects to 1 community
-- [[look()_2]] - degree 3, connects to 1 community
+- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities

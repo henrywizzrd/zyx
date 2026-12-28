@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 54"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_54
 ---
 
 # Discover
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_54

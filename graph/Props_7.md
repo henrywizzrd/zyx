@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Tap.tsx"
+source_file: "src/components/kit/Blur.tsx"
 type: "code"
-community: "Community 42"
-location: "L74"
+community: "Community 73"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_73
 ---
 
 # Props
 
 ## Connections
-- [[Tap.tsx]] - `contains` [EXTRACTED]
+- [[Blur.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_73

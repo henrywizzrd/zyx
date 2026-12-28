@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_43
 ---
 
 # DeckSheet.tsx
@@ -60,7 +60,7 @@ tags:
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[WATER_DEFAULT]] - `imports` [EXTRACTED]
 - [[Win.tsx]] - `imports_from` [EXTRACTED]
-- [[Word()]] - `imports` [EXTRACTED]
+- [[Word()_1]] - `imports` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[deckLook()]] - `imports` [EXTRACTED]
@@ -93,7 +93,7 @@ tags:
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_83]] - `contains` [EXTRACTED]
+- [[styles_62]] - `contains` [EXTRACTED]
 - [[useCrossfade()]] - `imports` [EXTRACTED]
 - [[useDepth()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -104,4 +104,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_43

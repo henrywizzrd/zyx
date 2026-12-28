@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[Clock_1]] - code - src/components/paper/Scene.tsx
-- [[Fish()]] - code - src/components/paper/Scene.tsx
-- [[HOME_BODY]] - code - src/components/paper/Scene.tsx
-- [[HOME_TOP]] - code - src/components/paper/Scene.tsx
-- [[HomeScene()]] - code - src/components/paper/Scene.tsx
-- [[Mark()_2]] - code - src/components/paper/Scene.tsx
-- [[PAPER_IMG]] - code - src/components/paper/layers.ts
-- [[PAPER_PAGES]] - code - src/components/paper/layers.ts
-- [[PAPER_W]] - code - src/components/paper/Scene.tsx
-- [[PaperLand]] - code - src/components/paper/layers.ts
-- [[PaperLayer]] - code - src/components/paper/layers.ts
-- [[PaperScene]] - code - src/theme/skin.ts
-- [[Scene.tsx]] - code - src/components/paper/Scene.tsx
-- [[Sheet_1]] - code - src/components/paper/Scene.tsx
-- [[Swim()]] - code - src/components/paper/Scene.tsx
-- [[Water()]] - code - src/components/paper/Scene.tsx
-- [[marks_2]] - code - src/components/paper/Scene.tsx
-- [[pic()_3]] - code - src/components/paper/Scene.tsx
-- [[sorted]] - code - src/components/paper/Scene.tsx
-- [[subs_31]] - code - src/components/paper/Scene.tsx
-- [[usePaperClock()]] - code - src/components/paper/Scene.tsx
-- [[watch()]] - code - src/components/paper/Scene.tsx
-- [[wing()]] - code - src/components/paper/Scene.tsx
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage_1]] - code - src/screens/AuthGate.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[finish()_5]] - code - src/screens/onboarding/Onboarding.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_10]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[syncSession()]] - code - src/data/auth.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,26 +40,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 17 edges to [[_COMMUNITY_Community 93]]
+- 14 edges to [[_COMMUNITY_Community 33]]
+- 14 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 165]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[Scene.tsx]] - degree 49, connects to 16 communities
-- [[HomeScene()]] - degree 12, connects to 4 communities
-- [[pic()_3]] - degree 8, connects to 2 communities
-- [[PaperScene]] - degree 3, connects to 2 communities
-- [[PAPER_IMG]] - degree 3, connects to 2 communities
+- [[kvSet()]] - degree 112, connects to 41 communities
+- [[AuthGate.tsx]] - degree 29, connects to 10 communities
+- [[about.ts]] - degree 23, connects to 8 communities
+- [[AuthGate()]] - degree 15, connects to 6 communities
+- [[pushAbout()]] - degree 9, connects to 2 communities

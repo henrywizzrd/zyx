@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_1
 ---
 
 # ScreenSize.tsx
@@ -28,6 +28,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -46,6 +47,7 @@ tags:
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Size]] - `contains` [EXTRACTED]
 - [[SizeContext]] - `contains` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[TalkPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -54,8 +56,9 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
 - [[componentslayout.ts]] - `imports_from` [EXTRACTED]
+- [[host.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_1

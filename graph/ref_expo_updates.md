@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 51"
+community: "Community 18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_18
 ---
 
 # ref_expo_updates
@@ -17,8 +17,8 @@ tags:
 - [[initSentry()]] - `imports_from` [EXTRACTED]
 - [[installAppLog()]] - `imports_from` [EXTRACTED]
 - [[isStableBuild()]] - `imports_from` [EXTRACTED]
-- [[read()_4]] - `imports_from` [EXTRACTED]
+- [[read()_3]] - `imports_from` [EXTRACTED]
 - [[reportDevice()]] - `imports_from` [EXTRACTED]
 - [[useVersionText()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_18

@@ -1,22 +1,18 @@
 ---
-source_file: "src/data/importJob.ts"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 100"
-location: "L29"
+community: "Community 111"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_111
 ---
 
 # put()
 
 ## Connections
-- [[cancelImport()]] - `calls` [EXTRACTED]
-- [[clearImport()]] - `calls` [EXTRACTED]
-- [[end()_1]] - `calls` [EXTRACTED]
-- [[importJob.ts]] - `contains` [EXTRACTED]
-- [[startImport()]] - `calls` [EXTRACTED]
-- [[watchImport()]] - `calls` [EXTRACTED]
+- [[asset()_1]] - `calls` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_111

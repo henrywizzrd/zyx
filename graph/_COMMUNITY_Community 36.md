@@ -1,59 +1,57 @@
 ---
 type: community
-members: 46
+members: 44
 ---
 
 # Community 36
 
-**Members:** 46 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look_3]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[close()_3]] - code - src/components/CommentsPopup.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_1]] - code - src/components/CommentsPopup.tsx
-- [[load()_2]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[popInner()]] - code - src/theme/pop.ts
-- [[pulse()_1]] - code - src/components/TicketPost.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[send()_1]] - code - src/components/CommentsPopup.tsx
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_55]] - code - src/components/PostCard.tsx
-- [[styles_56]] - code - src/components/TicketPost.tsx
-- [[subs_14]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[withAlpha()_1]] - code - src/components/PostCard.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[LyricEdit]] - code - src/music/lyricTime.ts
+- [[LyricEditScreen()]] - code - src/screens/LyricEditScreen.tsx
+- [[LyricEditScreen.tsx]] - code - src/screens/LyricEditScreen.tsx
+- [[Rec]] - code - src/screens/LyricEditScreen.tsx
+- [[Small()]] - code - src/screens/LyricEditScreen.tsx
+- [[Taken]] - code - src/screens/LyricEditScreen.tsx
+- [[addLine()]] - code - src/screens/LyricEditScreen.tsx
+- [[applyEdit()]] - code - src/music/lyricTime.ts
+- [[borrowWords()]] - code - src/music/lyricTime.ts
+- [[copy()]] - code - src/screens/LyricEditScreen.tsx
+- [[done()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[down()]] - code - src/screens/LyricEditScreen.tsx
+- [[editText()]] - code - src/screens/LyricEditScreen.tsx
+- [[endTyping()]] - code - src/screens/LyricEditScreen.tsx
+- [[hear()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[join()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[lay()_1]] - code - src/music/lyricTime.ts
+- [[leave()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[lineAt()]] - code - src/screens/LyricEditScreen.tsx
+- [[lyricTime.ts]] - code - src/music/lyricTime.ts
+- [[moved()]] - code - src/music/lyricTime.ts
+- [[original()]] - code - src/screens/LyricEditScreen.tsx
+- [[pace()]] - code - src/music/lyricTime.ts
+- [[paste()]] - code - src/screens/LyricEditScreen.tsx
+- [[plain()]] - code - src/music/lyricTime.ts
+- [[r2()]] - code - src/music/lyricTime.ts
+- [[remove()]] - code - src/screens/LyricEditScreen.tsx
+- [[retext()]] - code - src/music/lyricTime.ts
+- [[save()_3]] - code - src/screens/LyricEditScreen.tsx
+- [[split()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[splitLine()]] - code - src/music/lyricTime.ts
+- [[spread()]] - code - src/music/lyricTime.ts
+- [[startRec()]] - code - src/screens/LyricEditScreen.tsx
+- [[stepBack()]] - code - src/screens/LyricEditScreen.tsx
+- [[stopRec()]] - code - src/screens/LyricEditScreen.tsx
+- [[syllables()]] - code - src/music/lyricTime.ts
+- [[taken()]] - code - src/screens/LyricEditScreen.tsx
+- [[toEdit()]] - code - src/music/lyricTime.ts
+- [[undo()]] - code - src/screens/LyricEditScreen.tsx
+- [[up()_1]] - code - src/screens/LyricEditScreen.tsx
+- [[weight()]] - code - src/music/lyricTime.ts
+- [[withWords()]] - code - src/music/lyricTime.ts
+- [[wordList()]] - code - src/screens/LyricEditScreen.tsx
+- [[wordsIn()]] - code - src/music/lyricTime.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,39 +61,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 31]]
-- 16 edges to [[_COMMUNITY_Community 16]]
-- 15 edges to [[_COMMUNITY_Community 20]]
-- 13 edges to [[_COMMUNITY_Community 84]]
-- 12 edges to [[_COMMUNITY_Community 47]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 3]]
+- 28 edges to [[_COMMUNITY_Community 80]]
+- 13 edges to [[_COMMUNITY_Community 117]]
+- 12 edges to [[_COMMUNITY_Community 120]]
+- 8 edges to [[_COMMUNITY_Community 119]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 45]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 69, connects to 22 communities
-- [[CommentsPopup()]] - degree 21, connects to 9 communities
-- [[TicketPost.tsx]] - degree 32, connects to 8 communities
-- [[PostCard()]] - degree 29, connects to 8 communities
-- [[AttachThumb()]] - degree 9, connects to 6 communities
+- [[LyricEditScreen.tsx]] - degree 60, connects to 15 communities
+- [[LyricEditScreen()]] - degree 48, connects to 11 communities
+- [[lyricTime.ts]] - degree 33, connects to 7 communities
+- [[wordsIn()]] - degree 22, connects to 3 communities
+- [[applyEdit()]] - degree 9, connects to 3 communities

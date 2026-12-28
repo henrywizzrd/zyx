@@ -1,53 +1,52 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Community 49
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_5]] - code - src/screens/VinylPlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE_3]] - code - src/screens/VinylPlayer.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[build()_2]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_4]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem_2]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
-- [[styles_77]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[CodeArt()]] - code - src/components/LookArt.tsx
+- [[DEFAULT_1]] - code - src/components/search/layout.ts
+- [[HomeArt]] - code - src/components/LookArt.tsx
+- [[LINE_2]] - code - src/components/LookArt.tsx
+- [[LOOK_NAME]] - code - src/player/looks.ts
+- [[Look_4]] - code - src/theme/ThemeProvider.tsx
+- [[LookArt.tsx]] - code - src/components/LookArt.tsx
+- [[LookCard()]] - code - src/components/SettingsLook.tsx
+- [[PLAYER_LOOKS]] - code - src/player/looks.ts
+- [[SCENES]] - code - src/components/LookArt.tsx
+- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
+- [[SEARCH_TABS]] - code - src/components/search/layout.ts
+- [[SIDEWAYS]] - code - src/player/looks.ts
+- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
+- [[SearchLayout]] - code - src/components/search/layout.ts
+- [[SearchTab]] - code - src/components/search/layout.ts
+- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
+- [[StyleArt()]] - code - src/components/LookArt.tsx
+- [[ThemeT]] - code - src/components/SettingsLook.tsx
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
+- [[bit()]] - code - src/components/LookArt.tsx
+- [[box()_1]] - code - src/components/LookArt.tsx
+- [[cleanLayout()]] - code - src/components/search/layout.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[getSearchLayout()]] - code - src/components/search/layout.ts
+- [[lookOf()]] - code - src/player/looks.ts
+- [[lookSkin()]] - code - src/components/SettingsLook.tsx
+- [[one()_1]] - code - src/components/search/layout.ts
+- [[paint()]] - code - src/components/LookArt.tsx
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[playerlooks.ts]] - code - src/player/looks.ts
+- [[searchlayout.ts]] - code - src/components/search/layout.ts
+- [[setSearchLayout()]] - code - src/components/search/layout.ts
+- [[styles_64]] - code - src/components/SettingsLook.tsx
+- [[subs_17]] - code - src/components/search/layout.ts
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[useSearchLayout()]] - code - src/components/search/layout.ts
+- [[win()_1]] - code - src/components/LookArt.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,32 +56,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 136]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 30 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 76, connects to 21 communities
-- [[VinylPlayer]] - degree 24, connects to 5 communities
-- [[VinylArc]] - degree 12, connects to 4 communities
-- [[discImage.ts]] - degree 10, connects to 3 communities
-- [[LandPanel()]] - degree 8, connects to 3 communities
+- [[SettingsLook.tsx]] - degree 49, connects to 14 communities
+- [[LookArt.tsx]] - degree 35, connects to 8 communities
+- [[searchlayout.ts]] - degree 23, connects to 8 communities
+- [[LookCard()]] - degree 17, connects to 8 communities
+- [[playerlooks.ts]] - degree 12, connects to 4 communities

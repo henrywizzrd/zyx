@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 27"
+community: "Community 23"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_23
 ---
 
 # isOnline()
@@ -16,6 +16,6 @@ tags:
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
 - [[checkNetwork()]] - `calls` [EXTRACTED]
 - [[net.ts]] - `contains` [EXTRACTED]
-- [[schedule()_1]] - `calls` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_23

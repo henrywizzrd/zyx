@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 3"
-location: "L802"
+community: "Community 129"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_129
 ---
 
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_129

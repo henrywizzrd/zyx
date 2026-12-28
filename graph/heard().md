@@ -1,22 +1,19 @@
 ---
-source_file: "src/player/fxEngine.ts"
+source_file: "src/components/lyrics/clock.ts"
 type: "code"
-community: "Community 37"
-location: "L141"
+community: "Community 117"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_117
 ---
 
 # heard()
 
 ## Connections
-- [[engineSetMode()]] - `calls` [EXTRACTED]
-- [[engineSetReverb()]] - `calls` [EXTRACTED]
-- [[engineSetSpeed()]] - `calls` [EXTRACTED]
-- [[eqChanged()]] - `calls` [EXTRACTED]
-- [[fxEngine.ts]] - `contains` [EXTRACTED]
-- [[waitForSource()]] - `calls` [EXTRACTED]
+- [[clock.ts]] - `contains` [EXTRACTED]
+- [[getLiveRate()]] - `calls` [EXTRACTED]
+- [[useSongClock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_117

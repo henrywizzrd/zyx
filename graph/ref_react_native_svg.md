@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 0"
+community: "Community 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # ref_react_native_svg
@@ -17,7 +17,7 @@ tags:
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
-- [[Dots_1]] - `imports_from` [EXTRACTED]
+- [[Dots]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Glyph.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -35,8 +35,10 @@ tags:
 - [[RoomTicket.tsx]] - `imports_from` [EXTRACTED]
 - [[Scale.tsx]] - `imports_from` [EXTRACTED]
 - [[Sea.tsx]] - `imports_from` [EXTRACTED]
+- [[Sheets.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -45,4 +47,4 @@ tags:
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/Community_1

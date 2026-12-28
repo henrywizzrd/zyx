@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 24"
+community: "Community 10"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_10
 ---
 
 # onLibraryPlaylists()
@@ -16,4 +16,4 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[homeEvents.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_10

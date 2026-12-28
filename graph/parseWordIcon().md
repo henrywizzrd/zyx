@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 64"
+community: "Community 49"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_49
 ---
 
 # parseWordIcon()
@@ -18,4 +18,4 @@ tags:
 - [[appIcons.ts]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_49

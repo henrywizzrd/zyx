@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 157
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[add()_1]] - code - src/music/ytmusic.ts
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[count()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community
+- [[searchMusic()]] - degree 7, connects to 2 communities
+- [[searchOnce()]] - degree 7, connects to 2 communities
+- [[searchFiltered()]] - degree 4, connects to 2 communities
+- [[topCard()]] - degree 3, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community

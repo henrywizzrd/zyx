@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 99
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_9]] - code - src/components/ReactButton.tsx
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[pick()_9]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()_2]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[027_lyric_edits.sql]] - code - supabase/027_lyric_edits.sql
+- [[at]] - code
+- [[auth.users]] - code
+- [[lyric_edits_since]] - code - supabase/027_lyric_edits.sql
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()_1]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.lyric_edits]] - code - supabase/027_lyric_edits.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.my_lyric_edits()]] - code - supabase/027_lyric_edits.sql
+- [[public.save_lyric_edit()]] - code - supabase/027_lyric_edits.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 29, connects to 12 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
-- [[ReactButton()]] - degree 11, connects to 3 communities
-- [[ReactMenu()]] - degree 7, connects to 3 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 7, connects to 2 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()_1]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

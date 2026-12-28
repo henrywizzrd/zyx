@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/FollowRow.tsx"
+source_file: "src/components/codeui/Win.tsx"
 type: "code"
-community: "Community 31"
-location: "L181"
+community: "Community 39"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_39
 ---
 
 # styles
 
 ## Connections
-- [[FollowRow.tsx]] - `contains` [EXTRACTED]
+- [[Win.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_39

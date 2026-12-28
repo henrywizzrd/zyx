@@ -1,79 +1,82 @@
 ---
 type: community
-members: 66
+members: 69
 ---
 
 # Community 17
 
-**Members:** 66 nodes
+**Members:** 69 nodes
 
 ## Members
-- [[PaperPage]] - code - src/components/paper/layers.ts
-- [[layers.ts]] - code - src/components/paper/layers.ts
-- [[ref_assets_paper_bird_webp]] - concept
-- [[ref_assets_paper_boat_webp]] - concept
-- [[ref_assets_paper_card_webp]] - concept
-- [[ref_assets_paper_fir_1_webp]] - concept
-- [[ref_assets_paper_fir_2_webp]] - concept
-- [[ref_assets_paper_fish_a_webp]] - concept
-- [[ref_assets_paper_fish_b_webp]] - concept
-- [[ref_assets_paper_forest_fall_0_webp]] - concept
-- [[ref_assets_paper_forest_fall_1_webp]] - concept
-- [[ref_assets_paper_forest_home_0_webp]] - concept
-- [[ref_assets_paper_forest_home_1_webp]] - concept
-- [[ref_assets_paper_forest_home_2_webp]] - concept
-- [[ref_assets_paper_forest_home_3_webp]] - concept
-- [[ref_assets_paper_forest_home_4_webp]] - concept
-- [[ref_assets_paper_forest_home_5_webp]] - concept
-- [[ref_assets_paper_forest_home_6_webp]] - concept
-- [[ref_assets_paper_forest_home_7_webp]] - concept
-- [[ref_assets_paper_forest_home_land_0_webp]] - concept
-- [[ref_assets_paper_forest_home_land_1_webp]] - concept
-- [[ref_assets_paper_forest_home_land_2_webp]] - concept
-- [[ref_assets_paper_forest_home_land_3_webp]] - concept
-- [[ref_assets_paper_forest_home_land_4_webp]] - concept
-- [[ref_assets_paper_forest_home_land_5_webp]] - concept
-- [[ref_assets_paper_forest_home_sky_webp]] - concept
-- [[ref_assets_paper_forest_play_0_webp]] - concept
-- [[ref_assets_paper_forest_play_1_webp]] - concept
-- [[ref_assets_paper_forest_play_land_0_webp]] - concept
-- [[ref_assets_paper_forest_play_land_1_webp]] - concept
-- [[ref_assets_paper_forest_play_land_2_webp]] - concept
-- [[ref_assets_paper_forest_play_land_3_webp]] - concept
-- [[ref_assets_paper_forest_play_land_4_webp]] - concept
-- [[ref_assets_paper_forest_play_sky_webp]] - concept
-- [[ref_assets_paper_grain_png]] - concept
-- [[ref_assets_paper_sea_home_0_webp]] - concept
-- [[ref_assets_paper_sea_home_1_webp]] - concept
-- [[ref_assets_paper_sea_home_2_webp]] - concept
-- [[ref_assets_paper_sea_home_3_webp]] - concept
-- [[ref_assets_paper_sea_home_4_webp]] - concept
-- [[ref_assets_paper_sea_home_5_webp]] - concept
-- [[ref_assets_paper_sea_home_6_webp]] - concept
-- [[ref_assets_paper_sea_home_land_0_webp]] - concept
-- [[ref_assets_paper_sea_home_land_1_webp]] - concept
-- [[ref_assets_paper_sea_home_land_2_webp]] - concept
-- [[ref_assets_paper_sea_home_land_3_webp]] - concept
-- [[ref_assets_paper_sea_home_land_4_webp]] - concept
-- [[ref_assets_paper_sea_home_land_5_webp]] - concept
-- [[ref_assets_paper_sea_home_sky_webp]] - concept
-- [[ref_assets_paper_sea_play_0_webp]] - concept
-- [[ref_assets_paper_sea_play_1_webp]] - concept
-- [[ref_assets_paper_sea_play_2_webp]] - concept
-- [[ref_assets_paper_sea_play_3_webp]] - concept
-- [[ref_assets_paper_sea_play_4_webp]] - concept
-- [[ref_assets_paper_sea_play_5_webp]] - concept
-- [[ref_assets_paper_sea_play_6_webp]] - concept
-- [[ref_assets_paper_sea_play_land_0_webp]] - concept
-- [[ref_assets_paper_sea_play_land_1_webp]] - concept
-- [[ref_assets_paper_sea_play_land_2_webp]] - concept
-- [[ref_assets_paper_sea_play_land_3_webp]] - concept
-- [[ref_assets_paper_sea_play_land_4_webp]] - concept
-- [[ref_assets_paper_sea_play_sky_webp]] - concept
-- [[ref_assets_paper_weed_1_webp]] - concept
-- [[ref_assets_paper_weed_2_webp]] - concept
-- [[ref_assets_paper_wing_far_webp]] - concept
-- [[ref_assets_paper_wing_near_webp]] - concept
+- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
+- [[BR]] - code - src/components/codePlayer/write.ts
+- [[C]] - code - src/components/codePlayer/write.ts
+- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
+- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeRow]] - code - src/components/codePlayer/write.ts
+- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
+- [[Data_1]] - code - src/components/codePlayer/CodeStage.tsx
+- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
+- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
+- [[Line]] - code - src/components/codePlayer/write.ts
+- [[Part]] - code - src/components/codePlayer/write.ts
+- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
+- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
+- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
+- [[SPREAD]] - code - src/components/codePlayer/crt.ts
+- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[SceneAt]] - code - src/components/codePlayer/sceneMath.ts
+- [[Token]] - code - src/components/codePlayer/write.ts
+- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[c()]] - code - src/components/codePlayer/write.ts
+- [[call()_1]] - code - src/components/codePlayer/write.ts
+- [[camel()]] - code - src/components/codePlayer/write.ts
+- [[cell()]] - code - src/components/codePlayer/write.ts
+- [[cells()]] - code - src/components/codePlayer/write.ts
+- [[close()_1]] - code - src/components/codePlayer/write.ts
+- [[crt.ts]] - code - src/components/codePlayer/crt.ts
+- [[crtShader()]] - code - src/components/codePlayer/crt.ts
+- [[cut()]] - code - src/components/codePlayer/write.ts
+- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[drop()_2]] - code - src/components/codePlayer/CodeStage.tsx
+- [[ease()]] - code - src/components/codePlayer/sceneMath.ts
+- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[end()_3]] - code - src/components/codePlayer/write.ts
+- [[fade()]] - code - src/components/codePlayer/sceneMath.ts
+- [[field()]] - code - src/components/codePlayer/write.ts
+- [[flash()]] - code - src/components/codePlayer/sceneMath.ts
+- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[galaxyUniforms()]] - code - src/components/codePlayer/sceneMath.ts
+- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[hitAt()]] - code - src/components/codePlayer/sceneMath.ts
+- [[made]] - code - src/components/codePlayer/sceneShaders.ts
+- [[nameOf()]] - code - src/components/codePlayer/write.ts
+- [[pairs()]] - code - src/components/codePlayer/write.ts
+- [[picture()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[rnd()_1]] - code - src/components/codePlayer/sceneMath.ts
+- [[row()_3]] - code - src/components/codePlayer/write.ts
+- [[row()_4]] - code - src/components/codePlayer/write.ts
+- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
+- [[sceneMath.ts]] - code - src/components/codePlayer/sceneMath.ts
+- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
+- [[shake()]] - code - src/components/codePlayer/sceneMath.ts
+- [[sinceHit()]] - code - src/components/codePlayer/sceneMath.ts
+- [[split()]] - code - src/components/codePlayer/write.ts
+- [[strip()_1]] - code - src/components/codePlayer/CodeStage.tsx
+- [[time()]] - code - src/components/codePlayer/write.ts
+- [[typing()]] - code - src/components/codePlayer/write.ts
+- [[up()]] - code - src/components/codePlayer/write.ts
+- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
+- [[waveUniforms()]] - code - src/components/codePlayer/sceneMath.ts
+- [[waves()]] - code - src/components/codePlayer/sceneMath.ts
+- [[wordsOf()]] - code - src/components/codePlayer/write.ts
+- [[write.ts]] - code - src/components/codePlayer/write.ts
+- [[writeCode()]] - code - src/components/codePlayer/write.ts
+- [[writeInfo()]] - code - src/components/codePlayer/write.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,9 +86,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[layers.ts]] - degree 72, connects to 3 communities
+- [[CodeStage.tsx]] - degree 46, connects to 10 communities
+- [[CodeStage()]] - degree 11, connects to 3 communities
+- [[write.ts]] - degree 22, connects to 1 community
+- [[sceneShaders.ts]] - degree 12, connects to 1 community
+- [[Scene()]] - degree 11, connects to 1 community

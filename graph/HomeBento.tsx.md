@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_4
 ---
 
 # HomeBento.tsx
@@ -28,7 +28,7 @@ tags:
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomIcon()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_2]] - `contains` [EXTRACTED]
+- [[TABS_1]] - `contains` [EXTRACTED]
 - [[TabIcon()_1]] - `contains` [EXTRACTED]
 - [[TabTile()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -44,10 +44,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_100]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_4

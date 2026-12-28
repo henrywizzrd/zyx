@@ -1,0 +1,85 @@
+---
+source_file: "src/components/StreakCard.tsx"
+type: "code"
+community: "Community 61"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_61
+---
+
+# StreakCard.tsx
+
+## Connections
+- [[Act]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
+- [[BALLS]] - `contains` [EXTRACTED]
+- [[Big()_1]] - `contains` [EXTRACTED]
+- [[BorderId]] - `imports` [EXTRACTED]
+- [[CODE]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[DIGITS]] - `contains` [EXTRACTED]
+- [[DISPLAY_FONT]] - `imports` [EXTRACTED]
+- [[DotNumber()]] - `contains` [EXTRACTED]
+- [[FIRS]] - `contains` [EXTRACTED]
+- [[GREYS]] - `contains` [EXTRACTED]
+- [[Kind_1]] - `contains` [EXTRACTED]
+- [[LED]] - `contains` [EXTRACTED]
+- [[Mark]] - `contains` [EXTRACTED]
+- [[PAPER_1]] - `imports` [EXTRACTED]
+- [[PAPER_EDGE]] - `imports` [EXTRACTED]
+- [[PAPER_FONT]] - `imports` [EXTRACTED]
+- [[PAPER_IMG]] - `imports` [EXTRACTED]
+- [[POP_DAYS]] - `contains` [EXTRACTED]
+- [[PaperWeek()]] - `contains` [EXTRACTED]
+- [[PopLook]] - `imports` [EXTRACTED]
+- [[Popup.tsx]] - `imports_from` [EXTRACTED]
+- [[RAMP]] - `contains` [EXTRACTED]
+- [[RingAvatar()]] - `imports` [EXTRACTED]
+- [[SOFT]] - `contains` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[SnowLayer()]] - `imports` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakCard()]] - `contains` [EXTRACTED]
+- [[StreakCardProps]] - `contains` [EXTRACTED]
+- [[StringKey]] - `imports` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[TILT]] - `contains` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[Tick()_1]] - `contains` [EXTRACTED]
+- [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
+- [[Week()]] - `contains` [EXTRACTED]
+- [[WeekDay]] - `imports` [EXTRACTED]
+- [[cookie()]] - `contains` [EXTRACTED]
+- [[fonts.ts]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[kindNow()]] - `contains` [EXTRACTED]
+- [[lastWeek()]] - `imports` [EXTRACTED]
+- [[layers.ts]] - `imports_from` [EXTRACTED]
+- [[mixed()]] - `contains` [EXTRACTED]
+- [[mono()_1]] - `imports` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[popMode]] - `imports` [EXTRACTED]
+- [[profile.ts]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[skinMode]] - `imports` [EXTRACTED]
+- [[streak.ts]] - `imports_from` [EXTRACTED]
+- [[styles_83]] - `contains` [EXTRACTED]
+- [[useFontsReady()]] - `imports` [EXTRACTED]
+- [[usePopLook()]] - `imports` [EXTRACTED]
+- [[useProfile()]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+- [[waveAt()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_61

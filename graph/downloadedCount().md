@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 58"
+community: "Community 10"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_10
 ---
 
 # downloadedCount()
@@ -15,6 +15,6 @@ tags:
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
+- [[known()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_10

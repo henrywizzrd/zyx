@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 5"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_5
 ---
 
 # shortDay()
@@ -18,4 +18,4 @@ tags:
 - [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 - [[day()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_5

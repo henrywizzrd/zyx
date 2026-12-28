@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 35"
+community: "Community 28"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_28
 ---
 
 # SURGE
@@ -15,4 +15,4 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
 community: "Community 1"
-location: "L51"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # MOVE
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

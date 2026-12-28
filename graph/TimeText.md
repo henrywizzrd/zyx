@@ -15,7 +15,7 @@ tags:
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmt()_1]] - `calls` [EXTRACTED]
+- [[fmt()]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 - [[useScrubSec()]] - `calls` [EXTRACTED]
 

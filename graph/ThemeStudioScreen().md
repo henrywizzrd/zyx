@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 27"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_27
 ---
 
 # ThemeStudioScreen()
@@ -17,11 +17,11 @@ tags:
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[GlassPane()]] - `calls` [EXTRACTED]
 - [[HomeArt]] - `calls` [EXTRACTED]
-- [[Label()]] - `calls` [EXTRACTED]
+- [[Label()_1]] - `calls` [EXTRACTED]
 - [[LookShelf()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
-- [[Seg()_2]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[StickyButton()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_27

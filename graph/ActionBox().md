@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 103"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_103
 ---
 
 # ActionBox()
@@ -18,7 +18,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TicketPost.tsx]] - `contains` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
-- [[pulse()_1]] - `contains` [EXTRACTED]
+- [[pulse()]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_103

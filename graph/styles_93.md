@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 77"
-location: "L223"
+community: "Community 72"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
+- [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,23 +1,19 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/components/LabStamp.tsx"
 type: "code"
-community: "Community 79"
-location: "L37"
+community: "Community 18"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_18
 ---
 
 # read()
 
 ## Connections
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[pickHue()]] - `calls` [EXTRACTED]
-- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[thumbCandidates()]] - `calls` [EXTRACTED]
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
-- [[useToonFace()]] - `calls` [EXTRACTED]
+- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[ref_expo_application]] - `imports_from` [EXTRACTED]
+- [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_86
 ---
 
 # AlexScreen.tsx
@@ -51,7 +51,7 @@ tags:
 - [[setAlexLook()]] - `imports` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_23]] - `contains` [EXTRACTED]
+- [[styles_106]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAlexLook()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_86

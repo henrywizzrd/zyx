@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatementScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 5"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_5
 ---
 
 # StatementScreen()
@@ -15,8 +15,8 @@ tags:
 - [[DonorRow()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
-- [[Seg()_2]] - `calls` [EXTRACTED]
+- [[Row()_8]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[StatementScreen.tsx]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wayOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_5

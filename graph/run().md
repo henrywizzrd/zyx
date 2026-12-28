@@ -1,18 +1,20 @@
 ---
-source_file: "scripts/test/paused-spot.test.js"
+source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 129"
-location: "L13"
+community: "Community 112"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_112
 ---
 
 # run()
 
 ## Connections
-- [[paused-spot.test.js]] - `contains` [EXTRACTED]
-- [[st()]] - `calls` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[notificationAsync()]] - `calls` [EXTRACTED]
+- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_112

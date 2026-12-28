@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 135"
-location: "L220"
+community: "Community 134"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_134
 ---
 
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_134

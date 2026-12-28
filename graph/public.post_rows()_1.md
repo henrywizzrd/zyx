@@ -1,22 +1,22 @@
 ---
-source_file: "supabase/004_community.sql"
+source_file: "supabase/005_name_tag.sql"
 type: "code"
-community: "Community 60"
-location: "L64"
+community: "Community 62"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_62
 ---
 
 # public.post_rows()
 
 ## Connections
-- [[004_community.sql]] - `contains` [EXTRACTED]
+- [[005_name_tag.sql]] - `contains` [EXTRACTED]
 - [[public.follows]] - `reads_from` [EXTRACTED]
 - [[public.post_comments]] - `reads_from` [EXTRACTED]
 - [[public.post_likes]] - `reads_from` [EXTRACTED]
 - [[public.posts]] - `reads_from` [EXTRACTED]
 - [[public.profiles]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_62

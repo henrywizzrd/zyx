@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 13"
-location: "L316"
+community: "Community 24"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_24
 ---
 
 # renderBody()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[ActionSheetProvider()]] - `contains` [EXTRACTED]
 - [[InputBody()]] - `calls` [EXTRACTED]
-- [[Piece()]] - `calls` [EXTRACTED]
+- [[Piece()_1]] - `calls` [EXTRACTED]
 - [[PopButtons()]] - `calls` [EXTRACTED]
-- [[PopRow()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToggleRow()]] - `calls` [EXTRACTED]
@@ -26,8 +26,8 @@ tags:
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[playlistHas()]] - `calls` [EXTRACTED]
-- [[quick()_1]] - `calls` [EXTRACTED]
+- [[quick()]] - `calls` [EXTRACTED]
 - [[removeFromPlaylist()]] - `calls` [EXTRACTED]
 - [[songActions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_24

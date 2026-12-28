@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedScreen.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_79
 ---
 
 # FeedScreen.tsx
@@ -34,7 +34,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[renderPost()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_37]] - `contains` [EXTRACTED]
+- [[styles_99]] - `contains` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFeed()]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_79

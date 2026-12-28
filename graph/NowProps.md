@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/types.ts"
 type: "code"
-community: "Community 127"
+community: "Community 153"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_153
 ---
 
 # NowProps
@@ -18,4 +18,4 @@ tags:
 - [[sync.tsx]] - `imports` [EXTRACTED]
 - [[widgetstypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_153

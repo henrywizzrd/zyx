@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/paper/Scene.tsx"
 type: "code"
-community: "Community 40"
-location: "L209"
+community: "Community 38"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_38
 ---
 
 # PaperGround
@@ -19,4 +19,4 @@ tags:
 - [[Scene.tsx]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_38

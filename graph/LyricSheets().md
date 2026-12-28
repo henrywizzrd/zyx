@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L354"
+community: "Community 1"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # LyricSheets()
@@ -18,6 +18,6 @@ tags:
 - [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
 - [[sizeOf()]] - `contains` [EXTRACTED]
-- [[topOf()_1]] - `contains` [EXTRACTED]
+- [[topOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

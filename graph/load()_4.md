@@ -1,22 +1,21 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 57"
-location: "L43"
+community: "Community 9"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_9
 ---
 
 # load()
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
-- [[kvGet()]] - `calls` [EXTRACTED]
-- [[noteBlurMotion()]] - `calls` [EXTRACTED]
-- [[setBlurPick()]] - `calls` [EXTRACTED]
-- [[useBlurLevel()]] - `calls` [EXTRACTED]
-- [[useBlurPick()]] - `calls` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
+- [[emitPostPatch()]] - `calls` [EXTRACTED]
+- [[fetchComments()]] - `calls` [EXTRACTED]
+- [[remove()_1]] - `calls` [EXTRACTED]
+- [[send()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_9

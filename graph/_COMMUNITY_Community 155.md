@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 155
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
-- [[like()]] - code - src/components/feed/InlineComments.tsx
-- [[load()]] - code - src/components/feed/InlineComments.tsx
-- [[patch()]] - code - src/components/feed/InlineComments.tsx
-- [[row()_2]] - code - src/components/feed/InlineComments.tsx
-- [[send()]] - code - src/components/feed/InlineComments.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app]] - code - scripts/ci/android-release-tuning.js
+- [[fs_10]] - code - scripts/ci/android-release-tuning.js
+- [[g]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile]] - code - scripts/ci/android-release-tuning.js
+- [[more]] - code - scripts/ci/android-release-tuning.js
+- [[path_11]] - code - scripts/ci/android-release-tuning.js
+- [[props_8]] - code - scripts/ci/android-release-tuning.js
+- [[propsFile]] - code - scripts/ci/android-release-tuning.js
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,20 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[InlineComments()]] - degree 17, connects to 7 communities
-- [[row()_2]] - degree 10, connects to 4 communities
-- [[send()]] - degree 4, connects to 2 communities
-- [[like()]] - degree 4, connects to 1 community
-- [[load()]] - degree 3, connects to 1 community
+- [[android-release-tuning.js]] - degree 11, connects to 2 communities

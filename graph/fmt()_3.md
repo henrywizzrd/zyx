@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 14"
-location: "L59"
+community: "Community 1"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_1
 ---
 
 # fmt()
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
-- [[ProgressBar]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Times]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_1

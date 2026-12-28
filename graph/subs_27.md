@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 67"
-location: "L48"
+community: "Community 65"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_65
 ---
 
 # subs
 
 ## Connections
-- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
+- [[importJob.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_65

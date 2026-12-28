@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L250"
+community: "Community 1"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # useSung()
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[PaperNowPlaying()]] - `calls` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[leadOf()]] - `calls` [EXTRACTED]
 - [[songNow()]] - `calls` [EXTRACTED]
+- [[sungAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

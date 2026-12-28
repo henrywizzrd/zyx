@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/sync.tsx"
 type: "code"
-community: "Community 137"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_135
 ---
 
 # sync.tsx
@@ -18,7 +18,7 @@ tags:
 - [[NowProps]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakProps]] - `imports` [EXTRACTED]
-- [[Sync()]] - `contains` [EXTRACTED]
+- [[Sync()_1]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[WidgetSync()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_135

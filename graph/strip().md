@@ -1,20 +1,23 @@
 ---
-source_file: "src/components/codePlayer/CodeStage.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 15"
-location: "L60"
+community: "Community 1"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_1
 ---
 
 # strip()
 
 ## Connections
-- [[CodeStage.tsx]] - `contains` [EXTRACTED]
-- [[Scene()]] - `calls` [EXTRACTED]
-- [[drawTokens()]] - `calls` [EXTRACTED]
-- [[picture()_1]] - `calls` [EXTRACTED]
+- [[APath_1]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[crest()]] - `calls` [EXTRACTED]
+- [[env()]] - `calls` [EXTRACTED]
+- [[sm()]] - `calls` [EXTRACTED]
+- [[strip()]] - `calls` [EXTRACTED]
+- [[swell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_1

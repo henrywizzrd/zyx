@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/debug/FpsMeter.tsx"
 type: "code"
-community: "Community 45"
-location: "L168"
+community: "Community 50"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_50
 ---
 
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_50

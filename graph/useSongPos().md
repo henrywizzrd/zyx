@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L104"
+community: "Community 1"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # useSongPos()
@@ -16,4 +16,4 @@ tags:
 - [[TimeLine_1]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

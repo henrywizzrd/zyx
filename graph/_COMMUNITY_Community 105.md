@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[FindSongSheet()]] - code - src/components/FindSongSheet.tsx
-- [[FindSongSheet.tsx]] - code - src/components/FindSongSheet.tsx
-- [[MissingList]] - code - src/data/importMissing.ts
-- [[MissingSong]] - code - src/data/importMissing.ts
-- [[afterFound()]] - code - src/data/importMissing.ts
-- [[all()]] - code - src/data/importMissing.ts
-- [[clock()]] - code - src/components/FindSongSheet.tsx
-- [[findClosest()]] - code - src/music/spotifyImport.ts
-- [[forgetMissing()]] - code - src/data/importMissing.ts
-- [[hear()]] - code - src/components/FindSongSheet.tsx
-- [[importMissing.ts]] - code - src/data/importMissing.ts
-- [[keepMissing()]] - code - src/data/importMissing.ts
-- [[leaveOut()]] - code - src/data/importMissing.ts
-- [[placeFor()]] - code - src/data/importMissing.ts
-- [[preview()]] - code - src/components/FindSongSheet.tsx
-- [[putFound()]] - code - src/data/importMissing.ts
-- [[quiet()]] - code - src/components/FindSongSheet.tsx
-- [[searchLine()]] - code - src/music/spotifyImport.ts
+- [[OUT]] - code - scripts/ci/app-source.js
+- [[app-source.js]] - code - scripts/ci/app-source.js
+- [[app-update.test.js]] - code - scripts/test/app-update.test.js
+- [[assert]] - code - scripts/test/app-update.test.js
+- [[asset()]] - code - scripts/test/app-update.test.js
+- [[entry()]] - code - scripts/ci/app-source.js
+- [[fs]] - code - scripts/ci/app-source.js
+- [[fs_1]] - code - scripts/test/app-update.test.js
+- [[mod]] - code - scripts/test/app-update.test.js
+- [[path_1]] - code - scripts/ci/app-source.js
+- [[path_2]] - code - scripts/test/app-update.test.js
+- [[pure]] - code - scripts/test/app-update.test.js
+- [[ref_path]] - concept
+- [[rel]] - code - scripts/test/app-update.test.js
+- [[source()]] - code - scripts/ci/app-source.js
+- [[src_1]] - code - scripts/test/app-update.test.js
+- [[test]] - code - scripts/test/app-update.test.js
+- [[ts]] - code - scripts/test/app-update.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,35 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
-- [[FindSongSheet.tsx]] - degree 39, connects to 18 communities
-- [[importMissing.ts]] - degree 26, connects to 9 communities
-- [[FindSongSheet()]] - degree 23, connects to 8 communities
-- [[putFound()]] - degree 10, connects to 4 communities
-- [[keepMissing()]] - degree 7, connects to 2 communities
+- [[ref_path]] - degree 12, connects to 10 communities
+- [[app-update.test.js]] - degree 17, connects to 4 communities
+- [[app-source.js]] - degree 8, connects to 1 community

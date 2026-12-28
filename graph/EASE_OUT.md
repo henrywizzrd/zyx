@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 13"
+community: "Community 4"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_4
 ---
 
 # EASE_OUT
@@ -36,4 +36,4 @@ tags:
 - [[kit.tsx]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_4

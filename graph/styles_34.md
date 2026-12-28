@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 26"
-location: "L339"
+community: "Community 28"
+location: "L481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_28
 ---
 
 # styles
 
 ## Connections
-- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_28

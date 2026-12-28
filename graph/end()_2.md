@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 147"
-location: "L99"
+community: "Community 141"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_141
 ---
 
 # end()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[Scale()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_141

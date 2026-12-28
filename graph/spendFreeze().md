@@ -1,25 +1,25 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 56"
-location: "L139"
+community: "Community 52"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_52
 ---
 
 # spendFreeze()
 
 ## Connections
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
+- [[StreakPopup()]] - `calls` [EXTRACTED]
 - [[bump()]] - `calls` [EXTRACTED]
-- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[dayKey()]] - `calls` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_1]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[dot-enter()]] - code - scripts/test/feed-audio.test.js
+- [[dot-on()]] - code - scripts/test/feed-audio.test.js
+- [[dot-start()]] - code - scripts/test/feed-audio.test.js
+- [[assert_1]] - code - scripts/test/feed-audio.test.js
+- [[feed-audio.test.js]] - code - scripts/test/feed-audio.test.js
+- [[file]] - code - scripts/test/feed-audio.test.js
+- [[fs_3]] - code - scripts/test/feed-audio.test.js
+- [[m]] - code - scripts/test/feed-audio.test.js
+- [[path_4]] - code - scripts/test/feed-audio.test.js
+- [[ref_assert]] - concept
+- [[ref_typescript]] - concept
+- [[song()]] - code - scripts/test/feed-audio.test.js
+- [[ts_1]] - code - scripts/test/feed-audio.test.js
+- [[w]] - code - scripts/test/feed-audio.test.js
+- [[wait()]] - code - scripts/test/feed-audio.test.js
+- [[world()]] - code - scripts/test/feed-audio.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 63]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[LeafCanvas()]] - degree 12, connects to 4 communities
-- [[SnowCanvas()]] - degree 11, connects to 3 communities
-- [[StarryDrift()]] - degree 9, connects to 3 communities
-- [[CoffeeBeans()]] - degree 10, connects to 2 communities
-- [[SakuraPetals()]] - degree 10, connects to 2 communities
+- [[ref_typescript]] - degree 8, connects to 7 communities
+- [[feed-audio.test.js]] - degree 13, connects to 2 communities

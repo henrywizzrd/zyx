@@ -1,19 +1,17 @@
 ---
-source_file: "src/widgets/looks.ts"
+source_file: "src/player/epicChain.ts"
 type: "code"
-community: "Community 92"
-location: "L29"
+community: "Community 122"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_122
 ---
 
 # both()
 
 ## Connections
-- [[buildLooks()]] - `calls` [EXTRACTED]
-- [[skin()]] - `calls` [EXTRACTED]
-- [[widgetslooks.ts]] - `contains` [EXTRACTED]
+- [[epicChain()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_122

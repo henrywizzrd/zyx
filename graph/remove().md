@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
 community: "Community 36"
-location: "L107"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,6 @@ tags:
 # remove()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
-- [[deleteComment()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[LyricEditScreen()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

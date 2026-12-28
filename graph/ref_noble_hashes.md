@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 139"
+community: "Community 160"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_160
 ---
 
 # ref_noble_hashes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_139
+#graphify/concept #graphify/EXTRACTED #community/Community_160

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 59"
+community: "Community 78"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_78
 ---
 
 # run()
@@ -15,4 +15,4 @@ tags:
 - [[runLoop()]] - `calls` [EXTRACTED]
 - [[useFxClock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_78

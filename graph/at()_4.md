@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
 community: "Community 41"
-location: "L220"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # at()
 
 ## Connections
-- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
-- [[btn()_3]] - `calls` [EXTRACTED]
-- [[carvedPlain()]] - `calls` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

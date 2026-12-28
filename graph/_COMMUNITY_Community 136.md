@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 136
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Rgb]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[cache_1]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()_1]] - code - src/theme/coverGradient.ts
-- [[f()_2]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_20]] - code - src/screens/onboarding/InsideStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 17, connects to 5 communities
-- [[coverGradient()]] - degree 5, connects to 3 communities
+- [[InsideStep.tsx]] - degree 33, connects to 6 communities
+- [[BandView()]] - degree 8, connects to 3 communities
+- [[StatsDemo()]] - degree 4, connects to 1 community
+- [[LyricsDemo()]] - degree 3, connects to 1 community
+- [[PeopleDemo()]] - degree 3, connects to 1 community

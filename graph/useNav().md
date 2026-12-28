@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 13"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_13
 ---
 
 # useNav()
@@ -29,7 +29,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[Browse()]] - `calls` [EXTRACTED]
-- [[Card_2]] - `calls` [EXTRACTED]
+- [[Card_1]] - `calls` [EXTRACTED]
 - [[CardTalk()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
@@ -117,4 +117,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[usePicksModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_13

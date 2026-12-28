@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 127
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
-- [[dot-updateTimeline()]] - code - src/widgets/types.ts
-- [[Base]] - code - src/widgets/types.ts
-- [[Env]] - code - src/widgets/types.ts
-- [[Handle]] - code - src/widgets/types.ts
-- [[Look]] - code - src/widgets/types.ts
-- [[Looks]] - code - src/widgets/types.ts
-- [[NowProps]] - code - src/widgets/types.ts
-- [[StreakProps]] - code - src/widgets/types.ts
-- [[layouts.ts]] - code - src/widgets/layouts.ts
-- [[nowPlaying]] - code - src/widgets/layouts.ts
-- [[streak_1]] - code - src/widgets/layouts.ts
-- [[widgetstypes.ts]] - code - src/widgets/types.ts
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_2]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_3]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +32,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 4 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[widgetstypes.ts]] - degree 14, connects to 5 communities
-- [[NowProps]] - degree 5, connects to 3 communities
-- [[StreakProps]] - degree 5, connects to 3 communities
-- [[layouts.ts]] - degree 7, connects to 1 community
-- [[Handle]] - degree 5, connects to 1 community
+- [[presence.ts]] - degree 24, connects to 11 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
+- [[getMutuals()]] - degree 4, connects to 2 communities

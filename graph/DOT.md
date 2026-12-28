@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 113"
-location: "L25"
+community: "Community 116"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_116
 ---
 
 # DOT
 
 ## Connections
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[widgetslooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_116

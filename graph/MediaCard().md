@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 72"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_72
 ---
 
 # MediaCard()
@@ -23,4 +23,4 @@ tags:
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 6"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_20
 ---
 
 # useDraggable.ts
@@ -23,7 +23,7 @@ tags:
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Position]] - `imports` [EXTRACTED]
-- [[Rect_3]] - `contains` [EXTRACTED]
+- [[Rect_2]] - `contains` [EXTRACTED]
 - [[Target]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[anchorKey()]] - `contains` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_20

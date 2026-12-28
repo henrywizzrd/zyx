@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 29"
+community: "Community 48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_48
 ---
 
 # ref_expo_file_system
 
 ## Connections
 - [[dot-file()]] - `imports_from` [EXTRACTED]
-- [[build()_2]] - `imports_from` [EXTRACTED]
+- [[build()_4]] - `imports_from` [EXTRACTED]
 - [[checkSigning()]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports_from` [EXTRACTED]
 - [[cover()]] - `imports_from` [EXTRACTED]
@@ -20,9 +20,9 @@ tags:
 - [[deleteAppFile()]] - `imports_from` [EXTRACTED]
 - [[deleteAppFile()_1]] - `imports_from` [EXTRACTED]
 - [[deleteFile()]] - `imports_from` [EXTRACTED]
+- [[fs()_3]] - `imports_from` [EXTRACTED]
 - [[fs()_1]] - `imports_from` [EXTRACTED]
 - [[fs()_2]] - `imports_from` [EXTRACTED]
-- [[fs()_3]] - `imports_from` [EXTRACTED]
 - [[fs()]] - `imports_from` [EXTRACTED]
 - [[icons()]] - `imports_from` [EXTRACTED]
 - [[keepImage()]] - `imports_from` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[setRoomCover()]] - `imports_from` [EXTRACTED]
 - [[uploadImage()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_29
+#graphify/concept #graphify/EXTRACTED #community/Community_48

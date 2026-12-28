@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L47"
+community: "Community 47"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_47
 ---
 
 # fmt()
 
 ## Connections
-- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Times_1]] - `calls` [EXTRACTED]
+- [[VinylArc]] - `calls` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_47

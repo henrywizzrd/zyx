@@ -1,18 +1,19 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 79"
-location: "L19"
+community: "Community 116"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_116
 ---
 
 # hex()
 
 ## Connections
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
+- [[buildLooks()]] - `calls` [EXTRACTED]
+- [[from()]] - `calls` [EXTRACTED]
+- [[widgetslooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_116

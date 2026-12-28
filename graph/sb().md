@@ -1,21 +1,20 @@
 ---
-source_file: "src/data/backup.ts"
+source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 102"
-location: "L14"
+community: "Community 104"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_104
 ---
 
 # sb()
 
 ## Connections
-- [[backup.ts]] - `contains` [EXTRACTED]
-- [[restore()]] - `calls` [EXTRACTED]
-- [[restoreShared()]] - `calls` [EXTRACTED]
+- [[coverUrl()]] - `calls` [EXTRACTED]
+- [[sharedSync.ts]] - `contains` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[upload()]] - `calls` [EXTRACTED]
+- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_104

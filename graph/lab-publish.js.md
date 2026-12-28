@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 106"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_111
 ---
 
 # lab-publish.js
@@ -24,7 +24,7 @@ tags:
 - [[meta]] - `contains` [EXTRACTED]
 - [[path_3]] - `contains` [EXTRACTED]
 - [[publicUrl()]] - `contains` [EXTRACTED]
-- [[put()_1]] - `contains` [EXTRACTED]
+- [[put()]] - `contains` [EXTRACTED]
 - [[ref_crypto]] - `imports_from` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_path]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[unchanged()]] - `contains` [EXTRACTED]
 - [[{ createClient }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_111

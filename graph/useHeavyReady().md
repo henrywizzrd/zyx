@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/lightOpen.ts"
 type: "code"
-community: "Community 22"
+community: "Community 53"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_53
 ---
 
 # useHeavyReady()
@@ -15,7 +15,7 @@ tags:
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[lightOpen.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_53

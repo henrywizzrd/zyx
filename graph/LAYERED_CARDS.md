@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 101"
+community: "Community 126"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_126
 ---
 
 # LAYERED_CARDS
@@ -16,4 +16,4 @@ tags:
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_126

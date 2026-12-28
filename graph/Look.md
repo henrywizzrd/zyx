@@ -1,18 +1,17 @@
 ---
-source_file: "src/widgets/types.ts"
+source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 127"
-location: "L4"
+community: "Community 103"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_103
 ---
 
 # Look
 
 ## Connections
-- [[widgetslooks.ts]] - `imports` [EXTRACTED]
-- [[widgetstypes.ts]] - `contains` [EXTRACTED]
+- [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_103

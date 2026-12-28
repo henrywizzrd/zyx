@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 148"
+community: "Community 162"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_162
 ---
 
 # ToonSnow.tsx
@@ -27,6 +27,7 @@ tags:
 - [[SkinFill.tsx]] - `imports_from` [EXTRACTED]
 - [[SnowCap]] - `contains` [EXTRACTED]
 - [[SnowLayer()]] - `contains` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
@@ -42,7 +43,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[snowCapPath()]] - `contains` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_24]] - `contains` [EXTRACTED]
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_162

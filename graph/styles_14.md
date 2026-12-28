@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 118"
-location: "L141"
+community: "Community 129"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_129
 ---
 
 # styles
 
 ## Connections
-- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_129

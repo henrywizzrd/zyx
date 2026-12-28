@@ -1,18 +1,18 @@
 ---
-source_file: "src/data/appUpdate.ts"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 30"
-location: "L129"
+community: "Community 130"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_130
 ---
 
 # subscribe()
 
 ## Connections
-- [[appUpdate.ts]] - `contains` [EXTRACTED]
-- [[useUpdate()]] - `indirect_call` [INFERRED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
+- [[useLiquidEpoch()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_130

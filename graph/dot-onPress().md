@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 126"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_126
 ---
 
 # .onPress()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ProfileRound]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_126

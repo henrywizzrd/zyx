@@ -1,22 +1,23 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 16"
-location: "L115"
+community: "Community 57"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_57
 ---
 
 # tile()
 
 ## Connections
-- [[FeedOptions()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[isCode()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[setFeedPrefs()]] - `calls` [EXTRACTED]
+- [[ToonFill()]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
+- [[fade()_1]] - `calls` [EXTRACTED]
+- [[go()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_57

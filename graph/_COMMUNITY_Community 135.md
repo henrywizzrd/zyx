@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 135
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[MaskedView_1]] - code - src/components/Glass.tsx
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[ring()]] - code - src/components/Glass.tsx
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_19]] - code - src/components/MiniPlayer.tsx
+- [[Lib]] - code - src/widgets/sync.tsx
+- [[Sync()_1]] - code - src/widgets/sync.tsx
+- [[WidgetSync()]] - code - src/widgets/sync.tsx
+- [[bigThumb()]] - code - src/components/Cover.tsx
+- [[cover()]] - code - src/widgets/sync.tsx
+- [[hasWidgets]] - code - src/widgets/looks.ts
+- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
+- [[ref_expo_constants]] - concept
+- [[ref_expo_widgets]] - concept
+- [[run()_1]] - code - src/widgets/sync.tsx
+- [[scheme()]] - code - src/widgets/sync.tsx
+- [[sync.tsx]] - code - src/widgets/sync.tsx
+- [[widgets()]] - code - src/widgets/sync.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,28 +30,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 146]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 174]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 153]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 12 communities
-- [[solidShadow()]] - degree 11, connects to 7 communities
-- [[MiniPlayer()]] - degree 12, connects to 4 communities
-- [[ArtSlab()]] - degree 10, connects to 4 communities
-- [[pressIn()]] - degree 2, connects to 1 community
+- [[sync.tsx]] - degree 32, connects to 17 communities
+- [[Sync()_1]] - degree 15, connects to 9 communities
+- [[bigThumb()]] - degree 7, connects to 3 communities
+- [[widgets()]] - degree 6, connects to 3 communities
+- [[cover()]] - degree 5, connects to 2 communities

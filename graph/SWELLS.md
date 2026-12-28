@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Sea.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 89"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_89
 ---
 
 # SWELLS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Sea.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_89

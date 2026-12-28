@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
-community: "Community 98"
-location: "L101"
+community: "Community 36"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_36
 ---
 
 # hear()
 
 ## Connections
-- [[RoomPage()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
-- [[setRoomSize()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_36

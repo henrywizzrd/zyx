@@ -1,17 +1,23 @@
 ---
-source_file: "src/data/feedSwipe.ts"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 31"
-location: "L166"
+community: "Community 35"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_35
 ---
 
 # add()
 
 ## Connections
-- [[useSwipePile()]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[addToCollection()]] - `calls` [EXTRACTED]
+- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
+- [[itemKey()]] - `calls` [EXTRACTED]
+- [[removeFromCollection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_35

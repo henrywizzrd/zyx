@@ -1,35 +1,39 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_13
 ---
 
 # LiveTabScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[Bone()]] - `imports` [EXTRACTED]
 - [[ClosedSign()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[HEADER_GAP]] - `imports` [EXTRACTED]
 - [[HEADER_H]] - `imports` [EXTRACTED]
+- [[HOME_TOP]] - `imports` [EXTRACTED]
+- [[HungSign()]] - `imports` [EXTRACTED]
 - [[Image()]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LIVE_CLOSED]] - `contains` [EXTRACTED]
 - [[LIVE_RED]] - `imports` [EXTRACTED]
 - [[LiveTabScreen()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PageScene()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()]] - `imports` [EXTRACTED]
+- [[Pulse()_3]] - `imports` [EXTRACTED]
 - [[Room]] - `imports` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
+- [[Scene.tsx]] - `imports_from` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
@@ -47,12 +51,13 @@ tags:
 - [[WinFill()]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
-- [[cover()_4]] - `contains` [EXTRACTED]
+- [[cover()_2]] - `contains` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_6]] - `contains` [EXTRACTED]
+- [[fmt()_4]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
+- [[isPaper()]] - `imports` [EXTRACTED]
 - [[joinRoomByCode()]] - `imports` [EXTRACTED]
 - [[listPublicRooms()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -67,14 +72,15 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_110]] - `contains` [EXTRACTED]
+- [[styles_17]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
+- [[usePaperScale()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_13

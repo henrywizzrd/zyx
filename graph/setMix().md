@@ -18,6 +18,6 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[fxTick()]] - `calls` [EXTRACTED]
 - [[reopen()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

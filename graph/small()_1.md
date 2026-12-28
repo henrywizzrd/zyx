@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L466"
+community: "Community 45"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_45
 ---
 
 # small()
 
 ## Connections
-- [[PaperNowPlaying()]] - `contains` [EXTRACTED]
+- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_45

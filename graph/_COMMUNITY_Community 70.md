@@ -8,35 +8,35 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[Airplay]] - code - src/components/deck/OutputChip.tsx
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
-- [[PAPER_1]] - code - src/theme/skin.ts
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Route]] - code - src/components/deck/OutputChip.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[bar()_4]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_6]] - code - src/components/deck/look.ts
-- [[hsl()_1]] - code - src/components/deck/look.ts
-- [[hueOf()_1]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[ref_react_airplay]] - concept
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_91]] - code - src/components/deck/Cassette.tsx
+- [[dot-cancel()]] - code - src/data/appUpdate.ts
+- [[Asset]] - code - src/data/appUpdate.ts
+- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
+- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
+- [[IDLE_1]] - code - src/data/appUpdate.ts
+- [[INSTALLERS]] - code - src/data/appUpdate.ts
+- [[Installer]] - code - src/data/appUpdate.ts
+- [[Job]] - code - src/data/appUpdate.ts
+- [[RELEASES_URL]] - code - src/data/appUpdate.ts
+- [[Release]] - code - src/data/appUpdate.ts
+- [[SOURCE_URL]] - code - src/data/appUpdate.ts
+- [[Saved_1]] - code - src/data/appUpdate.ts
+- [[State]] - code - src/data/appUpdate.ts
+- [[Task]] - code - src/data/appUpdate.ts
+- [[apkFile()]] - code - src/data/appUpdate.ts
+- [[appUpdate.ts]] - code - src/data/appUpdate.ts
+- [[downloadApk()]] - code - src/data/appUpdate.ts
+- [[freshOf()]] - code - src/data/appUpdate.ts
+- [[fs()_3]] - code - src/data/appUpdate.ts
+- [[installerLink()]] - code - src/data/appUpdate.ts
+- [[is32()]] - code - src/data/appUpdate.ts
+- [[n()]] - code - src/data/appUpdate.ts
+- [[newer()]] - code - src/data/appUpdate.ts
+- [[parseRelease()]] - code - src/data/appUpdate.ts
+- [[releaseNotes()]] - code - src/data/appUpdate.ts
+- [[subs_29]] - code - src/data/appUpdate.ts
+- [[subscribe()_5]] - code - src/data/appUpdate.ts
+- [[useInstaller()]] - code - src/data/appUpdate.ts
+- [[useUpdate()]] - code - src/data/appUpdate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,29 +46,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 33 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 171]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 23, connects to 10 communities
-- [[Cassette.tsx]] - degree 22, connects to 7 communities
-- [[OutputChip.tsx]] - degree 16, connects to 7 communities
-- [[PAPER_1]] - degree 6, connects to 5 communities
-- [[DeckLook]] - degree 8, connects to 4 communities
+- [[appUpdate.ts]] - degree 53, connects to 10 communities
+- [[useUpdate()]] - degree 11, connects to 3 communities
+- [[downloadApk()]] - degree 9, connects to 2 communities
+- [[fs()_3]] - degree 6, connects to 2 communities
+- [[apkFile()]] - degree 4, connects to 1 community

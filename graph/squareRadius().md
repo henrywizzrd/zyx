@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 10"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_10
 ---
 
 # squareRadius()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[Avatar()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[Recent()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
-- [[SongRow]] - `calls` [EXTRACTED]
+- [[SongRow_1]] - `calls` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[popSkip()]] - `calls` [EXTRACTED]
 - [[popToggle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_10

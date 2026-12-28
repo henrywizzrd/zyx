@@ -35,7 +35,7 @@ tags:
 - [[setDepth()]] - `calls` [EXTRACTED]
 - [[setHallLevel()]] - `calls` [EXTRACTED]
 - [[setRoomSize()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()_3]] - `calls` [EXTRACTED]
 - [[waitForSource()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

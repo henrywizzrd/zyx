@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 86"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_86
 ---
 
 # Alex()
@@ -18,11 +18,10 @@ tags:
 - [[AlexChoice()]] - `calls` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
 - [[AlexPixel]] - `calls` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
 - [[AlexScreen()]] - `calls` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_86

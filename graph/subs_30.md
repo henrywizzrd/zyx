@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 79"
-location: "L17"
+community: "Community 73"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_73
 ---
 
 # subs
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_73

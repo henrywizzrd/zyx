@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L446"
+community: "Community 10"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_10
 ---
 
 # openAddMenu()
@@ -15,4 +15,4 @@ tags:
 - [[AddHero()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_10

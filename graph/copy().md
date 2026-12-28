@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
-community: "Community 107"
-location: "L80"
+community: "Community 36"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_36
 ---
 
 # copy()
 
 ## Connections
-- [[QrCard()]] - `contains` [EXTRACTED]
+- [[LyricEditScreen()]] - `contains` [EXTRACTED]
+- [[moved()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_36

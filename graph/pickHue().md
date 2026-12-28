@@ -1,21 +1,21 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 79"
+community: "Community 101"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_101
 ---
 
 # pickHue()
 
 ## Connections
 - [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[read()_3]] - `calls` [EXTRACTED]
-- [[toHsl()_2]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
+- [[toHsl()]] - `calls` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 - [[updateCoverTint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_101

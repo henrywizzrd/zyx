@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 1"
-location: "L61"
+community: "Community 101"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_101
 ---
 
 # f()
 
 ## Connections
-- [[toRgb()]] - `contains` [EXTRACTED]
+- [[hsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_101

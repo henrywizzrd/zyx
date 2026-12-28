@@ -1,17 +1,17 @@
 ---
-source_file: "src/widgets/sync.tsx"
+source_file: "src/components/paper/layers.ts"
 type: "code"
-community: "Community 150"
-location: "L89"
+community: "Community 181"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_181
 ---
 
 # put()
 
 ## Connections
-- [[icons()]] - `contains` [EXTRACTED]
+- [[viewsOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_181

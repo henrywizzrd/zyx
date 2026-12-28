@@ -1,58 +1,56 @@
 ---
 type: community
-members: 45
+members: 43
 ---
 
 # Community 39
 
-**Members:** 45 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[create()]] - code - src/screens/AuthScreen.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[pick()_3]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[ref_expo_web_browser]] - concept
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()]] - code - src/screens/AuthScreen.tsx
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_6]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verify()]] - code - src/screens/AuthScreen.tsx
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[dot-open()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[BAND_2]] - code - src/components/codeui/TopPath.tsx
+- [[BAND_END]] - code - src/components/codeui/TopPath.tsx
+- [[BAND_TOP]] - code - src/components/codeui/TopPath.tsx
+- [[BAR_H]] - code - src/components/codeui/Win.tsx
+- [[Btn()_2]] - code - src/components/codeui/TopPath.tsx
+- [[DeskItem]] - code - src/components/codeui/HomeWins.tsx
+- [[Dots]] - code - src/components/codeui/Win.tsx
+- [[HomeDesk()]] - code - src/components/codeui/HomeWins.tsx
+- [[HomeWins.tsx]] - code - src/components/codeui/HomeWins.tsx
+- [[IconName_1]] - code - src/components/codeui/Win.tsx
+- [[LibraryWindow()]] - code - src/components/codeui/LibraryWins.tsx
+- [[MONO]] - code - src/components/codeui/Win.tsx
+- [[MaskedView_8]] - code - src/screens/ArtistScreen.tsx
+- [[Path()]] - code - src/components/codeui/Win.tsx
+- [[Playing()]] - code - src/components/codeui/TopPath.tsx
+- [[RecentRows()]] - code - src/components/codeui/HomeWins.tsx
+- [[TOP_PATH_H]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath()]] - code - src/components/codeui/TopPath.tsx
+- [[TopPath.tsx]] - code - src/components/codeui/TopPath.tsx
+- [[WIN_GAP]] - code - src/components/codeui/Win.tsx
+- [[Win()]] - code - src/components/codeui/Win.tsx
+- [[Win.tsx]] - code - src/components/codeui/Win.tsx
+- [[WinBar()]] - code - src/components/codeui/Win.tsx
+- [[WinFill()]] - code - src/components/codeui/Win.tsx
+- [[actionsEl()]] - code - src/screens/ArtistScreen.tsx
+- [[ago()]] - code - src/components/codeui/HomeWins.tsx
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[inWindow()]] - code - src/screens/LibraryScreen.tsx
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[lastDays()]] - code - src/components/codeui/HomeWins.tsx
+- [[mmss()]] - code - src/components/codeui/HomeWins.tsx
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[round()_1]] - code - src/components/codeui/HomeWins.tsx
+- [[row()_7]] - code - src/components/QueueSheet.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[slug()]] - code - src/components/codeui/Win.tsx
+- [[styles_44]] - code - src/components/codeui/HomeWins.tsx
+- [[styles_45]] - code - src/components/codeui/Win.tsx
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,42 +60,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 50]]
-- 17 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 46]]
+- 21 edges to [[_COMMUNITY_Community 40]]
+- 20 edges to [[_COMMUNITY_Community 5]]
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 10]]
+- 14 edges to [[_COMMUNITY_Community 45]]
+- 12 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 79]]
 - 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[auth.ts]] - degree 70, connects to 29 communities
-- [[AuthScreen()]] - degree 34, connects to 6 communities
-- [[sb()_6]] - degree 15, connects to 2 communities
-- [[signIn()]] - degree 8, connects to 2 communities
-- [[changeUsername()]] - degree 7, connects to 2 communities
+- [[ArtistScreen()]] - degree 43, connects to 19 communities
+- [[Win.tsx]] - degree 38, connects to 16 communities
+- [[HomeWins.tsx]] - degree 33, connects to 12 communities
+- [[WinFill()]] - degree 28, connects to 12 communities
+- [[TopPath.tsx]] - degree 28, connects to 10 communities

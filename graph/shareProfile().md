@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 6"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_6
 ---
 
 # shareProfile()
@@ -15,4 +15,4 @@ tags:
 - [[UserScreen()]] - `contains` [EXTRACTED]
 - [[userLink()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_6

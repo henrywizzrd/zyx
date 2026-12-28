@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 31"
+community: "Community 4"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_4
 ---
 
 # popMode
@@ -56,6 +56,7 @@ tags:
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
@@ -66,4 +67,4 @@ tags:
 - [[pop.ts]] - `contains` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_4

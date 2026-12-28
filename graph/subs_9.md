@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/nav/motion.tsx"
 type: "code"
 community: "Community 22"
-location: "L11"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

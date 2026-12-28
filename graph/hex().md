@@ -1,17 +1,18 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 66"
-location: "L214"
+community: "Community 101"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_101
 ---
 
 # hex()
 
 ## Connections
-- [[clientToken()]] - `contains` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_101

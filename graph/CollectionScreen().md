@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 28"
-location: "L73"
+community: "Community 30"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_30
 ---
 
 # CollectionScreen()
@@ -17,12 +17,15 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
+- [[HungCover()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
+- [[PageScene()]] - `calls` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
 - [[ReorderableScrollView()]] - `calls` [EXTRACTED]
+- [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[SongRow]] - `calls` [EXTRACTED]
+- [[SongRow_1]] - `calls` [EXTRACTED]
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
@@ -48,13 +51,14 @@ tags:
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[isDownloaded()]] - `calls` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
+- [[isPaper()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
 - [[keep()_1]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
 - [[menuFor()]] - `contains` [EXTRACTED]
 - [[onDownloadAll()]] - `contains` [EXTRACTED]
-- [[openMore()_1]] - `contains` [EXTRACTED]
+- [[openMore()]] - `contains` [EXTRACTED]
 - [[openOwner()]] - `contains` [EXTRACTED]
 - [[openSort()]] - `contains` [EXTRACTED]
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
@@ -80,6 +84,7 @@ tags:
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useOffline()]] - `calls` [EXTRACTED]
 - [[useOnlyDownloaded()]] - `calls` [EXTRACTED]
+- [[usePaperScale()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useSongMenu()]] - `calls` [EXTRACTED]
@@ -89,4 +94,4 @@ tags:
 - [[useToonFace()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_30

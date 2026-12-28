@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 77"
+community: "Community 24"
 location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_24
 ---
 
 # createPlaylist()
@@ -17,7 +17,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[alexReact()]] - `calls` [EXTRACTED]
 - [[changed()_1]] - `calls` [EXTRACTED]
-- [[create()_2]] - `calls` [EXTRACTED]
+- [[create()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[importJob.ts]] - `imports` [EXTRACTED]
 - [[newId()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[safe()]] - `calls` [EXTRACTED]
 - [[startImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_24

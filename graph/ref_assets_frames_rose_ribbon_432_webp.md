@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 55"
+community: "Community 46"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_46
 ---
 
 # ref_assets_frames_rose_ribbon_432_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_55
+#graphify/concept #graphify/EXTRACTED #community/Community_46

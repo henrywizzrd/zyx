@@ -1,19 +1,17 @@
 ---
-source_file: "src/widgets/looks.ts"
+source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 92"
-location: "L23"
+community: "Community 33"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_33
 ---
 
 # hex()
 
 ## Connections
-- [[buildLooks()]] - `calls` [EXTRACTED]
-- [[from()]] - `calls` [EXTRACTED]
-- [[widgetslooks.ts]] - `contains` [EXTRACTED]
+- [[clientToken()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_33

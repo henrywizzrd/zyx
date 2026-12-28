@@ -1,47 +1,44 @@
 ---
 type: community
-members: 34
+members: 31
 ---
 
 # Community 62
 
-**Members:** 34 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[dot-subscribe()_1]] - code - src/player/PlayerProvider.tsx
-- [[Around]] - code - src/player/pausedSpot.ts
-- [[DragContext]] - code - src/player/PlayerProvider.tsx
-- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
-- [[DragState]] - code - src/player/PlayerProvider.tsx
-- [[IDLE_1]] - code - src/player/PlayerProvider.tsx
-- [[Memo]] - code - src/player/pausedSpot.ts
-- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
-- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
-- [[Repeat]] - code - src/player/PlayerProvider.tsx
-- [[SavedSession]] - code - src/player/PlayerProvider.tsx
-- [[Spot]] - code - src/player/pausedSpot.ts
-- [[Status_2]] - code - src/player/pausedSpot.ts
-- [[Store]] - code - src/player/PlayerProvider.tsx
-- [[StoreContext]] - code - src/player/PlayerProvider.tsx
-- [[bgStats]] - code - src/data/applog.ts
-- [[bigThumb()]] - code - src/components/Cover.tsx
-- [[enqueue()]] - code - src/player/PlayerProvider.tsx
-- [[follow()]] - code - src/player/pausedSpot.ts
-- [[fresh()_1]] - code - src/player/pausedSpot.ts
-- [[leaveSong()]] - code - src/player/PlayerProvider.tsx
-- [[makeStore()]] - code - src/player/PlayerProvider.tsx
-- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
-- [[pausedSpot.ts]] - code - src/player/pausedSpot.ts
-- [[popKnown()]] - code - src/player/PlayerProvider.tsx
-- [[setFxResolver()]] - code - src/player/fxEngine.ts
-- [[setLastPlaySecs()]] - code - src/data/db.ts
-- [[single()]] - code - src/player/PlayerProvider.tsx
-- [[urlCache]] - code - src/player/PlayerProvider.tsx
-- [[urlPending]] - code - src/player/PlayerProvider.tsx
-- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.post_rows()_2]] - code - supabase/006_reposts_shared.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,63 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 27]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 113]]
+- 7 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 175]]
+- 5 edges to [[_COMMUNITY_Community 176]]
+- 5 edges to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[PlayerProvider.tsx]] - degree 131, connects to 51 communities
-- [[PlayerProvider()]] - degree 37, connects to 16 communities
-- [[bigThumb()]] - degree 7, connects to 3 communities
-- [[PlayerContextValue]] - degree 3, connects to 2 communities
-- [[bgStats]] - degree 3, connects to 2 communities
+- [[public.profiles]] - degree 37, connects to 6 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 1 community
+- [[public.post_rows()_2]] - degree 7, connects to 1 community

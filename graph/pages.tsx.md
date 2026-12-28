@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_41
 ---
 
 # pages.tsx
 
 ## Connections
-- [[APath_1]] - `contains` [EXTRACTED]
+- [[APath_2]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
@@ -46,11 +46,11 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Word()]] - `contains` [EXTRACTED]
+- [[Word()_1]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
-- [[at()_3]] - `contains` [EXTRACTED]
+- [[at()_4]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_2]] - `contains` [EXTRACTED]
+- [[clock()_3]] - `contains` [EXTRACTED]
 - [[epicChain.ts]] - `imports_from` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -74,7 +74,7 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_52]] - `contains` [EXTRACTED]
+- [[styles_61]] - `contains` [EXTRACTED]
 - [[useEchoes()]] - `imports` [EXTRACTED]
 - [[useEpicSize()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
@@ -83,4 +83,4 @@ tags:
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_41

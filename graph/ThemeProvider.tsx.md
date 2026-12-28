@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_3
 ---
 
 # ThemeProvider.tsx
@@ -18,7 +18,6 @@ tags:
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
-- [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
 - [[AmbientPresetId]] - `imports` [EXTRACTED]
@@ -80,6 +79,7 @@ tags:
 - [[Look_4]] - `contains` [EXTRACTED]
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniAnchor]] - `imports` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -145,13 +145,14 @@ tags:
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[TABS]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[TabId_1]] - `imports` [EXTRACTED]
+- [[TabId]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
 - [[ThemeContext]] - `contains` [EXTRACTED]
@@ -241,4 +242,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_3

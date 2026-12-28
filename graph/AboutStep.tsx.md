@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_31
 ---
 
 # AboutStep.tsx
@@ -16,7 +16,7 @@ tags:
 - [[AGE_IDS]] - `contains` [EXTRACTED]
 - [[AboutStep()]] - `contains` [EXTRACTED]
 - [[BackButton()]] - `imports` [EXTRACTED]
-- [[Chip()_1]] - `contains` [EXTRACTED]
+- [[Chip()]] - `contains` [EXTRACTED]
 - [[Dots()_1]] - `imports` [EXTRACTED]
 - [[Hard()]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_104]] - `contains` [EXTRACTED]
+- [[styles_39]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_31

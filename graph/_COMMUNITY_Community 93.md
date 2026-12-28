@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 93
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[db_2]] - code - scripts/ci/lab-prune.js
-- [[fs_11]] - code - scripts/ci/beta-variant.js
-- [[fs_12]] - code - scripts/ci/build-number.js
-- [[fs_13]] - code - scripts/ci/lab-prune.js
-- [[fs_14]] - code - scripts/ci/lab-variant.js
-- [[fs_15]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/build-number.js
-- [[j_2]] - code - scripts/ci/lab-variant.js
-- [[j_3]] - code - scripts/ci/set-channel.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[n]] - code - scripts/ci/build-number.js
-- [[ref_fs]] - concept
-- [[ref_supabase_supabase_js]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-prune.js
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[Step_2]] - code - src/screens/AuthScreen.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[move()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[styles_114]] - code - src/screens/AuthScreen.tsx
+- [[styles_115]] - code - src/screens/onboarding/Flow.tsx
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +39,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 28 edges to [[_COMMUNITY_Community 32]]
+- 17 edges to [[_COMMUNITY_Community 87]]
+- 13 edges to [[_COMMUNITY_Community 5]]
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 16, connects to 10 communities
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[manifest()]] - degree 2, connects to 1 community
+- [[Flow.tsx]] - degree 49, connects to 13 communities
+- [[AuthScreen.tsx]] - degree 45, connects to 10 communities
+- [[AboutFlow()]] - degree 23, connects to 6 communities
+- [[useDot()]] - degree 17, connects to 4 communities
+- [[WelcomeStep()]] - degree 10, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/LibraryWins.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_10
 ---
 
 # LibraryWins.tsx
@@ -18,7 +18,7 @@ tags:
 - [[Dash()]] - `contains` [EXTRACTED]
 - [[FolderBack]] - `imports` [EXTRACTED]
 - [[Glyph.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName_2]] - `imports` [EXTRACTED]
+- [[IconName_1]] - `imports` [EXTRACTED]
 - [[Image()]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[KIND_ICON]] - `contains` [EXTRACTED]
@@ -46,9 +46,9 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[slug()]] - `imports` [EXTRACTED]
-- [[styles_66]] - `contains` [EXTRACTED]
+- [[styles_8]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[whenPlayed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_10

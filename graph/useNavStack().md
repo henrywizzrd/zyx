@@ -1,19 +1,19 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 49"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_49
 ---
 
 # useNavStack()
 
 ## Connections
+- [[DarkClock()]] - `calls` [EXTRACTED]
 - [[FeedSoundGate()]] - `calls` [EXTRACTED]
-- [[HomeScene()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `contains` [EXTRACTED]
 - [[Recent()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[feedSound.tsx]] - `imports` [EXTRACTED]
 - [[useIconNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_49

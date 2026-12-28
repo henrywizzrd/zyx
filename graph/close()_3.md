@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 36"
-location: "L80"
+community: "Community 52"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_52
 ---
 
 # close()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()_2]] - `calls` [EXTRACTED]
+- [[end()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_52

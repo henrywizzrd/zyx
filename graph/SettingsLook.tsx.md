@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_49
 ---
 
 # SettingsLook.tsx
@@ -21,8 +21,10 @@ tags:
 - [[LookArt.tsx]] - `imports_from` [EXTRACTED]
 - [[LookCard()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PAPER_ICONS]] - `imports` [EXTRACTED]
+- [[PARTNER_ICONS]] - `imports` [EXTRACTED]
 - [[ProfileHero()]] - `contains` [EXTRACTED]
-- [[Row()_4]] - `imports` [EXTRACTED]
+- [[Row()_8]] - `imports` [EXTRACTED]
 - [[SEASONAL_ICONS]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -54,10 +56,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_86]] - `contains` [EXTRACTED]
+- [[styles_64]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_49

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchSongsScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 54"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_54
 ---
 
 # SearchSongsScreen()
@@ -15,11 +15,11 @@ tags:
 - [[MoreSongs()]] - `calls` [EXTRACTED]
 - [[NoSongs()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Rows()]] - `calls` [EXTRACTED]
+- [[Rows()_1]] - `calls` [EXTRACTED]
 - [[SearchSongsScreen.tsx]] - `contains` [EXTRACTED]
 - [[onScroll()]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_54

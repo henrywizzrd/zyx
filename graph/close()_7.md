@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 7"
-location: "L253"
+community: "Community 77"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_77
 ---
 
 # close()
 
 ## Connections
-- [[PopupSheet()]] - `contains` [EXTRACTED]
-- [[leave()_1]] - `calls` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[pick()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_77

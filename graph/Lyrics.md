@@ -1,12 +1,12 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/music/lyricTime.ts"
 type: "code"
-community: "Community 75"
-location: "L6"
+community: "Community 68"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_68
 ---
 
 # Lyrics
@@ -15,6 +15,7 @@ tags:
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports` [EXTRACTED]
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[lyricTime.ts]] - `contains` [EXTRACTED]
+- [[lyrics.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_68

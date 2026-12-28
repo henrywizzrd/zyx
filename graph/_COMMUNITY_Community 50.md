@@ -1,52 +1,51 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 50
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[Step_1]] - code - src/screens/AuthScreen.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[face()_1]] - code - src/components/T.tsx
-- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[go()_4]] - code - src/screens/onboarding/Flow.tsx
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[ref_expo_status_bar]] - concept
-- [[styles_79]] - code - src/screens/AuthScreen.tsx
-- [[styles_80]] - code - src/screens/onboarding/Flow.tsx
-- [[styles_81]] - code - src/screens/onboarding/kit.tsx
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_4]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_3]] - code - src/debug/bench.ts
+- [[styles_68]] - code - src/debug/FpsMeter.tsx
+- [[subs_18]] - code - src/debug/bench.ts
+- [[subs_19]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,36 +55,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 9]]
-- 28 edges to [[_COMMUNITY_Community 19]]
-- 27 edges to [[_COMMUNITY_Community 39]]
-- 14 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 42]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 97]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 33]]
 - 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 29]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 14 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 13 communities
-- [[Onboarding.tsx]] - degree 31, connects to 9 communities
-- [[kit.tsx]] - degree 39, connects to 8 communities
-- [[AboutFlow()]] - degree 23, connects to 5 communities
+- [[perfFlags.ts]] - degree 30, connects to 11 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[usePerfFlags()]] - degree 13, connects to 6 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 5 communities

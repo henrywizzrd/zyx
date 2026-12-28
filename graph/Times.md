@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
 community: "Community 1"
-location: "L126"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # Times
 
 ## Connections
-- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
-- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[PaperNowPlaying()]] - `calls` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmt()]] - `calls` [EXTRACTED]
+- [[fmt()_3]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 - [[useScrubSec()]] - `calls` [EXTRACTED]
 

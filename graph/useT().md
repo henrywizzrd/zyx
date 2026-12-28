@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 20"
+community: "Community 11"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_11
 ---
 
 # useT()
@@ -22,9 +22,9 @@ tags:
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
 - [[AlexButton()]] - `calls` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
 - [[AlexScreen()]] - `calls` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
+- [[AllLines()]] - `calls` [EXTRACTED]
 - [[AppGateLock()]] - `calls` [EXTRACTED]
 - [[AppGateLock.tsx]] - `imports` [EXTRACTED]
 - [[AppIconScreen()]] - `calls` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[Browse()]] - `calls` [EXTRACTED]
-- [[Card_2]] - `calls` [EXTRACTED]
+- [[Card_1]] - `calls` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
 - [[Cell()_6]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -81,7 +81,7 @@ tags:
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[EightPage()]] - `calls` [EXTRACTED]
-- [[End()_5]] - `calls` [EXTRACTED]
+- [[End()_1]] - `calls` [EXTRACTED]
 - [[EndLivePopup()]] - `calls` [EXTRACTED]
 - [[EpicPage()]] - `calls` [EXTRACTED]
 - [[EqPage()]] - `calls` [EXTRACTED]
@@ -156,6 +156,10 @@ tags:
 - [[LookCard()]] - `calls` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
+- [[LyricEditScreen()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports` [EXTRACTED]
+- [[LyricTimeScreen()]] - `calls` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
@@ -230,7 +234,7 @@ tags:
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[Row()_5]] - `calls` [EXTRACTED]
-- [[Row()_11]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[RowDots()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -248,7 +252,7 @@ tags:
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Sheet()_3]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[Sheet()_2]] - `calls` [EXTRACTED]
 - [[Shelf()]] - `calls` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
@@ -263,13 +267,16 @@ tags:
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
+- [[StreakCard()]] - `calls` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports` [EXTRACTED]
+- [[StreakPopup()]] - `calls` [EXTRACTED]
 - [[SupportRow()]] - `calls` [EXTRACTED]
 - [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed()]] - `calls` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[SwipeInvite()]] - `calls` [EXTRACTED]
-- [[Sync()]] - `calls` [EXTRACTED]
+- [[Sync()_1]] - `calls` [EXTRACTED]
 - [[TabWords()]] - `calls` [EXTRACTED]
 - [[TalkPopup.tsx]] - `imports` [EXTRACTED]
 - [[Terminal()]] - `calls` [EXTRACTED]
@@ -313,4 +320,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_11

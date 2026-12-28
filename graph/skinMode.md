@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 42"
-location: "L54"
+community: "Community 5"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_5
 ---
 
 # skinMode
@@ -46,6 +46,7 @@ tags:
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[Scene.tsx]] - `imports` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SearchLayoutScreen.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
@@ -55,6 +56,7 @@ tags:
 - [[Slider.tsx]] - `imports` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports` [EXTRACTED]
@@ -73,4 +75,4 @@ tags:
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,20 +1,21 @@
 ---
-source_file: "src/screens/ImportScreen.tsx"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
-community: "Community 78"
-location: "L42"
+community: "Community 36"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_36
 ---
 
 # paste()
 
 ## Connections
-- [[ImportScreen()]] - `contains` [EXTRACTED]
-- [[pasteText()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
-- [[startImport()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen()]] - `contains` [EXTRACTED]
+- [[lay()_1]] - `calls` [EXTRACTED]
+- [[parseLrc()]] - `calls` [EXTRACTED]
+- [[toEdit()]] - `calls` [EXTRACTED]
+- [[withWords()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_36

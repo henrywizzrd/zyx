@@ -1,19 +1,22 @@
 ---
-source_file: "src/data/rangeDownload.ts"
+source_file: "src/data/appUpdate.ts"
 type: "code"
-community: "Community 58"
-location: "L8"
+community: "Community 70"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_70
 ---
 
 # fs()
 
 ## Connections
-- [[rangeDownload()]] - `calls` [EXTRACTED]
-- [[rangeDownload.ts]] - `contains` [EXTRACTED]
+- [[apkFile()]] - `calls` [EXTRACTED]
+- [[appUpdate.ts]] - `contains` [EXTRACTED]
+- [[cleanUp()]] - `calls` [EXTRACTED]
+- [[downloadApk()]] - `calls` [EXTRACTED]
+- [[is32()]] - `calls` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_70

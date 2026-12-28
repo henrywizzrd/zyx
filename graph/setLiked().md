@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 7"
+community: "Community 24"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_24
 ---
 
 # setLiked()
@@ -20,8 +20,8 @@ tags:
 - [[alexReact()]] - `calls` [EXTRACTED]
 - [[changed()_1]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
-- [[gone()_1]] - `calls` [EXTRACTED]
+- [[gone()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 - [[saveTrack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_24

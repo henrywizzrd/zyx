@@ -1,18 +1,20 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/music/lyricTime.ts"
 type: "code"
-community: "Community 139"
-location: "L5"
+community: "Community 120"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_120
 ---
 
 # LyricLine
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[lyricTime.ts]] - `contains` [EXTRACTED]
+- [[lyrics.ts]] - `re_exports` [EXTRACTED]
+- [[parts.tsx]] - `imports` [EXTRACTED]
 - [[zing.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_120

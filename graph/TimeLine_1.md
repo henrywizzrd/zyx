@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L118"
+community: "Community 1"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # TimeLine
 
 ## Connections
-- [[Mark()_2]] - `calls` [EXTRACTED]
+- [[Mark()_1]] - `calls` [EXTRACTED]
 - [[PaperNowPlaying()]] - `calls` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
 - [[crest()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[useSongPos()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

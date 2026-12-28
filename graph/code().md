@@ -1,18 +1,20 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/widgets/looks.ts"
 type: "code"
-community: "Community 5"
-location: "L428"
+community: "Community 116"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_116
 ---
 
 # code()
 
 ## Connections
-- [[Route()]] - `contains` [EXTRACTED]
-- [[date()]] - `calls` [EXTRACTED]
+- [[buildLooks()]] - `calls` [EXTRACTED]
+- [[from()]] - `calls` [EXTRACTED]
+- [[skinPalette()]] - `calls` [EXTRACTED]
+- [[widgetslooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_116

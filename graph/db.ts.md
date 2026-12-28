@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 34"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_24
 ---
 
 # db.ts
@@ -137,11 +137,12 @@ tags:
 - [[kvSet()]] - `contains` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
 - [[libraryMark()]] - `contains` [EXTRACTED]
-- [[listeners_1]] - `contains` [EXTRACTED]
+- [[listeners_4]] - `contains` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
+- [[lyricEdits.ts]] - `imports_from` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[newId()]] - `contains` [EXTRACTED]
-- [[open()_5]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[playlistHas()]] - `contains` [EXTRACTED]
@@ -183,4 +184,4 @@ tags:
 - [[wrapReady()]] - `contains` [EXTRACTED]
 - [[yearSpan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_24

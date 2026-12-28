@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L375"
+community: "Community 1"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # PaperNowPlaying()
@@ -29,13 +29,14 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TimeLine_1]] - `calls` [EXTRACTED]
-- [[Times_1]] - `calls` [EXTRACTED]
+- [[Times]] - `calls` [EXTRACTED]
 - [[Volume()]] - `calls` [EXTRACTED]
 - [[beside()]] - `contains` [EXTRACTED]
-- [[key()_2]] - `contains` [EXTRACTED]
+- [[key()_1]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
-- [[small()_1]] - `contains` [EXTRACTED]
+- [[small()_2]] - `contains` [EXTRACTED]
 - [[useFontsReady()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
@@ -51,4 +52,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

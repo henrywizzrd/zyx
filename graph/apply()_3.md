@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 86"
-location: "L10"
+community: "Community 74"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_74
 ---
 
 # apply()
 
 ## Connections
-- [[setHaptics()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[keepUpright()]] - `calls` [EXTRACTED]
+- [[letTurn()]] - `calls` [EXTRACTED]
+- [[ref_expo_screen_orientation]] - `imports_from` [EXTRACTED]
+- [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_74

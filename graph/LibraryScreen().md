@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L162"
+community: "Community 10"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_10
 ---
 
 # LibraryScreen()
@@ -28,6 +28,7 @@ tags:
 - [[KindButtons()]] - `calls` [EXTRACTED]
 - [[LAND_LEFT()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[PageScene()]] - `calls` [EXTRACTED]
 - [[PathBar()]] - `calls` [EXTRACTED]
 - [[PopButton()]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
@@ -45,6 +46,7 @@ tags:
 - [[ToonFill()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
 - [[chip2()]] - `contains` [EXTRACTED]
+- [[currentAccount()]] - `calls` [EXTRACTED]
 - [[cycleLayout()]] - `contains` [EXTRACTED]
 - [[cycleView()]] - `contains` [EXTRACTED]
 - [[dismissPublicSwitchNotice()]] - `calls` [EXTRACTED]
@@ -60,12 +62,14 @@ tags:
 - [[inWindow()]] - `contains` [EXTRACTED]
 - [[isCode()]] - `calls` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[isPaper()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_1]] - `contains` [EXTRACTED]
+- [[open()]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -102,6 +106,7 @@ tags:
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useOffline()]] - `calls` [EXTRACTED]
 - [[useOnlyDownloaded()]] - `calls` [EXTRACTED]
+- [[usePaperScale()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useRenderProbe()]] - `calls` [EXTRACTED]
@@ -112,4 +117,4 @@ tags:
 - [[viewIcon()]] - `contains` [EXTRACTED]
 - [[withAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_10

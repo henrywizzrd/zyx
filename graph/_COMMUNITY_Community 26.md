@@ -1,73 +1,66 @@
 ---
 type: community
-members: 60
+members: 53
 ---
 
 # Community 26
 
-**Members:** 60 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[Covers]] - code - src/components/HomeMini.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
-- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[H_1]] - code - src/components/HomeMini.tsx
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LENS_1]] - code - src/components/glass/materials.ts
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LensRim]] - code - src/components/glass/materials.ts
-- [[Look_2]] - code - src/components/HomeMini.tsx
-- [[LyricLook]] - code - src/theme/types.ts
-- [[Mini]] - code - src/components/HomeMini.tsx
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[Pic()]] - code - src/components/HomeMini.tsx
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[Point_1]] - code - src/theme/ThemeTransition.tsx
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Row()_5]] - code - src/components/HomeMini.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Spots]] - code - src/components/HomeMini.tsx
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/theme/ThemeTransition.tsx
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[materials.ts]] - code - src/components/glass/materials.ts
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[ref_react_native_view_shot]] - concept
-- [[settle()_3]] - code - src/components/HomeMini.tsx
-- [[styles_34]] - code - src/components/HomeMini.tsx
-- [[themetypes.ts]] - code - src/theme/types.ts
-- [[topOf()]] - code - src/components/HomeMini.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[BILLS]] - code - src/data/donations.ts
+- [[Bill]] - code - src/data/donations.ts
+- [[EnterFrom]] - code - src/components/rotateEnter.ts
+- [[Funding]] - code - src/data/donations.ts
+- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[Goals]] - code - src/data/donations.ts
+- [[IconTile()]] - code - src/screens/SettingsScreen.tsx
+- [[Milestone]] - code - src/data/donations.ts
+- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
+- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
+- [[SERVER_USD]] - code - src/data/donations.ts
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
+- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
+- [[SplitPane()]] - code - src/components/SplitPane.tsx
+- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
+- [[SupportRow()]] - code - src/components/SettingsLook.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[apply()_1]] - code - src/data/historyPause.ts
+- [[askInstaller()]] - code - src/components/UpdatePopup.tsx
+- [[askLook()]] - code - src/screens/SettingsScreen.tsx
+- [[build()_3]] - code - src/data/donations.ts
+- [[cleanTag()]] - code - src/components/ProfileEditSheet.tsx
+- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getWidgetLooks()]] - code - src/widgets/looks.ts
+- [[goals()]] - code - src/data/donations.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[installerName()]] - code - src/components/UpdatePopup.tsx
+- [[iso()]] - code - src/data/donations.ts
+- [[listeners_5]] - code - src/data/historyPause.ts
+- [[lookName()]] - code - src/screens/SettingsScreen.tsx
+- [[num()]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
+- [[save()_2]] - code - src/components/ProfileEditSheet.tsx
+- [[sb()_4]] - code - src/data/donations.ts
+- [[serverMonth()]] - code - src/data/donations.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[setWidgetLook()]] - code - src/widgets/looks.ts
+- [[styles_32]] - code - src/screens/SettingsScreen.tsx
+- [[tone()]] - code - src/screens/SettingsScreen.tsx
+- [[useDisplayFont()]] - code - src/theme/fonts.ts
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
+- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
+- [[useHaptics()]] - code - src/components/vibrate.ts
+- [[useHistoryPaused()]] - code - src/data/historyPause.ts
+- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
+- [[useWidgetLooks()]] - code - src/widgets/looks.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,51 +70,65 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 2]]
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 9]]
+- 59 edges to [[_COMMUNITY_Community 5]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 84]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 138]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 145]]
 - 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[HomeMini.tsx]] - degree 57, connects to 22 communities
-- [[themetypes.ts]] - degree 62, connects to 20 communities
-- [[ThemeTransition.tsx]] - degree 20, connects to 7 communities
-- [[presets.ts]] - degree 18, connects to 7 communities
-- [[Palette]] - degree 9, connects to 6 communities
+- [[SettingsScreen.tsx]] - degree 119, connects to 38 communities
+- [[SettingsScreen()]] - degree 56, connects to 17 communities
+- [[ProfileEditSheet()]] - degree 16, connects to 8 communities
+- [[useDisplayFont()]] - degree 15, connects to 8 communities
+- [[useEntered()]] - degree 13, connects to 8 communities

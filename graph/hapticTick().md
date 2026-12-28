@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 0"
+community: "Community 89"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_89
 ---
 
 # hapticTick()
@@ -20,7 +20,7 @@ tags:
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
-- [[Chip()_1]] - `calls` [EXTRACTED]
+- [[Chip()]] - `calls` [EXTRACTED]
 - [[DeckKey()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `indirect_call` [INFERRED]
@@ -35,6 +35,10 @@ tags:
 - [[LookShelf.tsx]] - `imports` [EXTRACTED]
 - [[LookStep()]] - `calls` [EXTRACTED]
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
+- [[LyricEditScreen()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports` [EXTRACTED]
+- [[LyricTimeScreen()]] - `calls` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
 - [[Room.tsx]] - `imports` [EXTRACTED]
@@ -52,17 +56,18 @@ tags:
 - [[Volume()]] - `indirect_call` [INFERRED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_4]] - `calls` [EXTRACTED]
+- [[down()]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
-- [[hear()_1]] - `calls` [EXTRACTED]
+- [[hear()_2]] - `calls` [EXTRACTED]
 - [[live()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
-- [[put()_4]] - `indirect_call` [INFERRED]
-- [[seg()_1]] - `calls` [EXTRACTED]
-- [[set()]] - `indirect_call` [INFERRED]
-- [[toggle()_4]] - `calls` [EXTRACTED]
+- [[put()_3]] - `indirect_call` [INFERRED]
+- [[seg()_4]] - `calls` [EXTRACTED]
+- [[set()_8]] - `indirect_call` [INFERRED]
+- [[toggle()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_89

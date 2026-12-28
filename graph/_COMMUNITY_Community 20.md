@@ -1,78 +1,74 @@
 ---
 type: community
-members: 65
+members: 61
 ---
 
 # Community 20
 
-**Members:** 65 nodes
+**Members:** 61 nodes
 
 ## Members
-- [[Accents()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Block()]] - code - src/screens/SupportScreen.tsx
-- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Choice()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
-- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[DonorRow()]] - code - src/screens/SupportScreen.tsx
-- [[EditHome()]] - code - src/components/HomeMini.tsx
-- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[GlassPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Group()]] - code - src/components/SettingsUI.tsx
-- [[HomeBento]] - code - src/components/HomeBento.tsx
-- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeResetButton()]] - code - src/components/HomeMini.tsx
-- [[ImportMissingScreen()]] - code - src/screens/ImportMissingScreen.tsx
-- [[ImportMissingScreen.tsx]] - code - src/screens/ImportMissingScreen.tsx
-- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
-- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
-- [[Label()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LookShelf()]] - code - src/components/LookShelf.tsx
-- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[MoreSongs()]] - code - src/components/search/SearchDiscover.tsx
-- [[NAMES]] - code - src/screens/ImportScreen.tsx
-- [[ORDER]] - code - src/screens/ImportScreen.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[PageHeader()]] - code - src/components/SettingsUI.tsx
-- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()_4]] - code - src/components/SettingsUI.tsx
-- [[SearchArt]] - code - src/components/LookArt.tsx
-- [[SearchLayoutScreen()]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchLayoutScreen.tsx]] - code - src/screens/SearchLayoutScreen.tsx
-- [[SearchSongsScreen()]] - code - src/screens/SearchSongsScreen.tsx
-- [[SearchSongsScreen.tsx]] - code - src/screens/SearchSongsScreen.tsx
-- [[Seg()_2]] - code - src/components/SettingsUI.tsx
-- [[Seg()_3]] - code - src/screens/LogOverview.tsx
-- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Toggle()]] - code - src/components/SettingsUI.tsx
-- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[WideButton()]] - code - src/components/WideButton.tsx
-- [[WideButton.tsx]] - code - src/components/WideButton.tsx
-- [[clearImport()]] - code - src/data/importJob.ts
-- [[drop()_3]] - code - src/components/HomeMini.tsx
-- [[flip()]] - code - src/components/HomeMini.tsx
-- [[fx()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[getMissing()]] - code - src/data/importMissing.ts
-- [[glass()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[nameOf()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[note()]] - code - src/screens/ImportScreen.tsx
-- [[onScroll()]] - code - src/screens/SearchSongsScreen.tsx
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sameLayout()]] - code - src/components/search/layout.ts
-- [[set()_3]] - code - src/screens/SearchLayoutScreen.tsx
-- [[setCartoon()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[setPop()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[styles_26]] - code - src/components/SettingsUI.tsx
-- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
-- [[useHomeReset()]] - code - src/components/HomeMini.tsx
-- [[useImport()]] - code - src/data/importJob.ts
-- [[useT()]] - code - src/i18n/index.ts
-- [[useTheme()]] - code - src/theme/ThemeProvider.tsx
-- [[watchImport()]] - code - src/data/importJob.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[Rect_1]] - code - src/components/layout.ts
+- [[Rect_2]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[componentslayout.ts]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[finish()_1]] - code - src/components/useDraggable.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[open()_5]] - code - src/components/FloatingDock.tsx
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_1]] - code - src/components/useDraggable.ts
+- [[place()]] - code - src/components/layout.ts
+- [[reset()]] - code - src/components/useDraggable.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[styles_27]] - code - src/components/FloatingDock.tsx
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,95 +78,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 78 edges to [[_COMMUNITY_Community 16]]
-- 62 edges to [[_COMMUNITY_Community 3]]
-- 58 edges to [[_COMMUNITY_Community 2]]
-- 50 edges to [[_COMMUNITY_Community 46]]
-- 46 edges to [[_COMMUNITY_Community 4]]
-- 38 edges to [[_COMMUNITY_Community 43]]
-- 35 edges to [[_COMMUNITY_Community 7]]
-- 31 edges to [[_COMMUNITY_Community 64]]
-- 28 edges to [[_COMMUNITY_Community 42]]
-- 26 edges to [[_COMMUNITY_Community 45]]
-- 25 edges to [[_COMMUNITY_Community 27]]
-- 25 edges to [[_COMMUNITY_Community 61]]
-- 24 edges to [[_COMMUNITY_Community 1]]
-- 24 edges to [[_COMMUNITY_Community 31]]
-- 21 edges to [[_COMMUNITY_Community 6]]
-- 19 edges to [[_COMMUNITY_Community 24]]
-- 18 edges to [[_COMMUNITY_Community 40]]
-- 18 edges to [[_COMMUNITY_Community 113]]
-- 18 edges to [[_COMMUNITY_Community 25]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 48]]
-- 16 edges to [[_COMMUNITY_Community 97]]
-- 15 edges to [[_COMMUNITY_Community 72]]
-- 15 edges to [[_COMMUNITY_Community 36]]
-- 13 edges to [[_COMMUNITY_Community 44]]
-- 13 edges to [[_COMMUNITY_Community 118]]
-- 13 edges to [[_COMMUNITY_Community 13]]
-- 13 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 90]]
-- 12 edges to [[_COMMUNITY_Community 78]]
-- 11 edges to [[_COMMUNITY_Community 105]]
-- 11 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 26]]
-- 11 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 100]]
-- 9 edges to [[_COMMUNITY_Community 82]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 50]]
-- 8 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 119]]
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 137]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 96]]
+- 31 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 5]]
+- 18 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[useT()]] - degree 300, connects to 68 communities
-- [[useTheme()]] - degree 349, connects to 65 communities
-- [[useContentInsets()]] - degree 80, connects to 25 communities
-- [[ImportScreen.tsx]] - degree 50, connects to 20 communities
-- [[SettingsUI.tsx]] - degree 52, connects to 17 communities
+- [[FloatingDock.tsx]] - degree 94, connects to 32 communities
+- [[componentslayout.ts]] - degree 47, connects to 11 communities
+- [[useDraggable.ts]] - degree 36, connects to 10 communities
+- [[FloatingDock()]] - degree 17, connects to 7 communities
+- [[useDraggable()]] - degree 21, connects to 4 communities

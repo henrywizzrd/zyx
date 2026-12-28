@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/dockCollapse.ts"
 type: "code"
-community: "Community 0"
+community: "Community 50"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_50
 ---
 
 # dockCollapse
@@ -15,4 +15,4 @@ tags:
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[dockCollapse.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_50

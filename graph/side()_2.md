@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/widgets/layouts.ios.tsx"
 type: "code"
-community: "Community 23"
-location: "L141"
+community: "Community 159"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_159
 ---
 
 # side()
 
 ## Connections
-- [[AddHero()]] - `contains` [EXTRACTED]
-- [[Piece()]] - `calls` [EXTRACTED]
+- [[NowPlaying()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_159

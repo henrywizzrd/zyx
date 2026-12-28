@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/strings.ts"
 type: "code"
-community: "Community 18"
-location: "L1629"
+community: "Community 13"
+location: "L1703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_13
 ---
 
 # StringKey
@@ -25,6 +25,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[StatementScreen.tsx]] - `imports` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `re_exports` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[strings.ts]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_13

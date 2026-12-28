@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 40"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_40
 ---
 
 # SmartImage()
@@ -29,7 +29,7 @@ tags:
 - [[Boarding()]] - `calls` [EXTRACTED]
 - [[Browse()]] - `calls` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
-- [[Card_2]] - `calls` [EXTRACTED]
+- [[Card_1]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CardTalk()]] - `calls` [EXTRACTED]
 - [[CardWait()]] - `calls` [EXTRACTED]
@@ -37,17 +37,17 @@ tags:
 - [[CodePlayer.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()_3]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverRing()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[DeckCard()]] - `calls` [EXTRACTED]
 - [[DiscoverGrid()]] - `calls` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
-- [[End()_5]] - `calls` [EXTRACTED]
+- [[End()_1]] - `calls` [EXTRACTED]
 - [[FanCard()]] - `calls` [EXTRACTED]
 - [[FeedHistoryScreen.tsx]] - `imports` [EXTRACTED]
 - [[Files]] - `calls` [EXTRACTED]
@@ -81,6 +81,8 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
+- [[LyricEditScreen()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports` [EXTRACTED]
 - [[MediaCard()]] - `calls` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
@@ -94,12 +96,12 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PaperNowPlaying()]] - `calls` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `imports` [EXTRACTED]
-- [[Pic()_2]] - `calls` [EXTRACTED]
-- [[Pic()]] - `calls` [EXTRACTED]
 - [[Pic()_1]] - `calls` [EXTRACTED]
+- [[Pic()]] - `calls` [EXTRACTED]
+- [[Pic()_3]] - `calls` [EXTRACTED]
 - [[PickCard()]] - `calls` [EXTRACTED]
 - [[PickCard.tsx]] - `imports` [EXTRACTED]
-- [[Piece()]] - `calls` [EXTRACTED]
+- [[Piece()_1]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
@@ -119,32 +121,36 @@ tags:
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_11]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
+- [[SongRow_1]] - `calls` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
+- [[StreakCard()]] - `calls` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports` [EXTRACTED]
 - [[Thumb()]] - `calls` [EXTRACTED]
+- [[Timeline.tsx]] - `imports` [EXTRACTED]
 - [[VideoCard()]] - `calls` [EXTRACTED]
 - [[VinylLabel]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[card()_1]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
+- [[cell()_1]] - `calls` [EXTRACTED]
 - [[cell()_2]] - `calls` [EXTRACTED]
-- [[cell()_5]] - `calls` [EXTRACTED]
 - [[codeCover()]] - `calls` [EXTRACTED]
-- [[cover()_2]] - `calls` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[getOffline()]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 - [[head()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
-- [[names()_1]] - `calls` [EXTRACTED]
-- [[picture()]] - `calls` [EXTRACTED]
+- [[names()]] - `calls` [EXTRACTED]
+- [[picture()_1]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 - [[visuals.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_40

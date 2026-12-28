@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 36"
-location: "L290"
+community: "Community 4"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[PostCard.tsx]] - `contains` [EXTRACTED]
+- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_4

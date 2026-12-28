@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 0"
+community: "Community 89"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_89
 ---
 
 # haptics.ts
@@ -25,6 +25,8 @@ tags:
 - [[InsideStep.tsx]] - `imports_from` [EXTRACTED]
 - [[LookShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[LookStep.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedleStep.tsx]] - `imports_from` [EXTRACTED]
 - [[PaperPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -46,4 +48,4 @@ tags:
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_89

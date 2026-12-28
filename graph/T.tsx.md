@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 97"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_4
 ---
 
 # T.tsx
@@ -18,7 +18,6 @@ tags:
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
-- [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AppGateLock.tsx]] - `imports_from` [EXTRACTED]
 - [[AppIconScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -76,6 +75,8 @@ tags:
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LookStep.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricTimeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -123,6 +124,7 @@ tags:
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StickyButton.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
@@ -131,6 +133,7 @@ tags:
 - [[TextInput()]] - `contains` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
+- [[Timeline.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[TopPath.tsx]] - `imports_from` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
@@ -147,10 +150,11 @@ tags:
 - [[fontsLoaded()]] - `imports` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
+- [[parts.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_4

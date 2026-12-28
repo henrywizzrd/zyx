@@ -1,69 +1,61 @@
 ---
 type: community
-members: 56
+members: 48
 ---
 
 # Community 30
 
-**Members:** 56 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[dot-cancel()]] - code - src/data/appUpdate.ts
-- [[Ask]] - code - src/components/UpdatePopup.tsx
-- [[Asset]] - code - src/data/appUpdate.ts
-- [[Bar()_1]] - code - src/components/UpdatePopup.tsx
-- [[CAN_INSTALL]] - code - src/data/appUpdate.ts
-- [[FOLLOWS_RELEASES]] - code - src/data/appUpdate.ts
-- [[IDLE]] - code - src/data/appUpdate.ts
-- [[INSTALLERS]] - code - src/data/appUpdate.ts
-- [[Icon()_1]] - code - src/components/UpdatePopup.tsx
-- [[Installer]] - code - src/data/appUpdate.ts
-- [[Job]] - code - src/data/appUpdate.ts
-- [[RELEASES_URL]] - code - src/data/appUpdate.ts
-- [[Release]] - code - src/data/appUpdate.ts
-- [[SOURCE_URL]] - code - src/data/appUpdate.ts
-- [[Saved_1]] - code - src/data/appUpdate.ts
-- [[Sheet()_2]] - code - src/components/UpdatePopup.tsx
-- [[State]] - code - src/data/appUpdate.ts
-- [[Step]] - code - src/components/UpdatePopup.tsx
-- [[Task]] - code - src/data/appUpdate.ts
-- [[UpdateHost()]] - code - src/components/UpdatePopup.tsx
-- [[UpdatePopup.tsx]] - code - src/components/UpdatePopup.tsx
-- [[apkFile()]] - code - src/data/appUpdate.ts
-- [[appUpdate.ts]] - code - src/data/appUpdate.ts
-- [[cancelDownload()]] - code - src/data/appUpdate.ts
-- [[checkIsDue()]] - code - src/data/appUpdate.ts
-- [[checkUpdate()]] - code - src/data/appUpdate.ts
-- [[cleanUp()]] - code - src/data/appUpdate.ts
-- [[downloadApk()]] - code - src/data/appUpdate.ts
-- [[firstStep()]] - code - src/components/UpdatePopup.tsx
-- [[freshNow()]] - code - src/data/appUpdate.ts
-- [[freshOf()]] - code - src/data/appUpdate.ts
-- [[fs()_1]] - code - src/data/appUpdate.ts
-- [[get()_1]] - code - src/data/appUpdate.ts
-- [[getInstaller()]] - code - src/data/appUpdate.ts
-- [[go()_2]] - code - src/components/UpdatePopup.tsx
-- [[installApk()]] - code - src/data/appUpdate.ts
-- [[installerLink()]] - code - src/data/appUpdate.ts
-- [[is32()]] - code - src/data/appUpdate.ts
-- [[later()]] - code - src/data/appUpdate.ts
-- [[latestNow()]] - code - src/data/appUpdate.ts
-- [[mb()]] - code - src/components/UpdatePopup.tsx
-- [[n()]] - code - src/data/appUpdate.ts
-- [[newer()]] - code - src/data/appUpdate.ts
-- [[offerUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[openInstaller()]] - code - src/data/appUpdate.ts
-- [[parseRelease()]] - code - src/data/appUpdate.ts
-- [[put()_3]] - code - src/data/appUpdate.ts
-- [[ref_assets_icon_png]] - concept
-- [[ref_expo_intent_launcher]] - concept
-- [[releaseNotes()]] - code - src/data/appUpdate.ts
-- [[setInstaller()]] - code - src/data/appUpdate.ts
-- [[shouldOffer()]] - code - src/data/appUpdate.ts
-- [[startUpdate()]] - code - src/components/UpdatePopup.tsx
-- [[subs_12]] - code - src/data/appUpdate.ts
-- [[subscribe()_2]] - code - src/data/appUpdate.ts
-- [[tryIt()]] - code - src/screens/UpdatesScreen.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
+- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[Handlers]] - code - src/screens/CollectionScreen.tsx
+- [[Info]] - code - src/screens/CollectionScreen.tsx
+- [[MaskedView_7]] - code - src/components/FadeBottom.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[Row_1]] - code - src/screens/CollectionScreen.tsx
+- [[SORT_ICON]] - code - src/screens/CollectionScreen.tsx
+- [[Song_1]] - code - src/data/songOrder.ts
+- [[SongOrder]] - code - src/data/songOrder.ts
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[StretchyBg()]] - code - src/components/Stretchy.tsx
+- [[ZyxList]] - code - src/data/shareLink.ts
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
+- [[codeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
+- [[openMore()]] - code - src/screens/CollectionScreen.tsx
+- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
+- [[openSort()]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[rename()]] - code - src/screens/CollectionScreen.tsx
+- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[songOrder.ts]] - code - src/data/songOrder.ts
+- [[sortSongs()]] - code - src/data/songOrder.ts
+- [[styles_37]] - code - src/components/Stretchy.tsx
+- [[styles_38]] - code - src/screens/CollectionScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[ytLink()]] - code - src/data/shareLink.ts
+- [[zyxListIn()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,29 +65,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 46]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 24 edges to [[_COMMUNITY_Community 24]]
+- 18 edges to [[_COMMUNITY_Community 48]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 14 edges to [[_COMMUNITY_Community 40]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 12 edges to [[_COMMUNITY_Community 39]]
+- 11 edges to [[_COMMUNITY_Community 13]]
+- 11 edges to [[_COMMUNITY_Community 45]]
+- 10 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 63]]
+- 8 edges to [[_COMMUNITY_Community 59]]
+- 7 edges to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[UpdatePopup.tsx]] - degree 54, connects to 12 communities
-- [[appUpdate.ts]] - degree 53, connects to 8 communities
-- [[Sheet()_2]] - degree 26, connects to 7 communities
-- [[get()_1]] - degree 11, connects to 2 communities
-- [[checkUpdate()]] - degree 10, connects to 2 communities
+- [[CollectionScreen.tsx]] - degree 173, connects to 48 communities
+- [[CollectionScreen()]] - degree 81, connects to 31 communities
+- [[shareLink.ts]] - degree 24, connects to 9 communities
+- [[getPlaylist()]] - degree 16, connects to 6 communities
+- [[Stretchy.tsx]] - degree 10, connects to 5 communities

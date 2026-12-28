@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 84"
+community: "Community 6"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_6
 ---
 
 # currentAccount()
@@ -21,6 +21,7 @@ tags:
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[HostChip()]] - `calls` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
@@ -63,14 +64,15 @@ tags:
 - [[handle()]] - `calls` [EXTRACTED]
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[keepImage()]] - `calls` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 - [[key()_3]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
+- [[lyricEdits.ts]] - `imports` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
 - [[onCode()]] - `calls` [EXTRACTED]
-- [[openMore()_1]] - `calls` [EXTRACTED]
+- [[openMore()]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pullAbout()]] - `calls` [EXTRACTED]
@@ -95,6 +97,7 @@ tags:
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[uploadPost()]] - `calls` [EXTRACTED]
 - [[useProfileSyncError()]] - `calls` [EXTRACTED]
+- [[who()]] - `calls` [EXTRACTED]
 - [[whoAmI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_6

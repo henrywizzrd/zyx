@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/components/codePlayer/write.ts"
 type: "code"
-community: "Community 16"
-location: "L232"
+community: "Community 17"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_17
 ---
 
 # row()
 
 ## Connections
-- [[AttachPicker()]] - `contains` [EXTRACTED]
-- [[AttachThumb()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[cells()]] - `calls` [EXTRACTED]
+- [[writeCode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 118"
-location: "L69"
+community: "Community 11"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_11
 ---
 
 # save()
 
 ## Connections
-- [[ProfileEditSheet()]] - `contains` [EXTRACTED]
+- [[cacheSet()]] - `calls` [EXTRACTED]
+- [[feedSwipe.ts]] - `contains` [EXTRACTED]
+- [[markSeen()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_11

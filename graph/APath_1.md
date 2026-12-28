@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 32"
-location: "L257"
+community: "Community 1"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_1
 ---
 
 # APath
 
 ## Connections
-- [[FadePage()]] - `calls` [EXTRACTED]
-- [[pages.tsx]] - `contains` [EXTRACTED]
+- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[strip()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_1

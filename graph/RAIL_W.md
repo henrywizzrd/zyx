@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchRail.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 54"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_54
 ---
 
 # RAIL_W
@@ -15,4 +15,4 @@ tags:
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_54

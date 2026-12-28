@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 92"
-location: "L277"
+community: "Community 38"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_38
 ---
 
 # skinPalette()
@@ -18,7 +18,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[cartoon()]] - `calls` [EXTRACTED]
-- [[code()_1]] - `calls` [EXTRACTED]
+- [[code()]] - `calls` [EXTRACTED]
 - [[derive()]] - `calls` [EXTRACTED]
 - [[haze()]] - `calls` [EXTRACTED]
 - [[makePal()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[usePal()]] - `calls` [EXTRACTED]
 - [[widgetslooks.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_38

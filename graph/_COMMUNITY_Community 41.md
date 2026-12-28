@@ -1,57 +1,56 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # Community 41
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_4]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_3]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()_3]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()_4]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[release()_2]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_61]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[dot-set()_4]] - code - src/components/deck/pages.tsx
+- [[APath_2]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EpicPage()]] - code - src/components/deck/pages.tsx
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[SIZES]] - code - src/components/deck/pages.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[Word()_1]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_4]] - code - src/components/deck/pages.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[clock()_3]] - code - src/components/deck/pages.tsx
+- [[epicSoon()]] - code - src/player/fxEngine.ts
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[put()_3]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEchoes()]] - code - src/player/fxEngine.ts
+- [[setEpicSize()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_61]] - code - src/components/deck/pages.tsx
+- [[useEchoes()]] - code - src/player/fxEngine.ts
+- [[useEpicSize()]] - code - src/player/fxEngine.ts
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,30 +60,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 24 edges to [[_COMMUNITY_Community 43]]
+- 19 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 74, connects to 18 communities
-- [[FireplaceNowPlaying()]] - degree 35, connects to 9 communities
-- [[getLiveRate()]] - degree 16, connects to 7 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
-- [[btn()_3]] - degree 4, connects to 1 community
+- [[pages.tsx]] - degree 70, connects to 14 communities
+- [[SleepPage()]] - degree 12, connects to 4 communities
+- [[Word()_1]] - degree 11, connects to 4 communities
+- [[FadePage()]] - degree 8, connects to 4 communities
+- [[EpicPage()]] - degree 10, connects to 3 communities

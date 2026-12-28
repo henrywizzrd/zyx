@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 16"
+community: "Community 11"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_11
 ---
 
 # setFeedPrefs()
@@ -18,6 +18,6 @@ tags:
 - [[cacheSet()]] - `calls` [EXTRACTED]
 - [[feedPrefs()]] - `calls` [EXTRACTED]
 - [[feedSwipe.ts]] - `contains` [EXTRACTED]
-- [[tile()_2]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_11

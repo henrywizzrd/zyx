@@ -1,17 +1,17 @@
 ---
-source_file: "src/widgets/layouts.ios.tsx"
+source_file: "scripts/test/lyric-time.test.js"
 type: "code"
-community: "Community 145"
-location: "L120"
+community: "Community 154"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_154
 ---
 
 # test
 
 ## Connections
-- [[layouts.ios.tsx]] - `contains` [EXTRACTED]
+- [[lyric-time.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_154

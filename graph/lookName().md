@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 46"
-location: "L195"
+community: "Community 26"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_26
 ---
 
 # lookName()
@@ -15,4 +15,4 @@ tags:
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[askLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_26

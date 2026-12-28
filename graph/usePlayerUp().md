@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 57"
+community: "Community 115"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_115
 ---
 
 # usePlayerUp()
 
 ## Connections
 - [[playerStage.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_5]] - `indirect_call` [INFERRED]
+- [[subscribe()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_115

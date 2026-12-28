@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 75"
-location: "L66"
+community: "Community 120"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_120
 ---
 
 # fetchLyrics()
@@ -19,7 +19,7 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 - [[parseLrc()]] - `calls` [EXTRACTED]
-- [[useLyrics()]] - `calls` [EXTRACTED]
+- [[useFoundLyrics()]] - `calls` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_120

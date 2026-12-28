@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedScreen.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 79"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_79
 ---
 
 # FeedScreen()
@@ -24,4 +24,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_79

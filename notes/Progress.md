@@ -1,6 +1,14 @@
 # Progress
 
-## Where it stands (2026-12-27, 20:35)
+## Where it stands (2026-12-28, afternoon)
+
+- `cdf3ac6f` (in-app Lab update, no build), not tried on a phone yet:
+  - Lyric tools in the ••• menu of the song that is on: **Edit lyrics** (`src/screens/LyricEditScreen.tsx`, time line `src/components/lyrics/Timeline.tsx`) and **Lyrics timing** (`src/screens/LyricTimeScreen.tsx`). Approved mock 2026-12-28: own screens beside the app, not layers (`src/components/lyrics/host.tsx`, `toolShift` read by `DrawerPush`). The player rests meanwhile. The song does not go on to the next one; it stops 0.65 s before its end (`lyrics/clock.ts`).
+  - One place for all timing: `src/music/lyricTime.ts` (pure, tested in `scripts/test/lyric-time.test.js`). `useLyrics` lays the user's edit over what was found, so every player follows. Word times: the user's, then Zing's (own words, or lent to a lyric of another source line by line; the line's start is never taken), then a guess from the song's pace and syllables.
+  - Edits: `src/data/lyricEdits.ts`, per account on the phone; server table `lyric_edits`, functions `save_lyric_edit` and `my_lyric_edits` (migration `supabase/027`, applied 2026-12-28, private to the account). Guests keep theirs on the phone; signing in moves them.
+  - Word by word is also possible in the players that light whole lines, when chosen for a song.
+  - Checked in the web preview (every action, eight styles, a small screen), tsc, both exports. Not checked: a real song, Zing's word times live, pinch, the keyboard on Android.
+  - Home's Song/Feed pill stays at the top when the page is pulled down (`HomeSwitcher.tsx`).
 
 - `228a97b3` (in-app Lab update, no build), not tried on a phone yet: Paper theme, Queue A (owner's choice). `src/components/QueueSheet.tsx` (`paperList`), sheets in `src/components/paper/Sheets.tsx`. The sheets belong to the places, not to the songs, so they stay still while a song is dragged. Dragging itself was not tried in the preview.
 - Galaxy A51, owner says Lab is very slow there. No log from that phone reached the server. Two other SM-A515F on v1.5.0, Default theme, already show about 7-13 of 60 fps in the player and 7-14 fps while a tab changes, mostly with nothing redrawn by React. Not proven: Reanimated's `ANDROID_SYNCHRONOUSLY_UPDATE_UI_PROPS` is off (needs a native build), and Paper moves about 16 large layers on top. On Android "Copy" and "Send" hand the whole log to the share sheet as text (`src/data/logShare.ts`) and swallow any error.

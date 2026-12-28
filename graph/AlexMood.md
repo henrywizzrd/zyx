@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 52"
+community: "Community 75"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_75
 ---
 
 # AlexMood
@@ -14,9 +14,8 @@ tags:
 ## Connections
 - [[Alex.tsx]] - `imports` [EXTRACTED]
 - [[AlexFlat.tsx]] - `imports` [EXTRACTED]
-- [[AlexMessage.tsx]] - `imports` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[alex.ts]] - `contains` [EXTRACTED]
 - [[alexBrain.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_75

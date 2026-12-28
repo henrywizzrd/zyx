@@ -250,6 +250,7 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `genreCache.ts` | (comment in Vietnamese; read the file) |
 | `lazy.ts` | (comment in Vietnamese; read the file) |
 | `lyrics.ts` | (comment in Vietnamese; read the file) |
+| `lyricTime.ts` | When every line and word of a lyric is sung: the user's edit, real word times, the guess. Pure |
 | `polyfills.ts` | (comment in Vietnamese; read the file) |
 | `recommend.ts` | Queue suggestions ("Suggested for you", 27/11): replaces the old radio, which asked YouTube Music for the |
 | `soundcloudImport.ts` | Import a SoundCloud playlist or album (16/12). Like the Spotify import, nothing is played from SoundCloud: the phone |
@@ -369,3 +370,16 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `smoke.ts` | (comment in Vietnamese; read the file) |
 | `snowflakes.ts` | (comment in Vietnamese; read the file) |
 | `starry.ts` | (comment in Vietnamese; read the file) |
+
+
+## Lyric tools (2026-12-28)
+
+| File | What |
+|---|---|
+| `src/components/lyrics/host.tsx` | Opens the two tools beside the app |
+| `src/components/lyrics/clock.ts` | The song's clock for them |
+| `src/components/lyrics/Timeline.tsx` | The time line of Edit lyrics |
+| `src/components/lyrics/parts.tsx` | Shared parts |
+| `src/screens/LyricEditScreen.tsx`, `LyricTimeScreen.tsx` | The two screens |
+| `src/data/lyricEdits.ts` | Keeps and syncs the edits |
+| `supabase/027_lyric_edits.sql` | Table `lyric_edits`, functions `save_lyric_edit`, `my_lyric_edits` |

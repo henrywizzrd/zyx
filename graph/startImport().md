@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 100"
+community: "Community 65"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_65
 ---
 
 # startImport()
@@ -16,11 +16,11 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[addToPlaylist()]] - `calls` [EXTRACTED]
 - [[createPlaylist()]] - `calls` [EXTRACTED]
-- [[end()_1]] - `contains` [EXTRACTED]
+- [[end()_5]] - `contains` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
 - [[fetchSoundCloudList()]] - `calls` [EXTRACTED]
 - [[fetchSpotifyList()]] - `calls` [EXTRACTED]
-- [[gone()]] - `contains` [EXTRACTED]
+- [[gone()_2]] - `contains` [EXTRACTED]
 - [[importJob.ts]] - `contains` [EXTRACTED]
 - [[isSoundCloudLink()]] - `calls` [EXTRACTED]
 - [[keepMissing()]] - `calls` [EXTRACTED]
@@ -28,8 +28,8 @@ tags:
 - [[matchAll()]] - `calls` [EXTRACTED]
 - [[missingOf()]] - `calls` [EXTRACTED]
 - [[parseYouTubeList()]] - `calls` [EXTRACTED]
-- [[paste()]] - `calls` [EXTRACTED]
-- [[put()]] - `calls` [EXTRACTED]
+- [[paste()_1]] - `calls` [EXTRACTED]
+- [[put()_4]] - `calls` [EXTRACTED]
 - [[setPlaylistCover()]] - `calls` [EXTRACTED]
 - [[setPlaylistDescription()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[ytmusic()]] - `calls` [EXTRACTED]
 - [[zyxListIn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_65

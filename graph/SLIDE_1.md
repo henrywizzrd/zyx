@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 54"
-location: "L45"
+community: "Community 22"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_22
 ---
 
 # SLIDE
 
 ## Connections
-- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_22

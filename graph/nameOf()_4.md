@@ -1,17 +1,22 @@
 ---
-source_file: "src/components/GlassWarning.tsx"
+source_file: "src/data/community.ts"
 type: "code"
-community: "Community 7"
-location: "L93"
+community: "Community 9"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_9
 ---
 
 # nameOf()
 
 ## Connections
-- [[Sheet()_3]] - `contains` [EXTRACTED]
+- [[community.ts]] - `contains` [EXTRACTED]
+- [[fetchComments()]] - `calls` [EXTRACTED]
+- [[fetchPosts()]] - `calls` [EXTRACTED]
+- [[getMyFollowers()]] - `calls` [EXTRACTED]
+- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[searchUsers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_9

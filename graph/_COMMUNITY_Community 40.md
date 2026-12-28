@@ -1,57 +1,56 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # Community 40
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CodeArt()]] - code - src/components/LookArt.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[DEFAULT_1]] - code - src/components/search/layout.ts
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[HomeArt]] - code - src/components/LookArt.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[LINE_1]] - code - src/components/LookArt.tsx
-- [[Look_4]] - code - src/theme/ThemeProvider.tsx
-- [[LookArt.tsx]] - code - src/components/LookArt.tsx
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PaperArt]] - code - src/components/paper/Scene.tsx
-- [[PaperGround]] - code - src/components/paper/Scene.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[SCENES]] - code - src/components/LookArt.tsx
-- [[SEARCH_LAYOUTS]] - code - src/components/search/layout.ts
-- [[SEARCH_TABS]] - code - src/components/search/layout.ts
-- [[SearchKindOfLayout]] - code - src/components/search/layout.ts
-- [[SearchLayout]] - code - src/components/search/layout.ts
-- [[SearchTab]] - code - src/components/search/layout.ts
-- [[StyleArt()]] - code - src/components/LookArt.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[bit()]] - code - src/components/LookArt.tsx
-- [[box()_1]] - code - src/components/LookArt.tsx
-- [[cleanLayout()]] - code - src/components/search/layout.ts
-- [[getSearchLayout()]] - code - src/components/search/layout.ts
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[one()_1]] - code - src/components/search/layout.ts
-- [[paint()]] - code - src/components/LookArt.tsx
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[searchlayout.ts]] - code - src/components/search/layout.ts
-- [[setSearchLayout()]] - code - src/components/search/layout.ts
-- [[subs_15]] - code - src/components/search/layout.ts
-- [[toonDark()]] - code - src/theme/skin.ts
-- [[win()]] - code - src/components/LookArt.tsx
+- [[dot-onPress()_2]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_3]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_4]] - code - src/screens/SectionScreen.tsx
+- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
+- [[ArtistPage]] - code - src/nav/Nav.tsx
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[Btn]] - code - src/screens/SectionScreen.tsx
+- [[Card]] - code - src/music/ytmusic.ts
+- [[Downloaded()]] - code - src/screens/HomeScreen.tsx
+- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
+- [[GridTile()]] - code - src/screens/SectionScreen.tsx
+- [[Hero()]] - code - src/screens/SectionScreen.tsx
+- [[Item_1]] - code - src/screens/SectionScreen.tsx
+- [[Like]] - code - src/screens/SectionScreen.tsx
+- [[LikeRow()]] - code - src/screens/SectionScreen.tsx
+- [[Model]] - code - src/screens/SectionScreen.tsx
+- [[MoreTile()]] - code - src/screens/SectionScreen.tsx
+- [[PillButton()]] - code - src/screens/SectionScreen.tsx
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[RoundGlass()_1]] - code - src/screens/SectionScreen.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[SectionScreen()]] - code - src/screens/SectionScreen.tsx
+- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
+- [[SmartImage()]] - code - src/components/Cover.tsx
+- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
+- [[coverEdge()]] - code - src/components/kit/pill.ts
+- [[homeFeed()]] - code - src/data/homeData.ts
+- [[isSaved()]] - code - src/data/db.ts
+- [[lists()]] - code - src/screens/SectionScreen.tsx
+- [[onImagePill()]] - code - src/components/kit/pill.ts
+- [[onImageText()]] - code - src/components/kit/pill.ts
+- [[open()_10]] - code - src/screens/SectionScreen.tsx
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[picture()_1]] - code - src/screens/MinimalPlayer.tsx
+- [[setSaved()]] - code - src/data/db.ts
+- [[styles_59]] - code - src/screens/ArtistScreen.tsx
+- [[styles_60]] - code - src/screens/SectionScreen.tsx
+- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
+- [[useDbVersion()]] - code - src/data/db.ts
+- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
+- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
+- [[useSection()]] - code - src/screens/SectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,35 +60,76 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 2]]
-- 18 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 34 edges to [[_COMMUNITY_Community 21]]
+- 33 edges to [[_COMMUNITY_Community 5]]
+- 25 edges to [[_COMMUNITY_Community 45]]
+- 23 edges to [[_COMMUNITY_Community 63]]
+- 22 edges to [[_COMMUNITY_Community 13]]
+- 21 edges to [[_COMMUNITY_Community 39]]
+- 20 edges to [[_COMMUNITY_Community 72]]
+- 19 edges to [[_COMMUNITY_Community 4]]
+- 18 edges to [[_COMMUNITY_Community 11]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 30]]
+- 13 edges to [[_COMMUNITY_Community 69]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 29, connects to 12 communities
-- [[LookArt.tsx]] - degree 35, connects to 9 communities
-- [[searchlayout.ts]] - degree 23, connects to 7 communities
-- [[ref_expo_image]] - degree 8, connects to 6 communities
-- [[PageBackdrop()]] - degree 13, connects to 3 communities
+- [[SmartImage()]] - degree 140, connects to 36 communities
+- [[ArtistScreen.tsx]] - degree 97, connects to 36 communities
+- [[SectionScreen.tsx]] - degree 101, connects to 30 communities
+- [[useDbVersion()]] - degree 49, connects to 22 communities
+- [[SectionScreen()]] - degree 20, connects to 10 communities

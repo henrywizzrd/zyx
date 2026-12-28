@@ -1,25 +1,25 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 56"
+community: "Community 52"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_52
 ---
 
 # compute()
 
 ## Connections
 - [[addDays()]] - `calls` [EXTRACTED]
-- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[dayKey()]] - `calls` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[later()_1]] - `calls` [EXTRACTED]
+- [[later()]] - `calls` [EXTRACTED]
 - [[playDays()]] - `calls` [EXTRACTED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 - [[weekOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_52

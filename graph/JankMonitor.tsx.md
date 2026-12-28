@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_22
 ---
 
 # JankMonitor.tsx
@@ -51,11 +51,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[report()_1]] - `contains` [EXTRACTED]
+- [[report()]] - `contains` [EXTRACTED]
 - [[setPerfInfo()]] - `contains` [EXTRACTED]
 - [[timerTick()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `contains` [EXTRACTED]
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[winStart]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_22

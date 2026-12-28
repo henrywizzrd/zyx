@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 64
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-go()]] - code - src/components/LookShelf.tsx
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[LOOK_NAME]] - code - src/player/looks.ts
-- [[LookCard()]] - code - src/components/SettingsLook.tsx
-- [[PLAYER_LOOKS]] - code - src/player/looks.ts
-- [[PlayerArt]] - code - src/components/LookArt.tsx
-- [[PlayerLookScreen()]] - code - src/screens/PlayerLookScreen.tsx
-- [[PlayerLookScreen.tsx]] - code - src/screens/PlayerLookScreen.tsx
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[SIDEWAYS]] - code - src/player/looks.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[ShelfHandle]] - code - src/components/LookShelf.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[iconTile()_1]] - code - src/screens/AppIconScreen.tsx
-- [[lookOf()]] - code - src/player/looks.ts
-- [[lookOfTheme()]] - code - src/theme/ThemeProvider.tsx
-- [[nameOf()_3]] - code - src/screens/AppIconScreen.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[pick()_6]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[playerlooks.ts]] - code - src/player/looks.ts
-- [[styles_86]] - code - src/components/SettingsLook.tsx
-- [[styles_87]] - code - src/screens/AppIconScreen.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[Status_2]] - code - src/data/rooms.ts
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()_1]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[open()_13]] - code - src/data/rooms.ts
+- [[release()_3]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_8]] - code - src/data/rooms.ts
+- [[send()_1]] - code - src/components/RoomPopups.tsx
+- [[send()_2]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,39 +47,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 20]]
-- 16 edges to [[_COMMUNITY_Community 21]]
-- 14 edges to [[_COMMUNITY_Community 16]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 31]]
+- 27 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 163]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 112]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 44]]
 - 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 47, connects to 16 communities
-- [[PlayerLookScreen.tsx]] - degree 32, connects to 14 communities
-- [[AppIconScreen.tsx]] - degree 38, connects to 12 communities
-- [[LookCard()]] - degree 17, connects to 7 communities
-- [[PlayerLookScreen()]] - degree 13, connects to 5 communities
+- [[rooms.ts]] - degree 69, connects to 17 communities
+- [[sb()_8]] - degree 16, connects to 5 communities
+- [[createRoom()]] - degree 14, connects to 4 communities
+- [[joinRoomByCode()]] - degree 14, connects to 4 communities
+- [[leaveRoom()]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/importJob.ts"
 type: "code"
-community: "Community 100"
+community: "Community 65"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_65
 ---
 
 # importJob.ts
@@ -40,7 +40,7 @@ tags:
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[parseYouTubeList()]] - `contains` [EXTRACTED]
-- [[put()]] - `contains` [EXTRACTED]
+- [[put()_4]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setPlaylistCover()]] - `imports` [EXTRACTED]
 - [[setPlaylistDescription()]] - `imports` [EXTRACTED]
@@ -49,9 +49,9 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[startImport()]] - `contains` [EXTRACTED]
-- [[step_3]] - `contains` [EXTRACTED]
+- [[step_4]] - `contains` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[subs]] - `contains` [EXTRACTED]
+- [[subs_27]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useImport()]] - `contains` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[zyxListIn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_65

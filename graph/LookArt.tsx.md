@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_49
 ---
 
 # LookArt.tsx
@@ -15,7 +15,7 @@ tags:
 - [[CODE]] - `imports` [EXTRACTED]
 - [[CodeArt()]] - `contains` [EXTRACTED]
 - [[HomeArt]] - `contains` [EXTRACTED]
-- [[LINE_1]] - `contains` [EXTRACTED]
+- [[LINE_2]] - `contains` [EXTRACTED]
 - [[Look_4]] - `imports` [EXTRACTED]
 - [[POP_SHADOW_OFFSET]] - `imports` [EXTRACTED]
 - [[PaperArt]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[themeWith()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_49

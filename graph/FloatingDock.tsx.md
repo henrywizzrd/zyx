@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_20
 ---
 
 # FloatingDock.tsx
@@ -19,7 +19,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_1]] - `imports` [EXTRACTED]
+- [[Cover()_3]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DOCK_GAP]] - `imports` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[ICONS]] - `contains` [EXTRACTED]
+- [[ICONS_1]] - `contains` [EXTRACTED]
 - [[ImportMissingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LABELS]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Origin_1]] - `contains` [EXTRACTED]
+- [[Origin]] - `contains` [EXTRACTED]
 - [[PlayerItem()]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -69,7 +69,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabIcon()]] - `imports` [EXTRACTED]
 - [[TabIcon.tsx]] - `imports_from` [EXTRACTED]
-- [[TabId_1]] - `imports` [EXTRACTED]
+- [[TabId]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -96,7 +96,7 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_84]] - `contains` [EXTRACTED]
+- [[styles_27]] - `contains` [EXTRACTED]
 - [[themetypes.ts]] - `imports_from` [EXTRACTED]
 - [[useContentInsets()]] - `contains` [EXTRACTED]
 - [[useDraggable()]] - `imports` [EXTRACTED]
@@ -104,7 +104,7 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
-- [[withAlpha()_2]] - `contains` [EXTRACTED]
+- [[withAlpha()_1]] - `contains` [EXTRACTED]
 - [[zxEndPadding()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,17 +1,18 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/components/lyrics/host.tsx"
 type: "code"
-community: "Community 65"
-location: "L24"
+community: "Community 74"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_74
 ---
 
 # set()
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[Stage()]] - `indirect_call` [INFERRED]
+- [[host.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_74

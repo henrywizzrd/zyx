@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 138
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[NowPlaying()]] - code - src/widgets/layouts.android.tsx
-- [[Streak()]] - code - src/widgets/layouts.android.tsx
-- [[go()]] - code - src/widgets/layouts.android.tsx
-- [[go()_1]] - code - src/widgets/layouts.android.tsx
-- [[layouts.android.tsx]] - code - src/widgets/layouts.android.tsx
-- [[nowPlaying_1]] - code - src/widgets/layouts.android.tsx
-- [[ref_expo_ui]] - concept
-- [[ref_expo_widgets]] - concept
-- [[side()]] - code - src/widgets/layouts.android.tsx
-- [[streak_2]] - code - src/widgets/layouts.android.tsx
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[ref_sentry_react_native]] - concept
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_5]] - code - src/data/crashReports.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[ref_expo_widgets]] - degree 3, connects to 2 communities
-- [[layouts.android.tsx]] - degree 9, connects to 1 community
-- [[ref_expo_ui]] - degree 2, connects to 1 community
+- [[crashReports.ts]] - degree 11, connects to 6 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 2 communities
+- [[crashReportsOn()]] - degree 5, connects to 2 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities

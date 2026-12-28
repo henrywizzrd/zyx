@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/components/paper/Sheets.tsx"
 type: "code"
-community: "Community 54"
-location: "L289"
+community: "Community 53"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_53
 ---
 
 # edge()
 
 ## Connections
 - [[Paper]] - `calls` [EXTRACTED]
-- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[PaperHem]] - `calls` [EXTRACTED]
+- [[Sheets.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_53

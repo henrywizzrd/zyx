@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexFlat.tsx"
+source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 52"
-location: "L149"
+community: "Community 38"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_38
 ---
 
 # rgbOf()
 
 ## Connections
-- [[Alex2D]] - `calls` [EXTRACTED]
-- [[AlexFlat.tsx]] - `contains` [EXTRACTED]
+- [[paper()]] - `calls` [EXTRACTED]
+- [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_38

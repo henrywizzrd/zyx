@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 29"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_6
 ---
 
 # profile.ts
@@ -39,6 +39,7 @@ tags:
 - [[SYNC_ERR()]] - `contains` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakCard.tsx]] - `imports_from` [EXTRACTED]
 - [[TEXT_REGION]] - `contains` [EXTRACTED]
 - [[TopCluster.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -53,7 +54,7 @@ tags:
 - [[getProfile()]] - `contains` [EXTRACTED]
 - [[keepImage()]] - `contains` [EXTRACTED]
 - [[keeping]] - `contains` [EXTRACTED]
-- [[key()_1]] - `contains` [EXTRACTED]
+- [[key()_2]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -69,7 +70,7 @@ tags:
 - [[removeRemote()]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `contains` [EXTRACTED]
 - [[saveImage()]] - `contains` [EXTRACTED]
-- [[sb()_5]] - `contains` [EXTRACTED]
+- [[sb()_7]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `contains` [EXTRACTED]
 - [[toRow()]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `contains` [EXTRACTED]
@@ -79,4 +80,4 @@ tags:
 - [[useProfileSyncError()]] - `contains` [EXTRACTED]
 - [[writeLocal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_6

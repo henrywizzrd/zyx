@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 11"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_11
 ---
 
 # CommunityInline()
@@ -18,4 +18,4 @@ tags:
 - [[SwipeInline()]] - `calls` [EXTRACTED]
 - [[useFeedPrefs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_11

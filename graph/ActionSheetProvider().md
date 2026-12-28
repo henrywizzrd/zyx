@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 13"
-location: "L95"
+community: "Community 161"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_161
 ---
 
 # ActionSheetProvider()
@@ -23,13 +23,14 @@ tags:
 - [[onCardLayout()]] - `contains` [EXTRACTED]
 - [[onDeactivate()]] - `contains` [EXTRACTED]
 - [[onUpdate()]] - `contains` [EXTRACTED]
-- [[quick()_1]] - `contains` [EXTRACTED]
+- [[quick()]] - `contains` [EXTRACTED]
 - [[renderBody()]] - `contains` [EXTRACTED]
 - [[renderHead()]] - `contains` [EXTRACTED]
 - [[setToastImpl()]] - `calls` [EXTRACTED]
 - [[songActions()]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useDownloads()]] - `calls` [EXTRACTED]
+- [[useLyricEdit()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_161

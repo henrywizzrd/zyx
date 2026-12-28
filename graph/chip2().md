@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L817"
+community: "Community 45"
+location: "L879"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_45
 ---
 
 # chip2()
@@ -19,4 +19,4 @@ tags:
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toggleFilter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_45

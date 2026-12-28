@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L634"
+community: "Community 16"
+location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_16
 ---
 
 # choose()
 
 ## Connections
-- [[SwipeFeed()]] - `contains` [EXTRACTED]
-- [[back()_1]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_16

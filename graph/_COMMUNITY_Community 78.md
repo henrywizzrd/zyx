@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 78
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[close()_8]] - code - src/components/RoomCoverPicker.tsx
-- [[copy()_1]] - code - src/screens/ImportMissingScreen.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[label()_3]] - code - src/screens/CreateRoomScreen.tsx
-- [[paste()]] - code - src/screens/ImportScreen.tsx
-- [[pasteText()]] - code - src/components/PopKit.tsx
-- [[pick()_7]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_clipboard]] - concept
-- [[ref_expo_document_picker]] - concept
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[styles_94]] - code - src/screens/CreateRoomScreen.tsx
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[bar()_5]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_7]] - code - src/components/deck/look.ts
+- [[hsl()_2]] - code - src/components/deck/look.ts
+- [[hueOf()_1]] - code - src/components/deck/look.ts
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[run()_5]] - code - src/components/fxClock.ts
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_98]] - code - src/components/deck/Cassette.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,45 +42,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 61]]
-- 12 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 7 edges to [[_COMMUNITY_Community 90]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 4]]
 - 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[CreateRoomScreen.tsx]] - degree 69, connects to 30 communities
-- [[CreateRoomScreen()]] - degree 29, connects to 14 communities
-- [[RoomCoverPicker()]] - degree 20, connects to 8 communities
-- [[copyText()]] - degree 12, connects to 4 communities
-- [[deleteAppFile()_1]] - degree 8, connects to 4 communities
+- [[look.ts]] - degree 23, connects to 11 communities
+- [[runLoop()]] - degree 14, connects to 8 communities
+- [[Cassette.tsx]] - degree 22, connects to 6 communities
+- [[DeckLook]] - degree 8, connects to 6 communities
+- [[Cassette()]] - degree 8, connects to 3 communities

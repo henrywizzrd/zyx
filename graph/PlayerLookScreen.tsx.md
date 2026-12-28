@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PlayerLookScreen.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_5
 ---
 
 # PlayerLookScreen.tsx
@@ -45,4 +45,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_5

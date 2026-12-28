@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codePlayer/sceneShaders.ts"
 type: "code"
-community: "Community 15"
+community: "Community 17"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_17
 ---
 
 # made
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sceneShaders.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_17

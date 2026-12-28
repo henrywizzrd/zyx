@@ -1,17 +1,21 @@
 ---
-source_file: "scripts/test/song-order.test.js"
+source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 133"
-location: "L11"
+community: "Community 11"
+location: "L508"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_11
 ---
 
 # names()
 
 ## Connections
-- [[song-order.test.js]] - `contains` [EXTRACTED]
+- [[CardTalk()]] - `contains` [EXTRACTED]
+- [[PlayDot()]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[mono()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/020_notifications.sql"
 type: "code"
-community: "Community 124"
+community: "Community 133"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_133
 ---
 
 # notify_comment
@@ -16,4 +16,4 @@ tags:
 - [[public.notify_comment()]] - `executes` [EXTRACTED]
 - [[public.post_comments]] - `triggers` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_133

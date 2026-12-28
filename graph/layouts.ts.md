@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/layouts.ts"
 type: "code"
-community: "Community 127"
+community: "Community 146"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_146
 ---
 
 # layouts.ts
@@ -20,4 +20,4 @@ tags:
 - [[widgets()]] - `imports_from` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_146

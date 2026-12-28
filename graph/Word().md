@@ -1,27 +1,19 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 32"
-location: "L42"
+community: "Community 28"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_28
 ---
 
 # Word()
 
 ## Connections
-- [[DeckSheet()]] - `calls` [EXTRACTED]
-- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[EpicPage()]] - `calls` [EXTRACTED]
-- [[EqPage()]] - `calls` [EXTRACTED]
-- [[Room.tsx]] - `imports` [EXTRACTED]
-- [[RoomPage()]] - `calls` [EXTRACTED]
-- [[SleepOff()]] - `calls` [EXTRACTED]
-- [[SleepPage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[pages.tsx]] - `contains` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Letter()_1]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_28

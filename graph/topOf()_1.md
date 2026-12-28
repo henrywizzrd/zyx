@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 54"
-location: "L361"
+community: "Community 21"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_21
 ---
 
 # topOf()
 
 ## Connections
-- [[LyricSheets()]] - `contains` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_21

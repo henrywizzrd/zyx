@@ -1,108 +1,117 @@
 ---
 type: community
-members: 95
+members: 104
 ---
 
 # Community 2
 
-**Members:** 95 nodes
+**Members:** 104 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-set()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LIGHT_DARK]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LOOKS_1]] - code - src/theme/ThemeProvider.tsx
-- [[LOOK_FIELDS]] - code - src/theme/ThemeProvider.tsx
-- [[MODES]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[PaneProps]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[STYLES_25]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Shade]] - code - src/theme/accents.ts
-- [[StickyButton()]] - code - src/components/StickyButton.tsx
-- [[StickyButton.tsx]] - code - src/components/StickyButton.tsx
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[dark()]] - code - src/theme/pop.ts
-- [[deleteAppFile()]] - code - src/data/files.ts
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[files.ts]] - code - src/data/files.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLightBg()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[light()]] - code - src/theme/pop.ts
-- [[lookKey()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[pick()_1]] - code - src/theme/ThemeProvider.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pickLook()]] - code - src/theme/ThemeProvider.tsx
-- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[themeWith()]] - code - src/theme/ThemeProvider.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[use()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[BARE]] - code - src/components/paper/layers.ts
+- [[PAPER_FEED]] - code - src/components/paper/layers.ts
+- [[PAPER_LIB]] - code - src/components/paper/layers.ts
+- [[PaperPage]] - code - src/components/paper/layers.ts
+- [[TOPS]] - code - src/components/paper/layers.ts
+- [[View]] - code - src/components/paper/layers.ts
+- [[layers.ts]] - code - src/components/paper/layers.ts
+- [[ref_assets_paper_bird_webp]] - concept
+- [[ref_assets_paper_boat_webp]] - concept
+- [[ref_assets_paper_card_webp]] - concept
+- [[ref_assets_paper_edge_0_webp]] - concept
+- [[ref_assets_paper_edge_1_webp]] - concept
+- [[ref_assets_paper_edge_2_webp]] - concept
+- [[ref_assets_paper_edge_3_webp]] - concept
+- [[ref_assets_paper_fir_1_webp]] - concept
+- [[ref_assets_paper_fir_2_webp]] - concept
+- [[ref_assets_paper_fish_a_webp]] - concept
+- [[ref_assets_paper_fish_b_webp]] - concept
+- [[ref_assets_paper_fish_g_webp]] - concept
+- [[ref_assets_paper_forest_edge_2_webp]] - concept
+- [[ref_assets_paper_forest_edge_4_webp]] - concept
+- [[ref_assets_paper_forest_fall_1_webp]] - concept
+- [[ref_assets_paper_forest_feed_0_webp]] - concept
+- [[ref_assets_paper_forest_feed_1_webp]] - concept
+- [[ref_assets_paper_forest_feed_2_webp]] - concept
+- [[ref_assets_paper_forest_home_0_webp]] - concept
+- [[ref_assets_paper_forest_home_1_webp]] - concept
+- [[ref_assets_paper_forest_home_2_webp]] - concept
+- [[ref_assets_paper_forest_home_3_webp]] - concept
+- [[ref_assets_paper_forest_home_4_webp]] - concept
+- [[ref_assets_paper_forest_home_5_webp]] - concept
+- [[ref_assets_paper_forest_home_6_webp]] - concept
+- [[ref_assets_paper_forest_home_7_webp]] - concept
+- [[ref_assets_paper_forest_home_land_0_webp]] - concept
+- [[ref_assets_paper_forest_home_land_1_webp]] - concept
+- [[ref_assets_paper_forest_home_land_2_webp]] - concept
+- [[ref_assets_paper_forest_home_land_3_webp]] - concept
+- [[ref_assets_paper_forest_home_land_4_webp]] - concept
+- [[ref_assets_paper_forest_home_land_5_webp]] - concept
+- [[ref_assets_paper_forest_home_sky_webp]] - concept
+- [[ref_assets_paper_forest_lib_0_webp]] - concept
+- [[ref_assets_paper_forest_lib_1_webp]] - concept
+- [[ref_assets_paper_forest_lib_2_webp]] - concept
+- [[ref_assets_paper_forest_lib_3_webp]] - concept
+- [[ref_assets_paper_forest_lib_4_webp]] - concept
+- [[ref_assets_paper_forest_lib_5_webp]] - concept
+- [[ref_assets_paper_forest_play_0_webp]] - concept
+- [[ref_assets_paper_forest_play_1_webp]] - concept
+- [[ref_assets_paper_forest_play_land_0_webp]] - concept
+- [[ref_assets_paper_forest_play_land_1_webp]] - concept
+- [[ref_assets_paper_forest_play_land_2_webp]] - concept
+- [[ref_assets_paper_forest_play_land_3_webp]] - concept
+- [[ref_assets_paper_forest_play_land_4_webp]] - concept
+- [[ref_assets_paper_forest_play_sky_webp]] - concept
+- [[ref_assets_paper_grain_png]] - concept
+- [[ref_assets_paper_sea_edge_2_webp]] - concept
+- [[ref_assets_paper_sea_edge_4_webp]] - concept
+- [[ref_assets_paper_sea_feed_0_webp]] - concept
+- [[ref_assets_paper_sea_feed_1_webp]] - concept
+- [[ref_assets_paper_sea_feed_2_webp]] - concept
+- [[ref_assets_paper_sea_feed_3_webp]] - concept
+- [[ref_assets_paper_sea_home_0_webp]] - concept
+- [[ref_assets_paper_sea_home_1_webp]] - concept
+- [[ref_assets_paper_sea_home_2_webp]] - concept
+- [[ref_assets_paper_sea_home_3_webp]] - concept
+- [[ref_assets_paper_sea_home_4_webp]] - concept
+- [[ref_assets_paper_sea_home_5_webp]] - concept
+- [[ref_assets_paper_sea_home_6_webp]] - concept
+- [[ref_assets_paper_sea_home_land_0_webp]] - concept
+- [[ref_assets_paper_sea_home_land_1_webp]] - concept
+- [[ref_assets_paper_sea_home_land_2_webp]] - concept
+- [[ref_assets_paper_sea_home_land_3_webp]] - concept
+- [[ref_assets_paper_sea_home_land_4_webp]] - concept
+- [[ref_assets_paper_sea_home_land_5_webp]] - concept
+- [[ref_assets_paper_sea_home_sky_webp]] - concept
+- [[ref_assets_paper_sea_lib_0_webp]] - concept
+- [[ref_assets_paper_sea_lib_1_webp]] - concept
+- [[ref_assets_paper_sea_lib_2_webp]] - concept
+- [[ref_assets_paper_sea_lib_3_webp]] - concept
+- [[ref_assets_paper_sea_lib_4_webp]] - concept
+- [[ref_assets_paper_sea_lib_sky_webp]] - concept
+- [[ref_assets_paper_sea_play_0_webp]] - concept
+- [[ref_assets_paper_sea_play_1_webp]] - concept
+- [[ref_assets_paper_sea_play_2_webp]] - concept
+- [[ref_assets_paper_sea_play_3_webp]] - concept
+- [[ref_assets_paper_sea_play_4_webp]] - concept
+- [[ref_assets_paper_sea_play_5_webp]] - concept
+- [[ref_assets_paper_sea_play_6_webp]] - concept
+- [[ref_assets_paper_sea_play_land_0_webp]] - concept
+- [[ref_assets_paper_sea_play_land_1_webp]] - concept
+- [[ref_assets_paper_sea_play_land_2_webp]] - concept
+- [[ref_assets_paper_sea_play_land_3_webp]] - concept
+- [[ref_assets_paper_sea_play_land_4_webp]] - concept
+- [[ref_assets_paper_sea_play_sky_webp]] - concept
+- [[ref_assets_paper_sign_webp]] - concept
+- [[ref_assets_paper_streak_fir_webp]] - concept
+- [[ref_assets_paper_streak_forest_back_webp]] - concept
+- [[ref_assets_paper_streak_forest_front_webp]] - concept
+- [[ref_assets_paper_streak_sea_back_webp]] - concept
+- [[ref_assets_paper_streak_sea_front_webp]] - concept
+- [[ref_assets_paper_weed_1_webp]] - concept
+- [[ref_assets_paper_weed_2_webp]] - concept
+- [[ref_assets_paper_wing_far_webp]] - concept
+- [[ref_assets_paper_wing_near_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -112,88 +121,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_Community 20]]
-- 42 edges to [[_COMMUNITY_Community 26]]
-- 23 edges to [[_COMMUNITY_Community 40]]
-- 18 edges to [[_COMMUNITY_Community 25]]
-- 18 edges to [[_COMMUNITY_Community 42]]
-- 17 edges to [[_COMMUNITY_Community 31]]
-- 12 edges to [[_COMMUNITY_Community 64]]
-- 11 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 29]]
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 57]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 94]]
-- 7 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 181]]
+- 2 edges to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 228, connects to 70 communities
-- [[pop.ts]] - degree 89, connects to 38 communities
-- [[ThemeStudioScreen.tsx]] - degree 120, connects to 27 communities
-- [[toastBridge.ts]] - degree 17, connects to 12 communities
-- [[ThemeProvider()]] - degree 31, connects to 9 communities
+- [[layers.ts]] - degree 117, connects to 6 communities

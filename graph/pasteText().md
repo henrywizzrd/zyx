@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 78"
+community: "Community 4"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_4
 ---
 
 # pasteText()
@@ -15,7 +15,7 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
-- [[paste()]] - `calls` [EXTRACTED]
+- [[paste()_1]] - `calls` [EXTRACTED]
 - [[ref_expo_clipboard]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_4

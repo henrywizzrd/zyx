@@ -1,49 +1,47 @@
 ---
 type: community
-members: 36
+members: 34
 ---
 
 # Community 58
 
-**Members:** 36 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_2]] - code - src/data/downloads.ts
-- [[fs()_3]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_5]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[localUri()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()_1]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[DOTS_1]] - code - src/components/MoreDots.tsx
+- [[EASY]] - code - src/screens/FramePlayer.tsx
+- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
+- [[Hsl]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_4]] - code - src/screens/FramePlayer.tsx
+- [[MoreDots.tsx]] - code - src/components/MoreDots.tsx
+- [[Rgb_1]] - code - src/theme/coverGradient.ts
+- [[Scene]] - code - src/screens/FramePlayer.tsx
+- [[Times_1]] - code - src/screens/FramePlayer.tsx
+- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[at()_5]] - code - src/screens/FramePlayer.tsx
+- [[cache_5]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/screens/FramePlayer.tsx
+- [[css()_1]] - code - src/theme/coverGradient.ts
+- [[f()_5]] - code - src/screens/FramePlayer.tsx
+- [[f()_6]] - code - src/theme/coverGradient.ts
+- [[fmt()_6]] - code - src/screens/FramePlayer.tsx
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[lum()_3]] - code - src/screens/FramePlayer.tsx
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[step()_1]] - code - src/screens/FramePlayer.tsx
+- [[styles_77]] - code - src/screens/FramePlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_2]] - code - src/theme/coverGradient.ts
+- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,27 +51,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 34 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 57, connects to 13 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[localCover()]] - degree 8, connects to 3 communities
-- [[removeDownload()]] - degree 8, connects to 2 communities
+- [[FramePlayer.tsx]] - degree 76, connects to 18 communities
+- [[MoreDots.tsx]] - degree 22, connects to 12 communities
+- [[coverGradient.ts]] - degree 17, connects to 4 communities
+- [[VolumeBar()]] - degree 5, connects to 3 communities
+- [[useCoverGradient()]] - degree 6, connects to 2 communities

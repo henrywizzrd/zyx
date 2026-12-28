@@ -1,19 +1,22 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 79"
-location: "L29"
+community: "Community 78"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_78
 ---
 
 # hsl()
 
 ## Connections
-- [[build()_4]] - `calls` [EXTRACTED]
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[dot-keyFace()]] - `calls` [EXTRACTED]
+- [[dot-keyInk()]] - `calls` [EXTRACTED]
+- [[deckLook()]] - `calls` [EXTRACTED]
 - [[f()_7]] - `contains` [EXTRACTED]
+- [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_78

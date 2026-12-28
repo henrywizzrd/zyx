@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 104
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[OUT]] - code - scripts/ci/app-source.js
-- [[app-source.js]] - code - scripts/ci/app-source.js
-- [[app-update.test.js]] - code - scripts/test/app-update.test.js
-- [[assert]] - code - scripts/test/app-update.test.js
-- [[asset()]] - code - scripts/test/app-update.test.js
-- [[entry()]] - code - scripts/ci/app-source.js
-- [[fs]] - code - scripts/ci/app-source.js
-- [[fs_1]] - code - scripts/test/app-update.test.js
-- [[mod]] - code - scripts/test/app-update.test.js
-- [[path_1]] - code - scripts/ci/app-source.js
-- [[path_2]] - code - scripts/test/app-update.test.js
-- [[pure]] - code - scripts/test/app-update.test.js
-- [[ref_path]] - concept
-- [[rel]] - code - scripts/test/app-update.test.js
-- [[source()]] - code - scripts/ci/app-source.js
-- [[src_1]] - code - scripts/test/app-update.test.js
-- [[test]] - code - scripts/test/app-update.test.js
-- [[ts]] - code - scripts/test/app-update.test.js
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[LibraryKind]] - code - src/data/library.ts
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[create()]] - code - src/screens/HomeScreen.tsx
+- [[dbVersion()]] - code - src/data/db.ts
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[sb()]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[useLibrary()]] - code - src/data/library.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +36,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 11, connects to 9 communities
-- [[app-update.test.js]] - degree 17, connects to 4 communities
-- [[app-source.js]] - degree 8, connects to 1 community
+- [[getPlaylists()]] - degree 28, connects to 10 communities
+- [[MyPlaylists()]] - degree 17, connects to 10 communities
+- [[sharedSync.ts]] - degree 16, connects to 8 communities
+- [[library.ts]] - degree 16, connects to 7 communities
+- [[syncSharedPlaylists()]] - degree 12, connects to 5 communities

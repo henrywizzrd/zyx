@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[BANKS]] - code - src/screens/SupportScreen.tsx
-- [[BILLS]] - code - src/data/donations.ts
-- [[Bill]] - code - src/data/donations.ts
-- [[CHANNEL_KEY]] - code - src/screens/StatementScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[FILTERS]] - code - src/screens/StatementScreen.tsx
-- [[Filter_1]] - code - src/screens/StatementScreen.tsx
-- [[Funding]] - code - src/data/donations.ts
-- [[Goal()]] - code - src/screens/SupportScreen.tsx
-- [[Goals]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SERVER_USD]] - code - src/data/donations.ts
-- [[StatementScreen()]] - code - src/screens/StatementScreen.tsx
-- [[StatementScreen.tsx]] - code - src/screens/StatementScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[WAY_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Way]] - code - src/data/donations.ts
-- [[amount()]] - code - src/screens/StatementScreen.tsx
-- [[build()_1]] - code - src/data/donations.ts
-- [[count()_1]] - code - src/screens/StatementScreen.tsx
-- [[day()_1]] - code - src/screens/StatementScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[giftHint()]] - code - src/screens/StatementScreen.tsx
-- [[goals()]] - code - src/data/donations.ts
-- [[iso()]] - code - src/data/donations.ts
-- [[money()]] - code - src/screens/StatementScreen.tsx
-- [[num()]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[ranking()]] - code - src/data/donations.ts
-- [[ref_assets_support_qr_momo_png]] - concept
-- [[ref_assets_support_qr_tcb_png]] - concept
-- [[ref_assets_support_qr_vcb_png]] - concept
-- [[sb()_7]] - code - src/data/donations.ts
-- [[serverMonth()]] - code - src/data/donations.ts
-- [[shortDay()]] - code - src/screens/SupportScreen.tsx
-- [[styles_63]] - code - src/screens/StatementScreen.tsx
-- [[styles_64]] - code - src/screens/SupportScreen.tsx
-- [[usd()]] - code - src/screens/SupportScreen.tsx
-- [[useFundingPage()]] - code - src/screens/SupportScreen.tsx
-- [[wayOf()]] - code - src/data/donations.ts
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED_MAX]] - code - src/player/fxEngine.ts
+- [[SPEED_MIN]] - code - src/player/fxEngine.ts
+- [[SPEED_NAMES]] - code - src/player/fxEngine.ts
+- [[SPEED_STEP]] - code - src/player/fxEngine.ts
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[SideButton()]] - code - src/components/deck/DeckSheet.tsx
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[apply()_2]] - code - src/player/crossfade.ts
+- [[audio()_1]] - code - src/player/crossfade.ts
+- [[clean()_2]] - code - src/player/crossfade.ts
+- [[close()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners_6]] - code - src/player/crossfade.ts
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[show()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_62]] - code - src/components/deck/DeckSheet.tsx
+- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,28 +59,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 46]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 6]]
+- 24 edges to [[_COMMUNITY_Community 41]]
+- 18 edges to [[_COMMUNITY_Community 15]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 109]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 89]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 53, connects to 16 communities
-- [[StatementScreen.tsx]] - degree 38, connects to 9 communities
-- [[donations.ts]] - degree 26, connects to 3 communities
-- [[useFundingPage()]] - degree 7, connects to 3 communities
-- [[StatementScreen()]] - degree 20, connects to 2 communities
+- [[DeckSheet.tsx]] - degree 91, connects to 17 communities
+- [[DeckSheet()]] - degree 48, connects to 12 communities
+- [[crossfade.ts]] - degree 15, connects to 5 communities
+- [[OutputChip()]] - degree 8, connects to 4 communities
+- [[setFxMode()]] - degree 9, connects to 3 communities

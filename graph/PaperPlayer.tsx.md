@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # PaperPlayer.tsx
 
 ## Connections
-- [[APath_2]] - `contains` [EXTRACTED]
-- [[CUT_1]] - `contains` [EXTRACTED]
+- [[APath_1]] - `contains` [EXTRACTED]
+- [[CUT]] - `contains` [EXTRACTED]
 - [[Clock_1]] - `imports` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -26,15 +26,15 @@ tags:
 - [[Lyrics]] - `imports` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE_4]] - `contains` [EXTRACTED]
-- [[Mark()_2]] - `imports` [EXTRACTED]
+- [[MOVE_2]] - `contains` [EXTRACTED]
+- [[Mark()_1]] - `imports` [EXTRACTED]
 - [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PAPER_1]] - `imports` [EXTRACTED]
 - [[PAPER_FONT]] - `imports` [EXTRACTED]
 - [[PAPER_PAGES]] - `imports` [EXTRACTED]
 - [[PAPER_W]] - `imports` [EXTRACTED]
-- [[Paper]] - `contains` [EXTRACTED]
+- [[Paper]] - `imports` [EXTRACTED]
 - [[PaperLayers()]] - `imports` [EXTRACTED]
 - [[PaperNowPlaying()]] - `contains` [EXTRACTED]
 - [[PaperScene]] - `imports` [EXTRACTED]
@@ -45,9 +45,10 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[SLIDE_1]] - `contains` [EXTRACTED]
+- [[SLIDE]] - `contains` [EXTRACTED]
 - [[Scene.tsx]] - `imports_from` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[Sheets.tsx]] - `imports_from` [EXTRACTED]
 - [[SkipGlyph()]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -57,13 +58,13 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[TimeLine_1]] - `contains` [EXTRACTED]
-- [[Times_1]] - `contains` [EXTRACTED]
+- [[Times]] - `contains` [EXTRACTED]
 - [[Volume()]] - `contains` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[audio()]] - `imports` [EXTRACTED]
 - [[crest()]] - `contains` [EXTRACTED]
-- [[edge()]] - `contains` [EXTRACTED]
 - [[env()]] - `contains` [EXTRACTED]
-- [[fmt()_5]] - `contains` [EXTRACTED]
+- [[fmt()_3]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getLiveRate()]] - `imports` [EXTRACTED]
@@ -72,7 +73,10 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[layers.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[leadOf()]] - `imports` [EXTRACTED]
 - [[lineWidth()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[lyricTime.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
@@ -89,7 +93,8 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[sm()]] - `contains` [EXTRACTED]
 - [[songNow()]] - `contains` [EXTRACTED]
-- [[strip()_1]] - `contains` [EXTRACTED]
+- [[strip()]] - `contains` [EXTRACTED]
+- [[sungAt()]] - `imports` [EXTRACTED]
 - [[swell()]] - `contains` [EXTRACTED]
 - [[useFontsReady()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
@@ -109,4 +114,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

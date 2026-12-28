@@ -1,19 +1,19 @@
 ---
-source_file: "src/theme/coverGradient.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 136"
-location: "L16"
+community: "Community 58"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_58
 ---
 
 # toHsl()
 
 ## Connections
-- [[accentOf()]] - `calls` [EXTRACTED]
-- [[coverGradient.ts]] - `contains` [EXTRACTED]
-- [[palette()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[at()_5]] - `calls` [EXTRACTED]
+- [[sceneOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_58

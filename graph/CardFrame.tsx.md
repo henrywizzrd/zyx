@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 117"
+community: "Community 107"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_107
 ---
 
 # CardFrame.tsx
@@ -27,7 +27,7 @@ tags:
 - [[LAYERED_CARDS]] - `imports` [EXTRACTED]
 - [[LayeredCard]] - `imports` [EXTRACTED]
 - [[LayeredCardView()]] - `contains` [EXTRACTED]
-- [[MaskView_1]] - `contains` [EXTRACTED]
+- [[MaskView]] - `contains` [EXTRACTED]
 - [[Notch]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
 - [[SwayLayer()]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[useFxClock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_107

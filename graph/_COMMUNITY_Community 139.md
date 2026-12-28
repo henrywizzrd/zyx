@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 139
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[norm()_1]] - code - src/music/zing.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[HOOK]] - code - scripts/test/code-player.test.js
+- [[VERSE]] - code - scripts/test/code-player.test.js
+- [[assert_2]] - code - scripts/test/code-player.test.js
+- [[code-player.test.js]] - code - scripts/test/code-player.test.js
+- [[fs_4]] - code - scripts/test/code-player.test.js
+- [[mod_1]] - code - scripts/test/code-player.test.js
+- [[path_5]] - code - scripts/test/code-player.test.js
+- [[show()]] - code - scripts/test/code-player.test.js
+- [[song()_1]] - code - scripts/test/code-player.test.js
+- [[src_2]] - code - scripts/test/code-player.test.js
+- [[test_1]] - code - scripts/test/code-player.test.js
+- [[ts_2]] - code - scripts/test/code-player.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[zing.ts]] - degree 13, connects to 3 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[code-player.test.js]] - degree 16, connects to 5 communities

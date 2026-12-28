@@ -1,117 +1,126 @@
 ---
 type: community
-members: 104
+members: 113
 ---
 
 # Community 0
 
-**Members:** 104 nodes
+**Members:** 113 nodes
 
 ## Members
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
 - [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
 - [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
 - [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
 - [[dot-resolve()]] - code - src/components/Freeze.tsx
 - [[AM]] - code - src/components/AppleDock.tsx
 - [[ActiveContext]] - code - src/components/PlayerTransition.tsx
 - [[AppleDock()]] - code - src/components/AppleDock.tsx
 - [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
 - [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
+- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
 - [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[Card_1]] - code - src/components/LookShelf.tsx
 - [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect]] - code - src/components/CoverCropper.tsx
 - [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
 - [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
+- [[FALLBACK]] - code - src/components/DockIcons.tsx
 - [[Freeze()]] - code - src/components/Freeze.tsx
 - [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
 - [[GlassInside()]] - code - src/components/Glass.tsx
-- [[H]] - code - src/components/haptics.ts
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
 - [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
 - [[LENS]] - code - src/components/AppleDock.tsx
-- [[LookShelf.tsx]] - code - src/components/LookShelf.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[MP_THICKNESS]] - code - src/components/layout.ts
 - [[Mark()]] - code - src/components/AppleDock.tsx
-- [[Marks]] - code - src/components/deck/Scale.tsx
+- [[MaskedView]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
 - [[NoLens()]] - code - src/components/Glass.tsx
 - [[Pending]] - code - src/components/Freeze.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
 - [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
 - [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
 - [[Rect]] - code - src/components/PlayerTransition.tsx
 - [[SNAP]] - code - src/components/AppleDock.tsx
 - [[SNAP_1]] - code - src/components/AppleDockLand.tsx
 - [[SNAP_2]] - code - src/components/ZyxDock.tsx
-- [[SPRING]] - code - src/components/CoverCropper.tsx
-- [[SPRING_1]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_2]] - code - src/components/Slider.tsx
+- [[SPRING]] - code - src/components/PlayerTransition.tsx
 - [[SQUISH]] - code - src/components/AppleDock.tsx
 - [[SQUISH_1]] - code - src/components/AppleDockLand.tsx
 - [[SQUISH_2]] - code - src/components/ZyxDock.tsx
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
 - [[Suspender()]] - code - src/components/Freeze.tsx
 - [[Tab]] - code - src/components/AppleDock.tsx
 - [[Tab_1]] - code - src/components/AppleDockLand.tsx
 - [[Tab_2]] - code - src/components/ZyxDock.tsx
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
 - [[TransitionContext]] - code - src/components/PlayerTransition.tsx
 - [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
 - [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
 - [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
 - [[armHold()]] - code - src/components/AppleDock.tsx
 - [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
 - [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
 - [[begin()]] - code - src/components/AppleDock.tsx
 - [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
 - [[choose()]] - code - src/components/AppleDock.tsx
-- [[clean()]] - code - src/components/deck/Scale.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[drop()]] - code - src/components/deck/Scale.tsx
-- [[end()]] - code - src/components/deck/Scale.tsx
+- [[circle()]] - code - src/components/TabIcon.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
 - [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
 - [[fireByPull()]] - code - src/components/PlayerTransition.tsx
 - [[fireDoor]] - code - src/components/PlayerTransition.tsx
 - [[fireSolo]] - code - src/components/PlayerTransition.tsx
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
 - [[lastRef]] - code - src/components/AppleDock.tsx
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[nudge()]] - code - src/components/deck/Scale.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
 - [[openFromMini()]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
 - [[pick()]] - code - src/components/AppleDock.tsx
 - [[playerOrigin]] - code - src/components/PlayerTransition.tsx
 - [[playerProgress]] - code - src/components/PlayerTransition.tsx
 - [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
 - [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
 - [[radiusAt()]] - code - src/components/PlayerTransition.tsx
 - [[ref_react_native_gesture_handler]] - concept
-- [[ref_react_native_reanimated]] - concept
 - [[ref_react_native_safe_area_context]] - concept
-- [[ref_react_native_svg]] - concept
-- [[ref_react_native_worklets]] - concept
 - [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
 - [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[ring()]] - code - src/components/Glass.tsx
 - [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
 - [[solidChrome()]] - code - src/theme/skin.ts
 - [[squish()]] - code - src/components/AppleDock.tsx
+- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
 - [[startLensUI()]] - code - src/components/AppleDock.tsx
 - [[styles]] - code - src/components/AppleDock.tsx
 - [[styles_1]] - code - src/components/AppleDockLand.tsx
-- [[styles_2]] - code - src/components/CoverCropper.tsx
-- [[styles_3]] - code - src/components/deck/Scale.tsx
-- [[styles_4]] - code - src/components/PlayerTransition.tsx
-- [[styles_5]] - code - src/components/ZyxDock.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
+- [[styles_2]] - code - src/components/MiniPlayer.tsx
+- [[styles_3]] - code - src/components/PlayerTransition.tsx
+- [[styles_4]] - code - src/components/ZyxDock.tsx
 - [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[widthOf()]] - code - src/components/ZyxDock.tsx
 - [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -121,89 +130,68 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 1]]
-- 37 edges to [[_COMMUNITY_Community 6]]
-- 37 edges to [[_COMMUNITY_Community 42]]
-- 21 edges to [[_COMMUNITY_Community 11]]
-- 21 edges to [[_COMMUNITY_Community 13]]
-- 20 edges to [[_COMMUNITY_Community 4]]
-- 20 edges to [[_COMMUNITY_Community 33]]
-- 20 edges to [[_COMMUNITY_Community 22]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 18 edges to [[_COMMUNITY_Community 14]]
-- 17 edges to [[_COMMUNITY_Community 16]]
-- 17 edges to [[_COMMUNITY_Community 20]]
-- 16 edges to [[_COMMUNITY_Community 59]]
-- 16 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 45]]
-- 12 edges to [[_COMMUNITY_Community 26]]
-- 12 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 135]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 54]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 82]]
-- 8 edges to [[_COMMUNITY_Community 67]]
-- 8 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 98]]
-- 7 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 94]]
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 141]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 118]]
+- 41 edges to [[_COMMUNITY_Community 4]]
+- 31 edges to [[_COMMUNITY_Community 20]]
+- 29 edges to [[_COMMUNITY_Community 1]]
+- 21 edges to [[_COMMUNITY_Community 16]]
+- 21 edges to [[_COMMUNITY_Community 5]]
+- 21 edges to [[_COMMUNITY_Community 89]]
+- 18 edges to [[_COMMUNITY_Community 11]]
+- 16 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 45]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 84]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 91]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 162]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 134]]
 - 5 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 148]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[ref_react_native_reanimated]] - degree 128, connects to 66 communities
-- [[ref_react_native_worklets]] - degree 43, connects to 29 communities
-- [[ref_react_native_svg]] - degree 33, connects to 26 communities
-- [[AppleDock.tsx]] - degree 76, connects to 25 communities
-- [[ZyxDock.tsx]] - degree 60, connects to 25 communities
+- [[AppleDock.tsx]] - degree 76, connects to 27 communities
+- [[PlayerTransition.tsx]] - degree 75, connects to 26 communities
+- [[ref_react_native_gesture_handler]] - degree 35, connects to 26 communities
+- [[ref_react_native_safe_area_context]] - degree 41, connects to 23 communities
+- [[ZyxDock.tsx]] - degree 60, connects to 20 communities

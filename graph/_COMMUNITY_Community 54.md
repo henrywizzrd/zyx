@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 54
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[APath_2]] - code - src/screens/PaperPlayer.tsx
-- [[CUT_1]] - code - src/screens/PaperPlayer.tsx
-- [[Ink]] - code - src/screens/PaperPlayer.tsx
-- [[Land]] - code - src/components/paper/Scene.tsx
-- [[LyricSheet]] - code - src/screens/PaperPlayer.tsx
-- [[LyricSheets()]] - code - src/screens/PaperPlayer.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[MOVE_4]] - code - src/screens/PaperPlayer.tsx
-- [[Paper]] - code - src/screens/PaperPlayer.tsx
-- [[PaperLayers()]] - code - src/components/paper/Scene.tsx
-- [[PaperNowPlaying()]] - code - src/screens/PaperPlayer.tsx
-- [[PaperPlayer.tsx]] - code - src/screens/PaperPlayer.tsx
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[SLIDE_1]] - code - src/screens/PaperPlayer.tsx
-- [[TimeLine_1]] - code - src/screens/PaperPlayer.tsx
-- [[Times_1]] - code - src/screens/PaperPlayer.tsx
-- [[Volume()]] - code - src/screens/PaperPlayer.tsx
-- [[beside()]] - code - src/screens/PaperPlayer.tsx
-- [[crest()]] - code - src/screens/PaperPlayer.tsx
-- [[edge()]] - code - src/screens/PaperPlayer.tsx
-- [[env()]] - code - src/screens/PaperPlayer.tsx
-- [[fmt()_5]] - code - src/screens/PaperPlayer.tsx
-- [[key()_2]] - code - src/screens/PaperPlayer.tsx
-- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
-- [[parts()]] - code - src/screens/PaperPlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[sizeOf()]] - code - src/screens/PaperPlayer.tsx
-- [[sm()]] - code - src/screens/PaperPlayer.tsx
-- [[small()_1]] - code - src/screens/PaperPlayer.tsx
-- [[songNow()]] - code - src/screens/PaperPlayer.tsx
-- [[step()_1]] - code - src/screens/PaperPlayer.tsx
-- [[strip()_1]] - code - src/screens/PaperPlayer.tsx
-- [[swell()]] - code - src/screens/PaperPlayer.tsx
-- [[topOf()_1]] - code - src/screens/PaperPlayer.tsx
-- [[usePaperStageClock()]] - code - src/components/paper/Scene.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[useSongPos()]] - code - src/screens/PaperPlayer.tsx
-- [[useSung()]] - code - src/screens/PaperPlayer.tsx
+- [[Browse()]] - code - src/components/search/SearchDiscover.tsx
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
+- [[DiscoverSide()]] - code - src/components/search/SearchDiscover.tsx
+- [[HeroCard()]] - code - src/components/search/SearchDiscover.tsx
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[MoreSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[NoSongs()]] - code - src/components/search/SearchDiscover.tsx
+- [[PAGE_1]] - code - src/components/search/SearchDiscover.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Rows()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[SearchSongsScreen()]] - code - src/screens/SearchSongsScreen.tsx
+- [[SearchSongsScreen.tsx]] - code - src/screens/SearchSongsScreen.tsx
+- [[Shelf()]] - code - src/components/search/SearchDiscover.tsx
+- [[TABS_2]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab_4]] - code - src/components/search/SearchDiscover.tsx
+- [[TabWords()]] - code - src/components/search/SearchDiscover.tsx
+- [[Wall()]] - code - src/components/search/SearchDiscover.tsx
+- [[cell()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[go()_4]] - code - src/components/search/SearchDiscover.tsx
+- [[isPaper()]] - code - src/theme/skin.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[name()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[onScroll()]] - code - src/screens/SearchSongsScreen.tsx
+- [[opened]] - code - src/components/search/SearchDiscover.tsx
+- [[shelfCard()]] - code - src/components/search/SearchDiscover.tsx
+- [[showMore()]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_74]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_75]] - code - src/components/search/SearchRail.tsx
+- [[tasteJob]] - code - src/components/search/SearchDiscover.tsx
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,36 +54,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 87]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 35]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 35 edges to [[_COMMUNITY_Community 5]]
+- 21 edges to [[_COMMUNITY_Community 23]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 45]]
+- 12 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 63]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[PaperPlayer.tsx]] - degree 96, connects to 23 communities
-- [[PaperNowPlaying()]] - degree 38, connects to 6 communities
-- [[LyricsView()]] - degree 16, connects to 5 communities
-- [[QueueSheet]] - degree 16, connects to 5 communities
-- [[Land]] - degree 7, connects to 2 communities
+- [[SearchDiscover.tsx]] - degree 76, connects to 22 communities
+- [[isPaper()]] - degree 28, connects to 16 communities
+- [[SearchRail.tsx]] - degree 17, connects to 8 communities
+- [[useDiscover()]] - degree 18, connects to 6 communities
+- [[Browse()]] - degree 13, connects to 6 communities

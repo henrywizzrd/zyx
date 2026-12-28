@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/DotMark.tsx"
 type: "code"
-community: "Community 97"
+community: "Community 6"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_6
 ---
 
 # DotMark()
@@ -15,6 +15,6 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[DOT_RED()]] - `calls` [EXTRACTED]
 - [[DotMark.tsx]] - `contains` [EXTRACTED]
-- [[SongRow]] - `calls` [EXTRACTED]
+- [[SongRow_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_6

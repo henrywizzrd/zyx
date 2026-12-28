@@ -1,19 +1,20 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 16"
-location: "L199"
+community: "Community 81"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_81
 ---
 
 # tabBtn()
 
 ## Connections
+- [[AttachPicker()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[UserScreen()]] - `contains` [EXTRACTED]
+- [[popEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_81

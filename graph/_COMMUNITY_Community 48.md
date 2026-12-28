@@ -1,54 +1,52 @@
 ---
 type: community
-members: 41
+members: 39
 ---
 
 # Community 48
 
-**Members:** 41 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_2]] - code - src/screens/LogScreen.tsx
-- [[Filter_3]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[Props_1]] - code - src/screens/LogOverview.tsx
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[clear()_2]] - code - src/screens/LogScreen.tsx
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayOf()_1]] - code - src/data/applog.ts
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()_1]] - code - src/screens/LogScreen.tsx
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[p2()]] - code - src/data/applog.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()_1]] - code - src/screens/LogScreen.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_75]] - code - src/screens/LogOverview.tsx
-- [[styles_76]] - code - src/screens/LogScreen.tsx
-- [[subs_17]] - code - src/debug/vinylFlags.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_1]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()_1]] - code - src/data/downloads.ts
+- [[fs()_2]] - code - src/data/rangeDownload.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()_1]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_7]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[quick()]] - code - src/components/ActionSheet.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[ref_expo_file_system]] - concept
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,35 +56,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 51]]
-- 20 edges to [[_COMMUNITY_Community 76]]
-- 17 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 65]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 31]]
+- 18 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 22 communities
-- [[LogOverview.tsx]] - degree 25, connects to 12 communities
-- [[LogScreen()]] - degree 37, connects to 11 communities
-- [[vinylFlags.ts]] - degree 19, connects to 7 communities
-- [[LogCalendar()]] - degree 12, connects to 4 communities
+- [[ref_expo_file_system]] - degree 24, connects to 16 communities
+- [[downloads.ts]] - degree 57, connects to 15 communities
+- [[known()_1]] - degree 10, connects to 5 communities
+- [[setRoomCover()]] - degree 7, connects to 5 communities
+- [[download()]] - degree 12, connects to 4 communities

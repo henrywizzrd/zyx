@@ -1,19 +1,19 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 22"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_22
 ---
 
 # leaveWorklet()
 
 ## Connections
 - [[SwipeBack()]] - `contains` [EXTRACTED]
-- [[finish()_1]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `calls` [EXTRACTED]
+- [[finish()_2]] - `contains` [EXTRACTED]
+- [[onDeactivate()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_22

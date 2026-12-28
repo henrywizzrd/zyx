@@ -1,20 +1,22 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 78"
-location: "L123"
+community: "Community 82"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_82
 ---
 
 # pick()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[close()_8]] - `calls` [EXTRACTED]
-- [[fromFile()]] - `calls` [EXTRACTED]
-- [[fromPhone()]] - `calls` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()_1]] - `calls` [EXTRACTED]
+- [[pickColor()]] - `calls` [EXTRACTED]
+- [[pickShape()]] - `calls` [EXTRACTED]
+- [[setAppIcon()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_82

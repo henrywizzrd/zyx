@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_54
 ---
 
 # SearchDiscover.tsx
@@ -25,10 +25,11 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NoSongs()]] - `contains` [EXTRACTED]
 - [[PAGE_1]] - `contains` [EXTRACTED]
+- [[PAPER_1]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RAIL_W]] - `imports` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
-- [[Rows()]] - `contains` [EXTRACTED]
+- [[Rows()_1]] - `contains` [EXTRACTED]
 - [[SearchDiscover()]] - `contains` [EXTRACTED]
 - [[SearchRail()]] - `imports` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -39,7 +40,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SongRow()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS_2]] - `contains` [EXTRACTED]
 - [[Tab_4]] - `contains` [EXTRACTED]
 - [[TabWords()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
@@ -54,6 +55,7 @@ tags:
 - [[getTopArtists()]] - `imports` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isPaper()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadTaste()]] - `contains` [EXTRACTED]
 - [[loadTrending()]] - `imports` [EXTRACTED]
@@ -72,7 +74,7 @@ tags:
 - [[shelfCard()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_57]] - `contains` [EXTRACTED]
+- [[styles_74]] - `contains` [EXTRACTED]
 - [[tasteJob]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
@@ -87,4 +89,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_54

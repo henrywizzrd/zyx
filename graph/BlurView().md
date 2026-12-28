@@ -1,20 +1,18 @@
 ---
 source_file: "src/components/kit/Blur.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 4"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_4
 ---
 
 # BlurView()
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[Blur.tsx]] - `contains` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
@@ -35,7 +33,7 @@ tags:
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[useBlurLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_4

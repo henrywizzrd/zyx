@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 125
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_5]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[Place]] - code - src/data/collection.ts
+- [[f()_1]] - code - src/components/collection/globeTexture.ts
+- [[hsl()_1]] - code - src/components/collection/globeTexture.ts
+- [[hueOf()]] - code - src/components/collection/globeTexture.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[text()_1]] - code - src/components/collection/globeTexture.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 18 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[GlobeTexture]] - degree 13, connects to 1 community
+- [[itemKey()]] - degree 9, connects to 1 community
+- [[CollectionItem]] - degree 8, connects to 1 community
+- [[dot-loadCover()]] - degree 6, connects to 1 community
+- [[Place]] - degree 4, connects to 1 community

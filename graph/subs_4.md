@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 120"
-location: "L16"
+community: "Community 130"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_130
 ---
 
 # subs
 
 ## Connections
-- [[presence.ts]] - `contains` [EXTRACTED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_130

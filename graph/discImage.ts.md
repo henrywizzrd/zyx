@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 49"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_47
 ---
 
 # discImage.ts
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[build()_2]] - `contains` [EXTRACTED]
+- [[build()_4]] - `contains` [EXTRACTED]
 - [[discImage()]] - `contains` [EXTRACTED]
 - [[discImageCached()]] - `contains` [EXTRACTED]
 - [[discPad]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[mem_2]] - `contains` [EXTRACTED]
-- [[pending_1]] - `contains` [EXTRACTED]
+- [[mem_3]] - `contains` [EXTRACTED]
+- [[pending_2]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_47

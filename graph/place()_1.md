@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/layout.ts"
+source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 6"
-location: "L48"
+community: "Community 7"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # place()
 
 ## Connections
-- [[componentslayout.ts]] - `contains` [EXTRACTED]
-- [[computeLayout()]] - `calls` [EXTRACTED]
+- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[LibraryViewBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_7

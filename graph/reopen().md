@@ -22,6 +22,6 @@ tags:
 - [[rate()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
 - [[settleRate()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

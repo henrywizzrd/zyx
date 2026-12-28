@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 56"
-location: "L114"
+community: "Community 52"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_52
 ---
 
 # getStreak()
 
 ## Connections
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AlexPopup()]] - `calls` [EXTRACTED]
+- [[StreakPopup()]] - `calls` [EXTRACTED]
 - [[compute()]] - `calls` [EXTRACTED]
 - [[dbVersion()]] - `calls` [EXTRACTED]
 - [[pickMessage()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[streak.ts]] - `contains` [EXTRACTED]
 - [[useStreak()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_26
 ---
 
 # SettingsScreen.tsx
@@ -15,6 +15,7 @@ tags:
 - [[APP_VERSION]] - `imports` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Card.tsx]] - `imports_from` [EXTRACTED]
 - [[Chevron()]] - `imports` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Funding]] - `imports` [EXTRACTED]
@@ -22,6 +23,7 @@ tags:
 - [[GlassScroll()]] - `imports` [EXTRACTED]
 - [[Goals]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
+- [[HOME_TOP]] - `imports` [EXTRACTED]
 - [[IS_LAB]] - `imports` [EXTRACTED]
 - [[IconTile()]] - `contains` [EXTRACTED]
 - [[Image()]] - `imports` [EXTRACTED]
@@ -32,16 +34,20 @@ tags:
 - [[LookCard()]] - `imports` [EXTRACTED]
 - [[LookId]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PAPER_1]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
+- [[PageScene()]] - `imports` [EXTRACTED]
+- [[PaperTone]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `imports` [EXTRACTED]
+- [[Row()_8]] - `imports` [EXTRACTED]
 - [[SERVER_USD]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
+- [[Scene.tsx]] - `imports_from` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_2]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -52,7 +58,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()]] - `imports` [EXTRACTED]
+- [[Toggle()_4]] - `imports` [EXTRACTED]
 - [[UpdatePopup.tsx]] - `imports_from` [EXTRACTED]
 - [[appUpdate.ts]] - `imports_from` [EXTRACTED]
 - [[askInstaller()]] - `imports` [EXTRACTED]
@@ -71,6 +77,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[installerName()]] - `imports` [EXTRACTED]
 - [[isCode()]] - `imports` [EXTRACTED]
+- [[isPaper()]] - `imports` [EXTRACTED]
 - [[mono()_1]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -93,7 +100,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_73]] - `contains` [EXTRACTED]
+- [[styles_32]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -107,6 +114,7 @@ tags:
 - [[useInstaller()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
+- [[usePaperScale()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useProfileSyncError()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `imports` [EXTRACTED]
@@ -124,4 +132,4 @@ tags:
 - [[widgetslooks.ts]] - `imports_from` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_26

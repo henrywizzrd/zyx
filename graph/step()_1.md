@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L229"
+community: "Community 58"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_58
 ---
 
 # step()
 
 ## Connections
-- [[Volume()]] - `contains` [EXTRACTED]
+- [[VolumeBar()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_58

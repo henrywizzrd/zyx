@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 7"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_7
 ---
 
 # TextInput()
@@ -16,6 +16,7 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[AdminScreen()]] - `calls` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports` [EXTRACTED]
+- [[AllLines()]] - `calls` [EXTRACTED]
 - [[AttachPicker()]] - `calls` [EXTRACTED]
 - [[AuthScreen()]] - `calls` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
@@ -40,6 +41,8 @@ tags:
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryWins.tsx]] - `imports` [EXTRACTED]
+- [[LyricEditScreen()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen.tsx]] - `imports` [EXTRACTED]
 - [[PathBar()]] - `calls` [EXTRACTED]
 - [[Picker()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
@@ -63,4 +66,4 @@ tags:
 - [[face()_1]] - `calls` [EXTRACTED]
 - [[field()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_7

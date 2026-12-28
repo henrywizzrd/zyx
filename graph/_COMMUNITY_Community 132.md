@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 132
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[clean()_1]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[Song]] - code - src/music/ytmusic.ts
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +31,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 71]]
-- 7 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 143]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[getArtist()]] - degree 5, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[recommend.ts]] - degree 26, connects to 10 communities
+- [[Song]] - degree 6, connects to 4 communities
+- [[genreSongs()]] - degree 4, connects to 2 communities
+- [[noteListen()]] - degree 4, connects to 1 community
+- [[Suggestion]] - degree 3, connects to 1 community

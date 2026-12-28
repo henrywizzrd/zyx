@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 115
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[Drift()]] - code - src/components/codeui/MapBackground.tsx
+- [[MAP_SECONDS]] - code - src/components/codeui/mapShader.ts
+- [[MapBackground()]] - code - src/components/codeui/MapBackground.tsx
+- [[MapBackground.tsx]] - code - src/components/codeui/MapBackground.tsx
+- [[Stage]] - code - src/components/playerStage.ts
+- [[clock_2]] - code - src/components/codeui/MapBackground.tsx
+- [[listeners_2]] - code - src/components/playerStage.ts
+- [[mapShader()]] - code - src/components/codeui/mapShader.ts
+- [[mapShader.ts]] - code - src/components/codeui/mapShader.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[ref_assets_code_map_png]] - concept
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subscribe()_1]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[MapBackground.tsx]] - degree 17, connects to 7 communities
+- [[useAmbientOff()]] - degree 8, connects to 4 communities
+- [[playerStage.ts]] - degree 11, connects to 3 communities
+- [[MapBackground()]] - degree 6, connects to 2 communities
+- [[Drift()]] - degree 4, connects to 1 community

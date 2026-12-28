@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/paper/Scene.tsx"
+source_file: "src/components/lyrics/host.tsx"
 type: "code"
-community: "Community 87"
-location: "L126"
+community: "Community 74"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_74
 ---
 
 # subs
 
 ## Connections
-- [[Scene.tsx]] - `contains` [EXTRACTED]
+- [[host.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_74

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/feedSwipe.ts"
 type: "code"
-community: "Community 7"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_11
 ---
 
 # feedSwipe.ts
@@ -22,7 +22,7 @@ tags:
 - [[SwipeFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeItem]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
-- [[Who_1]] - `contains` [EXTRACTED]
+- [[Who]] - `contains` [EXTRACTED]
 - [[applyPatch()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[bookSubs]] - `contains` [EXTRACTED]
@@ -47,15 +47,15 @@ tags:
 - [[markSeen()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[onPostPatch()]] - `imports` [EXTRACTED]
-- [[open()_10]] - `contains` [EXTRACTED]
+- [[open()_1]] - `contains` [EXTRACTED]
 - [[prefSubs]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
-- [[save()_4]] - `contains` [EXTRACTED]
-- [[score()_1]] - `contains` [EXTRACTED]
+- [[save()]] - `contains` [EXTRACTED]
+- [[score()]] - `contains` [EXTRACTED]
 - [[setFeedPrefs()]] - `contains` [EXTRACTED]
 - [[setLike()]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[songOf()_1]] - `contains` [EXTRACTED]
+- [[songOf()]] - `contains` [EXTRACTED]
 - [[songs]] - `contains` [EXTRACTED]
 - [[subBook()]] - `contains` [EXTRACTED]
 - [[subPrefs()]] - `contains` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[whoAmI()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_11

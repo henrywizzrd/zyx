@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[FxSource]] - `method` [EXTRACTED]
-- [[sync()_1]] - `calls` [INFERRED]
+- [[sync()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

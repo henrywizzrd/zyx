@@ -1,19 +1,21 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 76"
-location: "L166"
+community: "Community 64"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_64
 ---
 
 # notify()
 
 ## Connections
-- [[applog.ts]] - `contains` [EXTRACTED]
-- [[clearLog()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[open()_13]] - `calls` [EXTRACTED]
+- [[roomEnded()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,17 +1,18 @@
 ---
-source_file: "src/widgets/layouts.android.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 138"
-location: "L20"
+community: "Community 112"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_112
 ---
 
 # go()
 
 ## Connections
-- [[NowPlaying()]] - `contains` [EXTRACTED]
+- [[WelcomeStep()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_112

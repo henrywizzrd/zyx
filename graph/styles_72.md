@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LabStamp.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 46"
-location: "L48"
+community: "Community 52"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_52
 ---
 
 # styles
 
 ## Connections
-- [[LabStamp.tsx]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_52

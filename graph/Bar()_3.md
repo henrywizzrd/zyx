@@ -1,23 +1,18 @@
 ---
-source_file: "src/components/feed/SwipeFeed.tsx"
+source_file: "src/components/UpdatePopup.tsx"
 type: "code"
-community: "Community 7"
-location: "L380"
+community: "Community 66"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_66
 ---
 
 # Bar()
 
 ## Connections
-- [[Card_2]] - `calls` [EXTRACTED]
-- [[CardTalk()]] - `calls` [EXTRACTED]
-- [[Slider()]] - `calls` [EXTRACTED]
-- [[SwipeFeed.tsx]] - `contains` [EXTRACTED]
-- [[clock()_4]] - `calls` [EXTRACTED]
-- [[time()_1]] - `contains` [EXTRACTED]
-- [[useMine()]] - `calls` [EXTRACTED]
+- [[Sheet()_2]] - `calls` [EXTRACTED]
+- [[UpdatePopup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_66

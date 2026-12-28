@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/check.ts"
 type: "code"
-community: "Community 73"
+community: "Community 174"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_174
 ---
 
 # check.ts
@@ -21,4 +21,4 @@ tags:
 - [[sync.tsx]] - `imports_from` [EXTRACTED]
 - [[verdict()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_174

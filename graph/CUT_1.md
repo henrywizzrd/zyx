@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/PaperPlayer.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L274"
+community: "Community 34"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_34
 ---
 
 # CUT
 
 ## Connections
-- [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_34

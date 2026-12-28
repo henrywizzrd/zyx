@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/LookShelf.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 89"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_89
 ---
 
 # LookShelf.tsx
 
 ## Connections
-- [[Card_1]] - `contains` [EXTRACTED]
+- [[Card_2]] - `contains` [EXTRACTED]
 - [[LookShelf()]] - `contains` [EXTRACTED]
 - [[PlayerLookScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_89

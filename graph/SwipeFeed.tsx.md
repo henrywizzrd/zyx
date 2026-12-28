@@ -1,26 +1,26 @@
 ---
 source_file: "src/components/feed/SwipeFeed.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_11
 ---
 
 # SwipeFeed.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Bar()_3]] - `contains` [EXTRACTED]
+- [[Bar()]] - `contains` [EXTRACTED]
 - [[CODE]] - `imports` [EXTRACTED]
-- [[Card_2]] - `contains` [EXTRACTED]
+- [[Card_1]] - `contains` [EXTRACTED]
 - [[CardHandle]] - `contains` [EXTRACTED]
 - [[CardTalk()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
-- [[End()_5]] - `contains` [EXTRACTED]
+- [[End()_1]] - `contains` [EXTRACTED]
 - [[FeedHistoryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedOptions()]] - `contains` [EXTRACTED]
 - [[FeedOptionsButton()]] - `contains` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[PopButtons()]] - `imports` [EXTRACTED]
 - [[PopFace()]] - `imports` [EXTRACTED]
 - [[PopLook]] - `imports` [EXTRACTED]
-- [[PopRow()]] - `imports` [EXTRACTED]
+- [[PopRow()_1]] - `imports` [EXTRACTED]
 - [[PopSwitch()]] - `imports` [EXTRACTED]
 - [[PopTitle()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[PostSheet()]] - `contains` [EXTRACTED]
-- [[Round()_2]] - `contains` [EXTRACTED]
+- [[Round()]] - `contains` [EXTRACTED]
 - [[SPRING_FLICK]] - `imports` [EXTRACTED]
 - [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
@@ -64,12 +64,12 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
-- [[Way_1]] - `contains` [EXTRACTED]
-- [[Who_1]] - `imports` [EXTRACTED]
+- [[Way]] - `contains` [EXTRACTED]
+- [[Who]] - `imports` [EXTRACTED]
 - [[WhoRow()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[authorOf()]] - `contains` [EXTRACTED]
-- [[clock()_4]] - `contains` [EXTRACTED]
+- [[clock()]] - `contains` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[feedAudio_1]] - `imports` [EXTRACTED]
@@ -101,7 +101,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[songOf()_1]] - `imports` [EXTRACTED]
+- [[songOf()]] - `imports` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAttachCover()]] - `imports` [EXTRACTED]
@@ -118,4 +118,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wasSeen()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_11

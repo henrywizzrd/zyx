@@ -1,17 +1,21 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/data/lyricEdits.ts"
 type: "code"
-community: "Community 1"
-location: "L69"
+community: "Community 119"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_119
 ---
 
 # at()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
+- [[getLyricEdit()]] - `calls` [EXTRACTED]
+- [[keep()]] - `calls` [EXTRACTED]
+- [[lyricEdits.ts]] - `contains` [EXTRACTED]
+- [[startLyricEdits()]] - `calls` [EXTRACTED]
+- [[sync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_119

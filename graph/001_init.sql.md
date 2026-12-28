@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/001_init.sql"
 type: "code"
-community: "Community 123"
+community: "Community 99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_99
 ---
 
 # 001_init.sql
@@ -13,10 +13,10 @@ tags:
 ## Connections
 - [[on_auth_user_created]] - `contains` [EXTRACTED]
 - [[posts_user_time]] - `contains` [EXTRACTED]
-- [[public.handle_new_user()]] - `contains` [EXTRACTED]
+- [[public.handle_new_user()_1]] - `contains` [EXTRACTED]
 - [[public.login_email()]] - `contains` [EXTRACTED]
 - [[public.posts]] - `contains` [EXTRACTED]
 - [[public.profiles]] - `contains` [EXTRACTED]
 - [[public.username_exists()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_99

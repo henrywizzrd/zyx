@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LookArt.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 49"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_49
 ---
 
 # paint()
@@ -16,4 +16,4 @@ tags:
 - [[StyleArt()]] - `calls` [EXTRACTED]
 - [[box()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_49

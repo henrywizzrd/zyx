@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/about.ts"
 type: "code"
-community: "Community 19"
+community: "Community 87"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_87
 ---
 
 # getAbout()
@@ -18,4 +18,4 @@ tags:
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[useAboutDone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_87

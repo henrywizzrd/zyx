@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/types.ts"
 type: "code"
-community: "Community 127"
+community: "Community 146"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_146
 ---
 
 # StreakProps
@@ -18,4 +18,4 @@ tags:
 - [[sync.tsx]] - `imports` [EXTRACTED]
 - [[widgetstypes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_146

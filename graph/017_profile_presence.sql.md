@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/017_profile_presence.sql"
 type: "code"
-community: "Community 60"
+community: "Community 62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_62
 ---
 
 # 017_profile_presence.sql
@@ -14,4 +14,4 @@ tags:
 - [[public.listening_now]] - `contains` [EXTRACTED]
 - [[public.mutual_count()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_62

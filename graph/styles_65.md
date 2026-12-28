@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/codeui/HomeWins.tsx"
+source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 44"
-location: "L114"
+community: "Community 5"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[HomeWins.tsx]] - `contains` [EXTRACTED]
+- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_5

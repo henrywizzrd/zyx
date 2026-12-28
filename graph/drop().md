@@ -1,18 +1,21 @@
 ---
-source_file: "src/components/deck/Scale.tsx"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 0"
-location: "L98"
+community: "Community 14"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_14
 ---
 
 # drop()
 
 ## Connections
-- [[Scale()]] - `contains` [EXTRACTED]
-- [[clean()]] - `calls` [EXTRACTED]
+- [[dropAhead()]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
+- [[stop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_14

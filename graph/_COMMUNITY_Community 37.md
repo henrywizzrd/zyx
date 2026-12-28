@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 44
 ---
 
 # Community 37
 
-**Members:** 46 nodes
+**Members:** 44 nodes
 
 ## Members
 - [[dot-close()]] - code - src/player/fxEngine.ts
@@ -21,7 +21,6 @@ members: 46
 - [[buildEq()]] - code - src/player/fxEngine.ts
 - [[cancelDip()]] - code - src/player/fxEngine.ts
 - [[catchUp()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
 - [[clockRuns()]] - code - src/player/fxEngine.ts
 - [[context()]] - code - src/player/fxEngine.ts
 - [[crossfadeSource()]] - code - src/player/fxEngine.ts
@@ -37,7 +36,7 @@ members: 46
 - [[fxTick()]] - code - src/player/fxEngine.ts
 - [[glide()]] - code - src/player/fxEngine.ts
 - [[glideTo()]] - code - src/player/fxEngine.ts
-- [[heard()]] - code - src/player/fxEngine.ts
+- [[heard()_1]] - code - src/player/fxEngine.ts
 - [[hold()_2]] - code - src/player/fxEngine.ts
 - [[holding()]] - code - src/player/fxEngine.ts
 - [[limiter()]] - code - src/player/fxEngine.ts
@@ -46,12 +45,11 @@ members: 46
 - [[rampDuck()]] - code - src/player/fxEngine.ts
 - [[rate()]] - code - src/player/fxEngine.ts
 - [[reopen()]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
 - [[run()_3]] - code - src/player/fxEngine.ts
 - [[setMix()]] - code - src/player/fxEngine.ts
 - [[settleRate()]] - code - src/player/fxEngine.ts
 - [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[sync()_3]] - code - src/player/fxEngine.ts
 - [[transition()]] - code - src/player/fxEngine.ts
 - [[waitForSource()]] - code - src/player/fxEngine.ts
 
@@ -63,18 +61,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 51 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[flog()]] - degree 25, connects to 6 communities
-- [[sync()_1]] - degree 23, connects to 2 communities
-- [[loadTrack()]] - degree 16, connects to 2 communities
-- [[engineOn()]] - degree 14, connects to 2 communities
-- [[engineSetMode()]] - degree 14, connects to 2 communities
+- [[flog()]] - degree 25, connects to 7 communities
+- [[loadTrack()]] - degree 16, connects to 3 communities
+- [[eqChanged()]] - degree 13, connects to 3 communities
+- [[sync()_3]] - degree 23, connects to 2 communities
+- [[applyMode()]] - degree 19, connects to 2 communities

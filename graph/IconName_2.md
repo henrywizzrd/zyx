@@ -1,22 +1,17 @@
 ---
-source_file: "src/components/codeui/Win.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 44"
-location: "L14"
+community: "Community 7"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_7
 ---
 
 # IconName
 
 ## Connections
-- [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[LibraryWins.tsx]] - `imports` [EXTRACTED]
-- [[SettingsUI.tsx]] - `imports` [EXTRACTED]
-- [[TopPath.tsx]] - `imports` [EXTRACTED]
-- [[Win.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_7

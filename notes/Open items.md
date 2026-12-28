@@ -1,5 +1,6 @@
 # Open items
 
+- Lyric tools (`cdf3ac6f`): owner's test on iPhone, S21 FE and A51: grips and pinch, tap along, the keyboard over the text field, Save then reopen, a second phone with the same account. ZYX Android does not have them.
 - Widgets (`a871e016`): owner's test. First question: do they show the song on an iPhone app signed with ESign or SideStore (app group)? Then Alex and Recently played. To watch: Android's streak only changes while ZYX runs.
 - Epic: the owner likes Grand hall (2026-12-27). Cinema now throws each word back 8, 9 or 10 times, the listener picks (in-app Lab update). To hear on a phone: 9 and 10 (long halls, up to 6 s) on the A51, and whether fast songs get too blurred. Lofi was tried in a clip and dropped.
 - Curved player (2026-12-27): chosen: layout A, medium bend (the owner: "looks okay"), the whole player bent inwards like a curved monitor (covers, title, time line, buttons, pill), the background flat and filling the screen. Mock code: `setmock/bent.py` in the workspace. Open: does a tap on a side cover play it; lyrics on the curve over the dimmed wall, or as in Frame. To build with Skia (draw the player, bend it with a shader, map touches back); measure on the A51 first.

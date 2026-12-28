@@ -2,7 +2,7 @@
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
 community: "Community 0"
-location: "L114"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -29,6 +29,7 @@ tags:
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
 - [[mono()_1]] - `calls` [EXTRACTED]
 - [[radiusAt()]] - `contains` [EXTRACTED]
+- [[useLyricToolOpen()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]

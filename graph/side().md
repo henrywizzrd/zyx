@@ -1,17 +1,18 @@
 ---
-source_file: "src/widgets/layouts.android.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 138"
-location: "L22"
+community: "Community 10"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_10
 ---
 
 # side()
 
 ## Connections
-- [[NowPlaying()]] - `contains` [EXTRACTED]
+- [[AddHero()]] - `contains` [EXTRACTED]
+- [[Piece()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_10

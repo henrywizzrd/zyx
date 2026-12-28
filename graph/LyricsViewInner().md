@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 69"
-location: "L228"
+community: "Community 68"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_68
 ---
 
 # LyricsViewInner()
@@ -15,7 +15,7 @@ tags:
 - [[LyricLine_1]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[LyricsView.tsx]] - `contains` [EXTRACTED]
-- [[MaskedView_12]] - `calls` [EXTRACTED]
+- [[MaskedView_10]] - `calls` [EXTRACTED]
 - [[MusicNotes()]] - `calls` [EXTRACTED]
 - [[PopMarker()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -24,6 +24,7 @@ tags:
 - [[crumb()]] - `calls` [EXTRACTED]
 - [[currentIndex()]] - `calls` [EXTRACTED]
 - [[inkA()]] - `calls` [EXTRACTED]
+- [[leadOf()]] - `calls` [EXTRACTED]
 - [[markRender()]] - `calls` [EXTRACTED]
 - [[readTime()]] - `contains` [EXTRACTED]
 - [[scheduleBack()]] - `contains` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[usePlayerTransition()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_68

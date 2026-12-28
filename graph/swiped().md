@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[PopupSheet()]] - `contains` [EXTRACTED]
-- [[leave()_1]] - `calls` [EXTRACTED]
+- [[leave()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

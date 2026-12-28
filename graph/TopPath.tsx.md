@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/codeui/TopPath.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_39
 ---
 
 # TopPath.tsx
@@ -16,10 +16,10 @@ tags:
 - [[BAND_2]] - `contains` [EXTRACTED]
 - [[BAND_END]] - `contains` [EXTRACTED]
 - [[BAND_TOP]] - `contains` [EXTRACTED]
-- [[Btn()_4]] - `contains` [EXTRACTED]
+- [[Btn()_2]] - `contains` [EXTRACTED]
 - [[CODE]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName_2]] - `imports` [EXTRACTED]
+- [[IconName_1]] - `imports` [EXTRACTED]
 - [[MONO]] - `imports` [EXTRACTED]
 - [[Playing()]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[slug()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_39

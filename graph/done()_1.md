@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L230"
+community: "Community 36"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_36
 ---
 
 # done()
 
 ## Connections
-- [[leave()_1]] - `contains` [EXTRACTED]
+- [[AllLines()]] - `contains` [EXTRACTED]
+- [[retext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_36

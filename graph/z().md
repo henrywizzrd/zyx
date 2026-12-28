@@ -1,17 +1,17 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 56"
+community: "Community 52"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_52
 ---
 
 # z()
 
 ## Connections
-- [[dayKey()_1]] - `contains` [EXTRACTED]
+- [[dayKey()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_52

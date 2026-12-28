@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 98"
+community: "Community 94"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_94
 ---
 
 # RoomPage()
@@ -19,10 +19,10 @@ tags:
 - [[Mic]] - `calls` [EXTRACTED]
 - [[Room.tsx]] - `contains` [EXTRACTED]
 - [[Wall]] - `calls` [EXTRACTED]
-- [[Word()]] - `calls` [EXTRACTED]
+- [[Word()_1]] - `calls` [EXTRACTED]
 - [[floor()]] - `calls` [EXTRACTED]
-- [[go()_7]] - `contains` [EXTRACTED]
-- [[hear()_1]] - `contains` [EXTRACTED]
+- [[go()_8]] - `contains` [EXTRACTED]
+- [[hear()_2]] - `contains` [EXTRACTED]
 - [[isHex()]] - `calls` [EXTRACTED]
 - [[mix()_1]] - `calls` [EXTRACTED]
 - [[rgb()_2]] - `calls` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[useReverb()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_94

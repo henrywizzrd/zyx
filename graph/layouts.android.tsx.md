@@ -1,12 +1,12 @@
 ---
 source_file: "src/widgets/layouts.android.tsx"
 type: "code"
-community: "Community 138"
+community: "Community 153"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_153
 ---
 
 # layouts.android.tsx
@@ -22,4 +22,4 @@ tags:
 - [[streak_2]] - `contains` [EXTRACTED]
 - [[widgetstypes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_153

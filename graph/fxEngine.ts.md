@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 12"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_15
 ---
 
 # fxEngine.ts
@@ -73,6 +73,7 @@ tags:
 - [[cancelDip()]] - `contains` [EXTRACTED]
 - [[catchUp()]] - `contains` [EXTRACTED]
 - [[chainKey()]] - `contains` [EXTRACTED]
+- [[clock.ts]] - `imports_from` [EXTRACTED]
 - [[clockRuns()]] - `contains` [EXTRACTED]
 - [[clockWas]] - `contains` [EXTRACTED]
 - [[context()]] - `contains` [EXTRACTED]
@@ -114,7 +115,7 @@ tags:
 - [[graveyard]] - `contains` [EXTRACTED]
 - [[hall]] - `contains` [EXTRACTED]
 - [[hallListeners]] - `contains` [EXTRACTED]
-- [[heard()]] - `contains` [EXTRACTED]
+- [[heard()_1]] - `contains` [EXTRACTED]
 - [[hold()_2]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
@@ -170,7 +171,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()_1]] - `contains` [EXTRACTED]
+- [[sync()_3]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -183,4 +184,4 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_15

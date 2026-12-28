@@ -1,21 +1,18 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/screens/LyricEditScreen.tsx"
 type: "code"
-community: "Community 65"
-location: "L32"
+community: "Community 36"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_36
 ---
 
 # save()
 
 ## Connections
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
-- [[resetPerfFlags()]] - `calls` [EXTRACTED]
-- [[setPerfFlag()]] - `calls` [EXTRACTED]
-- [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
+- [[LyricEditScreen()]] - `contains` [EXTRACTED]
+- [[saveLyricEdit()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_36

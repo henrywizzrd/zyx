@@ -1,18 +1,24 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 43"
-location: "L101"
+community: "Community 110"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_110
 ---
 
 # build()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[rx()]] - `calls` [EXTRACTED]
+- [[ry()]] - `calls` [EXTRACTED]
+- [[rz()]] - `calls` [EXTRACTED]
+- [[tr()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_110

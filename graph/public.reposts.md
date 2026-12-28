@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/006_reposts_shared.sql"
 type: "code"
-community: "Community 154"
+community: "Community 175"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_175
 ---
 
 # public.reposts
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[006_reposts_shared.sql]] - `contains` [EXTRACTED]
 - [[notify_repost]] - `triggers` [EXTRACTED]
-- [[public.post_rows()]] - `reads_from` [EXTRACTED]
+- [[public.post_rows()_2]] - `reads_from` [EXTRACTED]
 - [[public.posts]] - `references` [EXTRACTED]
 - [[public.profiles]] - `references` [EXTRACTED]
 - [[reposts_post]] - `indexes` [EXTRACTED]
 - [[reposts_time]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_175

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 55"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_55
 ---
 
 # PlayerProvider.tsx
@@ -36,7 +36,7 @@ tags:
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[IDLE_1]] - `contains` [EXTRACTED]
+- [[IDLE]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
 - [[Memo]] - `imports` [EXTRACTED]
@@ -83,6 +83,7 @@ tags:
 - [[bigThumb()]] - `imports` [EXTRACTED]
 - [[cachedUrl()]] - `contains` [EXTRACTED]
 - [[checkFrameLoop()]] - `imports` [EXTRACTED]
+- [[clock.ts]] - `imports_from` [EXTRACTED]
 - [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
@@ -90,7 +91,7 @@ tags:
 - [[enqueue()]] - `contains` [EXTRACTED]
 - [[feedSound.tsx]] - `imports_from` [EXTRACTED]
 - [[flog()]] - `imports` [EXTRACTED]
-- [[follow()]] - `imports` [EXTRACTED]
+- [[follow()_1]] - `imports` [EXTRACTED]
 - [[fresh()_1]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[fxPrefetch()]] - `imports` [EXTRACTED]
@@ -144,4 +145,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_55

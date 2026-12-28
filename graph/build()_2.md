@@ -1,21 +1,21 @@
 ---
-source_file: "src/theme/effects/discImage.ts"
+source_file: "src/music/feedAudio.ts"
 type: "code"
-community: "Community 49"
-location: "L32"
+community: "Community 14"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_14
 ---
 
 # build()
 
 ## Connections
-- [[discImage()]] - `calls` [EXTRACTED]
-- [[discImage.ts]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
-- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
+- [[begin()_2]] - `calls` [EXTRACTED]
+- [[makeFeedAudio()]] - `contains` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_14

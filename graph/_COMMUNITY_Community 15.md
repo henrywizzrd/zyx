@@ -1,82 +1,84 @@
 ---
 type: community
-members: 69
+members: 71
 ---
 
 # Community 15
 
-**Members:** 69 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[Area]] - code - src/components/codePlayer/CodeStage.tsx
-- [[BR]] - code - src/components/codePlayer/write.ts
-- [[C]] - code - src/components/codePlayer/write.ts
-- [[CHARS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CODE_FONT]] - code - src/components/codePlayer/CodeStage.tsx
-- [[COLS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[CURSOR]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Clock]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeRow]] - code - src/components/codePlayer/write.ts
-- [[CodeStage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[CodeStage.tsx]] - code - src/components/codePlayer/CodeStage.tsx
-- [[Data]] - code - src/components/codePlayer/CodeStage.tsx
-- [[GX]] - code - src/components/codePlayer/sceneShaders.ts
-- [[GY]] - code - src/components/codePlayer/sceneShaders.ts
-- [[Line]] - code - src/components/codePlayer/write.ts
-- [[Part]] - code - src/components/codePlayer/write.ts
-- [[RES]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ROWS]] - code - src/components/codePlayer/sceneShaders.ts
-- [[RowImage]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SPREAD]] - code - src/components/codePlayer/crt.ts
-- [[Scene()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[SceneAt]] - code - src/components/codePlayer/sceneMath.ts
-- [[Token]] - code - src/components/codePlayer/write.ts
-- [[Typed()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[c()]] - code - src/components/codePlayer/write.ts
-- [[call()_1]] - code - src/components/codePlayer/write.ts
-- [[camel()]] - code - src/components/codePlayer/write.ts
-- [[cell()]] - code - src/components/codePlayer/write.ts
-- [[cells()]] - code - src/components/codePlayer/write.ts
-- [[close()_1]] - code - src/components/codePlayer/write.ts
-- [[crt.ts]] - code - src/components/codePlayer/crt.ts
-- [[crtShader()]] - code - src/components/codePlayer/crt.ts
-- [[cut()]] - code - src/components/codePlayer/write.ts
-- [[drawTokens()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[drop()_2]] - code - src/components/codePlayer/CodeStage.tsx
-- [[ease()]] - code - src/components/codePlayer/sceneMath.ts
-- [[effect()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[end()_3]] - code - src/components/codePlayer/write.ts
-- [[fade()]] - code - src/components/codePlayer/sceneMath.ts
-- [[field()]] - code - src/components/codePlayer/write.ts
-- [[flash()]] - code - src/components/codePlayer/sceneMath.ts
-- [[galaxyShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[galaxyUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[glyphShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[hitAt()]] - code - src/components/codePlayer/sceneMath.ts
-- [[made]] - code - src/components/codePlayer/sceneShaders.ts
-- [[nameOf()]] - code - src/components/codePlayer/write.ts
-- [[pairs()]] - code - src/components/codePlayer/write.ts
-- [[picture()_1]] - code - src/components/codePlayer/CodeStage.tsx
-- [[rnd()_2]] - code - src/components/codePlayer/sceneMath.ts
-- [[row()]] - code - src/components/codePlayer/write.ts
-- [[row()_1]] - code - src/components/codePlayer/write.ts
-- [[rowImage()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[sceneMath.ts]] - code - src/components/codePlayer/sceneMath.ts
-- [[sceneShaders.ts]] - code - src/components/codePlayer/sceneShaders.ts
-- [[shake()]] - code - src/components/codePlayer/sceneMath.ts
-- [[sinceHit()]] - code - src/components/codePlayer/sceneMath.ts
-- [[split()]] - code - src/components/codePlayer/write.ts
-- [[strip()]] - code - src/components/codePlayer/CodeStage.tsx
-- [[time()]] - code - src/components/codePlayer/write.ts
-- [[typing()]] - code - src/components/codePlayer/write.ts
-- [[up()]] - code - src/components/codePlayer/write.ts
-- [[waveShader()]] - code - src/components/codePlayer/sceneShaders.ts
-- [[waveUniforms()]] - code - src/components/codePlayer/sceneMath.ts
-- [[waves()]] - code - src/components/codePlayer/sceneMath.ts
-- [[wordsOf()]] - code - src/components/codePlayer/write.ts
-- [[write.ts]] - code - src/components/codePlayer/write.ts
-- [[writeCode()]] - code - src/components/codePlayer/write.ts
-- [[writeInfo()]] - code - src/components/codePlayer/write.ts
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[Api_1]] - code - src/player/fxEngine.ts
+- [[Buf_1]] - code - src/player/fxEngine.ts
+- [[Ctx_4]] - code - src/player/fxEngine.ts
+- [[EQ_Q]] - code - src/player/fxEngine.ts
+- [[EQ_READY]] - code - src/player/fxEngine.ts
+- [[EqNode]] - code - src/player/fxEngine.ts
+- [[EqPreset]] - code - src/player/fxEngine.ts
+- [[EqState]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[HallKey]] - code - src/player/fxEngine.ts
+- [[HallState]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node_1]] - code - src/player/fxEngine.ts
+- [[QUICK]] - code - src/player/fxEngine.ts
+- [[RoomState]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[clockWas]] - code - src/player/fxEngine.ts
+- [[epicDose()]] - code - src/player/epicChain.ts
+- [[epicKey()]] - code - src/player/fxEngine.ts
+- [[eq]] - code - src/player/fxEngine.ts
+- [[eqNodes]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[fs()]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[getDepth()]] - code - src/player/fxEngine.ts
+- [[getEq()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[getHall()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[hall]] - code - src/player/fxEngine.ts
+- [[hallListeners]] - code - src/player/fxEngine.ts
+- [[holeAt]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[keep()_2]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[limit]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[oldReverb()]] - code - src/player/fxEngine.ts
+- [[prog]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[room_1]] - code - src/player/fxEngine.ts
+- [[roomBufs]] - code - src/player/fxEngine.ts
+- [[roomChanged()]] - code - src/player/fxEngine.ts
+- [[roomImpulse()]] - code - src/player/fxEngine.ts
+- [[roomListeners]] - code - src/player/fxEngine.ts
+- [[roundSpeed()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setReverbOn()]] - code - src/player/fxEngine.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[stuck]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,20 +88,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 51 edges to [[_COMMUNITY_Community 37]]
+- 19 edges to [[_COMMUNITY_Community 41]]
+- 18 edges to [[_COMMUNITY_Community 43]]
 - 11 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[CodeStage.tsx]] - degree 46, connects to 10 communities
-- [[CodeStage()]] - degree 11, connects to 3 communities
-- [[write.ts]] - degree 22, connects to 1 community
-- [[sceneShaders.ts]] - degree 12, connects to 1 community
-- [[Scene()]] - degree 11, connects to 1 community
+- [[fxEngine.ts]] - degree 171, connects to 22 communities
+- [[fxSupported()]] - degree 11, connects to 3 communities
+- [[buildChain()]] - degree 10, connects to 3 communities
+- [[setEqOn()]] - degree 6, connects to 3 communities
+- [[fileFor()]] - degree 8, connects to 2 communities

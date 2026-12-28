@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/PaperPlayer.tsx"
 type: "code"
-community: "Community 54"
-location: "L57"
+community: "Community 1"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_1
 ---
 
 # env()
@@ -15,6 +15,6 @@ tags:
 - [[PaperPlayer.tsx]] - `contains` [EXTRACTED]
 - [[crest()]] - `calls` [EXTRACTED]
 - [[sm()]] - `calls` [EXTRACTED]
-- [[strip()_1]] - `calls` [EXTRACTED]
+- [[strip()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_1

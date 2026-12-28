@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/ZyxIcons.tsx"
+source_file: "src/components/StreakCard.tsx"
 type: "code"
-community: "Community 82"
-location: "L9"
+community: "Community 61"
+location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_61
 ---
 
 # line()
 
 ## Connections
-- [[FeedIcon()]] - `calls` [EXTRACTED]
-- [[ForYouIcon()]] - `calls` [EXTRACTED]
-- [[RoomIcon()]] - `calls` [EXTRACTED]
-- [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
+- [[StreakCard()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_61

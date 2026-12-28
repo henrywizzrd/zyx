@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 146
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app_1]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_10]] - code - scripts/ci/android-signing.js
-- [[g_1]] - code - scripts/ci/android-signing.js
-- [[gradleFile_1]] - code - scripts/ci/android-signing.js
-- [[path_11]] - code - scripts/ci/android-signing.js
-- [[rel_1]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[dot-updateSnapshot()]] - code - src/widgets/types.ts
+- [[dot-updateTimeline()]] - code - src/widgets/types.ts
+- [[Base]] - code - src/widgets/types.ts
+- [[Env]] - code - src/widgets/types.ts
+- [[Handle]] - code - src/widgets/types.ts
+- [[Look_1]] - code - src/widgets/types.ts
+- [[Looks]] - code - src/widgets/types.ts
+- [[StreakProps]] - code - src/widgets/types.ts
+- [[layouts.ts]] - code - src/widgets/layouts.ts
+- [[nowPlaying]] - code - src/widgets/layouts.ts
+- [[streak_1]] - code - src/widgets/layouts.ts
+- [[widgetstypes.ts]] - code - src/widgets/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[widgetstypes.ts]] - degree 14, connects to 5 communities
+- [[StreakProps]] - degree 5, connects to 3 communities
+- [[layouts.ts]] - degree 7, connects to 2 communities
+- [[Handle]] - degree 5, connects to 1 community
+- [[Look_1]] - degree 2, connects to 1 community
