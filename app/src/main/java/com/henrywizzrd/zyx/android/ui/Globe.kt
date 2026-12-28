@@ -211,12 +211,12 @@ internal class Globe(private val scope: CoroutineScope) {
         left = was
     }
 
-    /** Turns until this place is in the middle. */
-    fun face(at: Int) {
+    /** Turns until this place is in the middle, or [up] points above it. */
+    fun face(at: Int, up: Float = 0f) {
         val s = Places.spots[at]
         vx = 0f
         vy = 0f
-        glide = Glide(x, y, wrap(s.cx - x, Places.W), wrap(s.cy - y, Places.H))
+        glide = Glide(x, y, wrap(s.cx - x, Places.W), wrap(s.cy + up / zoom - y, Places.H))
     }
 
     /** The place of [free] nearest to what one looks at, [up] points above the middle. */
@@ -512,6 +512,7 @@ internal class GlobePicture(private val scope: CoroutineScope, private val globe
         p.color = 0x29FFFFFF
         c.drawPath(body, p)
         p.style = Paint.Style.FILL
+        p.color = -1 // a picture takes the paint's strength too
 
         val box = RectF(x + pad, y + pad, x + pad + cw, y + pad + cw)
         val under = y + pad + cw

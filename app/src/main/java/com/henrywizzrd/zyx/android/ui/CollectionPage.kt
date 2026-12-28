@@ -143,7 +143,7 @@ fun CollectionPage(onBack: () -> Unit) {
                     }
                     else -> {
                         if (p == null) target = at
-                        globe.face(at)
+                        globe.face(at, if (p == null) tall * 0.24f else 0f) // over the Library sheet
                         scope.launch {
                             delay(if (p == null) 260 else 320)
                             if (!Popup.up) if (p == null) library() else show(at, p)
