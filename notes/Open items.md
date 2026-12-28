@@ -42,3 +42,4 @@
 - Paper app icons: DONE 2026-12-28. ZYX Android wears the forest; Lab offers Sea and Forest in Settings, App icon, on builds after 711 (default icon unchanged).
 - ZYX Android 0.1.40: owner's test on a phone: Audio mode sound, crossfade, grips and pinch in Edit lyrics, tap along, signing in and finding the edits made in Lab. Then batches 5 to 9: Halo and Code players, themes, Swipe Feed, profiles, Collection globe, Museum, Stats, Wrap, widget, sideways.
 - The trial emulator fell over three times when the song menu opened over the player; it did not happen again in three tries with either graphics library. If the app closes on a phone at that point, look there first.
+- ZYX Android themes still to come: Paper, Code, Cartoon, Pop (each with its own scene and player); in the four done, the players keep their own colours. Many late frames while the player opens on the Galaxy A57 (275 of 317): look into it.
