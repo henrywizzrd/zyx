@@ -239,14 +239,18 @@ fun LazyListScope.feed(posts: List<Post>?, failed: Boolean, onAgain: () -> Unit)
 private fun NewHere() {
     val c = LocalColors.current
     Column(Modifier.padding(bottom = 18.dp)) {
-        Row(
-            Modifier.fillMaxWidth().height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.then(if (c.code) Modifier.window(true) else Modifier.pressed(c, RoundedCornerShape(25.dp))).padding(8.dp),
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) { Row(
+            Modifier.weight(1f).height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.then(if (c.code) Modifier.window(true) else Modifier.pressed(c, RoundedCornerShape(25.dp))).padding(8.dp),
             Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
         ) {
             Avatar(34.dp, null)
             Words(say("Có gì mới?", "What's new?"), 14.sp, Modifier.weight(1f), color = c.soft, weight = FontWeight.SemiBold)
             Box(Modifier.height(32.dp).background(if (c.paper || c.code) c.accent else if (c.dark) c.line else c.card, c.pill(12.dp)).padding(horizontal = 14.dp), Alignment.Center) { Words(say("Đăng", "Post"), 13.sp, color = if (c.paper || c.code) c.onAccent else c.text, weight = FontWeight.Bold) }
         }
+            Knob(Glyphs.filter, 46.dp, say("Tuỳ chỉnh Feed", "Feed options")) { openFeedOptions() }
+        }
+        if (!Swipe.invited && !Swipe.on) Spacer(Modifier.height(14.dp))
+        SwipeInvite()
         val people = Posts.followed
         if (people.isNotEmpty()) {
             Words(say("Mới từ người bạn theo dõi", "New from people you follow"), 18.sp, Modifier.padding(start = 2.dp, top = 18.dp, bottom = 10.dp), weight = FontWeight.Bold)
@@ -427,7 +431,7 @@ private fun Actions(post: Post, beat: () -> Float, onLike: () -> Unit, tell: (St
 }
 
 /** Song: plays, or pauses when it is the one playing. Anything else opens its page. */
-private suspend fun openAttached(a: Attached, tell: (String) -> Unit) {
+internal suspend fun openAttached(a: Attached, tell: (String) -> Unit) {
     val song = a.song
     val shut = { tell(say("Playlist này đang để riêng tư", "This playlist is private")) }
     when {

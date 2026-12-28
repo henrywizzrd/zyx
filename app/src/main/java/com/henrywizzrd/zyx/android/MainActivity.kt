@@ -58,12 +58,14 @@ class MainActivity : ComponentActivity() {
     override fun onStart() {
         super.onStart()
         com.henrywizzrd.zyx.android.ui.Front.times++
+        com.henrywizzrd.zyx.android.ui.Front.on = true
         going?.cancel()
         Now.connect(this)
         stutter.start()
     }
 
     override fun onStop() {
+        com.henrywizzrd.zyx.android.ui.Front.on = false
         stutter.stop()
         Now.keepPlace()
         // a fetched build goes in now that nobody looks and nothing plays; coming back within three seconds calls it off

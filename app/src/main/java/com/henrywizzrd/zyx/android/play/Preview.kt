@@ -24,10 +24,30 @@ class Preview(private val context: Context) {
     var bad by mutableStateOf<String?>(null); private set
     var atMs by mutableLongStateOf(0L); private set
 
-    suspend fun hear(song: String) {
+    var longMs by mutableLongStateOf(0L); private set
+
+    fun seek(part: Float) { player?.let { if (it.duration > 0) { it.seekTo((part * it.duration).toLong()); atMs = it.currentPosition } } }
+
+    /** Quiet between two songs; what waits goes on waiting. */
+    fun still() {
+        player?.stop()
+        id = null
+        loading = false
+        playing = false
+    }
+
+    /** The queue was started by hand: this one stops and has nothing to give back. */
+    fun letGo() {
+        if (id == null || loading) return
+        held = false
+        player?.pause()
+    }
+
+    /** [press]: a second time pauses it; otherwise it only plays on. */
+    suspend fun hear(song: String, press: Boolean = true) {
         bad = null
         if (id == song && !loading) {
-            player?.let { if (it.isPlaying) it.pause() else it.play() }
+            player?.let { if (it.isPlaying && press) it.pause() else it.play() }
             return
         }
         if (Now.playing) {
@@ -38,6 +58,7 @@ class Preview(private val context: Context) {
         id = song
         loading = true
         atMs = 0
+        longMs = 0
         try {
             val file = Downloads.file(song)
             val from = if (file != null) Uri.fromFile(file) else Uri.parse(Links.get(song))
@@ -54,7 +75,7 @@ class Preview(private val context: Context) {
     }
 
     fun tick() {
-        player?.let { if (it.isPlaying) atMs = it.currentPosition }
+        player?.let { if (it.duration > 0) longMs = it.duration; if (it.isPlaying) atMs = it.currentPosition }
     }
 
     fun stop() {

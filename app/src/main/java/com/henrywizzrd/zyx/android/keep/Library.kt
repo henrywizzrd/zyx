@@ -287,6 +287,14 @@ object Library {
         (number("SELECT CAST(SUM(t.duration) AS INTEGER) FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ?", "$since") ?: 0L) / 3600f
     }
 
+    /** Every play between two times, oldest first; a play without its own length counts as the song's, ten minutes at most. */
+    suspend fun heard(from: Long, to: Long = Long.MAX_VALUE): List<Play> = read(emptyList()) {
+        rows("SELECT t.*, h.played_at, h.ctx_kind, h.ctx_id, h.ctx_title, h.ctx_thumb, COALESCE(h.secs, MIN(CASE WHEN t.duration > 0 THEN t.duration ELSE 180 END, 600)) AS len FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND h.played_at < ? ORDER BY h.played_at", "$from", "$to") {
+            fun at(k: String) = it.getColumnIndexOrThrow(k)
+            Play(song(it), it.getLong(at("played_at")), it.getFloat(at("len")), it.getString(at("ctx_kind")).orEmpty(), it.getString(at("ctx_id")).orEmpty(), it.getString(at("ctx_title")).orEmpty(), it.getString(at("ctx_thumb")))
+        }
+    }
+
     /** Minutes heard on each of the last [n] days, today last. */
     suspend fun lastDays(n: Int): List<Float> = read(List(n) { 0f }) {
         val zone = java.time.ZoneId.systemDefault()

@@ -51,7 +51,7 @@ private const val STEP = 296f // a card and the gap beside it
  * Covers side by side over the dimmed page (ZYX Lab, src/components/kit/CardDeck.tsx). Three or more go round without an end
  * unless [ends]; a tap on the card in front picks it, on one beside it brings that to the front, anywhere else closes.
  */
-fun openDeck(title: String, meta: String, hint: String, faces: List<Face>, ends: Boolean = false, stays: Boolean = true, onPick: (Int) -> Unit) = Popup.panels { close ->
+fun openDeck(title: String, meta: String, hint: String, faces: List<Face>, ends: Boolean = false, stays: Boolean = true, foot: (@Composable (() -> Unit) -> Unit)? = null, onPick: (Int) -> Unit) = Popup.panels { close ->
     val scope = rememberCoroutineScope()
     val pos = remember { Animatable(0f) }
     val n = faces.size
@@ -99,6 +99,7 @@ fun openDeck(title: String, meta: String, hint: String, faces: List<Face>, ends:
             for (i in 0 until n) Spacer(Modifier.size(if (i == front.mod(n)) 16.dp else 6.dp, 6.dp).background(Color.White.copy(alpha = if (i == front.mod(n)) 0.9f else 0.3f), CircleShape))
         } else if (n > 12) Words("${front.mod(n) + 1} / $n", 12.sp, Modifier.padding(top = 18.dp), color = Color(0x8CFFFFFF))
         Words(hint, 12.sp, Modifier.padding(top = 10.dp), color = Color(0x8CFFFFFF))
+        foot?.invoke { close() }
     }
 }
 

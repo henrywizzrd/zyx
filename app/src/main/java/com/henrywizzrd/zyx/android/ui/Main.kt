@@ -44,6 +44,7 @@ object Tabs {
 /** How often the app came to the front since it started. */
 object Front {
     var times by mutableIntStateOf(0)
+    var on by mutableStateOf(false)
 }
 
 /** The colours worn now, for what is opened outside the composition. */

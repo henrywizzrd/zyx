@@ -113,7 +113,12 @@ fun HomePage() {
     val c = LocalColors.current
     val at = if (h.feed) h.feedList else h.songList
     if (c.paper) HomeScene(at, with(LocalDensity.current) { rowDy().toPx() }, !h.feed) { Pages.stack.isEmpty() }
+    val tall = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp.dp - tabTop(HOME_BODY) - dockSpace() + 40.dp
     LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), at, PaddingValues(PAGE_SIDE, tabTop(HOME_BODY), PAGE_SIDE, dockSpace())) {
+        if (h.feed && Swipe.on) {
+            item("cards") { FeedSwipe(tall, Pages.stack.isEmpty() && Tabs.at == Tab.Home && !Sheet.up && Front.on) }
+            return@LazyColumn
+        }
         if (h.feed) {
             feed(Posts.list, Posts.failed) { scope.launch { Posts.load(true) } }
             return@LazyColumn

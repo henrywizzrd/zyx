@@ -27,6 +27,7 @@ class ZyxApp : Application(), SingletonImageLoader.Factory {
         AppLog.open(this)
         AppLog.add("app", "ZYX Android ${BuildConfig.VERSION_NAME} (${BuildConfig.COMMIT}) on ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} · ZyxApp.kt")
         Kept.open(this)
+        com.henrywizzrd.zyx.android.ui.Swipe.open(this)
         Library.open(this)
         Places.open()
         Fetched.open(this)
@@ -40,6 +41,7 @@ class ZyxApp : Application(), SingletonImageLoader.Factory {
     }
 
     override fun newImageLoader(context: PlatformContext): ImageLoader = ImageLoader.Builder(context)
+        .apply { if (BuildConfig.TRY_SOUND.isNotEmpty()) components { add(coil3.network.okhttp.OkHttpNetworkFetcherFactory(connectivityChecker = { coil3.network.ConnectivityChecker.ONLINE })) } } // the test phone never says it is online
         .memoryCache { MemoryCache.Builder().maxSizePercent(context, 0.2).build() }
         .diskCache { DiskCache.Builder().directory(cacheDir.resolve("pictures")).maxSizeBytes(120L * 1024 * 1024).build() }
         .build()

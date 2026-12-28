@@ -101,6 +101,8 @@ fun SettingsPage(onBack: () -> Unit) {
                 val ticks = say("Rung khi chạm", "Haptics")
                 Line(Glyphs.phone, ticks, end = { Switch(ticks, Kept.buzz) { Kept.switchBuzz(it) } })
                 Line(Glyphs.download, say("Nhập playlist", "Import playlists")) { Pages.open(Place("import")) }
+                Line(Glyphs.calendar, say("Bảo tàng của bạn", "Your Museum")) { Pages.open(Place("museum")) }
+                Line(Glyphs.stats, say("Thống kê nghe nhạc", "Listening stats")) { Pages.open(Place("stats")) }
                 Line(Glyphs.time, say("Lịch sử nghe", "Listening history")) { Pages.open(Place("history")) }
                 Line(Glyphs.globe, say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
             }

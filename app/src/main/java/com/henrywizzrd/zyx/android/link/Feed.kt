@@ -67,6 +67,25 @@ object Feed {
         )
     }
 
+    /** A post as [post] reads it, for what stays on the phone. */
+    fun json(p: Post): JSONObject = JSONObject().put("id", p.id).put("body", p.text).put("created_at", Instant.ofEpochMilli(p.at).toString()).put("item_time", Instant.ofEpochMilli(p.itemAt).toString())
+        .put("likes", p.likes).put("comments", p.comments).put("reposts", p.reposts).put("liked", p.liked).put("reposted", p.reposted).put("reposter_id", JSONObject.NULL)
+        .put("user_id", p.author.id).put("display_name", p.author.name).put("tag", p.author.tag).put("avatar_url", p.author.avatar ?: JSONObject.NULL).put("avatar_color", "#%06X".format(p.author.color and 0xFFFFFF))
+        .put("attach", p.attached?.let { a -> JSONObject().put("kind", a.kind).put("id", a.id).put("title", a.title).put("subtitle", a.sub).put("thumb", a.thumb ?: JSONObject.NULL).put("source", a.source).put("ownerId", a.owner ?: JSONObject.NULL).put("track", a.song?.json() ?: JSONObject.NULL) } ?: JSONObject.NULL)
+    fun of(o: JSONObject): Post = post(o)
+
+    /** A page of everyone's posts as the server has them, newest first; whoever is in [who] only, when it is given. */
+    suspend fun page(before: Long?, limit: Int): List<Post> = withContext(Dispatchers.IO) { read(null, before, limit, Account.key()) }
+
+    /** Ids of those the listener follows. */
+    suspend fun following(): Set<String> = withContext(Dispatchers.IO) {
+        val me = Account.me ?: return@withContext emptySet()
+        rows(Server.ask("follows?follower=eq.${me.id}&select=followee&limit=300", null, Account.key())).mapTo(HashSet()) { it.getString("followee") }
+    }
+
+    /** The first song of a playlist somebody shares. */
+    suspend fun firstOf(shared: String): Song? = withContext(Dispatchers.IO) { rows(Server.ask("shared_playlists?id=eq.$shared&select=tracks")).firstOrNull()?.let { songsOf(it.optJSONArray("tracks")).firstOrNull() } }
+
     private fun read(user: String?, before: Long?, limit: Int, key: String?, again: Boolean = false): List<Post> {
         val ask = JSONObject().put("p_user", user ?: JSONObject.NULL).put("p_before", before?.let { Instant.ofEpochMilli(it).toString() } ?: JSONObject.NULL).put("p_limit", limit)
         if (again) ask.put("p_mode", "reposts")
