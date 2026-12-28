@@ -125,7 +125,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
     LaunchedEffect(DockState.small) { small.animateTo(if (DockState.small) 1f else 0f, spring(0.9f, 420f)) }
     LaunchedEffect(tab) { DockState.small = false }
     val folded by remember { derivedStateOf { small.value > 0.5f } }
-    val bar = if (c.minimal) RoundedCornerShape(24.dp) else CircleShape // Minimal: rounded blocks instead of pills
+    val bar = if (c.minimal) RoundedCornerShape(24.dp) else c.pill(16.dp) // Minimal: rounded blocks instead of pills; Code: a taskbar
 
     BoxWithConstraints(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(start = SIDE, end = SIDE, bottom = bottom).height(BAR + ABOVE + MINI)) {
         val d = LocalDensity.current
@@ -182,13 +182,13 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                         translationX = pill.value
                         scaleX = 1f + 0.06f * held.value
                         scaleY = 1f + 0.12f * held.value
-                    }.pressed(c, if (c.minimal) RoundedCornerShape(20.dp) else CircleShape, c.chosen)
+                    }.pressed(c, if (c.minimal) RoundedCornerShape(20.dp) else c.pill(12.dp), c.chosen)
                 )
                 Row(Modifier.padding(horizontal = 4.dp).fillMaxHeight()) {
                     for (t in tabs) {
                         val on = t == tab
                         Column(
-                            Modifier.width(cell).fillMaxHeight().clearAndSetSemantics {
+                            Modifier.mark(c, on).width(cell).fillMaxHeight().clearAndSetSemantics {
                                 contentDescription = nameOf(t)
                                 selected = on
                                 role = Role.Tab
@@ -197,7 +197,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                             Arrangement.Center, Alignment.CenterHorizontally,
                         ) {
                             Icon(glyphOf(t), 26.dp, if (on) c.onChosen else c.text)
-                            Words(nameOf(t), 10.sp, Modifier.padding(top = 2.dp), if (on) (if (c.material) c.onChosen else c.chosenName) else c.text, FontWeight.SemiBold)
+                            Words(nameOf(t), 10.sp, if (c.code) Modifier.padding(bottom = 6.dp) else Modifier.padding(top = 2.dp), if (on) (if (c.material) c.onChosen else c.chosenName) else c.text, FontWeight.SemiBold)
                         }
                     }
                 }
@@ -246,16 +246,24 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
             }.tap(nameOf(Tab.Search), 1.08f) { onTab(Tab.Search) }.floating(c, if (c.material) RoundedCornerShape(22.dp) else bar, if (c.material) c.tint else c.float),
             Alignment.Center,
         ) {
-            if (tab == Tab.Search) Spacer(Modifier.padding(6.dp).fillMaxSize().pressed(c, if (c.material) RoundedCornerShape(16.dp) else if (c.minimal) RoundedCornerShape(18.dp) else CircleShape, c.chosen))
+            if (tab == Tab.Search) Spacer(Modifier.padding(6.dp).fillMaxSize().pressed(c, if (c.material) RoundedCornerShape(16.dp) else if (c.minimal) RoundedCornerShape(18.dp) else c.pill(12.dp), c.chosen))
+            if (c.code) Spacer(Modifier.fillMaxSize().mark(c, tab == Tab.Search))
             Icon(Glyphs.search, 27.dp, if (tab == Tab.Search) c.onChosen else c.text)
         }
     }
 }
 
+/** Code: a line under every icon, long and mint under the chosen one. */
+private fun Modifier.mark(c: Colors, on: Boolean) = if (!c.code) this else drawBehind {
+    val w = (if (on) 20 else 5).dp.toPx()
+    val h = 3.dp.toPx()
+    drawRoundRect(if (on) Mint.mint else Color(0xFF5D7299), Offset((size.width - w) / 2, size.height - 6.dp.toPx() - h), Size(w, h), CornerRadius(h / 2))
+}
+
 private fun miniFade(): Float = 1f - (Sheet.p.value / 0.12f).coerceIn(0f, 1f)
 
 /** Laid out always, but placed only while [seen]: neither drawn nor touchable otherwise. */
-private fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
+internal fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
     val p = m.measure(k)
     layout(p.width, p.height) { if (seen()) p.place(0, 0) }
 }
@@ -263,11 +271,11 @@ private fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
 private fun DrawScope.line(c: Colors, at: Long) {
     val x = 18.dp.toPx()
     val h = 2.dp.toPx()
-    val y = size.height - 5.dp.toPx()
+    val y = size.height - (if (c.code) 3 else 5).dp.toPx() - if (c.code) h else 0f
     val wide = size.width - 2 * x
     drawRoundRect(c.line, Offset(x, y), Size(wide, h), CornerRadius(h / 2))
     val part = if (Now.lengthMs > 0) (at.toFloat() / Now.lengthMs).coerceIn(0f, 1f) else 0f
-    if (part > 0f) drawRoundRect(c.text, Offset(x, y), Size(wide * part, h), CornerRadius(h / 2))
+    if (part > 0f) drawRoundRect(if (c.code) c.accent else c.text, Offset(x, y), Size(wide * part, h), CornerRadius(h / 2))
 }
 
 private fun glyphOf(t: Tab) = when (t) {
@@ -292,18 +300,19 @@ private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
     val scope = rememberCoroutineScope()
     val spot = remember { Spot() }
     if (live) LaunchedEffect(Unit) { Sheet.from = spot }
-    val at = remember { mutableLongStateOf(0L) } // Minimal: the time of the song as a thin line
-    if (live && c.minimal && song != null) LaunchedEffect(Now.playing, song.id) {
+    val timed = c.minimal || c.code
+    val at = remember { mutableLongStateOf(0L) } // Minimal and Code: the time of the song as a thin line
+    if (live && timed && song != null) LaunchedEffect(Now.playing, song.id) {
         at.longValue = Now.atMs()
         while (Now.playing) { delay(1000); if (!Sheet.up) at.longValue = Now.atMs() }
     }
     Row(
         modifier.height(MINI).onPlaced { spot.pill = it }.then(
             if (live) Modifier.tap(if (song == null) say("Tìm một bài", "Find a song") else say("Mở trình phát", "Open the player"), 1.02f) { Sheet.from = spot; if (Now.song == null) Tabs.go(Tab.Search) else scope.launch { Sheet.open() } } else Modifier
-        ).floating(c, if (c.minimal) RoundedCornerShape(20.dp) else CircleShape).then(if (c.minimal && song != null) Modifier.drawBehind { line(c, at.longValue) } else Modifier).padding(start = 8.dp, end = 6.dp),
+        ).floating(c, if (c.minimal) RoundedCornerShape(20.dp) else c.pill(16.dp)).then(if (timed && song != null) Modifier.drawBehind { line(c, at.longValue) } else Modifier).padding(start = 8.dp, end = 6.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(48.dp, 36.dp).onPlaced { spot.art = it }.clip(if (c.minimal) RoundedCornerShape(13.dp) else RoundedCornerShape(18.dp, 8.dp, 8.dp, 18.dp)).background(c.mono(Now.tone))) {
+        Box(Modifier.size(48.dp, 36.dp).onPlaced { spot.art = it }.clip(if (c.minimal) RoundedCornerShape(13.dp) else if (c.code) RoundedCornerShape(10.dp) else RoundedCornerShape(18.dp, 8.dp, 8.dp, 18.dp)).background(c.mono(Now.tone))) {
             Now.cover?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = c.picture) }
         }
         Column(Modifier.weight(1f)) {

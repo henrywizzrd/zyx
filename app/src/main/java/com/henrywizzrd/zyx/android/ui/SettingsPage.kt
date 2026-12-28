@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
 import java.util.Locale
 import com.henrywizzrd.zyx.android.link.Account
 import com.henrywizzrd.zyx.android.link.Bringing
@@ -71,10 +72,25 @@ fun SettingsPage(onBack: () -> Unit) {
         }
     }
     val scroll = rememberScrollState()
+    val c = LocalColors.current
+    val ink = c.ink
+    val bar = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    val s = paperScale()
+    // Paper: the page's name lies on the picture, the profile on the first sheet under it
+    val dy = bar + 14.dp - (HOME_TOP * s).dp
+    if (ink != null) PageScene("search", { scroll.value.toFloat() }, with(LocalDensity.current) { dy.toPx() }, { Pages.stack.lastOrNull()?.kind == "settings" })
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().nestedScroll(DockState.watch).verticalScroll(scroll).statusBarsPadding().padding(horizontal = 16.dp).padding(top = 6.dp, bottom = dockSpace())) {
+            if (ink != null) Row(Modifier.height((240 * s).dp + dy - bar - 6.dp), Arrangement.spacedBy(12.dp)) {
+                TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
+                Words(say("Cài đặt", "Settings"), 26.sp, Modifier.padding(top = 4.dp), ink.deepInk, FontWeight.SemiBold)
+            } else if (c.code) Row(Modifier.padding(bottom = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
+                Words(say("Cài đặt", "Settings"), 26.sp, weight = FontWeight.SemiBold)
+            } else {
             Box(Modifier.padding(bottom = 14.dp)) { TopButton(Glyphs.back, say("Quay lại", "Back"), onBack) }
             Words(say("Cài đặt", "Settings"), 30.sp, Modifier.padding(bottom = 14.dp), weight = FontWeight.Bold)
+            }
             Me()
             Looks()
             Group(say("Chung", "General")) {
@@ -170,7 +186,7 @@ private fun Me() {
 @Composable
 private fun Looks() {
     val c = LocalColors.current
-    val looks = listOf("frame" to say("Khung vuông", "Frame"), "classic" to say("Cổ điển", "Classic"), "minimal" to say("Tối giản", "Minimal"))
+    val looks = listOf("frame" to say("Khung vuông", "Frame"), "classic" to say("Cổ điển", "Classic"), "minimal" to say("Tối giản", "Minimal"), "paper" to say("Giấy", "Paper"), "code" to "Code")
     Group(say("Giao diện", "Appearance")) {
         Row(Modifier.block(c).padding(vertical = 14.dp), Arrangement.spacedBy(16.dp)) {
             Spacer(Modifier.size(88.dp, 158.dp).drawBehind {
@@ -204,15 +220,23 @@ private fun Pick(name: String, value: String, onTap: (() -> Unit)?) {
     }
 }
 
+private val SIGNS: Map<String, Glyph>
+    get() = mapOf(say("Riêng tư", "Privacy") to Glyphs.unseen, say("Cập nhật", "Updates") to Glyphs.update, say("Tài khoản", "Account") to Glyphs.person)
+
 /** A name, a card of rows, and under it what they mean (src/components/SettingsUI.tsx). */
 @Composable
 private fun Group(name: String?, foot: String = "", content: @Composable ColumnScope.() -> Unit) {
     val c = LocalColors.current
+    if (c.code) return Column(Modifier.padding(top = 12.dp).wide(8.dp).fillMaxWidth().window().padding(horizontal = 14.dp).padding(top = if (name == null) 2.dp else 0.dp, bottom = if (foot.isBlank()) 2.dp else 12.dp)) {
+        if (name != null) WinBar(name, SIGNS[name] ?: Glyphs.settings, Modifier.wide(14.dp))
+        content()
+        if (foot.isNotBlank()) Words(foot, 13.sp, Modifier.padding(top = 4.dp), color = c.soft, lines = 8)
+    }
     Column(Modifier.padding(top = if (name == null) 14.dp else 26.dp)) {
         if (name != null) Words(name, 14.sp, Modifier.padding(start = 14.dp, bottom = 8.dp), color = c.soft, weight = FontWeight.Medium)
         // Material: every row is a block of its own, the group's outer corners are cut large
         if (c.material) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)), Arrangement.spacedBy(3.dp), content = content)
-        else Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), content = content)
+        else Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp), tone = name?.length ?: 1).padding(horizontal = 14.dp), content = content)
         if (foot.isNotBlank()) Words(foot, 13.sp, Modifier.padding(horizontal = 14.dp).padding(top = 8.dp), color = c.soft, lines = 8)
     }
 }

@@ -282,6 +282,17 @@ object Library {
         (number("SELECT CAST(SUM(t.duration) AS INTEGER) FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ?", "$since") ?: 0L) / 3600f
     }
 
+    /** Minutes heard on each of the last [n] days, today last. */
+    suspend fun lastDays(n: Int): List<Float> = read(List(n) { 0f }) {
+        val zone = java.time.ZoneId.systemDefault()
+        val first = java.time.LocalDate.now().minusDays(n - 1L)
+        List(n) { i ->
+            val day = first.plusDays(i.toLong())
+            fun at(d: java.time.LocalDate) = "${d.atStartOfDay(zone).toInstant().toEpochMilli()}"
+            (number("SELECT CAST(SUM(t.duration) AS INTEGER) FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND h.played_at < ?", at(day), at(day.plusDays(1))) ?: 0L) / 60f
+        }
+    }
+
     // ---- small things other parts keep
 
     suspend fun remembered(key: String): String? = read(null) { noted(key) }

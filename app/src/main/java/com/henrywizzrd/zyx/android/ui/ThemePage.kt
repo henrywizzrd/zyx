@@ -85,13 +85,15 @@ fun ThemePage(onBack: () -> Unit) {
                                 scaleY = scaleX
                             }.semantics { selected = i == mid; role = Role.RadioButton }.tap(Wear.name(s), 0.97f) { scope.launch { list.animateScrollToItem(i) } }
                                 .clip(RoundedCornerShape(14.dp)).border(0.7.dp, c.line, RoundedCornerShape(14.dp)),
-                        ) { Drawing(look) }
+                        ) { if (look.paper) PaperArt(look.scene, Modifier.fillMaxSize()) else if (look.code) Spacer(Modifier.fillMaxSize().drawBehind { codeArt() }) else Drawing(look) }
                     }
                 }
             }
             Words(Wear.name(style), 19.sp, Modifier.fillMaxWidth().padding(top = 6.dp), weight = FontWeight.SemiBold, align = TextAlign.Center)
             Words(
                 when (style) {
+                    "paper" -> say("Tranh giấy xếp lớp, mỗi lớp tự chuyển động", "A box of cut paper, every layer moving on its own")
+                    "code" -> say("Màn hình máy Linux: mỗi mục một cửa sổ, bản đồ trôi phía sau", "A Linux desktop: every section a window, a map drifting behind")
                     "minimal" -> say("Đen, trắng và một màu xám, ảnh cũng vậy", "Black, white and one grey, pictures too")
                     "dot" -> say("Chữ chấm, đen trắng với một màu đỏ", "Dot lettering, black and white with one red")
                     "material" -> say("Khối mềm, mọi màu lấy từ một màu bạn chọn", "Soft shapes, every colour grown from the one you pick")
@@ -101,6 +103,8 @@ fun ThemePage(onBack: () -> Unit) {
             val shades = listOf("light" to say("Sáng", "Light"), "dark" to say("Tối", "Dark"))
             fun side(dark: Boolean) = if (dark) "dark" else "light"
             when (style) {
+                "code" -> Unit
+                "paper" -> Sides(listOf("sea" to say("Biển", "Sea"), "forest" to say("Rừng", "Forest")), draft.scene) { draft = draft.copy(scene = it) }
                 "minimal" -> Sides(shades, side(draft.minimalDark)) { draft = draft.copy(minimalDark = it == "dark") }
                 "dot" -> Sides(shades, side(draft.dotDark)) { draft = draft.copy(dotDark = it == "dark") }
                 "material" -> {
@@ -117,7 +121,7 @@ fun ThemePage(onBack: () -> Unit) {
         Box(
             Modifier.align(Alignment.BottomCenter).padding(start = 16.dp, end = 16.dp, bottom = dockSpace() + 4.dp).fillMaxWidth().height(50.dp)
                 .tap(null, 0.98f, !quiet) { Kept.put(pick); draft = pick }
-                .floating(c, if (c.minimal) RoundedCornerShape(16.dp) else CircleShape, if (quiet) c.float else c.accent),
+                .floating(c, if (c.minimal) RoundedCornerShape(16.dp) else c.pill(16.dp), if (quiet) c.float else c.accent),
             Alignment.Center,
         ) {
             Words(if (!inUse) say("Dùng ${Wear.name(style)}", "Use ${Wear.name(style)}") else if (changed) say("Dùng thay đổi này", "Use these changes") else say("Đang dùng", "In use"), 16.sp, color = if (quiet) c.soft else c.onAccent, weight = FontWeight.SemiBold)

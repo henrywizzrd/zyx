@@ -225,12 +225,12 @@ private fun NewHere() {
     val c = LocalColors.current
     Column(Modifier.padding(bottom = 18.dp)) {
         Row(
-            Modifier.fillMaxWidth().height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.pressed(c, RoundedCornerShape(25.dp)).padding(8.dp),
+            Modifier.fillMaxWidth().height(50.dp).tap(say("Đăng bài", "New post"), 0.98f) { if (mayAct()) Pages.open(Place("compose")) }.then(if (c.code) Modifier.window(true) else Modifier.pressed(c, RoundedCornerShape(25.dp))).padding(8.dp),
             Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
         ) {
             Avatar(34.dp, null)
             Words(say("Có gì mới?", "What's new?"), 14.sp, Modifier.weight(1f), color = c.soft, weight = FontWeight.SemiBold)
-            Box(Modifier.height(32.dp).background(if (c.dark) c.line else c.card, CircleShape).padding(horizontal = 14.dp), Alignment.Center) { Words(say("Đăng", "Post"), 13.sp, weight = FontWeight.Bold) }
+            Box(Modifier.height(32.dp).background(if (c.paper || c.code) c.accent else if (c.dark) c.line else c.card, c.pill(12.dp)).padding(horizontal = 14.dp), Alignment.Center) { Words(say("Đăng", "Post"), 13.sp, color = if (c.paper || c.code) c.onAccent else c.text, weight = FontWeight.Bold) }
         }
         val people = Posts.followed
         if (people.isNotEmpty()) {
@@ -315,7 +315,7 @@ private fun PostCard(from: Post) {
     }
     fun open() { if (a != null) scope.launch { openAttached(a, tell) } }
 
-    Column(Modifier.padding(bottom = 18.dp).fillMaxWidth().raised(c, RoundedCornerShape(36.dp)).padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 14.dp)) {
+    Column(Modifier.padding(bottom = 18.dp).fillMaxWidth().raised(c, RoundedCornerShape(if (c.code) 14.dp else 36.dp), tone = post.key.hashCode()).padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 14.dp)) {
         if (post.repostedBy != null) Row(Modifier.padding(start = 6.dp, bottom = 6.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
             Icon(Glyphs.again, 13.dp, c.soft)
             Words(say("${post.repostedBy} đã đăng lại", "${post.repostedBy} reposted"), 12.5.sp, color = c.soft, weight = FontWeight.SemiBold)

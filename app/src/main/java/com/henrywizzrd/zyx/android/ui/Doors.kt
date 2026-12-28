@@ -1,5 +1,7 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import com.henrywizzrd.zyx.android.R
 import androidx.compose.ui.res.painterResource
 import androidx.activity.compose.BackHandler
@@ -165,11 +167,19 @@ fun AvatarButton(modifier: Modifier = Modifier) {
     val s = rememberStreak()
     Box(modifier.size(44.dp).tap(say("Tài khoản", "Account")) { Drawer.up = true }) {
         Avatar(44.dp, Kept.worn)
+        val ink = c.ink
         if (s.now > 0) Box(
-            Modifier.align(Alignment.BottomCenter).offset(y = 6.dp).height(18.dp).background(c.page, RoundedCornerShape(9.dp)).border(1.5.dp, if (s.today) Color(0xFFFF9500) else c.soft, RoundedCornerShape(9.dp)).padding(horizontal = 5.dp),
+            Modifier.align(Alignment.BottomCenter).offset(y = 6.dp).height(18.dp).background(ink?.card ?: c.page, RoundedCornerShape(9.dp)).border(1.5.dp, if (s.today) Color(0xFFFF9500) else c.soft, RoundedCornerShape(9.dp)).padding(horizontal = 5.dp),
             Alignment.Center,
-        ) { Words("🔥${s.now}", 10.5.sp, weight = FontWeight.ExtraBold) }
+        ) { Words("🔥${s.now}", 10.5.sp, color = ink?.ink ?: c.text, weight = FontWeight.ExtraBold) }
     }
+}
+
+/** A quiet button: a thin line round it; Paper and Code have a block. */
+fun Modifier.outlined(c: Colors, square: Dp = 14.dp): Modifier = when {
+    c.paper -> floating(c, CircleShape)
+    c.code -> background(Mint.block, RoundedCornerShape(square)).border(1.dp, Mint.blockEdge, RoundedCornerShape(square))
+    else -> border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape)
 }
 
 /** From the clock to the row on top of a tab, and that row's height. */
@@ -178,20 +188,40 @@ private val TOP_ROW = 52.dp
 
 /** How far down the first thing of a tab starts, under the row that stays on top. */
 @Composable
-fun tabTop(): Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP + TOP_ROW + 12.dp
+fun tabTop(paper: Float = 0f): Dp = if (paper > 0 && LocalColors.current.paper) (paper * paperScale()).dp + rowDy() else WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP + TOP_ROW + 12.dp
+
+/** How far a tab's header row stands under the one of the paper mock. */
+@Composable
+fun rowDy(): Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP + 2.dp - (HOME_TOP * paperScale()).dp
 
 /** The ZX AL lettering, the tab's name in the middle and something at the right; it stays while the page scrolls under it (ZYX Lab, src/components/TabHeader.tsx). */
 @Composable
-fun TabTop(title: String, y: () -> Int, right: @Composable () -> Unit = {}, center: (@Composable () -> Unit)? = null) {
+fun TabTop(title: String, y: () -> Int, right: @Composable () -> Unit = {}, pic: Boolean = true, center: (@Composable () -> Unit)? = null) {
     val c = LocalColors.current
     val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + TOP_GAP
-    Spacer(
-        Modifier.fillMaxWidth().height(top + TOP_ROW + 22.dp).graphicsLayer { alpha = (y() / 24.dp.toPx()).coerceIn(0f, 1f) }
+    if (c.code) CodeEdge(top + TOP_ROW + 22.dp, y)
+    else Spacer(
+        Modifier.fillMaxWidth().height(top + TOP_ROW + 22.dp).graphicsLayer { alpha = (if (pic && c.paper) (y() - 150.dp.toPx()) / 60.dp.toPx() else y() / 24.dp.toPx()).coerceIn(0f, 1f) }
             .background(Brush.verticalGradient(0f to c.page, 0.7f to c.page, 1f to c.page.copy(alpha = 0f)))
     )
+    val d = LocalDensity.current.density
     Box(Modifier.padding(top = top, start = PAGE_SIDE, end = PAGE_SIDE).fillMaxWidth().height(TOP_ROW)) {
         Image(painterResource(R.drawable.zxal_mark), "ZYX", Modifier.align(Alignment.CenterStart).size(44.dp))
-        Box(Modifier.align(Alignment.Center).padding(horizontal = 56.dp)) { if (center != null) center() else Words(title, 20.sp, weight = FontWeight.ExtraBold) }
+        Box(Modifier.align(Alignment.Center).padding(horizontal = 56.dp)) { 
+            val ink = c.ink?.deepInk.takeIf { pic }
+            when {
+                center != null -> center()
+                title.isEmpty() -> Unit
+                c.code -> Box(Modifier.height(42.dp).window(r = 16.dp).padding(horizontal = 18.dp), Alignment.Center) { Words(title, 17.sp, weight = FontWeight.SemiBold) }
+                // on a light sky, until the dark sheets have come up under it
+                ink != null -> {
+                    fun far() = (y() / d - 120) / 40
+                    Words(title, 20.sp, Modifier.graphicsLayer { alpha = (1 - far()).coerceIn(0f, 1f) }, ink, FontWeight.ExtraBold)
+                    Words(title, 20.sp, Modifier.graphicsLayer { alpha = far().coerceIn(0f, 1f) }.clearAndSetSemantics { }, weight = FontWeight.ExtraBold)
+                }
+                else -> Words(title, 20.sp, weight = FontWeight.ExtraBold)
+            }
+        }
         Box(Modifier.align(Alignment.CenterEnd)) { right() }
     }
 }
@@ -233,8 +263,14 @@ fun CardRow(cards: List<Card>, size: Dp = 132.dp, corner: Dp = 16.dp) = LazyRow(
     items(cards, { "${it.kind}:${it.id}" }) { CardTile(it, size, corner) }
 }
 
+/** Room above a section; Paper needs more, a sheet's edge lies in it. */
+val LocalGap = compositionLocalOf { 30.dp }
+
 @Composable
-fun Head(text: String, onTap: (() -> Unit)? = null) = Words(text, 20.sp, Modifier.padding(top = 30.dp, bottom = 12.dp).then(if (onTap != null) Modifier.tap(null, 0.97f, onClick = onTap) else Modifier), weight = FontWeight.ExtraBold)
+fun Head(text: String, onTap: (() -> Unit)? = null) = if (LocalColors.current.code) {
+    val glyph = LocalSection.current
+    WinBar(text, glyph, if (glyph == null) Modifier.padding(top = 12.dp).wide(13.dp) else Modifier.padding(bottom = 4.dp).wide(8.dp), onTap)
+} else Words(text, 20.sp, Modifier.padding(top = LocalGap.current, bottom = 12.dp).then(if (onTap != null) Modifier.tap(null, 0.97f, onClick = onTap) else Modifier), weight = FontWeight.ExtraBold)
 
 /** Shelves of YouTube Music, one under the other. */
 @Composable
@@ -253,7 +289,7 @@ fun Big(text: String, modifier: Modifier = Modifier, filled: Boolean = true, bus
     val c = LocalColors.current
     Row(
         modifier.fillMaxWidth().height(52.dp).graphicsLayer { alpha = if (busy) 0.6f else 1f }.tap(null, 0.98f, !busy, onClick = onTap)
-            .then(if (filled) Modifier.background(c.accent, CircleShape) else Modifier.border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape)).padding(horizontal = 18.dp),
+            .then(if (filled) Modifier.background(c.accent, c.pill()) else Modifier.outlined(c)).padding(horizontal = 18.dp),
         Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
     ) {
         if (glyph != null) Icon(glyph, 20.dp, if (filled) c.onAccent else c.text)

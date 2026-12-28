@@ -1,5 +1,9 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
@@ -151,8 +155,13 @@ fun SearchPage() {
 
     val top = tabTop()
     val end = dockSpace()
-    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top, 16.dp, end)) {
-        item("field", "field") { Field(focused) { focused = it } }
+    // Paper: the picture stands over the field while nothing is looked for; it is put away as soon as the field is used
+    val free = c.paper && s.asked == null && s.text.isBlank() && !focused
+    val shown by animateFloatAsState(if (free) 1f else 0f, tween(260, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f)), label = "picture")
+    val room = if (c.paper) (tabTop(262f) - top - 2.dp).coerceAtLeast(0.dp) else 0.dp
+    if (c.paper) Box(Modifier.fillMaxSize().graphicsLayer { alpha = shown }) { PageScene("search", { s.list.gone() }, with(LocalDensity.current) { rowDy().toPx() }, { free && Pages.stack.isEmpty() }, free) }
+    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch).windowBehind(c.code, s.list, 0), s.list, androidx.compose.foundation.layout.PaddingValues(16.dp, top, 16.dp, end)) {
+        item("field", "field") { Box(if (c.code) Modifier.padding(top = 8.dp) else Modifier.padding(top = room * shown)) { Field(focused) { focused = it } } }
         when {
             s.asked != null -> {
                 item("kinds", "words") {
@@ -222,7 +231,7 @@ fun SearchPage() {
             }
         }
     }
-    TabTop(nameOf(Tab.Search), s.list::far, { AvatarButton() })
+    TabTop(nameOf(Tab.Search), s.list::far, { AvatarButton() }, pic = free || !c.paper)
 }
 
 /** Songs that come from the network: grey while they are on their way. */
@@ -292,7 +301,7 @@ fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
     val c = LocalColors.current
     Row(Modifier.fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(song) }, onClick = onPlay).padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         if (number != null) Box(Modifier.width(24.dp), Alignment.Center) { Words("$number", 15.sp, color = c.soft, weight = FontWeight.Bold) }
-        Cover(song.thumb, 54.dp, 13.dp)
+        Cover(song.thumb, 54.dp, 13.dp, Modifier.rimmed(c, 13.dp))
         Column(Modifier.weight(1f)) {
             Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.mark else c.text, weight = FontWeight.SemiBold)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -300,6 +309,7 @@ fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
                 Words(song.artist, 13.5.sp, color = c.soft)
             }
         }
+        if (c.code && Now.song?.id == song.id) PlayingBars()
         Box(Modifier.size(44.dp).tap(say("Thêm về bài này", "More about this song")) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 20.dp, c.soft) }
     }
 }
@@ -310,12 +320,15 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
     val focus = LocalFocusManager.current
     val keys = LocalSoftwareKeyboardController.current
     val s = Search
-    val shape = RoundedCornerShape(16.dp)
+    val shape = RoundedCornerShape(if (c.code) 21.dp else 16.dp)
     Row(
-        Modifier.fillMaxWidth().height(48.dp).pressed(c, shape).border(1.4.dp, if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
+        Modifier.fillMaxWidth().height(48.dp).pressed(c, shape).border(if (c.code) 1.dp else 1.4.dp, if (c.code) (if (focused) Mint.mint else Mint.green) else if (focused) c.accent else c.accent.copy(alpha = 0.53f), shape).padding(horizontal = 14.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
-        Icon(Glyphs.find, 20.dp, c.text)
+        if (c.code) {
+            Icon(Glyphs.globe, 19.dp, Mint.mint)
+            Mono("zyx://", 14f, color = Mint.mint)
+        } else Icon(Glyphs.find, 20.dp, c.text)
         BasicTextField(
             s.text, s::type, Modifier.weight(1f).onFocusChanged { onFocus(it.isFocused) },
             textStyle = TextStyle(color = c.text, fontSize = 15.sp, fontWeight = FontWeight.Medium).face(LocalColors.current),
@@ -324,7 +337,8 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
             keyboardActions = KeyboardActions(onSearch = { keys?.hide(); focus.clearFocus(); s.ask(s.text) }),
         ) { inner ->
             Box(contentAlignment = Alignment.CenterStart) {
-                if (s.text.isEmpty()) Words(say("Bạn muốn nghe gì?", "What do you want to listen to?"), 15.sp, color = c.soft, weight = FontWeight.Medium)
+                if (s.text.isEmpty() && c.code) Mono(say("tìm kiếm", "search"), 14f, color = c.soft)
+                else if (s.text.isEmpty()) Words(say("Bạn muốn nghe gì?", "What do you want to listen to?"), 15.sp, color = c.soft, weight = FontWeight.Medium)
                 inner()
             }
         }
@@ -358,7 +372,7 @@ fun Note(text: String, onAgain: (() -> Unit)? = null) {
     Column(Modifier.fillMaxWidth().padding(vertical = 40.dp, horizontal = 20.dp), Arrangement.spacedBy(16.dp), Alignment.CenterHorizontally) {
         Words(text, 14.5.sp, color = c.soft, lines = 3)
         if (onAgain != null) Box(Modifier.tap(null, onClick = onAgain).background(c.accent, RoundedCornerShape(22.dp)).height(44.dp).padding(horizontal = 22.dp), Alignment.Center) {
-            Words(say("Thử lại", "Try again"), 14.5.sp, color = if (c.dark) androidx.compose.ui.graphics.Color.Black else androidx.compose.ui.graphics.Color.White, weight = FontWeight.Bold)
+            Words(say("Thử lại", "Try again"), 14.5.sp, color = c.onAccent, weight = FontWeight.Bold)
         }
     }
 }

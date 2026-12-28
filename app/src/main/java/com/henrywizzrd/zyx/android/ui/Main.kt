@@ -91,6 +91,7 @@ fun Main() {
     CompositionLocalProvider(LocalColors provides c, LocalHapticFeedback provides if (Kept.buzz) touch else Still) {
         ToolPush {
             DrawerPush {
+                if (c.paper || c.code) Ground()
                 // under a page that lies still, the tab keeps its place but is not drawn
                 Box(Modifier.fillMaxSize().layout { content, limits ->
                     val placed = content.measure(limits)
@@ -104,7 +105,8 @@ fun Main() {
                     }
                 }
                 // the page scrolls away under the clock instead of running through it
-                Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
+                // (Paper and Code have a picture there and a veil of their own)
+                if (!c.paper && !c.code) Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
                 PageHost(false)
                 Dock(tab, Tabs::go)
                 PageHost(true)

@@ -110,28 +110,36 @@ fun HomePage() {
             // without a page their song's picture stands in
         }
     }
-    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), if (h.feed) h.feedList else h.songList, PaddingValues(PAGE_SIDE, tabTop(), PAGE_SIDE, dockSpace())) {
+    val c = LocalColors.current
+    val at = if (h.feed) h.feedList else h.songList
+    if (c.paper) HomeScene(at, with(LocalDensity.current) { rowDy().toPx() }, !h.feed) { Pages.stack.isEmpty() }
+    LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), at, PaddingValues(PAGE_SIDE, tabTop(HOME_BODY), PAGE_SIDE, dockSpace())) {
         if (h.feed) {
             feed(Posts.list, Posts.failed) { scope.launch { Posts.load(true) } }
             return@LazyColumn
         }
         val hot = week.value
         val front = Hot.front.value
-        for (part in Kept.home) if (part !in Kept.away) when (part) {
+        var parts = 0
+        fun part(id: String, glyph: Glyph, content: @Composable () -> Unit) {
+            val first = parts++ == 0
+            item(id) { Part(id, glyph, first, content) }
+        }
+        for (id in Kept.home) if (id !in Kept.away) when (id) {
             "mine" -> {
-                item("mine") { Mine() }
+                part("mine", Glyphs.playlists) { Mine() }
             }
             "recent" -> {
-                if (Library.recent.isNotEmpty()) item("recent") {
+                if (Library.recent.isNotEmpty()) part("recent", Glyphs.time) {
                     Column {
                         Head(say("Nghe gần đây", "Recently played")) { Pages.open(Place("history")) }
-                        RecentCards(Library.recent.take(20))
+                        if (c.code) RecentRows(Library.recent.take(20)) else RecentCards(Library.recent.take(20))
                     }
                 }
             }
             "moment" -> {
                 val fits = moment.value
-                if (fits == null && !moment.failed || !fits.isNullOrEmpty()) item("moment") {
+                if (fits == null && !moment.failed || !fits.isNullOrEmpty()) part("moment", Glyphs.moon) {
                     Column {
                         Head(say("Dành cho lúc này", "For right now"))
                         Words(slot.title(), 14.sp, Modifier.padding(bottom = 12.dp), color = LocalColors.current.soft, weight = FontWeight.SemiBold)
@@ -141,7 +149,7 @@ fun HomePage() {
                 }
             }
             "trending" -> {
-                if (hot == null && !week.failed || !hot.isNullOrEmpty()) item("trending") {
+                if (hot == null && !week.failed || !hot.isNullOrEmpty()) part("trending", Glyphs.globe) {
                     Column {
                         Head("Trending") { Pages.open(Place("trending", Kept.country)) }
                         if (hot == null) WaitRow(210.dp, 270.dp) else TopCards(hot)
@@ -149,7 +157,7 @@ fun HomePage() {
                 }
             }
             "artists" -> {
-                if (!new) item("artists") {
+                if (!new) part("artists", Glyphs.person) {
                     Column {
                         Head(say("Nghệ sĩ bạn nghe nhiều", "Top artists"))
                         LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) { items(Library.favourites, { it.name }) { ArtistCard(it) } }
@@ -157,14 +165,14 @@ fun HomePage() {
                 }
             }
             "foryou" -> {
-                if (!new) item("foryou") {
+                if (!new) part("foryou", Glyphs.song) {
                     Column {
                         Head(say("Gợi ý cho bạn", "Recommended for you"))
                         Mixes(Library.favourites.take(6))
                     }
                 } else {
                     val songs = front.orEmpty().flatMap { it.cards }.mapNotNull { it.song }.distinctBy { it.id }.take(12)
-                    if (songs.isNotEmpty()) item("foryou") {
+                    if (songs.isNotEmpty()) part("foryou", Glyphs.song) {
                         Column {
                             Head(say("Gợi ý cho bạn", "Recommended for you"))
                             RecentCards(songs)
@@ -174,7 +182,7 @@ fun HomePage() {
             }
             "picks" -> {
                 val picks = (front.orEmpty() + Hot.explore.value.orEmpty()).flatMap { it.cards }.filter { it.kind == "playlist" || it.kind == "album" }.distinctBy { it.id }.take(12)
-                if (picks.isNotEmpty()) item("picks") {
+                if (picks.isNotEmpty()) part("picks", Glyphs.albums) {
                     Column {
                         Head("Playlist picks")
                         CardRow(picks, 170.dp, 24.dp)
@@ -192,6 +200,18 @@ fun HomePage() {
     }
 }
 
+/** A section of Home as the style wants it: Code opens a window for it, Paper lays it on a sheet of its own. */
+@Composable
+private fun Part(id: String, glyph: Glyph, first: Boolean, content: @Composable () -> Unit) {
+    val c = LocalColors.current
+    when {
+        c.code && id == "mine" -> Box(Modifier.padding(top = if (first) 0.dp else 6.dp)) { content() }
+        c.code -> Section(glyph, first, content)
+        c.paper -> CompositionLocalProvider(LocalGap provides if (first) 0.dp else PAPER_GAP) { Box(if (id == "mine" && !first) Modifier.padding(top = PAPER_GAP) else Modifier) { content() } }
+        else -> content()
+    }
+}
+
 /** Song and Feed: the chosen one shows its name, the other only its mark; scrolled down only the chosen one is left (ZYX Lab, src/components/HomeSwitcher.tsx). */
 @Composable
 private fun SongFeed(feed: Boolean, onPick: (Boolean) -> Unit) {
@@ -204,14 +224,17 @@ private fun SongFeed(feed: Boolean, onPick: (Boolean) -> Unit) {
     val first by animateDpAsState(if (!feed) names[0] else if (small) 0.dp else 46.dp, ease, label = "song")
     val second by animateDpAsState(if (feed) names[1] else if (small) 0.dp else 46.dp, ease, label = "feed")
     val x by animateDpAsState(if (feed && !small) 46.dp else 0.dp, ease, label = "mark")
+    val ink = c.ink // Paper: a piece of cream paper on the picture
     val track = when (c.style) {
         "minimal", "material" -> Modifier // no track: only the chosen side has a block (Material: both sides)
         "dot" -> Modifier.pressed(c, CircleShape)
+        "paper" -> Modifier.shadow(6.dp, CircleShape).background(ink!!.card, CircleShape)
+        "code" -> Modifier.floating(c, RoundedCornerShape(16.dp))
         else -> Modifier.shadow(8.dp, CircleShape, ambientColor = Color.Black.copy(alpha = 0.25f), spotColor = Color.Black.copy(alpha = 0.25f)).background(c.float, CircleShape)
     }
-    val mark = if (c.minimal) RoundedCornerShape(14.dp) else if (c.material) RoundedCornerShape(12.dp) else CircleShape
+    val mark = if (c.minimal) RoundedCornerShape(14.dp) else if (c.material || c.code) RoundedCornerShape(12.dp) else CircleShape
     Box(track.height(52.dp).padding(5.dp)) {
-        Spacer(Modifier.offset { androidx.compose.ui.unit.IntOffset(x.roundToPx(), 0) }.width(if (feed) second else first).fillMaxHeight().raised(c, mark, if (c.style == "haze") c.chosen else c.knob))
+        Spacer(Modifier.offset { androidx.compose.ui.unit.IntOffset(x.roundToPx(), 0) }.width(if (feed) second else first).fillMaxHeight().then(if (ink != null) Modifier.background(ink.well, mark) else Modifier.raised(c, mark, if (c.style == "haze") c.chosen else c.knob)))
         Row {
             for ((v, name) in listOf(false to "Song", true to "Feed")) {
                 val on = v == feed
@@ -220,8 +243,8 @@ private fun SongFeed(feed: Boolean, onPick: (Boolean) -> Unit) {
                     Alignment.Center,
                 ) {
                     Row(Modifier.wrapContentWidth(unbounded = true), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
-                        Icon(if (v) Glyphs.feed else Glyphs.songs, 22.dp, if (on) c.text else c.soft)
-                        if (on) Words(name, 15.sp, weight = FontWeight.ExtraBold)
+                        Icon(if (v) Glyphs.feed else Glyphs.songs, 22.dp, ink?.ink ?: if (on) c.text else c.soft)
+                        if (on) Words(name, 15.sp, color = ink?.ink ?: c.text, weight = FontWeight.ExtraBold)
                     }
                 }
             }
@@ -235,6 +258,10 @@ private fun Mine() {
     val c = LocalColors.current
     class Box6(val name: String, val sub: String, val face: @Composable () -> Unit, val open: () -> Unit)
     val lists = Library.playlists
+    if (c.code) return HomeDesk(
+        listOf(Desk(say("Bài hát đã thích", "Liked Songs"), { Pages.open(Place("liked")) }) { ListCover(null, "liked", it, 12.dp) }) + lists.map { p -> Desk(p.title, { Pages.open(Place("local", p.id)) }) { ListCover(p.thumb, "local", it, 12.dp) } },
+        { Tabs.go(Tab.Library) }, { openNewPlaylist() },
+    )
     val boxes = buildList {
         add(Box6(say("Bài hát đã thích", "Liked Songs"), songCount(Library.liked.size), { ListCover(null, "liked", 50.dp, 12.dp) }) { Pages.open(Place("liked")) })
         lists.take(4).forEach { p -> add(Box6(p.title, songCount(p.count), { ListCover(p.thumb, "local", 50.dp, 12.dp) }) { Pages.open(Place("local", p.id)) }) }
@@ -242,16 +269,16 @@ private fun Mine() {
         else add(Box6(say("Tạo playlist", "Create playlist"), say("Tạo mới", "Create"), { Sign(Glyphs.plus, c.accent, c.onAccent) }) { openNewPlaylist() })
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        for (pair in boxes.chunked(2)) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            for (b in pair) Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).then(if (c.minimal) Modifier else Modifier.raised(c, RoundedCornerShape(18.dp)).padding(6.dp)), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        boxes.chunked(2).forEachIndexed { r, pair -> Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            pair.forEachIndexed { i, b -> Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).then(if (c.minimal) Modifier else Modifier.raised(c, RoundedCornerShape(18.dp), tone = r * 2 + i).padding(6.dp)), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                 b.face()
                 Column(Modifier.weight(1f)) {
                     Words(b.name, 13.sp, weight = FontWeight.Bold)
                     Words(b.sub, 11.5.sp, color = c.soft)
                 }
-            }
+            } }
             if (pair.size == 1) Spacer(Modifier.weight(1f))
-        }
+        } }
     }
 }
 

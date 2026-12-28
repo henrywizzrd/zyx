@@ -64,10 +64,10 @@ fun openStreak(why: String = "look", ring: String? = null) = Popup.card { close 
     val today = LocalDate.now()
     val days = if (ring != null) Streak.RINGS.first { it.first == ring }.second else s.now
     val set = Library.days.toSet() + Kept.frozen
-    Column(Modifier.widthIn(max = 400.dp).padding(horizontal = 6.dp).fillMaxWidth().background(c.sheet, RoundedCornerShape(40.dp)).verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 6.dp)) {
+    Column(Modifier.widthIn(max = 400.dp).padding(horizontal = 6.dp).fillMaxWidth().background(c.sheet, RoundedCornerShape(if (c.code) 16.dp else if (c.paper) 30.dp else 40.dp)).then(if (c.code) Modifier.border(1.dp, Color(0xFF23907F), RoundedCornerShape(16.dp)) else Modifier).verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 6.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
             val big = if (days > 99) 60f else 84f
-            BasicText("$days", style = TextStyle(color = c.text, fontSize = big.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = (-4).sp, lineHeight = (big * 0.92f).sp, lineHeightStyle = LineHeightStyle(LineHeightStyle.Alignment.Center, LineHeightStyle.Trim.None)))
+            BasicText("$days", style = TextStyle(color = if (c.paper) c.accent else c.text, fontSize = big.sp, fontFamily = if (c.paper) ROUND else null, fontWeight = if (c.paper) FontWeight.Normal else FontWeight.ExtraBold, letterSpacing = (-4).sp, lineHeight = (big * 0.92f).sp, lineHeightStyle = LineHeightStyle(LineHeightStyle.Alignment.Center, LineHeightStyle.Trim.None)))
             Column(Modifier.weight(1f)) {
                 Words(say("ngày liên tiếp", "day streak"), 20.sp, weight = FontWeight.Bold)
                 Words(

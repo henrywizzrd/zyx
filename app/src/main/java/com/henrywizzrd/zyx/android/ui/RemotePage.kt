@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.spring
@@ -72,14 +73,14 @@ fun PlayPair(songs: List<Song>, modifier: Modifier = Modifier) = Row(modifier, A
     val c = LocalColors.current
     val on = songs.isNotEmpty()
     Row(
-        Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs, 0) }.background(c.accent, CircleShape),
+        Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs, 0) }.background(c.accent, c.pill()),
         Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
     ) {
         PlayPauseIcon(false, 17.dp, c.onAccent)
         Words(say("Phát", "Play"), 16.sp, color = c.onAccent, weight = FontWeight.SemiBold)
     }
     Row(
-        Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs.shuffled(), 0) }.border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape),
+        Modifier.weight(1f).height(48.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs.shuffled(), 0) }.outlined(c),
         Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
     ) {
         Icon(Glyphs.shuffle, 20.dp, c.text)
@@ -122,12 +123,14 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
 
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val side = (maxWidth * 0.56f).coerceAtMost(240.dp)
-        Glow(thumb, top() + 64.dp + side + 120.dp, list)
-        LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch), list, PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace())) {
+        val dy = with(LocalDensity.current) { listDy().toPx() }
+        if (c.paper) PageScene("list", { list.gone() }, dy, { Pages.stack.lastOrNull() == place }) { HungCover { Cover(thumb, it, 0.dp) } }
+        else if (!c.code) Glow(thumb, top() + 64.dp + side + 120.dp, list)
+        LazyColumn(Modifier.fillMaxSize().nestedScroll(DockState.watch).windowBehind(c.code, list, 0), list, PaddingValues(PAGE_SIDE, 0.dp, PAGE_SIDE, dockSpace())) {
             item("head", "head") {
-                Column(Modifier.fillMaxWidth().padding(top = top() + 64.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Box(Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { Cover(thumb, side, 14.dp) }
-                    Words(title, 26.sp, Modifier.padding(top = 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
+                Column(Modifier.fillMaxWidth().padding(top = listTop()), horizontalAlignment = Alignment.CenterHorizontally) {
+                    if (!c.paper) Box(if (c.code) Modifier.padding(top = 16.dp) else Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { Cover(thumb, if (c.code) side * 0.8f else side, 14.dp) }
+                    Words(title, 26.sp, Modifier.padding(top = if (c.paper) 0.dp else 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
                     val by = got?.owner
                     if (by != null) Words(by, 15.sp, Modifier.padding(top = 6.dp).then(got?.ownerId?.takeIf { it.startsWith("UC") }?.let { id -> Modifier.tap(null) { Pages.open(Place("artist", id).named(by, null)) } } ?: Modifier), weight = FontWeight.Medium)
                     got?.sub?.takeIf { it.isNotEmpty() }?.let { Words(it, 14.sp, Modifier.padding(top = 6.dp, start = 12.dp, end = 12.dp), color = c.soft, lines = 3, align = TextAlign.Center) }
@@ -157,10 +160,7 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
                 else -> waiting()
             }
         }
-        ClockShade { list.far() }
-        Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.spacedBy(8.dp)) {
-            TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
-            Spacer(Modifier.weight(1f))
+        val more: @Composable RowScope.() -> Unit = {
             if (!charts) {
                 if (place.kind != "shared") {
                     val kept = Library.isSaved(place.kind, place.id)
@@ -170,6 +170,15 @@ fun RemotePage(place: Place, onBack: () -> Unit) {
                     }
                 }
                 TopButton(Glyphs.dots, say("Thêm", "More")) { if (got != null) openRemoteMenu(place, title, got) }
+            }
+        }
+        if (c.code) TopPath(if (place.kind == "album") "album" else "playlist", title, { list.far() }, onBack, more)
+        else {
+            ClockShade { list.far() }
+            Row(Modifier.fillMaxWidth().padding(top = top() + 6.dp, start = PAGE_SIDE, end = PAGE_SIDE), Arrangement.spacedBy(8.dp)) {
+                TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
+                Spacer(Modifier.weight(1f))
+                more()
             }
         }
     }
@@ -252,12 +261,12 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
                 val songs = a?.songs.orEmpty()
                 Row(Modifier.padding(top = 14.dp, bottom = 6.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                     val on = songs.isNotEmpty()
-                    Row(Modifier.weight(1f).height(46.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs, 0) }.background(c.accent, CircleShape), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
+                    Row(Modifier.weight(1f).height(46.dp).graphicsLayer { alpha = if (on) 1f else 0.4f }.tap(null, 0.96f, on) { Now.play(songs, 0) }.background(c.accent, c.pill()), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
                         PlayPauseIcon(false, 16.dp, c.onAccent)
                         Words(say("Phát", "Play"), 15.5.sp, color = c.onAccent, weight = FontWeight.SemiBold)
                     }
                     val follows = Library.isSaved("artist", place.id)
-                    Row(Modifier.weight(1.2f).height(46.dp).tap(null, 0.96f) { Library.keep(Saved("artist", place.id, name, "", thumb), !follows) }.then(if (follows) Modifier.background(c.chosen, CircleShape) else Modifier.border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape)), Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
+                    Row(Modifier.weight(1.2f).height(46.dp).tap(null, 0.96f) { Library.keep(Saved("artist", place.id, name, "", thumb), !follows) }.then(if (follows) Modifier.background(c.chosen, c.pill()) else Modifier.outlined(c)), Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
                         if (follows) Icon(Glyphs.tick, 16.dp, c.accent)
                         Words(if (follows) say("Đang theo dõi", "Following") else say("Theo dõi", "Follow"), 15.5.sp, weight = FontWeight.SemiBold)
                     }
@@ -273,7 +282,7 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
                         Words(best.title, 15.5.sp, weight = FontWeight.Bold)
                         Words(say("${mine!!.songPlays} lần", "${mine!!.songPlays} times"), 12.5.sp, color = c.soft)
                     }
-                    Box(Modifier.padding(end = 4.dp).size(36.dp).background(c.accent, CircleShape), Alignment.Center) { PlayPauseIcon(false, 14.dp, c.onAccent) }
+                    Box(Modifier.padding(end = 4.dp).size(36.dp).background(c.accent, c.pill()), Alignment.Center) { PlayPauseIcon(false, 14.dp, c.onAccent) }
                 }
             }
             when {
@@ -326,7 +335,7 @@ fun GenrePage(place: Place, onBack: () -> Unit) {
                                 }
                                 starting = false
                             }
-                        }.background(c.accent, CircleShape), Alignment.Center) { Icon(Glyphs.shuffle, 26.dp, c.onAccent) }
+                        }.background(c.accent, c.pill()), Alignment.Center) { Icon(Glyphs.shuffle, 26.dp, c.onAccent) }
                     }
                 }
             }

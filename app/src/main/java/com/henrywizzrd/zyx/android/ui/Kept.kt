@@ -17,7 +17,7 @@ object Kept {
     var searched by mutableStateOf<List<String>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
 
-    /** The player's look: "frame", "classic" or "minimal". */
+    /** The player's look: "frame", "classic", "minimal", "paper" or "code". */
     var look by mutableStateOf("frame"); private set
 
     /** Library: how it is laid out ("covers2", "covers3", "columns", "list"), by name or in the listener's own order. */
@@ -67,6 +67,7 @@ object Kept {
 
     fun open(context: Context) {
         store = context.getSharedPreferences("kept", Context.MODE_PRIVATE)
+        Pics.open(context)
         picked = store.getString("country", null).orEmpty()
         autoplay = store.getBoolean("autoplay", true)
         look = store.getString("look", null) ?: "frame"
@@ -76,7 +77,7 @@ object Kept {
         seen = words(store.getString("seen", null)).toSet()
         wear = Wear(
             store.getString("style", null)?.takeIf { it in Wear.STYLES } ?: "haze", store.getString("shade", null).orEmpty(),
-            store.getBoolean("minimalDark", false), store.getBoolean("dotDark", false), store.getBoolean("materialDark", false), store.getString("accent", null) ?: "green", store.getString("seed", null) ?: "green",
+            store.getBoolean("minimalDark", false), store.getBoolean("dotDark", false), store.getBoolean("materialDark", false), store.getString("accent", null) ?: "green", store.getString("seed", null) ?: "green", store.getString("scene", null) ?: "sea",
         )
         frozen = words(store.getString("frozen", null))
         worn = store.getString("worn", null)
@@ -129,17 +130,19 @@ object Kept {
         store.edit().putString("streakShown", what).apply()
     }
 
-    /** Minimal comes with the Minimal player, and gives back the one used before it. */
+    /** Minimal, Paper and Code come with their own player, and give back the one used before them. */
     fun put(on: Wear) {
         val was = wear.style
         wear = on
         store.edit().putString("style", on.style).putString("shade", on.shade).putBoolean("minimalDark", on.minimalDark).putBoolean("dotDark", on.dotDark).putBoolean("materialDark", on.materialDark)
-            .putString("accent", on.accent).putString("seed", on.seed).apply()
-        if (was != "minimal" && on.style == "minimal") {
-            store.edit().putString("before", look).apply()
-            chooseLook("minimal")
-        } else if (was == "minimal" && on.style != "minimal" && look == "minimal") chooseLook(store.getString("before", null)?.takeIf { it != "minimal" } ?: "frame")
-        AppLog.add("ui", "style ${on.style}, ${on.shade.ifEmpty { "as the phone" }}, ${on.accent}, ${on.seed} · ui/Kept.kt put()")
+            .putString("accent", on.accent).putString("seed", on.seed).putString("scene", on.scene).apply()
+        if (was != on.style) {
+            if (was !in Wear.OWN) store.edit().putString("before", look).apply()
+            if (on.style in Wear.OWN) chooseLook(on.style)
+            else if (look == was) chooseLook(store.getString("before", null)?.takeIf { it !in Wear.OWN } ?: "frame")
+            if (was == "paper") Pics.drop()
+        }
+        AppLog.add("ui", "style ${on.style}, ${on.shade.ifEmpty { "as the phone" }}, ${on.accent}, ${on.seed}, ${on.scene} · ui/Kept.kt put()")
     }
 
     fun arrangeHome(order: List<String>, off: Set<String>) {

@@ -1,5 +1,7 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.draw.shadow
 import com.henrywizzrd.zyx.android.link.Account
 import coil3.request.ImageRequest
 import coil3.compose.AsyncImage
@@ -90,6 +92,11 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
     if (kind == "artist") return Cover(thumb, size, size / 2)
     if (thumb != null && (kind == "local" || kind == "playlist" || kind == "album")) return Cover(thumb, size, round)
     val c = LocalColors.current
+    // Paper: Liked Songs is a pink paper with a red heart
+    if (c.paper && kind == "liked") return Box(Modifier.size(size).background(Color(0xFFEBCDC2), RoundedCornerShape(round)), Alignment.Center) {
+        Icon(Glyphs.heartFull, size * 0.7f, Color(0xFFCF8E81))
+        Icon(Glyphs.heartFull, size * 0.38f, Color(0xFFA24F4F))
+    }
     val (back, sign) = when (kind) {
         "liked" -> LIKED to Glyphs.heartFull
         "downloads" -> ONPHONE to Glyphs.arrow
@@ -105,7 +112,7 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
 fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Modifier = Modifier, back: Color = LocalColors.current.card, end: @Composable () -> Unit = {}) {
     val c = LocalColors.current
     val focus = LocalFocusManager.current
-    Row(modifier.height(40.dp).background(back, CircleShape).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+    Row(modifier.height(if (c.paper) 46.dp else 40.dp).then(if (c.paper) Modifier.pressed(c, CircleShape, Color(0x33000000)) else if (c.code) Modifier.pressed(c, RoundedCornerShape(12.dp)) else Modifier.background(back, CircleShape)).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
         Icon(Glyphs.find, 17.dp, c.soft)
         BasicTextField(
             text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent),
@@ -151,7 +158,7 @@ fun LibraryPage() {
     }
     var shown by remember(real) { mutableStateOf(real) }
     val movable = find.isBlank() && !Kept.byName && !only
-    val order = rememberReorder(gridState, { it != NEW && it != "head" && it != "none" }, { key, over ->
+    val order = rememberReorder(gridState, { it != NEW && it != "head" && it != "none" && it != "bar" }, { key, over ->
         shown = shown.toMutableList().apply {
             val at = indexOfFirst { it.key == key }
             val to = indexOfFirst { it.key == over }
@@ -159,32 +166,45 @@ fun LibraryPage() {
         }
     }) { shown.map { it.key }.let { now -> Kept.reorder(now + Kept.order.filter { it !in now }) } }
 
-    val top = tabTop()
+    val top = tabTop(200f)
     val layout = Kept.layout
     val many = when (layout) { "list" -> 1; "covers3" -> 3; else -> 2 }
     val gap = when (layout) { "list" -> 0.dp; "columns" -> 8.dp; else -> 14.dp }
+    if (c.paper) PageScene("lib", { gridState.gone() }, with(LocalDensity.current) { rowDy().toPx() }, { Pages.stack.isEmpty() })
+    val ways = {
+        val phone = Library.downloaded.mapTo(HashSet()) { it.id }
+        val place = Kept.order.withIndex().associate { (i, k) -> k to i }
+        openView(all.filter { kind == "all" || kind == kindOf(it) }.sortedBy { place[it.key] ?: -1 }) { onPhone(it, phone, filled) }
+    }
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val w = (maxWidth - 32.dp - gap * (many - 1)) / many
         LazyVerticalGrid(
-            GridCells.Fixed(many), Modifier.fillMaxSize().nestedScroll(DockState.watch), gridState, PaddingValues(16.dp, top, 16.dp, dockSpace()),
+            GridCells.Fixed(many), Modifier.fillMaxSize().nestedScroll(DockState.watch).windowBehind(c.code, gridState, 1), gridState, PaddingValues(16.dp, top, 16.dp, dockSpace()),
             horizontalArrangement = Arrangement.spacedBy(gap), verticalArrangement = Arrangement.spacedBy(if (layout == "list") 4.dp else gap),
         ) {
             item("head", { GridItemSpan(maxLineSpan) }, "head") {
                 Column {
-                    Profile()
+                    if (c.paper) PaperProfile() else if (c.code) CodeProfile(produceState(0f, Library.recent) { value = Library.hoursThisMonth() }.value) else Profile()
                     if (!Net.online) Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 8.dp), color = c.soft, lines = 2)
-                    Row(Modifier.padding(top = 14.dp, bottom = if (layout == "list") 6.dp else 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+                    if (c.code) Row(Modifier.padding(top = 8.dp, bottom = 6.dp), Arrangement.spacedBy(6.dp)) {
+                        PathBar(kindName(kind), find, { find = it }, Modifier.weight(1f))
+                        for ((k, sign, name) in KINDS()) Square(sign, name, kind == k) { kind = if (kind == k) "all" else k }
+                    } else Row(Modifier.padding(top = 14.dp, bottom = if (layout == "list") 6.dp else 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         FindField(find, nameOf(Tab.Search), { find = it }, Modifier.weight(1f)) {
-                            Box(Modifier.size(32.dp).tap(say("Kiểu xem", "Library view")) {
-                                val phone = Library.downloaded.mapTo(HashSet()) { it.id }
-                                val place = Kept.order.withIndex().associate { (i, k) -> k to i }
-                                openView(all.filter { kind == "all" || kind == kindOf(it) }.sortedBy { place[it.key] ?: -1 }) { onPhone(it, phone, filled) }
-                            }, Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
+                            Box(Modifier.size(32.dp).tap(say("Kiểu xem", "Library view"), onClick = ways), Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
                         }
-                        for ((k, sign, name) in listOf(Triple("playlist", Glyphs.playlists, "Playlist"), Triple("album", Glyphs.albums, "Album"), Triple("artist", Glyphs.artists, say("Nghệ sĩ", "Artists")))) {
+                        for ((k, sign, name) in KINDS()) {
                             val on = kind == k
-                            Box(Modifier.size(40.dp).semantics { selected = on }.tap(name) { kind = if (on) "all" else k }.then(if (c.minimal) Modifier.background(if (on) c.tonal else Color.Transparent, RoundedCornerShape(13.dp)) else if (on) Modifier.background(c.accent, CircleShape) else Modifier.raised(c, CircleShape)), Alignment.Center) { Icon(sign, 21.dp, if (on && !c.minimal) c.onAccent else c.text) }
+                            Box(Modifier.size(if (c.paper) 46.dp else 40.dp).semantics { selected = on }.tap(name) { kind = if (on) "all" else k }.then(if (c.paper) Modifier.floating(c, RoundedCornerShape(17.dp), if (on) c.accent else c.float) else if (c.minimal) Modifier.background(if (on) c.tonal else Color.Transparent, RoundedCornerShape(13.dp)) else if (on) Modifier.background(c.accent, CircleShape) else Modifier.raised(c, CircleShape)), Alignment.Center) { Icon(sign, 21.dp, if (on && !c.minimal) c.onAccent else c.text) }
                         }
+                    }
+                }
+            }
+            if (c.code) item("bar", { GridItemSpan(maxLineSpan) }, "bar") {
+                Column(Modifier.wide(8.dp)) {
+                    WinBar(kindName(kind), when (kind) { "album" -> Glyphs.albums; "artist" -> Glyphs.artists; else -> Glyphs.playlists }) {
+                        Words(say("${shown.size} mục", "${shown.size} items"), 13.sp, color = c.soft)
+                        Box(Modifier.size(30.dp).tap(say("Kiểu xem", "Library view"), onClick = ways), Alignment.Center) { Icon(Glyphs.filter, 20.dp, if (Kept.byName || Kept.onlyDownloaded) c.accent else c.text) }
                     }
                 }
             }
@@ -201,9 +221,40 @@ fun LibraryPage() {
             }
         }
         val looks = Account.looks
-        TabTop(looks?.let { "${it.name} #${it.tag}" } ?: Account.me?.username ?: nameOf(Tab.Library), { if (gridState.firstVisibleItemIndex > 0) 100_000 else gridState.firstVisibleItemScrollOffset })
+        TabTop(if (c.code) looks?.let { "${it.name}@zyx" } ?: nameOf(Tab.Library) else looks?.let { "${it.name} #${it.tag}" } ?: Account.me?.username ?: nameOf(Tab.Library), { if (gridState.firstVisibleItemIndex > 0) 100_000 else gridState.firstVisibleItemScrollOffset }, pic = !(c.paper && c.scene == "sea"))
     }
 }
+
+private fun KINDS() = listOf(Triple("playlist", Glyphs.playlists, "Playlist"), Triple("album", Glyphs.albums, "Album"), Triple("artist", Glyphs.artists, say("Nghệ sĩ", "Artists")))
+private fun kindName(k: String) = KINDS().firstOrNull { it.first == k }?.third ?: nameOf(Tab.Library)
+
+/** Paper: the profile stands where the picture meets the first sheet, without a cover photo. */
+@Composable
+private fun PaperProfile() {
+    val c = LocalColors.current
+    val ink = c.ink ?: return
+    val s = paperScale()
+    val hours by produceState(0f, Library.recent) { value = Library.hoursThisMonth() }
+    LaunchedEffect(Account.me, Net.online) { if (Net.online) Account.readFollows() }
+    Row(Modifier.fillMaxWidth().height((90 * s).dp)) {
+        Box(Modifier.size((86 * s).dp).tap(say("Tài khoản", "Account"), 0.95f) { Drawer.up = true }.shadow(9.dp, CircleShape).background(ink.card, CircleShape).padding((if (Kept.worn == null) 4 * s else 0f).dp), Alignment.Center) { Avatar(((if (Kept.worn == null) 78 else 86) * s).dp, Kept.worn) }
+        Row(Modifier.weight(1f).padding(start = 14.dp, top = (44 * s).dp), Arrangement.SpaceBetween) {
+            Column {
+                Words(say("${neat(hours)} giờ", "${neat(hours)} hours"), 16.sp, weight = FontWeight.Bold)
+                Words(say("tháng này", "this month"), 14.sp)
+            }
+            Column(horizontalAlignment = Alignment.End) {
+                for ((n, name) in listOf(Account.follows?.first to say("người theo dõi", "followers"), Account.follows?.second to say("đang theo dõi", "following"))) Row(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Words(n?.toString() ?: "–", 16.sp, weight = FontWeight.Bold)
+                    Words(name, 14.sp)
+                }
+            }
+        }
+    }
+}
+
+/** How far the grid has been scrolled as long as its first item is there; very far after that. */
+fun LazyGridState.gone(): Float = layoutInfo.visibleItemsInfo.firstOrNull()?.let { if (it.index == 0) -it.offset.y.toFloat() else 100_000f } ?: 0f
 
 /** The listener's own cover and picture on top of Library, the hours of this month and who follows whom. */
 @Composable
@@ -246,7 +297,7 @@ private fun Shelf(s: Shelved, layout: String, w: Dp, modifier: Modifier) {
                 Words(s.sub, 13.sp, color = c.soft)
             }
         }
-        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).raised(c, RoundedCornerShape(18.dp)).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).raised(c, RoundedCornerShape(if (c.code) 13.dp else 18.dp), if (c.code) Mint.block else c.card, s.key.hashCode()).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
             Face(s, 50.dp, 12.dp)
             Column(Modifier.weight(1f)) {
                 Words(s.title, 13.sp, weight = FontWeight.Bold)

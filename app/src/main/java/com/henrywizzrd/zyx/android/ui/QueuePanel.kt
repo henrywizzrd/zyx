@@ -1,5 +1,15 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.foundation.border
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.TextOverflow
+import kotlin.math.min
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
@@ -73,12 +83,18 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
     var there by remember { mutableStateOf(false) } // built on first use, taken down when it has slid away
     if (open) there = true
     if (!there) return
-    val c = LocalColors.current.night()
+    val worn = LocalColors.current
+    val c = worn.night()
+    // Paper: every song lies on a sheet of its own, deeper and darker downwards
+    val ink = if (worn.paper || Kept.look == "paper") inkOf(Kept.wear.scene) else null
     CompositionLocalProvider(LocalColors provides c) {
         BoxWithConstraints(Modifier.fillMaxSize()) {
             val d = LocalDensity.current
             val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 8.dp
-            val tall = maxHeight - top - 8.dp
+            val tall = maxHeight - top - if (ink == null) 8.dp else 0.dp
+            val whole = maxWidth.value
+            val first = remember(whole) { Wave(5, whole) }
+            val hem = remember(whole) { Wave(2, whole, true) }
             val gone = with(d) { (tall + 40.dp).toPx() }
             val half = with(d) { (tall * 0.42f).toPx() }
             val y = remember { Animatable(gone) } // 0 = full, half, gone
@@ -128,9 +144,13 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
             }
             Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.35f * (1f - y.value / gone).coerceIn(0f, 1f) }.background(Color.Black).pointerInput(Unit) { detectTapGestures { shut() } })
             Column(
-                Modifier.align(Alignment.BottomCenter).padding(horizontal = 8.dp).padding(bottom = 8.dp).fillMaxWidth().height(tall)
+                (if (ink == null) Modifier.align(Alignment.BottomCenter).padding(horizontal = 8.dp).padding(bottom = 8.dp) else Modifier.align(Alignment.BottomCenter)).fillMaxWidth().height(tall)
                     .graphicsLayer { translationY = y.value }
-                    .clip(RoundedCornerShape(32.dp)).background(Color(0xFF1B1C20)).nestedScroll(share)
+                    .then(
+                        if (ink != null) Modifier.drawBehind { with(first) { sheet(ink.deep[0], size.height / density) } }
+                        else if (c.code) Modifier.clip(RoundedCornerShape(22.dp)).background(Mint.win).border(1.dp, Color(0xFF23907F), RoundedCornerShape(22.dp))
+                        else Modifier.clip(RoundedCornerShape(32.dp)).background(Color(0xFF1B1C20))
+                    ).nestedScroll(share)
             ) {
                 var history by remember { mutableStateOf(false) }
                 Column(Modifier.fillMaxWidth().pointerInput(Unit) {
@@ -144,21 +164,26 @@ fun QueuePanel(open: Boolean, onClose: () -> Unit) {
                         scope.launch { y.snapTo((y.value + dy).coerceIn(0f, gone)) }
                     }
                 }.padding(horizontal = 16.dp).padding(bottom = 8.dp)) {
-                    Spacer(Modifier.padding(top = 8.dp, bottom = 10.dp).size(44.dp, 5.dp).background(Color(0x4DFFFFFF), CircleShape).align(Alignment.CenterHorizontally))
+                    Spacer(Modifier.padding(top = if (ink != null) 24.dp else 8.dp, bottom = 10.dp).size(44.dp, 5.dp).background(ink?.deepInk?.copy(alpha = 0.4f) ?: Color(0x4DFFFFFF), CircleShape).align(Alignment.CenterHorizontally))
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Words(say("Hàng đợi", "Queue"), 26.sp, Modifier.weight(1f), weight = FontWeight.ExtraBold)
+                        if (c.code) Path(say("Hàng đợi", "Queue"), 16f, Modifier.weight(1f)) else Words(say("Hàng đợi", "Queue"), 26.sp, Modifier.weight(1f), color = ink?.deepInk ?: c.text, weight = FontWeight.ExtraBold)
                         val auto = say("Tự phát", "Autoplay")
-                        Words(auto, 14.sp, Modifier.padding(end = 10.dp), color = c.soft, weight = FontWeight.Bold)
+                        Words(auto, 14.sp, Modifier.padding(end = 10.dp), color = ink?.deepInk ?: c.soft, weight = FontWeight.Bold)
                         Switch(auto, Kept.autoplay) { Kept.switchAutoplay(it) }
                     }
-                    Row(Modifier.padding(top = 12.dp).fillMaxWidth().background(Color(0x47000000), RoundedCornerShape(20.dp)).padding(3.dp)) {
+                    Row(Modifier.padding(top = 12.dp).fillMaxWidth().then(if (c.code) Modifier.pressed(c, RoundedCornerShape(13.dp)) else Modifier.background(Color(if (ink != null) 0x24000000 else 0x47000000), RoundedCornerShape(20.dp))).padding(3.dp)) {
                         for ((id, name) in listOf(false to say("Tiếp theo", "Next up"), true to say("Lịch sử", "History"))) Box(
-                            Modifier.weight(1f).height(34.dp).tap(null, 0.98f) { history = id }.background(if (history == id) Color(0x38FFFFFF) else Color.Transparent, CircleShape),
+                            Modifier.weight(1f).height(34.dp).tap(null, 0.98f) { history = id }.background(if (history != id) Color.Transparent else if (ink != null) ink.sung else if (c.code) c.accent else Color(0x38FFFFFF), c.pill(10.dp)),
                             Alignment.Center,
-                        ) { Words(name, 13.sp, color = if (history == id) c.text else c.soft, weight = FontWeight.Bold) }
+                        ) { Words(name, 13.sp, color = if (ink != null) (if (history == id) ink.past else ink.deepInk) else if (history == id) (if (c.code) c.onAccent else c.text) else c.soft, weight = FontWeight.Bold) }
                     }
                 }
-                if (history) Heard() else Coming()
+                if (ink == null) { if (history) Heard() else Coming() }
+                else Box(Modifier.weight(1f).fillMaxWidth().clipToBounds()) {
+                    if (history) Heard(ink) else Coming(ink)
+                    // songs scrolled up go under the header's own sheet, whose lower edge is a wave too
+                    Spacer(Modifier.fillMaxWidth().height(34.dp).drawBehind { with(hem) { edge(ink.deep[0]) } })
+                }
             }
         }
     }
@@ -182,13 +207,42 @@ private fun Playing(song: Song) {
     }
 }
 
+private val STEP = 72.dp
+
+private fun paperOf(ink: Ink) = Wear("paper", scene = ink.scene).colors(true)
+
+/** A sheet with a waved upper edge under a row; the next row's lies over its foot. */
+private fun Modifier.lying(n: Int, color: Color, tall: Dp) = drawWithCache {
+    val wave = Wave(n, size.width / density)
+    onDrawBehind { with(wave) { sheet(color, tall.value + 40) } }
+}
+
+/** The song that plays on a sheet of its own, with the boat or the bird beside it. */
+@Composable
+private fun Lying(song: Song, ink: Ink) {
+    val t = rememberPaperClock(true)
+    val there by rememberPics(MARKS)
+    Row(
+        Modifier.fillMaxWidth().height(112.dp).lying(5, ink.deep[1], 112.dp).drawBehind { if (there) translate(size.width - 104.dp.toPx(), 48.dp.toPx()) { mark(ink.scene, 78.dp.toPx(), t.floatValue) } }.padding(start = 20.dp, end = 110.dp, top = 22.dp),
+        Arrangement.spacedBy(14.dp), Alignment.CenterVertically,
+    ) {
+        Cover(song.thumb, 72.dp, 6.dp, Modifier.border(4.dp, ink.rim, RoundedCornerShape(6.dp)))
+        Column(Modifier.weight(1f)) {
+            Words(say("Đang phát", "Now playing"), 12.sp, color = ink.unsung, weight = FontWeight.Bold)
+            BasicText(song.title, style = TextStyle(ink.sung, 21.sp, fontFamily = ROUND, lineHeight = 28.sp), maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Words(song.artist, 13.sp, color = ink.light)
+        }
+    }
+}
+
 private class Slot(val key: String, val song: Song, val at: Int)
 
 @Composable
-private fun Coming() {
+private fun Coming(ink: Ink? = null) {
     val c = LocalColors.current
+    val tall = if (ink != null) STEP else ROW
     val touch = LocalHapticFeedback.current
-    val step = with(LocalDensity.current) { ROW.toPx() }
+    val step = with(LocalDensity.current) { tall.toPx() }
     val queue = Now.queue
     val from = Now.index + 1
     // the same song can stand in the queue twice: its key also says which one it is
@@ -201,16 +255,17 @@ private fun Coming() {
     var held by remember { mutableStateOf<String?>(null) }
     var pull by remember { mutableFloatStateOf(0f) }
     val list = rememberLazyListState()
-    LazyColumn(Modifier.fillMaxSize(), list, bottomRoom()) {
-        Now.song?.let { item("now") { Playing(it) } }
+    LazyColumn(Modifier.fillMaxSize().then(if (ink != null) Modifier.background(ink.deep[min(6, shown.size + 1)]) else Modifier), list, if (ink != null) PaddingValues(bottom = 90.dp) else bottomRoom()) {
+        Now.song?.let { item("now") { if (ink != null) Lying(it, ink) else Playing(it) } }
         if (shown.isEmpty()) item("none") { Note(if (Kept.autoplay) say("Hết hàng đợi. Bài liên quan sẽ được thêm tự động.", "End of queue. Related songs will be added automatically.") else say("Hết hàng đợi.", "End of queue.")) }
-        if (shown.isNotEmpty()) item("head") { Words(say("Tiếp theo", "Next up"), 12.sp, Modifier.fillMaxWidth().background(TILE, RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp)).padding(start = 18.dp, top = 12.dp, bottom = 4.dp), color = c.soft, weight = FontWeight.SemiBold) }
+        if (shown.isNotEmpty() && ink == null) item("head") { Words(say("Tiếp theo", "Next up"), 12.sp, Modifier.fillMaxWidth().background(TILE, RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp)).padding(start = 18.dp, top = 12.dp, bottom = 4.dp), color = c.soft, weight = FontWeight.SemiBold) }
         itemsIndexed(shown, key = { _, s -> s.key }, contentType = { _, _ -> "song" }) { i, slot ->
             val up = held == slot.key
             // one tile behind all the songs: the last one rounds its foot
             val foot = if (i == shown.lastIndex) 26.dp else 0.dp
+            val lies = remember(i, ink != null) { if (ink != null) i * 3 + 8 else -1 }
             Row(
-                Modifier.fillMaxWidth().height(ROW).zIndex(if (up) 1f else 0f)
+                Modifier.fillMaxWidth().height(tall).zIndex(if (up) 1f else 0f)
                     .then(if (up) Modifier else Modifier.animateItem(fadeInSpec = null, fadeOutSpec = null))
                     .graphicsLayer {
                         if (held == slot.key) {
@@ -219,7 +274,10 @@ private fun Coming() {
                             scaleY = 1.02f
                         }
                     }
-                    .background(if (up) Color(0xFF2E3038) else TILE, if (up) RoundedCornerShape(14.dp) else RoundedCornerShape(bottomStart = foot, bottomEnd = foot))
+                    .then(
+                        if (ink != null) (if (up) Modifier.padding(horizontal = 12.dp).raised(paperOf(ink), RoundedCornerShape(16.dp)) else Modifier.lying(lies, ink.deep[min(6, i + 2)], tall))
+                        else Modifier.background(if (up) (if (c.code) Mint.block else Color(0xFF2E3038)) else TILE, if (up) RoundedCornerShape(14.dp) else RoundedCornerShape(bottomStart = foot, bottomEnd = foot))
+                    )
                     .tap(null, 0.98f) { Now.jump(slot.at) }
                     // inside the tap: a song lifted and put back does not start to play
                     .pointerInput(slot.key) {
@@ -245,10 +303,10 @@ private fun Coming() {
                             }
                         }
                     }
-                    .padding(start = 10.dp, end = 8.dp),
+                    .then(if (ink != null) Modifier.padding(start = 20.dp, end = 20.dp, top = if (up) 0.dp else 22.dp) else Modifier.padding(start = 10.dp, end = 8.dp)),
                 Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
             ) {
-                Cover(slot.song.thumb, 46.dp, 12.dp)
+                if (ink != null) Cover(slot.song.thumb, 48.dp, 6.dp, Modifier.border(3.dp, ink.rim, RoundedCornerShape(6.dp))) else Cover(slot.song.thumb, 46.dp, 12.dp)
                 Column(Modifier.weight(1f)) {
                     Words(slot.song.title, 14.5.sp, weight = FontWeight.Bold)
                     Words(slot.song.artist, 12.sp, color = c.soft)
@@ -261,10 +319,10 @@ private fun Coming() {
 }
 
 @Composable
-private fun Heard() {
+private fun Heard(ink: Ink? = null) {
     val c = LocalColors.current
     val list = Library.history
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = bottomRoom()) {
+    LazyColumn(Modifier.fillMaxSize().then(if (ink != null) Modifier.background(ink.deep[1]).padding(horizontal = 12.dp) else Modifier), contentPadding = if (ink != null) PaddingValues(top = 34.dp, bottom = 90.dp) else bottomRoom()) {
         if (list.isEmpty()) item("none") { Note(say("Chưa nghe bài nào", "Nothing played yet")) }
         itemsIndexed(list, key = { _, h -> h.at }) { i, h ->
             val day = dayOf(h.at)

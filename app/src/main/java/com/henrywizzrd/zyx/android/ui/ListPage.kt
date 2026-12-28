@@ -1,5 +1,7 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Dp
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
@@ -137,8 +139,10 @@ fun ListPage(place: Place, onBack: () -> Unit) {
 
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val side = (maxWidth * 0.56f).coerceAtMost(240.dp)
+        val dy = with(LocalDensity.current) { listDy().toPx() }
+        if (c.paper) PageScene("list", { grid.gone() }, dy, { Pages.stack.lastOrNull() == place }) { HungCover { ListCover(thumb, place.kind, it, 0.dp) } }
         // the cover's own colours, faint behind it, moving away with the page
-        Box(Modifier.fillMaxWidth().height(top + 64.dp + side + 120.dp).graphicsLayer {
+        else if (!c.code) Box(Modifier.fillMaxWidth().height(top + 64.dp + side + 120.dp).graphicsLayer {
             translationY = if (grid.firstVisibleItemIndex > 0) -size.height else -grid.firstVisibleItemScrollOffset.toFloat()
         }) {
             val soft = glow
@@ -146,11 +150,11 @@ fun ListPage(place: Place, onBack: () -> Unit) {
             else if (!local) Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = 0.4f }.background(when (place.kind) { "liked" -> LocalColors.current.mono(LIKED); "history" -> HEARD; else -> ONPHONE }))
             Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to c.page.copy(alpha = 0f), 0.45f to c.page.copy(alpha = 0.25f), 1f to c.page)))
         }
-        LazyVerticalGrid(GridCells.Fixed(1), Modifier.fillMaxSize().nestedScroll(DockState.watch), grid, PaddingValues(16.dp, 0.dp, 16.dp, dockSpace())) {
+        LazyVerticalGrid(GridCells.Fixed(1), Modifier.fillMaxSize().nestedScroll(DockState.watch).windowBehind(c.code, grid, 0), grid, PaddingValues(16.dp, 0.dp, 16.dp, dockSpace())) {
             item("head", contentType = "head") {
-                Column(Modifier.padding(top = top + 64.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Box(Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { ListCover(thumb, place.kind, side, 14.dp) }
-                    Words(title, 28.sp, Modifier.padding(top = 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
+                Column(Modifier.padding(top = listTop()), horizontalAlignment = Alignment.CenterHorizontally) {
+                    if (!c.paper) Box(if (c.code) Modifier.padding(top = 16.dp) else Modifier.shadow(18.dp, RoundedCornerShape(14.dp)).background(c.sunk)) { ListCover(thumb, place.kind, if (c.code) side * 0.8f else side, 14.dp) }
+                    Words(title, 28.sp, Modifier.padding(top = if (c.paper) 0.dp else 22.dp, start = 8.dp, end = 8.dp), weight = FontWeight.SemiBold, lines = 2, align = TextAlign.Center)
                     list?.description?.let { Words(it, 14.sp, Modifier.padding(top = 8.dp, start = 12.dp, end = 12.dp), color = c.soft, lines = 3, align = TextAlign.Center) }
                     PlayPair(songs, Modifier.padding(top = 20.dp))
                     Row(Modifier.padding(top = 12.dp, bottom = 8.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
@@ -198,11 +202,11 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                     Row(
                         Modifier.fillMaxWidth().tap(null, 0.98f, onHold = hold) { Now.play(songs, shown.indexOf(r)) }.lifts(order, r.key, movable)
                             .background(if (up) c.card else Color.Transparent, RoundedCornerShape(14.dp))
-                            .drawBehind { if (!up) drawRect(c.line, Offset(0f, size.height - 1f), androidx.compose.ui.geometry.Size(size.width, 1f)) }
+                            .drawBehind { if (!up) if (!c.code) drawRect(c.line, Offset(0f, size.height - 1f), androidx.compose.ui.geometry.Size(size.width, 1f)) }
                             .padding(vertical = 11.dp),
                         Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
                     ) {
-                        Cover(song.thumb, 48.dp, 10.dp)
+                        Cover(song.thumb, 48.dp, 10.dp, Modifier.rimmed(c, 10.dp))
                         Column(Modifier.weight(1f)) {
                             Words(song.title, 16.5.sp, color = if (Now.song?.id == song.id) c.mark else c.text, weight = FontWeight.SemiBold)
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -210,6 +214,7 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                                 Words(song.artist, 14.sp, color = c.soft)
                             }
                         }
+                        if (c.code && Now.song?.id == song.id) PlayingBars()
                         val likes = Library.likes(song)
                         Box(Modifier.size(34.dp, 44.dp).tap(if (likes) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (likes) Glyphs.heartFull else Glyphs.heart, 21.dp, if (likes) c.accent else c.soft) }
                         Box(Modifier.size(34.dp, 44.dp).tap(say("Thêm về bài này", "More about this song")) { openSongMenu(song, if (local) ({ Library.remove(place.id, r.entry.position) }) else null) }, Alignment.Center) { Icon(Glyphs.dots, 20.dp, c.soft) }
@@ -221,22 +226,41 @@ fun ListPage(place: Place, onBack: () -> Unit) {
                 Words(songCount(songs.size) + if (time > 0) " • ${lasting(time)}" else "", 14.sp, Modifier.padding(top = 18.dp), color = c.soft)
             }
         }
-        ClockShade { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
-        Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
+        if (c.code) TopPath("playlist", title, { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }, onBack) {
+            if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), if (local) list?.thumb else null, songs, onBack) }
+        } else ClockShade { if (grid.firstVisibleItemIndex > 0) 100_000 else grid.firstVisibleItemScrollOffset }
+        if (!c.code) Row(Modifier.fillMaxWidth().padding(top = top + 6.dp, start = 16.dp, end = 16.dp), Arrangement.SpaceBetween) {
             TopButton(Glyphs.back, say("Quay lại", "Back"), onBack)
             if (place.kind == "liked" || local) TopButton(Glyphs.dots, say("Thêm", "More")) { openListMenu(place, title, list?.description.orEmpty(), if (local) list?.thumb else null, songs, onBack) }
         }
     }
 }
 
+/** How far down the words of a list's page start: under its cover, or under the picture it hangs in. */
 @Composable
-fun TopButton(glyph: Glyph, label: String, onTap: () -> Unit) =
-    Box(Modifier.size(42.dp).tap(label, onClick = onTap).background(Color(0x66141518), CircleShape), Alignment.Center) { Icon(glyph, 22.dp, Color.White) }
+fun listTop(): Dp = if (LocalColors.current.paper) (368 * paperScale()).dp + listDy() else WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 64.dp
+
+@Composable
+fun listDy(): Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 6.dp - (HOME_TOP * paperScale()).dp
+
+/** Paper: a cover in a list has a cream rim. */
+fun Modifier.rimmed(c: Colors, round: Dp): Modifier = c.ink?.let { border(2.5.dp, it.rim, RoundedCornerShape(round)) } ?: this
+
+@Composable
+fun TopButton(glyph: Glyph, label: String, onTap: () -> Unit) {
+    val c = LocalColors.current
+    val ink = c.ink
+    Box(
+        Modifier.size(if (c.code) 44.dp else 42.dp).tap(label, onClick = onTap).then(
+            if (ink != null) Modifier.shadow(5.dp, CircleShape).background(ink.card, CircleShape) else if (c.code) Modifier.window(r = 15.dp) else Modifier.background(Color(0x66141518), CircleShape)
+        ), Alignment.Center,
+    ) { Icon(glyph, 22.dp, ink?.ink ?: Color.White) }
+}
 
 @Composable
 fun Tool(glyph: Glyph, label: String, color: Color, onTap: () -> Unit) {
     val c = LocalColors.current
-    Box(Modifier.size(42.dp).tap(label, onClick = onTap).border(1.dp, c.soft.copy(alpha = 0.4f), CircleShape), Alignment.Center) { Icon(glyph, 20.dp, color) }
+    Box(Modifier.size(42.dp).tap(label, onClick = onTap).outlined(c, 12.dp), Alignment.Center) { Icon(glyph, 20.dp, color) }
 }
 
 /** What can be done with a whole list (ZYX Lab, openMore in src/screens/CollectionScreen.tsx). */

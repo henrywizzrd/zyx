@@ -146,5 +146,8 @@ private fun Slid(place: Place, top: Boolean) {
             throw e
         }
     }
-    Box(Modifier.fillMaxSize().graphicsLayer { translationX = x.value * size.width }.background(c.page)) { Page(place, leave) }
+    Box(Modifier.fillMaxSize().graphicsLayer { translationX = x.value * size.width }.background(c.page)) {
+        if (c.paper || c.code) Ground()
+        Page(place, leave)
+    }
 }

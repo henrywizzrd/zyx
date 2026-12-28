@@ -1,5 +1,11 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -24,6 +30,9 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun LivePage() = Box(Modifier.fillMaxSize()) {
     val c = LocalColors.current
+    if (c.paper) return@Box Hanging()
+    // Code: the sign stands in a window
+    if (c.code) Spacer(Modifier.fillMaxSize().drawBehind { win(Offset(8.dp.toPx(), size.height * 0.26f), Size(size.width - 16.dp.toPx(), size.height * 0.48f), true) })
     Column(Modifier.fillMaxSize().padding(horizontal = 28.dp).padding(top = tabTop(), bottom = dockSpace()), Arrangement.Center, Alignment.CenterHorizontally) {
         Box(Modifier.size(240.dp, 126.dp).drawBehind {
             val u = 1.dp.toPx()
@@ -36,6 +45,22 @@ fun LivePage() = Box(Modifier.fillMaxSize()) {
             say("Phòng nghe chung đang được làm lại. Chúng sẽ quay lại trong một bản cập nhật sau.", "We're rebuilding listening rooms. They'll be back in a later update."),
             15.sp, Modifier.padding(top = 8.dp), color = c.soft, align = TextAlign.Center, lines = 4,
         )
+    }
+    TabTop(nameOf(Tab.Live), { 0 }, { AvatarButton() })
+}
+
+/** Paper: the sign hangs in the picture, over the sea or before the waterfall. */
+@Composable
+private fun BoxScope.Hanging() {
+    val c = LocalColors.current
+    val s = paperScale()
+    PageScene("live", { 0f }, with(LocalDensity.current) { rowDy().toPx() }, { Pages.stack.isEmpty() }) { HungSign() }
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        // a short phone: still above the mini player
+        Column(Modifier.offset(y = minOf((474 * s).dp + rowDy(), maxHeight - dockSpace() - 92.dp)).padding(horizontal = 34.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+            Words(say("Live đang tạm đóng", "Live is closed for now"), 21.sp, weight = FontWeight.ExtraBold, align = TextAlign.Center)
+            Words(say("Phòng nghe chung đang được làm lại. Chúng sẽ quay lại trong một bản cập nhật sau.", "We're rebuilding listening rooms. They'll be back in a later update."), 15.sp, Modifier.padding(top = 6.dp), color = c.soft, align = TextAlign.Center, lines = 4)
+        }
     }
     TabTop(nameOf(Tab.Live), { 0 }, { AvatarButton() })
 }

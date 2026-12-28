@@ -4,7 +4,16 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.dropShadow
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.addOutline
+import androidx.compose.ui.graphics.drawscope.clipPath
+import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.unit.IntSize
+import kotlin.math.roundToInt
 import androidx.compose.ui.draw.innerShadow
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
@@ -43,7 +52,7 @@ import com.henrywizzrd.zyx.android.R
 import java.util.Locale
 
 /**
- * What a style of ZYX Lab gives the app (src/theme/skin.ts). [style]: "haze" (Default), "minimal", "dot" or "material".
+ * What a style of ZYX Lab gives the app (src/theme/skin.ts). [style]: "haze" (Default), "minimal", "dot", "material", "paper" ([scene] "sea" or "forest") or "code".
  * [page] the ground, [card] what lies on it, [sunk] fields, [float] the dock and the mini player, [chosen] the mark under the
  * chosen tab with [onChosen] for its icon and [chosenName] for its name, [knob] the chosen side of a switch, [tonal] a quiet
  * button, [tint] a surface that leads, [sheet] and [fill] a popup and its quiet button.
@@ -52,14 +61,22 @@ import java.util.Locale
 class Colors(
     val style: String, val dark: Boolean, val page: Color, val card: Color, val sunk: Color, val text: Color, val soft: Color, val accent: Color, val onAccent: Color, val line: Color,
     val wait: Color, val float: Color, val chosen: Color, val sheet: Color, val fill: Color, val onChosen: Color = accent, val chosenName: Color = accent, val knob: Color = chosen,
-    val tonal: Color = fill, val tint: Color = float, val round: Dp = 46.dp,
+    val tonal: Color = fill, val tint: Color = float, val round: Dp = 46.dp, val scene: String = "sea",
 ) {
-    val danger: Color get() = if (dark) Color(0xFFFF7A74) else Color(0xFFC62F38)
+    val danger: Color get() = if (paper) Color(0xFFFF9A86) else if (code) Color(0xFFFF6B6B) else if (dark) Color(0xFFFF7A74) else Color(0xFFC62F38)
     /** Words and signs in the accent: red in Dot, whose buttons are black. */
     val mark: Color get() = chosenName
     val minimal get() = style == "minimal"
     val dot get() = style == "dot"
     val material get() = style == "material"
+    val paper get() = style == "paper"
+    val code get() = style == "code"
+
+    /** The colours of the picture, in Paper only. */
+    val ink: Ink? get() = if (paper) inkOf(scene) else null
+
+    /** The shape of a small round button or a pill: Code has square-ish blocks. */
+    fun pill(square: Dp = 14.dp): Shape = if (code) RoundedCornerShape(square) else CircleShape
 
     /** Minimal takes the colour out of every picture. */
     val picture: ColorFilter? get() = if (minimal) GREY else null
@@ -87,6 +104,31 @@ private fun material(dark: Boolean, a: Accent) = { i: Int -> a.tone(dark, i) }.l
     Colors("material", dark, t(0), t(1), t(2), t(4), t(5), t(6), t(7), t(8), if (dark) Color(0x14FFFFFF) else Color(0x14000000), t(3), t(6), t(3), t(9), t(7), t(6), t(9), t(9), t(10), 34.dp)
 }
 
+/** Code: a dark Linux desktop. */
+object Mint {
+    val mint = Color(0xFF82DCCC)
+    val green = Color(0xFF00AA84)
+    val sky = Color(0xFF01CCFF)
+    val win = Color(0xFF111826)
+    val edge = Color(0xFF2B3C5C)
+    val block = Color(0xFF182545)
+    val blockEdge = Color(0xFF2F4265)
+    val field = Color(0xFF0F1728)
+    val on = Color(0xFF04463F)
+    val onInk = Color(0xFFD9FFF6)
+    val ink = Color(0xFF06231F)
+    val dim = Color(0xFF9DB0CC)
+    val text = Color(0xFFF1F7FA)
+}
+
+private val CODE = Colors(
+    "code", true, Color(0xFF0B1624), Mint.win, Mint.field, Mint.text, Mint.dim, Mint.mint, Mint.ink, Mint.edge, Color(0x299DB0CC), Mint.win, Mint.on, Mint.win, Mint.block, Mint.mint, Mint.mint, Mint.on, Mint.block, Mint.win, 22.dp,
+)
+
+private fun paper(scene: String) = inkOf(scene).let { P ->
+    Colors("paper", true, P.land[4], P.tones[0], P.field, P.light, P.dim, P.sung, P.past, P.land[0], Color(0x24FFFAF0), P.dock, Color(0x45000000), P.land[2], P.land[0], P.glow, P.glow, P.deep[1], P.land[0], P.tones[0], 30.dp, scene)
+}
+
 /** A popup over the player, which is always dark: the style's own dark sheet, with the colours the light theme has. */
 fun Colors.night(): Colors {
     if (dark) return this
@@ -103,8 +145,9 @@ val LocalColors = staticCompositionLocalOf { haze(true, ACCENTS[0]) }
 
 /** Everything the theme page lets one pick. The page changes a copy, the button puts it on in one go. */
 @Immutable
-data class Wear(val style: String = "haze", val shade: String = "", val minimalDark: Boolean = false, val dotDark: Boolean = false, val materialDark: Boolean = false, val accent: String = "green", val seed: String = "green") {
+data class Wear(val style: String = "haze", val shade: String = "", val minimalDark: Boolean = false, val dotDark: Boolean = false, val materialDark: Boolean = false, val accent: String = "green", val seed: String = "green", val scene: String = "sea") {
     fun isDark(phone: Boolean) = when (style) {
+        "paper", "code" -> true
         "minimal" -> minimalDark
         "dot" -> dotDark
         "material" -> materialDark
@@ -116,60 +159,99 @@ data class Wear(val style: String = "haze", val shade: String = "", val minimalD
             "minimal" -> MINIMAL[if (dark) 1 else 0]
             "dot" -> DOT[if (dark) 1 else 0]
             "material" -> material(dark, accentOf(seed))
+            "paper" -> paper(scene)
+            "code" -> CODE
             else -> haze(dark, accentOf(accent))
         }
     }
 
     companion object {
-        val STYLES = listOf("haze", "minimal", "dot", "material")
+        val STYLES = listOf("haze", "paper", "code", "minimal", "dot", "material")
+
+        /** Styles that come with a player of their own. */
+        val OWN = setOf("minimal", "paper", "code")
         fun name(style: String) = when (style) {
             "minimal" -> say("Tối giản", "Minimal")
             "dot" -> "Dot"
             "material" -> "Material"
+            "paper" -> say("Giấy", "Paper")
+            "code" -> "Code"
             else -> say("Mặc định", "Default")
         }
     }
 }
 
 /** "Default, dark": the style in use, for the tiles that lead to the theme page. */
-fun Colors.called(): String = Wear.name(style) + if (dark) say(", tối", ", dark") else say(", sáng", ", light")
+fun Colors.called(): String = Wear.name(style) + if (paper) (if (scene == "sea") say(", biển", ", sea") else say(", rừng", ", forest")) else if (code) "" else if (dark) say(", tối", ", dark") else say(", sáng", ", light")
 
 // ---- surfaces
 
-/** A plain card. Dot raises it: a light upper edge and a soft shadow. */
-fun Modifier.raised(c: Colors, shape: Shape, color: Color = c.card): Modifier = when {
+/** A plain card. Dot raises it: a light upper edge and a soft shadow. Paper pastes one, [tone] says which of its papers; Code opens a window. */
+fun Modifier.raised(c: Colors, shape: Shape, color: Color = c.card, tone: Int = 0): Modifier = when {
+    c.paper -> card(c, shape, color, tone)
+    c.code -> background(color, shape).border(1.dp, if (color == c.card) Mint.edge else Mint.blockEdge, shape)
     !c.dot -> background(color, shape)
     c.dark -> dropShadow(shape, Shadow(16.dp, Color.Black.copy(alpha = 0.7f), offset = DpOffset(0.dp, 8.dp))).background(color, shape).border(1.dp, EDGE_DARK, shape)
     else -> dropShadow(shape, Shadow(16.dp, Color.Black.copy(alpha = 0.09f), offset = DpOffset(0.dp, 8.dp))).dropShadow(shape, Shadow(2.dp, Color.Black.copy(alpha = 0.07f), offset = DpOffset(0.dp, 1.dp))).background(color, shape).border(1.dp, EDGE_LIGHT, shape)
 }
 
-/** A field or a track. Dot presses it into the page. */
+/** One coloured paper with two more waves of itself pasted on: a picture without a colour of its own over the card's (ZYX Lab, src/components/paper/Card.tsx). */
+private fun Modifier.card(c: Colors, shape: Shape, color: Color, tone: Int): Modifier {
+    val own = color == c.card && shape !== CircleShape
+    val back = if (own) inkOf(c.scene).tones[tone.mod(4)] else color
+    return dropShadow(shape, Shadow(9.dp, Color.Black.copy(alpha = 0.36f), offset = DpOffset(0.dp, 5.dp))).dropShadow(shape, Shadow(1.dp, Color.Black.copy(alpha = 0.4f), offset = DpOffset(0.dp, 1.dp)))
+        .background(back, shape).then(
+            if (!own) Modifier else Modifier.drawWithCache {
+                val edge = Path().apply { addOutline(shape.createOutline(size, layoutDirection, this@drawWithCache)) }
+                onDrawBehind {
+                    val picture = Pics.now(R.drawable.paper_card) ?: return@onDrawBehind
+                    clipPath(edge) { scale(if (tone.mod(2) == 1) -1f else 1f, 1f) { drawImage(picture, dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt())) } }
+                }
+            },
+        ).border(1.dp, Color(0x66FFFAF0), shape)
+}
+
+/** A field or a track. Dot and Paper press it into the page. */
 fun Modifier.pressed(c: Colors, shape: Shape, color: Color = c.sunk): Modifier = background(color, shape).then(
-    if (!c.dot) Modifier else Modifier.innerShadow(shape, Shadow(if (c.dark) 6.dp else 5.dp, Color.Black.copy(alpha = if (c.dark) 1f else 0.14f), offset = DpOffset(0.dp, 2.dp))),
+    when {
+        c.dot -> Modifier.innerShadow(shape, Shadow(if (c.dark) 6.dp else 5.dp, Color.Black.copy(alpha = if (c.dark) 1f else 0.14f), offset = DpOffset(0.dp, 2.dp)))
+        c.paper -> Modifier.innerShadow(shape, Shadow(7.dp, Color.Black.copy(alpha = 0.45f), offset = DpOffset(0.dp, 3.dp)))
+        c.code && color == c.sunk -> Modifier.border(1.dp, Mint.blockEdge, shape)
+        else -> Modifier
+    },
 )
 
 /** What floats over the page: the dock, the mini player, the search button. */
 fun Modifier.floating(c: Colors, shape: Shape, color: Color = c.float): Modifier = when {
     c.minimal -> background(color, shape)
     c.dot -> raised(c, shape, color)
+    c.paper -> dropShadow(shape, Shadow(18.dp, Color.Black.copy(alpha = 0.45f), offset = DpOffset(0.dp, 9.dp))).dropShadow(shape, Shadow(2.dp, Color.Black.copy(alpha = 0.27f), offset = DpOffset(0.dp, 2.dp))).background(color, shape).border(1.dp, EDGE_PAPER, shape)
+    c.code -> dropShadow(shape, Shadow(22.dp, Color(0x8C030810), offset = DpOffset(0.dp, 10.dp))).background(color, shape).border(1.dp, if (color == c.float) Color(0xFF344B72) else color, shape)
     else -> shadow(if (c.material) 6.dp else 10.dp, shape, clip = false, ambientColor = Color.Black.copy(alpha = 0.35f), spotColor = Color.Black.copy(alpha = 0.35f)).background(color, shape)
 }
 
+private val EDGE_PAPER = Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.2f), Color.Transparent), endY = 30f)
 private val EDGE_DARK = Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.10f), Color.Transparent), endY = 60f)
 private val EDGE_LIGHT = Brush.verticalGradient(listOf(Color.White, Color.White.copy(alpha = 0f)), endY = 60f)
 
 // ---- the typeface of a style (ZYX Lab: src/components/T.tsx)
 private val DOTS = FontFamily(Font(R.font.zyxdot_regular, FontWeight.Normal), Font(R.font.zyxdot_bold, FontWeight.Bold))
 private val SANS = FontFamily(Font(R.font.zyxmat_regular, FontWeight.Normal), Font(R.font.zyxmat_medium, FontWeight.Medium))
+private val LIN = FontFamily(Font(R.font.zyxlin_regular, FontWeight.Normal), Font(R.font.zyxlin_bold, FontWeight.Bold))
+/** The code letters, for paths and numbers of the Code style. */
+val MONO = FontFamily(Font(R.font.zyxcode))
+/** The round letters of the Paper player's words. */
+val ROUND = FontFamily(Font(R.font.zyxpaper))
 private const val DOT_SCALE = 1.18f // the dot letters are drawn small and narrow for their size
 
 fun TextStyle.face(c: Colors, text: String? = null): TextStyle {
     val w = (fontWeight ?: FontWeight.Normal).weight
     // a lone sign: the styles' faces do not have it
-    if (text != null && c.style != "haze" && text.none { it.isLetterOrDigit() }) return this
+    if (text != null && c.style != "haze" && c.style != "paper" && text.none { it.isLetterOrDigit() }) return this
     return when (c.style) {
         "minimal" -> if (w >= 700) copy(fontWeight = FontWeight.SemiBold) else this
         "dot" -> copy(fontFamily = DOTS, fontWeight = if (w >= 600) FontWeight.Bold else FontWeight.Normal, fontSize = fontSize * DOT_SCALE, letterSpacing = 0.2.sp)
+        "code" -> copy(fontFamily = LIN, fontWeight = if (w >= 500) FontWeight.Bold else FontWeight.Normal)
         "material" -> copy(fontFamily = SANS, fontWeight = if (w >= 600) FontWeight.Medium else FontWeight.Normal)
         else -> this
     }

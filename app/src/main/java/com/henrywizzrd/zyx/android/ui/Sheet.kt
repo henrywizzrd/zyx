@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.ui.graphics.Color
 import android.app.Activity
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
@@ -119,12 +120,16 @@ fun PlayerSheet() {
     // the clock and battery of the phone: white over the player, as the theme says elsewhere
     val view = LocalView.current
     val dark = LocalColors.current.dark
-    val minimal = Kept.look == "minimal"
+    val look = Kept.look
+    val minimal = look == "minimal"
     val page = plain(dark).page
-    LaunchedEffect(Sheet.up, dark, minimal, LyricTool.at) {
+    // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
+    val light = LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
+    val low = LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
+    LaunchedEffect(light, low) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
-            isAppearanceLightStatusBars = (!Sheet.up || minimal) && !dark && LyricTool.at?.dark != true
-            isAppearanceLightNavigationBars = (!Sheet.up || minimal) && !dark && LyricTool.at?.dark != true
+            isAppearanceLightStatusBars = light
+            isAppearanceLightNavigationBars = low
         }
     }
 
@@ -142,7 +147,7 @@ fun PlayerSheet() {
                 val full = Rect(0f, 0f, size.width, size.height)
                 shape = Window(lerp(Sheet.pill, full, v), Sheet.pill.height / 2 * (1f - v) + 28.dp.toPx() * v * (1f - v))
             }
-            .drawBehind { drawRect(if (minimal) page else Now.tone, alpha = (Sheet.p.value / 0.08f).coerceAtMost(1f)) }
+            .drawBehind { drawRect(if (minimal) page else if (look == "paper") inkOf(Kept.wear.scene).land[4] else if (look == "code") Color(0xFF050507) else Now.tone, alpha = (Sheet.p.value / 0.08f).coerceAtMost(1f)) }
             .pointerInput(Unit) {
                 val speed = VelocityTracker()
                 var pulled = 0f
@@ -174,7 +179,7 @@ fun PlayerSheet() {
             translationX = box.left
             translationY = box.top
             alpha = ((v - 0.1f) / 0.35f).coerceIn(0f, 1f)
-        }) { when (Kept.look) { "minimal" -> MinimalPlayer(); "classic" -> ClassicPlayer(); else -> FramePlayer() } }
+        }) { when (Kept.look) { "minimal" -> MinimalPlayer(); "classic" -> ClassicPlayer(); "paper" -> PaperPlayer(); "code" -> CodePlayer(); else -> FramePlayer() } }
 
         Spacer(Modifier.fillMaxSize().drawBehind {
             val v = Sheet.p.value
