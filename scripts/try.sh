@@ -67,6 +67,9 @@ alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dum
 link "zyx-android://try-library" 8
 # the screens worked on now; the walk through the whole app takes twenty minutes and runs only for a message with "full walk"
 if ! git log -1 --format=%B | grep -q "full walk"; then
+# the drawn styles move all the time, and this machine draws every frame on its processor: they stand still for the walk
+quiet() { for K in animator_duration_scale transition_animation_scale window_animation_scale; do adb shell settings put global $K $1; done; }
+quiet 0; adb shell am force-stop $PKG; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 8
 on Library; on "From the account" last; on Play; sleep 5; back
 on Home; on Account; on Theme; on Paper; sleep 2; shot theme_paper; on "Use Paper"; sleep 3; on Home; sleep 2; shot p_home; swipe 80 25; shot p_home2; swipe 80 25; shot p_home3
 on Library; shot p_lib; on "From the account" last; sleep 2; shot p_list; swipe 80 30; shot p_list2; back; on Search last; shot p_search; on Live; shot p_live; on Home; on Feed; sleep 6; shot p_feed; on Song

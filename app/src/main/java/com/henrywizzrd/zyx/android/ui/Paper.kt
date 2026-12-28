@@ -62,6 +62,7 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.henrywizzrd.zyx.android.R
+import com.henrywizzrd.zyx.android.log.AppLog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.coroutines.coroutineContext
@@ -155,13 +156,37 @@ const val PAPER_W = 368f
 const val HOME_TOP = 52f // where the mock's header row starts
 const val HOME_BODY = 290f // where its first cards start
 
-/** Seconds for the pictures in steps of 1/30: slow swaying needs no more, and a weak phone gets half the work. */
+/** How often the pictures move: 30 times a second, slow swaying needs no more. A phone that comes late with them gets 20, then 15. */
+private object Pace {
+    var rate = 30
+    private var n = 0
+    private var late = 0
+
+    fun frame(ms: Float) {
+        n++
+        if (ms > 28) late++
+        if (n < 90) return
+        if (late > 30 && rate > 15) {
+            rate = if (rate == 30) 20 else 15
+            AppLog.add("perf", "paper pictures: $late of $n frames late, now $rate a second · ui/Paper.kt Pace")
+        }
+        n = 0
+        late = 0
+    }
+}
+
+/** Seconds for the pictures, in steps. */
 @Composable
 fun rememberPaperClock(on: Boolean): FloatState {
     val t = remember { mutableFloatStateOf(0f) }
     LaunchedEffect(on) {
         if (!on || coroutineContext[MotionDurationScale]?.scaleFactor == 0f) return@LaunchedEffect
-        while (true) withFrameNanos { t.floatValue = floor((it / 1_000_000_000.0 % LOOP) * 30).toFloat() / 30f }
+        var was = 0L
+        while (true) withFrameNanos {
+            if (was != 0L) Pace.frame((it - was) / 1e6f)
+            was = it
+            t.floatValue = floor((it / 1_000_000_000.0 % LOOP) * Pace.rate).toFloat() / Pace.rate
+        }
     }
     return t
 }
@@ -287,14 +312,14 @@ internal fun PaperLayers(scene: String, view: String, dy: Float, t: FloatState, 
         val s = s0 * density
         if (seen()) {
             // the frame throws its shadow on what lies in it
-            inFrame { path[0]?.let { p -> translate(1.5f * density, 3 * density) { for (w in SHADE) drawPath(p, Color.Black.copy(alpha = 0.085f), style = Stroke(w * density)) } } }
+            inFrame { for (w in SHADE) drawRoundRect(Color.Black, Offset(15.5f * density, 17 * density), Size(size.width - 28 * density, size.height * 2), CornerRadius(38 * density), Stroke(w * density), 0.055f) }
             for (l in v.sheets) if (l.kind == PAGE) sheet(l, s, dy, t.floatValue, y(), lift())
         }
         front(t.floatValue)
     })
 }
 
-private val SHADE = floatArrayOf(3f, 7f, 12f, 18f, 26f)
+private val SHADE = floatArrayOf(2f, 5f, 8f, 11f, 15f, 19f, 24f, 30f)
 
 /** The picture of a page other than Home, and the sheets below it. [dy]: how far the page's header row stands under the mock's, in pixels. */
 @Composable
