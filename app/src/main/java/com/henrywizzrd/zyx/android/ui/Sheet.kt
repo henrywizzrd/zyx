@@ -101,6 +101,7 @@ private class Window(val box: Rect, val r: Float) : Shape {
  */
 @Composable
 fun PlayerSheet() {
+    BarLetters()
     if (Now.song == null) return
     val scope = rememberCoroutineScope()
     val shown by remember { derivedStateOf { Sheet.p.value > 0f } }
@@ -117,21 +118,10 @@ fun PlayerSheet() {
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
 
-    // the clock and battery of the phone: white over the player, as the theme says elsewhere
-    val view = LocalView.current
     val dark = LocalColors.current.dark
     val look = Kept.look
     val minimal = look == "minimal"
     val page = plain(dark).page
-    // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
-    val light = LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
-    val low = LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
-    LaunchedEffect(light, low) {
-        (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
-            isAppearanceLightStatusBars = light
-            isAppearanceLightNavigationBars = low
-        }
-    }
 
     Box(
         Modifier
@@ -191,6 +181,25 @@ fun PlayerSheet() {
             edge.addRoundRect(RoundRect(at, CornerRadius(10.dp.toPx() * (1f - v) + round * v)))
             clipPath(edge) { drawCover(cover, at, 1f - ((v - 0.72f) / 0.28f).coerceIn(0f, 1f), if (minimal) grey(v) else null) }
         })
+    }
+}
+
+/** Dark or light letters for the phone's own bars; also while nothing plays. */
+@Composable
+private fun BarLetters() {
+    // the clock and battery of the phone: white over the player, as the theme says elsewhere
+    val view = LocalView.current
+    val dark = LocalColors.current.dark
+    val look = Kept.look
+    val minimal = look == "minimal"
+    // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
+    val light = LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
+    val low = LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
+    LaunchedEffect(light, low) {
+        (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
+            isAppearanceLightStatusBars = light
+            isAppearanceLightNavigationBars = low
+        }
     }
 }
 
