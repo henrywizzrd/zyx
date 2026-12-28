@@ -16,6 +16,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
@@ -46,8 +47,11 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
+import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.log.Stutter
 import com.henrywizzrd.zyx.android.play.Now
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -58,6 +62,8 @@ object Sheet {
     var up by mutableStateOf(false)
         private set
     var from: Spot? = null
+    /** A finger holds the player. */
+    internal var pulled by mutableStateOf(false)
     internal var pill = Rect.Zero
     internal var art = Rect.Zero
     /** Where the open player shows the cover, and its corner; each look sets its own. */
@@ -98,6 +104,15 @@ fun PlayerSheet() {
     val scope = rememberCoroutineScope()
     val shown by remember { derivedStateOf { Sheet.p.value > 0f } }
     val edge = remember { Path() }
+    // a move that was cut short (a page opened meanwhile, its caller gone) must not leave the player half way over the dock
+    LaunchedEffect(Unit) {
+        snapshotFlow { Triple(Sheet.up, Sheet.p.isRunning, Sheet.p.value) }.collectLatest { (up, runs, at) ->
+            if (runs || Sheet.pulled || at == (if (up) 1f else 0f)) return@collectLatest
+            delay(250)
+            AppLog.add("ui", "player stood still at ${(at * 100).toInt()}%, finished · ui/Sheet.kt PlayerSheet()")
+            scope.launch { if (up) Sheet.open() else Sheet.close() }
+        }
+    }
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
 
@@ -132,12 +147,13 @@ fun PlayerSheet() {
                 val speed = VelocityTracker()
                 var pulled = 0f
                 fun end() {
+                    Sheet.pulled = false
                     val v = speed.calculateVelocity().y
                     val shut = v > 700.dp.toPx() || (v > -200.dp.toPx() && Sheet.p.value < 0.74f)
                     scope.launch { if (shut) Sheet.close(-v / size.height) else Sheet.open() }
                 }
                 detectVerticalDragGestures(
-                    onDragStart = { speed.resetTracking(); pulled = 0f; Sheet.measure() },
+                    onDragStart = { speed.resetTracking(); pulled = 0f; Sheet.pulled = true; Sheet.measure() },
                     onDragEnd = { end() },
                     onDragCancel = { end() },
                 ) { change, dy ->

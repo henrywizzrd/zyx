@@ -67,7 +67,7 @@ alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dum
 link "zyx-android://try-library" 8
 # the screens worked on now; the walk through the whole app takes twenty minutes and runs only for a message with "full walk"
 if ! git log -1 --format=%B | grep -q "full walk"; then
-on Library; on "From the account" last; on Play; sleep 5; on "Open the player"; sleep 5; on "More about this song" last; on "Edit lyrics"; sleep 5; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; shot lyr_out; alive lyrics
+on Library; on "From the account" last; on Play; sleep 5; back; at 68 86; sleep 3; shot mini_open; back; sleep 2; on "Open the player"; sleep 5; on "More about this song" last; on "Edit lyrics"; sleep 5; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; shot lyr_out; alive lyrics
 else
 on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
 on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input

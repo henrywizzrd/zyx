@@ -51,6 +51,7 @@ import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
@@ -130,12 +131,13 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
             val drop = with(d) { (BAR + ABOVE - (BAR - MINI) / 2).toPx() }
             val shift = with(d) { ((BAR + GAP) / 2).toPx() }
             // Two pills, each laid out once; they only fade and move
-            Mini(false, !folded, Modifier.align(Alignment.TopStart).width(whole).graphicsLayer {
+            // and the one that is not seen is not there: its buttons would take the touches of the other
+            Mini(false, !folded, Modifier.align(Alignment.TopStart).width(whole).only { small.value < 0.55f }.graphicsLayer {
                 alpha = max(0f, 1f - small.value / 0.55f) * miniFade()
                 translationX = shift * small.value
                 translationY = drop * small.value
             })
-            Mini(true, folded, Modifier.align(Alignment.BottomCenter).padding(bottom = (BAR - MINI) / 2).width(whole - (BAR + GAP) * 2).graphicsLayer {
+            Mini(true, folded, Modifier.align(Alignment.BottomCenter).padding(bottom = (BAR - MINI) / 2).width(whole - (BAR + GAP) * 2).only { small.value > 0.45f }.graphicsLayer {
                 alpha = max(0f, (small.value - 0.45f) / 0.55f) * miniFade()
                 translationY = -drop * (1f - small.value)
             })
@@ -245,6 +247,12 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
 }
 
 private fun miniFade(): Float = 1f - (Sheet.p.value / 0.12f).coerceIn(0f, 1f)
+
+/** Laid out always, but placed only while [seen]: neither drawn nor touchable otherwise. */
+private fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
+    val p = m.measure(k)
+    layout(p.width, p.height) { if (seen()) p.place(0, 0) }
+}
 
 private fun Modifier.floating(shape: androidx.compose.ui.graphics.Shape, c: Colors): Modifier =
     shadow(10.dp, shape, clip = false, ambientColor = Color.Black.copy(alpha = 0.35f), spotColor = Color.Black.copy(alpha = 0.35f)).background(c.float.copy(alpha = 1f), shape)
