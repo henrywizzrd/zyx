@@ -136,7 +136,7 @@ private fun Slid(place: Place, top: Boolean) {
     val c = LocalColors.current
     val scope = rememberCoroutineScope()
     val x = place.x
-    LaunchedEffect(Unit) {
+    LaunchedEffect(x) { // a page opened again from further back comes in anew
         x.animateTo(0f, spring(1f, 460f))
         if (Pages.stack.lastOrNull() == place) Pages.still = true
     }

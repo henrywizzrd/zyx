@@ -104,9 +104,9 @@ fun Main() {
                         Tab.Home -> HomePage()
                         Tab.Library -> LibraryPage()
                     }
-                // the page scrolls away under the clock instead of running through it
-                // (Paper and Code have a picture there and a veil of their own)
-                if (!c.paper && !c.code) Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
+                    // the page scrolls away under the clock instead of running through it
+                    // (Paper and Code have a picture there and a veil of their own)
+                    if (!c.paper && !c.code) Spacer(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(c.page.copy(alpha = 0.92f)))
                 }
                 PageHost(false)
                 Box(Modifier.fillMaxSize().graphicsLayer { translationX = -dockPushed() * size.width }) { Dock(tab, Tabs::go) }
