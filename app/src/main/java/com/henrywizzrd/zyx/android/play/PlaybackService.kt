@@ -76,9 +76,10 @@ class PlaybackService : MediaSessionService() {
             override fun buildAudioSink(context: Context, enableFloatOutput: Boolean, enableAudioOutputPlaybackParams: Boolean): AudioSink =
                 DefaultAudioSink.Builder(context).setAudioProcessors(arrayOf<AudioProcessor>(Space())).build()
         }
+        val music = AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build()
         val player = ExoPlayer.Builder(this, sound)
             .setMediaSourceFactory(DefaultMediaSourceFactory(source).setLoadErrorHandlingPolicy(Patience))
-            .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true)
+            .setAudioAttributes(music, true)
             .setHandleAudioBecomingNoisy(true)
             .setWakeMode(C.WAKE_MODE_NETWORK)
             .build()
@@ -88,6 +89,10 @@ class PlaybackService : MediaSessionService() {
         player.addListener(watch)
         refill = { radioFor = null; watch.refill() }
         Fx.player = player
+        Blend(player, scope) {
+            ExoPlayer.Builder(this).setMediaSourceFactory(DefaultMediaSourceFactory(source).setLoadErrorHandlingPolicy(Patience)).setAudioAttributes(music, false).build()
+                .also { it.trackSelectionParameters = it.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build() }
+        }
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         session = MediaSession.Builder(this, player).setSessionActivity(open).setCallback(Fill).build()
     }

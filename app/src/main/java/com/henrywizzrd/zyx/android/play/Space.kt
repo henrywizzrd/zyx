@@ -23,6 +23,8 @@ class Space : BaseAudioProcessor() {
     @Volatile private var asked = ""
     private var equal = Equal(44_100)
     private var level = 1f
+    private var rising = 0f // samples of a song coming in over the one before, and how many of them went by
+    private var risen = 0f
     private val l = FloatArray(STEP)
     private val r = FloatArray(STEP)
     private val ol = FloatArray(STEP)
@@ -64,7 +66,12 @@ class Space : BaseAudioProcessor() {
             }
         }
         val loud = Fx.level
-        if (now.chain == null && old == null && (w.flat || w.alone) && !equal.busy && level == 1f && loud == 1f) {
+        if (Fx.rise > 0f) {
+            rising = Fx.rise * rate
+            risen = 0f
+            Fx.rise = 0f
+        }
+        if (now.chain == null && old == null && (w.flat || w.alone) && !equal.busy && level == 1f && loud == 1f && rising == 0f) {
             out.put(inputBuffer)
             out.flip()
             return
@@ -90,6 +97,15 @@ class Space : BaseAudioProcessor() {
                     r[i] = r[i] * fade + or[i] * (1 - fade)
                 }
                 if (fade >= 1f) old = null
+            }
+            if (rising > 0f) {
+                for (i in 0 until n) {
+                    val g = kotlin.math.sin((risen / rising).coerceAtMost(1f) * kotlin.math.PI.toFloat() / 2)
+                    l[i] *= g
+                    r[i] *= g
+                    risen++
+                }
+                if (risen >= rising) rising = 0f
             }
             val step = (loud - level) / (n * 4)
             for (i in 0 until n) {

@@ -222,7 +222,7 @@ object Now {
         }
 
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
-            if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) side = 1
+            if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO || Fx.rise > 0f) side = 1
         }
     }
 

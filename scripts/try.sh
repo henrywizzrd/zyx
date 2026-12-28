@@ -37,7 +37,8 @@ out=[]
 for n in re.findall(r'<node [^>]*>',t):
     if any(v==sys.argv[1] for v in re.findall(r'(?:text|content-desc)="([^"]*)"',n)):
         x1,y1,x2,y2=map(int,re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n).groups()); out.append(((x1+x2)//2,(y1+y2)//2))
-if out: print(*out[0 if sys.argv[2]=='first' else -1])
+if sys.argv[2]=='middle': out=[o for o in out if 500<o[1]<1600] or out
+if out: print(*out[-1 if sys.argv[2]=='last' else 0])
 P
 )
   if [ -n "$P" ]; then adb shell input tap $P; else echo "NOT FOUND: $1"; fi; sleep 4
@@ -45,19 +46,20 @@ P
 swipe() { adb shell input swipe $((W / 2)) $((H * $1 / 100)) $((W / 2)) $((H * $2 / 100)) 400; sleep 3; }
 back() { adb shell input keyevent 4; sleep 3; }
 link() { adb shell am start -a android.intent.action.VIEW -d "$1" $PKG > /dev/null; sleep ${2:-12}; }
-swipe 80 30; shot dock_small; swipe 30 85; on Feed; sleep 8; shot feed; swipe 80 30; shot feed2; swipe 80 30; shot feed3; on Comments; sleep 3; shot talk; back; swipe 30 85; swipe 30 85; swipe 30 85; on Song
-on Account; shot account; on "Sign in"; on "Username or email"; adb shell input text nobody_here_zz; on Password; adb shell input text wrongpass1; adb shell input keyevent 66; sleep 8; shot signin_wrong
-back; swipe 30 80; on "Create a ZYX account"; shot create; back; back; shot after_signin
-on Account; on "0-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; back
-on Search; on "What do you want to listen to?"; adb shell input text "coldplay"; adb shell input keyevent 66; sleep 14; shot results; swipe 75 30; shot results2; swipe 30 85; swipe 30 85
-on Artists; sleep 8; shot artists; at 40 36; sleep 1; sleep 10; shot artist; on Follow; swipe 75 30; swipe 75 30; shot artist2; back
-link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on More; shot playlist_menu; on "Add to Your Library"; shot playlist_yt; on Play; sleep 4; back
-swipe 30 85; on Home; adb shell am start -n $PKG/.MainActivity -a android.intent.action.VIEW -d "zyx-android://try-library" > /dev/null; sleep 6; on Library; shot library; on "From the account" last; shot restored; back; on Home; sleep 6; shot home_after; swipe 75 30; shot home2; swipe 75 30; shot home3
-swipe 30 85; on Search; on Clear; on "For you"; sleep 14; shot for_you; swipe 30 85; on Account; shot account2; back
-on "More about this song"; shot menu; on "Add to playlist"; shot add_to; on "New playlist"; shot input; back
-adb shell cmd uimode night yes; sleep 5; on Home; sleep 5; shot home_dark; swipe 75 30; shot home_dark2; swipe 75 30; shot home_dark3; swipe 30 85; swipe 30 85; swipe 30 85
-on Library; shot library_dark; on "Library view"; shot view_dark; on Rows; shot view_rows; on Big; back; on "New playlist" last; shot add_list; back; on "Liked Songs"; on More; shot list_menu; back; back; on Artists; shot library_artists; on Live; shot live; on Home; on Account; on Settings; shot settings; swipe 75 30; shot settings2; back; on Account; shot account_dark; on "Edit Home"; shot home_edit; back; on Feed; sleep 5; shot feed_dark; on Song
-on "Open the player"; sleep 8; shot player; on Lyrics; shot player_words; on "Back to the cover"; on Next; sleep 6; shot player_next; on Queue; shot queue; back; back
+# the app went away: say why, and start it again
+alive() { adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dumpsys activity activities | grep -m1 "ResumedActivity" | grep -q "$PKG" || { echo "== not in front after: $1"; adb logcat -d -b crash | tail -25; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 6; }; }
+link "zyx-android://try-library" 8; on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
+on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input
+on "Liked Songs"; on More; shot list_menu; back; back; on "From the account" last; on More; shot list_menu2; on Rename; shot rename; back; on More; on "Delete playlist"; shot delete; back; back; alive list
+on Home; on Account; on "3-day streak"; shot streak; back; on Country; sleep 2; shot countries; back; on "Support ZYX"; shot support; back; back; alive panel
+on Feed; sleep 8; shot feed; on Comments middle; sleep 5; shot talk; back; alive talk; on Song
+link "zyx://yt/playlist/PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"; on More; shot playlist_menu; on "Add to Your Library"; on Play; sleep 6; back; alive playlist
+on "Open the player"; sleep 8; shot player; on "More about this song"; shot menu; on "Add to playlist"; shot add_to; back; alive menu
+on "Audio mode"; shot deck; on Reverb; shot deck_reverb; on Reverb; on "Concert hall"; shot deck_hall; on "Concert hall"; on Underwater; shot deck_sea; on Underwater; on Equalizer; shot deck_eq; on Advanced; shot deck_eq2; on Equalizer; on Epic; shot deck_epic; on "Grand hall"; shot deck_grand; on Epic; on 8D; shot deck_8d; on 8D; on Sleep; shot deck_sleep; on Crossfade; at 50 62; adb shell input swipe $((W * 70 / 100)) $((H * 64 / 100)) $((W * 25 / 100)) $((H * 64 / 100)) 500; sleep 2; shot deck_fade; back; alive deck
+shot player2; on Lyrics; shot player_words; on "Back to the cover"; on Queue; shot queue; back; back
+adb shell cmd uimode night yes; sleep 5; on Home; shot home_dark; on Library; on "Library view"; shot view_dark; back; on Settings; shot settings; back; alive dark
+# the end of a song with crossfade on
+adb shell cmd media_session dispatch play > /dev/null 2>&1; adb logcat -d -s zyx:I | grep -i "crossfade\|sound" | tail -20
 echo "== files"; adb shell run-as $PKG ls -la files/downloads 2>&1 | head
 echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E
 echo "== playback"; adb shell dumpsys media_session | grep -A12 "package=$PKG" | head -16

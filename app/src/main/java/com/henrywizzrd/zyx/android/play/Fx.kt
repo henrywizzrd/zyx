@@ -79,8 +79,9 @@ object Fx {
     @Volatile internal var want = Want("off", false, 0.62f, 0.22f, 0.85f, 0.5f, WATER, "cinema", 8, false, FloatArray(10)); private set
     @Volatile internal var restedSize = 0.62f; private set
     @Volatile private var asleep = 1f // the last half minute of the timer
-    @Volatile internal var blend = 1f // a song coming in over the one before
-    internal val level get() = asleep * blend
+    /** Seconds the next song takes to come in; [Space] takes it up and puts it back to 0. */
+    @Volatile internal var rise = 0f
+    internal val level get() = asleep
 
     private const val WATER = 0.45f
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
