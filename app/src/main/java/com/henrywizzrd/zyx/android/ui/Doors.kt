@@ -146,7 +146,7 @@ fun Avatar(size: Dp, ring: String?, modifier: Modifier = Modifier) {
     Box(modifier.size(size).then(if (colors != null) Modifier.background(Brush.linearGradient(colors), CircleShape) else Modifier.border(1.5.dp, c.text.copy(alpha = 0.35f), CircleShape)), Alignment.Center) {
         if (colors != null) Spacer(Modifier.size(size - w * 2).background(c.page, CircleShape))
         val inner = size - w * 2 - 2.dp
-        Box(Modifier.size(inner).clip(CircleShape).background(Color(who?.color ?: 0xFF8E6CF0)), Alignment.Center) {
+        Box(Modifier.size(inner).clip(CircleShape).background(c.mono(Color(who?.color ?: 0xFF8E6CF0))), Alignment.Center) {
             val name = who?.name ?: Account.me?.username
             if (name != null) Words(name.take(1).uppercase(), (inner.value * 0.42f).sp, color = Color.White, weight = FontWeight.ExtraBold)
             else Icon(Glyphs.person, inner * 0.6f, Color.White)

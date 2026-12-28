@@ -215,7 +215,7 @@ private fun Profile() {
     LaunchedEffect(Account.me, Net.online) { if (Net.online) Account.readFollows() }
     Box(Modifier.padding(top = 2.dp).fillMaxWidth()) {
         Column {
-            Box(Modifier.fillMaxWidth().height(150.dp).clip(RoundedCornerShape(28.dp)).background(Color(looks?.wall ?: 0xFF3B2E8F))) {
+            Box(Modifier.fillMaxWidth().height(150.dp).clip(RoundedCornerShape(28.dp)).background(LocalColors.current.mono(Color(looks?.wall ?: 0xFF3B2E8F)))) {
                 if (looks?.cover != null) {
                     AsyncImage(remember(looks.cover) { ImageRequest.Builder(context).data(looks.cover).size(1080).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture)
                     Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.45f to Color.Transparent, 1f to Color(0x80000000))))
