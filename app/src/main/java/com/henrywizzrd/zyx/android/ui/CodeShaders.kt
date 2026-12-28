@@ -31,7 +31,8 @@ float3 smooth3(float2 q) {
   float2 b = i + 1.0 + w3 / g1;
   return g0.y * (g0.x * pick(a) + g1.x * pick(float2(b.x, a.y))) + g1.y * (g0.x * pick(float2(a.x, b.y)) + g1.x * pick(b));
 }
-half4 main(float2 xy) {
+half4 main(float2 at) {
+  float2 xy = at / px;
   float2 full = size;
   float2 p = xy;
   if (size.x > size.y) { p = float2(size.y - xy.y, xy.x); full = size.yx; }
