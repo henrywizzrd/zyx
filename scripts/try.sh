@@ -73,7 +73,7 @@ quiet 0; adb shell am force-stop $PKG; adb shell am start -n $PKG/.MainActivity 
 on Search last; sleep 4; at 45 40; sleep 12; on Home; on Account; on Theme; on Paper; on "Use Paper"; sleep 2; on Home
 on "Open the player"; sleep 12; shot p_play; on "Open the lyrics"; sleep 25; shot p_words; sleep 6; shot p_words2; back; alive paper
 on Home; on Account; on Theme; on Code; on "Use Code"; sleep 2; on Home
-on "Open the player"; adb shell cmd media_session dispatch previous; sleep 9; shot c_play1; sleep 3; shot c_play2; sleep 4; shot c_play3; sleep 60; shot c_play4; sleep 5; shot c_play5; on "Show or hide the terminal"; sleep 1; shot c_term; on QUEUE; shot c_queue; on AUDIO; shot c_audio; on TERMINAL; on Pause; shot c_paused; back; alive code
+on "Open the player"; sleep 6; shot c_play1; sleep 3; shot c_play2; sleep 4; shot c_play3; sleep 60; shot c_play4; sleep 5; shot c_play5; on "Show or hide the terminal"; sleep 1; shot c_term; on QUEUE; shot c_queue; on AUDIO; shot c_audio; on TERMINAL; on Pause; shot c_paused; back; alive code
 quiet 1; sleep 1; on "Open the player"; sleep 5; shot m_play; sleep 2; shot m_play2; back; shot m_home; sleep 2; shot m_home2; quiet 0
 git log -1 --format=%B | grep -q "look only" && { echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E | tail -120; echo "== not found: $MISSED"; exit 1; }
 else

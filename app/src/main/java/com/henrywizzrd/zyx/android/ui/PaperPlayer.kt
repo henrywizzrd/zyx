@@ -234,7 +234,7 @@ fun PaperPlayer() = BoxWithConstraints(Modifier.fillMaxSize()) {
 
 /** A long line is read in parts of about two rows: the one being sung. */
 private fun partOf(line: String, n: Int): String {
-    val count = -(-line.length / 44)
+    val count = max(1, (line.length + 43) / 44)
     val out = ArrayList<String>()
     var a = ""
     for (w in LyricTime.wordsIn(line)) {
