@@ -67,12 +67,16 @@ alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dum
 link "zyx-android://try-library" 8
 # the screens worked on now; the walk through the whole app takes twenty minutes and runs only for a message with "full walk"
 if ! git log -1 --format=%B | grep -q "full walk"; then
-on Library; on "From the account" last; on Play; sleep 5; back; at 68 86; sleep 3; shot mini_open; back; sleep 2; on "Open the player"; sleep 4; on "More about this song" last; on "Edit lyrics"; sleep 4; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; back; alive lyrics
-on Home; on Account; on Theme; shot theme
-for S in Minimal Dot Material; do
-  on $S; on "Use $S"; shot page_$S; on Home; shot home_$S; on Library; shot lib_$S; on "Library view"; shot pop_$S; back; on "Open the player"; sleep 4; shot play_$S; on "More about this song" last; shot menu_$S; back; back; on Home; on Account; on Settings; shot set_$S; on Theme
-done
-on Dark; on "Use these changes"; shot page_dark; on Home; shot home_dark; on Search last; shot find_dark; on Home; on Account; on Theme; on Dot; on Dark; on "Use Dot"; on Home; shot home_dotdark; alive themes
+on Library; on "From the account" last; on Play; sleep 5; back
+on Home; on Account; on Theme; on Paper; sleep 2; shot theme_paper; on "Use Paper"; sleep 3; on Home; sleep 2; shot p_home; swipe 80 25; shot p_home2; swipe 80 25; shot p_home3
+on Library; shot p_lib; on "From the account" last; sleep 2; shot p_list; swipe 80 30; shot p_list2; back; on Search last; shot p_search; on Live; shot p_live; on Home; on Feed; sleep 6; shot p_feed; on Song
+on "Open the player"; sleep 6; shot p_play; on "Open the lyrics"; sleep 6; shot p_words; on "Back to the cover" last; on Queue; sleep 2; shot p_queue; back; on "More about this song" last; shot p_menu; back; back; alive paper
+on Home; on Account; on Settings; shot p_set; on Theme; on Forest; on "Use these changes"; sleep 3; on Home; sleep 2; shot f_home; on Library; shot f_lib; on Live; shot f_live; on "Open the player"; sleep 6; shot f_play; back; alive forest
+on Home; on Account; on Theme; on Code; sleep 2; shot theme_code; on "Use Code"; sleep 3; on Home; sleep 2; shot c_home; swipe 80 25; shot c_home2
+on Library; shot c_lib; on "From the account" last; sleep 2; shot c_list; swipe 80 30; shot c_list2; back; on Search last; shot c_search; on Live; shot c_live; on Home; on Feed; sleep 6; shot c_feed; on Song
+on "Open the player"; sleep 7; shot c_play; sleep 12; shot c_play2; on "Show or hide the terminal"; sleep 1; shot c_term; on QUEUE; shot c_queue; on AUDIO; shot c_audio; back; alive code
+on Home; on Account; on Settings; shot c_set; back; adb logcat -d -s zyx:I | grep "code player\|frames" | tail -5
+git log -1 --format=%B | grep -q "look only" && { echo "== log"; adb logcat -d -s zyx:I AndroidRuntime:E | tail -120; echo "== not found: $MISSED"; exit 1; }
 else
 on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
 on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input
