@@ -67,7 +67,12 @@ alive() { raise "$1"; adb shell pidof $PKG | grep -qE "^[0-9]+" && adb shell dum
 link "zyx-android://try-library" 8
 # the screens worked on now; the walk through the whole app takes twenty minutes and runs only for a message with "full walk"
 if ! git log -1 --format=%B | grep -q "full walk"; then
-on Library; on "From the account" last; on Play; sleep 5; back; at 68 86; sleep 3; shot mini_open; back; sleep 2; on "Open the player"; sleep 5; on "More about this song" last; on "Edit lyrics"; sleep 5; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; shot lyr_out; alive lyrics
+on Library; on "From the account" last; on Play; sleep 5; back; at 68 86; sleep 3; shot mini_open; back; sleep 2; on "Open the player"; sleep 4; on "More about this song" last; on "Edit lyrics"; sleep 4; on Pause; on "All lines"; shot lyr_all; on Done; on "Tap along"; shot lyr_rec; on "By word"; on Start; sleep 3; shot lyr_rec2; back; back; back; alive lyrics
+on Home; on Account; on Theme; shot theme
+for S in Minimal Dot Material; do
+  on $S; on "Use $S"; shot page_$S; on Home; shot home_$S; on Library; shot lib_$S; on "Library view"; shot pop_$S; back; on "Open the player"; sleep 4; shot play_$S; on "More about this song" last; shot menu_$S; back; back; on Home; on Account; on Settings; shot set_$S; on Theme
+done
+on Dark; on "Use these changes"; shot page_dark; on Home; shot home_dark; on Search last; shot find_dark; on Home; on Account; on Theme; on Dot; on Dark; on "Use Dot"; on Home; shot home_dotdark; alive themes
 else
 on Library; shot library; on "Library view"; shot view; on Rows; shot view_rows; on Big; back; alive view
 on "New playlist" last; shot add_list; on "New playlist" last; shot input; back; back; alive input
