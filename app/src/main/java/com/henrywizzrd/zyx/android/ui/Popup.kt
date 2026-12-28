@@ -104,11 +104,11 @@ fun interface Close {
     operator fun invoke() = then(null)
 }
 
-internal enum class Kind { Sheet, Card, Panels }
+internal enum class Form { Sheet, Card, Panels }
 
 /** One popup at a time, over everything. Opened from the player it is dark, like the player. */
 object Popup {
-    internal class Page(val kind: Kind, val hero: Boolean, val fixed: Boolean, val round: Dp, val back: Color?, val content: @Composable BoxScope.(Close) -> Unit)
+    internal class Page(val kind: Form, val hero: Boolean, val fixed: Boolean, val round: Dp, val back: Color?, val content: @Composable BoxScope.(Close) -> Unit)
 
     internal var page by mutableStateOf<Page?>(null)
         private set
@@ -116,17 +116,17 @@ object Popup {
 
     /** [hero]: a picture fills the top and the grip lies on it. [fixed]: the content scrolls by itself (a long list). */
     fun open(hero: Boolean = false, fixed: Boolean = false, round: Dp = 46.dp, back: Color? = null, content: @Composable ColumnScope.(Close) -> Unit) {
-        page = Page(Kind.Sheet, hero, fixed, round, back) { close -> Column(Modifier.fillMaxWidth()) { content(close) } }
+        page = Page(Form.Sheet, hero, fixed, round, back) { close -> Column(Modifier.fillMaxWidth()) { content(close) } }
     }
 
     /** A card in the middle of the screen. */
     fun card(content: @Composable (Close) -> Unit) {
-        page = Page(Kind.Card, false, true, 40.dp, null) { content(it) }
+        page = Page(Form.Card, false, true, 40.dp, null) { content(it) }
     }
 
     /** Panels that lay themselves out over the dimmed page. */
     fun panels(content: @Composable BoxScope.(Close) -> Unit) {
-        page = Page(Kind.Panels, false, true, 46.dp, null, content)
+        page = Page(Form.Panels, false, true, 46.dp, null, content)
     }
 
     /** Only the popup that asked is taken away: another may have been opened while it slid out. */
@@ -147,11 +147,11 @@ private fun PopupWindow() {
     val away = remember { Animatable(1f) } // 1 = gone, 0 = open; a second popup opened from the first takes its place without leaving
     val dark = remember { Sheet.up }
     val c = if (dark) Dark else LocalColors.current
-    LaunchedEffect(page) { away.animateTo(0f, if (page.kind == Kind.Sheet) spring(0.93f, 260f) else tween(220, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f))) }
+    LaunchedEffect(page) { away.animateTo(0f, if (page.kind == Form.Sheet) spring(0.93f, 260f) else tween(220, easing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f))) }
     val close = remember(page) {
         Close { next ->
             if (Popup.page === page) scope.launch {
-                away.animateTo(1f, tween(if (page.kind == Kind.Sheet) 220 else 160, easing = EaseSheet))
+                away.animateTo(1f, tween(if (page.kind == Form.Sheet) 220 else 160, easing = EaseSheet))
                 Popup.clear(page)
                 next?.invoke()
             }
@@ -161,21 +161,21 @@ private fun PopupWindow() {
     CompositionLocalProvider(LocalColors provides c) {
         BoxWithConstraints(Modifier.fillMaxSize()) {
             val shade = when (page.kind) {
-                Kind.Sheet -> if (c.dark) 0.5f else 0.28f
-                Kind.Card -> 0.45f
-                Kind.Panels -> if (c.dark) 0.62f else 0.42f
+                Form.Sheet -> if (c.dark) 0.5f else 0.28f
+                Form.Card -> 0.45f
+                Form.Panels -> if (c.dark) 0.62f else 0.42f
             }
             Spacer(Modifier.fillMaxSize().graphicsLayer { alpha = shade * (1f - away.value).coerceIn(0f, 1f) }.background(Color.Black).pointerInput(page) { detectTapGestures { close() } })
             when (page.kind) {
-                Kind.Sheet -> key(Kind.Sheet) { SheetFrame(page, away, close, maxHeight, maxWidth) }
-                Kind.Card -> Box(
+                Form.Sheet -> key(Form.Sheet) { SheetFrame(page, away, close, maxHeight, maxWidth) }
+                Form.Card -> Box(
                     Modifier.align(Alignment.Center).padding(16.dp).graphicsLayer {
                         alpha = 1f - away.value
                         scaleX = 1f - 0.04f * away.value
                         scaleY = scaleX
                     },
                 ) { page.content(this, close) }
-                Kind.Panels -> Box(
+                Form.Panels -> Box(
                     Modifier.fillMaxSize().graphicsLayer {
                         val on = 1f - away.value
                         alpha = (on * 1.4f).coerceIn(0f, 1f)
