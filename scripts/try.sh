@@ -70,7 +70,7 @@ if ! git log -1 --format=%B | grep -q "full walk"; then
 # the drawn styles move all the time, and this machine draws every frame on its processor: they stand still for the walk
 quiet() { for K in animator_duration_scale transition_animation_scale window_animation_scale; do adb shell settings put global $K $1; done; }
 quiet 0; adb shell am force-stop $PKG; adb shell am start -n $PKG/.MainActivity > /dev/null; sleep 8
-on Search last; sleep 4; at 45 40; sleep 12; on Home; on Account; on Theme; on Paper; on "Use Paper"; sleep 2; on Home
+on Search last; on Hot; on "Last Christmas"; sleep 12; on Home; on Account; on Theme; on Paper; on "Use Paper"; sleep 2; on Home
 on "Open the player"; sleep 12; shot p_play; on "Open the lyrics"; sleep 25; shot p_words; sleep 6; shot p_words2; back; alive paper
 on Home; on Account; on Theme; on Code; on "Use Code"; sleep 2; on Home
 on "Open the player"; sleep 6; shot c_play1; sleep 3; shot c_play2; sleep 4; shot c_play3; sleep 60; shot c_play4; sleep 5; shot c_play5; on "Show or hide the terminal"; sleep 1; shot c_term; on QUEUE; shot c_queue; on AUDIO; shot c_audio; on TERMINAL; on Pause; shot c_paused; back; alive code

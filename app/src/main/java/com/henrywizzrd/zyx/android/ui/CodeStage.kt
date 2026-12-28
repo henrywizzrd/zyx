@@ -164,6 +164,10 @@ private class Pens(val face: Typeface, density: Float) {
     }
 }
 
+/** A phone whose graphics chip refuses one goes without it; the app does not fall over. */
+@RequiresApi(33)
+internal fun shaderOf(name: String, text: String): RuntimeShader? = runCatching { RuntimeShader(text) }.onFailure { AppLog.add("perf", "code: no $name on this phone: ${it.message?.take(300)} · ui/CodeStage.kt shaderOf()") }.getOrNull()
+
 // ---- the numbers of the wave and the galaxy (src/components/codePlayer/sceneMath.ts)
 
 private class Pose(val t: Float, val len: Float, val now: Float, val cols: Int, val rows: Int, val line: Float, val ax: Float, val still: Boolean)
@@ -399,10 +403,11 @@ fun CodeStage(rows: List<CodeRow>, active: Boolean, area: () -> Rect, onRow: (In
         }
     }
     val new = Build.VERSION.SDK_INT >= 33
-    val glass = remember { if (new) RuntimeShader(CODE_GLASS) else null }
-    val scene = remember(rows) { if (new) Scene(pens, rows.none { it.sung }) else null }
+    val glass = remember { if (new) shaderOf("glass", CODE_GLASS) else null }
+    val scene = remember(rows) { if (new) Scene(pens, rows.none { it.sung }).takeIf { it.works } else null }
     val layer = rememberGraphicsLayer()
-    val spread = if (new) SPREAD else 1f
+    val bent = glass != null
+    val spread = if (bent) SPREAD else 1f
     Spacer(
         Modifier.fillMaxSize().then(
             if (glass == null || !new) Modifier else Modifier.graphicsLayer {
@@ -428,8 +433,8 @@ fun CodeStage(rows: List<CodeRow>, active: Boolean, area: () -> Rect, onRow: (In
             val jolt = now.fly?.takeIf { rows.any { r -> r.sung } }?.let { shake(time - it.first.toFloat(), (it.second - it.first).toFloat()) } ?: 0f
             val a = area()
             // without the glass the page stands in the middle of the television itself
-            val midX = if (new) size.width / 2 else (a.left + a.width / 2) * density
-            val midY = if (new) size.height / 2 else (a.top + a.height / 2) * density
+            val midX = if (bent) size.width / 2 else (a.left + a.width / 2) * density
+            val midY = if (bent) size.height / 2 else (a.top + a.height / 2) * density
             val px = midX - c[0] * k
             val py = midY - (c[1] + jolt) * k
             translate(px, py) {
@@ -477,9 +482,12 @@ private fun DrawScope.typed(m: RowPic, rows: List<CodeRow>, i: Int, time: Float,
  */
 @RequiresApi(33)
 private class Scene(private val pens: Pens, private val galaxy: Boolean) {
-    private val small by lazy { RuntimeShader(if (galaxy) CODE_GALAXY else CODE_WAVE) }
+    private val drawn = if (galaxy) shaderOf("galaxy", CODE_GALAXY) else shaderOf("wave", CODE_WAVE)
+    private val glyphs = shaderOf("glyphs", CODE_GLYPHS)
+    val works = drawn != null && glyphs != null
+    private val small get() = drawn!!
     private val letters by lazy {
-        RuntimeShader(CODE_GLYPHS).apply {
+        glyphs!!.apply {
             val b = pens.strip()
             setInputBuffer("strip", BitmapShader(b, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP).apply { filterMode = BitmapShader.FILTER_MODE_LINEAR })
             setFloatUniform("letter", GX * LETTER * pens.res, ceil(GY * LETTER * pens.res))

@@ -232,8 +232,9 @@ private fun MapPicture() {
     val res = LocalResources.current
     val shader = remember {
         val b = android.graphics.BitmapFactory.decodeResource(res, R.drawable.code_map, android.graphics.BitmapFactory.Options().apply { inScaled = false })
-        RuntimeShader(CODE_MAP).apply { setInputBuffer("map", BitmapShader(b, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP).apply { filterMode = BitmapShader.FILTER_MODE_LINEAR }) }
+        shaderOf("map", CODE_MAP)?.apply { setInputBuffer("map", BitmapShader(b, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP).apply { filterMode = BitmapShader.FILTER_MODE_LINEAR }) }
     }
+    if (shader == null) return Spacer(Modifier.fillMaxSize().background(Color(0xFF0B1C2A)))
     Spacer(Modifier.fillMaxSize().drawBehind {
         shader.setFloatUniform("size", size.width / density, size.height / density)
         shader.setFloatUniform("px", density)
