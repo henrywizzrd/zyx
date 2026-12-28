@@ -26,7 +26,7 @@ import com.henrywizzrd.zyx.android.ui.openLink
 import com.henrywizzrd.zyx.android.ui.say
 import com.henrywizzrd.zyx.android.ui.toast
 
-class MainActivity : ComponentActivity() {
+class AppActivity : ComponentActivity() {
     private val stutter by lazy { Stutter(this) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,7 +36,7 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null) intent?.data?.let(::opened)
         if (first) window.decorView.post {
             first = false
-            AppLog.add("app", "first picture after ${SystemClock.uptimeMillis() - Process.getStartUptimeMillis()} ms · MainActivity.kt")
+            AppLog.add("app", "first picture after ${SystemClock.uptimeMillis() - Process.getStartUptimeMillis()} ms · AppActivity.kt")
         }
         window.decorView.postDelayed({ Engine.warm() }, 1500)
     }
@@ -52,6 +52,9 @@ class MainActivity : ComponentActivity() {
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-account") { goodbye.launch { Account.signIn("tester", "tester") }; return }
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-wrap") return com.henrywizzrd.zyx.android.ui.Wrap.open(androidx.compose.ui.geometry.Offset(390f, 300f))
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-wear") return com.henrywizzrd.zyx.android.ui.Kept.tryOn(link.lastPathSegment.orEmpty(), link.getQueryParameter("dark") == "1", link.getQueryParameter("look"))
+        if (link.scheme == "zyx-android" && link.host == "open") return
+        if (link.scheme == "zyx-android" && link.host == "play") return Now.begin()
+        if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-first") return com.henrywizzrd.zyx.android.ui.Kept.askAgain()
         if (BuildConfig.TRY_SOUND.isNotEmpty() && link.host == "try-library") Account.tryBring()
         else if (link.scheme == "zyx-android") Account.back(link) else if (!openLink(link.toString())) toast(say("Link này chưa mở được ở đây", "This link can't be opened here yet"))
     }
@@ -75,6 +78,8 @@ class MainActivity : ComponentActivity() {
             if (!Now.playing) Update.install(applicationContext, false)
         }
         Report.later()
+        com.henrywizzrd.zyx.android.ui.AppIcons.settle(applicationContext)
+        com.henrywizzrd.zyx.android.widget.Widgets.refresh(applicationContext)
         super.onStop()
     }
 

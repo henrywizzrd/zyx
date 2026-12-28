@@ -44,6 +44,7 @@ object Update {
 
     /** True when the question was answered. */
     suspend fun look(now: Boolean = false): Boolean {
+        if (com.henrywizzrd.zyx.android.BuildConfig.ASIDE) return true
         if (!now && System.currentTimeMillis() - asked < 30 * 60_000L) return true
         asked = System.currentTimeMillis()
         return try {

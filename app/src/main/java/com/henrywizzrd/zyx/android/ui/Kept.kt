@@ -17,7 +17,34 @@ object Kept {
     var searched by mutableStateOf<List<String>>(emptyList()); private set
     var autoplay by mutableStateOf(true); private set
 
-    /** The player's look: "frame", "classic", "minimal", "paper" or "code". */
+    /** The dock: "apple", "zyx" or "bar"; names under its tabs; the mini player inside the bar. */
+    var dock by mutableStateOf("apple"); private set
+    var dockNames by mutableStateOf(true); private set
+    var dockMerged by mutableStateOf(false); private set
+    fun dockOn(id: String) { dock = id; store.edit().putString("dock", id).apply() }
+    fun dockNamesOn(on: Boolean) { dockNames = on; store.edit().putBoolean("dockNames", on).apply() }
+    fun dockMergedOn(on: Boolean) { dockMerged = on; store.edit().putBoolean("dockMerged", on).apply() }
+
+    /** The looks of the two widgets, and the app icon: the one asked for and the one the home screen has. */
+    var widgetNow by mutableStateOf("match"); private set
+    var widgetStreak by mutableStateOf("match"); private set
+    var icon by mutableStateOf("Forest"); private set
+    var iconWorn by mutableStateOf("Forest"); private set
+    fun widgetNowOn(id: String) { widgetNow = id; store.edit().putString("widgetNow", id).apply() }
+    fun widgetStreakOn(id: String) { widgetStreak = id; store.edit().putString("widgetStreak", id).apply() }
+    fun iconOn(id: String) { icon = id; store.edit().putString("icon", id).apply() }
+    fun iconIsWorn(id: String) { iconWorn = id; store.edit().putString("iconWorn", id).apply() }
+
+    /** The first-run questions were answered or passed over. */
+    var asked by mutableStateOf(true); private set
+    fun nowAsked() { asked = true; store.edit().putBoolean("asked", true).apply() }
+    fun askAgain() { asked = false }
+
+    /** The Halo player's background: "album", "dot", "material", "pop", "black" or "white". */
+    var halo by mutableStateOf("album"); private set
+    fun haloOn(id: String) { halo = id; store.edit().putString("halo", id).apply() }
+
+    /** The player's look: "frame", "classic", "vinyl", "halo", "fireplace", "beach", "minimal", "paper" or "code". */
     var look by mutableStateOf("frame"); private set
 
     /** Library: how it is laid out ("covers2", "covers3", "columns", "list"), by name or in the listener's own order. */
@@ -92,6 +119,15 @@ object Kept {
         picked = store.getString("country", null).orEmpty()
         autoplay = store.getBoolean("autoplay", true)
         look = store.getString("look", null) ?: "frame"
+        halo = store.getString("halo", null) ?: "album"
+        dock = store.getString("dock", null) ?: "apple"
+        dockNames = store.getBoolean("dockNames", true)
+        dockMerged = store.getBoolean("dockMerged", false)
+        widgetNow = store.getString("widgetNow", null) ?: "match"
+        widgetStreak = store.getString("widgetStreak", null) ?: "match"
+        icon = store.getString("icon", null) ?: "Forest"
+        iconWorn = store.getString("iconWorn", null) ?: "Forest"
+        asked = store.getBoolean("asked", com.henrywizzrd.zyx.android.BuildConfig.TRY_SOUND.isNotEmpty())
         tongue = store.getString("tongue", null).orEmpty()
         buzz = store.getBoolean("buzz", true)
         shown = store.getBoolean("shown", true)

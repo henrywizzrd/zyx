@@ -89,6 +89,7 @@ fun Main() {
         }
     }
     StreakWatch(Front.times)
+    TurnWatch()
     LaunchedEffect(Account.me) { Feed.countNews() }
     LaunchedEffect(Pages.turn) { if (Pages.turn > 0 && Sheet.up) Sheet.close() }
     // Google came back while the sign-in page was gone (the system had ended the app meanwhile)
@@ -120,6 +121,7 @@ fun Main() {
                 PlayerSheet()
             }
         }
+        FirstRunHost()
         LyricToolHost()
         PopupHost()
         WrapHost()

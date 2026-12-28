@@ -312,7 +312,7 @@ private fun Line(name: String, value: String, onTap: () -> Unit) {
     }
 }
 
-private fun fold(s: String) = java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").lowercase()
+internal fun fold(s: String) = java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").lowercase()
 
 /** Where the listener is (ZYX Lab, src/components/CountryPicker.tsx): the country in use first, then the rest from A to Z. */
 fun openCountries() = Popup.open(fixed = true) { close ->

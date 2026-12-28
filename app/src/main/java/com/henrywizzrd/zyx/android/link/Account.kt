@@ -527,4 +527,21 @@ object Account {
         }
         return JSONObject().put("tracks", tracks).put("playlists", playlists).put("items", items)
     }
+
+    /** Whether this account has answered the first-run questions somewhere (ZYX Lab, src/data/about.ts); its country comes along. */
+    suspend fun aboutKnown(): Boolean = runCatching {
+        withContext(Dispatchers.IO) {
+            val row = org.json.JSONTokener(Server.ask("rpc/my_about", "{}", token())).nextValue() as? JSONObject ?: return@withContext null
+            row
+        }?.also { row -> row.optString("country").takeIf { it.length == 2 }?.let(com.henrywizzrd.zyx.android.ui.Kept::chooseCountry) } != null
+    }.getOrDefault(false)
+
+    /** Sends the answers to the signed-in account; a guest's stay on the phone. */
+    fun tellAbout(country: String, age: String?, job: String?) {
+        if (me == null) return
+        scope.launch(Dispatchers.IO) {
+            runCatching { Server.ask("rpc/set_about", JSONObject().put("p_country", country).put("p_age_group", age ?: JSONObject.NULL).put("p_occupation", job ?: JSONObject.NULL).put("p_language", com.henrywizzrd.zyx.android.ui.say("vi", "en")).toString(), token()) }
+                .onFailure { AppLog.add("error", "first-run answers not sent: ${it.message?.take(120)} · link/Account.kt tellAbout()") }
+        }
+    }
 }

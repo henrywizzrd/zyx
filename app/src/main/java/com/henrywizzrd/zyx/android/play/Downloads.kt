@@ -14,7 +14,7 @@ import android.widget.Toast
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
-import com.henrywizzrd.zyx.android.MainActivity
+import com.henrywizzrd.zyx.android.AppActivity
 import com.henrywizzrd.zyx.android.R
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Links
@@ -273,7 +273,7 @@ class DownloadService : Service() {
     }
 
     private fun note(): Notification {
-        val open = PendingIntent.getActivity(this, 1, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
+        val open = PendingIntent.getActivity(this, 1, Intent(this, AppActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
         val total = Downloads.total
         val at = total - Downloads.left
         return NotificationCompat.Builder(this, CHANNEL).setSmallIcon(R.drawable.ic_download).setContentTitle(say("Đang tải nhạc", "Downloading songs"))

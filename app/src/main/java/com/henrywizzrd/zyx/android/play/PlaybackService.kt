@@ -27,7 +27,7 @@ import androidx.media3.session.MediaSession
 import androidx.media3.session.MediaSessionService
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
-import com.henrywizzrd.zyx.android.MainActivity
+import com.henrywizzrd.zyx.android.AppActivity
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.LinkError
@@ -35,6 +35,7 @@ import com.henrywizzrd.zyx.android.link.Links
 import com.henrywizzrd.zyx.android.link.Net
 import com.henrywizzrd.zyx.android.log.AppLog
 import com.henrywizzrd.zyx.android.ui.Kept
+import com.henrywizzrd.zyx.android.widget.Widgets
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -93,7 +94,7 @@ class PlaybackService : MediaSessionService() {
             ExoPlayer.Builder(this).setMediaSourceFactory(DefaultMediaSourceFactory(source).setLoadErrorHandlingPolicy(Patience)).setAudioAttributes(music, false).build()
                 .also { it.trackSelectionParameters = it.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build() }
         }
-        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+        val open = PendingIntent.getActivity(this, 0, Intent(this, AppActivity::class.java), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         session = MediaSession.Builder(this, player).setSessionActivity(open).setCallback(Fill).build()
     }
 
@@ -103,6 +104,7 @@ class PlaybackService : MediaSessionService() {
         scope.cancel()
         refill = null
         Fx.player = null
+        Widgets.refresh(this)
         session?.run {
             player.release()
             release()
@@ -124,6 +126,10 @@ class PlaybackService : MediaSessionService() {
     }
 
     private inner class Watch(private val player: ExoPlayer) : Player.Listener {
+        override fun onEvents(player: Player, events: Player.Events) {
+            if (events.containsAny(Player.EVENT_MEDIA_ITEM_TRANSITION, Player.EVENT_PLAY_WHEN_READY_CHANGED, Player.EVENT_PLAYBACK_STATE_CHANGED)) Widgets.refresh(this@PlaybackService)
+        }
+
         private var counted = false // this play is in the history
 
         private fun count() {

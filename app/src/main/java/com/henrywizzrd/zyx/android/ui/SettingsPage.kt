@@ -106,6 +106,12 @@ fun SettingsPage(onBack: () -> Unit) {
                 Line(Glyphs.time, say("Lịch sử nghe", "Listening history")) { Pages.open(Place("history")) }
                 Line(Glyphs.globe, say("Quốc gia", "Country"), countryName(Kept.country)) { openCountries() }
             }
+            Group(null) {
+                val docks = mapOf("apple" to "Apple", "zyx" to "ZYX", "bar" to say("Thanh", "Bar"))
+                Line(Glyphs.phone, "Dock", docks[Kept.dock].orEmpty(), first = true) { Pages.open(Place("dock")) }
+                Line(Glyphs.spark, say("Icon app", "App icon")) { Pages.open(Place("icon")) }
+                Line(Glyphs.home, say("Widget màn hình chính", "Home screen widgets")) { Pages.open(Place("widgets")) }
+            }
             Group(say("Riêng tư", "Privacy"), say("Khi không lưu lịch sử, bài bạn nghe không vào Nghe gần đây, thống kê và chuỗi ngày. Báo cáo gồm kiểu máy, số lần lỗi và nhật ký của ngày app bị văng hoặc bị đứng.", "While history is paused, songs you play stay out of Recently played, the counts and your streak. Reports hold the phone model, counts, and the log of a day the app crashed or froze.")) {
                 val name = say("Gửi dữ liệu chẩn đoán", "Send diagnostics")
                 val quiet = say("Không lưu lịch sử nghe", "Pause listening history")
@@ -140,6 +146,7 @@ fun SettingsPage(onBack: () -> Unit) {
                         }
                     }
                 }
+                Line(Glyphs.bug, say("Xem nhật ký", "Read the log")) { Pages.open(Place("log")) }
                 Line(Glyphs.copy, say("Chép nhật ký hôm nay", "Copy today's log"), if (copied) say("Đã chép", "Copied") else "") {
                     scope.launch {
                         val text = withContext(Dispatchers.IO) { AppLog.days().firstOrNull()?.let(Report::text).orEmpty().takeLast(200_000) }
@@ -193,7 +200,7 @@ private fun Me() {
 @Composable
 private fun Looks() {
     val c = LocalColors.current
-    val looks = listOf("frame" to say("Khung vuông", "Frame"), "classic" to say("Cổ điển", "Classic"), "minimal" to say("Tối giản", "Minimal"), "paper" to say("Giấy", "Paper"), "code" to "Code")
+    val looks = PlayerLooks.all.map { it to PlayerLooks.name(it) }
     Group(say("Giao diện", "Appearance")) {
         Row(Modifier.block(c).padding(vertical = 14.dp), Arrangement.spacedBy(16.dp)) {
             Spacer(Modifier.size(88.dp, 158.dp).drawBehind {
@@ -211,7 +218,7 @@ private fun Looks() {
             Column(Modifier.weight(1f).height(158.dp), Arrangement.Center) {
                 Pick(say("Giao diện", "Theme"), c.called()) { Pages.open(Place("theme")) }
                 Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
-                Pick("Player", looks.first { it.first == Kept.look }.second) { openChoice("Player", looks, Kept.look) { Kept.chooseLook(it) } }
+                Pick("Player", PlayerLooks.name(Kept.look)) { openChoice("Player", looks, Kept.look) { Kept.chooseLook(it) } }
             }
         }
     }
@@ -232,7 +239,7 @@ private val SIGNS: Map<String, Glyph>
 
 /** A name, a card of rows, and under it what they mean (src/components/SettingsUI.tsx). */
 @Composable
-private fun Group(name: String?, foot: String = "", content: @Composable ColumnScope.() -> Unit) {
+internal fun Group(name: String?, foot: String = "", content: @Composable ColumnScope.() -> Unit) {
     val c = LocalColors.current
     if (c.code) return Column(Modifier.padding(top = 12.dp).wide(8.dp).fillMaxWidth().window().padding(horizontal = 14.dp).padding(top = if (name == null) 2.dp else 0.dp, bottom = if (foot.isBlank()) 2.dp else 12.dp)) {
         if (name != null) WinBar(name, SIGNS[name] ?: Glyphs.settings, Modifier.wide(14.dp))
@@ -264,7 +271,7 @@ private fun Tongues() {
 }
 
 @Composable
-private fun Line(glyph: Glyph, name: String, value: String = "", first: Boolean = false, color: Color = LocalColors.current.text, end: (@Composable () -> Unit)? = null, onTap: (() -> Unit)? = null) {
+internal fun Line(glyph: Glyph, name: String, value: String = "", first: Boolean = false, color: Color = LocalColors.current.text, end: (@Composable () -> Unit)? = null, onTap: (() -> Unit)? = null) {
     val c = LocalColors.current
     if (!first && !c.material) Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
     Row(Modifier.fillMaxWidth().block(c).height(52.dp).then(if (onTap != null) Modifier.tap(null, 0.98f, onClick = onTap) else Modifier), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {

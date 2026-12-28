@@ -116,6 +116,7 @@ fun PlayerSheet() {
         }
     }
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
+    LaunchedEffect(Sheet.up) { if (!Sheet.up) PlayerPick.open = false }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
 
     val c0 = LocalColors.current
@@ -170,7 +171,7 @@ fun PlayerSheet() {
             translationX = box.left
             translationY = box.top
             alpha = ((v - 0.1f) / 0.35f).coerceIn(0f, 1f)
-        }) { when (Kept.look) { "minimal" -> MinimalPlayer(); "classic" -> ClassicPlayer(); "paper" -> PaperPlayer(); "code" -> CodePlayer(); else -> FramePlayer() } }
+        }) { Box(Modifier.fillMaxSize().holdToPick(Sheet.up)) { if (PlayerPick.open) PlayerPicker() else PlayerOf(Kept.look) } }
 
         Spacer(Modifier.fillMaxSize().drawBehind {
             val v = Sheet.p.value
@@ -196,7 +197,7 @@ private fun BarLetters() {
     val minimal = look == "minimal"
     // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
     val night = !Sheet.up && Pages.stack.lastOrNull()?.kind == "collection" // always a dark room
-    val light = !night && LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
+    val light = !night && LyricTool.at?.dark != true && if (Sheet.up) !PlayerPick.open && lightPlayer(look, dark) else !dark || BarInk.dark
     val low = !night && LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal || look == "classic" && (c0.dot || c0.material))
     LaunchedEffect(light, low) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {

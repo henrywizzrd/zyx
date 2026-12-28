@@ -20,6 +20,11 @@ android {
         // the emulator is refused by YouTube: there every song plays one test sound served by scripts/try.sh
         val tryout = providers.gradleProperty("emulator").isPresent
         buildConfigField("String", "TRY_SOUND", if (tryout) "\"http://10.0.2.2:8123/sound.m4a\"" else "\"\"")
+        // -Paside: a copy that installs next to the real app, with its own name and data, and never renews itself
+        val aside = providers.gradleProperty("aside").isPresent
+        if (aside) applicationId = "com.henrywizzrd.zyx.android.lab"
+        manifestPlaceholders["appName"] = if (aside) "ZYX thử" else "ZYX Android"
+        buildConfigField("Boolean", "ASIDE", aside.toString())
         manifestPlaceholders["cleartext"] = tryout.toString()
         buildConfigField("String", "COMMIT", "\"${(System.getenv("GITHUB_SHA") ?: "local").take(8)}\"")
     }

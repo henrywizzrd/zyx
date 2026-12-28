@@ -291,6 +291,12 @@ object Now {
     }
 
     /** Any picture, the right way up, about [px] points large. */
+    internal suspend fun bitmap(context: Context, from: Any, px: Int): Bitmap? =
+        (SingletonImageLoader.get(context).execute(ImageRequest.Builder(context).data(from).size(px).allowHardware(false).build()) as? SuccessResult)?.image?.toBitmap()
+
+    /** Starts the song that is there, for a press on the widget while the player was gone. */
+    fun begin() = with { if (!it.playWhenReady || it.playbackState == Player.STATE_IDLE) start(it) }
+
     internal suspend fun bitmap(from: Any, px: Int, hardware: Boolean): Bitmap? {
         val ask = ImageRequest.Builder(app).data(from).size(px).allowHardware(hardware).build()
         return (SingletonImageLoader.get(app).execute(ask) as? SuccessResult)?.image?.toBitmap()

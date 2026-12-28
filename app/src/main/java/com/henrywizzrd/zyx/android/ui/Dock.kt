@@ -121,6 +121,8 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
     val touch = LocalHapticFeedback.current
     val scope = rememberCoroutineScope()
     val bottom = dockBottom(WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())
+    if (Kept.dock == "zyx") return DockOne(tab, bottom, onTab)
+    if (Kept.dock == "bar") return DockBar(tab, bottom, onTab)
     val small = remember { Animatable(0f) }
     LaunchedEffect(DockState.small) { small.animateTo(if (DockState.small) 1f else 0f, spring(0.9f, 420f)) }
     LaunchedEffect(tab) { DockState.small = false }
@@ -197,7 +199,7 @@ fun BoxScope.Dock(tab: Tab, onTab: (Tab) -> Unit) {
                             Arrangement.Center, Alignment.CenterHorizontally,
                         ) {
                             Icon(glyphOf(t), 26.dp, if (on) c.onChosen else c.text)
-                            Words(nameOf(t), 10.sp, if (c.code) Modifier.padding(bottom = 6.dp) else Modifier.padding(top = 2.dp), if (on) (if (c.material) c.onChosen else c.chosenName) else c.text, FontWeight.SemiBold)
+                            if (Kept.dockNames) Words(nameOf(t), 10.sp, if (c.code) Modifier.padding(bottom = 6.dp) else Modifier.padding(top = 2.dp), if (on) (if (c.material || c.toon) c.onChosen else c.chosenName) else c.text, FontWeight.SemiBold)
                         }
                     }
                 }
@@ -260,7 +262,7 @@ private fun Modifier.mark(c: Colors, on: Boolean) = if (!c.code) this else drawB
     drawRoundRect(if (on) Mint.mint else Color(0xFF5D7299), Offset((size.width - w) / 2, size.height - 6.dp.toPx() - h), Size(w, h), CornerRadius(h / 2))
 }
 
-private fun miniFade(): Float = 1f - (Sheet.p.value / 0.12f).coerceIn(0f, 1f)
+internal fun miniFade(): Float = 1f - (Sheet.p.value / 0.12f).coerceIn(0f, 1f)
 
 /** Laid out always, but placed only while [seen]: neither drawn nor touchable otherwise. */
 internal fun Modifier.only(seen: () -> Boolean): Modifier = layout { m, k ->
@@ -278,7 +280,7 @@ private fun DrawScope.line(c: Colors, at: Long) {
     if (part > 0f) drawRoundRect(if (c.code) c.accent else c.text, Offset(x, y), Size(wide * part, h), CornerRadius(h / 2))
 }
 
-private fun glyphOf(t: Tab) = when (t) {
+internal fun glyphOf(t: Tab) = when (t) {
     Tab.Home -> Glyphs.home
     Tab.Library -> Glyphs.library
     Tab.Live -> Glyphs.live
@@ -294,7 +296,7 @@ fun nameOf(t: Tab) = when (t) {
 
 /** The mini player: a pill the player grows out of. */
 @Composable
-private fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
+internal fun Mini(short: Boolean, live: Boolean, modifier: Modifier) {
     val c = LocalColors.current
     val song = Now.song // nothing chosen yet: the pill stays and says so
     val scope = rememberCoroutineScope()
