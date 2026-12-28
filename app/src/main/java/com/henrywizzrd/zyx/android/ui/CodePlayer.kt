@@ -197,7 +197,7 @@ private fun prompt(more: AnnotatedString.Builder.() -> Unit) = buildAnnotatedStr
     more()
 }
 
-private fun clockOf(s: Int) = "${s / 60}:${"%02d".format(s % 60)}"
+private fun minutesOf(s: Int) = "${s / 60}:${"%02d".format(s % 60)}"
 private val MODES = listOf("off", "8d", "hall", "water", "epic")
 
 @Composable
@@ -253,7 +253,7 @@ private fun ColumnScope.Terminal(tab: String, onTab: (String) -> Unit, onHide: (
             Row(Modifier.fillMaxWidth().height(44.dp).tap("${s.title}, ${s.artist}", 0.98f) { Now.jump(Now.index + 1 + i); onTab("term"); answer("play \"${s.title}\"") }, Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                 Term("${i + 1}", D, Modifier.width(22.dp))
                 Rich(buildAnnotatedString { append(s.title); withStyle(SpanStyle(D)) { append(" // ${s.artist}") } }, Modifier.weight(1f))
-                if (s.seconds > 0) Term(clockOf(s.seconds), D)
+                if (s.seconds > 0) Term(minutesOf(s.seconds), D)
             }
         } else {
             itemsIndexed(MODES) { _, m ->
@@ -299,7 +299,7 @@ private fun TimeBlocks(onHeld: (Boolean) -> Unit) {
     }
     val second by remember { derivedStateOf { (part() * Now.lengthMs / 1000).toInt() } }
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Term(clockOf(second))
+        Term(minutesOf(second))
         Spacer(
             Modifier.weight(1f).height(44.dp).padding(horizontal = 12.dp).semantics {
                 contentDescription = say("Thời gian", "Time")
@@ -326,6 +326,6 @@ private fun TimeBlocks(onHeld: (Boolean) -> Unit) {
                 for (i in 0 until BLOCKS) drawRect(if (i < n) Color(0xFFFFD84A) else Color(0xFF1E2331), Offset(i * (one + gap), (size.height - tall) / 2), Size(one, tall))
             },
         )
-        Term(clockOf((Now.lengthMs / 1000).toInt()), D)
+        Term(minutesOf((Now.lengthMs / 1000).toInt()), D)
     }
 }
