@@ -112,7 +112,7 @@ fun ListCover(thumb: String?, kind: String, size: Dp, round: Dp) {
 fun FindField(text: String, hint: String, onText: (String) -> Unit, modifier: Modifier = Modifier, back: Color = LocalColors.current.card, end: @Composable () -> Unit = {}) {
     val c = LocalColors.current
     val focus = LocalFocusManager.current
-    Row(modifier.height(if (c.paper) 46.dp else 40.dp).then(if (c.paper) Modifier.pressed(c, CircleShape, Color(0x33000000)) else if (c.code) Modifier.pressed(c, RoundedCornerShape(12.dp)) else Modifier.background(back, CircleShape)).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+    Row(modifier.height(if (c.paper) 46.dp else 40.dp).then(if (c.paper) Modifier.pressed(c, CircleShape, Color(0x33000000)) else if (c.code) Modifier.pressed(c, RoundedCornerShape(12.dp)) else if (c.dot) Modifier.pressed(c, CircleShape) else Modifier.background(back, CircleShape)).padding(start = 14.dp, end = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
         Icon(Glyphs.find, 17.dp, c.soft)
         BasicTextField(
             text, onText, Modifier.weight(1f), textStyle = TextStyle(color = c.text, fontSize = 15.sp).face(LocalColors.current), singleLine = true, cursorBrush = SolidColor(c.accent),
@@ -297,7 +297,7 @@ private fun Shelf(s: Shelved, layout: String, w: Dp, modifier: Modifier) {
                 Words(s.sub, 13.sp, color = c.soft)
             }
         }
-        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).raised(c, RoundedCornerShape(if (c.code) 13.dp else 18.dp), if (c.code) Mint.block else c.card, s.key.hashCode()).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+        "columns" -> Row(modifier.fillMaxWidth().height(62.dp).tile(c, RoundedCornerShape(if (c.code) 13.dp else 18.dp), if (c.code) Mint.block else c.card, s.key.hashCode()).padding(6.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
             Face(s, 50.dp, 12.dp)
             Column(Modifier.weight(1f)) {
                 Words(s.title, 13.sp, weight = FontWeight.Bold)

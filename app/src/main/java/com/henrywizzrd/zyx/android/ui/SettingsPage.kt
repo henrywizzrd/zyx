@@ -108,6 +108,8 @@ fun SettingsPage(onBack: () -> Unit) {
                 val name = say("Gửi dữ liệu chẩn đoán", "Send diagnostics")
                 val quiet = say("Không lưu lịch sử nghe", "Pause listening history")
                 Line(Glyphs.unseen, quiet, first = true, end = { Switch(quiet, Kept.paused) { Kept.pause(it) } })
+                val hearing = say("Cho xem bài đang nghe", "Show what I'm playing")
+                Line(Glyphs.live, hearing, end = { Switch(hearing, Kept.shown) { Kept.showHearing(it) } })
                 Line(Glyphs.bug, name, end = { Switch(name, Kept.report) { Kept.switchReport(it) } })
             }
             Group(say("Cập nhật", "Updates"), "ZYX Android ${BuildConfig.VERSION_NAME}, ${BuildConfig.COMMIT}. $frames") {

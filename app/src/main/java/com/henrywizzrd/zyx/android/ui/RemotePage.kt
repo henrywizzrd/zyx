@@ -49,6 +49,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.henrywizzrd.zyx.android.link.Attached
 import com.henrywizzrd.zyx.android.keep.Fetched
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.keep.Saved
@@ -100,7 +101,7 @@ fun Glow(thumb: String?, height: Dp, list: LazyListState) {
 }
 
 @Composable
-private fun top() = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+internal fun top() = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
 
 @Composable
 private fun Failed(onAgain: () -> Unit) = Note(if (Net.online) say("Không tải được. Thử lại nhé", "Couldn't load this. Please try again") else say("Đang mất mạng", "You're offline"), onAgain)
@@ -209,6 +210,7 @@ private fun openRemoteMenu(place: Place, title: String, got: Collected) = Popup.
         val web = when (place.kind) { "album" -> "https://music.youtube.com/browse/${place.id}\n"; "playlist" -> "https://music.youtube.com/playlist?list=${place.id}\n"; else -> "" }
         close.then { context.shareText("$title\n$web" + if (place.kind == "shared") "zyx://s/${place.id}" else say("Mở trong ZYX: ", "In ZYX: ") + "zyx://yt/${place.kind}/${place.id}") }
     }
+    PopRow(say("Đăng lên hồ sơ", "Post to profile")) { close.then { if (mayAct()) Pages.open(Place("compose").with(Attached(if (place.kind == "shared") "playlist" else place.kind, place.id, title, sub.orEmpty(), thumb, null, if (place.kind == "shared") "shared" else "yt", null))) } }
     val by = got.ownerId
     if (by != null) PopRow(say("Xem nghệ sĩ", "Go to artist"), got.owner) { close.then { Pages.open(Place("artist", by).named(got.owner.orEmpty(), null)) } }
     Spacer(Modifier.height(16.dp))
@@ -228,6 +230,7 @@ private fun openArtistMenu(id: String, name: String, thumb: String?) = Popup.ope
     val follows = Library.isSaved("artist", id)
     PopRow(if (follows) say("Bỏ theo dõi", "Unfollow") else say("Theo dõi", "Follow")) { Library.keep(Saved("artist", id, name, "", thumb), !follows); close() }
     PopRow(say("Chia sẻ", "Share")) { close.then { context.shareText("$name\nhttps://music.youtube.com/channel/$id") } }
+    PopRow(say("Đăng lên hồ sơ", "Post to profile")) { close.then { if (mayAct()) Pages.open(Place("compose").with(Attached("artist", id, name, "", thumb, null, "yt", null))) } }
     Spacer(Modifier.height(16.dp))
 }
 
@@ -289,7 +292,7 @@ fun ArtistPage(place: Place, onBack: () -> Unit) {
                 a != null -> {
                     if (a.songs.isNotEmpty()) item("songs", "head") { Head(say("Bài nổi bật", "Top songs")) }
                     itemsIndexed(a.songs, { _, s -> s.id }, { _, _ -> "song" }) { i, s -> SongRow(s, i + 1) { Now.play(a.songs, i) } }
-                    itemsIndexed(a.rows, { i, r -> "$i:${r.title}" }, { _, _ -> "shelf" }) { _, r -> Shelves(listOf(r)) }
+                    itemsIndexed(a.rows, { i, r -> "$i:${r.title}" }, { _, _ -> "shelf" }) { _, r -> Shelves(listOf(r), true) }
                 }
                 source.failed -> item("failed") { Failed { source.load(true) } }
                 else -> waiting()

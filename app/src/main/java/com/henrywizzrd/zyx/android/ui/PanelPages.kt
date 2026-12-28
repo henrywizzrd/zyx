@@ -91,7 +91,7 @@ fun NewsPage(onBack: () -> Unit) {
         else items(now, { it.id }) { n ->
             val name = n.who?.name ?: "ZYX"
             var followed by remember(n.id) { mutableStateOf(n.followed) }
-            Row(Modifier.fillMaxWidth().padding(vertical = 9.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().tap(null, 0.98f) { n.who?.let { openPerson(it.id) } }.padding(vertical = 9.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                 Box {
                     Portrait(n.who, 44.dp)
                     if (!n.read) Spacer(Modifier.align(Alignment.TopEnd).size(11.dp).background(c.page, CircleShape).padding(2.dp).background(Color(0xFFFF453A), CircleShape))
@@ -185,7 +185,7 @@ fun openMyCode() = Popup.open { close ->
         }
         PopField(entry, { if (it.text.length <= 60) entry = it; note = null }, say("Nhập mã của bạn bè", "Enter a friend's code"), Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 14.dp), say("Nhập mã của bạn bè", "Enter a friend's code"), ImeAction.Search) { if (entry.text.isNotBlank()) find() }
         // once a code is typed, the button looks it up
-        PopButtons(null, if (entry.text.isNotBlank()) Btn(say("Tìm", "Find"), busy = busy) { find() } else Btn(say("Chia sẻ", "Share")) { close.then { context.shareText(say("Nghe nhạc cùng mình trên ZYX. Mã của mình: $code", "Listen with me on ZYX. My code: $code")) } })
+        PopButtons(Btn(say("Quét mã", "Scan")) { close.then { Pages.open(Place("scan")) } }, if (entry.text.isNotBlank()) Btn(say("Tìm", "Find"), busy = busy) { find() } else Btn(say("Chia sẻ", "Share")) { close.then { context.shareText(say("Nghe nhạc cùng mình trên ZYX. Mã của mình: $code", "Listen with me on ZYX. My code: $code")) } })
     } else {
         Column(Modifier.fillMaxWidth().padding(top = 44.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             PopFace(f.avatar, f.name, Color(f.color), 112.dp)
@@ -195,15 +195,7 @@ fun openMyCode() = Popup.open { close ->
     }
 }
 
-/** Where ZYX can be supported (ZYX Lab, src/screens/SupportScreen.tsx); both open in the browser. */
-fun openSupport() = Popup.open { close ->
-    val context = LocalContext.current
-    fun go(url: String) = close.then { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }.onFailure { context.toast(url) } }
-    PopTitle(say("Ủng hộ ZYX", "Support ZYX"), say("Tiền ủng hộ dùng để trả máy chủ. ZYX luôn miễn phí.", "Donations pay for the server. ZYX stays free."), 36.dp)
-    PopButtons(Btn("PayPal") { go("https://paypal.me/Tysonneee") }, Btn("Ko-fi") { go("https://ko-fi.com/henrywizzrd") }, top = 24.dp)
-}
-
-private fun partName(id: String) = when (id) {
+internal fun partName(id: String) = when (id) {
     "mine" -> say("Playlist của bạn", "Your playlists")
     "recent" -> say("Nghe gần đây", "Recently played")
     "moment" -> say("Dành cho lúc này", "For right now")
@@ -211,31 +203,4 @@ private fun partName(id: String) = when (id) {
     "artists" -> say("Nghệ sĩ bạn nghe nhiều", "Top artists")
     "foryou" -> say("Gợi ý cho bạn", "Recommended for you")
     else -> "Playlist picks"
-}
-
-/** Which sections Home shows, and in which order. */
-@Composable
-fun HomeEditPage(onBack: () -> Unit) {
-    val c = LocalColors.current
-    val order = Kept.home
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(start = PAGE_SIDE, end = PAGE_SIDE, bottom = dockSpace())) {
-        PageHead(say("Chỉnh Home", "Edit Home"), onBack)
-        Column(Modifier.fillMaxWidth().raised(c, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp)) {
-            order.forEachIndexed { i, id ->
-                fun move(to: Int) = Kept.arrangeHome(order.toMutableList().apply { add(to, removeAt(i)) }, Kept.away)
-                if (i > 0) Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
-                val on = id !in Kept.away
-                Row(Modifier.fillMaxWidth().height(56.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Words(partName(id), 16.sp, Modifier.weight(1f).graphicsLayer { alpha = if (on) 1f else 0.5f }, weight = FontWeight.Medium)
-                    for (up in listOf(true, false)) {
-                        val can = if (up) i > 0 else i < order.lastIndex
-                        Box(Modifier.size(40.dp, 44.dp).tap(if (up) say("Đưa lên", "Move up") else say("Đưa xuống", "Move down"), 0.88f, can) { move(if (up) i - 1 else i + 1) }, Alignment.Center) { Icon(Glyphs.arrow, 19.dp, if (can) c.soft else c.line, Modifier.graphicsLayer { rotationZ = if (up) 180f else 0f }) }
-                    }
-                    Spacer(Modifier.width(8.dp))
-                    Switch(partName(id), on) { Kept.arrangeHome(order, if (it) Kept.away - id else Kept.away + id) }
-                }
-            }
-        }
-        Big(say("Đặt lại", "Reset"), Modifier.padding(top = 16.dp), filled = false) { Kept.arrangeHome(Kept.HOME, emptySet()) }
-    }
 }

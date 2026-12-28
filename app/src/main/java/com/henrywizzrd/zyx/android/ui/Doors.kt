@@ -249,19 +249,20 @@ fun Modifier.wide(): Modifier = layout { content, limits ->
 
 /** An artist is round, everything else a rounded square. */
 @Composable
-fun CardTile(card: Card, size: Dp = 132.dp, corner: Dp = 16.dp) {
+fun CardTile(card: Card, size: Dp = 132.dp, corner: Dp = 16.dp, trays: Boolean = false) {
     val c = LocalColors.current
     val round = card.kind == "artist"
-    Column(Modifier.width(size).tap(card.title, 0.96f, onHold = card.song?.let { s -> { openSongMenu(s) } }) { openCard(card) }, horizontalAlignment = if (round) Alignment.CenterHorizontally else Alignment.Start) {
-        Cover(card.thumb, size, if (round) size / 2 else corner)
+    val tray = trays && c.dot && !round // Dot: the cover gives the room the tray takes
+    Column(Modifier.width(size).tap(card.title, 0.96f, onHold = card.song?.let { s -> { openSongMenu(s) } }) { openCard(card) }.then(if (tray) Modifier.tray(c, corner) else Modifier), horizontalAlignment = if (round) Alignment.CenterHorizontally else Alignment.Start) {
+        Cover(card.thumb, if (tray) size - TRAY * 2 else size, if (round) size / 2 else corner)
         Words(card.title, 14.sp, Modifier.padding(top = 8.dp), weight = FontWeight.Bold)
         if (card.sub.isNotEmpty()) Words(card.sub, 12.sp, color = c.soft)
     }
 }
 
 @Composable
-fun CardRow(cards: List<Card>, size: Dp = 132.dp, corner: Dp = 16.dp) = LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-    items(cards, { "${it.kind}:${it.id}" }) { CardTile(it, size, corner) }
+fun CardRow(cards: List<Card>, size: Dp = 132.dp, corner: Dp = 16.dp, trays: Boolean = false) = LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+    items(cards, { "${it.kind}:${it.id}" }) { CardTile(it, size, corner, trays) }
 }
 
 /** Room above a section; Paper needs more, a sheet's edge lies in it. */
@@ -275,7 +276,7 @@ fun Head(text: String, onTap: (() -> Unit)? = null) = if (LocalColors.current.co
 
 /** Shelves of YouTube Music, one under the other. */
 @Composable
-fun Shelves(rows: List<Shelf>) = Column { for (r in rows) { if (r.title.isNotEmpty()) Head(r.title) else Spacer(Modifier.height(16.dp)); CardRow(r.cards) } }
+fun Shelves(rows: List<Shelf>, trays: Boolean = false) = Column { for (r in rows) { if (r.title.isNotEmpty()) Head(r.title) else Spacer(Modifier.height(16.dp)); CardRow(r.cards, trays = trays) } }
 
 /** Grey boxes while a row is on its way. */
 @Composable

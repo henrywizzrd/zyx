@@ -108,6 +108,7 @@ fun openMe() {
         Column(Modifier.fillMaxWidth().padding(top = 36.dp), horizontalAlignment = Alignment.CenterHorizontally) { Avatar(96.dp, Kept.worn) }
         PopTitle(looks?.let { "${it.name} #${it.tag}" } ?: me.username, Account.follows?.let { say("${it.first} người theo dõi", "${it.first} followers") }, 14.dp)
         Spacer(Modifier.height(14.dp))
+        PopRow(say("Trang của tôi", "My page")) { close.then { openPerson(me.id) } }
         PopRow(say("Sửa hồ sơ", "Edit profile")) { close.then { Pages.open(Place("profile")) } }
         PopRow(say("Chia sẻ hồ sơ", "Share profile")) { close.then { context.shareText(say("${looks?.name ?: me.username} trên ZYX: zyx/${me.username}", "${looks?.name ?: me.username} on ZYX: zyx/${me.username}")) } }
         PopRow(say("Mã QR của tôi", "My QR code")) { close.then { openMyCode() } }
@@ -194,6 +195,9 @@ fun ProfilePage(onBack: () -> Unit) {
     val pick = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { if (it != null) take(forAvatar, it) }
     val shot = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { if (it) take(forAvatar, Uri.fromFile(shotFile(context))) }
 
+    fun shoot() = runCatching { shot.launch(FileProvider.getUriForFile(context, "${context.packageName}.shared", shotFile(context))) }.onFailure { context.toast(say("Không mở được máy ảnh", "Couldn't open the camera")) }.let { }
+    val lens = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { if (it) shoot() else context.toast(say("ZYX chưa được phép dùng máy ảnh", "ZYX may not use the camera yet")) }
+
     fun ask(avatar: Boolean) {
         if (sending != null) return
         forAvatar = avatar
@@ -207,9 +211,7 @@ fun ProfilePage(onBack: () -> Unit) {
             if (at != null) PopRow(say("Xoá ảnh", "Remove picture"), danger = true) { close.then { send(avatar, null) } }
             PopButtons(
                 Btn(say("Chụp ảnh", "Take photo")) {
-                    close.then {
-                        runCatching { shot.launch(FileProvider.getUriForFile(context, "${context.packageName}.shared", shotFile(context))) }.onFailure { context.toast(say("Không mở được máy ảnh", "Couldn't open the camera")) }
-                    }
+                    close.then { if (context.checkSelfPermission(android.Manifest.permission.CAMERA) == android.content.pm.PackageManager.PERMISSION_GRANTED) shoot() else lens.launch(android.Manifest.permission.CAMERA) }
                 },
                 Btn(say("Chọn ảnh", "Choose photo")) {
                     close.then {

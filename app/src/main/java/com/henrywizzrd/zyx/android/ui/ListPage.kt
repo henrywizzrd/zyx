@@ -54,6 +54,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.henrywizzrd.zyx.android.link.Attached
 import com.henrywizzrd.zyx.android.keep.Entry
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Net
@@ -281,6 +282,7 @@ private fun openListMenu(place: Place, title: String, about: String, thumb: Stri
         context.toast(say("Đã thêm vào hàng đợi", "Added to queue"))
         close()
     }
+    if (place.kind == "local" || place.kind == "liked") PopRow(say("Đăng lên hồ sơ", "Post to profile")) { close.then { if (mayAct()) Pages.open(Place("compose").with(Attached("playlist", place.id, title, songCount(songs.size), thumb, null, place.kind, com.henrywizzrd.zyx.android.link.Account.me?.id))) } }
     if (place.kind == "local") {
         PopRow(say("Đổi tên", "Rename")) { openInput(say("Đổi tên playlist", "Rename playlist"), title, say("Lưu", "Save"), about = About(thumb, songCount(songs.size))) { if (it.isNotEmpty()) Library.rename(place.id, it) } }
         PopRow(say("Đổi ảnh bìa", "Change cover")) { runCatching { pick.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }.onFailure { context.toast(say("Không mở được thư viện ảnh", "Couldn't open your photo library")) } }

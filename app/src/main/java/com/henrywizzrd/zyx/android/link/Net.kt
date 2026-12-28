@@ -14,7 +14,7 @@ object Net {
 
     fun open(context: Context) {
         val system = context.getSystemService(ConnectivityManager::class.java)
-        online = system.activeNetwork != null
+        online = system.activeNetwork != null || com.henrywizzrd.zyx.android.BuildConfig.TRY_SOUND.isNotEmpty()
         runCatching {
             system.registerDefaultNetworkCallback(object : ConnectivityManager.NetworkCallback() {
                 override fun onAvailable(network: Network) = turn(true)

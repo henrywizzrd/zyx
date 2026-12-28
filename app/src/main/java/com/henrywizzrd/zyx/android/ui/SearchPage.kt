@@ -57,6 +57,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
+import com.henrywizzrd.zyx.android.link.Author
+import com.henrywizzrd.zyx.android.link.Feed
+import com.henrywizzrd.zyx.android.link.People
 import com.henrywizzrd.zyx.android.link.Card
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Found
@@ -75,14 +78,16 @@ import kotlinx.coroutines.delay
 import java.util.Locale
 
 private enum class Shelf { Taste, Hot, Recent, Genres }
-private enum class Kind { all, song, album, artist, youtube }
+private enum class Kind { all, song, album, artist, youtube, people }
 
 /** Kept outside the page: another tab and back finds it as it was. */
 private object Search {
     var text by mutableStateOf("")
     var asked by mutableStateOf<String?>(null) // what was searched; null while typing or before
     var kind by mutableStateOf(Kind.all)
-    var shelf by mutableStateOf(Shelf.Hot)
+    var shelf by mutableStateOf(Shelf.valueOf(Kept.searchLook.tab))
+    var allGenres by mutableStateOf(false)
+    var people by mutableStateOf<List<Pair<Author, Int>>?>(null)
     var typing by mutableStateOf<Typing?>(null)
     var found by mutableStateOf<Found?>(null)
     var foundFor: Pair<String, Kind>? = null
@@ -116,8 +121,15 @@ fun SearchPage() {
     val focus = LocalFocusManager.current
     val s = Search
     var focused by remember { mutableStateOf(false) }
+    val look = Kept.searchLook
+    LaunchedEffect(look.kind, look.tab) { s.shelf = Shelf.valueOf(look.tab) }
 
     val week = Hot.week(Kept.country)
+    if (look.kind == "browse") LaunchedEffect(week, Net.online) {
+        week.load()
+        if (Taste.ready) Taste.songs.load()
+        Hot.genres.load()
+    }
     LaunchedEffect(s.shelf, week, Net.online) {
         when (s.shelf) {
             Shelf.Taste -> if (Taste.ready) Taste.songs.load()
@@ -141,8 +153,15 @@ fun SearchPage() {
         val q = s.asked ?: return@LaunchedEffect
         if (s.foundFor == q to s.kind && s.found != null) return@LaunchedEffect
         s.found = null
+        s.people = null
         s.failed = false
         try {
+            if (s.kind == Kind.people) {
+                val word = q.lowercase()
+                val exact = if (word.startsWith("zyx/") || word.startsWith("@")) Feed.byCode(q) else null
+                s.people = listOfNotNull(exact).map { it to -1 } + People.find(word.removePrefix("zyx/").removePrefix("@")).filter { it.first.id != exact?.id }
+                return@LaunchedEffect
+            }
             s.found = Engine.search(q, s.kind.name)
             s.foundFor = q to s.kind
         } catch (e: CancellationException) {
@@ -165,11 +184,17 @@ fun SearchPage() {
         when {
             s.asked != null -> {
                 item("kinds", "words") {
-                    WordTabs(listOf(Kind.all to say("Tất cả", "All"), Kind.song to say("Bài hát", "Songs"), Kind.album to "Album", Kind.artist to say("Nghệ sĩ", "Artists"), Kind.youtube to "YouTube"), s.kind) { s.kind = it }
+                    WordTabs(listOf(Kind.all to say("Tất cả", "All"), Kind.song to say("Bài hát", "Songs"), Kind.album to "Album", Kind.artist to say("Nghệ sĩ", "Artists"), Kind.youtube to "YouTube", Kind.people to say("Người dùng", "People")), s.kind) { s.kind = it }
                 }
                 val found = s.found
                 when {
                     s.failed -> item("failed", "note") { Note(say("Không tải được kết quả. Kiểm tra mạng rồi thử lại", "Couldn't load the results. Check your connection and try again")) { s.turn++ } }
+                    s.kind == Kind.people -> {
+                        val who = s.people
+                        if (who == null) waiting()
+                        else if (who.isEmpty()) item("none", "note") { Note(say("Không tìm thấy ai tên \"${s.asked}\"", "Nobody called \"${s.asked}\"")) }
+                        else itemsIndexed(who, { _, p -> "p:${p.first.id}" }, { _, _ -> "person" }) { _, p -> PersonRow(p.first, p.second) }
+                    }
                     found == null -> waiting()
                     else -> {
                         val all = s.kind == Kind.all
@@ -202,8 +227,27 @@ fun SearchPage() {
                 itemsIndexed(Kept.searched, key = { _, w -> "o:$w" }, contentType = { _, _ -> "word" }) { _, w -> WordRow(w, { Kept.forget(w) }) { focus.clearFocus(); s.ask(w) } }
             }
             else -> {
-                item("shelves", "words") {
-                    WordTabs(listOf(Shelf.Taste to say("Cho bạn", "For you"), Shelf.Hot to "Hot", Shelf.Recent to say("Gần đây", "Recent"), Shelf.Genres to say("Thể loại", "Genres")), s.shelf) { s.shelf = it }
+                val names = listOf(Shelf.Taste to say("Cho bạn", "For you"), Shelf.Hot to "Hot", Shelf.Recent to say("Gần đây", "Recent"), Shelf.Genres to say("Thể loại", "Genres"))
+                if (look.kind == "browse") {
+                    browse(look, week, { Pages.open(Place("section", "trending")) }, s.allGenres) { s.allGenres = !s.allGenres }
+                    return@LazyColumn
+                }
+                val songs = when (s.shelf) { Shelf.Hot -> week.value; Shelf.Taste -> Taste.songs.value?.takeIf { Taste.ready }; Shelf.Recent -> Library.recent; else -> null }.orEmpty()
+                if (look.kind == "shelf" && s.shelf != Shelf.Genres && songs.isNotEmpty()) {
+                    val why = if (s.shelf == Shelf.Taste) say("Hợp gu của bạn", "Fits your taste") else null
+                    item("stage", "stage") { if (look.side) Stage(songs.take(6), why, s.shelf, { Rail(names, s.shelf) { s.shelf = it } }) { Now.play(songs, it) } else Column { WordTabs(names, s.shelf) { s.shelf = it }; Stage(songs.take(6), why, s.shelf, null) { Now.play(songs, it) } } }
+                    itemsIndexed(songs.drop(6), key = { _, song -> "k:${song.id}" }, contentType = { _, _ -> "song" }) { i, song -> SongRow(song, if (s.shelf == Shelf.Hot) i + 7 else null) { Now.play(songs, i + 6) } }
+                    return@LazyColumn
+                }
+                if (look.kind == "shelf" && look.side) item("shelves", "words") { Row(Modifier.padding(top = 18.dp)) { Rail(names, s.shelf) { s.shelf = it } } }
+                else item("shelves", "words") { WordTabs(names, s.shelf) { s.shelf = it } }
+                if (look.kind == "wall" && s.shelf != Shelf.Genres && songs.isNotEmpty()) {
+                    wall(songs, look) { Now.play(songs, it) }
+                    return@LazyColumn
+                }
+                if (look.kind == "list" && s.shelf != Shelf.Genres && songs.isNotEmpty()) {
+                    itemsIndexed(songs, key = { _, song -> "l:${song.id}" }, contentType = { _, _ -> "song" }) { i, song -> SongRow(song, if (look.numbers) i + 1 else null, look.compact) { Now.play(songs, i) } }
+                    return@LazyColumn
                 }
                 when (s.shelf) {
                     Shelf.Hot -> shelf("h", week) { Note(say("Chưa có bảng nhạc hot", "No chart yet")) }
@@ -231,7 +275,12 @@ fun SearchPage() {
             }
         }
     }
-    TabTop(nameOf(Tab.Search), s.list::far, { AvatarButton() }, pic = free || !c.paper)
+    TabTop(nameOf(Tab.Search), s.list::far, {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (s.asked == null && s.text.isBlank() && !focused) TopButton(when (look.kind) { "shelf" -> Glyphs.shelfSign; "wall" -> Glyphs.gridSign; "list" -> Glyphs.listSign; else -> Glyphs.appsSign }, say("Bố cục tìm kiếm", "Search layout")) { Pages.open(Place("searchlook")) }
+            AvatarButton()
+        }
+    }, pic = free || !c.paper)
 }
 
 /** Songs that come from the network: grey while they are on their way. */
@@ -297,11 +346,11 @@ fun Cover(url: String?, size: Dp, round: Dp, modifier: Modifier = Modifier, shar
 }
 
 @Composable
-fun SongRow(song: Song, number: Int?, onPlay: () -> Unit) {
+fun SongRow(song: Song, number: Int?, compact: Boolean = false, onPlay: () -> Unit) {
     val c = LocalColors.current
-    Row(Modifier.fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(song) }, onClick = onPlay).padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().tap(null, 0.98f, onHold = { openSongMenu(song) }, onClick = onPlay).padding(vertical = if (compact) 3.dp else 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         if (number != null) Box(Modifier.width(24.dp), Alignment.Center) { Words("$number", 15.sp, color = c.soft, weight = FontWeight.Bold) }
-        Cover(song.thumb, 54.dp, 13.dp, Modifier.rimmed(c, 13.dp))
+        Cover(song.thumb, if (compact) 42.dp else 54.dp, if (compact) 10.dp else 13.dp, Modifier.rimmed(c, if (compact) 10.dp else 13.dp))
         Column(Modifier.weight(1f)) {
             Words(song.title, 15.5.sp, color = if (Now.song?.id == song.id) c.mark else c.text, weight = FontWeight.SemiBold)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -347,7 +396,7 @@ private fun Field(focused: Boolean, onFocus: (Boolean) -> Unit) {
 }
 
 @Composable
-private fun <T> WordTabs(tabs: List<Pair<T, String>>, at: T, onPick: (T) -> Unit) {
+internal fun <T> WordTabs(tabs: List<Pair<T, String>>, at: T, onPick: (T) -> Unit) {
     val c = LocalColors.current
     Row(Modifier.wide().padding(top = 10.dp).horizontalScroll(rememberScrollState()).padding(horizontal = PAGE_SIDE - 4.dp), Arrangement.spacedBy(8.dp)) {
         for ((t, name) in tabs) Box(Modifier.height(44.dp).semantics { selected = t == at }.tap(null) { onPick(t) }.padding(horizontal = 4.dp), Alignment.Center) {

@@ -31,6 +31,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.graphicsLayer
+import com.henrywizzrd.zyx.android.link.Attached
 import com.henrywizzrd.zyx.android.link.Song
 import com.henrywizzrd.zyx.android.log.Stutter
 import kotlinx.coroutines.CancellationException
@@ -38,7 +39,7 @@ import kotlinx.coroutines.launch
 
 /**
  * A page over the tabs. Songs: "liked", "downloads", "history", "local" (own playlist, by id), "playlist" and "album" (YouTube
- * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "import", "missing", "settings", "signin", "news", "theme", "home" (its sections), "collection", "compose", "profile" (editing it).
+ * Music), "shared" (a ZYX user's), "trending" (by country). Others: "artist", "genre", "user" (by id), "support", "statement", "section" (what stands behind a part of Home, by its name), "import", "missing", "settings", "signin", "news", "theme", "home" (its sections), "collection", "compose", "profile" (editing it).
  */
 @Immutable
 data class Place(val kind: String, val id: String = kind) {
@@ -47,10 +48,11 @@ data class Place(val kind: String, val id: String = kind) {
     var thumb: String? = null; private set
     var color = 0xFF5B3CC4; private set
 
-    /** The song a new post starts with. */
-    var song: Song? = null; private set
+    /** What a new post starts with. */
+    var attached: Attached? = null; private set
 
-    fun with(song: Song): Place = apply { this.song = song }
+    fun with(song: Song): Place = with(attach(song))
+    fun with(it: Attached): Place = apply { attached = it }
 
     fun named(title: String, thumb: String?, color: Long = 0xFF5B3CC4): Place = apply {
         this.title = title
@@ -62,7 +64,7 @@ data class Place(val kind: String, val id: String = kind) {
     internal val x = Animatable(1f)
 
     /** Takes the dock's place as well. */
-    val over get() = kind == "signin" || kind == "compose" || kind == "profile"
+    val over get() = kind == "signin" || kind == "compose" || kind == "profile" || kind == "scan"
 }
 
 /** Pages opened over the four tabs. */
@@ -118,6 +120,12 @@ fun PageHost(over: Boolean) {
 private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
     "artist" -> ArtistPage(place, leave)
     "genre" -> GenrePage(place, leave)
+    "user" -> UserPage(place, leave)
+    "scan" -> ScanPage(leave)
+    "searchlook" -> SearchLookPage(leave)
+    "support" -> SupportPage(leave)
+    "statement" -> StatementPage(leave)
+    "section" -> SectionPage(place, leave)
     "playlist", "album", "shared", "trending" -> RemotePage(place, leave)
     "import" -> ImportPage(leave)
     "settings" -> SettingsPage(leave)
@@ -126,7 +134,7 @@ private fun Page(place: Place, leave: () -> Unit) = when (place.kind) {
     "home" -> HomeEditPage(leave)
     "collection" -> CollectionPage(leave)
     "profile" -> ProfilePage(leave)
-    "compose" -> ComposePage(place.song, leave)
+    "compose" -> ComposePage(place.attached, leave)
     "missing" -> MissingPage(place, leave)
     "signin" -> SignInPage(leave)
     else -> ListPage(place, leave)

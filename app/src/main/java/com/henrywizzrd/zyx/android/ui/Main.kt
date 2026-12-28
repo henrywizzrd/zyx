@@ -46,6 +46,11 @@ object Front {
     var times by mutableIntStateOf(0)
 }
 
+/** The colours worn now, for what is opened outside the composition. */
+object Worn {
+    var now: Colors = Wear().colors(true)
+}
+
 /** The open page, for the frame counter. */
 object OpenPage {
     var name = "home"
@@ -59,7 +64,7 @@ private object Still : HapticFeedback {
 @Composable
 fun Main() {
     val phone = isSystemInDarkTheme()
-    val c = remember(Kept.wear, phone) { Kept.wear.colors(phone) }
+    val c = remember(Kept.wear, phone) { Kept.wear.colors(phone).also { Worn.now = it } }
     val tab = Tabs.at
     LaunchedEffect(tab, Pages.stack.isEmpty()) {
         if (Pages.stack.isNotEmpty()) return@LaunchedEffect

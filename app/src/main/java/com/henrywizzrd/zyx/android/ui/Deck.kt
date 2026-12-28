@@ -1,5 +1,13 @@
 package com.henrywizzrd.zyx.android.ui
 
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.unit.Dp
+import androidx.compose.runtime.Immutable
+import androidx.compose.foundation.border
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.AnimationVector1D
 import androidx.compose.animation.core.animateFloatAsState
@@ -60,43 +68,118 @@ import kotlin.math.ceil
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** The colours of the tape deck in the Default style (ZYX Lab, src/components/deck/look.ts). */
+/**
+ * The colours and shapes of the tape deck in each style (ZYX Lab, src/components/deck/look.ts). [bar]: how thick the lines are,
+ * [dotted]: the curve is a row of dots, [spot]: the points on it, [side]: Crossfade and Sleep.
+ */
+@Immutable
+internal class DeckLook(
+    val id: String, val sheet: Color, val ink: Color, val on: Color, val soft: Color, val screen: Color, val line: Color, val grid: Color, val rail: Color, val knob: Color, val dark: Color,
+    val tick: Color, val tickBig: Color, val needle: Color, val button: Color, val buttonOn: Color, val buttonInk: Color, val buttonInkOn: Color,
+    val shell: Color, val raised: Color, val metal: Color, val label: Color, val stripes: List<Color>, val print: Color, val pack: Color,
+    val swells: List<Color>, val deep: Color, val foam: Color, val phones: Color,
+    val tray: Color? = null, val lip: Color? = null, val face: List<Color> = emptyList(), val faceOn: List<Color> = emptyList(), val lamp: Color = needle, val lampOff: Color = tick,
+    val keyInk: Color = ink, val keyInkOn: Color = ink, val gap: Dp = 6.dp, val keyRound: Dp = 18.dp, val keyRoundOn: Dp = keyRound, val round: Dp = 34.dp, val glass: Dp = 16.dp,
+    val bar: Float = 4f, val dotted: Boolean = false, val spot: Float = 8f,
+)
+
+private fun hsl(h: Float, s: Float, l: Float) = Color.hsl(h.mod(360f), s, l)
+
+/** The deck of the Default style: cream keys on a dark warm body. */
+private val TAPE = run {
+    fun tone(s: Float, l: Float) = hsl(44f, s, l)
+    DeckLook(
+        "default", tone(0.18f, 0.125f), tone(0.6f, 0.92f), tone(1f, 0.91f), tone(0.26f, 0.64f), tone(0.28f, 0.06f), tone(0.84f, 0.64f), Color(0x1AFFFFFF), tone(0.28f, 0.16f), tone(0.45f, 0.84f), tone(0.18f, 0.125f),
+        tone(0.18f, 0.47f), tone(0.4f, 0.75f), Color(0xFFE4572E), tone(0.2f, 0.19f), tone(1f, 0.91f), tone(0.6f, 0.92f), tone(0.18f, 0.125f),
+        tone(0.24f, 0.187f), tone(0.23f, 0.276f), tone(0.18f, 0.47f), tone(0.53f, 0.866f), listOf(Color(0xFFD98E32), Color(0xFFB4502F), Color(0xFF3F5A55)), Color(0xFF26231A), Color(0xFF5A3D22),
+        listOf(Color(0xFF6FA39A), Color(0xFF3F7C77), Color(0xFF2B5F60), Color(0xFF1D494E)), Color(0xFF071619), Color(0xFFE3F1E6), Color(0xFFF3D9A0),
+        tray = tone(0.33f, 0.047f), lip = tone(0.21f, 0.53f), face = listOf(tone(0.5f, 0.875f), tone(0.34f, 0.752f)), faceOn = listOf(tone(0.28f, 0.705f), tone(0.33f, 0.77f)),
+        lamp = Color(0xFFD9431B), lampOff = Color(0x4026231A), keyInk = tone(0.18f, 0.125f), keyInkOn = tone(0.18f, 0.125f), gap = 3.dp, keyRound = 6.dp, round = 36.dp, bar = 3f,
+    )
+}
+
+private fun greys(vararg c: Long) = c.map { Color(0xFF000000 or it) }
+
+private fun deckOf(c: Colors): DeckLook = when (c.style) {
+    "dot" -> {
+        val t = c.text
+        DeckLook(
+            "dot", c.float, t, t, if (c.dark) Color(0xFF9A9A94) else Color(0xFF62625E), c.sunk, t, if (c.dark) Color(0x17FFFFFF) else Color(0x17000000), if (c.dark) Color(0xFF262626) else Color(0xFFC6C6C2), t, c.page,
+            if (c.dark) Color(0xFF5C5C58) else Color(0xFFA8A8A3), t, Color(0xFFFF453A), if (c.dark) Color(0xFF2C2C2C) else Color(0xFFEAEAE6), t, t, c.page,
+            if (c.dark) Color(0xFF1D1D1D) else Color(0xFF2B2B2B), if (c.dark) Color(0xFF333333) else Color(0xFF414141), Color(0xFF6A6A66), Color(0xFFF2F2EE), greys(0xC9C9C4, 0x8C8C87, 0xFF453A), Color(0xFF0A0A0A), Color(0xFF575754),
+            if (c.dark) greys(0x5B5B58, 0x40403E, 0x2B2B2A, 0x1C1C1B) else greys(0x8F8F8B, 0x6B6B67, 0x4A4A47, 0x333331), if (c.dark) Color.Black else Color(0xFF0A0A0A), if (c.dark) Color(0xFFF2F2EE) else Color.White, if (c.dark) Color(0xFFF2F2EE) else Color.White,
+            face = listOf(if (c.dark) Color(0xFF1F1F1F) else c.card), faceOn = listOf(if (c.dark) Color(0xFF343434) else Color(0xFFE3E3DF)), lampOff = if (c.dark) Color(0xFF050505) else Color(0xFFCFCFCB), gap = 8.dp, bar = 5f, dotted = true, spot = 6f,
+        )
+    }
+    "minimal" -> {
+        val t = c.text
+        DeckLook(
+            "minimal", c.card, t, t, c.soft, if (c.dark) Color(0xFF0D0D0D) else Color(0xFFDEDEDE), t, if (c.dark) Color(0x17FFFFFF) else Color(0x17000000), c.tonal, t, c.page,
+            if (c.dark) Color(0xFF5C5C5C) else Color(0xFFA8A8A8), t, t, c.tonal, t, t, c.page,
+            if (c.dark) Color(0xFF1D1D1D) else Color(0xFF2B2B2B), if (c.dark) Color(0xFF333333) else Color(0xFF414141), Color(0xFF6A6A6A), Color(0xFFF2F2F2), greys(0xC9C9C9, 0x8C8C8C, 0x5A5A5A), Color(0xFF0A0A0A), Color(0xFF575757),
+            if (c.dark) greys(0x5B5B5B, 0x404040, 0x2B2B2B, 0x1C1C1C) else greys(0x8F8F8F, 0x6B6B6B, 0x4A4A4A, 0x333333), if (c.dark) Color.Black else Color(0xFF0A0A0A), if (c.dark) Color(0xFFF2F2F2) else Color.White, if (c.dark) Color(0xFFF2F2F2) else Color.White,
+            face = listOf(c.tonal), faceOn = listOf(t), lamp = c.page, lampOff = t.copy(alpha = 0.25f), keyInkOn = c.page, glass = 18.dp, spot = 7f,
+        )
+    }
+    "code" -> DeckLook(
+        "code", Mint.win, Mint.text, Mint.text, Mint.dim, Color(0xFF0B1120), Mint.mint, Color(0x219DB0CC), Color(0xFF24344F), Mint.mint, Mint.ink,
+        Color(0xFF3B5480), Mint.dim, Mint.sky, Mint.block, Mint.mint, Mint.text, Mint.ink,
+        Color(0xFF182545), Color(0xFF24365C), Color(0xFF5D7299), Color(0xFFDDF7F1), listOf(Mint.mint, Mint.green, Mint.sky), Mint.ink, Color(0xFF0B1120),
+        greys(0x82DCCC, 0x00AA84, 0x0E6E7A, 0x0B3B55), Color(0xFF0B1120), Color(0xFFE6FFF8), Mint.text,
+        face = listOf(Mint.block), faceOn = listOf(Mint.on), lamp = Mint.mint, lampOff = Color(0xFF3B5480), keyInkOn = Mint.onInk, keyRound = 13.dp, round = 22.dp, glass = 14.dp, bar = 3f, spot = 6f,
+    )
+    "paper" -> inkOf(c.scene).let { p ->
+        DeckLook(
+            "paper", c.sheet, p.cream, p.cream, c.soft, p.field, p.sung, Color(0x1FFFFAF0), p.field, p.sung, p.past,
+            p.land[0], c.soft, Color(0xFFEC6A45), c.tonal, p.sung, p.cream, p.past,
+            p.land[0], p.tones[0], p.unsung, p.cream, listOf(p.sung, if (c.scene == "sea") Color(0xFFC4532F) else Color(0xFFD2784A), p.tones[1]), p.past, p.field,
+            listOf(p.deep[0], p.deep[1], p.deep[2], p.deep[4]), p.field, Color(0xFFFBF7EC), p.cream,
+            tray = Color(0x54000000), lip = Color(0x45000000), face = listOf(p.rim), faceOn = listOf(p.sung), lampOff = Color(0x33000000), keyInk = p.past, keyInkOn = p.past, gap = 4.dp, keyRound = 13.dp, glass = 18.dp, bar = 4f,
+        )
+    }
+    "material" -> {
+        val h = FloatArray(3).also { android.graphics.Color.colorToHSV(c.accent.toArgb(), it) }.let { if (it[1] < 0.08f) 262f else it[0] }
+        DeckLook(
+            "material", c.card, c.text, c.text, c.soft, c.float, c.accent, if (c.dark) Color(0x1AFFFFFF) else Color(0x17000000), c.line, c.accent, c.onAccent,
+            c.line, c.soft, c.accent, c.tonal, c.accent, c.text, c.onAccent,
+            hsl(h, 0.35f, 0.48f), hsl(h, 0.36f, 0.61f), hsl(h, 0.7f, 0.87f), hsl(h, 0.4f, 0.96f), listOf(hsl(h, 0.8f, 0.87f), hsl(h, 0.5f, 0.68f), hsl(h + 60, 0.25f, 0.46f)), hsl(h, 0.1f, 0.12f), hsl(h, 0.36f, 0.28f),
+            listOf(hsl(h, 0.75f, 0.84f), hsl(h, 0.55f, 0.7f), hsl(h, 0.42f, 0.58f), hsl(h, 0.35f, 0.48f)), hsl(h, 0.8f, 0.14f), Color.White, hsl(h + 60, 0.9f, 0.92f),
+            face = listOf(c.tonal), faceOn = listOf(c.accent), lamp = c.onAccent, lampOff = c.text.copy(alpha = 0.2f), keyInkOn = c.onAccent, keyRound = 16.dp, keyRoundOn = 32.dp, round = 28.dp, glass = 24.dp, bar = 5f, spot = 9f,
+        )
+    }
+    else -> TAPE
+}
+
+/** The look worn now; set each time the deck is opened. */
 internal object Deck {
-    private fun tone(s: Float, l: Float) = Color.hsl(44f, s, l)
-    val sheet = tone(0.18f, 0.125f)
-    val ink = tone(0.6f, 0.92f)
-    val on = tone(1f, 0.91f)
-    val soft = tone(0.26f, 0.64f)
-    val screen = tone(0.28f, 0.06f)
-    val line = tone(0.84f, 0.64f)
-    val grid = Color(0x1AFFFFFF)
-    val rail = tone(0.28f, 0.16f)
-    val knob = tone(0.45f, 0.84f)
-    val dark = tone(0.18f, 0.125f) // on the keys and the knobs
-    val tick = tone(0.18f, 0.47f)
-    val tickBig = tone(0.4f, 0.75f)
-    val needle = Color(0xFFE4572E)
-    val tray = tone(0.33f, 0.047f)
-    val lip = tone(0.21f, 0.53f)
-    val faceOn = listOf(tone(0.28f, 0.705f), tone(0.33f, 0.77f))
-    val face = listOf(tone(0.5f, 0.875f), tone(0.34f, 0.752f))
-    val lamp = Color(0xFFD9431B)
-    val button = tone(0.2f, 0.19f)
+    var worn by mutableStateOf(TAPE)
+        private set
 
-    // the tape
-    val shell = tone(0.24f, 0.187f)
-    val raised = tone(0.23f, 0.276f)
-    val metal = tone(0.18f, 0.47f)
-    val label = tone(0.53f, 0.866f)
-    val stripes = listOf(Color(0xFFD98E32), Color(0xFFB4502F), Color(0xFF3F5A55))
-    val print = Color(0xFF26231A)
-    val pack = Color(0xFF5A3D22)
-
-    // the sea
-    val swells = listOf(Color(0xFF6FA39A), Color(0xFF3F7C77), Color(0xFF2B5F60), Color(0xFF1D494E))
-    val deep = Color(0xFF071619)
-    val foam = Color(0xFFE3F1E6)
-    val phones = Color(0xFFF3D9A0)
+    fun wear(c: Colors) { worn = deckOf(c) }
+    val sheet get() = worn.sheet
+    val ink get() = worn.ink
+    val on get() = worn.on
+    val soft get() = worn.soft
+    val screen get() = worn.screen
+    val line get() = worn.line
+    val grid get() = worn.grid
+    val rail get() = worn.rail
+    val knob get() = worn.knob
+    val dark get() = worn.dark
+    val tick get() = worn.tick
+    val tickBig get() = worn.tickBig
+    val needle get() = worn.needle
+    val shell get() = worn.shell
+    val raised get() = worn.raised
+    val metal get() = worn.metal
+    val label get() = worn.label
+    val stripes get() = worn.stripes
+    val print get() = worn.print
+    val pack get() = worn.pack
+    val swells get() = worn.swells
+    val deep get() = worn.deep
+    val foam get() = worn.foam
+    val phones get() = worn.phones
 }
 
 internal const val PAGE_H = 184f
@@ -125,7 +208,14 @@ private fun times(v: Float) = "%.2f".format(java.util.Locale.US, v).trimEnd('0')
  * press-down keys that change the sound, and four flat buttons. The display shows the page of the key pressed last; all pages
  * are equally high. Concert hall and Underwater are heard alone: the rest is locked while one is on and comes back after.
  */
-fun openSound() = Popup.open(round = 36.dp, back = Deck.sheet) {
+fun openSound() {
+    Deck.wear(Worn.now)
+    Popup.open(round = Deck.worn.round, back = Deck.sheet) { Tape() }
+}
+
+@Composable
+private fun Tape() {
+    val k = Deck.worn
     var side by remember { mutableStateOf<String?>(null) } // the page of Crossfade or Sleep is up
     var front by remember { mutableStateOf("reverb") } // both on: the one pressed last
     var live by remember { mutableStateOf<Float?>(null) } // what is under the needle while its scale is pulled
@@ -163,7 +253,7 @@ fun openSound() = Popup.open(round = 36.dp, back = Deck.sheet) {
     }
     Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 22.dp, bottom = 22.dp)) {
         Box(Modifier.height(48.dp), Alignment.CenterStart) { Words(say("Chế độ âm thanh", "Audio mode"), 20.sp, color = Deck.ink, weight = FontWeight.SemiBold) }
-        BoxWithConstraints(Modifier.padding(top = 4.dp).fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Deck.screen)) {
+        BoxWithConstraints(Modifier.padding(top = 4.dp).fillMaxWidth().clip(RoundedCornerShape(k.glass)).background(Deck.screen).then(if (k.id == "code") Modifier.border(1.dp, Mint.edge, RoundedCornerShape(k.glass)) else if (k.id == "dot") Modifier.pressed(Worn.now, RoundedCornerShape(k.glass), Deck.screen) else Modifier)) {
             val w = maxWidth.value
             Column {
                 Box(Modifier.fillMaxWidth().height((TOP_H + PAGE_H + FOOT_H).dp)) {
@@ -220,7 +310,7 @@ fun openSound() = Popup.open(round = 36.dp, back = Deck.sheet) {
                 }
             }
         }
-        Row(Modifier.padding(top = 16.dp).fillMaxWidth().background(Deck.tray, RoundedCornerShape(18.dp)).padding(start = 3.dp, end = 3.dp, top = 3.dp, bottom = 8.dp), Arrangement.spacedBy(3.dp)) {
+        Row(Modifier.padding(top = 16.dp).fillMaxWidth().then(k.tray?.let { Modifier.background(it, RoundedCornerShape(18.dp)).padding(start = k.gap, end = k.gap, top = k.gap, bottom = 8.dp) } ?: Modifier), Arrangement.spacedBy(k.gap)) {
             DeckKey(0, say("Vang", "Reverb"), say("Tiếng vang", "Reverb"), vast, alone || epic) { press("reverb", vast) { Fx.switchReverb(!Fx.reverb) } }
             DeckKey(1, say("Nhà hát", "Hall"), say("Nhà hát", "Concert hall"), hall, sea) { press("hall", hall) { Fx.solo("hall") } }
             DeckKey(2, say("Nước", "Water"), say("Dưới nước", "Underwater"), sea, hall) { press("sea", sea) { Fx.solo("water") } }
@@ -246,34 +336,47 @@ internal fun DeckWord(text: String, on: Boolean? = null, line: Boolean = false, 
 
 @Composable
 private fun RowScope.DeckKey(i: Int, label: String, name: String, on: Boolean, locked: Boolean, onTap: () -> Unit) {
+    val k = Deck.worn
     val touch = LocalHapticFeedback.current
     val finger = remember { MutableInteractionSource() }
     val held by finger.collectIsPressedAsState()
     val sunk = on || held // a key goes down under the finger, before it changes
     val down = animateFloatAsState(if (sunk) 1f else 0f, tween(120), label = "key")
+    val tape = k.id == "default"
+    val deep = if (tape || k.id == "paper") 4 else if (k.id == "dot") 3 else 0
+    val shape = RoundedCornerShape(if (on) k.keyRoundOn else k.keyRound)
     Column(
         Modifier.weight(1f).height(88.dp).semantics { contentDescription = name }
             .toggleable(on, finger, null, !locked, Role.Switch) { touch.performHapticFeedback(HapticFeedbackType.ContextClick); onTap() }
-            .graphicsLayer { translationY = 4.dp.toPx() * down.value }
-            .drawBehind {
-                val big = CornerRadius(15.dp.toPx())
-                val small = CornerRadius(6.dp.toPx())
-                fun face(y: Float) = Path().apply { addRoundRect(RoundRect(0f, y, size.width, size.height + y, if (i == 0) big else small, if (i == 3) big else small, if (i == 3) big else small, if (i == 0) big else small)) }
-                if (down.value < 1f) drawPath(face(5.dp.toPx() * (1 - down.value)), Deck.lip)
-                drawPath(face(0f), Brush.verticalGradient(if (sunk) Deck.faceOn else Deck.face))
-                if (sunk) drawPath(face(0f), Brush.verticalGradient(0f to Color(0x4D000000), 0.06f to Color.Transparent))
-            }.padding(horizontal = 3.dp, vertical = 14.dp),
+            .graphicsLayer { translationY = deep.dp.toPx() * down.value }
+            .then(
+                when {
+                    tape || k.id == "paper" -> Modifier.drawBehind {
+                        val big = CornerRadius((if (tape) 15.dp else k.keyRound).toPx())
+                        val small = CornerRadius(k.keyRound.toPx())
+                        fun face(y: Float) = Path().apply { addRoundRect(RoundRect(0f, y, size.width, size.height + y, if (i == 0) big else small, if (i == 3) big else small, if (i == 3) big else small, if (i == 0) big else small)) }
+                        if (down.value < 1f) drawPath(face(5.dp.toPx() * (1 - down.value)), k.lip!!)
+                        val colours = if (sunk) k.faceOn else k.face
+                        if (colours.size > 1) drawPath(face(0f), Brush.verticalGradient(colours)) else drawPath(face(0f), colours[0])
+                        if (sunk) drawPath(face(0f), Brush.verticalGradient(0f to Color(0x4D000000), 0.06f to Color.Transparent))
+                    }
+                    k.id == "dot" -> if (sunk) Modifier.pressed(Worn.now, shape, k.faceOn[0]) else Modifier.raised(Worn.now, shape, k.face[0])
+                    k.id == "code" -> Modifier.background(if (on) k.faceOn[0] else k.face[0], shape).border(1.dp, if (on) Mint.green else Mint.blockEdge, shape)
+                    else -> Modifier.background(if (on) k.faceOn[0] else k.face[0], shape)
+                },
+            ).padding(horizontal = 3.dp, vertical = 14.dp),
         Arrangement.SpaceBetween, Alignment.CenterHorizontally,
     ) {
-        Spacer(Modifier.size(24.dp, 4.dp).background(if (on) Deck.lamp else Color(0x4026231A), RoundedCornerShape(2.dp)))
-        Words(label, 14.sp, Modifier.graphicsLayer { alpha = if (locked) 0.38f else 1f }, color = Deck.dark, weight = FontWeight.SemiBold, align = TextAlign.Center)
+        Spacer((if (k.id == "dot") Modifier.size(8.dp) else Modifier.size(24.dp, 4.dp)).background(if (on) k.lamp else k.lampOff, CircleShape))
+        Words(label, 14.sp, Modifier.graphicsLayer { alpha = if (locked) 0.38f else 1f }, color = if (on) k.keyInkOn else k.keyInk, weight = FontWeight.SemiBold, align = TextAlign.Center)
     }
 }
 
 @Composable
 private fun RowScope.DeckButton(name: String, now: String, on: Boolean, locked: Boolean = false, onTap: () -> Unit) {
-    val ink = if (on) Deck.dark else Deck.ink
-    Column(Modifier.weight(1f).height(58.dp).semantics { selected = on }.tap(name, 0.96f, !locked, onClick = onTap).background(if (on) Deck.on else Deck.button, RoundedCornerShape(18.dp)).padding(horizontal = 4.dp), Arrangement.Center, Alignment.CenterHorizontally) {
+    val k = Deck.worn
+    val ink = if (on) k.buttonInkOn else k.buttonInk
+    Column(Modifier.weight(1f).height(58.dp).semantics { selected = on }.tap(name, 0.96f, !locked, onClick = onTap).background(if (on) k.buttonOn else k.button, RoundedCornerShape(18.dp)).padding(horizontal = 4.dp), Arrangement.Center, Alignment.CenterHorizontally) {
         Words(name, if (name.length > 8) 13.sp else 15.sp, color = ink.copy(alpha = if (locked) 0.38f else 1f), weight = FontWeight.SemiBold)
         Words(now, 12.sp, color = ink.copy(alpha = if (locked) 0.3f else 0.7f), weight = FontWeight.SemiBold)
     }

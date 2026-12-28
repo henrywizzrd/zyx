@@ -146,6 +146,21 @@ object Posts {
         if (!p.reposted) tell(say("Đã đăng lại", "Reposted"))
     }
 
+    /** A post of one's own goes from every list at once, and comes back when the server keeps it. */
+    fun remove(post: Post, tell: (String) -> Unit) {
+        gone = gone + post.id
+        work.launch {
+            try {
+                Feed.remove(post.id)
+            } catch (e: Exception) {
+                gone = gone - post.id
+                AppLog.add("feed", "post not removed: ${e.message?.take(120)} · ui/FeedPage.kt")
+                tell(say("Có lỗi, thử lại sau nhé", "Something went wrong, try again later"))
+            }
+        }
+    }
+    var gone by mutableStateOf<Set<String>>(emptySet()); private set
+
     // ---- comments
 
     fun comments(post: Post): List<Comment>? = threads[post.id]
@@ -251,13 +266,15 @@ private fun NewHere() {
     }
 }
 
-private fun openPoster(p: Poster) = Popup.open(fixed = true) {
+private fun openPoster(p: Poster) = Popup.open(fixed = true) { it ->
     Row(Modifier.fillMaxWidth().padding(start = 22.dp, end = 22.dp, top = 34.dp, bottom = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         PopFace(p.who.avatar, p.who.name, Color(p.who.color), 42.dp)
         Column(Modifier.weight(1f)) {
             Words(p.who.name, 16.sp, weight = FontWeight.SemiBold)
             Words(ago(p.posts.first().at), 13.5.sp, color = LocalColors.current.soft)
         }
+        val close = it
+        Box(Modifier.height(38.dp).tap(null, 0.96f) { close.then { openPerson(p.who.id) } }.background(LocalColors.current.fill, CircleShape).padding(horizontal = 16.dp), Alignment.Center) { Words(say("Hồ sơ", "Profile"), 14.sp, weight = FontWeight.Bold) }
     }
     LazyColumn(Modifier.weight(1f, false).padding(horizontal = 12.dp)) { items(p.posts, { it.id }) { PostCard(it) } }
 }
@@ -296,8 +313,9 @@ private val Lifted = Shadow(Color(0x66000000), blurRadius = 6f)
 
 /** A post as ZYX Lab shows it (src/components/feed/LoopPost.tsx): the cover with its author on it, the actions in the notch, then the words and the comments. */
 @Composable
-private fun PostCard(from: Post) {
+internal fun PostCard(from: Post) {
     val c = LocalColors.current
+    if (from.id in Posts.gone) return
     val context = LocalContext.current
     val touch = LocalHapticFeedback.current
     val scope = rememberCoroutineScope()
@@ -334,7 +352,7 @@ private fun PostCard(from: Post) {
                 }) {
                     Picture(cover, 1000)
                     Spacer(Modifier.fillMaxSize().background(Shade))
-                    Row(Modifier.padding(12.dp).fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                    Row(Modifier.padding(12.dp).tap(post.author.name, 0.98f) { openPerson(post.author.id) }, Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                         Box(Modifier.size(40.dp).background(c.accent, CircleShape).padding(2.dp).background(Color.White, CircleShape).padding(2.dp), Alignment.Center) { PostFace(post.author, 32.dp) }
                         Column(Modifier.weight(1f)) {
                             Lit(post.author.name, 14, FontWeight.Bold)
@@ -355,7 +373,7 @@ private fun PostCard(from: Post) {
             }
         } else Column(Modifier.padding(start = 8.dp, end = 8.dp, top = 8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                PostFace(post.author, 34.dp)
+                Box(Modifier.tap(post.author.name, 0.95f) { openPerson(post.author.id) }) { PostFace(post.author, 34.dp) }
                 By(post)
             }
             if (post.text.isNotBlank()) Words(post.text, 17.sp, Modifier.padding(top = 10.dp), lines = 16)
@@ -372,10 +390,19 @@ private fun Lit(text: String, size: Int, weight: FontWeight) =
     androidx.compose.foundation.text.BasicText(text, style = TextStyle(color = Color.White, fontSize = size.sp, fontWeight = weight, shadow = Lifted), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
 
 @Composable
-private fun By(post: Post) = Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
+private fun By(post: Post) = Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
     Words(post.author.name, 14.sp, Modifier.weight(1f, false), weight = FontWeight.Bold)
     Words("· ${ago(post.at)}", 12.sp, color = LocalColors.current.soft, weight = FontWeight.Medium)
+    if (post.author.id == Account.me?.id && post.repostedBy == null) {
+        val context = LocalContext.current
+        Spacer(Modifier.weight(1f))
+        Box(Modifier.size(36.dp, 24.dp).tap(say("Xoá bài", "Delete the post"), 0.88f) {
+            openConfirm(say("Xoá bài này?", "Delete this post?"), say("Bài và bình luận của nó sẽ mất hẳn.", "The post and its comments are gone for good."), say("Giữ lại", "Keep it"), say("Xoá", "Delete")) { Posts.remove(post) { context.toast(it) } }
+        }, Alignment.Center) { Icon(Glyphs.bin, 16.dp, LocalColors.current.soft) }
+    }
 }
+
+fun openPerson(id: String) { if (id.isNotEmpty()) Pages.open(Place("user", id)) }
 
 @Composable
 private fun Actions(post: Post, beat: () -> Float, onLike: () -> Unit, tell: (String) -> Unit) {

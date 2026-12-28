@@ -43,7 +43,6 @@ fun ringName(id: String) = when (id) {
     else -> say("Kim cương", "Diamond")
 }
 
-private val RAMP = listOf(0.16f, 0.24f, 0.34f, 0.46f, 0.6f, 0.78f, 1f)
 
 private fun dayName(d: LocalDate) = when (d.dayOfWeek) {
     DayOfWeek.MONDAY -> say("T2", "Mon")
@@ -65,10 +64,13 @@ fun openStreak(why: String = "look", ring: String? = null) = Popup.card { close 
     val today = LocalDate.now()
     val days = if (ring != null) Streak.RINGS.first { it.first == ring }.second else s.now
     val set = Library.days.toSet() + Kept.frozen
-    Column(Modifier.widthIn(max = 400.dp).padding(horizontal = 6.dp).fillMaxWidth().background(c.sheet, RoundedCornerShape(if (c.code) 16.dp else if (c.paper) 30.dp else 40.dp)).then(if (c.code) Modifier.border(1.dp, Color(0xFF23907F), RoundedCornerShape(16.dp)) else Modifier).verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 6.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
-            val big = if (days > 99) 60f else 84f
-            BasicText("$days", style = TextStyle(color = if (c.paper) c.accent else c.text, fontSize = big.sp, fontFamily = if (c.paper) ROUND else null, fontWeight = if (c.paper) FontWeight.Normal else FontWeight.ExtraBold, letterSpacing = (-4).sp, lineHeight = (big * 0.92f).sp, lineHeightStyle = LineHeightStyle(LineHeightStyle.Alignment.Center, LineHeightStyle.Trim.None)))
+    Column(Modifier.widthIn(max = 400.dp).padding(horizontal = 6.dp).fillMaxWidth().background(c.sheet, RoundedCornerShape(if (c.code) 16.dp else if (c.paper) 30.dp else if (c.material) 34.dp else 40.dp)).then(if (c.code) Modifier.border(1.dp, Color(0xFF23907F), RoundedCornerShape(16.dp)) else Modifier).verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 6.dp)) {
+        if (c.code) Row(Modifier.padding(bottom = 14.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+            Icon(Glyphs.time, 17.dp, Mint.mint)
+            BasicText("~/" + say("chuỗi-ngày", "streak"), style = TextStyle(color = c.text, fontSize = 14.sp, fontFamily = MONO))
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(if (c.dot) 16.dp else 14.dp), verticalAlignment = Alignment.CenterVertically) {
+            StreakNumber(days)
             Column(Modifier.weight(1f)) {
                 Words(say("ngày liên tiếp", "day streak"), 20.sp, weight = FontWeight.Bold)
                 Words(
@@ -82,39 +84,41 @@ fun openStreak(why: String = "look", ring: String? = null) = Popup.card { close 
                 )
             }
         }
-        Row(Modifier.padding(top = 18.dp, bottom = 20.dp).fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
-            for (i in 0..6) {
-                val day = today.minusDays(6L - i)
-                val now = i == 6
-                val on = day.toString() in set
-                Column(Modifier.weight(if (now) 1.32f else 1f), Arrangement.spacedBy(7.dp), Alignment.CenterHorizontally) {
-                    Box(
-                        Modifier.size(38.dp, 54.dp).background(if (on) c.accent.copy(alpha = RAMP[i]) else c.fill, RoundedCornerShape(19.dp)).then(if (now && !on) Modifier.border(2.dp, c.accent, RoundedCornerShape(19.dp)) else Modifier),
-                        Alignment.Center,
-                    ) { if (on) Icon(Glyphs.tick, 20.dp, if (i > 3) c.onAccent else c.accent) }
-                    Words(if (now) say("Hôm nay", "Today") else dayName(day), 12.sp, color = if (now) c.text else c.soft, weight = if (now) FontWeight.Bold else FontWeight.Medium)
-                }
-            }
-        }
+        val levels = rememberLevels()
+        StreakWeek(List(7) { i ->
+            val day = today.minusDays(6L - i)
+            Day(if (i == 6) say("Hôm nay", "Today") else dayName(day), day.toString() in set, i == 6, levels[i])
+        }, 20)
         val song = Now.song
-        if (ring != null) Row(Modifier.fillMaxWidth().background(c.fill, RoundedCornerShape(24.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        if (ring != null) Row(Modifier.fillMaxWidth().holder(c), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
             Box(Modifier.size(52.dp), Alignment.Center) { Avatar(46.dp, ring) }
             Words(ringName(ring), 16.sp, Modifier.weight(1f), weight = FontWeight.Bold)
-            Box(Modifier.height(46.dp).tap(null, 0.96f) { Kept.wear(ring); close() }.background(c.accent, CircleShape).padding(horizontal = 18.dp), Alignment.Center) { Words(say("Đeo viền", "Wear it"), 15.sp, color = c.onAccent, weight = FontWeight.Bold) }
-        } else if (song != null) Row(Modifier.fillMaxWidth().tap(say("Nghe tiếp", "Keep listening") + ": ${song.title}, ${song.artist}", 0.98f) { if (!Now.playing) Now.toggle(); close() }.background(c.fill, RoundedCornerShape(24.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+            Box(Modifier.height(46.dp).tap(null, 0.96f) { Kept.wear(ring); close() }.background(c.accent, go(c)).padding(horizontal = 18.dp), Alignment.Center) { Words(say("Đeo viền", "Wear it"), 15.sp, color = c.onAccent, weight = FontWeight.Bold) }
+        } else if (song != null) Row(Modifier.fillMaxWidth().tap(say("Nghe tiếp", "Keep listening") + ": ${song.title}, ${song.artist}", 0.98f) { if (!Now.playing) Now.toggle(); close() }.holder(c), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
             Cover(song.thumb, 52.dp, 14.dp)
             Column(Modifier.weight(1f)) {
                 Words(song.title, 16.sp, weight = FontWeight.Bold)
                 Words(song.artist, 13.sp, Modifier.padding(top = 2.dp), color = c.soft)
             }
-            Box(Modifier.size(48.dp).background(c.accent, CircleShape), Alignment.Center) { PlayPauseIcon(false, 18.dp, c.onAccent) }
-        } else Box(Modifier.fillMaxWidth().height(50.dp).tap(null, 0.98f) { close.then { Tabs.go(Tab.Search) } }.background(c.accent, CircleShape), Alignment.Center) { Words(say("Tìm một bài để nghe", "Find a song to play"), 16.sp, color = c.onAccent, weight = FontWeight.Bold) }
+            Box(Modifier.size(48.dp).background(c.accent, go(c)), Alignment.Center) { PlayPauseIcon(false, 18.dp, c.onAccent) }
+        } else Box(Modifier.fillMaxWidth().height(50.dp).tap(null, 0.98f) { close.then { Tabs.go(Tab.Search) } }.background(c.accent, go(c)), Alignment.Center) { Words(say("Tìm một bài để nghe", "Find a song to play"), 16.sp, color = c.onAccent, weight = FontWeight.Bold) }
         Row(Modifier.fillMaxWidth().padding(top = 5.dp), Arrangement.Center) {
             if (why == "risk" && freezeLeft()) Quiet(say("Dùng lượt giữ chuỗi (còn 1)", "Use my streak keeper (1 left)")) { Kept.freeze(today.toString()); close() }
             Quiet(if (why == "look") say("Đóng", "Close") else say("Để sau", "Later")) { close() }
         }
     }
 }
+
+/** What holds the song or the ring in each style. */
+private fun Modifier.holder(c: Colors): Modifier = when {
+    c.dot -> pressed(c, RoundedCornerShape(22.dp)).padding(10.dp)
+    c.minimal -> this
+    c.material -> background(c.accent.copy(alpha = 0.13f), RoundedCornerShape(26.dp)).padding(10.dp)
+    c.code -> background(Color(0xFF0D1420), RoundedCornerShape(14.dp)).border(1.dp, Mint.edge, RoundedCornerShape(14.dp)).padding(10.dp)
+    c.paper -> raised(c, RoundedCornerShape(22.dp), c.float).padding(10.dp)
+    else -> background(c.fill, RoundedCornerShape(24.dp)).padding(10.dp)
+}
+private fun go(c: Colors) = RoundedCornerShape(if (c.material) 17.dp else if (c.code) 13.dp else 24.dp)
 
 @Composable
 private fun Quiet(text: String, onTap: () -> Unit) = Box(Modifier.tap(null, 0.96f, onClick = onTap).padding(horizontal = 14.dp, vertical = 11.dp)) { Words(text, 14.5.sp, color = LocalColors.current.soft, weight = FontWeight.SemiBold) }

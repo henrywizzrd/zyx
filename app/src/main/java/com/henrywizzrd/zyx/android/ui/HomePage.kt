@@ -118,6 +118,7 @@ fun HomePage() {
             feed(Posts.list, Posts.failed) { scope.launch { Posts.load(true) } }
             return@LazyColumn
         }
+        if (!Net.online) item("phone") { OnPhone() }
         val hot = week.value
         val front = Hot.front.value
         var parts = 0
@@ -132,7 +133,7 @@ fun HomePage() {
             "recent" -> {
                 if (Library.recent.isNotEmpty()) part("recent", Glyphs.time) {
                     Column {
-                        Head(say("Nghe gần đây", "Recently played")) { Pages.open(Place("history")) }
+                        Head(say("Nghe gần đây", "Recently played")) { openRecent() }
                         if (c.code) RecentRows(Library.recent.take(20)) else RecentCards(Library.recent.take(20))
                     }
                 }
@@ -151,7 +152,7 @@ fun HomePage() {
             "trending" -> {
                 if (hot == null && !week.failed || !hot.isNullOrEmpty()) part("trending", Glyphs.globe) {
                     Column {
-                        Head("Trending") { Pages.open(Place("trending", Kept.country)) }
+                        Head("Trending") { Pages.open(Place("section", "trending")) }
                         if (hot == null) WaitRow(210.dp, 270.dp) else TopCards(hot)
                     }
                 }
@@ -159,7 +160,7 @@ fun HomePage() {
             "artists" -> {
                 if (!new) part("artists", Glyphs.person) {
                     Column {
-                        Head(say("Nghệ sĩ bạn nghe nhiều", "Top artists"))
+                        Head(say("Nghệ sĩ bạn nghe nhiều", "Top artists")) { Pages.open(Place("section", "artists")) }
                         LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) { items(Library.favourites, { it.name }) { ArtistCard(it) } }
                     }
                 }
@@ -167,7 +168,7 @@ fun HomePage() {
             "foryou" -> {
                 if (!new) part("foryou", Glyphs.song) {
                     Column {
-                        Head(say("Gợi ý cho bạn", "Recommended for you"))
+                        Head(say("Gợi ý cho bạn", "Recommended for you")) { Pages.open(Place("section", "foryou")) }
                         Mixes(Library.favourites.take(6))
                     }
                 } else {
@@ -184,19 +185,38 @@ fun HomePage() {
                 val picks = (front.orEmpty() + Hot.explore.value.orEmpty()).flatMap { it.cards }.filter { it.kind == "playlist" || it.kind == "album" }.distinctBy { it.id }.take(12)
                 if (picks.isNotEmpty()) part("picks", Glyphs.albums) {
                     Column {
-                        Head("Playlist picks")
-                        CardRow(picks, 170.dp, 24.dp)
+                        Head("Playlist picks") { Pages.open(Place("section", "picks")) }
+                        CardRow(picks, 170.dp, 24.dp, true)
                     }
                 }
             }
         }
-        if (!Net.online && hot == null) item("offline") { Words(say("Không có mạng, chỉ phát được bài đã tải", "Offline, only downloaded songs can play"), 14.sp, Modifier.padding(top = 24.dp), color = LocalColors.current.soft, lines = 2) }
     }
     TabTop("", { (if (h.feed) h.feedList else h.songList).far() }, { AvatarButton() }) {
         SongFeed(h.feed) { feed ->
             if (feed && h.feed) scope.launch { h.feedList.scrollToItem(0); Posts.load(true) } // tapped again: the newest posts
             h.feed = feed
         }
+    }
+}
+
+/** The songs played last as a row of large cards; the one in front plays. */
+private fun openRecent() {
+    val songs = Library.recent.take(30)
+    if (songs.isEmpty()) return
+    openDeck(say("Nghe gần đây", "Recently played"), say("${songs.size} bài nghe gần đây", "${songs.size} played lately"), say("Vuốt qua lại, chạm thẻ giữa để phát", "Swipe either way, tap the front card to play it"), songs.map { s -> Face(s.id, s.title, s.artist, s.thumb, live = { Now.song?.id == s.id }) }) { Now.play(songs, it) }
+}
+
+/** Without a network: the songs on this phone come first (ZYX Lab, Downloaded in src/screens/HomeScreen.tsx). */
+@Composable
+private fun OnPhone() {
+    val c = LocalColors.current
+    val songs = Library.downloaded
+    Column(Modifier.padding(bottom = 30.dp)) {
+        CompositionLocalProvider(LocalGap provides 0.dp) { Head(say("Đã tải về máy", "Downloaded")) }
+        if (songs.isEmpty()) Words(say("Không có mạng, và chưa có bài nào tải về máy", "You're offline, and no songs are downloaded yet"), 14.sp, color = c.soft, lines = 2)
+        songs.take(5).forEachIndexed { i, s -> SongRow(s, null) { Now.play(songs, i) } }
+        if (songs.size > 5) Box(Modifier.fillMaxWidth().height(44.dp).tap(null, 0.97f) { Pages.open(Place("downloads")) }, Alignment.Center) { Words(say("Xem tất cả (${songs.size})", "See all (${songs.size})"), 14.sp, color = c.mark, weight = FontWeight.Bold) }
     }
 }
 
@@ -270,7 +290,7 @@ private fun Mine() {
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         boxes.chunked(2).forEachIndexed { r, pair -> Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            pair.forEachIndexed { i, b -> Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).then(if (c.minimal) Modifier else Modifier.raised(c, RoundedCornerShape(18.dp), tone = r * 2 + i).padding(6.dp)), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+            pair.forEachIndexed { i, b -> Row(Modifier.weight(1f).height(62.dp).tap(b.name, 0.97f, onClick = b.open).then(if (c.minimal) Modifier else Modifier.tile(c, RoundedCornerShape(18.dp), tone = r * 2 + i).padding(6.dp)), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                 b.face()
                 Column(Modifier.weight(1f)) {
                     Words(b.name, 13.sp, weight = FontWeight.Bold)
@@ -291,7 +311,7 @@ private fun RecentCards(songs: List<Song>) {
     val c = LocalColors.current
     LazyRow(Modifier.wide(), contentPadding = PaddingValues(horizontal = PAGE_SIDE), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
         itemsIndexed(songs, { _, s -> s.id }) { i, s ->
-            Column(Modifier.width(132.dp).tap(null, 0.96f, onHold = { openSongMenu(s) }) { Now.play(songs, i) }) {
+            Column(Modifier.width(if (c.dot) 148.dp else 132.dp).tap(null, 0.96f, onHold = { openSongMenu(s) }) { Now.play(songs, i) }.tray(c, 22.dp)) {
                 Cover(s.thumb, 150.dp, 22.dp, Modifier.width(132.dp))
                 Words(s.title, 13.sp, Modifier.padding(start = 4.dp, end = 4.dp, top = 8.dp), color = if (Now.song?.id == s.id) c.mark else c.text, weight = FontWeight.Bold)
                 Words(s.artist, 11.sp, Modifier.padding(horizontal = 4.dp), color = c.soft)
@@ -309,6 +329,7 @@ private fun TopCards(songs: List<Song>) {
             Box(Modifier.size(210.dp, 270.dp).tap(null, 0.97f, onHold = { openSongMenu(s) }) { Now.play(songs, i) }) {
                 Cover(s.thumb, 270.dp, 26.dp, Modifier.width(210.dp))
                 Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.4f to Color.Transparent, 1f to Color(0xAD000000)), RoundedCornerShape(26.dp)))
+                Well(26.dp)
                 Column(Modifier.align(Alignment.BottomStart).padding(14.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                         Words("#${i + 1}", 11.sp, color = Color(0xD9FFFFFF), weight = FontWeight.SemiBold)
@@ -333,6 +354,7 @@ private fun ArtistCard(f: Favourite) {
     Box(Modifier.size(262.dp, 340.dp).tap(f.name, 0.97f) { openArtist(context, f.name) }) {
         Cover(picture, 340.dp, 30.dp, Modifier.width(262.dp))
         Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0.35f to Color.Transparent, 0.6f to Color(0x59000000), 1f to Color(0xC7000000)), RoundedCornerShape(30.dp)))
+        Well(30.dp)
         Column(Modifier.align(Alignment.BottomCenter).padding(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Words(f.name, 26.sp, color = Color.White, weight = FontWeight.Bold)
             Words(say("${f.plays} lượt nghe trong 30 ngày", if (f.plays == 1) "1 play in 30 days" else "${f.plays} plays in 30 days"), 13.sp, Modifier.padding(top = 2.dp), color = Color(0xB8FFFFFF))
@@ -365,6 +387,7 @@ private fun Mixes(list: List<Favourite>) {
             Box(Modifier.fillMaxWidth().height(300.dp).tap(say("Mix ${f.name}", "${f.name} mix"), 0.98f) { Now.play(listOf(f.seed), 0) }.clip(RoundedCornerShape(28.dp)).background(c.card)) {
                 f.seed.thumb?.let { url -> AsyncImage(remember(url) { ImageRequest.Builder(context).data(com.henrywizzrd.zyx.android.play.Downloads.picture(url, 544)).build() }, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop, colorFilter = LocalColors.current.picture) }
                 Spacer(Modifier.fillMaxSize().background(Brush.verticalGradient(0f to Color(0x8C000000), 0.5f to Color(0x1A000000), 1f to Color(0x8C000000))))
+                Well(28.dp)
                 Column(Modifier.fillMaxWidth().padding(20.dp, 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Words(say("Mix ${f.name}", "${f.name} mix"), 24.sp, color = Color.White, weight = FontWeight.ExtraBold, lines = 2, align = TextAlign.Center)
                     Words(say("Vì bạn hay nghe ${f.name}", "Because you play ${f.name}"), 13.sp, Modifier.padding(top = 6.dp), color = Color(0xD9FFFFFF), align = TextAlign.Center)

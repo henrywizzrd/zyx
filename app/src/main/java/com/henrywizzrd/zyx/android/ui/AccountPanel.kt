@@ -157,7 +157,7 @@ private fun AccountPanel() {
                 }
             }
             val held = Places.count
-            Column(Modifier.padding(bottom = 10.dp).fillMaxWidth().tap("My Collection", 0.98f) { Drawer.then { Pages.open(Place("collection")) } }.background(faint(c), RoundedCornerShape(22.dp)).padding(horizontal = 14.dp, vertical = 13.dp), Arrangement.spacedBy(10.dp)) {
+            Column(Modifier.padding(bottom = 10.dp).fillMaxWidth().tap("My Collection", 0.98f) { Drawer.then { Pages.open(Place("collection")) } }.panelTile(c).padding(horizontal = 14.dp, vertical = 13.dp), Arrangement.spacedBy(10.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Words("My Collection", 15.sp, Modifier.weight(1f), weight = FontWeight.SemiBold)
                     Words(say("$held / ${Places.spots.size} chỗ", "$held of ${Places.spots.size} places"), 13.sp, color = c.soft)
@@ -181,7 +181,7 @@ private fun AccountPanel() {
                     Tile(say("Chỉnh Home", "Edit Home"), say("Đang hiện $n mục", "$n sections shown"), row.dp, { HomePicture(k) }) { Drawer.then { Pages.open(Place("home")) } }
                 }
             }
-            Row(Modifier.padding(bottom = 10.dp).fillMaxWidth().height(60.dp).tap(say("Ủng hộ ZYX", "Support ZYX"), 0.98f) { openSupport() }.background(c.accent, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+            Row(Modifier.padding(bottom = 10.dp).fillMaxWidth().height(60.dp).tap(say("Ủng hộ ZYX", "Support ZYX"), 0.98f) { Drawer.then { Pages.open(Place("support")) } }.background(c.accent, RoundedCornerShape(20.dp)).padding(horizontal = 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                 Icon(Glyphs.heart, 22.dp, c.onAccent)
                 Column {
                     Words(say("Ủng hộ ZYX", "Support ZYX"), 15.sp, color = c.onAccent, weight = FontWeight.SemiBold)
@@ -205,12 +205,20 @@ private fun AccountPanel() {
     }
 }
 
+/** A tile of the panel in each style (ZYX Lab, card() in src/components/AccountDrawer.tsx). */
+private fun Modifier.panelTile(c: Colors): Modifier = when {
+    c.dot -> pressed(c, RoundedCornerShape(22.dp), if (c.dark) Color(0xFF151515) else c.sunk)
+    c.material -> background(c.float, RoundedCornerShape(20.dp))
+    c.code -> background(Mint.win, RoundedCornerShape(14.dp)).border(1.dp, Mint.edge, RoundedCornerShape(14.dp))
+    else -> background(faint(c), RoundedCornerShape(22.dp))
+}
+
 private fun faint(c: Colors) = c.text.copy(alpha = if (c.dark) 0.08f else 0.055f)
 
 @Composable
 private fun RowScope.Mini(glyph: Glyph, name: String, alert: Boolean, onTap: () -> Unit) {
     val c = LocalColors.current
-    Box(Modifier.weight(1f).height(46.dp).tap(name, 0.97f, onClick = onTap).background(faint(c), RoundedCornerShape(22.dp)).padding(horizontal = 12.dp)) {
+    Box(Modifier.weight(1f).height(46.dp).tap(name, 0.97f, onClick = onTap).panelTile(c).padding(horizontal = 12.dp)) {
         Row(Modifier.fillMaxSize(), Arrangement.spacedBy(7.dp), Alignment.CenterVertically) {
             Icon(glyph, 18.dp, c.text)
             Words(name, 13.sp, weight = FontWeight.SemiBold)
@@ -222,7 +230,7 @@ private fun RowScope.Mini(glyph: Glyph, name: String, alert: Boolean, onTap: () 
 @Composable
 private fun RowScope.Tile(name: String, sub: String, tall: Dp, picture: @Composable () -> Unit, onTap: () -> Unit) {
     val c = LocalColors.current
-    Column(Modifier.weight(1f).height(tall).tap("$name, $sub", 0.97f, onClick = onTap).background(faint(c), RoundedCornerShape(22.dp)).padding(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 11.dp)) {
+    Column(Modifier.weight(1f).height(tall).tap("$name, $sub", 0.97f, onClick = onTap).panelTile(c).padding(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 11.dp)) {
         Box(Modifier.weight(1f), Alignment.TopStart) { picture() }
         Words(name, 15.sp, weight = FontWeight.SemiBold)
         Words(sub, 12.sp, color = c.soft)

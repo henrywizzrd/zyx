@@ -96,9 +96,14 @@ object Library {
         readFavourites()
     }
 
-    private fun readFavourites() {
+    private fun readFavourites() { favourites = topOf(8) }
+
+    /** The artists played most in the last 30 days, each with their song played most. */
+    suspend fun topArtists(n: Int): List<Favourite> = read(emptyList()) { topOf(n) }
+
+    private fun topOf(n: Int): List<Favourite> {
         val since = "${System.currentTimeMillis() - 30L * 86_400_000}"
-        favourites = rows("SELECT t.artist, COUNT(*) AS plays FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND t.artist <> '' GROUP BY t.artist ORDER BY plays DESC LIMIT 8", since) { it.getString(0) to it.getInt(1) }.mapNotNull { (name, plays) ->
+        return rows("SELECT t.artist, COUNT(*) AS plays FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND t.artist <> '' GROUP BY t.artist ORDER BY plays DESC LIMIT $n", since) { it.getString(0) to it.getInt(1) }.mapNotNull { (name, plays) ->
             rows("SELECT t.*, COUNT(*) AS n FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE t.artist = ? GROUP BY t.id ORDER BY n DESC LIMIT 1", name) { song(it) }.firstOrNull()?.let { Favourite(name.substringBefore(',').trim(), plays, it) }
         }.distinctBy { it.name.lowercase() }
     }

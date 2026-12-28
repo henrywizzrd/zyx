@@ -120,8 +120,8 @@ private fun Bands(w: Float, bands: List<Band>, faders: Boolean = false) = Column
                         for (i in 1 until at.size) cubicTo(at[i - 1].x + col / 2, at[i - 1].y, at[i].x - col / 2, at[i].y, at[i].x, at[i].y)
                         lineTo(w, at.last().y)
                     }
-                    drawPath(d, Deck.line, style = Stroke(3f, cap = StrokeCap.Round))
-                    for (q in at) drawCircle(Deck.line, 8f, q)
+                    drawPath(d, Deck.line, style = Stroke(Deck.worn.bar, cap = StrokeCap.Round, pathEffect = if (Deck.worn.dotted) PathEffect.dashPathEffect(floatArrayOf(0.01f, 9f)) else null))
+                    for (q in at) drawCircle(Deck.line, Deck.worn.spot, q)
                 }
             }
         }
@@ -181,7 +181,7 @@ internal fun EightPage(w: Float) = Column(Modifier.height(PAGE_H.dp).padding(top
         inDp { w, _ ->
             val d = Path()
             for (i in 0..144) (30f - 22f * sin(i / 24f * 2 * PI.toFloat())).let { y -> if (i == 0) d.moveTo(0f, y) else d.lineTo(w * i / 144, y) }
-            drawPath(d, Deck.line, style = Stroke(3f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+            drawPath(d, Deck.line, style = Stroke(Deck.worn.bar, cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = if (Deck.worn.dotted) PathEffect.dashPathEffect(floatArrayOf(0.01f, 9f)) else null))
         }
     }
     Words(say("Tiếng xoay quanh bạn", "Sound moves around you"), 14.sp, Modifier.padding(top = 20.dp), color = Deck.soft, weight = FontWeight.SemiBold)
@@ -347,7 +347,7 @@ internal fun TapePage(w: Float) = Box(Modifier.fillMaxWidth().height((PAGE_H + F
 private val PICKS = listOf(0.08f, 0.36f, 0.62f, 0.95f)
 private const val EYE = 0.47f // the height we look at
 private fun back(a: Float) = 1 / (1.25f + a * a * 5 + a * 2)
-private val WALLS = List(9) { lerp(lerp(Deck.screen, Deck.metal, 0.62f), lerp(Deck.screen, Color.Black, 0.6f), (it / 8f).pow(0.85f)) }
+private fun walls() = List(9) { lerp(lerp(Deck.screen, Deck.metal, 0.62f), lerp(Deck.screen, Color.Black, 0.6f), (it / 8f).pow(0.85f)) }
 
 private fun wall(i: Int, a: Float, w: Float): Path? {
     val n = 2 + a * 6
@@ -403,7 +403,8 @@ internal fun RoomPage(w: Float) {
     ) {
         inDp { w, _ ->
             val a = at.value
-            for (i in 0 until 9) wall(i, a, w)?.let { drawPath(it, WALLS[i]) }
+            val walls = walls()
+            for (i in 0 until 9) wall(i, a, w)?.let { drawPath(it, walls[i]) }
             val z = back(a)
             val vy = PAGE_H * EYE
             val y = vy + (PAGE_H - vy + 3) * z
@@ -418,7 +419,7 @@ private val MIC_FOOT = lazy { p("M-20 -4a20 4.6 0 0 0 40 0v-2.5h-40z") }
 private val MIC_YOKE = lazy { p("M-18.5 -84V-75C-18.5 -63 -10 -57 0 -57S18.5 -63 18.5 -75V-84") }
 private val MIC_RIBS = lazy { p(listOf(-109f to 6.5f, -105f to 9.6f, -101f to 11.2f, -97f to 12f, -93f to 12f, -89f to 12f).joinToString("") { (y, x) -> "M${-x} ${y}H$x" } + "M0 -114V-86") }
 private val MIC_SHINE = lazy { p("M-10.5 -88V-101C-10.5 -107 -7 -110.5 -3 -111.5") }
-private val MIC_MID = lerp(Deck.label, Deck.shell, 0.45f)
+private val MIC_MID get() = lerp(Deck.label, Deck.shell, 0.45f)
 
 /** A studio microphone in its yoke; the middle of its foot is at 0, 0. */
 private fun DrawScope.mic() {

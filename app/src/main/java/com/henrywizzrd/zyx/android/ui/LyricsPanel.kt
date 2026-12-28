@@ -131,7 +131,7 @@ fun rememberFound(song: Song, on: Boolean): LyricsState {
 }
 
 @Composable
-fun LyricsPanel(song: Song, modifier: Modifier = Modifier) = LyricsBody(rememberLyrics(song, true), modifier)
+fun LyricsPanel(song: Song, modifier: Modifier = Modifier, ink: Color = Color.White) = LyricsBody(rememberLyrics(song, true), modifier, ink)
 
 /** [middle] is how far down the sung line stands, [fade] how much of the top melts away. */
 @Composable

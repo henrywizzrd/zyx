@@ -19,7 +19,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
@@ -52,12 +55,26 @@ import com.henrywizzrd.zyx.android.play.Repeat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private val White = Color.White
-private val Soft = Color(0xA6FFFFFF)
+/**
+ * The colours of the Classic player (ZYX Lab, playerSkin() in src/screens/NowPlayingScreen.tsx). [flat]: the ground in the styles
+ * without blur; Dot and Material go light with their own switch. [block]: Material's buttons are solid shapes.
+ */
+private class Skin(val flat: Color?, val key: Color, val onKey: Color, val block: Color?, val fill: Color, val track: Color, val ink: Color, val soft: Color, val dots: Color?) {
+    val on get() = if (ink == Color.White) Color(0xFF1ED760) else Color(0xFF12833A)
+}
+
+private val NIGHT = Skin(null, Color.White, Color.Black, null, Color(0xE6FFFFFF), Color(0x38FFFFFF), Color.White, Color(0xA6FFFFFF), null)
+
+private fun skinOf(c: Colors): Skin = when {
+    c.style == "haze" -> NIGHT
+    c.material -> Skin(c.page, c.accent, c.onAccent, c.tonal, c.accent, c.sunk, c.text, c.soft, null)
+    c.dot && !c.dark -> Skin(c.page, c.text, c.page, null, c.text, c.sunk, c.text, c.soft, c.mark)
+    else -> Skin(Color(0xFF0A0A0A), Color(0xFFF2F2EE), Color(0xFF0A0A0A), null, Color(0xE6FFFFFF), Color(0x38FFFFFF), Color.White, Color(0xA6FFFFFF), if (c.dot) c.mark else null)
+}
+private val LocalSkin = staticCompositionLocalOf { NIGHT }
 
 /** Stays as it was left when the player is closed and opened again. */
 private var wordsOpen by mutableStateOf(false)
-private val On = Color(0xFF1ED760)
 private val Settle = CubicBezierEasing(0.22f, 1f, 0.36f, 1f)
 
 fun clock(ms: Long): String = (ms.coerceAtLeast(0) / 1000).let { "${it / 60}:${(it % 60).toString().padStart(2, '0')}" }
@@ -65,6 +82,14 @@ fun clock(ms: Long): String = (ms.coerceAtLeast(0) / 1000).let { "${it / 60}:${(
 /** The Classic player of ZYX Lab (src/screens/NowPlayingScreen.tsx, upright). */
 @Composable
 fun ClassicPlayer() {
+    val c = LocalColors.current
+    // the words are written for a dark player: over a light one they take its ink
+    CompositionLocalProvider(LocalSkin provides remember(c) { skinOf(c) }) { Classic() }
+}
+
+@Composable
+private fun Classic() {
+    val k = LocalSkin.current
     val scope = rememberCoroutineScope()
     val song = Now.song ?: return
     // the next song slides in from its side
@@ -83,7 +108,7 @@ fun ClassicPlayer() {
 
     Box(Modifier.fillMaxSize().drawBehind {
         val haze = Now.haze
-        if (haze != null) drawCover(haze, Rect(0f, 0f, size.width, size.height)) else drawRect(Now.tone)
+        if (k.flat != null) drawRect(k.flat) else if (haze != null) drawCover(haze, Rect(0f, 0f, size.width, size.height)) else drawRect(Now.tone)
     }) {
         Column(Modifier.fillMaxSize()) {
             Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -115,8 +140,8 @@ fun ClassicPlayer() {
                             alpha = 0.2f + 0.8f * v
                             translationX = 36.dp.toPx() * Now.side * (1f - v)
                         }) {
-                            Words(song.title, 24.sp, color = White, weight = FontWeight.ExtraBold)
-                            Words(song.artist, 18.sp, color = Soft, weight = FontWeight.Medium)
+                            Words(song.title, 24.sp, color = k.ink, weight = FontWeight.ExtraBold)
+                            Words(song.artist, 18.sp, color = k.soft, weight = FontWeight.Medium)
                         }
                         Save(song, !wordsOpen)
                         More(song, !wordsOpen)
@@ -126,43 +151,44 @@ fun ClassicPlayer() {
                     Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                         Cover(song.thumb, 52.dp, 8.dp)
                         Column(Modifier.weight(1f)) {
-                            Words(song.title, 17.sp, color = White, weight = FontWeight.Bold)
-                            Words(song.artist, 14.sp, color = Soft, weight = FontWeight.Medium)
+                            Words(song.title, 17.sp, color = k.ink, weight = FontWeight.Bold)
+                            Words(song.artist, 14.sp, color = k.soft, weight = FontWeight.Medium)
                         }
                         Save(song, wordsOpen)
                         More(song, wordsOpen)
                     }
-                    LyricsPanel(song, Modifier.weight(1f).fillMaxWidth())
+                    LyricsPanel(song, Modifier.weight(1f).fillMaxWidth(), LocalSkin.current.ink)
                 }
                 Box(
                     Modifier.align(Alignment.TopCenter).statusBarsPadding().tap(say("Đóng trình phát", "Close the player")) { scope.launch { Sheet.close() } }.padding(horizontal = 24.dp, vertical = 12.dp)
-                ) { Spacer(Modifier.size(40.dp, 5.dp).background(Soft, CircleShape)) }
+                ) { Spacer(Modifier.size(40.dp, 5.dp).background(k.soft, CircleShape)) }
             }
 
             Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).navigationBarsPadding().padding(bottom = 8.dp)) {
                 Spacer(Modifier.height(20.dp))
-                Time()
+                Time(k.fill, k.track, k.soft, dots = k.dots)
                 Row(Modifier.fillMaxWidth().padding(top = 10.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
-                    Side({ Now.toggleShuffle() }, say("Trộn bài", "Shuffle")) { Icon(Glyphs.shuffle, 26.dp, if (Now.shuffle) On else White) }
-                    Side({ Now.previous() }, say("Bài trước", "Previous"), 52) { SkipIcon(true, 31.dp, White) }
-                    Box(Modifier.size(66.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), 0.88f) { Now.toggle() }, Alignment.Center) {
-                        if (Now.loading) Waiting(34.dp, White) else PlayPauseIcon(Now.playing, 38.dp, White)
+                    Side({ Now.toggleShuffle() }, say("Trộn bài", "Shuffle")) { Icon(Glyphs.shuffle, 26.dp, if (Now.shuffle) k.on else k.ink) }
+                    Side({ Now.previous() }, say("Bài trước", "Previous"), 52) { SkipIcon(true, 31.dp, k.ink) }
+                    val face = if (k.block != null) k.onKey else k.ink
+                    Box(Modifier.size(if (k.block != null) 99.dp else 66.dp, 66.dp).tap(if (Now.playing) say("Tạm dừng", "Pause") else say("Phát", "Play"), 0.88f) { Now.toggle() }.then(if (k.block != null) Modifier.background(k.key, RoundedCornerShape(24.dp)) else Modifier), Alignment.Center) {
+                        if (Now.loading) Waiting(34.dp, face) else PlayPauseIcon(Now.playing, if (k.block != null) 32.dp else 38.dp, face)
                     }
-                    Side({ Now.next() }, say("Bài sau", "Next"), 52) { SkipIcon(false, 31.dp, White) }
+                    Side({ Now.next() }, say("Bài sau", "Next"), 52) { SkipIcon(false, 31.dp, k.ink) }
                     Side({ Now.turnRepeat() }, say("Lặp lại", "Repeat")) {
                         val on = Now.repeat != Repeat.Off
-                        Icon(Glyphs.repeat, 24.dp, if (on) On else White)
-                        if (Now.repeat == Repeat.One) Words("1", 9.sp, color = On, weight = FontWeight.Black)
+                        Icon(Glyphs.repeat, 24.dp, if (on) k.on else k.ink)
+                        if (Now.repeat == Repeat.One) Words("1", 9.sp, color = k.on, weight = FontWeight.Black)
                     }
                 }
                 Spacer(Modifier.height(18.dp))
-                Loudness()
+                Loudness(k.fill, k.track, k.soft)
                 Row(Modifier.fillMaxWidth().padding(top = 14.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                     Spacer(Modifier.width(40.dp))
-                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Lời bài hát", "Lyrics"), 0.88f) { wordsOpen = !wordsOpen }, Alignment.Center) { Icon(Glyphs.lyrics, 24.dp, if (wordsOpen) On else Soft) } }
-                    Box(Modifier.size(66.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Chế độ âm thanh", "Audio mode"), 0.88f) { openSound() }, Alignment.Center) { Icon(Glyphs.headphones, 24.dp, if (Fx.on) On else Soft) } }
-                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Hàng đợi", "Queue"), 0.88f) { queueOpen = true }, Alignment.Center) { Icon(Glyphs.queue, 24.dp, Soft) } }
-                    Box(Modifier.size(40.dp, 44.dp), Alignment.Center) { if (Fx.sleepAt > 0 || Fx.sleepAtEnd) Icon(Glyphs.moon, 18.dp, On) }
+                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Lời bài hát", "Lyrics"), 0.88f) { wordsOpen = !wordsOpen }, Alignment.Center) { Icon(Glyphs.lyrics, 24.dp, if (wordsOpen) k.on else k.soft) } }
+                    Box(Modifier.size(66.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Chế độ âm thanh", "Audio mode"), 0.88f) { openSound() }, Alignment.Center) { Icon(Glyphs.headphones, 24.dp, if (Fx.on) k.on else k.soft) } }
+                    Box(Modifier.size(52.dp, 44.dp), Alignment.Center) { Box(Modifier.size(44.dp).tap(say("Hàng đợi", "Queue"), 0.88f) { queueOpen = true }, Alignment.Center) { Icon(Glyphs.queue, 24.dp, k.soft) } }
+                    Box(Modifier.size(40.dp, 44.dp), Alignment.Center) { if (Fx.sleepAt > 0 || Fx.sleepAtEnd) Icon(Glyphs.moon, 18.dp, k.on) }
                 }
             }
         }
@@ -172,23 +198,26 @@ fun ClassicPlayer() {
 
 @Composable
 private fun Save(song: Song, live: Boolean) {
+    val k = LocalSkin.current
     val on = Library.likes(song)
-    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) On else White) }
+    Box(Modifier.size(44.dp).tap(if (on) say("Bỏ thích", "Unlike") else say("Thích", "Like"), 0.8f, live) { Library.toggleLike(song) }, Alignment.Center) { Icon(if (on) Glyphs.saved else Glyphs.save, 29.dp, if (on) k.on else k.ink) }
 }
 
 @Composable
 private fun More(song: Song, live: Boolean) {
-    Box(Modifier.size(40.dp, 44.dp).tap(say("Thêm về bài này", "More about this song"), 0.88f, live) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 24.dp, White) }
+    val k = LocalSkin.current
+    Box(Modifier.size(40.dp, 44.dp).tap(say("Thêm về bài này", "More about this song"), 0.88f, live) { openSongMenu(song) }, Alignment.Center) { Icon(Glyphs.dots, 24.dp, k.ink) }
 }
 
 @Composable
 private fun Side(onTap: () -> Unit, label: String, width: Int = 40, content: @Composable () -> Unit) {
-    Box(Modifier.size(width.dp, 48.dp).tap(label, 0.88f, onClick = onTap), Alignment.Center) { content() }
+    val block = LocalSkin.current.block
+    Box(Modifier.size(width.dp, if (block != null) 52.dp else 48.dp).tap(label, 0.88f, onClick = onTap).then(if (block != null) Modifier.background(block, RoundedCornerShape(16.dp)) else Modifier), Alignment.Center) { content() }
 }
 
 /** The time bar. Its clock runs only while the player is on the screen; each tick redraws the bar, each second the two texts. */
 @Composable
-fun Time(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Color(0x8CFFFFFF), whole: Boolean = false) {
+fun Time(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Color(0x8CFFFFFF), whole: Boolean = false, dots: Color? = null) {
     var at by remember { mutableLongStateOf(0L) }
     var held by remember { mutableFloatStateOf(-1f) }
     var wait by remember { mutableLongStateOf(0L) } // after a jump the old time is still reported for a moment
@@ -213,7 +242,7 @@ fun Time(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft:
                 wait = System.currentTimeMillis() + 700
                 Now.seek(it)
             },
-            fill = ink, track = track,
+            fill = ink, track = track, dots = dots,
         )
         Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
             Words(clock(second * 1000), 12.sp, color = soft, weight = FontWeight.SemiBold)
@@ -226,7 +255,7 @@ fun Time(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft:
 }
 
 @Composable
-fun Loudness(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Soft, knob: Boolean = false) {
+fun Loudness(ink: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), soft: Color = Color(0xA6FFFFFF), knob: Boolean = false) {
     var level by remember { mutableFloatStateOf(Now.volume) }
     Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
         Icon(Glyphs.quiet, 18.dp, soft)

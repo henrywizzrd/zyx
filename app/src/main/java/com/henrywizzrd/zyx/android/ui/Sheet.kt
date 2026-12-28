@@ -118,7 +118,8 @@ fun PlayerSheet() {
     BackHandler(Sheet.up) { scope.launch { Sheet.close() } }
     LaunchedEffect(Sheet.up, shown) { Stutter.place = if (Sheet.up) "player" else if (shown) "player closing" else OpenPage.name }
 
-    val dark = LocalColors.current.dark
+    val c0 = LocalColors.current
+    val dark = c0.dark
     val look = Kept.look
     val minimal = look == "minimal"
     val page = plain(dark).page
@@ -189,13 +190,14 @@ fun PlayerSheet() {
 private fun BarLetters() {
     // the clock and battery of the phone: white over the player, as the theme says elsewhere
     val view = LocalView.current
-    val dark = LocalColors.current.dark
+    val c0 = LocalColors.current
+    val dark = c0.dark
     val look = Kept.look
     val minimal = look == "minimal"
     // Paper: the clock lies on the cream frame of a picture, until the dark sheets come up under it
     val night = !Sheet.up && Pages.stack.lastOrNull()?.kind == "collection" // always a dark room
     val light = !night && LyricTool.at?.dark != true && if (Sheet.up) minimal && !dark || look == "paper" else !dark || BarInk.dark
-    val low = !night && LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal)
+    val low = !night && LyricTool.at?.dark != true && !dark && (!Sheet.up || minimal || look == "classic" && (c0.dot || c0.material))
     LaunchedEffect(light, low) {
         (view.context as? Activity)?.window?.let { WindowCompat.getInsetsController(it, view) }?.apply {
             isAppearanceLightStatusBars = light

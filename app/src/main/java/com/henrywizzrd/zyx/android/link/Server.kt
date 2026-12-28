@@ -1,5 +1,6 @@
 package com.henrywizzrd.zyx.android.link
 
+import com.henrywizzrd.zyx.android.BuildConfig
 import org.json.JSONObject
 import java.io.IOException
 import java.net.HttpURLConnection
@@ -16,7 +17,8 @@ class ServerError(val status: Int, val text: String) : IOException("HTTP $status
  * rules in the database, not by hiding the key. With a [token] the server knows whose request it is.
  */
 object Server {
-    const val HOST = "https://ykekybcmliysyvqfyytx.supabase.co"
+    /** A build for the test phone talks to a made-up server on the machine beside it, never to the real one. */
+    val HOST = if (BuildConfig.TRY_SOUND.isEmpty()) "https://ykekybcmliysyvqfyytx.supabase.co" else "http://10.0.2.2:8123"
     private const val KEY = "sb_publishable_WsvPSq1B93IpX_wMdnXKyA_ZiQ2vkqT"
 
     /** GET, or POST when there is a [body]. Call it off the main thread. */
@@ -32,6 +34,9 @@ object Server {
         } catch (e: ServerError) {
             if (e.code == "23505") "" else throw e
         }
+
+    /** Adds a row, or changes the one with the same key. */
+    fun put(table: String, row: String, token: String): String = call("$HOST/rest/v1/$table", row, token, prefer = "resolution=merge-duplicates")
 
     /** Takes away the rows [path] picks out. */
     fun drop(path: String, token: String): String = call("$HOST/rest/v1/$path", null, token, "DELETE")
@@ -67,7 +72,7 @@ object Server {
     fun function(name: String, body: String): String = call("$HOST/functions/v1/$name", body)
     fun auth(path: String, body: String, token: String? = null): String = call("$HOST/auth/v1/$path", body, token)
 
-    private fun call(address: String, body: String?, token: String? = null, method: String = "POST", back: Boolean = false): String {
+    private fun call(address: String, body: String?, token: String? = null, method: String = "POST", back: Boolean = false, prefer: String? = null): String {
         val c = URL(address).openConnection() as HttpURLConnection
         try {
             c.connectTimeout = 12_000
@@ -77,7 +82,7 @@ object Server {
             if (body != null) {
                 c.requestMethod = method
                 c.setRequestProperty("Content-Type", "application/json")
-                if (method == "PATCH" || back) c.setRequestProperty("Prefer", "return=representation")
+                if (method == "PATCH" || back) c.setRequestProperty("Prefer", "return=representation") else if (prefer != null) c.setRequestProperty("Prefer", prefer)
                 c.doOutput = true
                 c.outputStream.use { it.write(body.toByteArray()) }
             } else if (method == "DELETE") c.requestMethod = method

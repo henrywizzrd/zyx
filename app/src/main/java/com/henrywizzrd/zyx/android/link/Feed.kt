@@ -48,7 +48,8 @@ object Feed {
     private fun JSONObject.time(k: String): Long? = text(k)?.let { runCatching { OffsetDateTime.parse(it).toInstant() }.recoverCatching { _ -> Instant.parse(it) }.getOrNull()?.toEpochMilli() }
     private fun web(url: String?) = url?.takeIf { it.startsWith("http") } // a path on somebody else's phone shows nothing here
     private fun color(hex: String?): Long = hex?.removePrefix("#")?.takeIf { it.length == 6 }?.toLongOrNull(16)?.or(0xFF000000) ?: 0xFF8E6CF0
-    private fun author(o: JSONObject, id: String = "user_id") = Author(o.text(id).orEmpty(), o.text("display_name") ?: "ZYX", o.text("tag").orEmpty(), web(o.text("avatar_url")), color(o.text("avatar_color")))
+    internal fun timeOf(o: JSONObject, k: String): Long? = o.time(k)
+    internal fun author(o: JSONObject, id: String = "user_id") = Author(o.text(id).orEmpty(), o.text("display_name") ?: "ZYX", o.text("tag").orEmpty(), web(o.text("avatar_url")), color(o.text("avatar_color")))
     private fun rows(json: String) = JSONArray(json).let { a -> (0 until a.length()).map { a.getJSONObject(it) } }
 
     private fun attached(o: JSONObject): Attached {
@@ -66,8 +67,9 @@ object Feed {
         )
     }
 
-    private fun read(user: String?, before: Long?, limit: Int, key: String?): List<Post> {
+    private fun read(user: String?, before: Long?, limit: Int, key: String?, again: Boolean = false): List<Post> {
         val ask = JSONObject().put("p_user", user ?: JSONObject.NULL).put("p_before", before?.let { Instant.ofEpochMilli(it).toString() } ?: JSONObject.NULL).put("p_limit", limit)
+        if (again) ask.put("p_mode", "reposts")
         return rows(Server.ask("rpc/post_rows", ask.toString(), key)).map(::post)
     }
 
@@ -75,6 +77,15 @@ object Feed {
         // posts people reacted to first, softened by age
         val now = System.currentTimeMillis()
         read(null, before, PAGE, Account.key()).sortedByDescending { p -> (1 + p.likes + 2 * p.comments + 1.5 * p.reposts) / (((now - p.itemAt).coerceAtLeast(0) / 3_600_000.0) + 2).pow(1.2) }
+    }
+
+    /** What one person posted, or ([again]) posted of others. */
+    suspend fun of(user: String, again: Boolean = false): List<Post> = withContext(Dispatchers.IO) { read(user, null, 30, Account.key(), again) }
+
+    /** Takes a post of one's own away. */
+    suspend fun remove(post: String) {
+        val key = Account.key() ?: throw IOException("not signed in")
+        withContext(Dispatchers.IO) { Server.drop("posts?id=eq.$post", key) }
     }
 
     suspend fun followed(): List<Poster> = withContext(Dispatchers.IO) {
@@ -102,11 +113,13 @@ object Feed {
         withContext(Dispatchers.IO) { if (on) Server.insert(table, JSONObject().put(column, id).toString(), key) else Server.drop("$table?$column=eq.$id&user_id=eq.${me.id}", key) }
     }
 
-    suspend fun publish(text: String, song: Song?) {
+    suspend fun publish(text: String, it: Attached?) {
         val key = Account.key() ?: throw IOException("not signed in")
-        val with = song?.let { s ->
-            JSONObject().put("kind", "song").put("id", s.id).put("title", s.title).put("subtitle", s.artist).put("thumb", s.thumb).put("source", "yt")
-                .put("track", s.json().put("color", "#5B3CC4"))
+        val with = it?.let { a ->
+            JSONObject().put("kind", a.kind).put("id", a.id).put("title", a.title).put("subtitle", a.sub).put("thumb", web(a.thumb)).put("source", a.source).apply {
+                if (a.owner != null) put("ownerId", a.owner)
+                if (a.song != null) put("track", a.song.json().put("color", "#5B3CC4"))
+            }
         }
         val row = JSONObject().put("body", text.trim().take(500)).put("attach", with ?: JSONObject.NULL).put("created_at", Instant.now().toString())
         withContext(Dispatchers.IO) { Server.insert("posts", row.toString(), key) }

@@ -36,6 +36,20 @@ object Kept {
     /** The phone answers touches with a small tick. */
     var buzz by mutableStateOf(true); private set
 
+    /** Who looks at my page sees what I hear. */
+    var shown by mutableStateOf(true); private set
+    fun showHearing(on: Boolean) {
+        shown = on
+        store.edit().putBoolean("shown", on).apply()
+        if (!on) com.henrywizzrd.zyx.android.link.People.hush()
+    }
+
+    /** Only in a build for the test phone. */
+    fun tryOn(style: String, dark: Boolean, player: String?) {
+        put(Wear(style, if (dark) "dark" else "light", dark, dark, dark))
+        if (player != null) chooseLook(player)
+    }
+
     /** Songs played now leave no trace in the history, the counts and the streak. */
     var paused by mutableStateOf(false); private set
 
@@ -43,6 +57,13 @@ object Kept {
     var wear by mutableStateOf(Wear()); private set
     val accent: String get() = wear.accent
     val seed: String get() = wear.seed
+
+    /** How Search lays out its songs before anything is typed. */
+    var searchLook by mutableStateOf(SearchLook()); private set
+    fun lookSearch(on: SearchLook) {
+        searchLook = on
+        store.edit().putString("searchLook", on.text()).apply()
+    }
 
     /** The sections of Home in the listener's order, and those put away. */
     var home by mutableStateOf(HOME); private set
@@ -73,6 +94,8 @@ object Kept {
         look = store.getString("look", null) ?: "frame"
         tongue = store.getString("tongue", null).orEmpty()
         buzz = store.getBoolean("buzz", true)
+        shown = store.getBoolean("shown", true)
+        searchLook = SearchLook.of(store.getString("searchLook", null))
         paused = store.getBoolean("paused", false)
         seen = words(store.getString("seen", null)).toSet()
         wear = Wear(

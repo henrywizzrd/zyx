@@ -20,6 +20,20 @@ object Hot {
         }
     }
 
+    private val charts = HashMap<String, Fetched<List<Song>>>()
+
+    /** The chart of a "week", "month" or "year" (ZYX Lab, src/data/trending.ts); too few weeks counted yet: the week stands in. */
+    fun chart(range: String, country: String): Fetched<List<Song>> = if (range == "week") week(country) else charts.getOrPut("$range:$country") {
+        Fetched("trending:$range:$country", 6 * HOUR, { songsOf(JSONArray(it)) }, { it.isNotEmpty() }) {
+            fun top(region: String): List<Song> {
+                val ask = org.json.JSONObject().put("p_region", region).put("p_days", if (range == "month") 31 else 365).put("p_limit", 50)
+                val a = JSONArray(Server.ask("rpc/trending_top", ask.toString()))
+                return (0 until a.length()).map { a.getJSONObject(it) }.map { Song(it.getString("video_id"), it.getString("title"), it.text("artist").orEmpty(), it.text("thumb")) }.distinctBy { it.id }
+            }
+            JSONArray(top(country).ifEmpty { top("ZZ") }.map { it.json() }).toString()
+        }
+    }
+
     private fun rows(region: String): List<Song> {
         if (!region.matches(Regex("[A-Z]{2}"))) return emptyList()
         val rows = JSONArray(Server.ask("trending_weekly?select=week_start,video_id,title,artist,thumb&region=eq.$region&order=week_start.desc,rank.asc&limit=100"))

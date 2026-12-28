@@ -1,5 +1,7 @@
 package com.henrywizzrd.zyx.android.play
 
+import com.henrywizzrd.zyx.android.link.People
+import com.henrywizzrd.zyx.android.ui.Kept
 import android.content.ComponentName
 import android.content.Context
 import android.graphics.Bitmap
@@ -242,6 +244,7 @@ object Now {
         queue = (0 until p.mediaItemCount).map { songOf(p.getMediaItemAt(it)) }
     }
 
+    private var told: Pair<String?, Boolean>? = null
     private fun read(p: Player) {
         index = p.currentMediaItemIndex
         val item = p.currentMediaItem
@@ -252,6 +255,11 @@ object Now {
         }
         playing = p.playWhenReady && p.playbackState != Player.STATE_ENDED && p.playerError == null
         loading = p.playWhenReady && p.playbackState == Player.STATE_BUFFERING
+        val state = now?.id to playing
+        if (state != told) {
+            told = state
+            People.tell(now, playing, Kept.shown && !Kept.paused)
+        }
         failed = p.playerError != null && p.playbackState == Player.STATE_IDLE
         repeat = when (p.repeatMode) {
             Player.REPEAT_MODE_ALL -> Repeat.All

@@ -40,7 +40,7 @@ import kotlinx.coroutines.launch
  * Tap or slide sideways; a move up or down is left to the page, so pulling the player down never gets stuck here.
  */
 @Composable
-fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDone: (Float) -> Unit, modifier: Modifier = Modifier, fill: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), thick: Dp = 6.dp, knob: Boolean = false) {
+fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDone: (Float) -> Unit, modifier: Modifier = Modifier, fill: Color = Color(0xE6FFFFFF), track: Color = Color(0x38FFFFFF), thick: Dp = 6.dp, knob: Boolean = false, dots: Color? = null) {
     val scope = rememberCoroutineScope()
     val grow = remember { Animatable(0f) }
     var held by remember { mutableFloatStateOf(-1f) }
@@ -85,6 +85,18 @@ fun Slide(label: String, value: () -> Float, onMove: (Float) -> Unit = {}, onDon
                 val top = (size.height - h) / 2
                 val r = CornerRadius(h / 2)
                 val at = if (held >= 0f) held else value().coerceIn(0f, 1f)
+                if (dots != null) { // Dot: a row of dots, the head is the style's one red dot
+                    val y = size.height / 2
+                    val step = 8.dp.toPx()
+                    val end = size.width * at
+                    var x = 2.dp.toPx()
+                    while (x <= size.width - 1.dp.toPx()) {
+                        drawCircle(if (x <= end) fill else track, 2.dp.toPx(), Offset(x, y))
+                        x += step
+                    }
+                    drawCircle(dots, 6.dp.toPx() * (1f + 0.3f * grow.value), Offset(end, y))
+                    return@drawBehind
+                }
                 drawRoundRect(track, Offset(0f, top), Size(size.width, h), r)
                 path.rewind()
                 path.addRoundRect(RoundRect(0f, top, size.width, top + h, r))

@@ -469,15 +469,19 @@ object Account {
         if (BuildConfig.TRY_SOUND.isEmpty()) return
         val day = 86_400_000L
         val now = System.currentTimeMillis()
-        val copy = JSONObject(
-            """{"v":1,"theme":{},"tracks":[["dQw4w9WgXcQ","First","One, Two","Album",212.5,"https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg"],["fOT0BUpITw8","Second","One",null,0,null],["8fIUkINS1uo","Third","Three",null,100,"file:///gone.jpg"]],
-            "playlists":[["pl_a","From the account",1,1,${now},"file:///cover.jpg",null],["pl_b","Empty one",0,1,2,null,"About it"]],
-            "items":[["pl_a","dQw4w9WgXcQ",0,1],["pl_a","fOT0BUpITw8",1,1],["pl_a","dQw4w9WgXcQ",5,1],["pl_gone","fOT0BUpITw8",0,1]],
-            "liked":[["fOT0BUpITw8",${now}],["8fIUkINS1uo",5]],"saved":[["artist","UCx","An artist","",null,3],["album","MPREb_x","An album","One",null,2]],
-            "history":[["dQw4w9WgXcQ",${now - day},"playlist","pl_a","x",null,200],["dQw4w9WgXcQ",${now - 2 * day},"search","dQw4w9WgXcQ","First",null,null],["fOT0BUpITw8",${now - 4 * day},"search","y","Second",null,12.5]]}"""
-        )
+        val h = "http://10.0.2.2:8123/c"
+        val names = listOf("Paper Lanterns" to "Mira Vale", "Low Tide Radio" to "The Harbour Kids", "Green Windows" to "Oto Lane", "Midnight Bakery" to "Suri Moon", "Stone & Signal" to "Kaito Fern", "Red Umbrella" to "Mira Vale", "Salt on the Map" to "Dune Choir", "Blue Kettle" to "Oto Lane", "A Longer Name For A Song That Does Not Fit" to "The Harbour Kids", "Ember Street" to "Suri Moon", "Fernwood" to "Kaito Fern", "Snow in July" to "Dune Choir")
+        fun row(vararg x: Any?) = JSONArray().apply { x.forEach { put(it ?: JSONObject.NULL) } }
+        fun id(i: Int) = "song%07d".format(i)
+        fun each(r: IntRange, make: (Int) -> JSONArray) = JSONArray().apply { r.forEach { put(make(it)) } }
+        val copy = JSONObject().put("v", 1).put("theme", JSONObject())
+            .put("tracks", each(0..11) { row(id(it), names[it].first, names[it].second, null, 200 + it * 7, "$h/$it.jpg") })
+            .put("playlists", each(0..5) { row("pl_$it", listOf("From the account", "Rainy desk", "Night drive", "Kitchen", "Focus", "Long walks")[it], 1, 1, now - it, if (it % 2 == 0) "$h/${it + 3}.jpg" else null, null) })
+            .put("items", each(0..29) { row("pl_${it % 6}", id((it * 5) % 12), it, 1) }).put("liked", each(0..4) { row(id(it * 2), now - it) })
+            .put("saved", JSONArray().put(row("artist", "UCx", "Mira Vale", "", "$h/2.jpg", 3)).put(row("album", "MPREb_x", "Harbour Lights", "The Harbour Kids", "$h/5.jpg", 2)))
+            .put("history", each(0..199) { row(id((it * it + it / 7) % 12), now - it * day / 3 - (it % 9) * 1_700_000L, "search", id(it % 12), names[it % 12].first, null, 150 + it % 60) })
         scope.launch {
-            repeat(2) { AppLog.add("account", "made-up library: ${Library.bring(copy)}, ${Library.entries("pl_a").size} songs in the list, ${Library.liked.size} liked, ${Library.saved.size} kept, days ${Library.days} · link/Account.kt tryBring()") }
+            repeat(2) { AppLog.add("account", "made-up library: ${Library.bring(copy)}, ${Library.entries("pl_0").size} songs in the list, ${Library.liked.size} liked, ${Library.saved.size} kept, days ${Library.days} · link/Account.kt tryBring()") }
         }
     }
 

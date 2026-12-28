@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.henrywizzrd.zyx.android.keep.Library
 import com.henrywizzrd.zyx.android.link.Account
+import com.henrywizzrd.zyx.android.link.Attached
 import com.henrywizzrd.zyx.android.link.Engine
 import com.henrywizzrd.zyx.android.link.Feed
 import com.henrywizzrd.zyx.android.link.Song
@@ -34,9 +35,9 @@ import kotlinx.coroutines.launch
 
 private const val MOST = 500
 
-/** A new post: words, and one song with them (ZYX Lab, src/components/PostComposer.tsx). */
+/** A new post: words, and one song, playlist, album or artist with them (ZYX Lab, src/components/PostComposer.tsx). */
 @Composable
-fun ComposePage(from: Song?, onBack: () -> Unit) {
+fun ComposePage(from: Attached?, onBack: () -> Unit) {
     val c = LocalColors.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -74,7 +75,7 @@ fun ComposePage(from: Song?, onBack: () -> Unit) {
             } else Spacer(Modifier.width(50.dp))
         }
         Spacer(Modifier.fillMaxWidth().height(1.dp).background(c.line))
-        if (picking) Songs { song = it; picking = false }
+        if (picking) Choose { song = it; picking = false }
         else {
             Row(Modifier.weight(1f).padding(16.dp), Arrangement.spacedBy(12.dp)) {
                 Avatar(42.dp, null)
@@ -89,12 +90,12 @@ fun ComposePage(from: Song?, onBack: () -> Unit) {
                         Icon(Glyphs.song, 16.dp, c.text)
                         Words(say("Đính kèm nhạc", "Attach music"), 14.5.sp, weight = FontWeight.SemiBold)
                     } else Row(Modifier.padding(top = 10.dp).fillMaxWidth().border(1.dp, c.line, RoundedCornerShape(14.dp)).padding(10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                        Cover(s.thumb, 52.dp, 8.dp)
+                        Shown(s, 52.dp)
                         Column(Modifier.weight(1f)) {
                             Words(s.title, 15.sp, weight = FontWeight.Bold)
-                            Words(s.artist, 12.sp, color = c.soft)
+                            Words(nameOfKind(s.kind) + if (s.sub.isEmpty()) "" else ", ${s.sub}", 12.sp, color = c.soft)
                         }
-                        Box(Modifier.size(40.dp).tap(say("Bỏ bài hát", "Remove the song")) { song = null }, Alignment.Center) { Icon(Glyphs.clear, 22.dp, c.soft) }
+                        Box(Modifier.size(40.dp).tap(say("Bỏ đính kèm", "Remove the attachment")) { song = null }, Alignment.Center) { Icon(Glyphs.clear, 22.dp, c.soft) }
                     }
                 }
             }
@@ -104,44 +105,73 @@ fun ComposePage(from: Song?, onBack: () -> Unit) {
     }
 }
 
-/** The songs of this phone first, then what YouTube Music finds for the same words. */
+fun attach(s: Song) = Attached("song", s.id, s.title, s.artist, s.thumb, s, "yt", null)
+
+private fun nameOfKind(kind: String) = when (kind) { "song" -> say("Bài hát", "Song"); "album" -> "Album"; "artist" -> say("Nghệ sĩ", "Artist"); else -> "Playlist" }
+
 @Composable
-private fun Songs(onPick: (Song) -> Unit) {
+private fun Shown(a: Attached, side: androidx.compose.ui.unit.Dp) {
+    if (a.thumb == null && a.kind == "playlist") ListCover(null, if (a.source == "liked") "liked" else "local", side, 10.dp)
+    else Cover(a.thumb, side, if (a.kind == "artist") side / 2 else 10.dp)
+}
+
+/** From Library (lists, albums, artists, then songs) or from a search of YouTube Music. */
+@Composable
+private fun Choose(onPick: (Attached) -> Unit) {
     val c = LocalColors.current
-    var find by remember { mutableStateOf("") }
-    var online by remember { mutableStateOf<List<Song>>(emptyList()) }
+    var from by remember { mutableStateOf("library") }
+    var find by remember(from) { mutableStateOf("") }
+    var online by remember { mutableStateOf<List<Attached>>(emptyList()) }
     var busy by remember { mutableStateOf(false) }
     val words = find.trim()
-    LaunchedEffect(words) {
+    LaunchedEffect(words, from) {
         online = emptyList()
         busy = false
-        if (words.length < 2) return@LaunchedEffect
-        delay(450)
+        if (words.length < 2 || from == "library") return@LaunchedEffect
+        delay(400)
         busy = true
         try {
-            online = Engine.search(words, "song").songs
+            val got = Engine.search(words, "all")
+            fun card(k: com.henrywizzrd.zyx.android.link.Card) = Attached(k.kind, k.id, k.title, k.sub, k.thumb, null, "yt", null)
+            online = got.songs.take(12).map(::attach) + got.albums.map(::card) + got.artists.map(::card)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
-            AppLog.add("feed", "no songs to attach: ${e.message?.take(120)} · ui/ComposePage.kt")
+            AppLog.add("feed", "nothing to attach: ${e.message?.take(120)} · ui/ComposePage.kt")
         }
         busy = false
     }
-    val mine = (Library.recent + Library.liked).distinctBy { it.id }.filter { words.isEmpty() || it.title.contains(words, true) || it.artist.contains(words, true) }.take(if (words.isEmpty()) 30 else 8)
-    val have = mine.mapTo(HashSet()) { it.id }
+    val me = Account.me?.id
+    val lists = remember(Library.playlists, Library.saved) {
+        listOf(Attached("playlist", "liked", say("Bài hát đã thích", "Liked Songs"), songCount(Library.liked.size), null, null, "liked", null)) +
+            Library.playlists.map { Attached("playlist", it.id, it.title, songCount(it.count), it.thumb, null, "local", me) } +
+            Library.saved.filter { it.kind == "playlist" || it.kind == "album" || it.kind == "artist" }.map { Attached(it.kind, it.id, it.title, it.sub, it.thumb, null, "yt", null) }
+    }
+    val songs = remember(Library.recent, Library.liked) { (Library.recent + Library.liked).distinctBy { it.id }.map(::attach) }
+    fun fits(a: Attached) = words.isEmpty() || a.title.contains(words, true) || a.sub.contains(words, true)
     Column(Modifier.padding(horizontal = 16.dp)) {
-        FindField(find, say("Tìm bài hát", "Search for a song"), { find = it }, Modifier.padding(vertical = 12.dp).fillMaxWidth())
+        Pick2(listOf("library" to say("Thư viện", "Library"), "search" to say("Tìm kiếm", "Search")), from, Modifier.padding(top = 12.dp)) { from = it }
+        FindField(find, if (from == "library") say("Lọc trong Thư viện", "Filter your library") else say("Tìm bài hát, album, nghệ sĩ", "Songs, albums, artists"), { find = it }, Modifier.padding(vertical = 12.dp).fillMaxWidth())
         LazyColumn(Modifier.fillMaxSize()) {
-            items(mine + online.filter { it.id !in have }, { it.id }) { s ->
-                Row(Modifier.fillMaxWidth().tap(null, 0.98f) { onPick(s) }.padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    Cover(s.thumb, 48.dp, 10.dp)
+            fun rows(tag: String, list: List<Attached>) = items(list, { "$tag:${it.source}:${it.kind}:${it.id}" }) { a ->
+                Row(Modifier.fillMaxWidth().tap(null, 0.98f) { onPick(a) }.padding(vertical = 7.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                    Shown(a, 48.dp)
                     Column(Modifier.weight(1f)) {
-                        Words(s.title, 15.sp, weight = FontWeight.SemiBold)
-                        Words(s.artist, 13.sp, color = c.soft)
+                        Words(a.title, 15.sp, weight = FontWeight.SemiBold)
+                        Words(nameOfKind(a.kind) + if (a.sub.isEmpty()) "" else ", ${a.sub}", 13.sp, color = c.soft)
                     }
+                    Icon(Glyphs.plus, 18.dp, c.soft)
                 }
             }
-            if (busy) item("busy") { Box(Modifier.fillMaxWidth().padding(20.dp), Alignment.Center) { Waiting(24.dp, c.soft) } }
+            if (from == "library") {
+                rows("l", lists.filter(::fits))
+                if (songs.any(::fits)) item("songs") { Words(say("Bài hát của bạn", "Your songs"), 15.sp, Modifier.padding(top = 18.dp, bottom = 4.dp), weight = FontWeight.Bold) }
+                rows("s", songs.filter(::fits).take(if (words.isEmpty()) 30 else 60))
+            } else {
+                rows("o", online)
+                if (busy) item("busy") { Box(Modifier.fillMaxWidth().padding(20.dp), Alignment.Center) { Waiting(24.dp, c.soft) } }
+                else if (online.isEmpty()) item("hint") { Note(if (words.length < 2) say("Gõ tên bài hát, album hoặc nghệ sĩ", "Type a song, album or artist") else say("Không có kết quả", "No results")) }
+            }
         }
     }
 }

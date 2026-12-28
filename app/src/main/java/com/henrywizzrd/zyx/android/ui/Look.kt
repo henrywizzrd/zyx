@@ -27,6 +27,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.text.BasicText
@@ -215,11 +218,30 @@ private fun Modifier.card(c: Colors, shape: Shape, color: Color, tone: Int): Mod
 fun Modifier.pressed(c: Colors, shape: Shape, color: Color = c.sunk): Modifier = background(color, shape).then(
     when {
         c.dot -> Modifier.innerShadow(shape, Shadow(if (c.dark) 6.dp else 5.dp, Color.Black.copy(alpha = if (c.dark) 1f else 0.14f), offset = DpOffset(0.dp, 2.dp)))
+            .innerShadow(shape, Shadow(0.dp, Color.White.copy(alpha = if (c.dark) 0.07f else 0.9f), offset = DpOffset(0.dp, (-1).dp)))
         c.paper -> Modifier.innerShadow(shape, Shadow(7.dp, Color.Black.copy(alpha = 0.45f), offset = DpOffset(0.dp, 3.dp)))
         c.code && color == c.sunk -> Modifier.border(1.dp, Mint.blockEdge, shape)
         else -> Modifier
     },
 )
+
+/** A card that holds things in a page. Dot presses it into the page, every other style raises it (ZYX Lab, dotSunk() in src/components/kit/pill.ts). */
+fun Modifier.tile(c: Colors, shape: Shape, color: Color = c.card, tone: Int = 0): Modifier = if (c.dot) pressed(c, shape) else raised(c, shape, color, tone)
+
+/** Room around the cover in a tray. */
+val TRAY = 8.dp
+
+/** Dot: a cover and the words under it lie together in one tray pressed into the page (ZYX Lab, coverTray() in src/components/kit/pill.ts). Nothing in the other styles. */
+fun Modifier.tray(c: Colors, round: Dp): Modifier = if (c.dot) pressed(c, RoundedCornerShape(round + TRAY)).padding(start = TRAY, end = TRAY, top = TRAY, bottom = TRAY + 3.dp) else this
+
+/** Dot: the edge of a picture that is itself pressed into the page. Lies over the picture (ZYX Lab, coverWell()). */
+@Composable
+fun BoxScope.Well(round: Dp) {
+    val c = LocalColors.current
+    if (!c.dot) return
+    val shape = RoundedCornerShape(round)
+    Spacer(Modifier.matchParentSize().innerShadow(shape, Shadow(if (c.dark) 8.dp else 7.dp, Color.Black.copy(alpha = if (c.dark) 0.85f else 0.38f), offset = DpOffset(0.dp, 3.dp))).innerShadow(shape, Shadow(0.dp, Color.White.copy(alpha = if (c.dark) 0.1f else 0.6f), offset = DpOffset(0.dp, (-1).dp))))
+}
 
 /** What floats over the page: the dock, the mini player, the search button. */
 fun Modifier.floating(c: Colors, shape: Shape, color: Color = c.float): Modifier = when {
