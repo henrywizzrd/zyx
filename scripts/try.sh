@@ -104,3 +104,4 @@ if adb shell pidof $PKG | grep -qE "^[0-9]+"; then echo "== still running"; else
 # most of the walk was not seen: nothing was proven
 echo "== not found: $MISSED, emulator started again: $RAISED"; [ $MISSED -gt 6 ] && exit 1
 exit 0
+
