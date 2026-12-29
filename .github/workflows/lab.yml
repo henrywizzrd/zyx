@@ -1,0 +1,54 @@
+# ZYX Lab: publishes the JS of the private repo as a Lab update on ZYX's own update server, so the installed Lab app
+# picks it up on its next launch. Started by hand. Needs the SUPABASE_SECRET_KEY secret.
+name: ZYX Lab update
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Branch or commit of the private repo
+        default: lab
+      publish:
+        description: Off only packs it, nobody gets it
+        type: boolean
+        default: true
+
+# 10/12: one publish at a time. Two pushes two minutes apart ran side by side: the first run's clean-up step removed
+# the JS bundle the second run had just uploaded but not yet listed, and the phone kept failing to download it.
+# A newer push now waits for the running one to finish instead of overlapping it.
+concurrency:
+  group: zyx-lab-update
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: henrywizzrd/zyx-app
+          ref: ${{ inputs.code }}
+          token: ${{ secrets.APP_READ_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/ci/lab-variant.js
+      - run: npx expo export --platform ios --platform android --output-dir dist
+      - run: npx expo config --json --type public > dist/expo-config.json
+      - name: Publish the Lab update
+        if: inputs.publish
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: GITHUB_SHA=$(git rev-parse HEAD) node scripts/ci/lab-publish.js
+      # 09/12: files of older updates are removed right after publishing, so the bucket stays at one update's size
+      - name: Remove Lab update files no update uses
+        if: inputs.publish
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node scripts/ci/lab-prune.js

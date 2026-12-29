@@ -1,0 +1,193 @@
+# Builds the APKs and the unsigned IPA from the private repo. Started by hand.
+#  lab:    ZYX Lab. The files stay in the run's Artifacts, there is no public release.
+#  stable: ZYX for everybody (production update channel). The files go into a DRAFT release only the owner sees.
+name: Build test apps
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Branch or commit of the private repo
+        default: lab
+      app:
+        description: Which app
+        type: choice
+        options: [lab, stable]
+        default: lab
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: henrywizzrd/zyx-app
+          ref: ${{ inputs.code }}
+          token: ${{ secrets.APP_READ_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v5
+        with:
+          distribution: zulu
+          java-version: 17
+      - run: npm ci
+      - name: Production channel
+        if: inputs.app == 'stable'
+        run: node scripts/ci/set-channel.js production
+      - name: ZYX Lab variant
+        if: inputs.app == 'lab'
+        run: node scripts/ci/lab-variant.js
+      - name: Build number
+        run: node scripts/ci/build-number.js
+      - run: npx expo prebuild --platform android --no-install
+      - name: Sign with ZYX's own key
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: node scripts/ci/android-signing.js
+      # Two APKs (arm64 + 32-bit) from one build, and R8 keep rules (see the script)
+      - run: node scripts/ci/android-release-tuning.js
+      - name: Build APK
+        working-directory: android
+        # Source maps go to Sentry; a failed upload does not fail the build
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+          SENTRY_ALLOW_FAILURE: true
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        # arm64 (almost every phone) + armeabi-v7a (old 32-bit phones), one APK each; no emulator-only x86_64.
+        # R8 back on with keep rules (it used to drop an expo-modules method → "Cannot find native module 'ExpoSQLite'").
+        # useLegacyPackaging: native libraries compressed inside the APK → much smaller download (unpacked at install).
+        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,armeabi-v7a -Pandroid.enableMinifyInReleaseBuilds=true -Pexpo.useLegacyPackaging=true --no-daemon
+      - run: |
+          ls -la android/app/build/outputs/apk/release/
+          mv android/app/build/outputs/apk/release/app-arm64-v8a-release.apk Zyx.apk
+          mv android/app/build/outputs/apk/release/app-armeabi-v7a-release.apk Zyx-32bit.apk
+          # the Baseline Profile (plugins/withBaselineProfile.js) must really be inside the APK
+          SIZE=$(unzip -l Zyx.apk | awk '/dexopt\/baseline.prof$/ {print $1}')
+          if [ -n "$SIZE" ]; then echo "::notice title=Baseline Profile::$SIZE bytes in the APK"; else echo "::warning title=Baseline Profile::missing from the APK"; fi
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Zyx-android
+          path: |
+            Zyx.apk
+            Zyx-32bit.apk
+
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: henrywizzrd/zyx-app
+          ref: ${{ inputs.code }}
+          token: ${{ secrets.APP_READ_TOKEN }}
+          persist-credentials: false
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Production channel
+        if: inputs.app == 'stable'
+        run: node scripts/ci/set-channel.js production
+      - name: ZYX Lab variant
+        if: inputs.app == 'lab'
+        run: node scripts/ci/lab-variant.js
+      - name: Build number
+        run: node scripts/ci/build-number.js
+      - run: npx expo prebuild --platform ios
+      - name: Build (unsigned)
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+          SENTRY_ALLOW_FAILURE: true
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          # project name follows the app name ("Zyx", or "ZYXBeta" for the beta variant)
+          WS=$(ls -d ios/*.xcworkspace | head -n 1); SCHEME=$(basename "$WS" .xcworkspace); echo "workspace $WS · scheme $SCHEME"
+          xcodebuild -workspace "$WS" -scheme "$SCHEME" -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -archivePath build/Zyx.xcarchive archive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > xcodebuild.log 2>&1 \
+            || { echo "=== ERRORS ==="; grep -nE "error:|\*\* ARCHIVE FAILED|fatal" xcodebuild.log | head -n 60; echo "=== LAST 80 LINES ==="; tail -n 80 xcodebuild.log; exit 1; }
+      - name: Keep the iOS build log
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: ios-build-log
+          path: xcodebuild.log
+          if-no-files-found: ignore
+      # The archive is not signed, so nothing in it says that the app and its home-screen widgets share an app group, and a
+      # signing app (SideStore, AltStore) would not ask for one. An ad-hoc signature carries that wish; every signing app
+      # replaces it with its own. If it fails, the unsigned app is packed as before.
+      - name: Widgets - app group entitlements
+        run: |
+          APP=$(ls -d build/Zyx.xcarchive/Products/Applications/*.app | head -n 1)
+          EXT="$APP/PlugIns/ExpoWidgetsTarget.appex"
+          [ -d "$EXT" ] || { echo "no widgets in this app"; exit 0; }
+          ENT=$(ls ios/*/*.entitlements | grep -v ExpoWidgetsTarget | head -n 1)
+          cp -R "$APP" build/unsigned-copy
+          sign() {
+            find "$APP/Frameworks" -maxdepth 1 \( -name '*.framework' -o -name '*.dylib' \) -print0 2>/dev/null | xargs -0 -n 1 codesign -f -s - || return 1
+            codesign -f -s - --entitlements ios/ExpoWidgetsTarget/ExpoWidgetsTarget.entitlements "$EXT" || return 1
+            codesign -f -s - --entitlements "$ENT" "$APP" || return 1
+          }
+          if sign; then
+            codesign -d --entitlements - "$APP" "$EXT" || true
+            echo "::notice title=Widgets::app group entitlements are in the IPA"
+          else
+            rm -rf "$APP" && cp -R build/unsigned-copy "$APP"
+            echo "::warning title=Widgets::ad-hoc signing failed, the IPA is unsigned"
+          fi
+      - name: Widgets - report
+        run: bash scripts/ci/widget-report.sh "$(ls -d build/Zyx.xcarchive/Products/Applications/*.app | head -n 1)"
+      - name: Pack the IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Zyx.xcarchive/Products/Applications/*.app Payload/
+          zip -qry Zyx-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Zyx-ios
+          path: Zyx-unsigned.ipa
+
+  release:
+    needs: [android, ios]
+    if: inputs.app == 'stable'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: out
+          merge-multiple: true
+      - uses: actions/checkout@v5
+        with:
+          repository: henrywizzrd/zyx-app
+          ref: ${{ inputs.code }}
+          token: ${{ secrets.APP_READ_TOKEN }}
+          persist-credentials: false
+          path: src
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(node -p "require('./src/app.json').expo.version")
+          # An older draft of this version is replaced. A published release is never touched
+          for ID in $(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=30" --jq ".[] | select(.draft and .tag_name == \"v$VER\") | .id"); do
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/$ID"
+          done
+          gh release create "v$VER" out/Zyx.apk out/Zyx-32bit.apk out/Zyx-unsigned.ipa \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft \
+            --title "ZYX v$VER" --notes-file src/RELEASE_NOTES.md
