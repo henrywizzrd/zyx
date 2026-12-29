@@ -40,7 +40,6 @@
 - **Apple Music–style dock** — a glass tab bar with a sliding highlight, and a vertical dock with a pill-shaped mini player when you turn your phone sideways.
 - **Lyrics** while you listen.
 - **Offline listening** — download a whole album or playlist with one tap. The button turns green once everything is saved.
-- **Built-in log** — send a bug report in a few taps.
 
 ## Install
 
@@ -49,20 +48,23 @@ Get the files from the [latest release](https://github.com/henrywizzrd/zyx/relea
 ### Android
 1. Download `Zyx.apk` on your phone.
 2. Open it and tap **Install**. If Android asks, allow your browser to install apps.
+3. If `Zyx.apk` does not install on an older phone, use `Zyx-32bit.apk`.
 
 ### iPhone
 ZYX isn't on the App Store yet, so you sign the app yourself:
 1. Download `Zyx-unsigned.ipa`.
 2. Sign and install it with ESign, [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io).
 
-After the first install, updates arrive inside the app — close and reopen it to apply them.
+### Updating
+A new version is a new install, not an update inside the app. Download the newest file from the [latest release](https://github.com/henrywizzrd/zyx/releases/latest) and install it over the old one, without uninstalling. Your library stays.
 
 > Used a test build before v1.1.0? Uninstall it first, then install the new version.
 
 ## Report a bug
 
-1. In the app, open **Settings › Log**.
-2. Tap share and post the log with a short description of what happened in our [Discord](https://discord.gg/stmhyUDurQ).
+Tell us in our [Discord](https://discord.gg/stmhyUDurQ):
+- what happened, and what you did just before
+- your phone, and the ZYX version (in the app: **Settings**, at the bottom)
 
 ## Build from source
 
