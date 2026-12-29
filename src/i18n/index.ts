@@ -1,11 +1,11 @@
 import { useMemo } from 'react';
 import { useTheme } from '../theme/ThemeProvider';
-import { en, Language, StringKey, vi } from './strings';
+import { en, ja, Language, StringKey, vi } from './strings';
 
 export type { Language, StringKey } from './strings';
 export { LANGUAGES } from './strings';
 
-const TABLES: Record<Language, Record<StringKey, string>> = { vi, en };
+const TABLES: Record<Language, Record<StringKey, string>> = { vi, en, ja };
 
 export type Translate = (key: StringKey, vars?: Record<string, string | number>) => string;
 
