@@ -50,6 +50,22 @@ jobs:
       - name: Try it
         shell: pwsh
         run: ./scripts/try.ps1 -Exe src-tauri/target/release/zyx-pc.exe
+      # what the update button does: the installer runs quietly over an open ZYX, closes it and opens the new one
+      - name: Install and update
+        shell: pwsh
+        run: |
+          $setup = (Get-ChildItem src-tauri/target/release/bundle/nsis/*-setup.exe).FullName
+          Start-Process $setup '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/ZYX" -Filter *.exe | Where-Object Name -ne 'uninstall.exe' | Select-Object -First 1
+          $old = Start-Process $exe.FullName -PassThru
+          Start-Sleep 8
+          Start-Process $setup '/S','/R','/UPDATE'
+          $from = Get-Date
+          do { Start-Sleep 1; $new = Get-Process $exe.BaseName -ErrorAction SilentlyContinue | Where-Object Id -ne $old.Id } until ($new -or ((Get-Date) - $from).TotalSeconds -gt 60)
+          $old.Refresh()
+          if (-not $new) { throw 'ZYX did not open again after the update' }
+          Write-Host "updated and open again after $([Math]::Round(((Get-Date) - $from).TotalSeconds)) s, the old one closed: $($old.HasExited)"
+          Stop-Process $new -Force
       # One "ZYX PC test" pre-release, replaced on every build, so the file downloads directly
       - name: Replace the "ZYX PC test" pre-release
         if: inputs.publish
@@ -59,6 +75,13 @@ jobs:
         run: |
           set -e
           mkdir -p out && cp src-tauri/target/release/bundle/nsis/*-setup.exe out/ZYX-PC-setup.exe
+          v=$(node -p "require('./src-tauri/tauri.conf.json').version")
+          printf '{"version":"%s","sha256":"%s"}\n' "$v" "$(sha256sum out/ZYX-PC-setup.exe | cut -d' ' -f1)" > out/version.json
+          cat out/version.json
           gh release delete pc-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
-          gh release create pc-latest out/ZYX-PC-setup.exe --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+          gh release create pc-latest out/ZYX-PC-setup.exe out/version.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "ZYX PC test" --notes "Test build of the ZYX PC app (Windows 10 and 11). Not a stable release."
+      - name: An old version finds the new one
+        if: inputs.publish
+        run: cd src-tauri && cargo test --release --lib -- --ignored --nocapture
+        shell: bash
