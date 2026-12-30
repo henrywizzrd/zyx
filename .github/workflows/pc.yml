@@ -1,0 +1,64 @@
+# ZYX PC (Windows). Builds the installer from the private repo, only when started by hand.
+name: ZYX PC
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Branch or commit of the private repo
+        default: pc
+      publish:
+        description: Put it on the download page
+        type: boolean
+        default: false
+
+concurrency:
+  group: pc
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: henrywizzrd/zyx-app
+          ref: ${{ inputs.code }}
+          token: ${{ secrets.APP_READ_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri
+      - run: npm ci --no-audit --no-fund
+      - name: Sound checks
+        run: npm run build && cd src-tauri && cargo test --release --lib -- --nocapture
+        shell: bash
+      - name: Installer
+        run: npx tauri build --bundles nsis
+      # opens the finished app, looks at it, checks that the gaps let clicks through and measures its memory
+      - name: Try it
+        shell: pwsh
+        run: ./scripts/try.ps1 -Exe src-tauri/target/release/zyx-pc.exe
+      # One "ZYX PC test" pre-release, replaced on every build, so the file downloads directly
+      - name: Replace the "ZYX PC test" pre-release
+        if: inputs.publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p out && cp src-tauri/target/release/bundle/nsis/*-setup.exe out/ZYX-PC-setup.exe
+          gh release delete pc-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create pc-latest out/ZYX-PC-setup.exe --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "ZYX PC test" --notes "Test build of the ZYX PC app (Windows 10 and 11). Not a stable release."
