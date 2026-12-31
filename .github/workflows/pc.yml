@@ -83,5 +83,5 @@ jobs:
             --title "ZYX PC test" --notes "Test build of the ZYX PC app (Windows 10 and 11). Not a stable release."
       - name: An old version finds the new one
         if: inputs.publish
-        run: cd src-tauri && cargo test --release --lib -- --ignored --nocapture
+        run: sleep 60 && cd src-tauri && cargo test --release --lib -- --ignored --nocapture # the page needs a moment to serve both new files
         shell: bash
