@@ -11,6 +11,10 @@ on:
         description: Try it on a test phone, then put it on the download page
         type: boolean
         default: false
+      look:
+        description: Only try it on a test phone, nothing is kept
+        type: boolean
+        default: false
 
 concurrency:
   group: android-native
@@ -21,6 +25,7 @@ permissions:
 
 jobs:
   build:
+    if: ${{ !inputs.look }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     outputs:
@@ -68,7 +73,7 @@ jobs:
 
   # Opens the same release build on an emulator, plays the first song and prints what the app logged
   try:
-    if: inputs.publish
+    if: inputs.publish || inputs.look
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
